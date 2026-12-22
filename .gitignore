@@ -12,3 +12,6 @@ run/
 # sistema
 Thumbs.db
 .DS_Store
+
+# pasta pronta para subir no CurseForge
+publicar/

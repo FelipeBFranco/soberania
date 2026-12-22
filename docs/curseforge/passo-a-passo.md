@@ -23,12 +23,16 @@ Enviar e esperar a aprovação. Depois, anotar o **ID do projeto** (na página d
 2. No CurseForge App: criar perfil → **Importar** → `publicar/2-pack/soberania-*-curseforge.zip`. Abrir o jogo uma vez para conferir.
 3. No perfil importado: três pontos → **Share Profile** → exportar `.zip`, marcando `config` e `kubejs`. É **esse** arquivo que sobe:
    a regra do site exige manifesto gerado pelo app, sem edição.
-4. No site: criar projeto → Minecraft → **Modpacks**, com `publicar/2-pack/`: `pagina.md`, `icone.png` e as imagens de `galeria/`.
+4. No site: criar projeto → Minecraft → **Modpacks**, nome **Soberania: Ferro e Mana**, com `publicar/2-pack/`: `pagina.md`, `icone.png` e as imagens de `galeria/`.
 
 ## Regras do site que já estão atendidas
 - Descrição e resumo primeiro em inglês; ícone de 400×400 em PNG; aviso de que o shader das imagens não vem no pack.
 - Nada de link para baixar arquivo fora do CurseForge.
-- Todo arquivo novo precisa de changelog. **O nome do projeto deve estar em inglês.**
+- Todo arquivo novo precisa de changelog.
+
+## Ponto de atenção: o nome
+A regra do site pede nome em inglês, e o nosso fica em português por escolha. Se a moderação recusar por isso, **não apagar o projeto**:
+trocar o nome para "Soberania: Iron and Mana" e reenviar. A página já traz a tradução no título.
 
 Fontes: [formato e exigências do modpack](https://support.curseforge.com/support/solutions/articles/9000197908),
 [regras de moderação](https://support.curseforge.com/en/support/solutions/articles/9000197279).

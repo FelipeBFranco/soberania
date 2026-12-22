@@ -21,7 +21,7 @@ Enviar e esperar a aprovação. Depois, anotar o **ID do projeto** (na página d
 1. Pôr o mod no `tools/curseforge-mapa.json`: `"soberania_bridge-X.Y.Z.jar": [projeto, arquivo]`, e rodar `python -I tools/preparar_publicacao.py`.
    Ele não pode mais avisar "FORA DO CURSEFORGE".
 2. No CurseForge App: criar perfil → **Importar** → `publicar/2-pack/soberania-*-curseforge.zip`. Abrir o jogo uma vez para conferir.
-3. No perfil importado: três pontos → **Share Profile** → exportar `.zip`, marcando `config` e `kubejs`. É **esse** arquivo que sobe:
+3. No perfil importado: três pontos → **Share Profile** → exportar `.zip`, marcando `mods`, `config` e `kubejs` (sem `mods`, a lista de mods sai vazia). É **esse** arquivo que sobe:
    a regra do site exige manifesto gerado pelo app, sem edição.
 4. No site: criar projeto → Minecraft → **Modpacks**, nome **Soberania: Ferro e Mana**, com `publicar/2-pack/`: `pagina.md`, `icone.png` e as imagens de `galeria/`.
 

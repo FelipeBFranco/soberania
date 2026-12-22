@@ -31,8 +31,9 @@ LIVRO = [
   ('teclas', 'Teclas', 'As que valem decorar', 'minecraft:oak_sign', 0, 2, (0, 1), ['bem_vindo'], [
     T('Você', '**B** painel: raça, EP, habilidades\\\n**Z X C** habilidades 1, 2 e 3\\\n**Alt** troca o modo da habilidade\\\n**V** esquiva\\\n**R** habilidade da raça\\\n**N** nomear uma criatura\\\n**L** livro de missões'),
     T('O resto', '**K** mochila\\\n**M** mapa; **J** marca o lugar\\\n**P** aproxima a visão\\\n**Crase** segure para minerar o veio\\\n**G** lança magia; **H** escolhe\\\n**O** livro de feitiços do Ars\\\n\\\nCom o mouse sobre um item: **R** mostra a receita, **U** mostra os usos.')]),
-  ('tomo', 'E o Tomo Esfarrapado?', 'O outro livro da sua mochila', 'ars_nouveau:worn_notebook', 2, 2, (0, 1), ['bem_vindo'], [
-    I('ars_nouveau:worn_notebook', 'Tomo Esfarrapado', 'É o manual do **Ars Nouveau**, a magia de montar feitiços. Fala só disso.' + N + 'Guarde num baú e volte a ele quando quiser aprender. Veja ' + ir('Feitiços', 'mana/feiticos') + '.')]),
+  ('tomo', 'O Tomo dos Guias', 'O outro livro da sua mochila', 'akashictome:tome', 2, 2, (0, 1), ['bem_vindo'], [
+    I('akashictome:tome', 'Tomo dos Guias', 'Os **manuais dos mods**, num livro só. Clique com o botão direito e escolha.' + N + 'Para voltar ao Tomo, bata no ar com o livro na mão.'),
+    T('Não leia tudo', 'São mais de quarenta manuais. Ninguém precisa ler todos.' + N + 'Abra o de um mod **quando for mexer nele**. Este livro aqui, o da Soberania, é o que mostra o caminho.' + N + 'Perdeu o Tomo? Um livro e uma estante fazem outro.')]),
  ]),
  ('reino', 'Reino', 'minecolonies:blockhuttownhall', 'reino', [
   ('colonia', 'Fundar a colônia', 'Do acampamento à vila', 'minecolonies:blockhuttownhall', 0, 0, (1, 1), [], [
@@ -85,7 +86,7 @@ LIVRO = [
     I('ars_nouveau:novice_spell_book', 'Livro de Novato', 'O começo do Ars. As peças novas se aprendem na Mesa do Escriba. Abra o livro com **O**.')]),
   ('antigas', 'Artes antigas', 'Rituais, bruxaria e estrelas', 'hexerei:mixing_cauldron', 4, 0, (0, 1), ['feiticos'], [
     T('Para quem quer mais', '**Hexerei:** caldeirão, ervas e uma vassoura que voa.' + N + '**Nature\'s Aura:** a força do próprio terreno. Gaste demais e a terra sente.' + N + '**Astral Sorcery:** magia feita de noite, com a luz das constelações.'),
-    T('As mais escuras', '**EvilCraft:** poder tirado de sangue.' + N + '**Forbidden Arcanus:** a forja de Hefesto e as almas.' + N + '**Mahou Tsukai:** círculos, espadas projetadas e olhos místicos.' + N + 'Cada uma traz o próprio livro. Procure pelo nome dela na lista de itens.')]),
+    T('As mais escuras', '**EvilCraft:** poder tirado de sangue.' + N + '**Forbidden Arcanus:** a forja de Hefesto e as almas.' + N + '**Mahou Tsukai:** círculos, espadas projetadas e olhos místicos.' + N + 'O manual de cada uma está no **Tomo dos Guias**.')]),
  ]),
  ('mundo', 'Mundo', 'explorerscompass:explorerscompass', 'mundo', [
   ('explorar', 'Sair de casa', 'Bússolas, ruínas e mapas', 'explorerscompass:explorerscompass', 0, 0, (1, 1), [], [

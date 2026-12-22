@@ -71,7 +71,7 @@ Na primeira vez que você entra num mundo, dois itens aparecem na sua mochila:
   habilidade de novo. São **duas vezes por jogador** em cada mundo. Você perde raça, habilidades, EP, magia e o ponto de
   retorno da cama; itens, construções e a colônia ficam.
 
-O **Tomo Esfarrapado** que vem junto é só o manual do Ars Nouveau.
+O **Tomo dos Guias** que vem junto reúne os manuais de mais de quarenta mods. Consulte o de um mod só quando for mexer nele.
 
 ## Teclas que valem decorar
 

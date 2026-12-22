@@ -3,7 +3,7 @@
  "name": "livro.soberania.comeco.tomo.nome",
  "description": "livro.soberania.comeco.tomo.desc",
  "icon": {
-  "item": "ars_nouveau:worn_notebook"
+  "item": "akashictome:tome"
  },
  "x": 1,
  "y": 2,
@@ -15,10 +15,15 @@
   {
    "type": "modonomicon:spotlight",
    "item": {
-    "item": "ars_nouveau:worn_notebook"
+    "item": "akashictome:tome"
    },
    "title": "livro.soberania.comeco.tomo.0.title",
    "text": "livro.soberania.comeco.tomo.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.tomo.1.title",
+   "text": "livro.soberania.comeco.tomo.1.text"
   }
  ],
  "parents": [

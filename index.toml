@@ -5,8 +5,20 @@ file = "README.md"
 hash = "26d4d23a6283f681a81eec176409e30b1e2ecab82ba3844c8243a94fdeeaf978"
 
 [[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "065168ea1ff30c10f7cb97a60ba79a40c6d02149a55e0d8576319efa77c7cc98"
+
+[[files]]
 file = "config/almostunified/unification/materials.json"
 hash = "011b62e98753787a53fa8e7996ed460baf5a9c8a1240ce239703f487d3e54101"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "db087cabd66e028201d580a794aa12830b0f83112f9e4ca26937b6009b020b93"
+
+[[files]]
+file = "config/astralsorcery.toml"
+hash = "48393ea5bbaf1e44ea2aefd32fd6fd8117e2ffda09b8a8aa4bc1185b05ece5da"
 
 [[files]]
 file = "config/chloride-client.toml"
@@ -117,8 +129,20 @@ file = "config/ftbquests/quests/reward_tables/trouxa_do_reencarnado.snbt"
 hash = "99cac6ee4f4d5e3bd163c3c2990b5756611c03411e88f72ef5d189aea9c0b852"
 
 [[files]]
+file = "config/herbsandharvest-common.toml"
+hash = "7bf8155c6c25aa728cfcce47016d3670705f97c94ca21eef49014a80cfd70f37"
+
+[[files]]
 file = "config/justdirethings-server.toml"
 hash = "f0a69397e23f3efc9d4037a9ec1ee9b2daec483cb76f4ecb6106706eb7eaac35"
+
+[[files]]
+file = "config/mffs-common.toml"
+hash = "a68331903015f9f27e04cfc19eaef7c3e7e3881032879d8fc8ff5c5c9d460251"
+
+[[files]]
+file = "config/modern_industrialization-server.toml"
+hash = "3e848343389e5bde8f1799c4a9e421d45af5cc43201021f3378a6d23ea80ef7c"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -2282,7 +2306,7 @@ hash = "da7a2618ef3766e74df93e0c4349ac0a6faafb7c057584b133c5449472bbefe6"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/comeco/tomo.json"
-hash = "1432de35cd89d8b02b87845e97343e1c0f83b30a11efe175036ceddebd0e1b67"
+hash = "694abc2160a8dd7db9a11582f52892afc5a85d1bacfe15e9b111148965d2114d"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/coroa/coracao.json"
@@ -2906,7 +2930,7 @@ hash = "87fce9a4159f6569d470bc6ee57a96a900fd1770b14d0c73688683c148309bc2"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/akashictome/lang/pt_br.json"
-hash = "bda773d35ddb17b1e8c9546754e0442d4c9858610c094900f70555860a9384ab"
+hash = "62093dc58c8a0ad5aea723ca4a09dbd8432ab534d1e91a6b138f5d848213734d"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/amendments/lang/pt_br.json"
@@ -5078,11 +5102,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "041e808ee07f14d2b255c59bad26919df35b775ce875c0f67ed304fc64ac40a5"
+hash = "02dfd117be79155e389ba349e93c6e0169b5152b89c8b7e3ab847b07401fa502"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "ca5a6500431f006347823c5ec9a51099349bde1afa8d239713ee8d8ea4f11287"
+hash = "1ff6cca131e913d73a459dfa23b29035ed49a4e2219ead8f7e1e9582b9f8f61f"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -5585,6 +5609,10 @@ file = "config/openloader/packs/tensura-pt-br/pack.mcmeta"
 hash = "7dfe2b908181cd6c10bb80e131f44530c1bbfd6dc2f692c654041f2edf483657"
 
 [[files]]
+file = "config/silentgear-common.toml"
+hash = "7db55b4b235cfe1f6d00c9f117b2f520c3ec364dbc9842658ceebbd0d28164ab"
+
+[[files]]
 file = "config/stextras/client/general.json"
 hash = "bfe04ebddcb0d880b98a2c30ced676425ff806497be7e805f277f102cbe1b3d9"
 
@@ -5610,7 +5638,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "4d1c1708040017f3e1055e165d4837736bc42f4f7e27e076d120441a1462a042"
+hash = "1d8d8619175ef9b7ffd0dbbda791f2a6748986349718016869c9f243294a21d7"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -5730,7 +5758,7 @@ hash = "6f2875c216fd87e93493fef8ae4cd3159a993fbf1bd3ef6eacb430ca1792bf1c"
 
 [[files]]
 file = "kubejs/client_scripts/soberania.js"
-hash = "c1bb3977fab6ec6bc5e9926ca4b58d72df8c8581556a7b7bfeb2b2028e07d6cf"
+hash = "bb1e8c1f94a32843ad5cd4560e87e171b51c30b9c895b285666c3304d5abf5ab"
 
 [[files]]
 file = "kubejs/server_scripts/maquinas_e_magia.js"
@@ -5738,7 +5766,7 @@ hash = "fc483dcf4b8791bf04435a4d905dbaa4551e06620d6f13d897cbf68dde309860"
 
 [[files]]
 file = "kubejs/server_scripts/soberania.js"
-hash = "1cf878fa809357b8ec57aed44b733ea56f16b961459ce3b9b46fd632310d5566"
+hash = "d75877a31933cd1fa9026caeb610f9e82aeecccce544e20502d2f2c5c6e28b8e"
 
 [[files]]
 file = "kubejs/startup_scripts/soberania.js"

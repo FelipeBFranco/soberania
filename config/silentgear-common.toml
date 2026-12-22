@@ -1,0 +1,6 @@
+# Os guias vêm juntos no Akashic Tome, entregue por kubejs/server_scripts/soberania.js.
+[item]
+	[item.blueprint]
+		spawn_with_starter_blueprints = false
+	[item.material_book]
+		spawn_with_material_book = false

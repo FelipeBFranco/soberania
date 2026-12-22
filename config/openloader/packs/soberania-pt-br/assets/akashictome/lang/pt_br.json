@@ -6,5 +6,8 @@
   "akashictome.configuration.Mod Aliases": "Apelidos de mods",
   "akashictome.configuration.Hide Book Render": "Ocultar renderização do livro",
   "akashictome.configuration.Whitelisted Names": "Nomes na lista de permissões",
-  "akashictome.configuration.Blacklisted Items": "Itens bloqueados"
+  "akashictome.configuration.Blacklisted Items": "Itens bloqueados",
+  "item.akashictome.tome": "Tomo dos Guias",
+  "akashictome.sudo_name": "Tomo dos Guias (%s)",
+  "akashictome.click_morph": "Shift + botão direito para trocar"
 }

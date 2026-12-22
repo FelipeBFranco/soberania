@@ -44,6 +44,10 @@ ItemEvents.modifyTooltips(event => {
     '§7Por onde começar, o que fazer e aonde chegar.',
     '§8Clique com o botão direito para abrir.'
   ])
+  event.add('akashictome:tome', [
+    '§7Os manuais de todos os mods, num livro só.',
+    '§8Clique com o botão direito para escolher um. Para voltar ao Tomo, bata no ar com o livro na mão.'
+  ])
   event.add('soberania:ampulheta_do_renascimento', [
     '§7Escolha de novo a sua raça e as suas habilidades. §6Duas vezes§7 por jogador.',
     '§cApaga raça, habilidades, EP e o ponto de retorno.',

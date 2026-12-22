@@ -1,0 +1,22 @@
+{
+  "type": "recipe",
+  "crafter": "blacksmith_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 4
+    },
+    {
+      "id": "create:andesite_alloy",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "soberania:peca_de_mestre",
+    "count": 2
+  },
+  "intermediate": "minecraft:air",
+  "min-building-level": 1,
+  "max-building-level": 2,
+  "show-tooltip": false
+}

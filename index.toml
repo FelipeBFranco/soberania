@@ -537,6 +537,22 @@ file = "config/openloader/packs/soberania-data/data/soberania/advancement/era1/p
 hash = "5d04c5f09ebc5f0450d9f62a387b40e336478e1f335e4858bfe6949554b3d2e8"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/blacksmith/peca_de_mestre.json"
+hash = "d495159aae4af020ed69904bb860b108982ba038ed59affd01f2e7fefdeab391"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/blacksmith/peca_de_mestre_superior.json"
+hash = "5a8a6b0267dcec9e45ca9445b2c058fd583d7f37d1190528294308afc0e725c4"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/enchanter/sigilo_arcano.json"
+hash = "90f2632b483ee477b722299b62141d7abb625c970a1e0c0df29d8c8e6ef1769c"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/enchanter/sigilo_arcano_superior.json"
+hash = "6b4cd83f78c63c129cce14e464816c2242ae7d8fe3edce6f4deda01b802e1719"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/loot_table/kit_arcano.json"
 hash = "4ce1e96a9f0de3215aacbf063fdc16809a647a39716cbdbd07a87f19aea4abf7"
 
@@ -2394,11 +2410,11 @@ hash = "1a536017c24bc049af43ba41350dd1478ee1d0e4937b8c769a95ddcfcd3429fa"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "f4ce8f49a041f7c0f2a659af50bcee09011cf9331d0440247e48d7ac590516b6"
+hash = "154cceb4d0071b47b283de8c0e91ecef25b9eadeab956480e2bb271b651df848"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "9e9f4e8eefe16faf208db23e3301684506b80fbf77255a8f03bb36a2722539a7"
+hash = "afd7fd12f44420f490c8ce2a10f300ffee31aeed9e02bb6d05886856dab22c5c"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/sophisticatedbackpacks/lang/pt_br.json"
@@ -2762,19 +2778,35 @@ hash = "c5cbc6cb47985a78d91169db0fbeb70e6c27cd77a356f61c3691feb3da1ace2c"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "e8cb976999481bdfc3e53fbff6b17c860afb29d8c00154fecdf9bb7c4fa45aed"
+hash = "428a3f0c65d1acc1369966fc48af9a0407d008a3be571b950a0c39a6581b4efc"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/item/coracao_do_reino.png"
+hash = "54b7ea219874bde3710a913f245b92ab66a7c4ec6e3046ed06462a602f1de0fe"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/item/coracao_do_reino.png.mcmeta"
+hash = "0476a5c396e06e18f6268c70cad7b2dd46d1cafa946d33590da7b5562d0ffda7"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/item/peca_de_mestre.png"
+hash = "5bba29f844da632222bf9fbfed3dc695e5ba86a06e8355d634629fc78a690acf"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/item/sigilo_arcano.png"
+hash = "6f2875c216fd87e93493fef8ae4cd3159a993fbf1bd3ef6eacb430ca1792bf1c"
 
 [[files]]
 file = "kubejs/client_scripts/soberania.js"
-hash = "23af0ade2d6ce1682fc35d0004c52edcfb389c5df1c899e978367ed4d9d4e2a1"
+hash = "f11c840db7e8a4b80d0cc45df8d2702e7bb3add3763bd960838ee7ec7897ddc1"
 
 [[files]]
 file = "kubejs/server_scripts/soberania.js"
-hash = "b950c613c1ae709e6bcb79705eb265640965333a090a39ee89b8a03b3f16b339"
+hash = "edee2ce0d31471a9e8bd7da7ef8f8344ab89cbf872606b7d7da6c3f8d90bc0f9"
 
 [[files]]
 file = "kubejs/startup_scripts/soberania.js"
-hash = "72e00a8b884b6fdcfa4e235720cd76435cc28fe56a3b02696f45662d25ce5833"
+hash = "bde9377c5911cc9258df9c28e49017e57e8284eb2fa4fac9c11d78c281b49f99"
 
 [[files]]
 file = "mods/ae2.pw.toml"

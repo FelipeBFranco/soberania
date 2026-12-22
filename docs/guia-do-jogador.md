@@ -37,6 +37,30 @@ Algumas receitas foram alteradas para os pilares dependerem uns dos outros (ex.:
 Mágico). O tooltip avisa: *"Soberania: receita alterada"*. Na dúvida, o **EMI** (lista de itens à direita) mostra a
 receita certa.
 
+## Peça de Mestre, Sigilo Arcano e Coração do Reino
+
+Três itens do pack ligam a colônia às máquinas e à magia. Os dois primeiros têm sempre **dois caminhos**: encomendar na
+colônia, que é barato, ou fazer à mão, que pede um cristal de monstro forte.
+
+| Item | Na colônia | À mão |
+|---|---|---|
+| **Peça de Mestre** | Ferreiro: 4 lingotes de ferro + 2 ligas de andesito fazem 2 (4 com a cabana no nível 3) | 4 placas de ferro + 4 ligas de andesito + 1 Cristal Mágico de Qualidade Média |
+| **Sigilo Arcano** | Feiticeiro no nível 2: 2 papéis + 2 lápis-lazúli + 1 Gema de Fonte fazem 2 (4 no nível 4) | 4 essências arcanas + 2 lápis-lazúli + 2 papéis + 1 Cristal Mágico de Qualidade Média |
+| **Coração do Reino** | — | 2 Peças + 2 Sigilos + 4 lingotes de ouro + 1 Cristal Mágico de Alta Qualidade |
+
+Para encomendar, use a **Caixa postal** da colônia. O cristal médio cai de monstros com 3.000 EP ou mais; o de alta
+qualidade, de monstros com 9.000 EP ou mais.
+
+O que cada um abre:
+
+- **Peça de Mestre:** Mão de Latão (Create), Infusor Metalúrgico (Mekanism), Bigorna Arcana, Academia de Combate.
+- **Sigilo Arcano:** Livro de Feitiços de Mago (Ars), Forja de Pergaminhos, Tigela Ritualística Dourada (Occultism).
+- **Coração do Reino:** Controlador ME (AE2), Mineradora Digital, Controlador do Reator de Fusão, Livro de Feitiços de
+  Arquimago. No AE2, só o primeiro controlador gasta um Coração: os próximos saem dele.
+
+Também mudaram: Aparato de Encantamento (placas de ouro no lugar dos lingotes), Torre do Alquimista (leva Grama Hipokute)
+e Altar místico (leva um Cristal Mágico de Qualidade Média).
+
 ## Teclas que valem decorar
 
 O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. Dá para mudar tudo em Opções → Controles.

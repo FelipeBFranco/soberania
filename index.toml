@@ -2894,11 +2894,11 @@ hash = "55212a614a7f2aff383741687e9fa778066a33d2682b39bf9fd120241c390254"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
-hash = "83f413f75f6fef0b1f0fd39f4753212886f284fba641556b84f209336a45485a"
+hash = "4a106083086bfd9a18d6fddc601ea825194b0fac4219c28d987ba0004435a6d7"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento_1.json"
-hash = "a523056100def828bbbe195566e667e3567c1b5ce9c16bc3b8cccfbc3b3b3720"
+hash = "9ad4894dcb24948664484b676632d3710aa7d9e1b11b7a2b3fed860fc46c0095"
 
 [[files]]
 file = "kubejs/assets/soberania/textures/gui/livro/conteudo.png"

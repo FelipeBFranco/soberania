@@ -98,7 +98,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "117c37da3d533e98a428d43db0a2bac276f21f1f8da857772eb100e16c500357"
+hash = "32261021ab9963ef8fbc7d804bbf269c4880628b2d43d219dd0ee621f78da5cd"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"

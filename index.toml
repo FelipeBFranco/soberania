@@ -5,6 +5,10 @@ file = "README.md"
 hash = "37982221695d4dd1f2c67a207765708eb8d1ac1e9cb9e8513132f92793616e5a"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "6bad5f8037bc117d8530dded8b9d8d2a6e31342b0a528e2dcad4177be8b14b2e"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "b9cc1c0b8256d0a7ce460149bbd8e3f16103e206bd81593132fe0ca68a8a2226"
 
@@ -43,6 +47,42 @@ hash = "ee790538a4ae42d06bf9d72850bfa428b2ce11ec975c06727666d1fc2f5f4933"
 [[files]]
 file = "config/ftbquests/quests/reward_tables/trouxa_do_reencarnado.snbt"
 hash = "99cac6ee4f4d5e3bd163c3c2990b5756611c03411e88f72ef5d189aea9c0b852"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/block/ores/silver.json"
+hash = "00077b55bd9b742f366d5b7ba668cad91b24e8b34cac5074d093d179d02b33a4"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/block/storage_blocks/raw_silver.json"
+hash = "0eac3a9dcf9f3e19bb1e7b055da490f977077cce6adcf40b7f779e0823b8018f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/block/storage_blocks/silver.json"
+hash = "707e9548a265e73b18d8b6cdecb19c838dfdf4d5c309db931f3c4f6d406fecd3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/ingots/silver.json"
+hash = "7dda0ca38dcddf903dcc2805583da1be53c0caa9d22f26544c1f773a5f1b50e3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/nuggets/silver.json"
+hash = "bbcf57cedd290a6f078b336e9e264e0e04b773440e0f90beb2fc03f6e945557b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/ores/silver.json"
+hash = "00077b55bd9b742f366d5b7ba668cad91b24e8b34cac5074d093d179d02b33a4"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/raw_materials/silver.json"
+hash = "5b393659796f38c875f450d48206c2ef1c3bd240d4107e11721dc30ff901c7d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/storage_blocks/raw_silver.json"
+hash = "0eac3a9dcf9f3e19bb1e7b055da490f977077cce6adcf40b7f779e0823b8018f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/c/tags/item/storage_blocks/silver.json"
+hash = "707e9548a265e73b18d8b6cdecb19c838dfdf4d5c309db931f3c4f6d406fecd3"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/cataclysm/entity_existence/amethyst_crab.json"
@@ -203,6 +243,18 @@ hash = "e102a3181dbabe6f00b57e7945d687e9102f53d0cf2e7cc47ec7508cd73e23f8"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/cataclysm/entity_existence/wadjet.json"
 hash = "04467e63fee71cd8e7bbb30d802020717642f7304c16e81ed688e50db34ca1e3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/immersiveengineering/neoforge/biome_modifier/lead.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/immersiveengineering/neoforge/biome_modifier/silver.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/immersiveengineering/neoforge/biome_modifier/uranium.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/minecolonies/entity_existence/amazon.json"
@@ -399,6 +451,14 @@ hash = "fded6c4c0744f205a40e8e6d50856a779b995e02fe83086e108db2509f64ff8e"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/mowziesmobs/tags/worldgen/biome/is_magical.json"
 hash = "1bae13417b6cdc237d7beb17c71a985676f811d12dc42f569b3b669ab02617fd"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/occultism/neoforge/biome_modifier/add_ore_silver.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/occultism/neoforge/biome_modifier/add_ore_silver_deepslate.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/advancement/era1/invasor.json"
@@ -841,6 +901,10 @@ file = "config/openloader/packs/soberania-pt-br/assets/cataclysm/lang/pt_br.json
 hash = "832b1d93c98850f85a6b01efe54a9d5b084ea37bccbc631b70ce4b57847baabc"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/craftingtweaks/lang/pt_br.json"
+hash = "ff8b5d04bd87bbc3ec4991f3703d6cf73dedeb7eb972df3f7a70c3fb7e0a4e8e"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/create/lang/pt_br.json"
 hash = "3b845217aace2c399dc46dce94221a1979f26ae1284e9e8cc96fdc8890ec38b7"
 
@@ -871,6 +935,14 @@ hash = "e0865d0e14226a53e1f65f902741a56726c1c0eaff55c69e1629941e856d1755"
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ftbteams/lang/pt_br.json"
 hash = "9eea7d7025ed4cb63a9973538c11fc312ccdb63020e44ca6a7e589951d9c8e84"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ftbultimine/lang/pt_br.json"
+hash = "4f5c72432e36bcbc0b5b01080732c9566d979a0f8f782d6f50cb5f8afce03b4a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/gravestone/lang/pt_br.json"
+hash = "c52377ac0e2bab182a32e66bd0abe47cf97ff3b1b43a24d60f637be0fc1497a9"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/greatsage/lang/pt_br.json"
@@ -2245,6 +2317,10 @@ file = "config/openloader/packs/soberania-pt-br/assets/occultism/lang/pt_br.json
 hash = "ee6fba8596675402ea4b8ebe9cd4fa641633ed48d8baf04296551439b79ccb7d"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/polymorph/lang/pt_br.json"
+hash = "1a536017c24bc049af43ba41350dd1478ee1d0e4937b8c769a95ddcfcd3429fa"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
 hash = "f4ce8f49a041f7c0f2a659af50bcee09011cf9331d0440247e48d7ac590516b6"
 
@@ -2279,6 +2355,10 @@ hash = "5b6822337f642a837f065e5344186381a79be272981627ca9ffd24b358bc678a"
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensura_skill_books/lang/pt_br.json"
 hash = "8ba9382dd0b76a688efd146d039fb91b255668197f5aaa4164a1a111976102d0"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/toms_storage/lang/pt_br.json"
+hash = "a9ffe7d0ed4b742637407cf7787aab443b9ed22d19b72fd0778a16a490aa71ef"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/twilightforest/lang/pt_br.json"
@@ -2618,6 +2698,16 @@ hash = "bcc34f607a107a148928c80c8fdef326170975df392ce7f476a47df956b1fc5c"
 metafile = true
 
 [[files]]
+file = "mods/almost-unified-ie.pw.toml"
+hash = "502f0faff0907e876b91eea68cc04d3342c22cd656d4555ad4f353885416301a"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "46e19e170a2d2f107f22bd939df9f90d25f5a4e1716b4e14f8fe65d518f0d0c8"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -2680,6 +2770,11 @@ metafile = true
 [[files]]
 file = "mods/corgilib.pw.toml"
 hash = "9ae835550d113663b527b6ba934dd7d758d8e0a93c68bb44d84eb1ef1be69159"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
 
 [[files]]
@@ -2758,13 +2853,28 @@ hash = "d20ee6145f6d557df5d41c63644706930c5ebae5ccc4b4731c4bc519e144d33f"
 metafile = true
 
 [[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "d2ec0e45ff3a6627bd4615c16b69810557b48ef3a0b9b66aa075e8329c7c0116"
+metafile = true
+
+[[files]]
 file = "mods/ftb-xmod-compat.pw.toml"
 hash = "84de31a239ca442aec9e51363731dd738fd2303dd721b663df8da14f8d39e6e2"
 metafile = true
 
 [[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "1faf48b7c3887b3b9ccae6999c9ebb36e9424009b8d3be5c4275aa7c0f139bcd"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "35779b39ddc06059ec483b33de2ecfdc3adb95c0a49e69b6701fb0024827e2f5"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
@@ -2923,8 +3033,18 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
+file = "mods/pipez.pw.toml"
+hash = "03c2188c7c5aa4407964fd3bb20074b52eb2adf8897c3a22897cc037446450ce"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
 metafile = true
 
 [[files]]
@@ -3095,6 +3215,16 @@ metafile = true
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
+metafile = true
+
+[[files]]
+file = "mods/titanium.pw.toml"
+hash = "5470216185196c191b399caccd0d2f6f3c49325b04500b170aa6cb75d639dd19"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage.pw.toml"
+hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
 metafile = true
 
 [[files]]

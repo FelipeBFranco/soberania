@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tensura:raw_silver",
+      "required": false
+    }
+  ]
+}

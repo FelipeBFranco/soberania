@@ -2765,10 +2765,6 @@ file = "docs/guia-do-jogador.md"
 hash = "e8cb976999481bdfc3e53fbff6b17c860afb29d8c00154fecdf9bb7c4fa45aed"
 
 [[files]]
-file = "docs/pagina-do-pack.md"
-hash = "8726dc478a3d91652338fad45c9794c64782301b537eb4792ecdbd4d86875099"
-
-[[files]]
 file = "kubejs/client_scripts/soberania.js"
 hash = "23af0ade2d6ce1682fc35d0004c52edcfb389c5df1c899e978367ed4d9d4e2a1"
 

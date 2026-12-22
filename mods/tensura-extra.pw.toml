@@ -1,0 +1,13 @@
+name = "Tensura Extra"
+filename = "tno_tensura_extras-1.0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fb5452cbd2cfb7efa18de62bf36c8733e85171d6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8821641
+project-id = 1679891

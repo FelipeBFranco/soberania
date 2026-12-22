@@ -1,0 +1,13 @@
+name = "Tensura Skill Wiki"
+filename = "foxablazeaqzl_wiki-1.0.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "433323d3e45ac6b2dcb98b1f86e1cd3eaecf2a85"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8822593
+project-id = 1570862

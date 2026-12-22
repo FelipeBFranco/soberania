@@ -1,0 +1,13 @@
+name = "Tensura:No Game No Life"
+filename = "tennogamenolife-1.1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2ea2f8e2c6b65b035d28a4917db9dfd523af8a4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8594682
+project-id = 1232792

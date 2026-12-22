@@ -1,0 +1,13 @@
+name = "TensuraMoreSkills"
+filename = "tensuramoreskills-0.0.4.8iwanttobelikeyoufix+purifier.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "96b13c6af8433cdefcf9f437fefa304b69e65115"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8626456
+project-id = 1399788

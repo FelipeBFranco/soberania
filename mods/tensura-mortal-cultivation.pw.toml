@@ -1,13 +1,13 @@
 name = "Tensura: Mortal Cultivation"
-filename = "mortal_cultivation-1.0.6.jar"
+filename = "mortal_cultivation-1.0.6.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "25ca065d233e9f92043899ae1cc5caf8285b4921"
+hash = "23c0baf0ccc4be3280fa5c2c7e471b008f042be1"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9294740
+file-id = 10010126
 project-id = 1356920

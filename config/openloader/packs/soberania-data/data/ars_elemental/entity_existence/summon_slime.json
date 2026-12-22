@@ -1,0 +1,8 @@
+{
+  "type": "ars_elemental:summon_slime",
+  "max_aura": 460,
+  "min_aura": 280,
+  "max_magicule": 690,
+  "min_magicule": 420,
+  "spiritualHealth": 60
+}

@@ -1,0 +1,8 @@
+{
+  "type": "pneumaticcraft:programmable_controller",
+  "max_aura": 860,
+  "min_aura": 510,
+  "max_magicule": 1300,
+  "min_magicule": 770,
+  "spiritualHealth": 120
+}

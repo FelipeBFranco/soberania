@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_zombie",
+  "max_aura": 260,
+  "min_aura": 160,
+  "max_magicule": 390,
+  "min_magicule": 230,
+  "spiritualHealth": 90
+}

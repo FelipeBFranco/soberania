@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_witch",
+  "max_aura": 240,
+  "min_aura": 140,
+  "max_magicule": 350,
+  "min_magicule": 210,
+  "spiritualHealth": 105
+}

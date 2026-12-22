@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_breeze",
+  "max_aura": 1400,
+  "min_aura": 860,
+  "max_magicule": 2100,
+  "min_magicule": 1300,
+  "spiritualHealth": 450
+}

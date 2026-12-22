@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:forgotten",
+  "max_aura": 830,
+  "min_aura": 500,
+  "max_magicule": 1200,
+  "min_magicule": 750,
+  "spiritualHealth": 60
+}

@@ -1,0 +1,8 @@
+{
+  "type": "livingthings:ancient_blaze",
+  "max_aura": 38600,
+  "min_aura": 25200,
+  "max_magicule": 58000,
+  "min_magicule": 37800,
+  "spiritualHealth": 550
+}

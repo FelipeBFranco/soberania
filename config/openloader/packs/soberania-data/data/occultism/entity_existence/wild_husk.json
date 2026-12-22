@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_husk",
+  "max_aura": 490,
+  "min_aura": 290,
+  "max_magicule": 730,
+  "min_magicule": 440,
+  "spiritualHealth": 180
+}

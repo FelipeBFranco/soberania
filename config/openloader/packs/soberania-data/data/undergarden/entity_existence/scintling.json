@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:scintling",
+  "max_aura": 40,
+  "min_aura": 20,
+  "max_magicule": 60,
+  "min_magicule": 30,
+  "spiritualHealth": 20
+}

@@ -1,0 +1,8 @@
+{
+  "type": "livingthings:shark",
+  "max_aura": 760,
+  "min_aura": 460,
+  "max_magicule": 1100,
+  "min_magicule": 680,
+  "spiritualHealth": 66
+}

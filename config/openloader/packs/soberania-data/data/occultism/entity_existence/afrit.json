@@ -1,0 +1,8 @@
+{
+  "type": "occultism:afrit",
+  "max_aura": 6400,
+  "min_aura": 3800,
+  "max_magicule": 9500,
+  "min_magicule": 5700,
+  "spiritualHealth": 600
+}

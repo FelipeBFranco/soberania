@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_glaciaris",
+  "max_aura": 41400,
+  "min_aura": 27000,
+  "max_magicule": 62100,
+  "min_magicule": 40500,
+  "spiritualHealth": 550
+}

@@ -1,0 +1,8 @@
+{
+  "type": "biomeswevegone:man_o_war",
+  "max_aura": 360,
+  "min_aura": 220,
+  "max_magicule": 540,
+  "min_magicule": 330,
+  "spiritualHealth": 40
+}

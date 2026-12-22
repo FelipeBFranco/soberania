@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:greater_dweller",
+  "max_aura": 3700,
+  "min_aura": 2200,
+  "max_magicule": 5500,
+  "min_magicule": 3300,
+  "spiritualHealth": 300
+}

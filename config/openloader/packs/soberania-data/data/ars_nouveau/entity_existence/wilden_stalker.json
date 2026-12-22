@@ -1,0 +1,8 @@
+{
+  "type": "ars_nouveau:wilden_stalker",
+  "max_aura": 690,
+  "min_aura": 410,
+  "max_magicule": 1000,
+  "min_magicule": 620,
+  "spiritualHealth": 45
+}

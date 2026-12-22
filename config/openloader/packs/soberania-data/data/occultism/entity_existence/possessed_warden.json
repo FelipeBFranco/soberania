@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_warden",
+  "max_aura": 9000,
+  "min_aura": 5800,
+  "max_magicule": 13500,
+  "min_magicule": 8800,
+  "spiritualHealth": 550
+}

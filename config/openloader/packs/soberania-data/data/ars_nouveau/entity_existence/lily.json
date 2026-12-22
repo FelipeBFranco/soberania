@@ -1,0 +1,8 @@
+{
+  "type": "ars_nouveau:lily",
+  "max_aura": 790,
+  "min_aura": 480,
+  "max_magicule": 1200,
+  "min_magicule": 710,
+  "spiritualHealth": 120
+}

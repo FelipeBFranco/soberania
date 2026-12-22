@@ -1,0 +1,8 @@
+{
+  "type": "ars_elemental:firenando_entity",
+  "max_aura": 360,
+  "min_aura": 200,
+  "max_magicule": 550,
+  "min_magicule": 290,
+  "spiritualHealth": 160
+}

@@ -1,0 +1,8 @@
+{
+  "type": "occultism:marid_unbound",
+  "max_aura": 51100,
+  "min_aura": 33300,
+  "max_magicule": 76600,
+  "min_magicule": 50000,
+  "spiritualHealth": 660
+}

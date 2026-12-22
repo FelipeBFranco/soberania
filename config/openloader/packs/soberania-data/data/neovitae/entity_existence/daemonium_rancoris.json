@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_rancoris",
+  "max_aura": 2000,
+  "min_aura": 1200,
+  "max_magicule": 3000,
+  "min_magicule": 1800,
+  "spiritualHealth": 135
+}

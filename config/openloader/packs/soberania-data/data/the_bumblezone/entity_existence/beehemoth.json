@@ -1,0 +1,8 @@
+{
+  "type": "the_bumblezone:beehemoth",
+  "max_aura": 920,
+  "min_aura": 550,
+  "max_magicule": 1400,
+  "min_magicule": 830,
+  "spiritualHealth": 120
+}

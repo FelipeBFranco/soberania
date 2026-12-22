@@ -1,0 +1,8 @@
+{
+  "type": "hexerei:crow",
+  "max_aura": 400,
+  "min_aura": 240,
+  "max_magicule": 590,
+  "min_magicule": 360,
+  "spiritualHealth": 40
+}

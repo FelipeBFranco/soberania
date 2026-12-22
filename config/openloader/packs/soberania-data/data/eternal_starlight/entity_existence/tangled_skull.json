@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:tangled_skull",
+  "max_aura": 360,
+  "min_aura": 210,
+  "max_magicule": 540,
+  "min_magicule": 320,
+  "spiritualHealth": 40
+}

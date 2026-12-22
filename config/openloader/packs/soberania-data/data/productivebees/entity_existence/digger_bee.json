@@ -1,0 +1,8 @@
+{
+  "type": "productivebees:digger_bee",
+  "max_aura": 300,
+  "min_aura": 180,
+  "max_magicule": 450,
+  "min_magicule": 270,
+  "spiritualHealth": 40
+}

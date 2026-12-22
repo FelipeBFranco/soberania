@@ -1,0 +1,8 @@
+{
+  "type": "deeperdarker:shriek_worm",
+  "max_aura": 5600,
+  "min_aura": 3400,
+  "max_magicule": 8400,
+  "min_magicule": 5100,
+  "spiritualHealth": 300
+}

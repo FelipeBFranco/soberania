@@ -1,0 +1,8 @@
+{
+  "type": "livingthings:elephant",
+  "max_aura": 1500,
+  "min_aura": 870,
+  "max_magicule": 2200,
+  "min_magicule": 1300,
+  "spiritualHealth": 180
+}

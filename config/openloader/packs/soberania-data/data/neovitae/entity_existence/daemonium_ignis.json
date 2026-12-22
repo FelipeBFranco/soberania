@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_ignis",
+  "max_aura": 2500,
+  "min_aura": 1500,
+  "max_magicule": 3800,
+  "min_magicule": 2300,
+  "spiritualHealth": 180
+}

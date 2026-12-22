@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:dark_oak_enderman",
+  "max_aura": 2300,
+  "min_aura": 1400,
+  "max_magicule": 3400,
+  "min_magicule": 2000,
+  "spiritualHealth": 150
+}

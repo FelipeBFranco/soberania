@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_voraxis",
+  "max_aura": 2700,
+  "min_aura": 1600,
+  "max_magicule": 4100,
+  "min_magicule": 2400,
+  "spiritualHealth": 180
+}

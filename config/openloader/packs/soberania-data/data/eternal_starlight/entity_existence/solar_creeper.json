@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:solar_creeper",
+  "max_aura": 42800,
+  "min_aura": 27900,
+  "max_magicule": 64200,
+  "min_magicule": 41800,
+  "spiritualHealth": 550
+}

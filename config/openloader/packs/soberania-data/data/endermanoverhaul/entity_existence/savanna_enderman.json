@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:savanna_enderman",
+  "max_aura": 1900,
+  "min_aura": 1100,
+  "max_magicule": 2800,
+  "min_magicule": 1700,
+  "spiritualHealth": 120
+}

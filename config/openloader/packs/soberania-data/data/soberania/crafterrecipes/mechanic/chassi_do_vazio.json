@@ -1,0 +1,21 @@
+{
+  "type": "recipe",
+  "crafter": "mechanic_crafting",
+  "inputs": [
+    {
+      "id": "minecraft:iron_ingot",
+      "count": 6
+    },
+    {
+      "id": "enderio:grains_of_infinity",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "enderio:void_chassis",
+    "count": 2
+  },
+  "intermediate": "minecraft:air",
+  "min-building-level": 2,
+  "show-tooltip": false
+}

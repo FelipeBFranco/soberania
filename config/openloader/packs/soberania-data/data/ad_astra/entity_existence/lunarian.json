@@ -1,0 +1,8 @@
+{
+  "type": "ad_astra:lunarian",
+  "max_aura": 110,
+  "min_aura": 60,
+  "max_magicule": 170,
+  "min_magicule": 90,
+  "spiritualHealth": 40
+}

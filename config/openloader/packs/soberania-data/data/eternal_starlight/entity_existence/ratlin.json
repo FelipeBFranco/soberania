@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:ratlin",
+  "max_aura": 90,
+  "min_aura": 50,
+  "max_magicule": 140,
+  "min_magicule": 80,
+  "spiritualHealth": 30
+}

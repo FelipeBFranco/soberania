@@ -1,0 +1,8 @@
+{
+  "type": "evilcraft:vengeance_spirit",
+  "max_aura": 720,
+  "min_aura": 430,
+  "max_magicule": 1100,
+  "min_magicule": 640,
+  "spiritualHealth": 40
+}

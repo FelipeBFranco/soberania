@@ -1,0 +1,8 @@
+{
+  "type": "ars_elemental:summon_dolphin",
+  "max_aura": 360,
+  "min_aura": 220,
+  "max_magicule": 540,
+  "min_magicule": 330,
+  "spiritualHealth": 40
+}

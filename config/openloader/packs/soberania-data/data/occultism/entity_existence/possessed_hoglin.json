@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_hoglin",
+  "max_aura": 630,
+  "min_aura": 380,
+  "max_magicule": 940,
+  "min_magicule": 560,
+  "spiritualHealth": 198
+}

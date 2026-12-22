@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:permafrost",
+  "max_aura": 6800,
+  "min_aura": 4100,
+  "max_magicule": 10200,
+  "min_magicule": 6100,
+  "spiritualHealth": 360
+}

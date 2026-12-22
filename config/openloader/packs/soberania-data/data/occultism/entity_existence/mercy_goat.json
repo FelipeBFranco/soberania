@@ -1,0 +1,8 @@
+{
+  "type": "occultism:mercy_goat",
+  "max_aura": 150,
+  "min_aura": 90,
+  "max_magicule": 220,
+  "min_magicule": 130,
+  "spiritualHealth": 40
+}

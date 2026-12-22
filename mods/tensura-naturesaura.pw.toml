@@ -1,0 +1,13 @@
+name = "Tensura Naturesaura"
+filename = "tensura_naturesaura-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "47db7cf44c91655f73544a2d751c1ab908b3d74d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8594229
+project-id = 1642669

@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:stranghoul",
+  "max_aura": 1100,
+  "min_aura": 660,
+  "max_magicule": 1700,
+  "min_magicule": 990,
+  "spiritualHealth": 90
+}

@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:the_gatekeeper",
+  "max_aura": 24800,
+  "min_aura": 16200,
+  "max_magicule": 37300,
+  "min_magicule": 24300,
+  "spiritualHealth": 400
+}

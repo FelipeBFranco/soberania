@@ -1,0 +1,8 @@
+{
+  "type": "aether:zephyr",
+  "max_aura": 50,
+  "min_aura": 30,
+  "max_magicule": 80,
+  "min_magicule": 40,
+  "spiritualHealth": 20
+}

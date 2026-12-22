@@ -1,0 +1,8 @@
+{
+  "type": "occultism:djinni",
+  "max_aura": 3100,
+  "min_aura": 1800,
+  "max_magicule": 4600,
+  "min_magicule": 2800,
+  "spiritualHealth": 300
+}

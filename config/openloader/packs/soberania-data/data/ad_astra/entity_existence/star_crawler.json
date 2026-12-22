@@ -1,0 +1,8 @@
+{
+  "type": "ad_astra:star_crawler",
+  "max_aura": 2100,
+  "min_aura": 1300,
+  "max_magicule": 3100,
+  "min_magicule": 1900,
+  "spiritualHealth": 120
+}

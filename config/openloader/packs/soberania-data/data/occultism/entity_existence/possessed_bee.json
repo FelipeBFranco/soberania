@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_bee",
+  "max_aura": 310,
+  "min_aura": 180,
+  "max_magicule": 460,
+  "min_magicule": 280,
+  "spiritualHealth": 120
+}

@@ -1,0 +1,8 @@
+{
+  "type": "the_bumblezone:bee_queen",
+  "max_aura": 27600,
+  "min_aura": 18000,
+  "max_magicule": 41400,
+  "min_magicule": 27000,
+  "spiritualHealth": 400
+}

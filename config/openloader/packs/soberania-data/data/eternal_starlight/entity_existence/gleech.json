@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:gleech",
+  "max_aura": 330,
+  "min_aura": 200,
+  "max_magicule": 500,
+  "min_magicule": 300,
+  "spiritualHealth": 40
+}

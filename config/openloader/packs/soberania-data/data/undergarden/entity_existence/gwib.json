@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:gwib",
+  "max_aura": 680,
+  "min_aura": 410,
+  "max_magicule": 1000,
+  "min_magicule": 620,
+  "spiritualHealth": 60
+}

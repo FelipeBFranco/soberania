@@ -6,7 +6,20 @@
     "create",
     "mekanism",
     "immersiveengineering",
-    "occultism"
+    "modern_industrialization",
+    "enderio",
+    "oritech",
+    "createaddition",
+    "ae2",
+    "industrialforegoing",
+    "railcraft",
+    "occultism",
+    "silentgems",
+    "ad_astra",
+    "xycraft_machines",
+    "xycraft_world",
+    "iceandfire",
+    "mekmm"
   ],
   "priority_overrides": {},
   "stone_variants": [
@@ -30,10 +43,16 @@
     "c:rods/{material}",
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
-    "c:wires/{material}"
+    "c:wires/{material}",
+    "c:silicon",
+    "c:coal_coke",
+    "c:storage_blocks/coal_coke",
+    "c:sheetmetals/{material}"
   ],
   "ignored_tags": [],
-  "ignored_items": [],
+  "ignored_items": [
+    "oritech:biosteel_ingot"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],

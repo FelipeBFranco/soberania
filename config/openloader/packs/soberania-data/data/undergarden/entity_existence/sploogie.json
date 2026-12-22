@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:sploogie",
+  "max_aura": 550,
+  "min_aura": 330,
+  "max_magicule": 820,
+  "min_magicule": 500,
+  "spiritualHealth": 60
+}

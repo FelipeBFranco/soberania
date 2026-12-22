@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:stoneborn",
+  "max_aura": 2800,
+  "min_aura": 1700,
+  "max_magicule": 4200,
+  "min_magicule": 2500,
+  "spiritualHealth": 150
+}

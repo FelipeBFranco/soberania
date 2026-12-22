@@ -1,0 +1,13 @@
+name = "Modern Industrialization"
+filename = "Modern-Industrialization-2.5.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7f62032ad45a996cd4964a03c5359a5f86a55a54"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9091242
+project-id = 405388

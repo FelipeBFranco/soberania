@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:zombified_ratlin",
+  "max_aura": 560,
+  "min_aura": 340,
+  "max_magicule": 850,
+  "min_magicule": 510,
+  "spiritualHealth": 60
+}

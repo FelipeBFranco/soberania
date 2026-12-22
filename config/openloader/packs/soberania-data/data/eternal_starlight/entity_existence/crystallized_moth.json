@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:crystallized_moth",
+  "max_aura": 430,
+  "min_aura": 260,
+  "max_magicule": 640,
+  "min_magicule": 390,
+  "spiritualHealth": 60
+}

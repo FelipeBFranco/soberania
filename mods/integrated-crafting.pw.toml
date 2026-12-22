@@ -1,0 +1,13 @@
+name = "Integrated Crafting"
+filename = "integratedcrafting-1.21.1-neoforge-1.7.2-852.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c3f99b1c03fb03b2de663eff09db3205e01ea97b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9178786
+project-id = 287357

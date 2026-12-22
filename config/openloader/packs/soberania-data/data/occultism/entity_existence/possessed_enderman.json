@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_enderman",
+  "max_aura": 370,
+  "min_aura": 220,
+  "max_magicule": 560,
+  "min_magicule": 340,
+  "spiritualHealth": 120
+}

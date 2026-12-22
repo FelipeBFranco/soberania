@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:lunar_monstrosity",
+  "max_aura": 31000,
+  "min_aura": 20200,
+  "max_magicule": 46600,
+  "min_magicule": 30400,
+  "spiritualHealth": 440
+}

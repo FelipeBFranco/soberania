@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_zombie_piglin",
+  "max_aura": 970,
+  "min_aura": 580,
+  "max_magicule": 1500,
+  "min_magicule": 880,
+  "spiritualHealth": 240
+}

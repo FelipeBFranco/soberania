@@ -1,0 +1,8 @@
+{
+  "type": "ars_nouveau:ally_vex",
+  "max_aura": 500,
+  "min_aura": 300,
+  "max_magicule": 740,
+  "min_magicule": 450,
+  "spiritualHealth": 42
+}

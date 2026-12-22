@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_cave_spider",
+  "max_aura": 350,
+  "min_aura": 210,
+  "max_magicule": 530,
+  "min_magicule": 320,
+  "spiritualHealth": 135
+}

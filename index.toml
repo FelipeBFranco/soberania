@@ -2881,6 +2881,10 @@ file = "config/supplementaries-client.toml"
 hash = "ac100ae26a52460cb364361361ab91bf3cb788b2764c84e45c3f4b71bc7a5abb"
 
 [[files]]
+file = "config/tensura/reincarnation_config.toml"
+hash = "54d296a3c819584d7c70ef999d403c6e9ff81fb11795348b7cb84788977179dc"
+
+[[files]]
 file = "config/xaerohud.txt"
 hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
 
@@ -3168,6 +3172,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/foxablaze-ultimate.pw.toml"
+hash = "2f35e63cb56c14c8ae0626b8c9e73e55b4201483351fd40e0acd31ced4bbcb25"
 metafile = true
 
 [[files]]
@@ -3487,12 +3496,17 @@ metafile = true
 
 [[files]]
 file = "mods/tensura-arcane.pw.toml"
-hash = "c2f1351984a65f9a639196e16bb4c16fe19813b297c427b25fab38317424450c"
+hash = "c341e97c38d59c3a1e99f2c0b0d2e72670009ad84b52db19fee9497a0097a6ba"
 metafile = true
 
 [[files]]
 file = "mods/tensura-barriers.pw.toml"
 hash = "69c03c06d4e8e030e712d1e796add7cef575106faa2410702b8b67a5a24ff4f6"
+metafile = true
+
+[[files]]
+file = "mods/tensura-better-subordinates.pw.toml"
+hash = "520096024e9dc8560ec67b37cd2ef2da58a6e5e298a77adfad1b728f97c78906"
 metafile = true
 
 [[files]]
@@ -3511,6 +3525,21 @@ hash = "96765998616a4fb81a2b1dc7fc8d324b102db64206fbf04ca73f449246c36044"
 metafile = true
 
 [[files]]
+file = "mods/tensura-enigmatic.pw.toml"
+hash = "323d8272453e67ecf98de8c49872c88d21e8177af916fbded67450daee885d45"
+metafile = true
+
+[[files]]
+file = "mods/tensura-evolution-ui.pw.toml"
+hash = "3c66b72250aef67c29e64f37b8fc18ad4ee6be9df58cfb83fdcd42083ffcad12"
+metafile = true
+
+[[files]]
+file = "mods/tensura-extra.pw.toml"
+hash = "9260c47bcd83633c8c78f561758f590e5927a7018f3da45e4daca83668b442c2"
+metafile = true
+
+[[files]]
 file = "mods/tensura-guild.pw.toml"
 hash = "42f914fae49c91425e0b450a293d7196d52f07865dc5d02abeef92d9f18a4b9d"
 metafile = true
@@ -3522,12 +3551,17 @@ metafile = true
 
 [[files]]
 file = "mods/tensura-mortal-cultivation.pw.toml"
-hash = "c2368b018f02905556d904e1f1619ce1a8093d0fd2b6ce86092f747849771efa"
+hash = "b4d64bc320ade93e11486df825551e73df4da27f130af091cac6c66bac838463"
 metafile = true
 
 [[files]]
 file = "mods/tensura-mysticism.pw.toml"
 hash = "bf0bd3fa605fcd0efcbc6efa7109d5bfbd305e4866c0d47eb60efac3432342ae"
+metafile = true
+
+[[files]]
+file = "mods/tensura-no-game-no-life.pw.toml"
+hash = "8e70142ec8e56faa4d02178cfa96b363db0fa626ce6d24ec27a564c6e6953562"
 metafile = true
 
 [[files]]
@@ -3551,8 +3585,23 @@ hash = "06de829a65a4141f643d209e7f78be5d8c60400e278fe85e022e3303f4b21385"
 metafile = true
 
 [[files]]
+file = "mods/tensura-skill-disabled.pw.toml"
+hash = "a191a444d35528b8d022800753ffae26de051805fb8e424df413183171bb5be4"
+metafile = true
+
+[[files]]
+file = "mods/tensura-skill-wiki.pw.toml"
+hash = "ad776f5c619a326fbd0125ce91579be5d8241fe1abb2ad995b594a3c8656cf39"
+metafile = true
+
+[[files]]
 file = "mods/tensura-slimethrone-extras.pw.toml"
-hash = "19e5ab1c4d11fb816e59adb99b8a57485cd4cc3339b561480959eca32f281a5a"
+hash = "37ec2708897d28864f3ff70f7af28b79d091765c8c737d83434a7df51f0e1d1d"
+metafile = true
+
+[[files]]
+file = "mods/tensuramoreskills.pw.toml"
+hash = "04b01fac2064eadbc02b524dbd6e975562716951cc4eaf056007630b8fb1fbcb"
 metafile = true
 
 [[files]]

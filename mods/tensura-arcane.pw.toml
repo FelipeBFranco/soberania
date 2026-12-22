@@ -1,13 +1,13 @@
 name = "Tensura: Arcane"
-filename = "trarcane-neoforge-1.0.jar"
+filename = "trarcane-neoforge-1.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/n02nG9Jj/versions/Y4fJ5Cim/trarcane-neoforge-1.0.jar"
+url = "https://cdn.modrinth.com/data/n02nG9Jj/versions/9GGAcUWs/trarcane-neoforge-1.3.jar"
 hash-format = "sha512"
-hash = "a701475ff31a77ba571e1cd2a07b47309022f92134a2c768a823cb40c2f6b70760f015f285c26716138d800aea1a4bd09cfe13fe3e7a1b484cf21dd6d222a174"
+hash = "f14e8a3f54dec168e160e10d7a86e33d18d34077475a8da7af4560b6e158f5e86534f43c98ef33d3899ae0b5f62c72a6f9147a9f838c1c3d0dfe8dc2e885ded5"
 
 [update]
 [update.modrinth]
 mod-id = "n02nG9Jj"
-version = "Y4fJ5Cim"
+version = "9GGAcUWs"

@@ -1,0 +1,13 @@
+name = "FoxAblaze Ultimate"
+filename = "foxablazeultimate-1.0.6.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b60416d98b5a6025b9ec3701461bfc282175ef9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8822552
+project-id = 1540951

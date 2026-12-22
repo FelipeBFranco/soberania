@@ -22,7 +22,9 @@ Enviar e esperar a aprovação. Depois, anotar o **ID do projeto** (na página d
    Ele não pode mais avisar "FORA DO CURSEFORGE".
 2. No CurseForge App: criar perfil → **Importar** → `publicar/2-pack/soberania-*-curseforge.zip`. Abrir o jogo uma vez para conferir.
 3. No perfil importado: três pontos → **Share Profile** → exportar `.zip`, marcando `mods`, `config` e `kubejs` (sem `mods`, a lista de mods sai vazia). É **esse** arquivo que sobe:
-   a regra do site exige manifesto gerado pelo app, sem edição.
+   a regra do site exige manifesto gerado pelo app, sem edição. Salvar com **outro nome**, para não cobrir o arquivo de origem.
+   Só exportar depois que o **arquivo** do mod estiver Approved (não basta o projeto): antes disso o app o põe em `overrides/mods`, e o site recusa.
+   Conferir com `python -I tools/conferir_exportacao.py <exportado> <origem>`; ele tem que terminar em "PODE SUBIR".
 4. No site: criar projeto → Minecraft → **Modpacks**, nome **Soberania: Ferro e Mana**, com `publicar/2-pack/`: `pagina.md`, `icone.png` e as imagens de `galeria/`.
 
 ## Regras do site que já estão atendidas

@@ -2,11 +2,79 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "37982221695d4dd1f2c67a207765708eb8d1ac1e9cb9e8513132f92793616e5a"
+hash = "7a6b53d199640d51993a0172e23435e965b939abfcb4a11b80f036ae1eafec36"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
 hash = "6bad5f8037bc117d8530dded8b9d8d2a6e31342b0a528e2dcad4177be8b14b2e"
+
+[[files]]
+file = "config/chloride-client.toml"
+hash = "18ec050d9a911f6205d7f2c4bc84a75b38740fa4b3a48f08433816507c0e8b92"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "09ad27e8d9f288278bac3ab442ac92316db4323c2b834628cd85cd8fb0f4ea1d"
+
+[[files]]
+file = "config/defaultoptions/options.txt"
+hash = "80b2442f528f699b23984338eeb233b1e78d4b4a6e4f9e703c5a6e38928ee3f3"
+
+[[files]]
+file = "config/fancymenu/assets/botao.png"
+hash = "04866aada5e54cfef63017288d47cf3c91b85ff74a392fe034d5596d12a3962e"
+
+[[files]]
+file = "config/fancymenu/assets/botao_foco.png"
+hash = "1368a4d59914a6a0a80e3cde1bef409daf5fc9045ab548559c626185c1f70b08"
+
+[[files]]
+file = "config/fancymenu/assets/botao_inativo.png"
+hash = "9c2dcd0f9f01589a964cd240faef8cb8c373ff3f68694e770c9418f20c32df12"
+
+[[files]]
+file = "config/fancymenu/assets/fundo_carregamento.png"
+hash = "9dd8645376fd45914fef643885586ec12ad2ad66ccc8be09da57194a12f52f42"
+
+[[files]]
+file = "config/fancymenu/assets/fundo_menu.png"
+hash = "ced3f37793451d23c6dd384e848556644bb7125b87bde5c5a74cbfd223e1bcdd"
+
+[[files]]
+file = "config/fancymenu/assets/icone16.png"
+hash = "32fe77702110520ebf68f8c2b856aa063155807822d8973153dc66f51b79dffb"
+
+[[files]]
+file = "config/fancymenu/assets/icone32.png"
+hash = "3bc3fcf803045b8d62703ee463004105580058f6edc04d01739078098d92b300"
+
+[[files]]
+file = "config/fancymenu/assets/logo.png"
+hash = "dfd7c15c042ee922e4d5c8acd3d57b62b25542c5f2e5b51746ed7917f1644a74"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "8e15b8fdd11e054e25d49c37ce6a448807a7e6e34f9c3b46dc4d222aa0aca44b"
+
+[[files]]
+file = "config/fancymenu/customization/soberania_carregamento.txt"
+hash = "7683d07791696d2821e83a35b9854ed76ca5018d20e10ef38c27a37ff2f78c75"
+
+[[files]]
+file = "config/fancymenu/customization/soberania_menu.txt"
+hash = "ebfbf1ad36ab0cdf5cb61c9b4149be41833802902833f4ba5a2893331f49705c"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "c03a38429fbf5fd5f290cbe685c0e80c35f5aec14a88409112ae53944d013223"
+
+[[files]]
+file = "config/fml.toml"
+hash = "a47d30efb85faef94e84c7cfeaa884b6755644a2cae40edb46e7b95bcbfb3a4b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -22,7 +90,7 @@ hash = "6f408a9de2f93b3ebf23ddff91b7f49d806c20bf2f73704461b9d1c9caca5a49"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grande_sabia.snbt"
-hash = "a1ae53659594b73ef3667e635ab35a9b27454c316ec5ae48f6bf996fc5ca8f84"
+hash = "bc1cc523697685f5e06e95c6311a8891c65584e3854ddcd919ce68bd92581e74"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -30,7 +98,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "c97a9c95a2d1a717394e0f5af02230ac79f751bb14329f5a16925ccd3bff0a58"
+hash = "117c37da3d533e98a428d43db0a2bac276f21f1f8da857772eb100e16c500357"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -2297,6 +2365,10 @@ file = "config/openloader/packs/soberania-pt-br/assets/minecolonies/textures/ent
 hash = "1b11fef2a469dd075eb0a1b69aca70446dc11bde6498cc5cae11cdbb932b993d"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/minecraft/texts/splashes.txt"
+hash = "766ccd71b2c8782554cc4af4932c2c760ff3ca8c6b9909380e224e12ff375f4a"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/modularrouters/lang/pt_br.json"
 hash = "cb5906c9656e3a0b4eed6ea930e8b1826d4514e1de37b308e959d368656465b6"
 
@@ -2673,12 +2745,28 @@ file = "config/openloader/packs/tensura-pt-br/pack.mcmeta"
 hash = "7dfe2b908181cd6c10bb80e131f44530c1bbfd6dc2f692c654041f2edf483657"
 
 [[files]]
+file = "config/stextras/client/general.json"
+hash = "bfe04ebddcb0d880b98a2c30ced676425ff806497be7e805f277f102cbe1b3d9"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "ac100ae26a52460cb364361361ab91bf3cb788b2764c84e45c3f4b71bc7a5abb"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
+
+[[files]]
 file = "docs/grande-sabia-comandos-de-voz.md"
 hash = "c5cbc6cb47985a78d91169db0fbeb70e6c27cd77a356f61c3691feb3da1ace2c"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "7af3784ab0f84ed61b40540ef127938f30c1785b1922c13d232360a6de776eb0"
+hash = "e8cb976999481bdfc3e53fbff6b17c860afb29d8c00154fecdf9bb7c4fa45aed"
+
+[[files]]
+file = "docs/pagina-do-pack.md"
+hash = "8726dc478a3d91652338fad45c9794c64782301b537eb4792ecdbd4d86875099"
 
 [[files]]
 file = "kubejs/client_scripts/soberania.js"
@@ -2788,8 +2876,18 @@ hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
 
 [[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
 file = "mods/domum-ornamentum.pw.toml"
 hash = "d46331e2fffde2c3c2a952575e61827fb67ecbc200a030649bf3e08ad637c049"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "952008100cb91f48717aac1a4f301184b9adab96cbefe73732eaccffcda2a7ad"
 metafile = true
 
 [[files]]
@@ -2810,6 +2908,11 @@ metafile = true
 [[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "db71109085bdc2af4d5668d4c967f48e737388c05d54627556f28905e995aec4"
 metafile = true
 
 [[files]]
@@ -2923,6 +3026,11 @@ hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "7e0eca275f27b6543f06c36dec433851a956960cbedd2be57d19e159d636bfc1"
 metafile = true
@@ -2955,6 +3063,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
 metafile = true
 
 [[files]]

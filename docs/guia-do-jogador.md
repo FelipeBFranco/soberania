@@ -39,14 +39,26 @@ receita certa.
 
 ## Teclas que valem decorar
 
+O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. Dá para mudar tudo em Opções → Controles.
+
 | Tecla | O quê |
 |---|---|
-| **B** | Painel do Tensura: raça, EP, habilidades, nomear |
-| **`** (crase) ou botão no inventário | Livro de missões |
+| **B** | Painel do Tensura: raça, EP, habilidades |
+| **Z** / **X** / **C** | Habilidades do Tensura 1, 2 e 3 (**Alt** troca o modo) |
+| **V** / **R** | Esquiva / habilidade de raça |
+| **N** | Nomear uma criatura |
+| **G** / **H** | Lançar magia do grimório / escolher a magia |
+| **O**, **,** e **.** | Livro do Ars Nouveau: abrir, magia anterior, próxima |
+| **K** | Mochila |
+| **Ctrl + B** | Terminal de armazenamento sem fio |
+| **`** (crase) | Segure para minerar o veio inteiro |
+| **L** | Livro de missões |
+| **M** / **J** | Mapa-múndi / marcar este lugar |
+| **I** | Trocar o modo da ferramenta do Mekanism |
+| **P** | Aproximar a visão |
 | **R** / **U** sobre um item | EMI: receita / usos |
-| **M** | Mapa-múndi (Xaero) |
-| **G** | Console da Grande Sábia (só com a habilidade) |
-| **V** | Grande Sábia lê as criaturas ao redor |
+| **Y** | Console da Grande Sábia (só com a habilidade) |
+| **Shift + Y** | Grande Sábia lê as criaturas ao redor |
 
 ## A Grande Sábia
 

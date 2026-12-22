@@ -1,20 +1,36 @@
+<p align="center"><img src="arte/banner.jpg" alt="Soberania: Ferro e Mana" width="100%"></p>
+
 # Soberania: Ferro e Mana
 
-Modpack de Minecraft Java **1.21.1 / NeoForge** em português do Brasil.
+**Você reencarna fraco, num mundo hostil. Termina com uma coroa.**
 
-Você reencarna fraco em um mundo hostil. Recruta, funda um assentamento e o transforma em reino.
-O reino cresce em três eixos ao mesmo tempo: o seu poder pessoal (Tensura), as máquinas (ferro) e a magia (mana).
-Cada era destrava a próxima; nenhum pilar chega ao fim sozinho.
+Modpack de Minecraft Java **1.21.1 / NeoForge**, todo em português do Brasil, para quem gosta de ver um lugar crescer.
+Recrute gente, levante uma vila e transforme tudo em reino, enquanto o seu próprio poder evolui.
+
+## O que você vai fazer
+
+- **Governar um reino de verdade.** No MineColonies, cada morador tem casa, ofício e rotina. Você decide o que construir.
+- **Dar nome a monstros, e fazer deles o seu povo.** Um goblin, um orc ou um lobo que recebe um nome pode jurar vassalagem.
+  Ele se muda para a sua cidade com a **própria aparência** e leva junto as **habilidades** que tinha. Isso só existe aqui.
+- **Evoluir como em Tensura.** Escolha uma raça, junte habilidades, enfrente chefes e desperte.
+- **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics.
+- **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism.
+- **Explorar.** Biomas novos, dimensões, masmorras e chefes que cobram caro e pagam bem.
+
+Os pilares dependem uns dos outros: a oficina pede cristal mágico, a guarda pede metal, a universidade pede magia.
+
+## Jogue
+
+1. Baixe o `.zip` na aba **[Releases](https://github.com/FelipeBFranco/soberania/releases/latest)** (ou o `.mrpack`, para Modrinth App e Prism).
+2. No CurseForge App: **Criar perfil personalizado → Importar**, e escolha o arquivo.
+3. Reserve de 8 a 10 GB de memória e abra o jogo.
+
+O [guia do jogador](docs/guia-do-jogador.md) explica os primeiros passos, as teclas e a Grande Sábia.
 
 ## Estado
 
-Em construção. Todos os pilares já estão no pack (Evolução, Reino, Ferro, Mana, Mundo) e o livro de missões cobre
-as Eras 0 e I. As próximas eras, o balanceamento e a ponte entre o Tensura e o MineColonies vêm a seguir.
-
-## Como jogar
-
-Veja o [guia do jogador](docs/guia-do-jogador.md): instalação, o que é cada pilar, teclas e a Grande Sábia.
-Os arquivos ficam na aba **Releases** (`.zip` para o CurseForge App, `.mrpack` para Modrinth/Prism).
+Em desenvolvimento, já jogável. O livro de missões cobre as Eras 0 e I. O balanceamento e as habilidades ativas dos vassalos vêm a seguir.
+Faça cópia do seu mundo antes de atualizar.
 
 ## Como este repositório funciona
 
@@ -37,6 +53,8 @@ Pastas:
 - `config/openloader/packs/tensura-pt-br/` — tradução PT-BR dos addons do Tensura, carregada automaticamente.
 - `config/openloader/packs/soberania-pt-br/` — tradução PT-BR complementar (MineColonies, Structurize, Domum Ornamentum…).
 - `docs/` — guias para os jogadores.
+- `arte/` — capa, logo e ícone do pack, com os scripts que os geram.
+- `bridge/` — código do mod próprio do pack (Soberania Bridge, GPL-3.0).
 
 ## Política de versões
 

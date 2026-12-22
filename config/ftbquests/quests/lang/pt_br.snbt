@@ -232,18 +232,18 @@
 	quest.0A00000000000901.quest_subtitle: "Nem todo reencarnado a ouve"
 	quest.0A00000000000901.title: "Ela acordou"
 	quest.0A00000000000902.quest_desc: [
-		"A tecla &eG&r abre o console dela: Análise (o que ela já decompôs), Árvore de Crescimento, Registros, Observações, modo Batalha e Configurações."
+		"A tecla &eY&r abre o console dela: Análise (o que ela já decompôs), Árvore de Crescimento, Registros, Observações, modo Batalha e Configurações."
 		""
 		"É lá que você escolhe se ela fala, se escurece a tela, o volume e o idioma do reconhecimento de voz."
 	]
-	quest.0A00000000000902.quest_subtitle: "Tecla G"
+	quest.0A00000000000902.quest_subtitle: "Tecla Y"
 	quest.0A00000000000902.title: "O console"
 	quest.0A00000000000903.quest_desc: [
-		"Com a tecla &eV&r ela avalia as criaturas ao redor: mostra auras do tamanho do valor de existência de cada uma e anota espécie e vida nas Observações."
+		"Com &eShift + Y&r ela avalia as criaturas ao redor: mostra auras do tamanho do valor de existência de cada uma e anota espécie e vida nas Observações."
 		""
 		"Se a aura de algo for muito maior que a sua, você já sabe o que fazer. Correr também é estratégia."
 	]
-	quest.0A00000000000903.quest_subtitle: "Tecla V"
+	quest.0A00000000000903.quest_subtitle: "Shift + Y"
 	quest.0A00000000000903.title: "Leitura"
 	quest.0A00000000000904.quest_desc: [
 		"Ela conversa. Segure a tecla de falar (em Controles → Great Sage) e diga a frase inteira. Ela responde em japonês, com legenda."

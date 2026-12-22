@@ -1,0 +1,6 @@
+{
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX": "Deslocamento X do Livro de Receitas",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetX.tooltip": "Distância da direita ao reposicionar o botão do livro de receitas do jogo.",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY": "Deslocamento Y do Livro de Receitas",
+  "craftingtweaks.configuration.client.vanillaCraftingGuideOffsetY.tooltip": "Distância do topo ao reposicionar o botão do livro de receitas do jogo."
+}

@@ -1,0 +1,12 @@
+{
+  "mod.interdimensional_wireless_transmitter": "Transmissor sem fio interdimensional",
+  "block.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter": "Transmissor sem fio interdimensional",
+  "gui.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.distance": "Infinito",
+  "item.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.help": "Fornece acesso sem fio à rede para itens como a Grade sem fio. Tem alcance infinito e funciona entre dimensões.",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter": "Transmissor sem fio interdimensional",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.tooltip": "Configuração do Transmissor sem fio interdimensional.",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.energyUsage": "Consumo de energia",
+  "text.autoconfig.interdimensionalwirelesstransmitter.option.interdimensionalWirelessTransmitter.energyUsage.tooltip": "O consumo de energia do Transmissor sem fio interdimensional.",
+  "advancements.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter": ">>PODER<< INTERDIMENSIONAL",
+  "advancements.interdimensionalwirelesstransmitter.interdimensional_wireless_transmitter.description": "Transmita um sinal de rede entre dimensões com alcance infinito usando um Transmissor sem fio interdimensional"
+}

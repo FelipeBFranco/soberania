@@ -1,0 +1,19 @@
+{
+  "advancements.dimstorage.dimensional_tank": "Tablete dimensional",
+  "advancements.dimstorage.dimensional_tank.desc": "Um inventário remoto",
+  "block.dimstorage.dimensional_tank": "Tanque dimensional",
+  "config.jade.plugin_dimstorage.dim_block_base": "Ativar visualização personalizada para DimChest",
+  "config.jade.plugin_dimstorage.dim_tank": "Ativar visualização personalizada para DimTank",
+  "gui.dimstorage.amount": "Quantidade: %s mb",
+  "gui.dimstorage.eject": "Ejeção automática",
+  "gui.dimstorage.empty": "Vazio",
+  "gui.dimstorage.gas": "Gasoso:",
+  "gui.dimstorage.liquid": "Líquido: %s",
+  "gui.dimstorage.luminosity": "Luminosidade: %s",
+  "gui.dimstorage.temperature": "Temperatura: %s °C",
+  "message.dimstorage.bind_dimchest": "clique com o botão direito para vincular um DimChest",
+  "message.dimstorage.changeAutoCollect": "clique com o botão direito em um bloco que não seja DimChest para ativar ou desativar a coleta automática",
+  "message.dimstorage.for_details": "para detalhes",
+  "message.dimstorage.hold": "Segure",
+  "message.dimstorage.press": "Pressione"
+}

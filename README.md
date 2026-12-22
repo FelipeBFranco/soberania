@@ -13,17 +13,21 @@ Recrute gente, levante uma vila e transforme tudo em reino, enquanto o seu próp
 - **Dar nome a monstros, e fazer deles o seu povo.** Um goblin, um orc ou um lobo que recebe um nome pode jurar vassalagem.
   Ele se muda para a sua cidade com a **própria aparência** e leva junto as **habilidades** que tinha. Isso só existe aqui.
 - **Evoluir como em Tensura.** Escolha uma raça, junte habilidades, enfrente chefes e desperte.
-- **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics.
-- **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism.
-- **Explorar.** Biomas novos, dimensões, masmorras e chefes que cobram caro e pagam bem.
+- **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics, e mais
+  uma dúzia de famílias de máquinas: Ender IO, Modern Industrialization, PneumaticCraft, Oritech, até foguete do Ad Astra.
+- **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas
+  do Astral Sorcery.
+- **Explorar.** Biomas novos, dimensões (Aether, Undergarden, Floresta do Crepúsculo, a Lua…), masmorras, dragões e chefes que
+  cobram caro e pagam bem.
 
+São quase 500 mods, costurados: metais unificados, máquinas que pedem peça de artesão da colônia, monstros com nível de poder.
 Os pilares dependem uns dos outros: a oficina pede cristal mágico, a guarda pede metal, a universidade pede magia.
 
 ## Jogue
 
 1. Baixe o `.zip` na aba **[Releases](https://github.com/FelipeBFranco/soberania/releases/latest)** (ou o `.mrpack`, para Modrinth App e Prism).
 2. No CurseForge App: **Criar perfil personalizado → Importar**, e escolha o arquivo.
-3. Reserve de 8 a 10 GB de memória e abra o jogo.
+3. Reserve 12 GB de memória (10 se o PC tiver 16 GB) e abra o jogo.
 
 O [guia do jogador](docs/guia-do-jogador.md) explica os primeiros passos, as teclas e a Grande Sábia.
 

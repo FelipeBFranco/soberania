@@ -1,0 +1,12 @@
+{
+  "itemGroup.examplemod": "Aba do mod de exemplo",
+  "block.examplemod.example_block": "Bloco de exemplo",
+  "item.examplemod.example_item": "Item de exemplo",
+  "examplemod.configuration.title": "Configurações do mod de exemplo",
+  "examplemod.configuration.section.examplemod.common.toml": "Configurações do mod de exemplo",
+  "examplemod.configuration.section.examplemod.common.toml.title": "Configurações do mod de exemplo",
+  "examplemod.configuration.items": "Lista de itens",
+  "examplemod.configuration.logDirtBlock": "Registrar bloco de terra no log",
+  "examplemod.configuration.magicNumberIntroduction": "Texto do número mágico",
+  "examplemod.configuration.magicNumber": "Número mágico"
+}

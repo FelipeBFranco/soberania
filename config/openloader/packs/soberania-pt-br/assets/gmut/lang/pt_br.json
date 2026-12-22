@@ -1,0 +1,6 @@
+{
+  "constants.gmut.key_category": "Mekanism - Unidade Adicional de Modulação Gravitacional",
+  "constants.gmut.mod_name": "Unidade Adicional de Modulação Gravitacional",
+  "module.gmut.enabled": "Ativado",
+  "module.gmut.mute_modulating_sound": "Silenciar som de modulação"
+}

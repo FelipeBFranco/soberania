@@ -1,0 +1,16 @@
+{
+  "itemGroup.potionsmaster": "Mestre das poções",
+  "item.potionsmaster.charcoal_powder": "Pó de carvão",
+  "item.potionsmaster.pestle": "Pilão",
+  "item.potionsmaster.red_feather": "Pena vermelha",
+  "item.potionsmaster.ender_powder": "Pó do Ender",
+  "item.potionsmaster.activated_charcoal": "Carvão ativado",
+  "item.potionsmaster.gallbladder": "Vesícula biliar de urso-polar",
+  "bezoar.effect": "Cura Veneno",
+  "bladder.effect": "Cura Fadiga de mineração",
+  "charcoal.effect": "Cura Definhamento",
+  "quick.snack": "Rápido de comer!",
+  "block.potionsmaster.tile_mortar": "Almofariz",
+  "block.potionsmaster.cauldron": "Caldeirão",
+  "potionsmaster.tile_mortar": "Almofariz"
+}

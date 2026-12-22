@@ -1,0 +1,13 @@
+{
+  "energy_bar.polylib.energy_storage": "Armazenamento de energia",
+  "energy_bar.polylib.capacity": "Capacidade:",
+  "energy_bar.polylib.stored": "Armazenado:",
+  "fluid_tank.polylib.fluid_storage": "Armazenamento de fluidos",
+  "fluid_tank.polylib.capacity": "Capacidade:",
+  "fluid_tank.polylib.stored": "Armazenado:",
+  "fluid_tank.polylib.contains": "Contém:",
+  "rs_mode.polylib.active_high": "Ativo com sinal de redstone",
+  "rs_mode.polylib.active_low": "Ativo sem sinal de redstone",
+  "rs_mode.polylib.always_active": "Sempre ativo",
+  "rs_mode.polylib.never_active": "Nunca ativo"
+}

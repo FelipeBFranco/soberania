@@ -32,6 +32,14 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.reino.oficios.2.title",
    "text": "livro.soberania.reino.oficios.2.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "mekanism:steel_casing"
+   },
+   "title": "livro.soberania.reino.oficios.3.title",
+   "text": "livro.soberania.reino.oficios.3.text"
   }
  ],
  "parents": [

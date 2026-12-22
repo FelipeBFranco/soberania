@@ -1,0 +1,7 @@
+{
+  "block.glassential.smart_glass": "Vidro inteligente",
+  "block.glassential.tinted_one_way_glass": "Vidro unidirecional escurecido",
+  "tooltip.glassential.smart": "Fica fosco enquanto energizado por redstone",
+  "tooltip.glassential.smart.panel": "Um sinal deixa fosco todo o painel conectado",
+  "tooltip.glassential.smart.hint": "A luz ainda passa quando está fosco"
+}

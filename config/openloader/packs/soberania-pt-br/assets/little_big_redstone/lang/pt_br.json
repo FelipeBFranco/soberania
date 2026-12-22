@@ -1,0 +1,7 @@
+{
+  "item.little_big_redstone.battery": "Bateria",
+  "text.little_big_redstone.logic_config_button_label_comparator_output_override": "Substituir saída: ",
+  "text.little_big_redstone.logic_config_button_tooltip_comparator_output_override": "O sinal de saída emitido quando o comparador corresponde à entrada.",
+  "text.little_big_redstone.logic_config_tooltip_comparator_output_override": "  Substituir saída: %s",
+  "text.little_big_redstone.logic_help_battery": "A saída será sempre igual à força de sinal configurada."
+}

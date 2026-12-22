@@ -1,0 +1,15 @@
+{
+  "colorfulhearts.screen.configuration.title": "Corações coloridos",
+  "colorfulhearts.screen.configuration.colors.category": "Cores",
+  "colorfulhearts.screen.health.title": "Cores da vida",
+  "colorfulhearts.screen.absorption.title": "Cores de absorção",
+  "colorfulhearts.options.button.health_colors": "Vida",
+  "colorfulhearts.options.button.absorption_colors": "Absorção",
+  "colorfulhearts.options.button.hearttype.poisoned": "Envenenado",
+  "colorfulhearts.options.button.hearttype.withered": "Murcho",
+  "colorfulhearts.options.button.hearttype.frozen": "Congelado",
+  "colorfulhearts.options.button.confirmsave": "Salvar e sair",
+  "colorfulhearts.options.button.cancel": "Cancelar",
+  "colorfulhearts.options.button.vanillaheart.true": "Vanilla: sim",
+  "colorfulhearts.options.button.vanillaheart.false": "Vanilla: não"
+}

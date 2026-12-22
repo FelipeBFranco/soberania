@@ -1,0 +1,39 @@
+{
+ "category": "ferro",
+ "name": "livro.soberania.ferro.fabricas.nome",
+ "description": "livro.soberania.ferro.fabricas.desc",
+ "icon": {
+  "item": "enderio:alloy_smelter"
+ },
+ "x": -1,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.fabricas.0.title",
+   "text": "livro.soberania.ferro.fabricas.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.fabricas.1.title",
+   "text": "livro.soberania.ferro.fabricas.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.fabricas.2.title",
+   "text": "livro.soberania.ferro.fabricas.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "ferro/create",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

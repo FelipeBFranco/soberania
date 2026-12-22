@@ -1,0 +1,8 @@
+{
+  "config.structure_layout_optimizer.title": "Otimizador de layout de estruturas",
+  "config.structure_layout_optimizer.desc": "Uma tentativa de otimizar a geração de estruturas jigsaw",
+  "config.structure_layout_optimizer.link.bug_report": "Relatar um bug",
+  "config.structure_layout_optimizer.link.license": "Licença",
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list": "Remover duplicatas da lista de peças do pool de modelos embaralhado",
+  "config.structure_layout_optimizer.deduplicate_shuffled_template_pool_element_list.desc": "Se deve usar uma estratégia alternativa para fazer os layouts de estruturas gerarem um pouco mais rápido do que a otimização padrão que este mod faz para os pesos dos pools de modelos. Essa estratégia alternativa funciona alterando a lista de peças que as estruturas coletam do pool de modelos, para que ela não tenha entradas duplicadas.\nIsso não quebra a geração de estruturas, mas faz o layout da estrutura ser diferente do que seria com esta opção desligada (quebrando a paridade de seeds do jogo base). O custo em velocidade pode valer a pena em modpacks grandes, nos quais muitos mods de estrutura usam pesos muito altos nos seus pools de modelos.\n\nPrós: ganha um pouco mais de desempenho das Estruturas de Pool de Modelos com peso alto.\nContras: perde a paridade com as seeds do jogo base no layout da estrutura. (O layout não fica quebrado, só fica diferente)"
+}

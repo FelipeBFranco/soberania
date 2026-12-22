@@ -49,7 +49,8 @@ LIVRO = [
   ('oficios', 'Artesãos do reino', 'O que só a colônia faz barato', 'soberania:peca_de_mestre', 2, 1, (0, 0), ['colonia'], [
     I('soberania:peca_de_mestre', 'Peça de Mestre', 'O **Ferreiro** faz com ferro e liga de andesito, depois da pesquisa na Universidade. Abre a Mão de Latão, o Infusor Metalúrgico e mais.'),
     I('soberania:sigilo_arcano', 'Sigilo Arcano', 'O **Feiticeiro** no nível 2 faz com papel, lápis-lazúli e Gema de Fonte. Abre o Livro de Mago, a Forja de Pergaminhos e mais.'),
-    T('Encomende', 'Use a **Caixa postal** da colônia para pedir.' + N + 'Quanto maior o nível da cabana, mais peças por encomenda.' + N + 'Sem colônia também dá, à mão, mas pede o cristal de um monstro com 3.000 EP ou mais.')]),
+    T('Encomende', 'Use a **Caixa postal** da colônia para pedir.' + N + 'Quanto maior o nível da cabana, mais peças por encomenda.' + N + 'Sem colônia também dá, à mão, mas pede o cristal de um monstro com 3.000 EP ou mais.'),
+    I('mekanism:steel_casing', 'O Mecânico', 'No nível 2, a **Cabana do Mecânico** monta o miolo das máquinas do Mekanism, do Ender IO e do Industrial Foregoing.' + N + 'Saem **dois** pelo preço de um. Se vai montar fábrica, contrate um.')]),
  ]),
  ('ferro', 'Ferro', 'create:cogwheel', 'ferro', [
   ('create', 'Primeiras máquinas', 'Água, eixo e engrenagem', 'create:water_wheel', 0, 0, (1, 1), [], [
@@ -61,6 +62,16 @@ LIVRO = [
   ('ae2', 'Tudo num lugar só', 'Armazenamento digital', 'ae2:controller', 4, 0, (0, 0), ['energia'], [
     I('ae2:controller', 'Controlador ME', 'O **Applied Energistics 2** guarda tudo numa rede e fabrica sob encomenda.' + N + 'O primeiro controlador pede um Coração do Reino. Os seguintes saem dele, sem gastar outro.'),
     T('Antes disso', 'O **Terminal de armazenamento** (do Tom) junta todos os seus baús numa tela, e é barato.' + N + 'Mochilas e barris melhoráveis resolvem o resto. **Ctrl + B** abre o terminal sem fio.')]),
+  ('fabricas', 'Outras fábricas', 'Escolha uma e vá fundo', 'enderio:alloy_smelter', 0, 2, (0, 1), ['create'], [
+    T('Um mundo de máquinas', 'São muitas, e você **não precisa de todas**. Cada família resolve quase tudo do seu jeito. Comece por uma.' + N + 'A primeira máquina de cada uma pede uma Peça de Mestre ou um cristal de monstro. Depois disso, o caminho é livre.'),
+    T('Qual é a sua?', '**Ender IO:** compacto, com cabos que dividem o mesmo bloco.' + N + '**Industrial Foregoing:** fazenda, criação e plástico.' + N + '**PneumaticCraft:** ar comprimido, drones e elevadores.' + N + '**Modern Industrialization:** do vapor à fábrica gigante, devagar e sempre.'),
+    T('E tem mais', '**Oritech:** máquinas grandes, animadas e com braços.' + N + '**Actually Additions:** cristais e lasers de energia.' + N + '**Powah** e **Extreme Reactors:** energia, da fornalha ao reator.' + N + 'Os metais são os mesmos em todas: o aço de uma serve na outra.')]),
+  ('sem_fim', 'Recurso sem fim', 'O luxo de quem já reina', 'mysticalagriculture:infusion_altar', 2, 2, (1, 0), ['energia'], [
+    T('Cada um pede um Coração', 'Estas máquinas produzem para sempre. Por isso cada uma leva um **Coração do Reino**:\n\n- Altar de Infusão: plantar ferro e diamante\n- Câmara de Simulação: espólio sem luta\n- Quarry Plus: cava sozinha\n- Base de Laser de Minério\n- Duplicador de Mobs'),
+    T('O que elas não fazem', 'Monstros do mundo de Tensura e chefes **não podem ser copiados**. Alma, EP e troféu só saem de luta de verdade.' + N + 'E nenhuma máquina copia item: o que é raro continua raro.')]),
+  ('espaco', 'Foguetes', 'A Lua fica logo ali', 'ad_astra:nasa_workbench', 4, 2, (0, 0), ['ae2'], [
+    I('ad_astra:nasa_workbench', 'Bancada da NASA', 'É nela que se monta o foguete do **Ad Astra**. Pede aço e uma Peça de Mestre.' + N + 'Leve traje espacial, oxigênio e combustível para a volta. Principalmente para a volta.'),
+    T('Lá em cima', 'Lua, Marte, Vênus, Mercúrio e além. Cada um tem o seu minério e a sua gravidade.' + N + 'Você também pode montar uma estação espacial e olhar o reino de cima.')]),
  ]),
  ('mana', 'Mana', 'ars_nouveau:novice_spell_book', 'mana', [
   ('ep', 'O seu poder', 'EP, raça e evolução', 'tensura:magic_stone', 0, 0, (1, 1), [], [
@@ -72,6 +83,9 @@ LIVRO = [
   ('feiticos', 'Feitiços', 'Três jeitos de fazer magia', 'ars_nouveau:novice_spell_book', 2, 1, (0, 0), ['ep'], [
     T('Escolha o seu', '**Ars Nouveau:** você monta o feitiço com peças, como uma frase. *Projétil + Dano* já mata zumbi.' + N + '**Iron\'s Spells:** feitiços prontos em pergaminhos e grimórios. Ache em masmorras e lance com **G**.' + N + '**Occultism:** desenhe um círculo com giz e chame espíritos para trabalhar.'),
     I('ars_nouveau:novice_spell_book', 'Livro de Novato', 'O começo do Ars. As peças novas se aprendem na Mesa do Escriba. Abra o livro com **O**.')]),
+  ('antigas', 'Artes antigas', 'Rituais, bruxaria e estrelas', 'hexerei:mixing_cauldron', 4, 0, (0, 1), ['feiticos'], [
+    T('Para quem quer mais', '**Hexerei:** caldeirão, ervas e uma vassoura que voa.' + N + '**Nature\'s Aura:** a força do próprio terreno. Gaste demais e a terra sente.' + N + '**Astral Sorcery:** magia feita de noite, com a luz das constelações.'),
+    T('As mais escuras', '**EvilCraft:** poder tirado de sangue.' + N + '**Forbidden Arcanus:** a forja de Hefesto e as almas.' + N + '**Mahou Tsukai:** círculos, espadas projetadas e olhos místicos.' + N + 'Cada uma traz o próprio livro. Procure pelo nome dela na lista de itens.')]),
  ]),
  ('mundo', 'Mundo', 'explorerscompass:explorerscompass', 'mundo', [
   ('explorar', 'Sair de casa', 'Bússolas, ruínas e mapas', 'explorerscompass:explorerscompass', 0, 0, (1, 1), [], [
@@ -79,9 +93,11 @@ LIVRO = [
     T('Para onde ir', '**Bússola do Explorador:** aponta para qualquer estrutura.' + N + '**Bússola da Natureza:** aponta para qualquer bioma.' + N + 'Ative todo Obelisco que encontrar: não custa nada e vira atalho para casa.')]),
   ('dimensoes', 'Outros mundos', 'Portais que valem a viagem', 'minecraft:ender_eye', 2, -1, (0, 0), ['explorar'], [
     T('Crepúsculo', 'Cave uma poça de 2 por 2, encha de água, cerque de flores e jogue um **diamante** dentro. Afaste-se do raio.' + N + 'Do outro lado, uma floresta sem sol com chefes em sequência: um abre o caminho do próximo.'),
-    T('Nether e Fim', 'Os dois foram refeitos: fortalezas maiores e uma ilha do dragão com mais surpresas.' + N + 'Vá com EP de sobra. Os moradores de lá também têm o deles.')]),
+    T('Nether e Fim', 'Os dois foram refeitos: fortalezas maiores e uma ilha do dragão com mais surpresas.' + N + 'Vá com EP de sobra. Os moradores de lá também têm o deles.'),
+    T('Lá em cima, lá embaixo', '**Aether:** um portal de pedra luminosa aceso com um **balde de água**. Ilhas no céu e masmorras de bronze, prata e ouro.' + N + '**Undergarden:** um portal de tijolos de pedra aceso com o **Catalisador**. Um jardim escuro debaixo de tudo.'),
+    T('Os estranhos', '**Bumblezone:** jogue uma pérola do ender numa colmeia. Sim, é o mundo das abelhas. Seja educado.' + N + '**Outro Lado:** depois do Guardião, nas cidades antigas.' + N + '**Eternal Starlight:** uma noite que nunca acaba, cheia de chefes.')]),
   ('chefes', 'Chefes', 'Quando se achar forte', 'minecraft:wither_skeleton_skull', 2, 1, (0, 0), ['explorar'], [
-    T('Meça antes', 'Aqui os chefes dos outros mods também têm **EP** e rendem poder de verdade ao cair.' + N + 'O **Cataclysm** traz os maiores. Procure as estruturas deles com a Bússola do Explorador.' + N + 'Leve súditos fortes: eles lutam ao seu lado.')]),
+    T('Meça antes', 'Aqui os chefes dos outros mods também têm **EP** e rendem poder de verdade ao cair.' + N + 'O **Cataclysm** traz os maiores. Procure as estruturas deles com a Bússola do Explorador.' + N + 'Viu terra queimada ou congelada? É ninho de **dragão**.' + N + 'Leve súditos fortes: eles lutam ao seu lado.')]),
  ]),
  ('coroa', 'A Coroa', 'soberania:coracao_do_reino', 'coroa', [
   ('diferente', 'O que só tem aqui', 'Por que não é só mais um pack', 'minecraft:nether_star', 0, 0, (1, 1), [], [
@@ -89,11 +105,11 @@ LIVRO = [
     T('Receitas trocadas', 'Algumas receitas pedem peças de outro pilar. Quem só faz máquina uma hora precisa de um mago, e o contrário também.' + N + 'O item avisa: *Soberania: receita alterada*. Na dúvida, passe o mouse e aperte **R**.')]),
   ('coracao', 'Coração do Reino', 'O encontro dos quatro pilares', 'soberania:coracao_do_reino', 2, -1, (1, 0), ['diferente'], [
     I('soberania:coracao_do_reino', 'Coração do Reino', 'Junta o Ferreiro, o Feiticeiro e o cristal de um monstro com **9.000 EP** ou mais.'),
-    T('O que ele abre', 'É a melhor meta de longo prazo: pede colônia, máquina, magia e força. Com ele você faz:\n\n- Controlador ME\n- Mineradora Digital\n- Reator de Fusão\n- Livro de Arquimago')]),
+    T('O que ele abre', 'É a melhor meta de longo prazo: pede colônia, máquina, magia e força. Com ele você faz:\n\n- Controlador ME\n- Mineradora Digital\n- Reator de Fusão\n- Livro de Arquimago\n- tudo que está em [Recurso sem fim](entry://soberania:livro/ferro/sem_fim)')]),
   ('ideias', 'Cardápio de ideias', 'Para quando bater o tédio', 'minecraft:cake', 2, 1, (0, 0), ['diferente'], [
     T('Uma noite', '- achar um Obelisco novo\n- montar um feitiço e testar num zumbi\n- domar a Roda d\'Água\n- nomear um lobo e levar para caçar\n- limpar uma masmorra\n- ler o painel **B** inteiro'),
-    T('Um fim de semana', '- colônia com dez cidadãos\n- três vassalos de raças diferentes\n- minério dobrando sozinho\n- primeiro chefe da Floresta do Crepúsculo\n- evoluir de raça\n- uma rede de Obeliscos'),
-    T('Uma vida inteira', '- Prefeitura no nível 5\n- Coração do Reino\n- virar Herói ou Lorde Demônio\n- reator de fusão ligado\n- grimório de Arquimago\n- um castelo que assuste quem chega\n- e, claro, a coroa')]),
+    T('Um fim de semana', '- colônia com dez cidadãos\n- três vassalos de raças diferentes\n- minério dobrando sozinho\n- primeiro chefe da Floresta do Crepúsculo\n- evoluir de raça\n- uma rede de Obeliscos\n- voar de vassoura'),
+    T('Uma vida inteira', '- Prefeitura no nível 5\n- Coração do Reino\n- virar Herói ou Lorde Demônio\n- reator de fusão ligado\n- grimório de Arquimago\n- pisar em Marte\n- criar um dragão\n- um castelo que assuste quem chega\n- e, claro, a coroa')]),
  ]),
 ]
 lang, usados = {}, set()

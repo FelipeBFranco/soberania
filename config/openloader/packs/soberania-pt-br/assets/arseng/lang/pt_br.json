@@ -1,0 +1,18 @@
+{
+  "block.arseng.me_source_jar": "Pote de fonte ME",
+  "block.arseng.source_acceptor": "Conversor de fonte ME",
+  "item.arseng.cable_source_acceptor": "Conversor de fonte ME",
+  "item.arseng.portable_source_cell_16k": "Célula de fonte portátil de 16k",
+  "item.arseng.portable_source_cell_1k": "Célula de fonte portátil de 1k",
+  "item.arseng.portable_source_cell_256k": "Célula de fonte portátil de 256k",
+  "item.arseng.portable_source_cell_4k": "Célula de fonte portátil de 4k",
+  "item.arseng.portable_source_cell_64k": "Célula de fonte portátil de 64k",
+  "item.arseng.source_cell_housing": "Carcaça de célula de fonte ME",
+  "item.arseng.source_p2p_tunnel": "Túnel P2P de fonte ME",
+  "item.arseng.source_storage_cell_16k": "Célula de armazenamento de fonte ME de 16k",
+  "item.arseng.source_storage_cell_1k": "Célula de armazenamento de fonte ME de 1k",
+  "item.arseng.source_storage_cell_256k": "Célula de armazenamento de fonte ME de 256k",
+  "item.arseng.source_storage_cell_4k": "Célula de armazenamento de fonte ME de 4k",
+  "item.arseng.source_storage_cell_64k": "Célula de armazenamento de fonte ME de 64k",
+  "item.arseng.spell_p2p_tunnel": "Túnel P2P de magia ME"
+}

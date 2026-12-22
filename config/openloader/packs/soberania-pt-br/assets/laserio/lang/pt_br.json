@@ -1,0 +1,19 @@
+{
+  "block.laserio.laser_connector_advanced": "Conector laser avançado",
+  "item.laserio.card_chemical": "Cartão químico",
+  "item.laserio.card_cloner": "Clonador de cartões",
+  "item.laserio.filter_nbt": "Filtro de dados",
+  "laserio.error.particle.chemical": "Químico desconhecido: %s do tipo: %s",
+  "laserio.error.particle.chemical_type": "Tipo de químico desconhecido: %s",
+  "laserio.tooltip.item.card.Filter": "Filtro: ",
+  "laserio.tooltip.item.card.None": "Nenhum",
+  "screen.laserio.alpha": "Alfa",
+  "screen.laserio.apply": "Aplicar",
+  "screen.laserio.blue": "Azul",
+  "screen.laserio.green": "Verde",
+  "screen.laserio.hideparticles": "Ocultar partículas",
+  "screen.laserio.red": "Vermelho",
+  "screen.laserio.settings": "Configurações",
+  "screen.laserio.showparticles": "Mostrar partículas",
+  "screen.laserio.wrench": "Alfa da chave inglesa"
+}

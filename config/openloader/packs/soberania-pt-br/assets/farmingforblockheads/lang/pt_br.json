@@ -1,0 +1,6 @@
+{
+  "farmingforblockheads.configuration.enabledOptionalPresets": "Predefinições opcionais ativadas",
+  "farmingforblockheads.configuration.enabledOptionalPresets.tooltip": "Lista de predefinições opcionais a ativar.",
+  "farmingforblockheads.configuration.disabledDefaultPresets": "Predefinições padrão desativadas",
+  "farmingforblockheads.configuration.disabledDefaultPresets.tooltip": "Lista de predefinições padrão a desativar."
+}

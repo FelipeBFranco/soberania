@@ -1,0 +1,18 @@
+{
+  "text.owo.configure_hot_reload.title": "Configurar recarregamento a quente",
+  "text.owo.configure_hot_reload.choose_file": "Escolher arquivo",
+  "text.owo.configure_hot_reload.save": "Salvar",
+  "text.owo.configure_hot_reload.reload_from.unset": "Não definido",
+  "text.owo.config.search": "Pesquisar...",
+  "text.owo.config.search.matches": "%d de %d",
+  "text.owo.config.search.no_matches": "Nenhum resultado",
+  "text.owo.config.must_restart": "Algumas alterações feitas exigem reinício para serem aplicadas",
+  "text.owo.config.button.exit_minecraft": "Sair do Minecraft",
+  "text.owo.config.button.ignore_restart": "Reiniciar depois",
+  "text.owo.config.button.range.edit_as_text": "Editar como texto",
+  "text.owo.config.button.range.edit_with_slider": "Editar com controle deslizante",
+  "text.owo.config.button.reload": "Recarregar",
+  "text.owo.config.button.done": "Concluído",
+  "text.owo.config.sections_tooltip": "Seções",
+  "text.owo.config.list.add_entry": "Adicionar entrada"
+}

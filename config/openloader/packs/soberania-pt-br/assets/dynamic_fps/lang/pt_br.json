@@ -1,0 +1,5 @@
+{
+  "config.dynamic_fps.battery_indicator_debug": "Mostrar com a tela de depuração (F3)",
+  "config.dynamic_fps.battery_indicator_debug_tooltip": "Se o indicador de bateria aparece enquanto a tela de depuração está aberta.",
+  "toast.dynamic_fps.http_error": "Falha ao baixar a biblioteca"
+}

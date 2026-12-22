@@ -1,0 +1,6 @@
+{
+  "item.merequester.wireless_requester_terminal": "Terminal requisitante sem fio",
+  "key.ae2.wireless_requester_terminal": "Abrir terminal requisitante sem fio",
+  "tooltip.merequester.cpu": "Sem CPU",
+  "tooltip.merequester.cpu_desc": "O sistema não encontra uma CPU adequada para a fabricação. O processo continua quando uma CPU for encontrada."
+}

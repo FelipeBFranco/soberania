@@ -1,0 +1,5 @@
+{
+  "block.evilcraft.eternal_water.auto_output.enabled": "Saída automática ativada",
+  "block.evilcraft.eternal_water.auto_output.disabled": "Saída automática desativada",
+  "info_book.evilcraft.second_age.evolved_blood_machinery.purifier.text4": "Por fim, o &1Purificador&0 consegue desfazer a corrupção de cabeças de criaturas causada pelo &1Infusor de sangue&0. Ao enchê-lo por completo de &4Sangue&0 e colocar dentro um &1Crânio de esqueleto Wither&0, uma &1Cabeça de Creeper&0 ou uma &1Cabeça de zumbi&0, a cabeça volta à etapa anterior da sua progressão."
+}

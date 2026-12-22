@@ -1,0 +1,23 @@
+{
+  "filter.type.exact_count": "Filtro de quantidade exata",
+  "filter.type.exact_count.tooltip": "Transfere só se tiver a mesma quantidade definida no filtro",
+  "filter.type.mod": "Filtro de mod",
+  "filter.type.mod.tooltip": "Transfere só se tiver o mesmo ID de mod definido no filtro",
+  "filter.type.normal": "Filtro normal",
+  "filter.type.normal.tooltip": "Transfere só se for igual ao filtro",
+  "filter.type.regulating": "Filtro regulador",
+  "filter.type.regulating.tooltip": "Transfere para manter no destino a quantidade definida no filtro",
+  "filter.type.scroll": "*Role para mudar o tipo de filtro*",
+  "filter.type.tag": "Filtro de tag",
+  "filter.type.tag.tooltip": "Transfere só se tiver a mesma tag definida no filtro",
+  "item.transfer_labels.fluidstack_extract_transfer_label": "Etiqueta de extração de fluidos",
+  "item.transfer_labels.fluidstack_insert_transfer_label": "Etiqueta de inserção de fluidos",
+  "item.transfer_labels.itemstack_extract_transfer_label": "Etiqueta de extração de itens",
+  "item.transfer_labels.itemstack_insert_transfer_label": "Etiqueta de inserção de itens",
+  "item.transfer_labels.label_accessor": "Acessador de etiquetas",
+  "itemGroup.transfer_labels": "Etiquetas de transferência",
+  "tooltip.transfer_labels.blacklist": "Lista de bloqueio",
+  "tooltip.transfer_labels.slot.amount": "Quantidade",
+  "tooltip.transfer_labels.slot.speed": "Velocidade",
+  "tooltip.transfer_labels.whitelist": "Lista de permissão"
+}

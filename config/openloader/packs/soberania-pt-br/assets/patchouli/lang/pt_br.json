@@ -1,0 +1,12 @@
+{
+  "item.patchouli.guide_book": "Livro-guia",
+  "item.patchouli.guide_book.undefined": "Livro inválido: nenhum ID definido",
+  "item.patchouli.guide_book.invalid": "Livro inválido: %s",
+  "item.patchouli:pamphlet.name": "Panfleto de teste",
+  "item.patchouli:pamphlet.landing": "Um panfleto de teste, que é um livro com apenas uma categoria.",
+  "patchouli.gui.lexicon.button.toggle_mock_header": "Alternar cabeçalho falso",
+  "patchouli.gui.lexicon.button.mark_all_read": "Marcar tudo como lido",
+  "patchouli.gui.lexicon.button.mark_category_read": "Marcar esta categoria como lida",
+  "patchouli.networking.open_book.failed": "Falha ao abrir o livro %s",
+  "patchouli.networking.reload_contents.failed": "Falha ao recarregar o conteúdo %S"
+}

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "ec67708ddd8b256b0c4d0e133e81c1f7eb2de0520cefa80b4834445c398ef40c"
+hash = "26d4d23a6283f681a81eec176409e30b1e2ecab82ba3844c8243a94fdeeaf978"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
@@ -119,6 +119,10 @@ hash = "99cac6ee4f4d5e3bd163c3c2990b5756611c03411e88f72ef5d189aea9c0b852"
 [[files]]
 file = "config/justdirethings-server.toml"
 hash = "f0a69397e23f3efc9d4037a9ec1ee9b2daec483cb76f4ecb6106706eb7eaac35"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "5d75c27af51d32029e634daface7399942874e0a6e6c2c271b634cf4bad9e764"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -1973,6 +1977,22 @@ file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/
 hash = "1a27df390960676bf015ba921083f5f699e70df8e5340618800a0309eca59dcd"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/ferro/espaco.json"
+hash = "b08b8f06b8954658192e8d3cd3941f9d08d64cf8d7ee5a14b3f12376f2eff105"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/ferro/fabricas.json"
+hash = "1592bc6155547f52051d05c15dba95da1a6c78e38d9dc17d9d0f83ca9cc0add3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/ferro/sem_fim.json"
+hash = "cf6220080708298e205e4ef6e6d4601cfd624d6075c3cf66cfdcd6b15bf31f1e"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/antigas.json"
+hash = "64d32bea9307e30638fb9067a8fc9fff6421ed0c0e822549d0bc60584ca43353"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/ep.json"
 hash = "6a3a320523614115e2d4045ef56993edf10089c115434981497875439389cea5"
 
@@ -1990,7 +2010,7 @@ hash = "db5e65df9cf098ba8c214f978a3f04a2c9697ac8685a8b414895c3cecee3ecab"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mundo/dimensoes.json"
-hash = "6b4002fa5219e0d186e4fe38f80208f1a67601487447d54c1b7aaf6d2260dec4"
+hash = "81b86498cb1acef69e91f804ea1250be7be176ccaf889943fc8fd808dab2d016"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mundo/explorar.json"
@@ -2006,7 +2026,7 @@ hash = "fdb4610f61013366e990cc5f660fbb4e93d0401c3a4614a031970ba5c9871d61"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/reino/oficios.json"
-hash = "4d5001f34d26547fb1284cac3273430d45fa3c36743f9122abc17bb21abfc43d"
+hash = "7f39163423010204307853f26d200a432541d4537a97254623163d57b71029bf"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/reino/vassalos.json"
@@ -2513,16 +2533,116 @@ file = "config/openloader/packs/soberania-data/pack.mcmeta"
 hash = "f26d6c3cf82670d8aaa5dd89b1b3b16bb2b9e8ade00a9374fd467693a976dbea"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/actuallyadditions/lang/pt_br.json"
+hash = "db486749bc883817743ba9f47956072f45ef80be62cf723e40ade13527a14c38"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ad_astra/lang/pt_br.json"
+hash = "cd0006529db9a6d8c379390314371847f0d2b31a988bf41441df6de3658d1dac"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ae2/lang/pt_br.json"
 hash = "2df04bf06fd30d3847eb70bc3d07834c43b2c828b014d3c0890c79e1061fe2f0"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ae2ct/lang/pt_br.json"
+hash = "8022d029d3c7f57019e4a6d64d407d8ad2df761c55edfa426b5996624aec84b2"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ae2importexportcard/lang/pt_br.json"
+hash = "fc7af63ae13dfeab9e2fc6590d21208e2d2ff63aba85415f86575fb54c026583"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ae2wtlib/lang/pt_br.json"
+hash = "606d6ece93947db79d205daf2dea3cded0cdf5bcc18f5c05a1adc69a408cd117"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/aether/lang/pt_br.json"
+hash = "87fce9a4159f6569d470bc6ee57a96a900fd1770b14d0c73688683c148309bc2"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/akashictome/lang/pt_br.json"
+hash = "bda773d35ddb17b1e8c9546754e0442d4c9858610c094900f70555860a9384ab"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/amendments/lang/pt_br.json"
+hash = "885ba471f285d9d06cfd0f2f51f95917b1f1eda77a002cacd8365319310eb18e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ancient_artifacts/lang/pt_br.json"
+hash = "5d992d8e2a28093c962e727bf6b1b7c6c60dbbfb677cc192eab2d0deb94cf049"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/apotheosis/lang/pt_br.json"
+hash = "354735f3c2b7f3cfc9eeb3b3a1580d9c8e5b66253c9f11cf9173344d09915520"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/apothic_attributes/lang/pt_br.json"
+hash = "9fd5da273515c0a53ea5798bf42a8275f12c22485be7e1f344b34e59b4672b84"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/apothic_enchanting/lang/pt_br.json"
+hash = "8084f425265137d5162548f51b97222987c5dce96b18dcc6ecba255be147fe39"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/appflux/lang/pt_br.json"
+hash = "54a20233fbea3fb95e10399a00f55ab9075578612ea5e391e58c0fb38bb53070"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ars_additions/lang/pt_br.json"
+hash = "1df5dc51989f5ec2f3a6800761b99b8c3c89154c9c536f7881736c95e179627e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ars_elemancy/lang/pt_br.json"
+hash = "1c0d4e3f23062a17c6443b359f2bd5cd7e5e44d32f015ffd10e2c4989fc84580"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ars_elemental/lang/pt_br.json"
+hash = "ea3a27427a16999e307ee90a1b9deaaf6d889bd477072bb58da58184324a71a7"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ars_nouveau/lang/pt_br.json"
 hash = "67e470d5ebc67c933cd1276e6851a7319d1e8a5901d4a2fb55de42725804f2be"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ars_ocultas/lang/pt_br.json"
+hash = "d9b58574e4314cc74e9d291798bc72a79ffbb448667653df4f0b703b0cd80bca"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ars_technica/lang/pt_br.json"
+hash = "6e1e5f8a22ca22f5e4ee8acbdec803429679f3c61b6717dff232610ba2a50b57"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/arseng/lang/pt_br.json"
+hash = "bb8dce0433f35c7cc6621ec7ccd83dcb9ab0a6934d42ac9c872b264e3027ff88"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/artifacts/lang/pt_br.json"
+hash = "baa4cf1b78d0bf7d77a0e0ea2998ccd93e6a2cc63c951b4a9aa715f869b128b3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/astralsorcery/lang/pt_br.json"
+hash = "87ccfeaef8de68b909deee9617525aa75d8ec3ca6803401aeddb4842fef8ab7a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/auroral/lang/pt_br.json"
+hash = "536d540dbd4ec5e38c93e06dbe31b82af6ed740cbba547ebc0c335ebde155425"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/auroras/lang/pt_br.json"
+hash = "f6c0c9f3195718d3e96e310eee6808de1fb5d64dabc90be58e4a63fe901190e5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/bellsandwhistles/lang/pt_br.json"
+hash = "aa5ea5cc56ca38919615a1ef2f75d4ab86cb1d4baaae41643b74230ff27d4d13"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/betteradvancedtooltips/lang/pt_br.json"
 hash = "ca485deb79115bae401c3de76a03b9ea2a10bb249a5ebc923b356c144f0fadf9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/betteradvancements/lang/pt_br.json"
+hash = "e37ca699a498a4af9e693eafbdfd5c4a67d36bc9a78fbc1c221cf553bf956fc3"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/betterdungeons/lang/pt_br.json"
@@ -2557,6 +2677,10 @@ file = "config/openloader/packs/soberania-pt-br/assets/betterwitchhuts/lang/pt_b
 hash = "449ad167dc0c901def96a9c1f2b1925fa9a1fa589b52ae68f7b833e0ac719d8e"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/bhc/lang/pt_br.json"
+hash = "946ca6e719effeb36763d7ad62d45ed1c718ec8d509b2f866a36f3fd7ca88281"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/biomeswevegone/lang/pt_br.json"
 hash = "133a9a12846f094f0cd5e76126cf34fab737569de99611d61a1a89f4eae7db3a"
 
@@ -2565,8 +2689,68 @@ file = "config/openloader/packs/soberania-pt-br/assets/blockui/lang/pt_br.json"
 hash = "3131310fb4f4bf5fedcfd3e8046ab025769b3624e909d3935f549a60a4ef93c5"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/buildinggadgets2/lang/pt_br.json"
+hash = "c3bea3693b9dddac23dc44b623609194919aae8a5d2b974ae6d1f12fbb4653e8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/caelus/lang/pt_br.json"
+hash = "e01dfcbb2aad25168169b81705a2fa9d5fce6569e53da59a6e8101e58bb2cddd"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/cataclysm/lang/pt_br.json"
 hash = "832b1d93c98850f85a6b01efe54a9d5b084ea37bccbc631b70ce4b57847baabc"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/cloth-config2/lang/pt_br.json"
+hash = "e7349341ef3762d70d39448385afaa9a9618a0f881b450e7de0c3b6550e0bed2"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/cobblegengalore/lang/pt_br.json"
+hash = "731dc726a6c87289eb7e979448b540748100fa697085bf7f20ea08eab988601f"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/codechickenlib/lang/pt_br.json"
+hash = "cbd57a99bab73653301a9ce2d40677f5d020c6a8031a4aa825f9f73aecea8f46"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/colorfulhearts/lang/pt_br.json"
+hash = "e1405e46eed656953fc5c962ad3eb65c0be7963487f877203e444817db81cb30"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/comforts/lang/pt_br.json"
+hash = "e5db3d05cea4d27dc63eb4d6505206f216edacf4296523b294f8919c359a49be"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/common_storage_lib/lang/pt_br.json"
+hash = "dfa3f59cb57881dcd2da6ac8f9f62c1b3e1d1da28eb5464521d32168539ae679"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/compactmachines/lang/pt_br.json"
+hash = "1b354ace26949b68d306c076efeccba8afea6a205f6395bf112e0a1540e999b6"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/computercraft/lang/pt_br.json"
+hash = "addd0690056705ee350090a8b1d2bc092e1a75d15054b3ab9414815367f66200"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/constructionstick/lang/pt_br.json"
+hash = "7dfcfb8255af1064a11825b39ce340855d330364e70abe2ad87436c666f738b1"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/controlling/lang/pt_br.json"
+hash = "ce4304900e1cea908b0c79ed7f8b98bb6ba8619b89f282b610705d101d733f74"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/cookingforblockheads/lang/pt_br.json"
+hash = "1b77bed749ebae202c2c704a565fe0a77634d7fbc77f52e002a6f036be022e45"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/copycats/lang/pt_br.json"
+hash = "efa44933e39ba1cd61dc23b8216af6a84fcf116a7bb7d7e7fc5f0772e2475bd3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/crafting_on_a_stick/lang/pt_br.json"
+hash = "85634bffb45820eb873ac7f4444a4a720b5cf5b7068a7d754b99fd8e5aeda050"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/craftingtweaks/lang/pt_br.json"
@@ -2577,24 +2761,176 @@ file = "config/openloader/packs/soberania-pt-br/assets/create/lang/pt_br.json"
 hash = "3b845217aace2c399dc46dce94221a1979f26ae1284e9e8cc96fdc8890ec38b7"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/create_dragons_plus/lang/pt_br.json"
+hash = "6d112e6c57b79246d0492cbaa11049e5da7ab91d0f24d6a189852c8e941f9f29"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/create_hypertube/lang/pt_br.json"
+hash = "c5b09cde7f165d4a482818f2b92494248685cfce28b67d02158ce0035b9b5f9a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/createaddition/lang/pt_br.json"
+hash = "d43d9289f5cfb479a48e8f4d3e6087f7b66f712303429a9981b58d5dbf36fba3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/creeperoverhaul/lang/pt_br.json"
+hash = "b0e6bbef81b4c93585bae7504b898d5f06070f91c1e0db3c4ebed02e879191e8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/crystalix/lang/pt_br.json"
+hash = "f8b9b3cb5dfc85d8afcadd449ff3580a988f88b89b5121cf8d84f6f9e304e468"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ctm/lang/pt_br.json"
+hash = "016f2ac13eaaab9baca881654be7ea98f731d0814b4055e88492f48a5dca64f8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/cucumber/lang/pt_br.json"
+hash = "97d13904909c00f067651d82bc07b5970704bb850d7cc1fc25754bdc3b5eca8c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/curios/lang/pt_br.json"
+hash = "47676e96538db49c3c7ab4472a7c3dd03a41b38debc75d797412dd93934b478e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/deeperdarker/lang/pt_br.json"
+hash = "f4baae25655f91a4b3fc225524683ad0adb64e8800a21a2e16c2807284360ebd"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/defaultoptions/lang/pt_br.json"
+hash = "dcf76b8ad146af1d58a735d5bc47b5f111fdd273090442d42d50520f57f62cd1"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/dimstorage/lang/pt_br.json"
+hash = "29ed7ba3a194079c885c65b486a3fdff510461008e28052c9832c879b5b6e44b"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/disenchanting_table/lang/pt_br.json"
+hash = "ad24fce16040edaef09c144bed1ce1e72d62b0eca64e8324b7131273fd01c7f4"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/domum_ornamentum/lang/pt_br.json"
 hash = "0fcede6d3edc9c5b87d9ff2b46ed4da6776357f030fd136d97f514381f1be03d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/draconicevolution/lang/pt_br.json"
+hash = "a6d34cc20657f7e46d0ed5270c0f7e6fbf01f68882156868113605c3fd7d862a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/dummmmmmy/lang/pt_br.json"
+hash = "30ecc8a62165ea423582b3680ed76cbf5ac16df2e056de570fac111bb00bbf57"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/dungeons_arise/lang/pt_br.json"
 hash = "3118fe40ff7842a99ce5b39e6b013401af29eb2dfbc0f2a3a480cdff6714b296"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/dynamic_fps/lang/pt_br.json"
+hash = "7a8995f888ff8bb7e9115f32e637a710f3457281f2e4bb08941fcfb9a5bacdcd"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/dysoncubeproject/lang/pt_br.json"
+hash = "5a34a8bf6b21290f482ee6e5d0ae7bd38f9442328af0ad47a1df149424ffcc95"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/elevatorid/lang/pt_br.json"
+hash = "412aa2b748b2c12fe12989b813053710061e50d155a3a46933a0df5ce32a6bb7"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/emi/lang/pt_br.json"
 hash = "23a89c896bff04f736a98bcd6da8575d5d495deaab882b2f46c35fddd8874749"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/endermanoverhaul/lang/pt_br.json"
+hash = "a112346f1fab1907ac7ee10ec3dc3c7363c0cce11a1cfc71edfce0be43e16088"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/energymeter/lang/pt_br.json"
+hash = "6a7cd886125f7661f8abd7f176409e0c08ff0b2f7054474e0ef74d7bad45e1c7"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/entangled/lang/pt_br.json"
+hash = "799f6241e4bb5a37bc960780f27e0d5b91db4c55fe738b36db64884256cb046d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/entityculling/lang/pt_br.json"
+hash = "395e3b2467a76b8978f091d26e2f0aaa92d3c5db5a424bdd8811569b1f66654a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/eternal_starlight/lang/pt_br.json"
+hash = "17bf5aff02e560c812abe2db499fde5291d954f904609bc2e807be97ae652b86"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/evilcraft/lang/pt_br.json"
+hash = "ae9389c2976353badc14f4a31fa0a53f27caa0973956a50c28be60bd2ec9b332"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/evilcraftcompat/lang/pt_br.json"
+hash = "7073f2a8040bb0f778b3db8dc428aae4fb42ece68db56e4d4ea08fa39129ebd6"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/examplemod/lang/pt_br.json"
+hash = "b2f517c40de2aece2dfcd535b6aef1ec4036d3999e268644df511844c0eab7a5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/extended_industrialization/lang/pt_br.json"
+hash = "2c905a3ab61cc9e544aa78849ec3784b3f3434b7c7141847b3bec4d0f1331dbc"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/extendedae/lang/pt_br.json"
+hash = "792c3d5aa5992d6ebad023a07f878be7b57d94e882b986d41c1e6f7479d13653"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/extrastorage/lang/pt_br.json"
+hash = "1b3e839a5a255a96780de9c7d96abd5a1afcb58d0e993c87b9e4834f4803072d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/factory_blocks/lang/pt_br.json"
+hash = "661b4a72f73b8703c41968eff9daabef9b3f806aa8f8afb5442e8eed058b823b"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/farmersdelight/lang/pt_br.json"
 hash = "537a782d52be8f3ea30e6058bb858cbf01f774537157ad6731f2b0f20c34abee"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/farmingforblockheads/lang/pt_br.json"
+hash = "a12d4400fc02d362ec5933b2502c8bbeaa87fb1079b2aae091e52f0887312afb"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/fastbench/lang/pt_br.json"
+hash = "14372f546e0ce1a2dcbe70539a4fd33e11fab4ad0a17fa139541415e6be4f670"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/fireproofboats/lang/pt_br.json"
+hash = "5d9a1ca325214262b33efb916f3fb0ea2287269f89828589e39ff0d7413285bd"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/forbidden_arcanus/lang/pt_br.json"
+hash = "d51780a87460deddf6bebffad879b3eec9e68fec4955c99dda00b507f8da4d1e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/formations/lang/pt_br.json"
+hash = "efd96a8746c9bf278026a00c746074d984e456a9486a1c15734dbc875e18a8da"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/foxablazeaqzl_wiki/lang/pt_br.json"
+hash = "017fb2fb0467379bd4aa7b04bbdcc1f2e60440039064c1ea19b579a37ea05d2d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/foxablazeultimate/lang/pt_br.json"
+hash = "829f497d55e7feb4981e5ccb60c68a7a182b9a9904dcc9b6a5dcff1b5338ab61"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/framedblocks/lang/pt_br.json"
+hash = "5f84d12046b524e591f86ee419bc1c46209a5485a49d4f46b2e0cdfaa75d3e6e"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ftbchunks/lang/pt_br.json"
 hash = "123d5c3aabf26e2435f883a35d42d9fc7ce5f18f81472d1e16cde61979a0e6d3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ftblibrary/lang/pt_br.json"
+hash = "05344bd1f9502760046874bdeb816313d19d3cfb9d63959a7499e99e8063207b"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ftbquests/lang/pt_br.json"
@@ -2609,6 +2945,30 @@ file = "config/openloader/packs/soberania-pt-br/assets/ftbultimine/lang/pt_br.js
 hash = "4f5c72432e36bcbc0b5b01080732c9566d979a0f8f782d6f50cb5f8afce03b4a"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/fusion/lang/pt_br.json"
+hash = "42fe0d268270bf80b346ff34f4a10aaeba923ee2d6e1612423e3ae383eca5bd8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/gateways/lang/pt_br.json"
+hash = "3e63b06c9b06ed776021957784084db70a85927d56bf9beba5fae35d192d163a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/generatorgalore/lang/pt_br.json"
+hash = "ac0f56d13196cf4a9f5b4c6ee6add33b4ec7546b3f57b6c263939da98d249f28"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/getittogetherdrops/lang/pt_br.json"
+hash = "ef0faccf5e5e7e8979a015bd39a4db5a36a97db69b5afca0d5f3b45b1b02f3d3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/glassential/lang/pt_br.json"
+hash = "6bcff972f14c7bde2f2cbb22f4c2c821f2219cddf687d42ba4003b7dd94ef74b"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/gmut/lang/pt_br.json"
+hash = "b423ec1a06e32f995d074b7e6bd38cb5d204d355bd972e3fea3526e1a81c6145"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/gravestone/lang/pt_br.json"
 hash = "c52377ac0e2bab182a32e66bd0abe47cf97ff3b1b43a24d60f637be0fc1497a9"
 
@@ -2617,20 +2977,152 @@ file = "config/openloader/packs/soberania-pt-br/assets/greatsage/lang/pt_br.json
 hash = "0c377be45694625074bb22696e2411eb22dd6b07d5d33ea09109695e9bfcaff9"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/guideme/lang/pt_br.json"
+hash = "beff5ceda423ef8b17c503ba4275028353d520cb52cbc425f9a527757de23966"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/handcrafted/lang/pt_br.json"
+hash = "df6708d89b229b3901ac11d8c5c3a54f5d87962c0feeea276e060897658eb1c7"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/hardenedarmadillos/lang/pt_br.json"
+hash = "75c47e07b64074dd660acc7a6c04414e75cbb1a2d34c94c2bacc264057ac830a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/herbsandharvest/lang/pt_br.json"
+hash = "c0787f9734dce9fcc4a8740b187f7c577cdff6c64095b95f60c1532c2084581c"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/hexerei/lang/pt_br.json"
 hash = "9487c6614659c08d24721185e5e3c891ee1a3ed944e1796bee5ef6c648ecaee7"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/hostilenetworks/lang/pt_br.json"
+hash = "b88d98634bfcd87024e03b14f2bb97aa719d95a53e8d9192e757b5057f20f550"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/iceandfire/lang/pt_br.json"
+hash = "9250bdf66cc815cb7851f88424f94f14717bbd937c34244f654db89b9e89306b"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/imfast/lang/pt_br.json"
+hash = "d1bf798ed6e96b09c497d351b28c0d6787c71c6ff05824039bacf15f281817b7"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/immeng/lang/pt_br.json"
+hash = "b3d838e272de33bb9ba7b5292567f648df977e716758de2e30adea9bb266d642"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/immersiveengineering/lang/pt_br.json"
 hash = "209a0fe34e3876c2580416bb72245ce848ad883f63c4f1f97a75d602042202db"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/industrialforegoing/lang/pt_br.json"
+hash = "96f51207274832415bb48ef796a765534daceff77646d3f701d843e84da6c9b3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/industrialization_overdrive/lang/pt_br.json"
+hash = "dd267c64305d2bb382f98088d2d3e753bba9bdc49dca19c661c7b976a6d74592"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/integratedcrafting/lang/pt_br.json"
+hash = "9943be65bf0822b084ef7e4f420ffd4a681cc1ac46b0b034061275de0f7f2dba"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/integrateddynamics/lang/pt_br.json"
+hash = "a209199bb60574cfe9ee96ff058429867f1d5db67810bb458a569a24194f6b82"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/integratedterminals/lang/pt_br.json"
+hash = "7145b0485633b26208e25968cc4f3037ef13b8451611724a9101c6c242b66a5c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/integratedterminalscompat/lang/pt_br.json"
+hash = "3d77005306cdfa5be819c4ef1aa6e110bc418bbc1db41904bb2d889883616f27"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/integratedtunnels/lang/pt_br.json"
+hash = "0998de903f9077d33d3b8639aee8d976845ea6d83fc8542da5b0935d52075ecb"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/interdimensionalwirelesstransmitter/lang/pt_br.json"
+hash = "9cc749822182cbb427536d388ee65374100a819bb7a4ba07b885573fb7fb79a3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/invasiveopts/lang/pt_br.json"
+hash = "b54fe2ef44bfc2c056805fc615399dd161892b3f726910703933790248db7a8e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/ironfurnaces/lang/pt_br.json"
+hash = "2eedc1c82147f51e21e873480d144eb524cbeb96dc42df2675bd015c76367902"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/irons_lib/lang/pt_br.json"
+hash = "ffac3a79ddd98e9616a34bcef7abba89e402b832fe3fbe5f8557dabe3c664212"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/irons_patreon_lib/lang/pt_br.json"
+hash = "e57481f97031c4aa2c83b326e43bcad64e4ca8c04f8fba633b9add55d2ce50f6"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/irons_spellbooks/lang/pt_br.json"
 hash = "fd35df9e983f6d5400f442288274a096d476d0fa885cb68541c28f8a6978b40a"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/itemcollectors/lang/pt_br.json"
+hash = "dcff1336a451480e4c66bff76dfd4556955b983e93d1f922345f3f56d50fffff"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/jade/lang/pt_br.json"
 hash = "a809dc7b5ab4426c94861fe334b0dba9398a453c0436b1c04e6989020b70b428"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/jei_mekanism_multiblocks/lang/pt_br.json"
+hash = "716118cd8f86b5208c447489ed335a7d78eebae89756e535358905c12177e90c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/jupiter/lang/pt_br.json"
+hash = "d67629a4db7724e6348af6ac68fca142fc631dd8d5e6398d97edd44ab4c30e76"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/laserbridges/lang/pt_br.json"
+hash = "57528cdee62dda101c43772851a7a2add430c4aa75702fb574f27d4e2fc7cb99"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/laserio/lang/pt_br.json"
+hash = "81bf11f183a623ee74d845350e6f5a1d0eef22497a6c9016e4dc2e8140cea42b"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/lionfishapi/lang/pt_br.json"
+hash = "eb98648dc8e8b14a7ae424899fc4ff9564a584473fade83016959b023588c7ec"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/little_big_redstone/lang/pt_br.json"
+hash = "93de81461dd817548e683e1cc26c880c08303726f6998708c8fa45302abf74bc"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/livingthings/lang/pt_br.json"
+hash = "edbf4015c907365f0c480539c05bf96f2c1f647821cc93c273cccaf7b81d49d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/logisticsnetworks/lang/pt_br.json"
+hash = "8f51d61f1225e9c5728bd64a39bd7de3d5bd3a74d875e563e34148733ed5fe66"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/lollipop/lang/pt_br.json"
+hash = "6fb295e74a470029746f17e5f380502f015a149c4dc026aea9f93f2cb5bc35a4"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mcjtylib/lang/pt_br.json"
+hash = "77364ebf7ae4d0fe5f986499fc0a27d25d8d59b4115f877ba1b02cf7d7aff088"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/measurements/lang/pt_br.json"
+hash = "784291046fd6e576fc3a75b36adf571832a3ed96110b104c0ffc7bd912cdb460"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/megacells/lang/pt_br.json"
+hash = "245a640f33bdd53759b1e92f987d9d5d5c378457fa2f684ea47ddd0cb7a44633"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/mekanism/lang/pt_br.json"
@@ -2639,6 +3131,34 @@ hash = "3c1884362868b852b5a77bf035ace2027f3e4c670847f86a554e78d411748422"
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/mekanismgenerators/lang/pt_br.json"
 hash = "666be4f38d80766aef32382c9833973ce8f6b197a57e02ee0ac824a186da9ad4"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mekanismtools/lang/pt_br.json"
+hash = "182667735eccaf1bd3d0146529566745cd2f59fbdd157476cac8178fe95dfa7c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mekanisticrouters/lang/pt_br.json"
+hash = "1ae6b4d95bd90349d1088139d6a76110336ccb2c8c553c07d936614439665530"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/merequester/lang/pt_br.json"
+hash = "bb3f3b007e74996f561d3cf648cb7b944171448ec61469444c7159cc050c85d8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/merrymaking/lang/pt_br.json"
+hash = "3fb1fb9162bae060f49361747777946003c73d2a6b300f85bc05de28924372b7"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mes/lang/pt_br.json"
+hash = "194d3a9b2ded141185743c59a0d20e63495bcfe0e46fe5455245ec7cf10c4c43"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mffs/lang/pt_br.json"
+hash = "4f37ba1edc279528924d45cae2a600425a6ddd2771ac2fe39fa1987fa1f66c01"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mifa/lang/pt_br.json"
+hash = "a4f00e97f0970c38cb74b7f9d697fe141a6af2dd2e66326f2cb5293d0a1808a1"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/minecolonies/lang/pt_br.json"
@@ -3969,36 +4489,260 @@ file = "config/openloader/packs/soberania-pt-br/assets/minecraft/texts/splashes.
 hash = "766ccd71b2c8782554cc4af4932c2c760ff3ca8c6b9909380e224e12ff375f4a"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mininggadgets/lang/pt_br.json"
+hash = "c721f0ca705a175d9650d22b2801f9014e83f038a20f9e8d0948e21c6b5293c9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mns/lang/pt_br.json"
+hash = "70ae4c8428edbab3ce859bc86e8087818cbe588d3e9d630378c8b117f8db6189"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mob_grinding_utils/lang/pt_br.json"
+hash = "ebd697e6649ecabe317f713d294843aa283b227f1767068df5de0e7ac3f02174"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/modern_industrialization/lang/pt_br.json"
+hash = "9fa4b4f57dcdeac99c3b31c105264f214f1f1e5b822a582099cd5287fae68ef5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/moderndynamics/lang/pt_br.json"
+hash = "6cd662c8a5e79eda837c19fe51cb825ba8a96fb8b73a5d49f0452ecd85bb43ac"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/modonomicon/lang/pt_br.json"
+hash = "26017e1720d9b25d6f0febe1b7a00adab5f6ed8ad87f1199b64976681446b92a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/modularbees/lang/pt_br.json"
+hash = "a132276540c88e1714e78b9abda55804d87f25df4da8689f15a4be90175ee8bf"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/modularrouters/lang/pt_br.json"
 hash = "cb5906c9656e3a0b4eed6ea930e8b1826d4514e1de37b308e959d368656465b6"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/moogs_structures/lang/pt_br.json"
+hash = "3ea1da278049efdb7a774d5107f90f11bcb00187fa53fab6a7d4f7ef17ef4a9a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/moreculling/lang/pt_br.json"
+hash = "6285df3588fec827ce824d88e2f4af3e2b73485e391a17c987686984d8cbbe35"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/morered/lang/pt_br.json"
+hash = "2cb790f4c1db9b019003ddabb643d192e0a94df6de012c0d5a87adf7a35ad868"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mortal_cultivation/lang/pt_br.json"
+hash = "d7252b506fd0a21580cd576be2a70d719395b70f9e4b98974e973a7bd9dc7e54"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mostructures/lang/pt_br.json"
+hash = "e4dc6dc34c050a0f5147e06055a77bca1da72b0cf4ee1498d794b442b1fcfcb6"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/mowziesmobs/lang/pt_br.json"
 hash = "69f8fd5ec528c963161eed7e3f16f8bc175c4dad7dc5e79fb919023932daf877"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mss/lang/pt_br.json"
+hash = "d0bd654519d6987b3a86054d01b0f52b350a273047f80e057e7402d3ba419da4"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/multipiston/lang/pt_br.json"
 hash = "3e91b6513eb91027b7b8b0a3fb4512bd44b190a08775ea66722b14dc4175fdf2"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mvs/lang/pt_br.json"
+hash = "fe43e642706e3a6ca9cc529305ac1a0523dfc72ac23c582766e19eb37e7a5ca8"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/mysticism/lang/pt_br.json"
+hash = "b106d6f422f98c4d34441b1524fadbc56747758aff17f253485461d94e7781f1"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/naturesaura/lang/pt_br.json"
+hash = "a5427cdd1d1d8b7670947c7b49a6fa83d3eefc343bef06fc9445ef814c4aa106"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/naturescompass/lang/pt_br.json"
 hash = "4b304e6dfa38ebf38d27b8d68de1fe24019cfc20d19d5a1443806b2cc5e87b34"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/neovitae/lang/pt_br.json"
+hash = "6a351b5d4219932a1f42e790b35ea6a86c204726eaa387dc3e0883451db3cfe9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/not_enough_glyphs/lang/pt_br.json"
+hash = "26b9557c256e01cf7b6ae33f536e3dc1e58d39bfab46f269fefce43adc7b95eb"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/notenoughanimations/lang/pt_br.json"
+hash = "744994d02eaf105f3836a88731c6d97c6923826f8789deb4bc582e6409b4cbc5"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/occultism/lang/pt_br.json"
 hash = "ee6fba8596675402ea4b8ebe9cd4fa641633ed48d8baf04296551439b79ccb7d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/oritech/lang/pt_br.json"
+hash = "cebaeca3146e30820e437af2d3b72b098f319568a49c2ecf4f24aa6f96354a0e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/owo/lang/pt_br.json"
+hash = "b4c426f422a96eaeffd16b43db7064fee459b6cfe831ab5d41d490fd54ce5800"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pamhc2crops/lang/pt_br.json"
+hash = "fa4de8b08f1afd7f8321cb84844b091beeba89a54a84b842b8421e41e9d64226"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pamhc2foodcore/lang/pt_br.json"
+hash = "05b8efa546447805cceb64af2ff664ce5f42aaaf22057c4017ef70dba0dccf9c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pamhc2foodextended/lang/pt_br.json"
+hash = "0de81f4926921ade13c9c821589f143cca20e4fc7aa49b25f60b15128f208a99"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pamhc2trees/lang/pt_br.json"
+hash = "003ce3c46da2d88c9605f62015cfb65a1a5a9fce51a28c3e87a7c519d44cb894"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/patchouli/lang/pt_br.json"
+hash = "969dd3dea7770fbef1d019a3d2afdf60394dfd718ca563c8c229ca7e1d963c91"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pneumaticcraft/lang/pt_br.json"
+hash = "9b1563cd124ea8dc70dc0c05fff7ffd41d54220b740306041a5becb05ba96ff9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/pocketstorage/lang/pt_br.json"
+hash = "be9adf587becd80ec7f65c6611e58d10ae9db451ab797b9024cea2d6101c6747"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/polylib/lang/pt_br.json"
+hash = "17e92464538222b94e7c2ce7ba7d49ab8a95ae8cd3025ad34b4b7ffe6dc7322a"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/polymorph/lang/pt_br.json"
 hash = "1a536017c24bc049af43ba41350dd1478ee1d0e4937b8c769a95ddcfcd3429fa"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/potionsmaster/lang/pt_br.json"
+hash = "666ea28d12d87058d5424045d37fbe0394ece5acfa8d009a9ba3bc90a0c6ab67"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/powah/lang/pt_br.json"
+hash = "f08dac7f9e63efd1b433722172b061d15ed11612f17eb24520f6200cd606db3c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/productivebees/lang/pt_br.json"
+hash = "39d9f51b304bd50ec3bdff20edc25a8621244a56a7da385030bea006232d13e5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/railcraft/lang/pt_br.json"
+hash = "a15d2babf1348c8273ba3d401fa122bc12ae809168d423a6164f9508cc0edffd"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/refinedfluidsubstitution/lang/pt_br.json"
+hash = "06c0f13918d1443ab8e052282e2b5a474467031c039ed0462dd15f09aa6dc3b9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/refinedstorage/lang/pt_br.json"
+hash = "93935b85dfdd18283f79cd41b0e6514fd482627a6fff81867bd369bd110d2a09"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/refurbished_furniture/lang/pt_br.json"
+hash = "4c87003ba99dffb036585923410ea45c9e4e0f9bd49186b82d1ba54e5f92eb30"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/regions_unexplored/lang/pt_br.json"
+hash = "d2b74de5ec91ef522ccf3dd77865087abe0d767c67d99039b69c53e40fecbf1c"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/relics/lang/pt_br.json"
+hash = "aee305a391487e88fb4dfc8f7c81e112ef488d8dae95e554de9826c315ee67f3"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/repurposed_structures/lang/pt_br.json"
+hash = "3c4b1f80fd0cd143b575618abdf03b00c21f7e229bcb997cf3031c3be71ce0f9"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/resourcefulconfig/lang/pt_br.json"
+hash = "1f5e8a8399af6709615944d4759faf1569e68191764a09efbff7675c171221a2"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rftoolsbase/lang/pt_br.json"
+hash = "aefd4ebee320ba866bf314e307c8aea286eca300576558e5015c0e36684f102d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rftoolsbuilder/lang/pt_br.json"
+hash = "4d576a86d1ad6edc57688c116365b4d5f55d72332093d95724ee4775cbd63f39"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rftoolspower/lang/pt_br.json"
+hash = "313fc16f620287589e427d388a7cd662cefa806757c964dbfa8302029789ce76"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rftoolsstorage/lang/pt_br.json"
+hash = "1e6e1e734e10de1261cb0bacb5298b9413e8ad29f43e7c700f9296ac510621ea"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rftoolsutility/lang/pt_br.json"
+hash = "2ad8907407d74e1bdec832e1d83371647fbeca08026050a371d6110d58a77cfa"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/rsinsertexportupgrade/lang/pt_br.json"
+hash = "1324da4f7f5a7d2ae2cecbf7735f46899a9b2660b60f843bf9b667e264c24c27"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/securitycraft/lang/pt_br.json"
+hash = "ac83b42e73c6a0dd91b2ac13bcd1e81f9c0d2b47b24d917615b9a641bb9ec769"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/sfm/lang/pt_br.json"
+hash = "e45a25e8ce54938dabc57e76f5c4a3a8f5d4030b5447527721e0728730cb5005"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/shiny/lang/pt_br.json"
+hash = "6f217ae78851499d4419086a55a5367de6e6400bd4167bf1d995dd469863aba1"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/shrink/lang/pt_br.json"
+hash = "8941801217e85042afd623eccc2f34e7407734eb586d260647010fc205396b9b"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/silentgear/lang/pt_br.json"
+hash = "f28ace4ade89d433a562951c4158a379aec265664caf26c76592c962c1d35a0e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/silentgems/lang/pt_br.json"
+hash = "6a2035dd8bc7c6e536e5706edbb293cf4f66f384c9fb1573e44eaac3e67a66d1"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/silentlib/lang/pt_br.json"
+hash = "95dd7804b583cb92eaa9665a23e8f77a46593cb9c88ce1f76b9dff3d9fb65070"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/simplemagnets/lang/pt_br.json"
+hash = "81e4a5724399b4d51b3735413a8aea38b4bd5e8e9b0c135e20363e48ee03f3f5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/simplylight/lang/pt_br.json"
+hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "23859704161828b958918c75e109a19348d4dad0925e35b6b4a62638d75117da"
+hash = "041e808ee07f14d2b255c59bad26919df35b775ce875c0f67ed304fc64ac40a5"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "8c30cb70f0ff91cfd76c361fb4f38288e74e8de69cc234ef3f4f24f9f89f5091"
+hash = "ca5a6500431f006347823c5ec9a51099349bde1afa8d239713ee8d8ea4f11287"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
+hash = "757ca02f8e02707f12d8f723576469f432b52d43a0a762fe3c6f12ab2b24eb2f"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/sophisticatedbackpacks/lang/pt_br.json"
@@ -4013,32 +4757,164 @@ file = "config/openloader/packs/soberania-pt-br/assets/sophisticatedstorage/lang
 hash = "2b59d1769159a3464fa16eeacc7754d06a03dfa531544f634e66ce3c25256e6d"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/starbunclemania/lang/pt_br.json"
+hash = "df5b3615ca31d7f195fcde3587f6b3b24197713eb1b0e32a70ffd100f7cfd967"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/stepcrafter/lang/pt_br.json"
+hash = "5c5a5dcf9d75ef28af3975a3db2a245bdae01534fd9a7ce06015ded9b00e4b60"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/stevescarts/lang/pt_br.json"
+hash = "f51f690c83ec8a847a8f093e8d8bf2391ba6aa202b3c4e25a155da212c45d52f"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/stextras/lang/pt_br.json"
+hash = "5aaa223522468eb1502e42ae32ec1680665712f246ffe3b3c0ddeb8c923496b4"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/structure_layout_optimizer/lang/pt_br.json"
+hash = "1dcb6179c7becc17a7e49620d6d813a9e14769bdb57dffb92a47720bfc6a61e0"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/structurize/lang/pt_br.json"
 hash = "6fc918a2513b982c9883ddd420cbf0da4c63690a7e2ddfcfa603e0e6db65b97a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/supermartijn642corelib/lang/pt_br.json"
+hash = "ed2f8fde29a7f4bc647b1143a60c11810872fbfe53e515d6c5d45cfbd1c9557d"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/supplementaries/lang/pt_br.json"
 hash = "283e4684792354ec94307c827c8aca2547db22f22b9b4d2a45a97bdac673ab36"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/sushigocrafting/lang/pt_br.json"
+hash = "22c996b2d6e4bb3f7b491dfe88af0a774300ac0e7ac492767d2cbe75c2c09214"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tempad/lang/pt_br.json"
+hash = "3f64db7a1f45a88985bade0f6fdb256a79008daa6d1b3ef81ca0f23117201330"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tempad_static/lang/pt_br.json"
+hash = "cb69ed75e6eb45535f7a91686cda33d4b0dc816cf9ecd1e3109ae70cb4de8f24"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tennogamenolife/lang/pt_br.json"
+hash = "f76b6511304a3e398d03c5edebd476d57c4f48a4b603c37477dce252a1b34f7e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura/lang/pt_br.json"
+hash = "11ec60e9c2a131be5d679e45efd2d7ea25b5fe25eaf4677a90ff9050850c6632"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_better_subs/lang/pt_br.json"
+hash = "8364e973169452015f4237576bcab59a68ea82b3f11d69ff93ea26ecab913d26"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_boss_structure/lang/pt_br.json"
+hash = "c2fdef5e256e49a0cd40a6e986e7b4c106cafb28bff5eb4c637ce2dc7a53628b"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensura_ftb/lang/pt_br.json"
 hash = "5b6822337f642a837f065e5344186381a79be272981627ca9ffd24b358bc678a"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_guild/lang/pt_br.json"
+hash = "c63bbd69e0b6ab1568893512cc5b61d344ce16c21b1494ac376b8acb70896938"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_kumodesu/lang/pt_br.json"
+hash = "e760684c3ae41fdfe53f6140462f58b1cbb99228a8357e444606f3c49b153b88"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_neb/lang/pt_br.json"
+hash = "a96d479aed441d22014f3392e0d18d437de467cfe5bd5d850f215f91c5e9911d"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensura_skill_books/lang/pt_br.json"
-hash = "8ba9382dd0b76a688efd146d039fb91b255668197f5aaa4164a1a111976102d0"
+hash = "1edd72041fe6b4fb55410200e681a393518eed68c03d87c68d5c7f0bbb6207a0"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensura_trepu/lang/pt_br.json"
+hash = "bac1d18a114ecbb71f4a9e8b5d42010a7c838950eb324e9615b64de8fe4455d4"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensurabarriers/lang/pt_br.json"
+hash = "713f489e1a19fde90effb923596882836f8b5cbd7a3f64735c2aa499ea759314"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensuraenigmatic/lang/pt_br.json"
+hash = "c2f4f2ea664cf7a230262f711a742f8b30ae19c463cf6b2221f07ab92e1cb8fc"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tensuramoreskills/lang/pt_br.json"
+hash = "c656a678cea78a5e8097a0173f8c422989ea35f1d045ed89e879e3b2293cc050"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tesseract_api/lang/pt_br.json"
+hash = "6000f01d2ce1de0c11d19d5fc14be3e4df93dbb0b357987ce7e41dab78e76502"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/the_bumblezone/lang/pt_br.json"
+hash = "68e12b6121e3fc9892a0a5dfdd24df551fb887705dd4ccf4824bf2aa76283b6a"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/tno_tensura_extras/lang/pt_br.json"
+hash = "67db95a1c8862eb19b13c61c331b96b8b5e6822d9fdd4426f37bddbd2849cff4"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/toms_storage/lang/pt_br.json"
 hash = "a9ffe7d0ed4b742637407cf7787aab443b9ed22d19b72fd0778a16a490aa71ef"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/toolbelt/lang/pt_br.json"
+hash = "77ca983166b179b9363219717b972b4bcf9f7521332abb7f6e0ba6e939b3d783"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/torchmaster/lang/pt_br.json"
+hash = "c5b6accdd27c5c9c689132cbf6e45bab069c17289eacf74f63cb0e369fbcb1d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/transfer_labels/lang/pt_br.json"
+hash = "d1d96b0951f24d4910fc909934abf1773c1930f72cd131e78bd31cef4ac45d30"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/trarcane/lang/pt_br.json"
+hash = "0236cf2b96879d86c9d4f92b03226b7087facff0cb4978ce446d8bbc879cd54f"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/trashcans/lang/pt_br.json"
+hash = "0504abf4a15a3e81500ef704a66ec96034e6006714629b8e789fa5f14212b483"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/trashslot/lang/pt_br.json"
+hash = "e3560712eedf6a5782aa2ad5a5d130fe60201d3a1c24964560f24cba857ef13e"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/twilightforest/lang/pt_br.json"
 hash = "b8ad3ac9ea73b8ed8528dbd242088a3c34826120a4649b3e3e7975793366aaa6"
 
 [[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/undergarden/lang/pt_br.json"
+hash = "153d9864466c71101da0d49f15394401fa3591a13ab87437e3fd7170cd353173"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/utilitarian/lang/pt_br.json"
+hash = "4ed118fb8d34f0cb6f634b7009cc4eaac8386b4b80ee8563529553e623fb9beb"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/variantsandventures/lang/pt_br.json"
+hash = "1bbbe9d21f2e54c63739d40c3d478d5f1ecf73b7f5056700182c0750b60cd084"
+
+[[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/waystones/lang/pt_br.json"
 hash = "57261ba0dd3b665b3d540b19acdaf58b1338d8cac9da5050d480cc60b0868aa6"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/wirelesschargers/lang/pt_br.json"
+hash = "36ca89be6bc6eb1bd87e089a6ff00f91e84bd0232039ef6b3e5f8107d7566437"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/xaerobetterpvp/lang/pt_br.json"
@@ -4051,6 +4927,26 @@ hash = "6a0b6b233acdc31c02fa469770557fee3034840ceaa8af75b98a8d938fc17768"
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/xaeroworldmap/lang/pt_br.json"
 hash = "554c95d63ee3429422b0024c15c5978618b27d4561d61b6ab5e1fe6722756a3d"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/xnet/lang/pt_br.json"
+hash = "7250a0199c26ffc2cd4a6a2c15dd8a4db7c1f2d86184eccae54909701bf5f230"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/xycraft_core/lang/pt_br.json"
+hash = "ef46cf728f67b796408d9a3e14a6c87cd2e565d4c746ae8a562c62218023a577"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/xycraft_machines/lang/pt_br.json"
+hash = "0faadd8a5f203451db5fec53b2c5bd36a179623335b5918742878d188d377958"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/xycraft_override/lang/pt_br.json"
+hash = "aae80a5d1e1877952dfa2e28f5eb5ec1957c13d9cbad098e5f2b60f1c2a7c8a5"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/xycraft_world/lang/pt_br.json"
+hash = "a156f8d3758a5eb80333b6fa6ae433fe0f7b567ef1360a2d0b84b6fab14d86d2"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/yungsapi/lang/pt_br.json"
@@ -4370,7 +5266,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "55212a614a7f2aff383741687e9fa778066a33d2682b39bf9fd120241c390254"
+hash = "4d1c1708040017f3e1055e165d4837736bc42f4f7e27e076d120441a1462a042"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

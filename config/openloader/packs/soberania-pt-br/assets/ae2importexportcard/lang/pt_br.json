@@ -1,0 +1,5 @@
+{
+  "item.ae2importexportcard.block_picker_card": "Cartão coletor de blocos",
+  "gui.ae2importexportcard.block_picker_amount": "Quantidade do coletor de blocos",
+  "gui.ae2importexportcard.block_picker_amount.value": "Quantidade do coletor de blocos: %s"
+}

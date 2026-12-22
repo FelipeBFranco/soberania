@@ -1,0 +1,21 @@
+{
+  "advancement.auroral.shimmer_spear.description": "Crie uma Lança cintilante",
+  "advancement.auroral.shimmer_spear.title": "Estrela do Norte",
+  "auroral.configuration.play_aurora_ambient_sound": "Sons da aurora",
+  "auroral.configuration.play_aurora_ambient_sound.tooltip": "Toca a música da aurora e os sons que anunciam o início e o fim de uma aurora.",
+  "auroral.configuration.show_aurora_effect": "Efeito de céu da aurora",
+  "auroral.configuration.show_aurora_effect.tooltip": "Mostra as faixas de céu da aurora. Esta opção afeta apenas os seus visuais.",
+  "block.auroral.potted_aurora_bloom_decorative": "Flor da aurora em vaso",
+  "item.auroral.guide.missing_guideme": "Instale o GuideME para ler o guia de Auroral",
+  "item.auroral.shimmer_spear": "Lança cintilante",
+  "item.auroral.shimmersteel_nautilus_armor": "Armadura de náutilo de aço cintilante",
+  "tooltip.auroral.glacial_basin.aura_level": "Aura líquida: %s / %s",
+  "tooltip.auroral.glacial_basin.empty": "Sem aura líquida",
+  "tooltip.auroral.hearthwood_log.burning": "Queimando",
+  "tooltip.auroral.hearthwood_log.unlit": "Apagado",
+  "tooltip.auroral.shimmer_spear.aurora_empowered": "Aurora: dano bônus, Congelamento mais forte",
+  "tooltip.auroral.shimmer_spear.frostbite": "Aplica Congelamento ao acertar",
+  "tooltip.auroral.shimmersteel_nautilus_armor.equip": "Clique com o botão direito em um náutilo da aurora domesticado para equipar",
+  "tooltip.auroral.shimmersteel_nautilus_armor.remove": "Tosquie o náutilo para tirá-lo",
+  "tooltip.auroral.shimmerweave_skates.lava_fall": "Transforma a lava embaixo de você em obsidiana enquanto cai"
+}

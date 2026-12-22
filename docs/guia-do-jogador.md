@@ -9,7 +9,7 @@ em reino. O reino cresce em três frentes ao mesmo tempo: o seu poder pessoal (T
 1. Instale o [CurseForge App](https://www.curseforge.com/download/app) e abra a aba **Minecraft**.
 2. Baixe o `.zip` da versão mais recente na aba [Releases](https://github.com/FelipeBFranco/soberania/releases).
 3. No app: **Create Custom Profile → Import** e escolha o `.zip`. Espere baixar tudo.
-4. Nos três pontinhos do perfil → **Profile Options**: memória entre **8 e 10 GB**.
+4. Nos três pontinhos do perfil → **Profile Options**: memória de **12 GB** (10 se o PC tiver 16 GB).
 5. **Play**.
 
 Na primeira vez:
@@ -26,9 +26,9 @@ Prefere Prism Launcher ou Modrinth App? Importe o `.mrpack` da mesma release.
 |---|---|---|
 | **Evolução** | Tensura: Reincarnated e addons, Grande Sábia | Tronco 【História】: Pontos de Existência, habilidades, nomear monstros |
 | **Reino** | MineColonies, estilos (Stylecolonies, Byzantine) | Ramo [Reino]: cabanas, cidadãos, Prefeitura |
-| **Ferro** | Create, Mekanism, Applied Energistics 2, Immersive Engineering | Ramo [Ferro] |
-| **Mana** | Ars Nouveau, Iron's Spells 'n Spellbooks, Occultism, Hexerei | Ramo [Mana] |
-| **Mundo** | Cataclysm, YUNG's, When Dungeons Arise, Floresta do Crepúsculo, BYG | Ramo [Mundo] |
+| **Ferro** | Create, Mekanism, Applied Energistics 2, Immersive Engineering, Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech, Ad Astra | Ramo [Ferro] |
+| **Mana** | Ars Nouveau, Iron's Spells 'n Spellbooks, Occultism, Hexerei, Nature's Aura, Astral Sorcery, EvilCraft, Forbidden Arcanus | Ramo [Mana] |
+| **Mundo** | Cataclysm, YUNG's, When Dungeons Arise, Floresta do Crepúsculo, BYG, Aether, Undergarden, Eternal Starlight, Ice and Fire | Ramo [Mundo] |
 
 Missões com **(opcional)** no nome dão recompensa mas não trancam nada. As **【Marco】** dão recompensas maiores,
 inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade (comum, extra ou, com sorte, única).
@@ -96,6 +96,19 @@ O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. D�
 | **Y** | Console da Grande Sábia (só com a habilidade) |
 | **Shift + Y** | Grande Sábia lê as criaturas ao redor |
 
+## Tantas máquinas: por onde ir
+
+São quase 500 mods, e ninguém usa todos. Escolha **uma** família de máquinas e **uma** de magia; as outras esperam.
+
+- A **primeira máquina** de cada família pede uma Peça de Mestre ou um cristal de monstro. As seguintes, não.
+- O **Mecânico** da colônia (nível 2) monta duas carcaças de máquina pelo preço de uma.
+- O que produz **para sempre** (Altar de Infusão, Câmara de Simulação, Quarry Plus, Base de Laser de Minério, Duplicador de
+  Mobs) pede um Coração do Reino.
+- Monstros do Tensura e chefes não podem ser copiados, simulados nem postos em gerador. Itens também não se replicam.
+- Metais repetidos foram unificados: o aço, o estanho ou a prata de um mod servem em todos.
+
+O Livro da Soberania tem um capítulo sobre isso em **Ferro → Outras fábricas**.
+
 ## A Grande Sábia
 
 Se você tem a habilidade **Grande Sábio**, ela anuncia cada habilidade nova, lê criaturas e conversa por voz: segure a
@@ -104,6 +117,8 @@ tecla de falar e diga uma frase da lista. Ela só entende frases exatas. Lista c
 
 ## Problemas comuns
 
+- **Demora para abrir ou trava**: reserve **12 GB** de memória para o jogo (PC com 24 GB ou mais; com 16 GB, use 10 e feche o navegador).
+  A primeira abertura leva alguns minutos. Ao entrar no mundo, a tela para por uns 20 segundos: é a lista de receitas carregando.
 - **O jogo fechou**: mande a pasta `crash-reports` e o arquivo `logs/latest.log` da instância para o Felipe.
 - **Recompensa não resgata**: feche o jogo, abra de novo. Se continuar, avise com o nome da missão.
 - **Texto em inglês**: confira o idioma em Português (Brasil). Nomes de pastas na Ferramenta de Construção

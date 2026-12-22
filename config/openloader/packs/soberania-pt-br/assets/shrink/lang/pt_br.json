@@ -1,0 +1,14 @@
+{
+  "item.mob_bottle.tooltip": "Contém: %s",
+  "item.mob_bottle.tooltip_empty": "Clique com o botão direito em uma entidade encolhida usando uma garrafa de vidro para capturá-la",
+  "item.mob_bottle.tooltip_with_name": "Contém: %s (%s)",
+  "item.shrink.shrink_bottle": "Garrafa de vidro",
+  "item.shrink.shrinking_device": "Dispositivo de redução pessoal",
+  "itemGroup.shrink": "Encolher",
+  "key.shrink.category": "Encolher",
+  "key.shrink.shrink": "Alternar encolhimento",
+  "shrink.deny_shrink": "Encolhimento da entidade bloqueado pela tag de bloqueio",
+  "shrink.message.already_shrunk": "Não é possível abrir enquanto já estiver encolhido",
+  "shrink.message.missing": "Atributo de encolhimento ausente",
+  "shrink.message.power": "Energia insuficiente"
+}

@@ -1,0 +1,34 @@
+{
+ "category": "ferro",
+ "name": "livro.soberania.ferro.sem_fim.nome",
+ "description": "livro.soberania.ferro.sem_fim.desc",
+ "icon": {
+  "item": "mysticalagriculture:infusion_altar"
+ },
+ "x": 1,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.sem_fim.0.title",
+   "text": "livro.soberania.ferro.sem_fim.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.sem_fim.1.title",
+   "text": "livro.soberania.ferro.sem_fim.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "ferro/energia",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

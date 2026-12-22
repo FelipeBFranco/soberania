@@ -156,7 +156,7 @@ ServerEvents.loaded(event => {
 // ─── Tomo dos guias ──────────────────────────────────────────────────────────
 // Todos os manuais dos mods num livro só (Akashic Tome), para a mochila do recém-chegado não virar estante.
 const tomoDosGuias = () => {
-  let livros = ['ars_nouveau:worn_notebook', 'occultism:dictionary_of_spirits', 'astralsorcery:tome', 'mahoutsukai:guidebook', 'neovitae:guide_book', 'eternal_starlight:book',
+  let livros = ['ars_nouveau:worn_notebook', 'occultism:dictionary_of_spirits', 'integrateddynamics:on_the_dynamics_of_integration', 'astralsorcery:tome', 'mahoutsukai:guidebook', 'neovitae:guide_book', 'eternal_starlight:book',
     'immersiveengineering:manual', 'ae2:guide', 'modern_industrialization:guidebook', 'powah:book', 'actuallyadditions:booklet', 'draconicevolution:info_tablet',
     'rftoolsbase:manual', 'securitycraft:sc_manual', 'silentgear:guide_book', 'herbsandharvest:guide_book', 'cookingforblockheads:recipe_book', 'livingthings:lexicon']
     .filter(i => Item.exists(i)).map(i => `{id:"${i}",count:1}`)
@@ -182,8 +182,6 @@ PlayerEvents.loggedIn(event => {
   player.give('soberania:livro_da_soberania')
   player.give('soberania:ampulheta_do_renascimento')
   player.give(tomoDosGuias())
-  // Este mod entrega o manual dele sem opção de desligar; já está no Tomo.
-  event.server.scheduleInTicks(40, () => player.inventory.items.forEach(i => { if (String(i.toItemString()).indexOf('merrymaking:merrymanual') >= 0) i.count = 0 }))
   player.tell(Text.gold('Bem-vindo a Soberania! ').append(Text.white('Abra o ')).append(Text.lightPurple('Livro da Soberania')).append(Text.white(' que está na sua mochila: ele diz por onde começar.')))
 })
 

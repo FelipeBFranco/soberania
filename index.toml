@@ -86,7 +86,7 @@ hash = "c03a38429fbf5fd5f290cbe685c0e80c35f5aec14a88409112ae53944d013223"
 
 [[files]]
 file = "config/fml.toml"
-hash = "a47d30efb85faef94e84c7cfeaa884b6755644a2cae40edb46e7b95bcbfb3a4b"
+hash = "bd27b9181498c174667a3344093aeaf38a6682938a9402358a8df7d3ac88154e"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -133,12 +133,20 @@ file = "config/herbsandharvest-common.toml"
 hash = "7bf8155c6c25aa728cfcce47016d3670705f97c94ca21eef49014a80cfd70f37"
 
 [[files]]
+file = "config/integrateddynamics-common.toml"
+hash = "35c2ae3b354937651a0e8c250a1c25687a0e61a0da67ad47c35b8ffef7356ee8"
+
+[[files]]
 file = "config/justdirethings-server.toml"
 hash = "f0a69397e23f3efc9d4037a9ec1ee9b2daec483cb76f4ecb6106706eb7eaac35"
 
 [[files]]
 file = "config/mffs-common.toml"
 hash = "a68331903015f9f27e04cfc19eaef7c3e7e3881032879d8fc8ff5c5c9d460251"
+
+[[files]]
+file = "config/modern_industrialization-client.toml"
+hash = "74e8af8c3c68704839fbc52aed3e91b434667c7bc29b386a1a07db2f52d9d959"
 
 [[files]]
 file = "config/modern_industrialization-server.toml"
@@ -757,6 +765,106 @@ file = "config/openloader/packs/soberania-data/data/cataclysm/entity_existence/w
 hash = "04467e63fee71cd8e7bbb30d802020717642f7304c16e81ed688e50db34ca1e3"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/LEIAME.txt"
+hash = "01e11eb41f233a0f0075137f9e5d2e10a981a528f545622899de82cfb7245cc2"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_colossal.json"
+hash = "cc381a9ca4b19c176c3737ecbd7a7764959c0eab018c85fa71d1ecdaa28f045c"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_farming.json"
+hash = "648b5334a72ccea880e727c9a19890f73d23c12c9625a299db6e89de758e30b2"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_giant.json"
+hash = "67a56e02e750b419158a042dab307589753c285bdc41bf192996f0c69f411556"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_large.json"
+hash = "71dc237f9242a19c10212db4cfb2268b3b139e3c382b9f61b469820389648398"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_normal.json"
+hash = "eaf1f91871d960625cdb74f78cbbeeb7e4205b0bdb96aa993e24d8398351973c"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_small.json"
+hash = "05257e362c0d96ad2b9bd799f122989db0cc57f31777b8c3768d9e1ec6aebffa"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_soaryn.json"
+hash = "17512c0110838d8d56822c6f65749cc617c1b85c7f358a6d9a0c615003956e52"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/advancement/recipes/misc/new_machine_tiny.json"
+hash = "3a7efe7213efe1dd2503c5dd4e440df36eb535a0570499a7bbf607ea58b85991"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/colossal.json"
+hash = "500ded9b50e26f1457899988aea492f5fc1ec6383a0417193d8abc70f6f92553"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/farming.json"
+hash = "3a4ecb8a503cc6bdf9e0a63312e327dae2d57bd3e2cc60117ffb46f1caa79936"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/giant.json"
+hash = "6f18fb3e8852368d0940366db933d90165d513fdcd70e219a375f4d1b2d1efba"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/large.json"
+hash = "686f8f17e6dd1b76259fd6b1f6701e48cea1732e1deef084392f8b6a3554458d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/normal.json"
+hash = "7ea1d50957b535c151b8d5a4113074a4e35b5d8364beab426135215bd452c841"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/small.json"
+hash = "2b741453bca9aae0e44d05ea5b187a710278deeec5d4921d5ca50ecb52d6f1ce"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/soaryn.json"
+hash = "6b77b013fdf30002b5fe9980ddbeecb8b86dfff25945be8b2b396fc486b78800"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/compactmachines/room_templates/tiny.json"
+hash = "a475abe83f85458b8beac33aa8afb89d15d98984d148cecc81701b96e35fbe5b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_colossal.json"
+hash = "b042e24613c9359b812bfbb62467503171b45bdf237d476a8f2a0e0a4d2c6631"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_farming.json"
+hash = "1f72ed42a57ee31972c4054e1dfc8dc9843fbd1aa5241938650a6c2aed147465"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_giant.json"
+hash = "63fb9620a979668856405e369d40d1f58565fd6192228b48c8177538606e56f5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_large.json"
+hash = "c4c38cf6d18b8bd4e62c21868ce7bac6ece4f0ec21e4a9053deaa5916888c0fd"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_normal.json"
+hash = "093f699472772d65536c806e7b55975d28edfda313ad156778863bda402c6e05"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_small.json"
+hash = "6c723119a0b545e51da9f1987f7f994e4db3b99034860bb5ac28941dce3ce69f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_soaryn.json"
+hash = "d71fb14bfb74bb525110bd60f0a1abe7fda1a1ef1ddf776291f0bd9a5b970b8e"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/compactmachines/recipe/new_machine_tiny.json"
+hash = "6b5ee1afbc07b05cdd1021b5eb05bb974e55421829e67d4c089a7dde0337a8c0"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/creeperoverhaul/entity_existence/badlands_creeper.json"
 hash = "0b1a0f880845496960ed9d91a00cb02acbe27a195ff9a1a9c83b1b58b265421b"
 
@@ -1133,6 +1241,10 @@ file = "config/openloader/packs/soberania-data/data/forbidden_arcanus/entity_exi
 hash = "d847c13a9aa4e43a0d09f2a9b90e5280686660fd73af4a15aea362effa99bd8b"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/herbsandharvest/loot_table/grant_book_on_first_join.json"
+hash = "d85c141e4874a2bd7c9e0f55dd0b3ad86bfea998363a5823f04d3236e66f1d31"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/hexerei/entity_existence/crow.json"
 hash = "6b171503d7e8b2aa5d81579f9e7ffc560642a3dcf8773b8e2a924503c4bd925e"
 
@@ -1259,6 +1371,10 @@ hash = "46bcd98ee47416551b900e69023003e54dcae5a2bf0367766cf4c305a2982511"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/mekmm/neoforge/biome_modifier/silver.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/merrymaking/loot_table/grant_book_on_first_join.json"
+hash = "d85c141e4874a2bd7c9e0f55dd0b3ad86bfea998363a5823f04d3236e66f1d31"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/minecolonies/entity_existence/amazon.json"
@@ -3094,7 +3210,7 @@ hash = "dfa3f59cb57881dcd2da6ac8f9f62c1b3e1d1da28eb5464521d32168539ae679"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/compactmachines/lang/pt_br.json"
-hash = "1b354ace26949b68d306c076efeccba8afea6a205f6395bf112e0a1540e999b6"
+hash = "057e3fa01d4660479dc226dce56ac846586614d76aea00ebf74c618b20ffff60"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/computercraft/lang/pt_br.json"
@@ -5609,6 +5725,14 @@ file = "config/openloader/packs/tensura-pt-br/pack.mcmeta"
 hash = "7dfe2b908181cd6c10bb80e131f44530c1bbfd6dc2f692c654041f2edf483657"
 
 [[files]]
+file = "config/railcraft-client.toml"
+hash = "22f1dc14380770b9de02e62c9e6d0d89e1fc1b0bfdb8cf6d85ef96dd3404ec14"
+
+[[files]]
+file = "config/securitycraft-server.toml"
+hash = "1f07328512200711f9f4ad727ba2e2cfc4d3ffd7efe7e7b6d7f31c694e1a251b"
+
+[[files]]
 file = "config/silentgear-common.toml"
 hash = "7db55b4b235cfe1f6d00c9f117b2f520c3ec364dbc9842658ceebbd0d28164ab"
 
@@ -5766,7 +5890,7 @@ hash = "fc483dcf4b8791bf04435a4d905dbaa4551e06620d6f13d897cbf68dde309860"
 
 [[files]]
 file = "kubejs/server_scripts/soberania.js"
-hash = "d75877a31933cd1fa9026caeb610f9e82aeecccce544e20502d2f2c5c6e28b8e"
+hash = "48b3c13d925a032c29fbb77932f3253d9609dcb3cb3ad9f372dee725368de946"
 
 [[files]]
 file = "kubejs/startup_scripts/soberania.js"

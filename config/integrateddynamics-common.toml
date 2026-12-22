@@ -1,0 +1,4 @@
+# Os guias vêm juntos no Akashic Tome, entregue por kubejs/server_scripts/soberania.js.
+[item]
+	[item.on_the_dynamics_of_integration]
+		obtainOnSpawn = false

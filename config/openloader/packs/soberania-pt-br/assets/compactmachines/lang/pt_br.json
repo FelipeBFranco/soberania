@@ -55,5 +55,13 @@
   "rooms.compactmachines.player_room_info": "O jogador '%1$s' está dentro da sala %2$s.",
   "rooms.compactmachines.spawnpoint_set": "Novo ponto de spawn definido.",
   "rooms.errors.compactmachines.cannot_enter": "Você mexe no dispositivo de encolhimento, sem sucesso. Ele se recusa a funcionar.",
-  "rooms.errors.compactmachines.room_not_found": "A sala [%s] não foi encontrada."
+  "rooms.errors.compactmachines.room_not_found": "A sala [%s] não foi encontrada.",
+  "machine.compactmachines.tiny": "Máquina compacta (minúscula)",
+  "machine.compactmachines.small": "Máquina compacta (pequena)",
+  "machine.compactmachines.normal": "Máquina compacta (normal)",
+  "machine.compactmachines.large": "Máquina compacta (grande)",
+  "machine.compactmachines.giant": "Máquina compacta (gigante)",
+  "machine.compactmachines.colossal": "Máquina compacta (colossal)",
+  "machine.compactmachines.farming": "Máquina compacta (de plantio)",
+  "machine.compactmachines.soaryn": "Máquina compacta (imensa)"
 }

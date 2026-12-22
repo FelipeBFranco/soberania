@@ -1,37 +1,9 @@
-<!-- Página do modpack no CurseForge (cole em modo Markdown, sem este comentário). O inglês vem primeiro por regra do site. -->
+<!-- Página do modpack no CurseForge (cole em modo Markdown, sem este comentário). O parágrafo em inglês no topo é exigência do site. -->
 <!-- Summary: Rule a kingdom of monsters: name them, make them your citizens, and bind machines and magic under one crown. -->
 
-# Soberania: Ferro e Mana (Iron and Mana)
+# Soberania: Ferro e Mana
 
-**You reincarnate weak, in a hostile world. You end up wearing a crown.**
-
-A kingdom-building RPG modpack for **Minecraft 1.21.1 / NeoForge**, built around *Tensura: Reincarnated* and *MineColonies*. Recruit people, raise a village and turn it into a realm, while your own power evolves.
-
-## What you will do
-
-- **Rule a real kingdom.** In MineColonies every citizen has a home, a job and a routine. You decide what gets built.
-- **Name monsters and make them your people.** A goblin, an orc or a wolf that you named can swear vassalage. It moves into your town **keeping its own look** and the **skills** it already had. This is done by *Soberania Bridge*, a mod written for this pack.
-- **Evolve like in Tensura.** Pick a race, collect skills, face bosses and awaken.
-- **Fill the realm with iron.** Create water wheels and trains, Mekanism factories, an Applied Energistics network.
-- **Fill the realm with mana.** Ars Nouveau and Iron's Spells, Occultism rituals.
-- **Explore.** New biomes, the Twilight Forest, dungeons, and bosses that hit hard and pay well.
-
-## What makes it different
-
-- **The pillars need each other.** The Mechanical Press takes a magic crystal, the guard tower takes metal, the university takes magic. Changed recipes say so in the tooltip.
-- **One ore, one ingot.** Duplicate metals from different mods are unified.
-- **Ready to play.** Keybinds are sorted so mods do not fight over the same key, and the HUD is already laid out.
-
-## Before you play
-
-- Give the game **8 to 10 GB of memory**.
-- **Language:** the quest book and the pack's own texts are in **Brazilian Portuguese** only. The mods themselves follow your game language.
-- **Status:** in development and playable. The quest book covers the first two eras (0 and I); balancing is ongoing. Back up your world before updating.
-- The screenshots use *Complementary Reimagined*. Iris is included, but **the shader pack is not**.
-
----
-
-# Em português
+> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Needs 8 to 10 GB of memory. The shader seen in the images is not included.
 
 **Você reencarna fraco, num mundo hostil. Termina com uma coroa.**
 
@@ -60,6 +32,6 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 
 ---
 
-Thanks to the authors of every mod in this pack; the full list is in the *Relations* tab. / Obrigado aos autores de todos os mods; a lista completa está na aba *Relations*.
+Obrigado aos autores de todos os mods; a lista completa está na aba *Relations*.
 
-[Source code and issue tracker](https://github.com/FelipeBFranco/soberania)
+[Código-fonte e aviso de problemas](https://github.com/FelipeBFranco/soberania)

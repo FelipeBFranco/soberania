@@ -2849,7 +2849,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "438338476e0f0fbdbe0ec182f410a4003c0c7ffc3d80c7a980c9bbb1f18eba31"
+hash = "f942b79f2990fbeb80a3efac06645c5482c37da1937c0fa2e9a5bde644a8767f"
 metafile = true
 
 [[files]]
@@ -2959,7 +2959,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "cb9595db23eba45774c11c3890c4bce45327997d78e24824f264a87547744ab8"
+hash = "a455d3b00cb65d4e539e94f5bc2fbe28b4d05cf23b5311a090d29077bdb2f320"
 metafile = true
 
 [[files]]
@@ -2999,7 +2999,7 @@ metafile = true
 
 [[files]]
 file = "mods/structurize.pw.toml"
-hash = "057c3d5576514c89d1cbceba1eafa7a0a38b910987a7867c64fe0052d2068e9b"
+hash = "f7251e5c52b6f539e72aa69913eb93fe9f94b4fe9206fed3dce007c60c46b22a"
 metafile = true
 
 [[files]]

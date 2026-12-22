@@ -1,12 +1,12 @@
 name = "Soberania: Ferro e Mana"
 author = "Felipe Franco"
-version = "0.11.0"
+version = "0.12.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "34285a2e7daa055ae5004a25e3aea2195c430fa8a935fb3d040ef28d63f9a162"
+hash = "1497786d7af8dbd2a547b801ab4797d426969be62403c9f58cc3e241b282b679"
 
 [versions]
 minecraft = "1.21.1"

@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_pufferfish",
+  "min_magicule": 70,
+  "max_magicule": 86,
+  "min_aura": 38,
+  "max_aura": 46,
+  "spiritualHealth": 22
+}

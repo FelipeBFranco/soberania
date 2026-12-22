@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_iron_golem",
+  "min_magicule": 6376,
+  "max_magicule": 7794,
+  "min_aura": 3433,
+  "max_aura": 4196,
+  "spiritualHealth": 209
+}

@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_vex",
+  "min_magicule": 2282,
+  "max_magicule": 2788,
+  "min_aura": 1228,
+  "max_aura": 1502,
+  "spiritualHealth": 125
+}

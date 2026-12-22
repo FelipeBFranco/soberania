@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_ocelot",
+  "min_magicule": 47,
+  "max_magicule": 57,
+  "min_aura": 25,
+  "max_aura": 31,
+  "spiritualHealth": 20
+}

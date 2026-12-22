@@ -144,11 +144,11 @@ ServerEvents.tags('item', event => {
 })
 
 // Monstro de Tensura dá alma e EP; chefe dá troféu único. Spawner, clone e simulação desses viraria poder de graça.
-// Cidadão e visitante da colônia não cabem em frasco nenhum.
+// Gente da colônia não cabe em frasco nenhum; invasor criado sem colônia derruba o mundo.
 ServerEvents.tags('entity_type', event => {
-  const semCopia = [/^(tensura|mysticism|trarcane|stextras|tensura_kumodesu|tensura_neb|tensuramoreskills|tennogamenolife|mortal_cultivation):.*/, /^(cataclysm|mowziesmobs):.*/, '#c:bosses']
+  const semCopia = [/^(tensura|mysticism|trarcane|stextras|tensura_kumodesu|tensura_neb|tensuramoreskills|tennogamenolife|mortal_cultivation):.*/, /^(cataclysm|mowziesmobs|minecolonies):.*/, '#c:bosses']
   ;['apothic_spawners:blacklisted_from_spawners', 'enderio:spawner_blacklist', 'industrialforegoing:mob_duplicator_blacklist', 'oritech:spawner_blacklist',
     'ars_additions:source_spawner_denylist', 'justdirethings:paradox_deny'].forEach(t => semCopia.forEach(m => event.add(t, m)))
   ;['c:capturing_not_supported', 'enderio:soul_vial_blacklist', 'occultism:soul_gem_deny_list', 'occultism:fragile_soul_gem_deny_list', 'industrialforegoing:mob_imprisonment_tool_blacklist',
-    'justdirethings:creature_catcher_deny', 'ars_nouveau:jar_blacklist'].forEach(t => event.add(t, ['minecolonies:citizen', 'minecolonies:visitor']))
+    'justdirethings:creature_catcher_deny', 'ars_nouveau:jar_blacklist'].forEach(t => event.add(t, /^minecolonies:.*/))
 })

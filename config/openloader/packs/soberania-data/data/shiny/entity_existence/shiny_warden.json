@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_warden",
+  "min_magicule": 11700,
+  "max_magicule": 14300,
+  "min_aura": 6300,
+  "max_aura": 7700,
+  "spiritualHealth": 283
+}

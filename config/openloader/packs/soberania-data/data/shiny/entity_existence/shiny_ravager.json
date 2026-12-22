@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_ravager",
+  "min_magicule": 6201,
+  "max_magicule": 7579,
+  "min_aura": 3339,
+  "max_aura": 4081,
+  "spiritualHealth": 206
+}

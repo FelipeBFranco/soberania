@@ -106,7 +106,7 @@ hash = "57f7ef18324f4c72c063dfb358273850a8ab7b4863eccb8b161bf793ac57f569"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/dadiva_da_grande_sabia.snbt"
-hash = "e5dc4933f5adb045a0bc553cf547cc525d41d98dd03e953dd068e5cf97fa0bfc"
+hash = "26b2b86076de7c063196a0a335857811c0eeb25aadffe8ff5ee878f10acb5aa5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/escolha_do_fundador.snbt"
@@ -2774,7 +2774,7 @@ hash = "8d13c5f398016036aa4fdefb366ef3926d89f96ca104155bc9f6e5a7ec682ecd"
 
 [[files]]
 file = "docs/grande-sabia-comandos-de-voz.md"
-hash = "c5cbc6cb47985a78d91169db0fbeb70e6c27cd77a356f61c3691feb3da1ace2c"
+hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"

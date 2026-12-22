@@ -3,3 +3,5 @@ tools/
 arte/
 docs/curseforge/
 publicar/
+.github/
+CONTRIBUTING.md

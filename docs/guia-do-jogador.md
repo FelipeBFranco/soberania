@@ -14,11 +14,11 @@ em reino. O reino cresce em três frentes ao mesmo tempo: o seu poder pessoal (T
 
 Na primeira vez:
 - **Opções → Idioma → Português (Brasil)**. As traduções do pack só aparecem em português.
-- A lista de mods do app mostra só alguns; os outros vêm dentro do `.zip` e carregam normalmente.
+- São quase 500 mods: a primeira importação baixa bastante coisa. Deixe terminar antes de abrir.
 
 Para atualizar: importe o `.zip` da versão nova (o mundo fica em `saves/`; faça uma cópia antes, por garantia).
 
-Prefere Prism Launcher ou Modrinth App? Importe o `.mrpack` da mesma release.
+Prefere o Prism Launcher? Importe o mesmo `.zip` lá. Alguns mods só baixam pela página do CurseForge, e ele mostra quais.
 
 ## O que é cada coisa
 

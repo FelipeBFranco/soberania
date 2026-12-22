@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "26d4d23a6283f681a81eec176409e30b1e2ecab82ba3844c8243a94fdeeaf978"
+hash = "df7578dec9524031fa500bbbd2684ce20a504590eb41953fb69cc6f332ac6c34"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -5762,7 +5762,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "1d8d8619175ef9b7ffd0dbbda791f2a6748986349718016869c9f243294a21d7"
+hash = "319a455539b57a918984785ad9a84fca5f590fe274303c931005fa2cd011ca00"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -6242,13 +6242,8 @@ hash = "9cd9217394c12d4027b3155fcf49e8a740437e364211835ea7541c67b8ddd10a"
 metafile = true
 
 [[files]]
-file = "mods/cc-tweaked-compat.pw.toml"
-hash = "93dc60ce16c90b4f731a56d09005df9e81face302569c9ac6af3f43e71789441"
-metafile = true
-
-[[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "76a175f859f5d051ffee34c3834925c637b762cc938c06d0655e378984e758f5"
+hash = "e42363c32c9b6323eea977283c928cec373bfc415534ec92e9c3367ee8c54256"
 metafile = true
 
 [[files]]

@@ -25,7 +25,7 @@ Os pilares dependem uns dos outros: a oficina pede cristal mágico, a guarda ped
 
 ## Jogue
 
-1. Baixe o `.zip` na aba **[Releases](https://github.com/FelipeBFranco/soberania/releases/latest)** (ou o `.mrpack`, para Modrinth App e Prism).
+1. Baixe o `.zip` na aba **[Releases](https://github.com/FelipeBFranco/soberania/releases/latest)**.
 2. No CurseForge App: **Criar perfil personalizado → Importar**, e escolha o arquivo.
 3. Reserve 12 GB de memória (10 se o PC tiver 16 GB) e abra o jogo.
 

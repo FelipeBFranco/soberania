@@ -1,0 +1,37 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.coracao.nome",
+ "description": "livro.soberania.coroa.coracao.desc",
+ "icon": {
+  "item": "soberania:coracao_do_reino"
+ },
+ "x": 1,
+ "y": -1,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:coracao_do_reino"
+   },
+   "title": "livro.soberania.coroa.coracao.0.title",
+   "text": "livro.soberania.coroa.coracao.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.coracao.1.title",
+   "text": "livro.soberania.coroa.coracao.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/diferente",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

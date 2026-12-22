@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "soberania:item/ampulheta_do_renascimento_1"
+ }
+}

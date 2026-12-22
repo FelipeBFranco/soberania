@@ -1,0 +1,31 @@
+{
+ "category": "mundo",
+ "name": "livro.soberania.mundo.explorar.nome",
+ "description": "livro.soberania.mundo.explorar.desc",
+ "icon": {
+  "item": "explorerscompass:explorerscompass"
+ },
+ "x": -1,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 0,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:image",
+   "images": [
+    "soberania:textures/gui/livro/gravura_noite.png"
+   ],
+   "border": false,
+   "title": "",
+   "text": "livro.soberania.mundo.explorar.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.explorar.1.title",
+   "text": "livro.soberania.mundo.explorar.1.text"
+  }
+ ],
+ "parents": []
+}

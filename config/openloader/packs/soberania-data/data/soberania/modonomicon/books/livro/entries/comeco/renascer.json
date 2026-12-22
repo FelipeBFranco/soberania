@@ -1,0 +1,47 @@
+{
+ "category": "comeco",
+ "name": "livro.soberania.comeco.renascer.nome",
+ "description": "livro.soberania.comeco.renascer.desc",
+ "icon": {
+  "item": "soberania:ampulheta_do_renascimento"
+ },
+ "x": -3,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:ampulheta_do_renascimento"
+   },
+   "title": "livro.soberania.comeco.renascer.0.title",
+   "text": "livro.soberania.comeco.renascer.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.renascer.1.title",
+   "text": "livro.soberania.comeco.renascer.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.renascer.2.title",
+   "text": "livro.soberania.comeco.renascer.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.renascer.3.title",
+   "text": "livro.soberania.comeco.renascer.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "comeco/bem_vindo",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

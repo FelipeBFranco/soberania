@@ -1,0 +1,29 @@
+{
+ "category": "mundo",
+ "name": "livro.soberania.mundo.chefes.nome",
+ "description": "livro.soberania.mundo.chefes.desc",
+ "icon": {
+  "item": "minecraft:wither_skeleton_skull"
+ },
+ "x": 1,
+ "y": 1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.chefes.0.title",
+   "text": "livro.soberania.mundo.chefes.0.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mundo/explorar",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

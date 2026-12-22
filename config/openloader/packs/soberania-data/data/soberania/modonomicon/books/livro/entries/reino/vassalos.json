@@ -1,0 +1,43 @@
+{
+ "category": "reino",
+ "name": "livro.soberania.reino.vassalos.nome",
+ "description": "livro.soberania.reino.vassalos.desc",
+ "icon": {
+  "item": "soberania:selo_de_vassalagem"
+ },
+ "x": 3,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:image",
+   "images": [
+    "soberania:textures/gui/livro/gravura_vassalos.png"
+   ],
+   "border": false,
+   "title": "",
+   "text": "livro.soberania.reino.vassalos.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.vassalos.1.title",
+   "text": "livro.soberania.reino.vassalos.1.text"
+  },
+  {
+   "type": "modonomicon:crafting_recipe",
+   "recipe_id_1": "soberania:ponte/selo_de_vassalagem",
+   "text": "livro.soberania.reino.vassalos.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "reino/nomear",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

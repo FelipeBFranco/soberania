@@ -1,0 +1,37 @@
+{
+ "category": "ferro",
+ "name": "livro.soberania.ferro.energia.nome",
+ "description": "livro.soberania.ferro.energia.desc",
+ "icon": {
+  "item": "mekanism:metallurgic_infuser"
+ },
+ "x": 1,
+ "y": 0,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "mekanism:metallurgic_infuser"
+   },
+   "title": "livro.soberania.ferro.energia.0.title",
+   "text": "livro.soberania.ferro.energia.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.energia.1.title",
+   "text": "livro.soberania.ferro.energia.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "ferro/create",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

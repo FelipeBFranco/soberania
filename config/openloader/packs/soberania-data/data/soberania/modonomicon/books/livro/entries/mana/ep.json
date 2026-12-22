@@ -1,0 +1,27 @@
+{
+ "category": "mana",
+ "name": "livro.soberania.mana.ep.nome",
+ "description": "livro.soberania.mana.ep.desc",
+ "icon": {
+  "item": "tensura:magic_stone"
+ },
+ "x": -1,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 0,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.ep.0.title",
+   "text": "livro.soberania.mana.ep.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.ep.1.title",
+   "text": "livro.soberania.mana.ep.1.text"
+  }
+ ],
+ "parents": []
+}

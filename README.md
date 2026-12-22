@@ -60,3 +60,7 @@ Pastas:
 
 Sempre a última versão de cada mod disponível para NeoForge 1.21.1. Atualizações são testadas no servidor antes de
 irem para uma release.
+
+## Créditos de arte
+
+As telas do Livro da Soberania partem das texturas do [Modonomicon](https://github.com/klikli-dev/modonomicon) (klikli-dev, Patchouli e Arcana), recoloridas e modificadas, sob a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br).

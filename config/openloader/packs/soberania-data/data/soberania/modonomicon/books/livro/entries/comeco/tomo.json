@@ -1,0 +1,32 @@
+{
+ "category": "comeco",
+ "name": "livro.soberania.comeco.tomo.nome",
+ "description": "livro.soberania.comeco.tomo.desc",
+ "icon": {
+  "item": "ars_nouveau:worn_notebook"
+ },
+ "x": 1,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "ars_nouveau:worn_notebook"
+   },
+   "title": "livro.soberania.comeco.tomo.0.title",
+   "text": "livro.soberania.comeco.tomo.0.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "comeco/bem_vindo",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

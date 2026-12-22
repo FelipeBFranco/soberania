@@ -1,0 +1,37 @@
+{
+ "category": "ferro",
+ "name": "livro.soberania.ferro.ae2.nome",
+ "description": "livro.soberania.ferro.ae2.desc",
+ "icon": {
+  "item": "ae2:controller"
+ },
+ "x": 3,
+ "y": 0,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "ae2:controller"
+   },
+   "title": "livro.soberania.ferro.ae2.0.title",
+   "text": "livro.soberania.ferro.ae2.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.ae2.1.title",
+   "text": "livro.soberania.ferro.ae2.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "ferro/energia",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

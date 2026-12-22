@@ -1,0 +1,45 @@
+{
+ "category": "reino",
+ "name": "livro.soberania.reino.oficios.nome",
+ "description": "livro.soberania.reino.oficios.desc",
+ "icon": {
+  "item": "soberania:peca_de_mestre"
+ },
+ "x": 1,
+ "y": 1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:peca_de_mestre"
+   },
+   "title": "livro.soberania.reino.oficios.0.title",
+   "text": "livro.soberania.reino.oficios.0.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:sigilo_arcano"
+   },
+   "title": "livro.soberania.reino.oficios.1.title",
+   "text": "livro.soberania.reino.oficios.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.oficios.2.title",
+   "text": "livro.soberania.reino.oficios.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "reino/colonia",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

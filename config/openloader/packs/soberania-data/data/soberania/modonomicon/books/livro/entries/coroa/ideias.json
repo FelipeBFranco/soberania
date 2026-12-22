@@ -1,0 +1,39 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.ideias.nome",
+ "description": "livro.soberania.coroa.ideias.desc",
+ "icon": {
+  "item": "minecraft:cake"
+ },
+ "x": 1,
+ "y": 1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.ideias.0.title",
+   "text": "livro.soberania.coroa.ideias.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.ideias.1.title",
+   "text": "livro.soberania.coroa.ideias.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.ideias.2.title",
+   "text": "livro.soberania.coroa.ideias.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/diferente",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

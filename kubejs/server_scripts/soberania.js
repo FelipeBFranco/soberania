@@ -152,3 +152,19 @@ ServerEvents.tags('item', event => {
 ServerEvents.loaded(event => {
   console.info('[soberania] scripts de servidor carregados')
 })
+
+// ─── Boas-vindas ─────────────────────────────────────────────────────────────
+// Livro e Ampulheta uma vez por jogador em cada mundo (também em mundos antigos, na primeira entrada depois de atualizar).
+PlayerEvents.loggedIn(event => {
+  let player = event.player, dados = event.server.persistentData, chave = 'soberania_boas_vindas_' + player.uuid
+  if (dados.getBoolean(chave)) return
+  dados.putBoolean(chave, true)
+  player.give('soberania:livro_da_soberania')
+  player.give('soberania:ampulheta_do_renascimento')
+  player.tell(Text.gold('Bem-vindo a Soberania! ').append(Text.white('Abra o ')).append(Text.lightPurple('Livro da Soberania')).append(Text.white(' que está na sua mochila: ele diz por onde começar.')))
+})
+
+// Perdeu o livro? Refaz barato. A Ampulheta não tem receita de propósito.
+ServerEvents.recipes(event => {
+  event.shapeless('soberania:livro_da_soberania', ['minecraft:book', 'minecraft:iron_ingot', 'tensura:low_quality_magic_crystal']).id('soberania:livro_da_soberania')
+})

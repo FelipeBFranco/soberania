@@ -1,0 +1,55 @@
+{
+ "name": "livro.soberania.nome",
+ "tooltip": "",
+ "generate_book_item": false,
+ "custom_book_item": "soberania:livro_da_soberania",
+ "model": "modonomicon:modonomicon_purple",
+ "display_mode": "node",
+ "page_display_mode": "double_page",
+ "auto_add_read_conditions": false,
+ "book_text_offset_x": 2,
+ "book_text_offset_width": -5,
+ "allow_open_book_with_invalid_links": true,
+ "default_title_color": 5910032,
+ "default_text_color": 2759740,
+ "book_content_texture": "soberania:textures/gui/livro/conteudo.png",
+ "book_overview_texture": "soberania:textures/gui/livro/marcadores.png",
+ "frame_texture": "soberania:textures/gui/livro/quadro.png",
+ "crafting_texture": "soberania:textures/gui/livro/receitas.png",
+ "top_frame_overlay": {
+  "texture": "modonomicon:textures/gui/book_frame_top_overlay.png",
+  "frame_width": 0,
+  "frame_height": 0,
+  "frame_x_offset": 0,
+  "frame_y_offset": 0,
+  "texture_width": 256,
+  "texture_height": 256
+ },
+ "bottom_frame_overlay": {
+  "texture": "modonomicon:textures/gui/book_frame_bottom_overlay.png",
+  "frame_width": 0,
+  "frame_height": 0,
+  "frame_x_offset": 0,
+  "frame_y_offset": 0,
+  "texture_width": 256,
+  "texture_height": 256
+ },
+ "left_frame_overlay": {
+  "texture": "modonomicon:textures/gui/book_frame_left_overlay.png",
+  "frame_width": 0,
+  "frame_height": 0,
+  "frame_x_offset": 0,
+  "frame_y_offset": 0,
+  "texture_width": 256,
+  "texture_height": 256
+ },
+ "right_frame_overlay": {
+  "texture": "modonomicon:textures/gui/book_frame_right_overlay.png",
+  "frame_width": 0,
+  "frame_height": 0,
+  "frame_x_offset": 0,
+  "frame_y_offset": 0,
+  "texture_width": 256,
+  "texture_height": 256
+ }
+}

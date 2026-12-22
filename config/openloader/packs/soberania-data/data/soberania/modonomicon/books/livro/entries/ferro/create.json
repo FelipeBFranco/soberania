@@ -1,0 +1,30 @@
+{
+ "category": "ferro",
+ "name": "livro.soberania.ferro.create.nome",
+ "description": "livro.soberania.ferro.create.desc",
+ "icon": {
+  "item": "create:water_wheel"
+ },
+ "x": -1,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 0,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "create:andesite_alloy"
+   },
+   "title": "livro.soberania.ferro.create.0.title",
+   "text": "livro.soberania.ferro.create.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.ferro.create.1.title",
+   "text": "livro.soberania.ferro.create.1.text"
+  }
+ ],
+ "parents": []
+}

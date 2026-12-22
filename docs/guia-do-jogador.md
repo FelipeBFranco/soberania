@@ -61,6 +61,18 @@ O que cada um abre:
 Também mudaram: Aparato de Encantamento (placas de ouro no lugar dos lingotes), Torre do Alquimista (leva Grama Hipokute)
 e Altar místico (leva um Cristal Mágico de Qualidade Média).
 
+## Livro da Soberania e Ampulheta do Renascimento
+
+Na primeira vez que você entra num mundo, dois itens aparecem na sua mochila:
+
+- **Livro da Soberania:** explica o pack, a primeira hora, a colônia, as máquinas, a magia e o que fazer depois. Perdeu?
+  Faça outro com um livro, um lingote de ferro e um Cristal Mágico de Baixa Qualidade.
+- **Ampulheta do Renascimento:** segure o botão direito por 3 segundos para apagar a vida atual e escolher raça e
+  habilidade de novo. São **duas vezes por jogador** em cada mundo. Você perde raça, habilidades, EP, magia e o ponto de
+  retorno da cama; itens, construções e a colônia ficam.
+
+O **Tomo Esfarrapado** que vem junto é só o manual do Ars Nouveau.
+
 ## Teclas que valem decorar
 
 O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. Dá para mudar tudo em Opções → Controles.

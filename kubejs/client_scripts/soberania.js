@@ -40,6 +40,17 @@ ItemEvents.modifyTooltips(event => {
     '§8Abre o que há de maior em cada pilar.'
   ])
 
+  event.add('soberania:livro_da_soberania', [
+    '§7Por onde começar, o que fazer e aonde chegar.',
+    '§8Clique com o botão direito para abrir.'
+  ])
+  event.add('soberania:ampulheta_do_renascimento', [
+    '§7Escolha de novo a sua raça e as suas habilidades. §6Duas vezes§7 por jogador.',
+    '§cApaga raça, habilidades, EP e o ponto de retorno.',
+    '§7Itens, colônia e missões ficam.',
+    '§8Segure o botão direito por 3 segundos.'
+  ])
+
   event.add('soberania:selo_de_vassalagem', [
     '§7Use num súdito que você nomeou, dentro da sua colônia.',
     '§7Ele jura lealdade e vai morar na Taverna como visitante;',

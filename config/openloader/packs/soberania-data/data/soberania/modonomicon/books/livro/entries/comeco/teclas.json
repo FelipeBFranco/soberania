@@ -1,0 +1,34 @@
+{
+ "category": "comeco",
+ "name": "livro.soberania.comeco.teclas.nome",
+ "description": "livro.soberania.comeco.teclas.desc",
+ "icon": {
+  "item": "minecraft:oak_sign"
+ },
+ "x": -1,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.teclas.0.title",
+   "text": "livro.soberania.comeco.teclas.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.teclas.1.title",
+   "text": "livro.soberania.comeco.teclas.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "comeco/bem_vindo",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

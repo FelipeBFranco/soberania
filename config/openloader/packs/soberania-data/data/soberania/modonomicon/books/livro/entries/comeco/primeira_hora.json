@@ -1,0 +1,50 @@
+{
+ "category": "comeco",
+ "name": "livro.soberania.comeco.primeira_hora.nome",
+ "description": "livro.soberania.comeco.primeira_hora.desc",
+ "icon": {
+  "item": "minecraft:clock"
+ },
+ "x": 1,
+ "y": 0,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.primeira_hora.0.title",
+   "text": "livro.soberania.comeco.primeira_hora.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.primeira_hora.1.title",
+   "text": "livro.soberania.comeco.primeira_hora.1.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "tensura:low_quality_magic_crystal"
+   },
+   "title": "livro.soberania.comeco.primeira_hora.2.title",
+   "text": "livro.soberania.comeco.primeira_hora.2.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "waystones:waystone"
+   },
+   "title": "livro.soberania.comeco.primeira_hora.3.title",
+   "text": "livro.soberania.comeco.primeira_hora.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "comeco/bem_vindo",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

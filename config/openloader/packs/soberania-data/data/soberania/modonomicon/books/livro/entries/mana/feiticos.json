@@ -1,0 +1,37 @@
+{
+ "category": "mana",
+ "name": "livro.soberania.mana.feiticos.nome",
+ "description": "livro.soberania.mana.feiticos.desc",
+ "icon": {
+  "item": "ars_nouveau:novice_spell_book"
+ },
+ "x": 1,
+ "y": 1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.feiticos.0.title",
+   "text": "livro.soberania.mana.feiticos.0.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "ars_nouveau:novice_spell_book"
+   },
+   "title": "livro.soberania.mana.feiticos.1.title",
+   "text": "livro.soberania.mana.feiticos.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mana/ep",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

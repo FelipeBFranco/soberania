@@ -1,0 +1,36 @@
+{
+ "category": "reino",
+ "name": "livro.soberania.reino.nomear.nome",
+ "description": "livro.soberania.reino.nomear.desc",
+ "icon": {
+  "item": "minecraft:name_tag"
+ },
+ "x": 1,
+ "y": -1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "tensura:goblin",
+   "name": "livro.soberania.reino.nomear.0.name",
+   "text": "livro.soberania.reino.nomear.0.text",
+   "scale": 0.8
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.nomear.1.title",
+   "text": "livro.soberania.reino.nomear.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "reino/colonia",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "livro.soberania.comeco.nome",
+ "icon": {
+  "item": "soberania:livro_da_soberania"
+ },
+ "sort_number": 0,
+ "display_mode": "node",
+ "background": "soberania:textures/gui/livro/fundo_comeco.png",
+ "background_width": 512,
+ "background_height": 512,
+ "max_scroll_x": 512,
+ "max_scroll_y": 512,
+ "background_parallax_layers": [
+  {
+   "background": "soberania:textures/gui/livro/fundo_comeco.png",
+   "speed": 0.35
+  },
+  {
+   "background": "soberania:textures/gui/livro/fagulhas_longe.png",
+   "speed": 0.7
+  },
+  {
+   "background": "soberania:textures/gui/livro/fagulhas_perto.png",
+   "speed": 1.4
+  }
+ ],
+ "entry_textures": "soberania:textures/gui/livro/nos.png",
+ "show_category_button": true,
+ "entry_to_open": "comeco/bem_vindo",
+ "open_entry_to_open_only_once": true
+}

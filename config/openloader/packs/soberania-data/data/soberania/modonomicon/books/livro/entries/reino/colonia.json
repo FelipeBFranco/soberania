@@ -1,0 +1,36 @@
+{
+ "category": "reino",
+ "name": "livro.soberania.reino.colonia.nome",
+ "description": "livro.soberania.reino.colonia.desc",
+ "icon": {
+  "item": "minecolonies:blockhuttownhall"
+ },
+ "x": -1,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 0,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:image",
+   "images": [
+    "soberania:textures/gui/livro/gravura_reino.png"
+   ],
+   "border": false,
+   "title": "",
+   "text": "livro.soberania.reino.colonia.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.colonia.1.title",
+   "text": "livro.soberania.reino.colonia.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.colonia.2.title",
+   "text": "livro.soberania.reino.colonia.2.text"
+  }
+ ],
+ "parents": []
+}

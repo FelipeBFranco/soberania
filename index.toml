@@ -6242,13 +6242,8 @@ hash = "9cd9217394c12d4027b3155fcf49e8a740437e364211835ea7541c67b8ddd10a"
 metafile = true
 
 [[files]]
-file = "mods/cc-tweaked-compat.pw.toml"
-hash = "93dc60ce16c90b4f731a56d09005df9e81face302569c9ac6af3f43e71789441"
-metafile = true
-
-[[files]]
 file = "mods/cc-tweaked.pw.toml"
-hash = "76a175f859f5d051ffee34c3834925c637b762cc938c06d0655e378984e758f5"
+hash = "e42363c32c9b6323eea977283c928cec373bfc415534ec92e9c3367ee8c54256"
 metafile = true
 
 [[files]]

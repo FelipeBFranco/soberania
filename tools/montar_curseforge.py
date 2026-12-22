@@ -8,9 +8,9 @@ sys.stdout.reconfigure(encoding='utf-8')
 R = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); os.chdir(R)
 campo = lambda t, k: (re.search(rf'^{k} = "?([^"\n]*)"?', t, re.M) or [None, None])[1]
 mapa = json.load(open('tools/curseforge-mapa.json', encoding='utf-8')); pack = open('pack.toml', encoding='utf-8').read(); v = campo(pack, 'version')
-arquivos, fora, ruins = [], [], []
+arquivos, fora, ruins, links = [], [], [], {}
 for f in sorted(glob.glob('mods/*.pw.toml')):
-    t = open(f, encoding='utf-8').read(); jar = campo(t, 'filename')
+    t = open(f, encoding='utf-8').read(); jar = campo(t, 'filename'); links[jar] = campo(t, 'url')
     if 'metadata:curseforge' in t: par = [int(campo(t, 'project-id')), int(campo(t, 'file-id'))]
     else: par = mapa.get(jar)
     if par: arquivos.append((jar, *par))
@@ -22,6 +22,8 @@ def confere(a):
 if '--sem-conferir' not in sys.argv:
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(6) as ex: ruins = [r for r in ex.map(confere, arquivos) if r]
+# Arquivo que o CurseForge ainda não entrega (em análise ou retirado) vai dentro do zip, se tivermos de onde baixar.
+for r in [r for r in ruins if r[3] is None and links[r[0]]]: ruins.remove(r); arquivos.remove(r[:3]); fora.append((r[0], links[r[0]]))
 assert not ruins, f'arquivos que não batem no CurseForge: {ruins}'
 assert len({p for _, p, _ in arquivos}) == len(arquivos), 'projeto repetido'
 m = {'minecraft': {'version': campo(pack, 'minecraft'), 'modLoaders': [{'id': 'neoforge-' + campo(pack, 'neoforge'), 'primary': True}]}, 'manifestType': 'minecraftModpack', 'manifestVersion': 1,

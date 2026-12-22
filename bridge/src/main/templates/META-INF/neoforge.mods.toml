@@ -33,7 +33,7 @@ config="${mod_id}.mixins.json"
 [[dependencies.${mod_id}]]
     modId="minecolonies"
     type="required"
-    versionRange="[1.1.1405,)"
+    versionRange="[1.1.1448,)"
     ordering="AFTER"
     side="BOTH"
 

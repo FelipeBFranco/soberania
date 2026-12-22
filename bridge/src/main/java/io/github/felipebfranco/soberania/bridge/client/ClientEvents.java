@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.client;
 
 import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
+import com.mojang.blaze3d.vertex.PoseStack;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.util.Mth;
@@ -27,6 +28,7 @@ public final class ClientEvents {
         ClientVassals.mirror(citizen, standIn);
         EntityRenderer<? super LivingEntity> renderer = ClientVassals.minecraft().getEntityRenderDispatcher().getRenderer(standIn);
         event.getPoseStack().pushPose();
+        undoCitizenHeight(event.getPoseStack(), citizen);
         try {
             renderer.render(standIn, Mth.lerp(partialTick, citizen.yRotO, citizen.getYRot()), partialTick,
                 event.getPoseStack(), event.getMultiBufferSource(), event.getPackedLight());
@@ -36,6 +38,13 @@ public final class ClientEvents {
         } finally {
             event.getPoseStack().popPose();
         }
+    }
+
+    /** RenderBipedCitizen stretches the pose by the citizen's random height before this event; the monster keeps its own size. */
+    private static void undoCitizenHeight(PoseStack pose, AbstractEntityCitizen citizen) {
+        if (citizen.getCitizenDataView() == null) return;
+        float height = (float) citizen.getCitizenDataView().getHeightModifier();
+        if (height > 0) pose.scale(1, 1 / height, 1);
     }
 
     @SubscribeEvent

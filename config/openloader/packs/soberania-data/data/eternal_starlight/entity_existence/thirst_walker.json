@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:thirst_walker",
+  "max_aura": 1600,
+  "min_aura": 960,
+  "max_magicule": 2400,
+  "min_magicule": 1400,
+  "spiritualHealth": 120
+}

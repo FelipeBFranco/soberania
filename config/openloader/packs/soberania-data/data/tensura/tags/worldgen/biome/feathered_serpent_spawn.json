@@ -4,6 +4,10 @@
     {
       "id": "#c:is_mountain",
       "required": false
+    },
+    {
+      "id": "regions_unexplored:spires",
+      "required": false
     }
   ]
 }

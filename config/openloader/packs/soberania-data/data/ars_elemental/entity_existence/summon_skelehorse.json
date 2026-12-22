@@ -1,0 +1,8 @@
+{
+  "type": "ars_elemental:summon_skelehorse",
+  "max_aura": 250,
+  "min_aura": 140,
+  "max_magicule": 380,
+  "min_magicule": 200,
+  "spiritualHealth": 106
+}

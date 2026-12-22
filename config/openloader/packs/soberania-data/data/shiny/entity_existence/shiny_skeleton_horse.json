@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_skeleton_horse",
+  "min_magicule": 234,
+  "max_magicule": 286,
+  "min_aura": 126,
+  "max_aura": 154,
+  "spiritualHealth": 40
+}

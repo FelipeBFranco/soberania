@@ -1,0 +1,8 @@
+{
+  "type": "ad_astra:pygro",
+  "max_aura": 1300,
+  "min_aura": 790,
+  "max_magicule": 2000,
+  "min_magicule": 1200,
+  "spiritualHealth": 72
+}

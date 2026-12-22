@@ -1,0 +1,8 @@
+{
+  "type": "creeperoverhaul:cave_creeper",
+  "max_aura": 910,
+  "min_aura": 540,
+  "max_magicule": 1400,
+  "min_magicule": 820,
+  "spiritualHealth": 75
+}

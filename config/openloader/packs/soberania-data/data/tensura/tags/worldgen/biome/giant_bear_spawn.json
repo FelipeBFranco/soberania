@@ -8,6 +8,22 @@
     {
       "id": "#c:is_forest",
       "required": false
+    },
+    {
+      "id": "integrateddynamics:meneglin",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_woodland",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:frozen_pine_taiga",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:cold_deciduous_forest",
+      "required": false
     }
   ]
 }

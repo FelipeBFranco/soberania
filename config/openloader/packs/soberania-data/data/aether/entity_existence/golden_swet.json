@@ -1,0 +1,8 @@
+{
+  "type": "aether:golden_swet",
+  "max_aura": 80,
+  "min_aura": 40,
+  "max_magicule": 120,
+  "min_magicule": 70,
+  "spiritualHealth": 24
+}

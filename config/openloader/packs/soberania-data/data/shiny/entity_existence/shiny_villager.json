@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_villager",
+  "min_magicule": 1170,
+  "max_magicule": 1430,
+  "min_aura": 630,
+  "max_aura": 770,
+  "spiritualHealth": 89
+}

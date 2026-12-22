@@ -8,6 +8,10 @@
     {
       "id": "#c:is_outer_end_island",
       "required": false
+    },
+    {
+      "id": "regions_unexplored:tropics",
+      "required": false
     }
   ]
 }

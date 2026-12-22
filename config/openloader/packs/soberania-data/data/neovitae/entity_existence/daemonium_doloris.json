@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_doloris",
+  "max_aura": 10900,
+  "min_aura": 6600,
+  "max_magicule": 16400,
+  "min_magicule": 9800,
+  "spiritualHealth": 600
+}

@@ -1,0 +1,6 @@
+{
+  "pneumaticcraft.config.common.integration.curios_aerial_interface_access": "Curios: acesso ao espaço da Interface aérea",
+  "pneumaticcraft.gui.tooltip.jackhammer.speedcapped.true": "Impedir quebra instantânea: LIGADO",
+  "pneumaticcraft.gui.tooltip.jackhammer.speedcapped.false": "Impedir quebra instantânea: DESLIGADO",
+  "programmingPuzzle.pneumaticcraft.condition_dimension.name": "Condição: dimensão"
+}

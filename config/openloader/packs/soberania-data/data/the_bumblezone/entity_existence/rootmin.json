@@ -1,0 +1,8 @@
+{
+  "type": "the_bumblezone:rootmin",
+  "max_aura": 600,
+  "min_aura": 360,
+  "max_magicule": 910,
+  "min_magicule": 540,
+  "spiritualHealth": 40
+}

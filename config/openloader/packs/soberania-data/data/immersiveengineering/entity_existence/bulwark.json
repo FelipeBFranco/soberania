@@ -1,0 +1,8 @@
+{
+  "type": "immersiveengineering:bulwark",
+  "min_magicule": 3510,
+  "max_magicule": 4290,
+  "min_aura": 1890,
+  "max_aura": 2310,
+  "spiritualHealth": 155
+}

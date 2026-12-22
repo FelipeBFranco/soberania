@@ -1,0 +1,8 @@
+{
+  "type": "yungscavebiomes:ice_cube",
+  "max_aura": 1300,
+  "min_aura": 760,
+  "max_magicule": 1900,
+  "min_magicule": 1100,
+  "spiritualHealth": 96
+}

@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_horde_creeper",
+  "max_aura": 190,
+  "min_aura": 110,
+  "max_magicule": 290,
+  "min_magicule": 170,
+  "spiritualHealth": 40
+}

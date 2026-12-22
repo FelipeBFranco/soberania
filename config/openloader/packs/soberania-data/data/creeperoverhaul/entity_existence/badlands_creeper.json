@@ -1,0 +1,8 @@
+{
+  "type": "creeperoverhaul:badlands_creeper",
+  "max_aura": 1000,
+  "min_aura": 630,
+  "max_magicule": 1600,
+  "min_magicule": 940,
+  "spiritualHealth": 90
+}

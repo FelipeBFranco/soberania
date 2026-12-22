@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_endermite",
+  "min_magicule": 1580,
+  "max_magicule": 1931,
+  "min_aura": 850,
+  "max_aura": 1040,
+  "spiritualHealth": 104
+}

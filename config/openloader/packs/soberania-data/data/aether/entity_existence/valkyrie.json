@@ -1,0 +1,8 @@
+{
+  "type": "aether:valkyrie",
+  "max_aura": 2500,
+  "min_aura": 1500,
+  "max_magicule": 3700,
+  "min_magicule": 2200,
+  "spiritualHealth": 150
+}

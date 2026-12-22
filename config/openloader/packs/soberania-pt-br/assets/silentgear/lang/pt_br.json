@@ -1,0 +1,15 @@
+{
+  "block.silentgear.paint_mixer": "Misturador de tinta",
+  "container.silentgear.paint_mixer": "Misturador de tinta",
+  "item.silentgear.mod_kit.can_paint_and_remove": "Pode %1$s e %2$s peças deste tipo",
+  "item.silentgear.mod_kit.can_paint_or_remove": "Pode %s peças deste tipo",
+  "item.silentgear.mod_kit.no_actions": "Não é possível modificar peças deste tipo",
+  "item.silentgear.mod_kit.paint": "pintar",
+  "item.silentgear.mod_kit.remove": "remover",
+  "item.silentgear.paint": "Tinta",
+  "item.silentgear.paint.color": "Cor: %s",
+  "silentgear.configuration.allow_conversion_recipes": "Permitir receitas de conversão",
+  "silentgear.configuration.compounds": "Compostos (ligas)",
+  "silentgear.configuration.crude_mixer": "Misturador bruto",
+  "silentgear.configuration.property_multiplier": "Multiplicador de propriedades"
+}

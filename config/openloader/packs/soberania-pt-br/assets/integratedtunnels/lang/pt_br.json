@@ -1,0 +1,15 @@
+{
+  "gui.integratedtunnels.partsettings.channel.interface.pasted": "canal da interface",
+  "aspect.aspecttypes.integratedtunnels.boolean.world.matchblock": "Corresponder bloco",
+  "aspect.aspecttypes.integratedtunnels.boolean.world.matchblock.info": "Corresponde à forma de item do bloco em vez dos itens dropados.",
+  "aspect.aspecttypes.integratedtunnels.integer.player.rightclickduration": "Duração do clique direito",
+  "aspect.aspecttypes.integratedtunnels.integer.player.rightclickduration.info": "Número de ticks em que o botão direito fica pressionado.",
+  "aspect.aspecttypes.integratedtunnels.boolean.player.networkinventory": "Inventário da rede",
+  "aspect.aspecttypes.integratedtunnels.boolean.player.networkinventory.info": "Se a rede fica disponível como inventário do jogador.",
+  "aspect.aspecttypes.integratedtunnels.boolean.passiveioignorefilter": "Interação passiva ignora filtro",
+  "aspect.aspecttypes.integratedtunnels.boolean.passiveioignorefilter.info": "Se qualquer coisa sempre pode ser inserida ou extraída da rede.",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.export": "Exportar espaço de item para entidades",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.export.info": "Exporta itens para o espaço indicado das entidades à frente. -1 é qualquer espaço, -2 ou menos é nenhum.",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.import": "Importar espaço de item de entidades",
+  "aspect.integratedtunnels.write.integer.world.entity.item.slot.import.info": "Importa itens do espaço indicado das entidades à frente. -1 é qualquer espaço, -2 ou menos é nenhum."
+}

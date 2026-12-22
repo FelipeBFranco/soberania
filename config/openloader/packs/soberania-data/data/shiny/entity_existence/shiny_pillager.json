@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_pillager",
+  "min_magicule": 3276,
+  "max_magicule": 4004,
+  "min_aura": 1764,
+  "max_aura": 2156,
+  "spiritualHealth": 150
+}

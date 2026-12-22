@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:tiny_creteor",
+  "max_aura": 360,
+  "min_aura": 210,
+  "max_magicule": 540,
+  "min_magicule": 320,
+  "spiritualHealth": 40
+}

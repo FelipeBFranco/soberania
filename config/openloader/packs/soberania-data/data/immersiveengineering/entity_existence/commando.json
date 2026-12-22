@@ -1,0 +1,8 @@
+{
+  "type": "immersiveengineering:commando",
+  "min_magicule": 2340,
+  "max_magicule": 2860,
+  "min_aura": 1260,
+  "max_aura": 1540,
+  "spiritualHealth": 126
+}

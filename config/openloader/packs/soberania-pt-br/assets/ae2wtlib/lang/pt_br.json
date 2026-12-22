@@ -1,0 +1,5 @@
+{
+  "gui.ae2wtlib.current_terminal": "Terminal atual: %s",
+  "gui.ae2wtlib.terminal_empty": "Este terminal não contém outros terminais",
+  "ae2wtlib.configuration.always_show_terminal_selector": "Sempre mostrar o seletor de terminal universal"
+}

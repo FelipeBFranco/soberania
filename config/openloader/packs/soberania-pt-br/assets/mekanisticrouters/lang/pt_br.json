@@ -1,0 +1,15 @@
+{
+  "mekanisticrouters.guiText.popup.chemical.direction": "§a§nDireção da transferência§r\n\nAqui você controla se o roteador empurra o químico para o tanque ou puxa o químico do tanque.",
+  "mekanisticrouters.guiText.popup.chemical.maxTransfer": "§a§nTransferência máxima§r\n\nÉ a quantidade máxima de químico que o roteador tentará transferir em uma operação.\n\nA taxa de transferência ainda é limitada pelo número de Melhorias de transferência química no roteador e pela taxa de transferência do tanque externo (se houver). Então considere este número um limite, não uma meta.",
+  "mekanisticrouters.itemText.chemical.maxTransfer": "Taxa de químico: até %s mB / operação",
+  "mekanisticrouters.guiText.tooltip.chemicalTransferTooltip": "§bTransferência química máxima\nMáximo (em mB) que se tentará transferir em uma operação.\nAinda é limitado pela taxa de transferência geral do roteador (melhorias de transferência química e de velocidade)",
+  "item.mekanisticrouters.chemical_module_mk2": "Módulo químico Mk2",
+  "item.mekanisticrouters.chemical_module_mk1": "Módulo químico Mk1",
+  "item.mekanisticrouters.chemical_refill_module": "Módulo de recarga química",
+  "item.mekanisticrouters.chemical_upgrade": "Melhoria de transferência química",
+  "mekanisticrouters.itemText.usage.item.chemical_upgrade": "Aumenta a quantidade de fluido que um roteador pode transferir (em cada direção) em %d mB/tick",
+  "mekanisticrouters.itemText.usage.item.chemical_module_mk1": "Transfere químicos para dentro ou fora do roteador, de/para um bloco adjacente na direção do módulo.\n• O buffer do roteador precisa ter um item recipiente de químico.",
+  "mekanisticrouters.itemText.usage.item.chemical_module_mk2": "Transfere químicos para dentro ou fora do roteador, de/para qualquer bloco próximo.\n• O buffer do roteador precisa ter um item recipiente de químico.\n• Pode transferir de/para tanques.",
+  "mekanisticrouters.itemText.usage.item.chemical_refill_module": "Recarrega sem fio os itens recipientes de químico (como mochilas a jato) no inventário do jogador.",
+  "mekanisticrouters.guiText.popup.chemical_refill.control": "§a§CMódulo de recarga química§r\n\nAqui você pode definir: \n- Com qual parte do inventário do jogador interagir.\n\nO filtro controla quais itens podem receber químicos deste módulo."
+}

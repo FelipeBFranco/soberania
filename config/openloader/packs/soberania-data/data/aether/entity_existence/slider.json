@@ -1,0 +1,8 @@
+{
+  "type": "aether:slider",
+  "max_aura": 55200,
+  "min_aura": 36000,
+  "max_magicule": 82800,
+  "min_magicule": 54000,
+  "spiritualHealth": 880
+}

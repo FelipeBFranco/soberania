@@ -1,0 +1,7 @@
+{
+  "artifacts.config.client.showArtifactsOnPlayers.description.0": "Se os artefatos vestidos devem ser exibidos nos jogadores",
+  "artifacts.config.client.showArtifactsOnPlayers.description.1": "Esta opção de configuração é puramente do lado do cliente; não altera o que os outros jogadores veem",
+  "artifacts.config.client.showArtifactsOnPlayers.title": "Mostrar artefatos nos jogadores",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.description": "Se o Cachecol da invisibilidade deve impedir que todos os efeitos de status gerem partículas",
+  "artifacts.config.items.scarf_of_invisibility.hidesEffectParticles.title": "Oculta partículas de efeito"
+}

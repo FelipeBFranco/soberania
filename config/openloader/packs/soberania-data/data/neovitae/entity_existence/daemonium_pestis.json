@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_pestis",
+  "max_aura": 1500,
+  "min_aura": 930,
+  "max_magicule": 2300,
+  "min_magicule": 1400,
+  "spiritualHealth": 90
+}

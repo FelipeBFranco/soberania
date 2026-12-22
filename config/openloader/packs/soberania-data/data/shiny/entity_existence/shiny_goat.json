@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_goat",
+  "min_magicule": 152,
+  "max_magicule": 186,
+  "min_aura": 82,
+  "max_aura": 100,
+  "spiritualHealth": 32
+}

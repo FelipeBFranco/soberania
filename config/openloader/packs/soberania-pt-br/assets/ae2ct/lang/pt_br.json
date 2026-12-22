@@ -1,0 +1,20 @@
+{
+  "gui.ae2ct.CraftingTreeTitle": "Árvore de criação",
+  "gui.ae2ct.ShowTree": "Mostrar árvore de criação",
+  "gui.ae2ct.OutputAmount": "criando: %s",
+  "gui.ae2ct.InputAmount": "necessário: %s",
+  "gui.ae2ct.MiddenAmount": "usando: %s",
+  "gui.ae2ct.CraftingAmount": "criando: %s",
+  "gui.ae2ct.MissingAmount": "faltando: %s",
+  "gui.ae2ct.StoredAmount": "armazenado: %s",
+  "gui.ae2ct.Screenshot": "Captura de tela",
+  "gui.ae2ct.CraftingTreeSettingTitle": "Configuração",
+  "gui.ae2ct.Setting": "Configuração",
+  "gui.ae2ct.UseCompactTreeCheckbox": "usar árvore de criação compacta (beta)",
+  "gui.ae2ct.ScreenShotShowCountCheckbox": "captura de tela mostra a quantidade",
+  "ae2ct.screenshot.noready": "A captura de tela ainda não está pronta, tente novamente mais tarde",
+  "ae2ct.screenshot.exception": "Falha nas capturas de tela, motivo: %s",
+  "ae2ct.openscreen.plannull": "Aguardando o cálculo de confirmação da criação ser concluído",
+  "gui.ae2ct.ShowMissingOnly": "Mostrar apenas os faltantes",
+  "gui.ae2ct.ShowMissingOnlyByDefault": "mostrar apenas os faltantes por padrão"
+}

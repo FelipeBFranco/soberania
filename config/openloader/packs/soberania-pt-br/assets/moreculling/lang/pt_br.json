@@ -1,0 +1,16 @@
+{
+  "moreculling.config.category.leaves": "Culling de folhas",
+  "moreculling.config.category.item_frame": "Culling de molduras",
+  "moreculling.config.option.dontCull": "Não ocultar",
+  "moreculling.config.option.dontCull.tooltip": "Adicione o ID do bloco aqui para impedir o culling dele. Por exemplo, minecraft:bamboo",
+  "moreculling.config.option.rainCulling": "Culling de chuva/neve",
+  "moreculling.config.option.rainCulling.tooltip": "Faz frustum culling de chuva/neve",
+  "moreculling.config.option.beaconBeamCulling": "Culling do feixe do sinalizador",
+  "moreculling.config.option.beaconBeamCulling.tooltip": "Faz frustum culling dos feixes de sinalizador",
+  "moreculling.config.option.entityModelCulling": "Culling de modelos de entidades",
+  "moreculling.config.option.entityModelCulling.tooltip": "Só ajuda se a sua GPU for o gargalo e a CPU tiver alguma folga de desempenho!",
+  "moreculling.config.option.paintingCulling": "Culling de pinturas",
+  "moreculling.config.option.paintingCulling.tooltip": "Oculta as faces traseiras e internas da pintura",
+  "moreculling.config.option.endGatewayCulling": "Culling do portal de acesso do End",
+  "moreculling.config.option.endGatewayCulling.tooltip": "Permite que outros blocos façam culling contra portais de acesso do End"
+}

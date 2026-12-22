@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_slime",
+  "max_aura": 150,
+  "min_aura": 90,
+  "max_magicule": 230,
+  "min_magicule": 140,
+  "spiritualHealth": 60
+}

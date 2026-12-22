@@ -1,0 +1,15 @@
+{
+  "block.extendedae.vacuum_interface": "Interface ME de vácuo",
+  "gui.extendedae.tag_storage_bus.whitelist.tooltip": "Digite aqui as tags permitidas",
+  "gui.extendedae.tag_storage_bus.blacklist.tooltip": "Digite aqui as tags bloqueadas",
+  "gui.extendedae.vacuum_interface": "Interface ME de vácuo",
+  "gui.extendedae.vacuum_interface.render_enable": "Mostrar área de trabalho",
+  "gui.extendedae.vacuum_interface.render_disable": "Ocultar área de trabalho",
+  "gui.extendedae.vacuum_interface.urgent": "Velocidade rápida",
+  "gui.extendedae.vacuum_interface.normal": "Velocidade normal",
+  "gui.extendedae.vacuum_interface.set_work_area": "Configurar área",
+  "gui.extendedae.vacuum_interface.size_config": "Alcance de trabalho (X Y Z)",
+  "gui.extendedae.vacuum_interface.offset_config": "Deslocamento (X Y Z)",
+  "gui.extendedae.network_status.highlight_hint": "Shift+clique para destacar",
+  "chat.network_status.highlight": "%sx %s agora estão destacados no mundo"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_hunt_skeleton",
+  "max_aura": 200,
+  "min_aura": 120,
+  "max_magicule": 300,
+  "min_magicule": 180,
+  "spiritualHealth": 60
+}

@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:luminofish",
+  "max_aura": 250,
+  "min_aura": 150,
+  "max_magicule": 370,
+  "min_magicule": 220,
+  "spiritualHealth": 40
+}

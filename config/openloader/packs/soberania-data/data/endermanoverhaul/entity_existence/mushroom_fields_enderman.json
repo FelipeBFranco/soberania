@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:mushroom_fields_enderman",
+  "max_aura": 730,
+  "min_aura": 440,
+  "max_magicule": 1100,
+  "min_magicule": 650,
+  "spiritualHealth": 120
+}

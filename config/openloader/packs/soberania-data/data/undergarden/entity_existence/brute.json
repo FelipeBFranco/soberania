@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:brute",
+  "max_aura": 530,
+  "min_aura": 320,
+  "max_magicule": 790,
+  "min_magicule": 480,
+  "spiritualHealth": 60
+}

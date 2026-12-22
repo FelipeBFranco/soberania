@@ -1,0 +1,8 @@
+{
+  "type": "aether:sun_spirit",
+  "max_aura": 69000,
+  "min_aura": 45000,
+  "max_magicule": 103500,
+  "min_magicule": 67500,
+  "spiritualHealth": 1100
+}

@@ -1,0 +1,13 @@
+{
+  "block.modularbees.me_beehive_export": "Escotilha de exportação ME de colmeia",
+  "block.modularbees.me_centrifuge_export": "Escotilha de exportação ME de centrífuga",
+  "block.modularbees.me_centrifuge_import": "Escotilha de importação ME de centrífuga",
+  "modularbees.gui.me_export.filter_enable": "Filtro ativado",
+  "modularbees.gui.me_export.filter_disable": "Filtro desativado",
+  "modularbees.gui.me_export.whitelist": "Modo lista branca",
+  "modularbees.gui.me_export.blacklist": "Modo lista negra",
+  "modularbees.gui.me_import.config": "Configuração",
+  "modularbees.gui.me_import.storage": "Armazenamento",
+  "config.jade.plugin_modularbees.grid_node_state": "Estado da rede AE2 (ModularBees)",
+  "config.jade.plugin_modularbees.power_storage": "Estado de energia AE2 (ModularBees)"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "ars_nouveau:wilden_guardian",
+  "max_aura": 1200,
+  "min_aura": 750,
+  "max_magicule": 1900,
+  "min_magicule": 1100,
+  "spiritualHealth": 75
+}

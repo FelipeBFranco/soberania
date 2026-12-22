@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_skeleton",
+  "max_aura": 250,
+  "min_aura": 150,
+  "max_magicule": 380,
+  "min_magicule": 230,
+  "spiritualHealth": 90
+}

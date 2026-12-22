@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_wither_skeleton",
+  "min_magicule": 3686,
+  "max_magicule": 4504,
+  "min_aura": 1984,
+  "max_aura": 2426,
+  "spiritualHealth": 159
+}

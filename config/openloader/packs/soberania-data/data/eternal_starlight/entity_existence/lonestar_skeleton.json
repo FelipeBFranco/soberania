@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:lonestar_skeleton",
+  "max_aura": 900,
+  "min_aura": 540,
+  "max_magicule": 1400,
+  "min_magicule": 810,
+  "spiritualHealth": 60
+}

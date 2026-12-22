@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:rotwalker",
+  "max_aura": 1700,
+  "min_aura": 1000,
+  "max_magicule": 2600,
+  "min_magicule": 1600,
+  "spiritualHealth": 120
+}

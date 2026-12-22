@@ -1,0 +1,12 @@
+{
+  "gui.refinedstorage.grid.cmd_click_to_autocraft": "CMD + clique para autocraftar",
+  "gui.refinedstorage.crafting_grid.press_shift_cmd_to_only_show_items_used_in_crafting": "Pressione SHIFT + CMD para mostrar apenas os itens usados na receita.",
+  "gui.refinedstorage.priority.storage_help.click_to_modify_insert_extract_priority": "Clique para alterar a prioridade de inserção/extração.",
+  "gui.refinedstorage.priority.storage_help.ctrl_click_to_modify_insert_priority": "Pressione CTRL + clique para alterar a prioridade de inserção.",
+  "gui.refinedstorage.priority.storage_help.cmd_click_to_modify_insert_priority": "Pressione CMD + clique para alterar a prioridade de inserção.",
+  "gui.refinedstorage.priority.storage_help.alt_click_to_modify_extract_priority": "Pressione ALT + clique para alterar a prioridade de extração.",
+  "item.refinedstorage.controller.not_needed_because_energy_is_not_required": "O Refined Storage está configurado para funcionar sem energia. Este dispositivo não é necessário e não terá efeito - está mostrado aqui apenas como informação.",
+  "item.refinedstorage.regulator_upgrade.cleared_configuration": "Configuração limpa.",
+  "text.autoconfig.refinedstorage.option.requireEnergy": "Exigir energia",
+  "text.autoconfig.refinedstorage.option.requireEnergy.tooltip": "Se redes e itens exigem energia para funcionar. Se falso, as redes não precisam de um Controlador para funcionar."
+}

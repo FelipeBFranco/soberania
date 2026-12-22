@@ -3,7 +3,7 @@
 
 # Soberania: Ferro e Mana
 
-> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Needs 8 to 10 GB of memory. The shader seen in the images is not included.
+> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Almost 500 mods; needs 12 GB of memory. The shader seen in the images is not included.
 
 **Você reencarna fraco, num mundo hostil. Termina com uma coroa.**
 
@@ -14,19 +14,20 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 - **Governar um reino de verdade.** No MineColonies, cada morador tem casa, ofício e rotina. Você decide o que construir.
 - **Dar nome a monstros e fazer deles o seu povo.** Um goblin, um orc ou um lobo que você nomeou pode jurar vassalagem. Ele se muda para a sua cidade com a **própria aparência** e as **habilidades** que já tinha. Quem faz isso é o *Soberania Bridge*, mod criado para este pack.
 - **Evoluir como em Tensura.** Escolha uma raça, junte habilidades, enfrente chefes e desperte.
-- **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics.
-- **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism.
-- **Explorar.** Biomas novos, a Floresta do Crepúsculo, masmorras e chefes que cobram caro e pagam bem.
+- **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics, e ainda Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech e os foguetes do Ad Astra.
+- **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas do Astral Sorcery.
+- **Explorar.** Biomas novos, Aether, Undergarden, a Floresta do Crepúsculo, a Lua, masmorras, dragões e chefes que cobram caro e pagam bem.
 
 ## O que ele tem de diferente
 
 - **Um pilar precisa do outro.** A Prensa Mecânica leva cristal mágico, a torre da guarda leva metal, a universidade leva magia. O tooltip avisa quando a receita mudou.
+- **Quase 500 mods que conversam.** A primeira máquina de cada família pede uma peça do Ferreiro da sua colônia; o que produz sem parar pede um Coração do Reino.
 - **Um minério, um lingote.** Metais repetidos de mods diferentes foram unificados.
 - **Pronto para jogar.** As teclas já vêm organizadas para um mod não brigar com o outro.
 
 ## Antes de jogar
 
-- Reserve de **8 a 10 GB de memória** e escolha o idioma **Português (Brasil)**.
+- Reserve **12 GB de memória** (10 se o PC tiver 16 GB) e escolha o idioma **Português (Brasil)**.
 - **Estado:** em desenvolvimento, já jogável. O livro de missões cobre as Eras 0 e I, e o balanceamento continua. Faça cópia do seu mundo antes de atualizar.
 - As imagens usam o *Complementary Reimagined*. O Iris vem no pack, **o shader não**.
 

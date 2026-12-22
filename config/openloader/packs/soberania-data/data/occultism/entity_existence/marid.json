@@ -1,0 +1,8 @@
+{
+  "type": "occultism:marid",
+  "max_aura": 52400,
+  "min_aura": 34200,
+  "max_magicule": 78700,
+  "min_magicule": 51300,
+  "spiritualHealth": 660
+}

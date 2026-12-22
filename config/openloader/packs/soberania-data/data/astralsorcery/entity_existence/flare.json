@@ -1,0 +1,8 @@
+{
+  "type": "astralsorcery:flare",
+  "max_aura": 40,
+  "min_aura": 20,
+  "max_magicule": 50,
+  "min_magicule": 30,
+  "spiritualHealth": 20
+}

@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_mooshroom",
+  "min_magicule": 35,
+  "max_magicule": 43,
+  "min_aura": 19,
+  "max_aura": 23,
+  "spiritualHealth": 20
+}

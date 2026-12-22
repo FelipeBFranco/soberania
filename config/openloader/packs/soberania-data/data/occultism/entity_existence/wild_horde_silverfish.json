@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_horde_silverfish",
+  "max_aura": 240,
+  "min_aura": 150,
+  "max_magicule": 360,
+  "min_magicule": 220,
+  "spiritualHealth": 40
+}

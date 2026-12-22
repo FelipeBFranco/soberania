@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_wolf",
+  "min_magicule": 1287,
+  "max_magicule": 1573,
+  "min_aura": 693,
+  "max_aura": 847,
+  "spiritualHealth": 94
+}

@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_phantom",
+  "min_magicule": 2398,
+  "max_magicule": 2932,
+  "min_aura": 1292,
+  "max_aura": 1579,
+  "spiritualHealth": 128
+}

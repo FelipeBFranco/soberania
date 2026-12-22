@@ -1,0 +1,8 @@
+{
+  "type": "ars_elemental:flashjack_entity",
+  "max_aura": 990,
+  "min_aura": 590,
+  "max_magicule": 1500,
+  "min_magicule": 890,
+  "spiritualHealth": 108
+}

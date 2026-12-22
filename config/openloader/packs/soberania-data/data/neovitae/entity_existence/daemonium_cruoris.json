@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_cruoris",
+  "max_aura": 1500,
+  "min_aura": 900,
+  "max_magicule": 2200,
+  "min_magicule": 1300,
+  "spiritualHealth": 90
+}

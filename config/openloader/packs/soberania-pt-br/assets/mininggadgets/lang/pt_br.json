@@ -1,0 +1,9 @@
+{
+  "item.mininggadgets.upgrade_battery_creative": "Melhoria: bateria criativa",
+  "item.mininggadgets.upgrade_size_2": "Melhoria: 5x5",
+  "item.mininggadgets.upgrade_size_3": "Melhoria: 7x7",
+  "mininggadgets.tooltip.screen.sizemode.auto": "Automático",
+  "mininggadgets.tooltip.screen.sizemode.normal": "Modo normal",
+  "mininggadgets.tooltip.screen.sizemode.pathway": "2 para baixo (caminhos)",
+  "tooltop.mininggadgets.size": "Permite minerar com um raio de mineração maior"
+}

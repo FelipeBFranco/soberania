@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_wither",
+  "min_magicule": 17608,
+  "max_magicule": 21522,
+  "min_aura": 9482,
+  "max_aura": 11589,
+  "spiritualHealth": 347
+}

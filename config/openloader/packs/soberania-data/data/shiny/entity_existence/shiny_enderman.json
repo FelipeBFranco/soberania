@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_enderman",
+  "min_magicule": 2699,
+  "max_magicule": 3299,
+  "min_aura": 1453,
+  "max_aura": 1776,
+  "spiritualHealth": 136
+}

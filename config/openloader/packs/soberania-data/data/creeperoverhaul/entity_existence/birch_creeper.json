@@ -1,0 +1,8 @@
+{
+  "type": "creeperoverhaul:birch_creeper",
+  "max_aura": 770,
+  "min_aura": 460,
+  "max_magicule": 1200,
+  "min_magicule": 690,
+  "spiritualHealth": 60
+}

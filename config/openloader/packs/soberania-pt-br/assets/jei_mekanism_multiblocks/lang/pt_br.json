@@ -1,0 +1,21 @@
+{
+  "text.jei_mekanism_multiblocks.enter": "Entrar",
+  "text.jei_mekanism_multiblocks.example": "Exemplo",
+  "text.jei_mekanism_multiblocks.preview": "Prévia",
+  "text.jei_mekanism_multiblocks.preview.layers": "Camadas: %1$s/%2$s",
+  "text.jei_mekanism_multiblocks.specs.target_energy": "Energia alvo",
+  "text.jei_mekanism_multiblocks.result.pcs_production": "Produção de PCS",
+  "text.jei_mekanism_multiblocks.result.energy_per_polonium": "Energia por polônio",
+  "text.jei_mekanism_multiblocks.result.antimatter_per_polonium": "Antimatéria por polônio",
+  "text.jei_mekanism_multiblocks.result.required_heater_usage": "Uso necessário do aquecedor",
+  "text.jei_mekanism_multiblocks.result.required_laser_energy": "Energia de laser necessária",
+  "text.jei_mekanism_multiblocks.result.energy_rate": "Taxa de energia",
+  "text.jei_mekanism_multiblocks.result.merge_time": "Tempo de fusão",
+  "text.jei_mekanism_multiblocks.tooltip.max_damage_ticks": "Tempo de 0%% a 100%% de dano: %s",
+  "text.jei_mekanism_multiblocks.tooltip.required_heater_usage.plain": "No bioma de planície: %s",
+  "text.jei_mekanism_multiblocks.tooltip.required_heater_usage.coldest": "No bioma mais frio: %s",
+  "text.jei_mekanism_multiblocks.tooltip.required_heater_usage.hottest": "No bioma mais quente: %s",
+  "text.jei_mekanism_multiblocks.tooltip.heater_near_and_1_sink_1": "'%1$s' precisa ser colocado",
+  "text.jei_mekanism_multiblocks.tooltip.heater_near_and_1_sink_2": "bem ao lado de '%2$s'",
+  "text.jei_mekanism_multiblocks.tooltip.click_to_simulate": "Clique para simular '%s'"
+}

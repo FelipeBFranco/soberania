@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:warped_forest_enderman",
+  "max_aura": 2000,
+  "min_aura": 1200,
+  "max_magicule": 3100,
+  "min_magicule": 1800,
+  "spiritualHealth": 150
+}

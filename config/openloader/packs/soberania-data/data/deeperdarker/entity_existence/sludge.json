@@ -1,0 +1,8 @@
+{
+  "type": "deeperdarker:sludge",
+  "max_aura": 880,
+  "min_aura": 530,
+  "max_magicule": 1300,
+  "min_magicule": 790,
+  "spiritualHealth": 48
+}

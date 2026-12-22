@@ -1,0 +1,6 @@
+{
+  "entity.railcraft.bed_minecart": "Vagonete com cama",
+  "item.railcraft.bed_minecart": "Vagonete com cama",
+  "key.railcraft.bed_minecart.sleep": "Dormir no Vagonete com cama",
+  "tips.railcraft.bed_minecart.keys": "Pressione %s para desmontar, %s para dormir"
+}

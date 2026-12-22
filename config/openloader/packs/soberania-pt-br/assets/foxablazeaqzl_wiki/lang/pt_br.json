@@ -1,0 +1,8 @@
+{
+  "foxablazeaqzl_wiki.menu.skill_intro": "Arquivo de habilidades",
+  "foxablazeaqzl_wiki.menu.adventure_archive": "Arquivo de aventuras",
+  "foxablazeaqzl_wiki.menu.item_archive": "Arquivo de itens",
+  "foxablazeaqzl_wiki.placeholder": "Espaço reservado",
+  "foxablazeaqzl_wiki.command.missing_skills.success": "%s habilidades sem wiki exportadas para %s",
+  "foxablazeaqzl_wiki.command.missing_skills.failure": "Falha ao exportar as habilidades sem wiki para %s"
+}

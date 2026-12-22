@@ -1,0 +1,8 @@
+{
+  "type": "variantsandventures:murk",
+  "max_aura": 660,
+  "min_aura": 400,
+  "max_magicule": 990,
+  "min_magicule": 590,
+  "spiritualHealth": 48
+}

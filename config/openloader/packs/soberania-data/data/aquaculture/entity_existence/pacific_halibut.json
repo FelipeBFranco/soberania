@@ -1,0 +1,8 @@
+{
+  "type": "aquaculture:pacific_halibut",
+  "max_aura": 40,
+  "min_aura": 20,
+  "max_magicule": 70,
+  "min_magicule": 40,
+  "spiritualHealth": 20
+}

@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_drowned",
+  "min_magicule": 1930,
+  "max_magicule": 2360,
+  "min_aura": 1040,
+  "max_aura": 1270,
+  "spiritualHealth": 115
+}

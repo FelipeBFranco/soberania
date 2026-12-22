@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:necromancy_summon_skeleton",
+  "max_aura": 110,
+  "min_aura": 70,
+  "max_magicule": 160,
+  "min_magicule": 100,
+  "spiritualHealth": 75
+}

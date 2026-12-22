@@ -1,0 +1,21 @@
+{
+  "_comment": "Interface",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync": "Sincronizar busca do JEI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync.info": "Sincroniza a caixa de busca com o JEI.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync": "Sincronizar busca do EMI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync.info": "Sincroniza a caixa de busca com o EMI.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync": "Sincronizar busca do REI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync.info": "Sincroniza a caixa de busca com o REI.",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable": "Itens autofabricáveis",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable_partial": "Itens parcialmente autofabricáveis",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.missing": "Itens faltando",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info": "Ctrl+clique para autofabricar",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info_cmd": "Cmd+clique para autofabricar",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.error.title": "Erro na tarefa de fabricação",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.started_only": "Autofabricação iniciada",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.failed_only": "Autofabricação falhou",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.title.mixed": "Falha parcial na autofabricação",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.started_only": "Autofabricação iniciada para %s",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.failed_only": "A autofabricação falhou para %s",
+  "gui.integratedterminalscompat.terminal_storage.crafting_job.summary.mixed": "Autofabricação iniciada para %s, mas falhou para %s"
+}

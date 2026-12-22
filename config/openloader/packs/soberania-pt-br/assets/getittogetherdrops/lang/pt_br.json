@@ -1,0 +1,6 @@
+{
+  "getittogetherdrops.configuration.checkY": "Verificar Y",
+  "getittogetherdrops.configuration.checkY.tooltip": "Use true se quiser que os itens largados também verifiquem acima e abaixo deles; use false se não (\"false\" é o comportamento original).",
+  "getittogetherdrops.configuration.radius": "Raio",
+  "getittogetherdrops.configuration.radius.tooltip": "O raio (em blocos) que os itens largados verificam ao redor em busca de outros itens para se juntar (\"0.5\" é o comportamento original)."
+}

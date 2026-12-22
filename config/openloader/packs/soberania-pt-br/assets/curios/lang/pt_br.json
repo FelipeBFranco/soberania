@@ -1,0 +1,13 @@
+{
+  "curios.tooltip.inactive": "Slot inativo",
+  "commands.curios.drop.success": "Itens largados no slot %s de %s",
+  "commands.curios.dropAll.success": "Itens largados em todos os slots de %s",
+  "commands.curios.replace.success": "Slot %s de %s substituído por %s",
+  "curios.modifiers.slots.plus": "+%s %s slot",
+  "curios.modifiers.slots.plus.multiple": "+%s %s slots",
+  "curios.modifiers.slots.take": "%s %s slot",
+  "curios.modifiers.slots.take.multiple": "%s %s slots",
+  "gui.curios.toggle.cosmetics": "Alternar cosméticos",
+  "gui.curios.page": "Página %d / %d",
+  "curios.networking.failed": "Falha de rede do Curios"
+}

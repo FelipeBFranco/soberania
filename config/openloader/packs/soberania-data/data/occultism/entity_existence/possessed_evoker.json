@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_evoker",
+  "max_aura": 320,
+  "min_aura": 190,
+  "max_magicule": 480,
+  "min_magicule": 290,
+  "spiritualHealth": 126
+}

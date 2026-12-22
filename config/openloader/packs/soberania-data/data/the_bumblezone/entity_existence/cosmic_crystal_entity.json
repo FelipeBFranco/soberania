@@ -1,0 +1,8 @@
+{
+  "type": "the_bumblezone:cosmic_crystal_entity",
+  "max_aura": 1100,
+  "min_aura": 630,
+  "max_magicule": 1600,
+  "min_magicule": 950,
+  "spiritualHealth": 180
+}

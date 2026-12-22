@@ -8,6 +8,14 @@
     {
       "id": "#c:is_forest",
       "required": false
+    },
+    {
+      "id": "integrateddynamics:meneglin",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:ashen_woodland",
+      "required": false
     }
   ]
 }

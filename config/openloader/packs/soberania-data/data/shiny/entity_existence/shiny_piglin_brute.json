@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_piglin_brute",
+  "min_magicule": 7664,
+  "max_magicule": 9366,
+  "min_aura": 4126,
+  "max_aura": 5044,
+  "spiritualHealth": 229
+}

@@ -1,0 +1,13 @@
+{
+  "akashictome.misc.shift_for_info": "§7Segure §bSHIFT§7 para mais informações",
+  "akashictome.configuration.Allow all items to be added": "Permitir adicionar todos os itens",
+  "akashictome.configuration.Whitelisted Items": "Itens na lista de permissões",
+  "akashictome.configuration.Blacklisted Mods": "Mods bloqueados",
+  "akashictome.configuration.Mod Aliases": "Apelidos de mods",
+  "akashictome.configuration.Hide Book Render": "Ocultar renderização do livro",
+  "akashictome.configuration.Whitelisted Names": "Nomes na lista de permissões",
+  "akashictome.configuration.Blacklisted Items": "Itens bloqueados",
+  "item.akashictome.tome": "Tomo dos Guias",
+  "akashictome.sudo_name": "Tomo dos Guias (%s)",
+  "akashictome.click_morph": "Shift + botão direito para trocar"
+}

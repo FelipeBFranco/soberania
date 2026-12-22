@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:rotbeast",
+  "max_aura": 5400,
+  "min_aura": 3300,
+  "max_magicule": 8100,
+  "min_magicule": 4900,
+  "spiritualHealth": 240
+}

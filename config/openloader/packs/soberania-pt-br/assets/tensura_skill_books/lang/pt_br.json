@@ -27,5 +27,8 @@
   "message.tensura_skill_books.already_has": "Você já tem esta habilidade: %s",
   "message.tensura_skill_books.missing_skill_id": "Este livro de estudo não tem habilidade.",
   "message.tensura_skill_books.invalid_skill": "Este livro aponta para uma habilidade inválida ou que não se aprende por livro: %s",
-  "message.tensura_skill_books.random_disabled": "%s está desativado na configuração."
+  "message.tensura_skill_books.random_disabled": "%s está desativado na configuração.",
+  "message.tensura_skill_books.random_empty": "Nenhuma habilidade %s disponível.",
+  "message.tensura_skill_books.random_success": "Habilidade aprendida: %s",
+  "jer.tensura_skill_books.configured_loot": "Saque configurado"
 }

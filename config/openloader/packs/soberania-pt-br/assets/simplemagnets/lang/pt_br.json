@@ -1,0 +1,9 @@
+{
+  "simplemagnets.item.basicmagnet": "Ímã",
+  "simplemagnets.item.advancedmagnet": "Ímã avançado",
+  "simplemagnets.block.basic_demagnetization_coil": "Bobina de desmagnetização",
+  "simplemagnets.block.advanced_demagnetization_coil": "Bobina de desmagnetização avançada",
+  "simplemagnets.gui.demagnetization_coil.show_range": "Destacar área: %s",
+  "simplemagnets.gui.demagnetization_coil.show_range.on": "Verdadeiro",
+  "simplemagnets.gui.demagnetization_coil.show_range.off": "Falso"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "ad_astra:martian_raptor",
+  "max_aura": 1600,
+  "min_aura": 960,
+  "max_magicule": 2400,
+  "min_magicule": 1400,
+  "spiritualHealth": 78
+}

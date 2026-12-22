@@ -21,6 +21,16 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mundo.dimensoes.1.title",
    "text": "livro.soberania.mundo.dimensoes.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dimensoes.2.title",
+   "text": "livro.soberania.mundo.dimensoes.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dimensoes.3.title",
+   "text": "livro.soberania.mundo.dimensoes.3.text"
   }
  ],
  "parents": [

@@ -1,0 +1,8 @@
+{
+  "type": "neovitae:daemonium_fervidis",
+  "max_aura": 9200,
+  "min_aura": 5500,
+  "max_magicule": 13800,
+  "min_magicule": 8300,
+  "spiritualHealth": 450
+}

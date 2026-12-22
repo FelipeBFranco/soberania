@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:aethersent_golem",
+  "max_aura": 1400,
+  "min_aura": 820,
+  "max_magicule": 2100,
+  "min_magicule": 1200,
+  "spiritualHealth": 120
+}

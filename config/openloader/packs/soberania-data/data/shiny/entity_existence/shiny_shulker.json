@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_shulker",
+  "min_magicule": 1755,
+  "max_magicule": 2145,
+  "min_aura": 945,
+  "max_aura": 1155,
+  "spiritualHealth": 110
+}

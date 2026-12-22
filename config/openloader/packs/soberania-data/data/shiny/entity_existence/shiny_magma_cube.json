@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_magma_cube",
+  "min_magicule": 1228,
+  "max_magicule": 1502,
+  "min_aura": 662,
+  "max_aura": 809,
+  "spiritualHealth": 92
+}

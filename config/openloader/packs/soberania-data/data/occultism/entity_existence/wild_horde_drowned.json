@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_horde_drowned",
+  "max_aura": 310,
+  "min_aura": 190,
+  "max_magicule": 470,
+  "min_magicule": 280,
+  "spiritualHealth": 90
+}

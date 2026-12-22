@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_elder_guardian",
+  "max_aura": 1700,
+  "min_aura": 1000,
+  "max_magicule": 2500,
+  "min_magicule": 1500,
+  "spiritualHealth": 480
+}

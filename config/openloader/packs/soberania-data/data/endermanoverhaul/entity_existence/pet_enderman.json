@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:pet_enderman",
+  "max_aura": 1100,
+  "min_aura": 670,
+  "max_magicule": 1700,
+  "min_magicule": 1000,
+  "spiritualHealth": 120
+}

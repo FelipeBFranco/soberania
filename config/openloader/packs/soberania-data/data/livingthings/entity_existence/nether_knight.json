@@ -1,0 +1,8 @@
+{
+  "type": "livingthings:nether_knight",
+  "max_aura": 9700,
+  "min_aura": 5800,
+  "max_magicule": 14500,
+  "min_magicule": 8700,
+  "spiritualHealth": 540
+}

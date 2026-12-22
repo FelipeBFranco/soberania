@@ -1,0 +1,8 @@
+{
+  "type": "deeperdarker:sculk_leech",
+  "max_aura": 220,
+  "min_aura": 130,
+  "max_magicule": 330,
+  "min_magicule": 200,
+  "spiritualHealth": 40
+}

@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:end_islands_enderman",
+  "max_aura": 5300,
+  "min_aura": 3200,
+  "max_magicule": 7900,
+  "min_magicule": 4800,
+  "spiritualHealth": 240
+}

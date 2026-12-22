@@ -1,0 +1,8 @@
+{
+  "type": "eternal_starlight:boarwarf",
+  "max_aura": 160,
+  "min_aura": 80,
+  "max_magicule": 230,
+  "min_magicule": 130,
+  "spiritualHealth": 60
+}

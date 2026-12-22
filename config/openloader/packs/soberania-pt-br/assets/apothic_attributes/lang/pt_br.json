@@ -1,0 +1,6 @@
+{
+  "attribute.name.player.entity_interaction_range.desc": "Até que distância você pode interagir com entidades, em blocos.",
+  "attribute.name.generic.gravity.desc": "Aceleração em direção ao chão, em blocos/s²",
+  "attribute.name.player.block_interaction_range.desc": "Até que distância você pode interagir com blocos, em blocos.",
+  "attribute.name.generic.step_height.desc": "Quantos blocos você pode subir sem pular."
+}

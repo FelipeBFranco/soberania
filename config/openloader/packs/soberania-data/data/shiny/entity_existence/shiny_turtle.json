@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_turtle",
+  "min_magicule": 23,
+  "max_magicule": 29,
+  "min_aura": 13,
+  "max_aura": 15,
+  "spiritualHealth": 20
+}

@@ -1,0 +1,8 @@
+{
+  "type": "occultism:wild_silverfish",
+  "max_aura": 220,
+  "min_aura": 130,
+  "max_magicule": 330,
+  "min_magicule": 200,
+  "spiritualHealth": 90
+}

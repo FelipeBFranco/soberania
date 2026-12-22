@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_illusioner",
+  "min_magicule": 9360,
+  "max_magicule": 11440,
+  "min_aura": 5040,
+  "max_aura": 6160,
+  "spiritualHealth": 253
+}

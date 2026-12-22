@@ -1,0 +1,8 @@
+{
+  "type": "immersiveengineering:fusilier",
+  "min_magicule": 1638,
+  "max_magicule": 2002,
+  "min_aura": 882,
+  "max_aura": 1078,
+  "spiritualHealth": 106
+}

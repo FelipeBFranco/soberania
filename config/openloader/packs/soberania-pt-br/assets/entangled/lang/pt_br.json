@@ -1,0 +1,7 @@
+{
+  "entangled.block.block": "Bloco entrelaçado",
+  "entangled.item.item": "Vinculador entrelaçado",
+  "entangled.entangled_binder.unknown_dimension": "O vinculador está ligado à dimensão desconhecida '%s'!",
+  "entangled.waila.invalid_block": "Bloco inválido '%s'!",
+  "config.jade.plugin_entangled.entangled_block_component": "Bloco entrelaçado"
+}

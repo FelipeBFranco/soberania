@@ -1,0 +1,8 @@
+{
+  "type": "undergarden:nargoyle",
+  "max_aura": 960,
+  "min_aura": 580,
+  "max_magicule": 1400,
+  "min_magicule": 870,
+  "spiritualHealth": 45
+}

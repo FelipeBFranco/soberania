@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:crimson_forest_enderman",
+  "max_aura": 1700,
+  "min_aura": 1000,
+  "max_magicule": 2600,
+  "min_magicule": 1500,
+  "spiritualHealth": 90
+}

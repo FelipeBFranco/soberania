@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:cave_enderman",
+  "max_aura": 1800,
+  "min_aura": 1100,
+  "max_magicule": 2600,
+  "min_magicule": 1600,
+  "spiritualHealth": 120
+}

@@ -1,0 +1,8 @@
+{
+  "type": "occultism:possessed_endermite",
+  "max_aura": 90,
+  "min_aura": 50,
+  "max_magicule": 130,
+  "min_magicule": 80,
+  "spiritualHealth": 40
+}

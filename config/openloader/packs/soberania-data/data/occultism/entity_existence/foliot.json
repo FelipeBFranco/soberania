@@ -1,0 +1,8 @@
+{
+  "type": "occultism:foliot",
+  "max_aura": 430,
+  "min_aura": 260,
+  "max_magicule": 650,
+  "min_magicule": 390,
+  "spiritualHealth": 60
+}

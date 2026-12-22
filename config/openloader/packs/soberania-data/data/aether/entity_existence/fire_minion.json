@@ -1,0 +1,8 @@
+{
+  "type": "aether:fire_minion",
+  "max_aura": 2800,
+  "min_aura": 1600,
+  "max_magicule": 4100,
+  "min_magicule": 2500,
+  "spiritualHealth": 120
+}

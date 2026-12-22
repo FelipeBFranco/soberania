@@ -1,0 +1,8 @@
+{
+  "type": "draconicevolution:draconic_guardian",
+  "max_aura": 138000,
+  "min_aura": 90000,
+  "max_magicule": 207000,
+  "min_magicule": 135000,
+  "spiritualHealth": 1500
+}

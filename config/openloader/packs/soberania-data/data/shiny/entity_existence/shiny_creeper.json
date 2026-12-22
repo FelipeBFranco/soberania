@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_creeper",
+  "min_magicule": 2632,
+  "max_magicule": 3218,
+  "min_aura": 1418,
+  "max_aura": 1733,
+  "spiritualHealth": 134
+}

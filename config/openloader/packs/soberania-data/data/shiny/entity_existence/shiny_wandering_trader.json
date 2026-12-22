@@ -1,0 +1,8 @@
+{
+  "type": "shiny:shiny_wandering_trader",
+  "min_magicule": 1462,
+  "max_magicule": 1788,
+  "min_aura": 788,
+  "max_aura": 963,
+  "spiritualHealth": 100
+}

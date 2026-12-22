@@ -1,0 +1,8 @@
+{
+  "type": "variantsandventures:thicket",
+  "max_aura": 940,
+  "min_aura": 560,
+  "max_magicule": 1400,
+  "min_magicule": 850,
+  "spiritualHealth": 60
+}

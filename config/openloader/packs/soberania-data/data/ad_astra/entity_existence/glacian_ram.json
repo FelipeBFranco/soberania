@@ -1,0 +1,8 @@
+{
+  "type": "ad_astra:glacian_ram",
+  "max_aura": 100,
+  "min_aura": 50,
+  "max_magicule": 150,
+  "min_magicule": 80,
+  "spiritualHealth": 32
+}

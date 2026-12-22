@@ -1,0 +1,6 @@
+{
+  "text.entityculling.forceDisplayCulling": "Forçar culling de entidades display",
+  "text.entityculling.forceDisplayCulling.tooltip": "Quando ligado, entidades display sem caixa delimitadora recebem uma padrão para o culling. Pode melhorar o desempenho em mapas/servidores que não as configuram direito, mas pode causar falhas visuais.",
+  "text.entityculling.solidLeaves": "Folhas sólidas",
+  "text.entityculling.solidLeaves.tooltip": "Quando ligado, as folhas são tratadas como sólidas no culling. Pode melhorar o desempenho em florestas, mas também causar falhas visuais. Útil se 'Folhas transparentes' estiver desligado ou com um pacote de recursos de folhas volumosas."
+}

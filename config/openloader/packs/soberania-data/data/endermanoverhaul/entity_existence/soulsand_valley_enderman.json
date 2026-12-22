@@ -1,0 +1,8 @@
+{
+  "type": "endermanoverhaul:soulsand_valley_enderman",
+  "max_aura": 1900,
+  "min_aura": 1200,
+  "max_magicule": 2900,
+  "min_magicule": 1700,
+  "spiritualHealth": 90
+}

@@ -1,0 +1,7 @@
+{
+  "gui.appflux.flux_accessor.fast_mode": "Modo rápido",
+  "gui.appflux.flux_accessor.io_mode": "Modo E/S",
+  "gui.appflux.flux_accessor.input_mode": "Somente entrada",
+  "gui.appflux.flux_accessor.output_mode": "Somente saída",
+  "gui.appflux.flux_accessor.input_output_mode": "Entrada e saída"
+}

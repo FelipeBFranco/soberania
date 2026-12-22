@@ -1,0 +1,8 @@
+{
+  "type": "aether:flying_cow",
+  "max_aura": 70,
+  "min_aura": 40,
+  "max_magicule": 110,
+  "min_magicule": 60,
+  "spiritualHealth": 20
+}

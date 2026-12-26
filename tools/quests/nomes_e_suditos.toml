@@ -1,0 +1,192 @@
+titulo = "Nomes e Súditos"
+grupo = "tensura"
+icone = "minecraft:name_tag"
+ordem = 20
+prefixo = "31"
+era = 0
+modo = "flexible"
+
+[[q]]
+nome = "regra_do_nome"
+ramo = "Fazer súditos"
+titulo = "Quem se curva"
+sub = "Existe etiqueta para isso"
+texto = [
+  "Um monstro só aceita nome de quem respeita. Deixe-o com &emenos de 25% da vida&r, mire nele e aperte &eN&r. Se você for cem vezes mais forte, ele nem espera a surra.",
+  "",
+  "O nome se paga em &bMagicules&r, e o preço sobe com o EP do bicho. Faltou saldo, faltou súdito.",
+  "",
+  "&7Dica: bata com arma fraca no fim da luta. Súdito morto não assina nada.&r",
+]
+depende = ["era0:um_nome"]
+tarefas = ["marcar Bater, parar, nomear"]
+premios = ["xp 15", "item minecraft:lead 2"]
+
+[[q]]
+nome = "tres_jeitos"
+ramo = "Fazer súditos"
+titulo = "Subjugar, Evoluir ou Dotar"
+sub = "Quanto de você vai junto com o nome"
+texto = [
+  "Na tela do nome há três escolhas. &bSubjugar&r custa metade do EP do alvo em Magicules. &bEvoluir&r custa uma vez e meia, com uma chance em cinco de encolher o seu máximo para sempre. &bDotar&r custa nove vezes e faz um campeão; aí a chance de perda é de metade.",
+  "",
+  "Um rei escolhe poucos campeões, e escolhe bem.",
+  "",
+  "&7Dica: comece por Subjugar. Guarde o Dotar para quem vai ficar com você até o fim.&r",
+]
+depende = ["regra_do_nome"]
+tarefas = ["marcar Vou escolher com calma"]
+premios = ["xp 15", "item tensura:medium_quality_magic_crystal"]
+
+[[q]]
+nome = "domador"
+ramo = "Fazer súditos"
+titulo = "Domador de Monstros"
+sub = "O primeiro da fila"
+texto = [
+  "Traga um &bmonstro&r de Tensura para o seu lado, do jeito que preferir: pela comida, pela força ou pela fama.",
+  "",
+  "Súdito luta por você, fica mais forte com você e, com o papel certo, vira gente da sua colônia.",
+]
+depende = ["regra_do_nome"]
+tarefas = ["avanco tensura:monster_tamer"]
+premios = ["xp 40", "item minecraft:cooked_beef 16"]
+forma = "hexagon"
+
+[[q]]
+nome = "slime"
+ramo = "Raças do reino"
+titulo = "Ele não é um slime mau"
+sub = "Todo mundo começa pequeno"
+texto = [
+  "Slimes aceitam &bcristal mágico&r como quem aceita doce. Ofereça até um deles gostar de você.",
+  "",
+  "Parece pouco. Neste mundo, já teve slime que virou rei.",
+]
+depende = ["domador"]
+tarefas = ["avanco tensura:tamed_a_slime"]
+premios = ["xp 40", "item tensura:low_quality_magic_crystal 8"]
+
+[[q]]
+nome = "slime_cresce"
+ramo = "Raças do reino"
+titulo = "Cresça, meu filho"
+sub = "Aumente o teto do estábulo"
+texto = [
+  "O &bNúcleo de Slime&r cai do Slime Supermassivo. Dê um ao seu slime domesticado e ele cresce.",
+  "",
+  "O dono do núcleo tem mais de cinquenta mil EP e pula em cima de quem discorda. Volte aqui quando tiver exército.",
+]
+depende = ["slime"]
+tarefas = ["avanco tensura:grow_a_slime"]
+premios = ["xp 100", "item tensura:slime_chunk 16", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "lobo"
+ramo = "Raças do reino"
+titulo = "Ouçam-me, Lobos Temíveis"
+sub = "Convença o líder e leve a alcateia"
+texto = [
+  "O &bLobo Temível&r anda em bando em quase todo campo, floresta e montanha. O bando segue o &blíder&r: nomeie ele e os que estiverem por perto vêm junto.",
+  "",
+  "Uma alcateia no portão é o alarme mais barato que existe.",
+  "",
+  "&7Dica: ele tem cerca de quatro mil EP. Para subjugar, chegue com uns dois mil Magicules cheios.&r",
+]
+depende = ["domador"]
+tarefas = ["avanco tensura:hear_me_direwolves"]
+premios = ["xp 75", "item minecraft:beef 32", "trouxa"]
+forma = "diamond"
+
+[[q]]
+nome = "goblin"
+ramo = "Raças do reino"
+titulo = "A aldeia goblin"
+sub = "Pequenos, medrosos e muito trabalhadores"
+texto = [
+  "Goblins montam &baldeias&r em florestas e savanas. São fracos sozinhos, e é por isso que respeitam tanto quem os protege.",
+  "",
+  "Encontre uma aldeia e ganhe um goblin. Com nome, ele rende mais do que o tamanho promete.",
+  "",
+  "&7Dica: a Bússola do Explorador aponta para a aldeia. Procure por goblin.&r",
+]
+depende = ["domador"]
+tarefas = ["avanco soberania:suditos/goblin"]
+premios = ["xp 50", "item minecraft:bread 32"]
+
+[[q]]
+nome = "orc"
+ramo = "Raças do reino"
+titulo = "Fome de deserto"
+sub = "Ele come por três e carrega por cinco"
+texto = [
+  "&bOrcs&r vivem em desertos e ermos, onde comida é lenda. Força eles têm. Falta quem dê rumo e jantar.",
+  "",
+  "Traga um orc para o seu lado.",
+]
+depende = ["domador"]
+tarefas = ["avanco soberania:suditos/orc"]
+premios = ["xp 50", "item minecraft:baked_potato 32"]
+
+[[q]]
+nome = "lagarto"
+ramo = "Raças do reino"
+titulo = "Orgulho de pântano"
+sub = "Fale baixo e bata certo"
+texto = [
+  "O povo &bHomem-Lagarto&r mora em pântanos e não se ajoelha para qualquer um: um guerreiro deles passa dos cinco mil EP.",
+  "",
+  "Conquiste um. Para subjugar, reserve uns quatro mil Magicules.",
+]
+depende = ["domador"]
+tarefas = ["avanco soberania:suditos/homem_lagarto"]
+premios = ["xp 75", "item minecraft:cooked_salmon 32"]
+
+[[q]]
+nome = "soberano"
+ramo = "Raças do reino"
+titulo = "&6Soberano dos Monstros&r"
+sub = "Cinco povos, uma bandeira"
+texto = [
+  "Lobo, slime, goblin, orc e lagarto. Povos que se matavam na semana passada e agora dividem a mesma cozinha. A briga continua, mas é pela última batata.",
+  "",
+  "Tenha um súdito de cada um dos &6cinco povos&r. Isso também libera o esquema do &bConjunto das Trevas&r na forja.",
+]
+depende = ["slime", "lobo", "goblin", "orc", "lagarto"]
+tarefas = ["avanco tensura:ruler_of_monster"]
+premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "bolsa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "selo"
+ramo = "Do monstro ao cidadão"
+titulo = "Selo de Vassalagem"
+sub = "Papel, ouro, tinta e um pouco de alma"
+texto = [
+  "Súdito te segue. &bVassalo&r mora com você. A diferença é um pedaço de papel com cera.",
+  "",
+  "Faça um &bSelo de Vassalagem&r. Cada receita rende dois, porque o segundo é sempre para quem você não esperava.",
+]
+depende = ["domador", "era1:taverna"]
+tarefas = ["item soberania:selo_de_vassalagem"]
+premios = ["xp 40", "item minecraft:gold_ingot 4"]
+
+[[q]]
+nome = "juramento"
+ramo = "Do monstro ao cidadão"
+titulo = "&6O juramento&r"
+sub = "Só neste reino monstro paga imposto"
+texto = [
+  "Leve um monstro &enomeado&r para dentro da colônia, com a Taverna pronta, e use o Selo nele. Ele jura lealdade e vai esperar na &bTaverna&r. Contrate-o lá, como qualquer visitante.",
+  "",
+  "Ele trabalha, dorme e reclama igual aos outros, com a cara que sempre teve.",
+  "",
+  "&7Dica: quem jura deixa de te seguir em viagem. Dragão não jura: o Selo recusa.&r",
+]
+depende = ["selo"]
+tarefas = ["avanco soberania:suditos/juramento"]
+premios = ["xp 100", "item soberania:selo_de_vassalagem 2", "trouxa"]
+forma = "hexagon"
+tamanho = 1.3

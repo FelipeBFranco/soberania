@@ -1,0 +1,371 @@
+titulo = "O Caminho da Raça"
+grupo = "tensura"
+icone = "tensura:royal_blood"
+ordem = 30
+prefixo = "32"
+era = 0
+modo = "flexible"
+
+# Este capítulo nunca tranca o tronco: é um mapa pessoal. Cada raça mostra uma placa; o resto do ramo só aparece para quem é dela.
+[[q]]
+nome = "espelho"
+ramo = "Quem você é"
+titulo = "O espelho"
+sub = "Ninguém reencarna igual"
+texto = [
+  "Cada raça cresce de um jeito. Umas mudam cedo e barato. Outras passam muito tempo iguais e depois assustam todo mundo.",
+  "",
+  "O &bMenu de Evolução&r, dentro do painel (&eK&r), mostra o que falta para a sua próxima forma. Este capítulo revela só o ramo da raça que você tem. Num grupo, cada um abre o seu.",
+  "",
+  "&7Dica: a opção Acompanhar deixa o requisito à vista enquanto você joga.&r",
+]
+depende = ["era0:despertar"]
+tarefas = ["marcar Já sei quem eu sou"]
+premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+
+[[q]]
+nome = "evoluir"
+ramo = "Quem você é"
+titulo = "&6Primeira evolução&r"
+sub = "O espelho não te reconhece"
+texto = [
+  "Evolua a sua raça &euma vez&r. Goblin e orc chegam aqui em poucos dias; humano, elfo, anão, tritão e homem-fera só com cem mil EP. Não é atraso, é o preço de começar com uma cara conhecida.",
+  "",
+  "Nenhuma era do reino depende disto. Quando acontecer, aconteceu.",
+]
+depende = ["espelho"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.5
+
+# ── Goblin ──
+[[q]]
+nome = "goblin"
+ramo = "Goblin"
+titulo = "Goblin"
+sub = "Último na fila da comida"
+texto = [
+  "Verde, baixinho e subestimado. Ótimo: quem te subestima abaixa a guarda.",
+  "",
+  "A sua primeira mudança é a mais barata do mundo.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:goblin"]
+premios = ["xp 15", "item minecraft:bread 16"]
+icone = "minecraft:slime_ball"
+
+[[q]]
+nome = "hobgoblin"
+ramo = "Goblin"
+titulo = "Hobgoblin"
+sub = "As calças não servem mais"
+texto = [
+  "Com &e2.000 EP&r você cresce dois palmos, ganha ombro e passa a ser ouvido em reunião.",
+  "",
+  "Depois desta forma o caminho se divide: a trilha dos iluminados pede cem mil EP, e a outra leva a &bOgro&r.",
+]
+depende = ["goblin"]
+tarefas = ["raca tensura:hobgoblin"]
+premios = ["xp 50", "item tensura:medium_quality_magic_crystal 4"]
+escondida = true
+
+# ── Orc ──
+[[q]]
+nome = "orc"
+ramo = "Orc"
+titulo = "Orc"
+sub = "Fome é um estado permanente"
+texto = [
+  "Corpo de muralha, estômago de armazém. Você aguenta mais que os outros, e o reino vai precisar de quem aguente.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:orc"]
+premios = ["xp 15", "item minecraft:cooked_porkchop 16"]
+icone = "minecraft:porkchop"
+
+[[q]]
+nome = "alto_orc"
+ramo = "Orc"
+titulo = "Alto Orc"
+sub = "Agora com postura"
+texto = [
+  "Aos &e5.000 EP&r a força encontra juízo. Você vira um &bAlto Orc&r.",
+  "",
+  "Junto disso abrem duas estradas: a do espírito, longa e limpa, e a do &bSangue Real&r, curta e faminta.",
+]
+depende = ["orc"]
+tarefas = ["raca tensura:high_orc"]
+premios = ["xp 60", "item minecraft:golden_carrot 16"]
+escondida = true
+
+[[q]]
+nome = "lorde_orc"
+ramo = "Orc"
+titulo = "Lorde Orc"
+sub = "Dez goles de realeza"
+texto = [
+  "Consuma &e10 Sangues Reais&r. Eles caem de Lordes Orc e do Orc do Desastre, e nenhum dos dois entrega de bom grado.",
+  "",
+  "&7Dica: esta estrada continua até o Orc do Desastre. Pergunte-se se o seu reino quer isso no trono.&r",
+]
+depende = ["alto_orc"]
+tarefas = ["raca tensura:orc_lord"]
+premios = ["xp 125", "bolsa"]
+escondida = true
+opcional = true
+
+# ── Slime ──
+[[q]]
+nome = "slime"
+ramo = "Slime"
+titulo = "Slime"
+sub = "Sem olhos, sem boca, sem limites"
+texto = [
+  "Você é uma poça com ambição. O último que começou assim terminou com um país.",
+  "",
+  "EP não te evolui por enquanto. &bMinério&r, sim.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:slime"]
+premios = ["xp 15", "item minecraft:slime_ball 8"]
+icone = "tensura:slime_chunk"
+
+[[q]]
+nome = "cem_minerios"
+ramo = "Slime"
+titulo = "Dieta de pedra"
+sub = "Cem porções por dia"
+texto = [
+  "Junte &e100 Fragmentos de Minério Mágico&r. Você vai consumir todos.",
+  "",
+  "O minério fica no subsolo e brilha. Um vilarejo cobraria caro por isto; você só precisa de picareta e paciência.",
+  "",
+  "&7Dica: não gaste esses fragmentos na forja antes da hora.&r",
+]
+depende = ["slime"]
+tarefas = ["item tensura:magic_ore_shard 100"]
+sem_receita = "cai do Minério Mágico"
+premios = ["xp 40", "item minecraft:torch 32"]
+escondida = true
+
+[[q]]
+nome = "slime_metalico"
+ramo = "Slime"
+titulo = "Slime Metálico"
+sub = "Agora faz barulho quando pula"
+texto = [
+  "Consuma os cem e vire um &bSlime Metálico&r: duro por fora, ainda mole por dentro, como todo bom governante.",
+  "",
+  "A forma seguinte pede o despertar de Lorde Demônio. Isso é assunto de outra era.",
+]
+depende = ["cem_minerios"]
+tarefas = ["raca tensura:metal_slime"]
+premios = ["xp 75", "trouxa"]
+escondida = true
+
+# ── Homem-Lagarto ──
+[[q]]
+nome = "lagarto"
+ramo = "Homem-Lagarto"
+titulo = "Homem-Lagarto"
+sub = "Nobreza de brejo"
+texto = [
+  "Escama, lança e orgulho. Em algum lugar do seu sangue há um dragão muito distante e muito decepcionado.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:lizardman"]
+premios = ["xp 15", "item minecraft:cooked_cod 16"]
+icone = "tensura:serpent_scale"
+
+[[q]]
+nome = "dragonewt"
+ramo = "Homem-Lagarto"
+titulo = "Dragonewt"
+sub = "O parente distante ligou"
+texto = [
+  "Consuma &e10 Essências de Dragão&r e o sangue antigo acorda.",
+  "",
+  "Quem carrega essência: o Basilisco, raramente; outros &bDragonewts&r, uma em quatro; o &bDragão do Fim&r, metade das vezes; e Charybdis, que ainda está longe do seu tamanho.",
+]
+depende = ["lagarto"]
+tarefas = ["raca tensura:dragonewt"]
+premios = ["xp 125", "bolsa"]
+escondida = true
+
+# ── Ogro ──
+[[q]]
+nome = "ogro"
+ramo = "Ogro"
+titulo = "Ogro"
+sub = "Chifre não é enfeite"
+texto = [
+  "Você já nasce mais forte que quase todo mundo. O que falta não é músculo: é alguém do outro lado que te escute.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:ogre"]
+premios = ["xp 15", "item minecraft:iron_ingot 8"]
+icone = "minecraft:goat_horn"
+
+[[q]]
+nome = "kijin"
+ramo = "Ogro"
+titulo = "Kijin"
+sub = "Dois corações, um deles emprestado"
+texto = [
+  "Firme contrato com &eum espírito&r, de qualquer elemento e tamanho. Eles escutam melhor no &bLabirinto&r, onde uma prece de dez segundos pode render um.",
+  "",
+  "&7Dica: a entrada fica numa árvore enorme na Floresta Anciã. Rezou e não veio? Espere vinte minutos.&r",
+]
+depende = ["ogro"]
+tarefas = ["raca tensura:kijin"]
+premios = ["xp 125", "bolsa"]
+escondida = true
+
+# ── Ghoul ──
+[[q]]
+nome = "ghoul"
+ramo = "Ghoul"
+titulo = "Ghoul"
+sub = "Morto, mas com planos"
+texto = [
+  "Morrer uma vez já foi suficiente, obrigado. Você anda, pensa e tem fome, o que é mais do que muito vivo consegue.",
+  "",
+  "Sua próxima forma não pede poder. Pede &eum gole&r da garrafa certa.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:ghoul"]
+premios = ["xp 15", "item minecraft:beef 16"]
+icone = "minecraft:rotten_flesh"
+
+[[q]]
+nome = "vampiro"
+ramo = "Ghoul"
+titulo = "Vampiro"
+sub = "A capa vem depois"
+texto = [
+  "Consuma &eum Sangue de Zane&r e levante como &bVampiro&r.",
+  "",
+  "Ele se acha em baús velhos: tesouro enterrado, templo da selva, ruína submersa, biblioteca de fortaleza e cofres das Câmaras de Provação.",
+  "",
+  "&7Dica: o templo da selva costuma ser o mais perto. O tesouro enterrado, o mais seguro.&r",
+]
+depende = ["ghoul"]
+tarefas = ["raca tensura:vampire"]
+premios = ["xp 100", "bolsa"]
+escondida = true
+
+# ── Demônio ──
+[[q]]
+nome = "demonio"
+ramo = "Demônio"
+titulo = "Demônio Inferior"
+sub = "Estagiário do inferno"
+texto = [
+  "Magicules você tem de sobra; o corpo é que não acompanha. Pense menos em espada e mais em magia.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:lesser_daemon"]
+premios = ["xp 15", "item tensura:medium_quality_magic_crystal 2"]
+icone = "tensura:daemon_essence"
+
+[[q]]
+nome = "demonio_maior"
+ramo = "Demônio"
+titulo = "Demônio Maior"
+sub = "Promovido"
+texto = [
+  "Chegue a &e20.000 EP&r. Os outros demônios param de te mandar buscar café.",
+  "",
+  "O degrau de cima, &bArquidemônio&r, pede cento e quarenta mil.",
+]
+depende = ["demonio"]
+tarefas = ["raca tensura:greater_daemon"]
+premios = ["xp 125", "bolsa"]
+escondida = true
+
+# ── Raças de caminho longo ──
+[[q]]
+nome = "humano"
+ramo = "Caminho longo"
+titulo = "Humano"
+sub = "O mais comum dos milagres"
+texto = [
+  "Sem garra, sem escama, sem desculpa. Humanos demoram a mudar e compensam com o que carregam: arma boa, magia, máquina e amigos.",
+  "",
+  "É a raça que mais ganha com um reino forte às costas.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:human"]
+premios = ["xp 15", "item minecraft:bread 16"]
+icone = "minecraft:iron_sword"
+
+[[q]]
+nome = "humano_iluminado"
+ramo = "Caminho longo"
+titulo = "Humano Iluminado"
+sub = "Cem mil passos"
+texto = [
+  "Aos &e100.000 EP&r você vira um &bHumano Iluminado&r. Para Santo, são quatrocentos mil e quatro chefes diferentes.",
+  "",
+  "&7Dica: existe um atalho com cinco Sangues de Zane. Ele leva a Vampiro, e não tem volta barata.&r",
+]
+depende = ["humano"]
+tarefas = ["raca tensura:enlightened_human"]
+premios = ["xp 200", "bolsa"]
+escondida = true
+opcional = true
+
+[[q]]
+nome = "elfo"
+ramo = "Caminho longo"
+titulo = "Elfo"
+sub = "Tem tempo de sobra e sabe disso"
+texto = [
+  "A sua forma seguinte é &bElfo Iluminado&r, com cem mil EP. Até lá, o seu lugar é onde a magia mora.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:elf"]
+premios = ["xp 15", "item minecraft:arrow 32"]
+icone = "minecraft:bow"
+
+[[q]]
+nome = "anao"
+ramo = "Caminho longo"
+titulo = "Anão"
+sub = "Mede tudo em marteladas"
+texto = [
+  "A forma seguinte, &bAnão Iluminado&r, chega com cem mil EP. Enquanto isso, a forja te conhece pelo nome.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:dwarf"]
+premios = ["xp 15", "item minecraft:coal 32"]
+icone = "minecraft:iron_pickaxe"
+
+[[q]]
+nome = "tritao"
+ramo = "Caminho longo"
+titulo = "Tritão"
+sub = "Terra firme é superestimada"
+texto = [
+  "&bTritão Iluminado&r pede cem mil EP. Uma colônia perto da água vai te agradar mais do que parece.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:merfolk"]
+premios = ["xp 15", "item minecraft:cooked_salmon 16"]
+icone = "minecraft:trident"
+
+[[q]]
+nome = "homem_fera"
+ramo = "Caminho longo"
+titulo = "Homem-Fera"
+sub = "Pede desculpa depois"
+texto = [
+  "Os seus instintos chegam antes do seu juízo, e quase sempre acertam.",
+  "",
+  "Com cem mil EP você se torna &bLorde das Feras&r. Até lá, corra, morda e confie no faro.",
+]
+depende = ["espelho"]
+tarefas = ["raca tensura:beastfolk"]
+premios = ["xp 15", "item minecraft:cooked_mutton 16"]
+icone = "minecraft:bone"

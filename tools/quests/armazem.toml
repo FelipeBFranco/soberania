@@ -1,0 +1,537 @@
+titulo = "Armazém e logística"
+grupo = "pilares"
+icone = "toms_storage:storage_terminal"
+ordem = 15
+prefixo = "22"
+era = 0
+modo = "flexible"
+
+# ───────────── Mochila e baús ─────────────
+
+[[q]]
+nome = "nao_acho"
+ramo = "Mochila e baús"
+titulo = "Não acho nada"
+sub = "Está em algum dos onze baús"
+forma = "gear"
+tamanho = 1.5
+texto = ["Faça quatro baús e dê um assunto a cada um: &epedra e terra&r, &emetais&r, &ecomida&r, &eo resto&r.", "", "Parece pouco, mas todo reino que trava, trava aqui: o material existe e ninguém sabe onde.", "", "Este capítulo vai em ordem: primeiro a mochila e os baús, depois arrumar, depois um terminal que mostra tudo, depois canos que carregam por você e, no fim, o Armazém da colônia. Pare onde já estiver bom.", "", "&7Dica: uma moldura com o item na frente do baú vale mais que a sua memória.&r"]
+depende = ["era0:despertar"]
+tarefas = ["item minecraft:chest 4"]
+premios = ["xp 15", "item minecraft:item_frame 4"]
+
+[[q]]
+nome = "mochila_cobre"
+ramo = "Mochila e baús"
+titulo = "Costura reforçada"
+sub = "Mais bolso, mesma coluna"
+texto = ["Cerque a sua mochila com cobre e faça a &bMochila de Cobre&r. O que está dentro continua dentro.", "", "Mais espaço quer dizer menos viagens entre a mina e a vila. Depois do cobre vêm ferro, ouro, diamante e netherita, sempre a partir da anterior.", "", "&7Dica: a tecla B abre a mochila. Com um baú à frente, Shift + B guarda ou pega os itens dele.&r"]
+depende = ["nao_acho"]
+tarefas = ["item sophisticatedbackpacks:copper_backpack"]
+premios = ["xp 25", "item sophisticatedbackpacks:upgrade_base"]
+
+[[q]]
+nome = "coleta"
+ramo = "Mochila e baús"
+titulo = "Direto para a mochila"
+sub = "O inventário agradece"
+texto = ["Fabrique o &bMódulo de Coleta&r, abra a mochila e encaixe-o num dos espaços de módulo, na lateral da tela.", "", "O que você apanha do chão passa a ir para a mochila. Minerar deixa de ser uma sequência de paradas para jogar pedregulho fora.", "", "A mochila de cobre tem &eum&r espaço de módulo; a de ferro, &edois&r. Escolha o que mais usa e troque quando precisar.", "", "&7Dica: o módulo tem filtro. Marque só o que interessa e a mochila para de virar um saco de cascalho.&r"]
+depende = ["mochila_cobre"]
+tarefas = ["item sophisticatedbackpacks:pickup_upgrade"]
+premios = ["xp 25", "item minecraft:torch 32"]
+
+[[q]]
+nome = "reposicao"
+ramo = "Mochila e baús"
+titulo = "Mão sempre cheia"
+sub = "Blocos que não acabam no meio do muro"
+texto = ["O &bMódulo de Reposição&r mantém no seu inventário uma pilha do que você escolher, tirando da mochila conforme você gasta.", "", "Use com o bloco da obra, com tochas e com flechas. Quem constrói muralha sente a diferença no primeiro lance.", "", "&7Dica: não confunda com o Módulo de Reabastecimento, que faz o caminho do baú para a mochila.&r"]
+depende = ["mochila_cobre"]
+tarefas = ["item sophisticatedbackpacks:refill_upgrade"]
+premios = ["xp 25", "item minecraft:stone_bricks 64"]
+
+[[q]]
+nome = "deposito"
+ramo = "Mochila e baús"
+titulo = "Chegar e largar"
+sub = "Fim da fila em frente ao baú"
+texto = ["Com o &bMódulo de Depósito&r na mochila, segure-a na mão, &eagache e clique com o direito&r num baú: ela se esvazia ali.", "", "É a volta da mina em um clique. O filtro do módulo decide o que sai e o que fica com você.", "", "&7Dica: o Módulo de Reabastecimento é o irmão dele. O mesmo gesto, na direção contrária.&r"]
+depende = ["coleta"]
+tarefas = ["item sophisticatedbackpacks:deposit_upgrade"]
+premios = ["xp 25", "item create:andesite_alloy 8"]
+
+[[q]]
+nome = "compactar"
+ramo = "Mochila e baús"
+titulo = "Dobra e guarda"
+sub = "Metade do volume, mesmo peso na consciência"
+texto = ["O &bMódulo de Compactação&r junta sozinho o que cabe numa grade de 2x2. O avançado faz também as de 3x3: nove lingotes viram um bloco.", "", "Quartzo e pó de pedra luminosa já vêm do Nether em bloco. Com o avançado, os metais também.", "", "&7Dica: use o filtro. Sem ele, a mochila compacta também o que você queria solto.&r"]
+depende = ["deposito"]
+tarefas = ["item sophisticatedbackpacks:compacting_upgrade"]
+premios = ["xp 40", "item ars_nouveau:source_gem 4"]
+
+[[q]]
+nome = "bau_melhor"
+ramo = "Mochila e baús"
+titulo = "Baú que cresce"
+sub = "O mesmo canto da sala, mais espaço"
+texto = ["Junte um baú comum e uma alavanca: sai um baú do &bSophisticated Storage&r. Ele aceita módulos, como a mochila, e tem o próprio botão de organizar.", "", "É o baú certo para a casa: melhora de cobre a netherita no mesmo lugar.", "", "Já tem uma parede de baús comuns? A &bAtualização de Nível Básico&r (gravetos e alavanca) converte cada um onde ele está.", "", "&7Dica: módulo de mochila e módulo de baú se convertem um no outro na bancada.&r"]
+depende = ["nao_acho"]
+tarefas = ["item sophisticatedstorage:chest"]
+premios = ["xp 25", "item sophisticatedstorage:upgrade_base"]
+
+[[q]]
+nome = "bau_ferro"
+ramo = "Mochila e baús"
+titulo = "Reforma sem mudança"
+sub = "Ninguém precisa esvaziar nada"
+texto = ["Fabrique a &bAtualização de Nível Básico para Ferro&r e use-a no baú já colocado. Ele cresce com tudo dentro.", "", "É mais barato do que erguer outra sala, e os canos que você ligar depois continuam no lugar.", "", "&7Dica: há uma atualização para cada degrau. Veja no EMI qual sai do nível em que o seu baú está.&r"]
+depende = ["bau_melhor"]
+tarefas = ["item sophisticatedstorage:basic_to_iron_tier_upgrade"]
+premios = ["xp 25", "item minecraft:iron_ingot 8"]
+
+[[q]]
+nome = "fita"
+ramo = "Mochila e baús"
+titulo = "Dia de mudança"
+sub = "Frágil, este lado para cima"
+texto = ["A &bFita de Empacotamento&r embala um baú ou barril sofisticado &ecom tudo dentro&r. Use a fita nele e depois quebre: o conteúdo vai junto, num item só.", "", "Toda capital se muda de sala pelo menos duas vezes. Com a fita, isso custa minutos, e não uma tarde.", "", "&7Dica: sem fita, quebrar um baú cheio espalha tudo no chão. O jogo até segura a sua mão quando a pilha seria grande demais.&r"]
+depende = ["bau_ferro"]
+tarefas = ["item sophisticatedstorage:packing_tape"]
+premios = ["xp 25", "item waystones:warp_stone"]
+
+# ───────────── Organizar ─────────────
+
+[[q]]
+nome = "botao_do_meio"
+ramo = "Organizar"
+titulo = "O botão do meio"
+sub = "A arrumação mais barata do reino"
+texto = ["Abra um baú bagunçado, ponha o mouse sobre ele e clique com o &ebotão do meio&r. Pronto: arrumado. No seu inventário funciona igual, e a barra rápida fica quieta.", "", "Baú em ordem é baú que você entende de relance.", "", "&7Dica: mochilas e baús sofisticados não respondem ao botão do meio. Eles têm um botão de organizar na própria tela.&r"]
+depende = ["nao_acho"]
+tarefas = ["marcar Organizei um baú com o botão do meio"]
+premios = ["xp 15"]
+
+[[q]]
+nome = "guardar_rapido"
+ramo = "Organizar"
+titulo = "Dois botõezinhos"
+sub = "No canto do baú, desde sempre"
+texto = ["No canto da tela do baú há dois botões. Um &eguarda nele o que ele já tem&r. O outro &etraz para você o que você já carrega&r.", "", "É por isso que vale separar por assunto: com os baús certos, você passa por eles clicando e a mina inteira se distribui.", "", "&7Dica: com Shift, os botões movem tudo, e não só o que combina.&r"]
+depende = ["botao_do_meio"]
+tarefas = ["marcar Guardei a viagem usando os botões do baú"]
+premios = ["xp 15", "item minecraft:item_frame 4"]
+
+[[q]]
+nome = "gaveta"
+ramo = "Organizar"
+titulo = "Uma gaveta, um item"
+sub = "Pedregulho tem endereço"
+texto = ["Faça uma &bGaveta de Carvalho (1x1)&r: oito tábuas de carvalho em volta de um baú. Ela guarda muito de um item só e mostra na frente o que é e quanto há.", "", "&eClique direito&r guarda o que está na mão; dois cliques rápidos guardam tudo o que você tem daquele item. &eClique esquerdo&r na frente tira um; agachado, tira uma pilha.", "", "É também peça do &6Armazém&r da colônia: a cabana leva uma gaveta na receita.", "", "&7Dica: quebrar a gaveta não derrama nada. O conteúdo vai no item.&r"]
+depende = ["guardar_rapido"]
+tarefas = ["item functionalstorage:oak_1"]
+premios = ["xp 25", "item minecraft:oak_log 16"]
+
+[[q]]
+nome = "gaveta_quatro"
+ramo = "Organizar"
+titulo = "Quatro assuntos"
+sub = "Trigo, cenoura, batata, paciência"
+texto = ["As &bGavetas de Carvalho (2x2)&r dividem o bloco em quatro: menos espaço para cada item, mais variedade por parede.", "", "Regra prática: 1x1 para o que vem aos milhares (pedra, terra, carvão), 2x2 para colheita, tinturas e drops.", "", "&7Dica: agache e clique com o direito na gaveta para abrir a tela dela. É ali que entram as melhorias.&r"]
+depende = ["gaveta"]
+tarefas = ["item functionalstorage:oak_4 2"]
+premios = ["xp 25", "item minecraft:bone_meal 16"]
+
+[[q]]
+nome = "gaveta_melhoria"
+ramo = "Organizar"
+titulo = "Fundo falso"
+sub = "A mesma gaveta, muito mais fundo"
+texto = ["A &bAtualização de Cobre&r multiplica quanto cabe na gaveta. Abra a tela dela (agachado, clique direito) e encaixe. Ouro, diamante e netherita vêm depois.", "", "Pedreira e fazenda enchem uma gaveta comum em uma tarde. Melhore primeiro as que vivem cheias.", "", "&7Dica: a Melhoria do Void apaga o que passar do limite. Ótima para pedregulho, péssima para esquecer em gaveta de ouro.&r"]
+depende = ["gaveta_quatro"]
+tarefas = ["item functionalstorage:copper_upgrade"]
+premios = ["xp 25", "item minecraft:copper_ingot 16"]
+
+[[q]]
+nome = "gaveta_compactadora"
+ramo = "Organizar"
+titulo = "Pepita, lingote, bloco"
+sub = "É tudo o mesmo ferro"
+texto = ["Ponha ferro na &bGaveta Compactadora&r e tire como quiser: pepita, lingote ou bloco. Ela converte na hora, sem bancada.", "", "Uma por metal e a sua parede de minérios cabe em meia dúzia de blocos.", "", "&7Dica: ela pede pistões e andesito, ou seja, quase nada. Comece pelo ferro e pelo cobre.&r"]
+depende = ["gaveta_quatro"]
+tarefas = ["item functionalstorage:compacting_drawer"]
+premios = ["xp 40", "item create:cogwheel 4"]
+
+[[q]]
+nome = "controlador"
+ramo = "Organizar"
+titulo = "A parede inteira"
+sub = "Todas as gavetas atendem por um nome"
+forma = "hexagon"
+tamanho = 1.3
+texto = ["O &bControlador de Armazenamento&r transforma um grupo de gavetas num bloco só: clique nele com o item na mão e ele acha a gaveta certa.", "", "Canos também conversam com ele. Uma entrada para a parede inteira, em vez de um cano por gaveta.", "", "&6Atenção:&r a receita deste pack leva uma &6Peça de Mestre&r, trabalho do Ferreiro da Era I. Se você ainda não tem Ferreiro, siga pelo ramo do terminal e volte depois.", "", "&7Dica: agache e clique com o direito para abrir a tela dele.&r"]
+depende = ["gaveta_quatro"]
+tarefas = ["item functionalstorage:storage_controller"]
+premios = ["xp 75", "trouxa"]
+
+[[q]]
+nome = "vinculacao"
+ramo = "Organizar"
+titulo = "Apresentações"
+sub = "Gaveta, controlador. Controlador, gaveta."
+texto = ["O controlador só atende as gavetas que você apresentar. Com a &bFerramenta de Vinculação&r: &eclique direito no controlador&r, depois &eclique direito em cada gaveta&r, a até 8 blocos dele.", "", "Muitas gavetas? Agache e clique no ar para trocar ao modo &bMúltiplas&r: aí bastam dois cantos opostos da parede.", "", "&7Dica: clique direito no ar, sem agachar, alterna entre adicionar e remover. Se nada vincula, é isso.&r"]
+depende = ["controlador"]
+tarefas = ["item functionalstorage:linking_tool", "marcar Minhas gavetas respondem ao controlador"]
+premios = ["xp 40", "item minecolonies:blockhutstonemason"]
+
+# ───────────── Um terminal só ─────────────
+
+[[q]]
+nome = "conector"
+ramo = "Um terminal só"
+titulo = "De mãos dadas"
+sub = "Baús que se encostam se entendem"
+texto = ["Encoste seus baús uns nos outros e ponha um &bConector de Inventário&r tocando em um deles. Para a rede, todos viram um baú só.", "", "Leva um diamante e uma pérola do Ender. É o melhor diamante que você vai gastar nesta era.", "", "Ficou um buraco entre dois baús? O &bEncaixe de Inventário&r, quase só madeira, preenche e continua a corrente.", "", "&7Dica: o alcance é de 16 blocos. Dá para uma sala, não para uma cidade.&r"]
+depende = ["bau_melhor"]
+tarefas = ["item toms_storage:inventory_connector"]
+premios = ["xp 40", "item toms_storage:trim 8"]
+
+[[q]]
+nome = "terminal"
+ramo = "Um terminal só"
+titulo = "Uma tela para tudo"
+sub = "Digite o nome. Acabou a procura."
+forma = "hexagon"
+tamanho = 1.5
+texto = ["Coloque o &6Terminal de Armazenamento&r na face do conector e abra. Tudo o que os baús guardam aparece numa lista, com busca.", "", "Daqui em diante você não precisa lembrar onde está. Precisa só lembrar o nome, e às vezes nem isso.", "", "Sem energia, sem combustível, sem mana: é madeira, redstone e pó de pedra luminosa.", "", "&7Dica: jogue os itens no terminal e deixe que ele escolha o baú. Arrumar por assunto vira gosto, e não obrigação.&r"]
+depende = ["conector"]
+tarefas = ["item toms_storage:storage_terminal"]
+premios = ["xp 75", "trouxa"]
+
+[[q]]
+nome = "cabo"
+ramo = "Um terminal só"
+titulo = "Fio de madeira"
+sub = "Quando a sala fica pequena"
+texto = ["O &bCabo de Inventário&r leva a rede até onde os baús não se encostam: outra sala, o porão, a torre.", "", "O cabo sozinho não fala com ninguém. Em cada ponta vai um &bConector de Cabo de Inventário&r, encostado no baú ou no terminal, e a rede ainda precisa do Conector de Inventário que você já fez.", "", "&7Dica: cabo à vista é feio. Passe-o por baixo do piso antes de assentar o chão, e não depois.&r"]
+depende = ["terminal"]
+tarefas = ["item toms_storage:inventory_cable 16", "item toms_storage:inventory_cable_connector 2"]
+premios = ["xp 40", "item minecraft:quartz 8"]
+
+[[q]]
+nome = "funil_da_rede"
+ramo = "Um terminal só"
+titulo = "A rede tem boca"
+sub = "O que cai aqui já está guardado"
+texto = ["O &bFunil Básico de Inventário&r põe itens na rede ou tira dela. Clique nele com um item para definir o filtro; Shift e clique com a mão vazia limpa.", "", "Dois usos que se pagam: a fazenda despejando a colheita na rede, e a rede mantendo o carvão da fornalha.", "", "&7Dica: para tirar, sempre com filtro. Sem ele, a rede inteira tenta passar pela fornalha.&r"]
+depende = ["cabo"]
+tarefas = ["item toms_storage:basic_inventory_hopper"]
+premios = ["xp 40", "item create:andesite_funnel 2"]
+
+[[q]]
+nome = "sem_fio"
+ramo = "Um terminal só"
+titulo = "Do outro lado da sala"
+sub = "Preguiça com projeto"
+texto = ["O &bTerminal sem Fio&r abre um terminal que esteja a até 16 blocos: aponte e clique. Construir com o estoque à vista muda o ritmo da obra.", "", "A versão &bAvançada&r alcança 64 blocos. Agache e clique com o direito num terminal para vinculá-la; depois, &eCtrl + I&r abre de onde você estiver, dentro do alcance.", "", "&7Dica: um sinalizador perto do terminal estica o alcance do avançado. No nível 1 já vale a dimensão inteira.&r"]
+depende = ["terminal"]
+tarefas = ["item toms_storage:wireless_terminal"]
+premios = ["xp 50", "item minecraft:ender_pearl 2"]
+
+[[q]]
+nome = "terminal_criacao"
+ramo = "Um terminal só"
+titulo = "A bancada que sabe tudo"
+sub = "Coisa da Era II"
+opcional = true
+texto = ["O &bTerminal de Criação&r é o terminal com bancada embutida: ele puxa os ingredientes direto dos baús.", "", "&6Atenção:&r a receita deste pack pede um &6Sigilo Arcano&r, trabalho do Feiticeiro da colônia. É peça da &6Era II&r. Se ainda não chegou lá, deixe esta missão dormir: o terminal comum já resolve.", "", "&7Dica: enquanto isso, uma bancada ao lado do terminal faz quase o mesmo serviço.&r"]
+depende = ["terminal"]
+tarefas = ["item toms_storage:crafting_terminal"]
+premios = ["xp 100", "item irons_spellbooks:arcane_essence 8"]
+
+# ───────────── Canos ─────────────
+
+[[q]]
+nome = "cano"
+ramo = "Canos"
+titulo = "O primeiro cano"
+sub = "Você não é mais o entregador"
+forma = "hexagon"
+tamanho = 1.3
+texto = ["Leve um &bTubo de Itens&r (ferro, redstone e ejetores) do baú até a máquina. Ele não vaza, não derruba nada e não pede energia.", "", "Cano ou esteira? Esteira para a oficina, onde você quer &ever&r e trabalhar o item no caminho. Cano para a distância e para o que ninguém precisa admirar.", "", "Colocou e nada andou? Normal. Falta dizer de que lado sai: é a próxima missão.", "", "&7Dica: tubos de itens, fluido e energia são redes diferentes. Podem correr lado a lado.&r"]
+depende = ["terminal"]
+tarefas = ["item pipez:item_pipe 8"]
+premios = ["xp 40", "item create:belt_connector 2"]
+
+[[q]]
+nome = "chave"
+ramo = "Canos"
+titulo = "De que lado sai"
+sub = "Dois sílex, dois gravetos, zero mistério"
+texto = ["Com a &bChave de Tubos&r na mão, &eagache e clique com o direito&r na ponta do tubo que encosta no baú de origem. Ela muda para o modo de extração, e os itens começam a andar.", "", "Só a origem precisa disso. As outras pontas já recebem sozinhas.", "", "&7Dica: insistir com a chave na mesma ponta alterna os estados, e um deles é desconectado. Se dois tubos vizinhos se grudaram sem querer, é assim que se separa.&r"]
+depende = ["cano"]
+tarefas = ["item pipez:wrench", "marcar Um baú abastece outro sem mim"]
+premios = ["xp 25", "item minecraft:redstone 16"]
+
+[[q]]
+nome = "cano_melhoria"
+ramo = "Canos"
+titulo = "Mais depressa"
+sub = "Quatro por segundo não alimenta ninguém"
+texto = ["Sem melhoria, a ponta que extrai move 4 itens por segundo. Com a &bMelhoria de Tubo Básico&r na mão, &eagache e clique&r nela: passa a mais de 10.", "", "A básica também libera o controle por redstone. A aprimorada, de ouro, libera a &bdistribuição&r: mais próximo, mais distante, alternado ou aleatório.", "", "&7Dica: a melhoria vai só na ponta que extrai. No resto do caminho ela não faz falta.&r"]
+depende = ["chave"]
+tarefas = ["item pipez:basic_upgrade 2"]
+premios = ["xp 25", "item minecraft:gold_ingot 4"]
+
+[[q]]
+nome = "cano_filtro"
+ramo = "Canos"
+titulo = "Só o que interessa"
+sub = "O cano aprende a dizer não"
+texto = ["A &bMelhoria de Tubo Avançado&r libera o &bfiltro&r. Clique com o direito na ponta que extrai para abrir a tela e escolha: lista branca (só isto passa) ou lista negra (isto não).", "", "É o que separa uma rede de um vazamento: minério para a fornalha, comida para o refeitório, e cada coisa no seu canto.", "", "&7Dica: um filtro pode ter destino próprio. Com isso, um tubo só atende várias máquinas.&r"]
+depende = ["cano_melhoria"]
+tarefas = ["item pipez:advanced_upgrade"]
+premios = ["xp 50", "item minecolonies:blockhutsmeltery"]
+
+[[q]]
+nome = "cano_fluido"
+ramo = "Canos"
+titulo = "Encanamento"
+sub = "Água, lava e o que mais escorrer"
+texto = ["O &bTubo de Fluido&r segue a mesma regra dos itens: tubo entre os dois lados, Chave de Tubos na ponta de onde sai.", "", "Serve para tanques, caldeiras e qualquer máquina que beba alguma coisa. As melhorias são as mesmas do tubo de itens.", "", "&7Dica: antes de estender 40 blocos de tubo, veja se não é mais simples levar a máquina até a água.&r"]
+depende = ["chave"]
+tarefas = ["item pipez:fluid_pipe 8"]
+premios = ["xp 25", "item minecraft:bucket 2"]
+
+[[q]]
+nome = "cano_energia"
+ramo = "Canos"
+titulo = "Fio de alta"
+sub = "Energia também anda de cano"
+texto = ["O &bTubo de Energia&r leva força do gerador às máquinas. Extração na ponta do gerador ou da bateria, e o resto recebe.", "", "Sem melhoria ele já passa 256 por tick, bastante para as primeiras máquinas. Quando faltar, melhore a ponta que extrai antes de culpar o gerador.", "", "&7Dica: ainda não tem máquina elétrica? Guarde os tubos. Eles não estragam.&r"]
+depende = ["chave"]
+tarefas = ["item pipez:energy_pipe 8"]
+premios = ["xp 25", "item minecraft:redstone_block 2"]
+
+# ───────────── À distância ─────────────
+
+[[q]]
+nome = "bau_do_fim"
+ramo = "À distância"
+titulo = "Dois baús, um fundo"
+sub = "A distância é um detalhe"
+forma = "hexagon"
+tamanho = 1.2
+texto = ["Este &bBaú do Fim&r tem três faixas coloridas na tampa. Dois baús com as &emesmas três cores&r dividem o mesmo conteúdo, a qualquer distância e entre dimensões.", "", "Um na mina, outro no armazém: o que você joga lá embaixo aparece em casa, e um cano leva o resto do caminho.", "", "Pede varas de blaze, então passe antes pelo Nether.", "", "&7Dica: não é o baú do fim comum, apesar do nome. Procure no EMI o do mod EnderStorage.&r"]
+depende = ["era1:nether"]
+tarefas = ["item enderstorage:ender_chest 2"]
+premios = ["xp 75", "item minecraft:lapis_lazuli 8"]
+
+[[q]]
+nome = "cores"
+ramo = "À distância"
+titulo = "Três cores, um endereço"
+sub = "Branco, branco, branco é a praça pública"
+texto = ["Clique com um &ecorante&r em cada faixa da tampa para trocar a cor. As três juntas são o endereço do baú.", "", "Todo baú nasce branco. Se você deixar assim, vai dividir o conteúdo com todos os outros distraídos do servidor.", "", "Quer um endereço só seu? Clique com um &bdiamante&r: o baú passa a ser pessoal. Agache e clique para desfazer e receber o diamante de volta.", "", "&7Dica: anote as combinações do reino numa placa. A de comida e a de minério não devem ser a mesma.&r"]
+depende = ["bau_do_fim"]
+tarefas = ["marcar Troquei as cores dos meus baús"]
+premios = ["xp 25", "item minecraft:oak_sign 4"]
+
+[[q]]
+nome = "bolsa_do_fim"
+ramo = "À distância"
+titulo = "O armazém no bolso"
+sub = "Cabe na mão, dá na capital"
+texto = ["Com a &bBolsa do Fim&r na mão, &eagache e clique com o direito&r num Baú do Fim do mod: ela copia as cores. Depois, clique direito no ar abre aquele baú de onde você estiver.", "", "Em expedição longa, é a diferença entre voltar cheio e voltar porque encheu.", "", "&7Dica: o Tanque do Fim faz o mesmo com fluidos. Lava do Nether chega em casa sem um balde sequer.&r"]
+depende = ["cores"]
+tarefas = ["item enderstorage:ender_pouch"]
+premios = ["xp 50", "item waystones:warp_scroll 2"]
+
+# ───────────── Roteadores ─────────────
+
+[[q]]
+nome = "roteador"
+ramo = "Roteadores"
+titulo = "Um bloco, nove empregos"
+sub = "O faz-tudo da oficina"
+forma = "hexagon"
+tamanho = 1.2
+texto = ["O &bRoteador Modular&r é uma caixa vazia que obedece aos &bmódulos&r que você põe dentro: até nove, executados em ordem, uma vez por segundo.", "", "Ele segura uma pilha por vez no meio. Pense assim: um módulo &etraz&r, outro &eleva&r. Não gasta energia.", "", "Quando vale: tarefas pequenas e esquisitas, em que um cano seria exagero ou não daria conta.", "", "&7Dica: todo módulo parte do Módulo em Branco. Faça uma dúzia de uma vez.&r"]
+depende = ["cano"]
+tarefas = ["item modularrouters:modular_router"]
+premios = ["xp 50", "item modularrouters:blank_module 4"]
+
+[[q]]
+nome = "modulo_puxador"
+ramo = "Roteadores"
+titulo = "O que traz"
+sub = "E de que lado, por favor"
+texto = ["O &bMódulo Puxador Mk1&r tira itens do inventário encostado no roteador. Com o módulo na mão, clique direito abre a configuração: escolha a &edireção&r e o filtro.", "", "Módulo novo vem &esem direção&r e não faz nada. Se o roteador está parado, comece olhando por aí.", "", "&7Dica: a direção é contada a partir da frente do roteador. O Mk2 dispensa a vizinhança e busca a até 12 blocos.&r"]
+depende = ["roteador"]
+tarefas = ["item modularrouters:puller_module_1"]
+premios = ["xp 25", "item minecraft:redstone 16"]
+
+[[q]]
+nome = "modulo_emissor"
+ramo = "Roteadores"
+titulo = "O que leva"
+sub = "Entrega pelo ar, sem cano"
+texto = ["O &bMódulo Emissor Mk1&r manda o que está no roteador para um inventário em linha reta, a até 8 blocos, desde que nada opaco esteja no meio.", "", "Puxador mais emissor é um cano invisível. Ponha o puxador primeiro na fila e o par já trabalha.", "", "&7Dica: o Mk2 alcança 24 blocos e atravessa parede. Agache e clique com o direito no baú de destino para mirar.&r"]
+depende = ["modulo_puxador"]
+tarefas = ["item modularrouters:sender_module_1", "marcar O roteador entrega sozinho"]
+premios = ["xp 40", "item create:chute 2"]
+
+[[q]]
+nome = "modulo_aspirador"
+ramo = "Roteadores"
+titulo = "Vassoura automática"
+sub = "O chão da fazenda, limpo"
+texto = ["O &bMódulo Aspirador&r recolhe os itens caídos em volta do roteador. Um emissor em seguida guarda tudo no baú.", "", "Use onde as coisas caem no chão: fazenda de monstros, abate, plantação colhida por máquina.", "", "&7Dica: ele pede um olho do Ender. E não ponha perto da porta de casa, a menos que goste de ver sumir o que largou no chão.&r"]
+depende = ["modulo_emissor"]
+tarefas = ["item modularrouters:vacuum_module"]
+premios = ["xp 40", "item minecraft:hopper"]
+
+[[q]]
+nome = "modulo_quebrador"
+ramo = "Roteadores"
+titulo = "Picareta sem dono"
+sub = "Ela não reclama do turno"
+texto = ["O &bMódulo Quebrador&r quebra o bloco à frente e guarda o que cair. Ele herda o nível e os encantamentos da picareta usada na receita: escolha bem.", "", "De frente para um gerador de pedregulho, vira pedreira. Pedra é o que o Construtor mais pede, e ele não aceita desculpa.", "", "&7Dica: a Melhoria de Velocidade vai nos espaços do próprio roteador, não no módulo.&r"]
+depende = ["modulo_emissor"]
+tarefas = ["item modularrouters:breaker_module"]
+premios = ["xp 40", "item minecolonies:blockhutcrusher"]
+
+# ───────────── Redes finas ─────────────
+
+[[q]]
+nome = "qual_rede"
+ramo = "Redes finas"
+titulo = "Você precisa disto?"
+sub = "Talvez não"
+texto = ["Há três redes para quando o cano comum não dá mais conta. Escolha &euma&r:", "", "- &bLaserIO&r: poucas máquinas juntas, sem tubo atravessando a sala.", "- &bXNet&r: muitas máquinas, tudo comandado numa tela só.", "- &bLogistics Networks&r: nós grudados na face das máquinas, sem gastar um bloco sequer.", "", "Se a sua oficina tem três fornalhas, o cano já é a resposta certa.", "", "&7Dica: misturar as três na mesma sala é a receita para não entender mais nada em duas semanas.&r"]
+depende = ["cano_filtro"]
+tarefas = ["marcar Sei qual rede eu quero, ou que não quero nenhuma"]
+premios = ["xp 15"]
+
+[[q]]
+nome = "laser"
+ramo = "Redes finas"
+titulo = "Luz que carrega ferro"
+sub = "LaserIO: a sala sem canos"
+opcional = true
+texto = ["Encoste um &bNó a Laser&r em cada máquina. Com a &bChave a Laser&r, agache e clique com o direito num nó, depois clique no outro: estão ligados, a até 8 blocos.", "", "Quem manda são os &bcartões&r. Um &bCartão de Item&r no modo Extrair do lado do baú, outro no modo Inserir do lado da máquina, os dois no mesmo canal.", "", "Uso real: um baú de minério alimentando uma fileira de fornalhas, e nenhum tubo à vista.", "", "&7Dica: o modo Estoque mantém uma quantidade fixa na máquina. Ele exige filtro.&r"]
+depende = ["qual_rede"]
+tarefas = ["item laserio:laser_node 2", "item laserio:laser_wrench", "item laserio:card_item 2"]
+premios = ["xp 50", "item minecraft:quartz 16"]
+
+[[q]]
+nome = "xnet"
+ramo = "Redes finas"
+titulo = "A central"
+sub = "XNet: uma tela para a fábrica"
+opcional = true
+texto = ["Um &bConector&r encostado em cada máquina, &bcabo de rede&r da mesma cor entre eles, e um &bControlador&r com energia. Tudo se configura na tela do controlador: você não corre mais a sala.", "", "Uso real: dez máquinas numa linha, com itens, fluidos e energia no mesmo cabo, cada um no seu canal.", "", "Vale quando a fábrica cresceu. Para duas máquinas, dá mais trabalho do que resolve.", "", "&7Dica: dê nome aos conectores assim que colocar. Dez linhas iguais na tela não ajudam ninguém.&r"]
+depende = ["qual_rede"]
+tarefas = ["item xnet:controller", "item xnet:connector_blue 2", "item xnet:netcable_blue 8"]
+premios = ["xp 75", "item minecraft:glowstone_dust 16"]
+
+[[q]]
+nome = "nos"
+ramo = "Redes finas"
+titulo = "Grudado na parede"
+sub = "Logistics Networks: rede sem bloco"
+opcional = true
+texto = ["O &bNó Logístico&r gruda na face de uma máquina e não ocupa espaço. Clique nele com a &bChave Inglesa&r do mod, crie uma rede e ponha os outros nós na mesma.", "", "Num nó, o canal fica como &eEmissor&r (tira do bloco). No outro, o &emesmo canal&r como &eReceptor&r (põe no bloco). Canais diferentes não se falam.", "", "Uso real: uma oficina já pronta e apertada, em que não cabe cano nenhum.", "", "&7Dica: os filtros são criados na própria tela do nó. Não procure item de filtro para fabricar.&r"]
+depende = ["qual_rede"]
+tarefas = ["item logisticsnetworks:logistics_node 2", "item logisticsnetworks:wrench"]
+premios = ["xp 50", "item minecraft:ender_pearl 2"]
+
+# ───────────── Reino ─────────────
+
+[[q]]
+nome = "entregador"
+ramo = "Reino"
+titulo = "Quem carrega o reino"
+sub = "Armazém sem Entregador é só um galpão"
+texto = ["Construa a &bCabana do Entregador(a)&r. É ele quem recolhe a sobra das cabanas, guarda no Armazém e leva a cada um o que foi pedido.", "", "No nível 1 ele carrega uma pilha por viagem; no 4, oito. Se os pedidos demoram, o gargalo costuma estar nas pernas dele.", "", "&7Dica: cada cabana tem prioridade de coleta, de 1 a 10. Suba a do Fazendeiro e baixe a de quem quase não produz.&r"]
+depende = ["era1:armazem"]
+tarefas = ["avanco minecolonies:production/build_delivery_person"]
+premios = ["xp 50", "item minecraft:leather 8"]
+
+[[q]]
+nome = "prateleiras"
+ramo = "Reino"
+titulo = "As prateleiras da casa"
+sub = "Nem toda caixa é do Armazém"
+texto = ["Os colonos só enxergam as &bprateleiras que vieram na planta&r do Armazém. Prateleira ou baú que você acrescentar lá dentro não conta, e some na próxima melhoria do prédio.", "", "Por isso, não troque as prateleiras por gavetas nem deixe um cano &epuxando&r tudo para fora: a colônia fica sem estoque e os pedidos param.", "", "Faltou espaço? Melhore o Armazém. No nível 5, blocos de esmeralda aumentam cada prateleira, pela tela do prédio.", "", "&7Dica: a tela do Armazém lista tudo o que há nele e tem um botão de ordenar em nível mais alto.&r"]
+depende = ["entregador"]
+tarefas = ["marcar Vou deixar as prateleiras do Armazém em paz"]
+premios = ["xp 25", "item minecraft:emerald 4"]
+
+[[q]]
+nome = "estoque_minimo"
+ramo = "Reino"
+titulo = "Nunca menos que isto"
+sub = "O reino pede antes de faltar"
+texto = ["Na tela do Armazém há o &bEstoque Mínimo&r. Adicione um item e uma quantidade, e a colônia passa a pedir reposição quando o estoque fica abaixo.", "", "Comece por pão, tochas, tábuas e tijolos de pedra: é o que mais para obra. Se houver um artesão que saiba fazer o item, o pedido vai para ele. Se não, vem parar na sua Prancheta.", "", "&7Dica: o número de itens da lista tem limite. Escolha o que dói quando falta.&r"]
+depende = ["prateleiras"]
+tarefas = ["marcar Defini um estoque mínimo"]
+premios = ["xp 40", "item minecraft:bread 16"]
+
+[[q]]
+nome = "esconderijo"
+ramo = "Reino"
+titulo = "A porta dos fundos"
+sub = "Onde a sua fábrica encontra a colônia"
+forma = "hexagon"
+tamanho = 1.5
+texto = ["Coloque um &6Esconderijo&r dentro do território da colônia. O que entra nele chama um Entregador, que leva tudo ao Armazém.", "", "É a ligação mais segura entre as suas máquinas e o reino: leve um cano &eaté o Esconderijo&r e deixe as pernas dele fazerem o resto. Os colonos acham cada item, porque foi um colono quem guardou.", "", "Ferro da sua fornalha vira ferramenta do Ferreiro sem passar pela sua mão.", "", "&7Dica: use filtro no cano. Mande o que a colônia gasta, não a sua coleção de pedregulho.&r"]
+depende = ["prateleiras"]
+tarefas = ["item minecolonies:blockstash", "marcar Minhas máquinas abastecem a colônia"]
+premios = ["xp 100", "bolsa"]
+
+[[q]]
+nome = "caixa_postal"
+ramo = "Reino"
+titulo = "Entregam em casa"
+sub = "Agora o pedido é seu"
+texto = ["A &bCaixa postal&r é o contrário do Esconderijo: você pede um item do Armazém e o Entregador traz até ela.", "", "Ponha uma ao lado da sua oficina. Com artesãos na colônia, você pede o que eles sabem fazer e vai cuidar de outra coisa.", "", "&7Dica: ter as duas lado a lado, entrada e saída, rende o avanço Encomenda expressa.&r"]
+depende = ["esconderijo"]
+tarefas = ["item minecolonies:blockpostbox", "avanco minecolonies:production/post_and_stash"]
+premios = ["xp 50", "item minecolonies:blockhutsawmill"]
+
+# ───────────── Próximo passo ─────────────
+
+[[q]]
+nome = "o_que_vem"
+ramo = "Próximo passo"
+titulo = "O armazém digital"
+sub = "Dois caminhos, uma Era"
+forma = "hexagon"
+tamanho = 1.3
+texto = ["Terminal, canos e colônia sustentam o reino por muito tempo. Quando a lista não couber mais na tela, vêm dois mods que guardam itens em &bdiscos&r e fabricam sob encomenda:", "", "- &bApplied Energistics 2&r: fundo, cheio de possibilidades, pede estudo.", "- &bRefined Storage&r: mais direto, com menos para estudar.", "", "O controlador de qualquer um dos dois pede um &6Coração do Reino&r, da &6Era III&r. Até lá, dá para adiantar as peças.", "", "&7Dica: escolha um. Ter os dois é ter duas metades de um armazém.&r"]
+depende = ["terminal", "cano_filtro"]
+tarefas = ["marcar Já sei qual dos dois vou seguir"]
+premios = ["xp 50"]
+
+[[q]]
+nome = "rumo_ae2"
+ramo = "Próximo passo"
+titulo = "Rumo ao AE2"
+sub = "Primeiro, carregar um cristal"
+opcional = true
+texto = ["O &bCarregador&r é a porta de entrada do Applied Energistics 2 e não pede componente de era nenhuma: ferro, cobre e energia. Dele sai o cristal carregado que o resto do mod usa.", "", "Ponha também um &elivro comum&r no Carregador: ele vira o manual do mod.", "", "O Controlador ME fica para a Era III. No AE2 só o primeiro gasta um Coração: os próximos nascem dele.", "", "&7Dica: vá juntando quartzo certus desde já. Nunca é bastante.&r"]
+depende = ["o_que_vem"]
+tarefas = ["item ae2:charger"]
+premios = ["xp 50", "item minecraft:quartz 16"]
+
+[[q]]
+nome = "rumo_refined"
+ramo = "Próximo passo"
+titulo = "Rumo ao Refined Storage"
+sub = "Ferro com um toque de quartzo"
+opcional = true
+texto = ["Quase tudo no Refined Storage nasce do &bFerro enriquecido em quartzo&r: três lingotes de ferro e um quartzo na bancada. Deixe uma reserva pronta e a Era III começa no meio do caminho.", "", "O que espera a Era III é a Controladora, por causa do Coração do Reino.", "", "&7Dica: ferro e quartzo são também o que a colônia mais gasta em obra fina. Aumente a mina antes de aumentar o sonho.&r"]
+depende = ["o_que_vem"]
+tarefas = ["item refinedstorage:quartz_enriched_iron 16"]
+premios = ["xp 50", "item minecolonies:blockhutminer"]

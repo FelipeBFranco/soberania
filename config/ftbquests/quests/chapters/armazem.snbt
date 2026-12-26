@@ -1,0 +1,1814 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "armazem"
+	group: "0A000000000000E2"
+	icon: {
+		id: "toms_storage:storage_terminal"
+	}
+	id: "2200000000000000"
+	order_index: 15
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000101"]
+			description: [
+				"Faça quatro baús e dê um assunto a cada um: &epedra e terra&r, &emetais&r, &ecomida&r, &eo resto&r."
+				""
+				"Parece pouco, mas todo reino que trava, trava aqui: o material existe e ninguém sabe onde."
+				""
+				"Este capítulo vai em ordem: primeiro a mochila e os baús, depois arrumar, depois um terminal que mostra tudo, depois canos que carregam por você e, no fim, o Armazém da colônia. Pare onde já estiver bom."
+				""
+				"&7Dica: uma moldura com o item na frente do baú vale mais que a sua memória.&r"
+			]
+			hide_dependency_lines: true
+			id: "2200000001001000"
+			rewards: [
+				{
+					id: "2200000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2200000003001002"
+					item: { count: 4, id: "minecraft:item_frame" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Está em algum dos onze baús"
+			tasks: [
+				{
+					count: 4L
+					id: "2200000002001001"
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			title: "Não acho nada"
+			x: 1.88d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2200000001001000"]
+			description: [
+				"Cerque a sua mochila com cobre e faça a &bMochila de Cobre&r. O que está dentro continua dentro."
+				""
+				"Mais espaço quer dizer menos viagens entre a mina e a vila. Depois do cobre vêm ferro, ouro, diamante e netherita, sempre a partir da anterior."
+				""
+				"&7Dica: a tecla B abre a mochila. Com um baú à frente, Shift + B guarda ou pega os itens dele.&r"
+			]
+			id: "2200000001002000"
+			rewards: [
+				{
+					id: "2200000003002001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003002002"
+					item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+					type: "item"
+				}
+			]
+			subtitle: "Mais bolso, mesma coluna"
+			tasks: [
+				{
+					id: "2200000002002001"
+					item: { count: 1, id: "sophisticatedbackpacks:copper_backpack" }
+					type: "item"
+				}
+			]
+			title: "Costura reforçada"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2200000001002000"]
+			description: [
+				"Fabrique o &bMódulo de Coleta&r, abra a mochila e encaixe-o num dos espaços de módulo, na lateral da tela."
+				""
+				"O que você apanha do chão passa a ir para a mochila. Minerar deixa de ser uma sequência de paradas para jogar pedregulho fora."
+				""
+				"A mochila de cobre tem &eum&r espaço de módulo; a de ferro, &edois&r. Escolha o que mais usa e troque quando precisar."
+				""
+				"&7Dica: o módulo tem filtro. Marque só o que interessa e a mochila para de virar um saco de cascalho.&r"
+			]
+			id: "2200000001003000"
+			rewards: [
+				{
+					id: "2200000003003001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003003002"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "O inventário agradece"
+			tasks: [
+				{
+					id: "2200000002003001"
+					item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Direto para a mochila"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001002000"]
+			description: [
+				"O &bMódulo de Reposição&r mantém no seu inventário uma pilha do que você escolher, tirando da mochila conforme você gasta."
+				""
+				"Use com o bloco da obra, com tochas e com flechas. Quem constrói muralha sente a diferença no primeiro lance."
+				""
+				"&7Dica: não confunda com o Módulo de Reabastecimento, que faz o caminho do baú para a mochila.&r"
+			]
+			id: "2200000001004000"
+			rewards: [
+				{
+					id: "2200000003004001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003004002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "Blocos que não acabam no meio do muro"
+			tasks: [
+				{
+					id: "2200000002004001"
+					item: { count: 1, id: "sophisticatedbackpacks:refill_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Mão sempre cheia"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001003000"]
+			description: [
+				"Com o &bMódulo de Depósito&r na mochila, segure-a na mão, &eagache e clique com o direito&r num baú: ela se esvazia ali."
+				""
+				"É a volta da mina em um clique. O filtro do módulo decide o que sai e o que fica com você."
+				""
+				"&7Dica: o Módulo de Reabastecimento é o irmão dele. O mesmo gesto, na direção contrária.&r"
+			]
+			id: "2200000001005000"
+			rewards: [
+				{
+					id: "2200000003005001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003005002"
+					item: { count: 8, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "Fim da fila em frente ao baú"
+			tasks: [
+				{
+					id: "2200000002005001"
+					item: { count: 1, id: "sophisticatedbackpacks:deposit_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Chegar e largar"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2200000001005000"]
+			description: [
+				"O &bMódulo de Compactação&r junta sozinho o que cabe numa grade de 2x2. O avançado faz também as de 3x3: nove lingotes viram um bloco."
+				""
+				"Quartzo e pó de pedra luminosa já vêm do Nether em bloco. Com o avançado, os metais também."
+				""
+				"&7Dica: use o filtro. Sem ele, a mochila compacta também o que você queria solto.&r"
+			]
+			id: "2200000001006000"
+			rewards: [
+				{
+					id: "2200000003006001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003006002"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Metade do volume, mesmo peso na consciência"
+			tasks: [
+				{
+					id: "2200000002006001"
+					item: { count: 1, id: "sophisticatedbackpacks:compacting_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Dobra e guarda"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2200000001001000"]
+			description: [
+				"Junte um baú comum e uma alavanca: sai um baú do &bSophisticated Storage&r. Ele aceita módulos, como a mochila, e tem o próprio botão de organizar."
+				""
+				"É o baú certo para a casa: melhora de cobre a netherita no mesmo lugar."
+				""
+				"Já tem uma parede de baús comuns? A &bAtualização de Nível Básico&r (gravetos e alavanca) converte cada um onde ele está."
+				""
+				"&7Dica: módulo de mochila e módulo de baú se convertem um no outro na bancada.&r"
+			]
+			id: "2200000001007000"
+			rewards: [
+				{
+					id: "2200000003007001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003007002"
+					item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+					type: "item"
+				}
+			]
+			subtitle: "O mesmo canto da sala, mais espaço"
+			tasks: [
+				{
+					id: "2200000002007001"
+					item: { count: 1, id: "sophisticatedstorage:chest" }
+					type: "item"
+				}
+			]
+			title: "Baú que cresce"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2200000001007000"]
+			description: [
+				"Fabrique a &bAtualização de Nível Básico para Ferro&r e use-a no baú já colocado. Ele cresce com tudo dentro."
+				""
+				"É mais barato do que erguer outra sala, e os canos que você ligar depois continuam no lugar."
+				""
+				"&7Dica: há uma atualização para cada degrau. Veja no EMI qual sai do nível em que o seu baú está.&r"
+			]
+			id: "2200000001008000"
+			rewards: [
+				{
+					id: "2200000003008001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003008002"
+					item: { count: 8, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Ninguém precisa esvaziar nada"
+			tasks: [
+				{
+					id: "2200000002008001"
+					item: { count: 1, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Reforma sem mudança"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001008000"]
+			description: [
+				"A &bFita de Empacotamento&r embala um baú ou barril sofisticado &ecom tudo dentro&r. Use a fita nele e depois quebre: o conteúdo vai junto, num item só."
+				""
+				"Toda capital se muda de sala pelo menos duas vezes. Com a fita, isso custa minutos, e não uma tarde."
+				""
+				"&7Dica: sem fita, quebrar um baú cheio espalha tudo no chão. O jogo até segura a sua mão quando a pilha seria grande demais.&r"
+			]
+			id: "2200000001009000"
+			rewards: [
+				{
+					id: "2200000003009001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003009002"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+			]
+			subtitle: "Frágil, este lado para cima"
+			tasks: [
+				{
+					id: "2200000002009001"
+					item: { count: 1, id: "sophisticatedstorage:packing_tape" }
+					type: "item"
+				}
+			]
+			title: "Dia de mudança"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2200000001001000"]
+			description: [
+				"Abra um baú bagunçado, ponha o mouse sobre ele e clique com o &ebotão do meio&r. Pronto: arrumado. No seu inventário funciona igual, e a barra rápida fica quieta."
+				""
+				"Baú em ordem é baú que você entende de relance."
+				""
+				"&7Dica: mochilas e baús sofisticados não respondem ao botão do meio. Eles têm um botão de organizar na própria tela.&r"
+			]
+			hide_dependency_lines: true
+			id: "220000000100A000"
+			rewards: [
+				{
+					id: "220000000300A001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "A arrumação mais barata do reino"
+			tasks: [
+				{
+					id: "220000000200A001"
+					title: "Organizei um baú com o botão do meio"
+					type: "checkmark"
+				}
+			]
+			title: "O botão do meio"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["220000000100A000"]
+			description: [
+				"No canto da tela do baú há dois botões. Um &eguarda nele o que ele já tem&r. O outro &etraz para você o que você já carrega&r."
+				""
+				"É por isso que vale separar por assunto: com os baús certos, você passa por eles clicando e a mina inteira se distribui."
+				""
+				"&7Dica: com Shift, os botões movem tudo, e não só o que combina.&r"
+			]
+			id: "220000000100B000"
+			rewards: [
+				{
+					id: "220000000300B001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "220000000300B002"
+					item: { count: 4, id: "minecraft:item_frame" }
+					type: "item"
+				}
+			]
+			subtitle: "No canto do baú, desde sempre"
+			tasks: [
+				{
+					id: "220000000200B001"
+					title: "Guardei a viagem usando os botões do baú"
+					type: "checkmark"
+				}
+			]
+			title: "Dois botõezinhos"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["220000000100B000"]
+			description: [
+				"Faça uma &bGaveta de Carvalho (1x1)&r: oito tábuas de carvalho em volta de um baú. Ela guarda muito de um item só e mostra na frente o que é e quanto há."
+				""
+				"&eClique direito&r guarda o que está na mão; dois cliques rápidos guardam tudo o que você tem daquele item. &eClique esquerdo&r na frente tira um; agachado, tira uma pilha."
+				""
+				"É também peça do &6Armazém&r da colônia: a cabana leva uma gaveta na receita."
+				""
+				"&7Dica: quebrar a gaveta não derrama nada. O conteúdo vai no item.&r"
+			]
+			id: "220000000100C000"
+			rewards: [
+				{
+					id: "220000000300C001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000300C002"
+					item: { count: 16, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedregulho tem endereço"
+			tasks: [
+				{
+					id: "220000000200C001"
+					item: { count: 1, id: "functionalstorage:oak_1" }
+					type: "item"
+				}
+			]
+			title: "Uma gaveta, um item"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["220000000100C000"]
+			description: [
+				"As &bGavetas de Carvalho (2x2)&r dividem o bloco em quatro: menos espaço para cada item, mais variedade por parede."
+				""
+				"Regra prática: 1x1 para o que vem aos milhares (pedra, terra, carvão), 2x2 para colheita, tinturas e drops."
+				""
+				"&7Dica: agache e clique com o direito na gaveta para abrir a tela dela. É ali que entram as melhorias.&r"
+			]
+			id: "220000000100D000"
+			rewards: [
+				{
+					id: "220000000300D001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000300D002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Trigo, cenoura, batata, paciência"
+			tasks: [
+				{
+					count: 2L
+					id: "220000000200D001"
+					item: { count: 1, id: "functionalstorage:oak_4" }
+					type: "item"
+				}
+			]
+			title: "Quatro assuntos"
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["220000000100D000"]
+			description: [
+				"A &bAtualização de Cobre&r multiplica quanto cabe na gaveta. Abra a tela dela (agachado, clique direito) e encaixe. Ouro, diamante e netherita vêm depois."
+				""
+				"Pedreira e fazenda enchem uma gaveta comum em uma tarde. Melhore primeiro as que vivem cheias."
+				""
+				"&7Dica: a Melhoria do Void apaga o que passar do limite. Ótima para pedregulho, péssima para esquecer em gaveta de ouro.&r"
+			]
+			id: "220000000100E000"
+			rewards: [
+				{
+					id: "220000000300E001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000300E002"
+					item: { count: 16, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "A mesma gaveta, muito mais fundo"
+			tasks: [
+				{
+					id: "220000000200E001"
+					item: { count: 1, id: "functionalstorage:copper_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Fundo falso"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["220000000100D000"]
+			description: [
+				"Ponha ferro na &bGaveta Compactadora&r e tire como quiser: pepita, lingote ou bloco. Ela converte na hora, sem bancada."
+				""
+				"Uma por metal e a sua parede de minérios cabe em meia dúzia de blocos."
+				""
+				"&7Dica: ela pede pistões e andesito, ou seja, quase nada. Comece pelo ferro e pelo cobre.&r"
+			]
+			id: "220000000100F000"
+			rewards: [
+				{
+					id: "220000000300F001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "220000000300F002"
+					item: { count: 4, id: "create:cogwheel" }
+					type: "item"
+				}
+			]
+			subtitle: "É tudo o mesmo ferro"
+			tasks: [
+				{
+					id: "220000000200F001"
+					item: { count: 1, id: "functionalstorage:compacting_drawer" }
+					type: "item"
+				}
+			]
+			title: "Pepita, lingote, bloco"
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["220000000100D000"]
+			description: [
+				"O &bControlador de Armazenamento&r transforma um grupo de gavetas num bloco só: clique nele com o item na mão e ele acha a gaveta certa."
+				""
+				"Canos também conversam com ele. Uma entrada para a parede inteira, em vez de um cano por gaveta."
+				""
+				"&6Atenção:&r a receita deste pack leva uma &6Peça de Mestre&r, trabalho do Ferreiro da Era I. Se você ainda não tem Ferreiro, siga pelo ramo do terminal e volte depois."
+				""
+				"&7Dica: agache e clique com o direito para abrir a tela dele.&r"
+			]
+			id: "2200000001010000"
+			rewards: [
+				{
+					id: "2200000003010001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2200000003010002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Todas as gavetas atendem por um nome"
+			tasks: [
+				{
+					id: "2200000002010001"
+					item: { count: 1, id: "functionalstorage:storage_controller" }
+					type: "item"
+				}
+			]
+			title: "A parede inteira"
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2200000001010000"]
+			description: [
+				"O controlador só atende as gavetas que você apresentar. Com a &bFerramenta de Vinculação&r: &eclique direito no controlador&r, depois &eclique direito em cada gaveta&r, a até 8 blocos dele."
+				""
+				"Muitas gavetas? Agache e clique no ar para trocar ao modo &bMúltiplas&r: aí bastam dois cantos opostos da parede."
+				""
+				"&7Dica: clique direito no ar, sem agachar, alterna entre adicionar e remover. Se nada vincula, é isso.&r"
+			]
+			id: "2200000001011000"
+			rewards: [
+				{
+					id: "2200000003011001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003011002"
+					item: { count: 1, id: "minecolonies:blockhutstonemason" }
+					type: "item"
+				}
+			]
+			subtitle: "Gaveta, controlador. Controlador, gaveta."
+			tasks: [
+				{
+					id: "2200000002011001"
+					item: { count: 1, id: "functionalstorage:linking_tool" }
+					type: "item"
+				}
+				{
+					id: "2200000002011002"
+					title: "Minhas gavetas respondem ao controlador"
+					type: "checkmark"
+				}
+			]
+			title: "Apresentações"
+			x: 9.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["2200000001007000"]
+			description: [
+				"Encoste seus baús uns nos outros e ponha um &bConector de Inventário&r tocando em um deles. Para a rede, todos viram um baú só."
+				""
+				"Leva um diamante e uma pérola do Ender. É o melhor diamante que você vai gastar nesta era."
+				""
+				"Ficou um buraco entre dois baús? O &bEncaixe de Inventário&r, quase só madeira, preenche e continua a corrente."
+				""
+				"&7Dica: o alcance é de 16 blocos. Dá para uma sala, não para uma cidade.&r"
+			]
+			hide_dependency_lines: true
+			id: "2200000001012000"
+			rewards: [
+				{
+					id: "2200000003012001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003012002"
+					item: { count: 8, id: "toms_storage:trim" }
+					type: "item"
+				}
+			]
+			subtitle: "Baús que se encostam se entendem"
+			tasks: [
+				{
+					id: "2200000002012001"
+					item: { count: 1, id: "toms_storage:inventory_connector" }
+					type: "item"
+				}
+			]
+			title: "De mãos dadas"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2200000001012000"]
+			description: [
+				"Coloque o &6Terminal de Armazenamento&r na face do conector e abra. Tudo o que os baús guardam aparece numa lista, com busca."
+				""
+				"Daqui em diante você não precisa lembrar onde está. Precisa só lembrar o nome, e às vezes nem isso."
+				""
+				"Sem energia, sem combustível, sem mana: é madeira, redstone e pó de pedra luminosa."
+				""
+				"&7Dica: jogue os itens no terminal e deixe que ele escolha o baú. Arrumar por assunto vira gosto, e não obrigação.&r"
+			]
+			id: "2200000001013000"
+			rewards: [
+				{
+					id: "2200000003013001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2200000003013002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Digite o nome. Acabou a procura."
+			tasks: [
+				{
+					id: "2200000002013001"
+					item: { count: 1, id: "toms_storage:storage_terminal" }
+					type: "item"
+				}
+			]
+			title: "Uma tela para tudo"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2200000001013000"]
+			description: [
+				"O &bCabo de Inventário&r leva a rede até onde os baús não se encostam: outra sala, o porão, a torre."
+				""
+				"O cabo sozinho não fala com ninguém. Em cada ponta vai um &bConector de Cabo de Inventário&r, encostado no baú ou no terminal, e a rede ainda precisa do Conector de Inventário que você já fez."
+				""
+				"&7Dica: cabo à vista é feio. Passe-o por baixo do piso antes de assentar o chão, e não depois.&r"
+			]
+			id: "2200000001014000"
+			rewards: [
+				{
+					id: "2200000003014001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003014002"
+					item: { count: 8, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Quando a sala fica pequena"
+			tasks: [
+				{
+					count: 16L
+					id: "2200000002014001"
+					item: { count: 1, id: "toms_storage:inventory_cable" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2200000002014002"
+					item: { count: 1, id: "toms_storage:inventory_cable_connector" }
+					type: "item"
+				}
+			]
+			title: "Fio de madeira"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001014000"]
+			description: [
+				"O &bFunil Básico de Inventário&r põe itens na rede ou tira dela. Clique nele com um item para definir o filtro; Shift e clique com a mão vazia limpa."
+				""
+				"Dois usos que se pagam: a fazenda despejando a colheita na rede, e a rede mantendo o carvão da fornalha."
+				""
+				"&7Dica: para tirar, sempre com filtro. Sem ele, a rede inteira tenta passar pela fornalha.&r"
+			]
+			id: "2200000001015000"
+			rewards: [
+				{
+					id: "2200000003015001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003015002"
+					item: { count: 2, id: "create:andesite_funnel" }
+					type: "item"
+				}
+			]
+			subtitle: "O que cai aqui já está guardado"
+			tasks: [
+				{
+					id: "2200000002015001"
+					item: { count: 1, id: "toms_storage:basic_inventory_hopper" }
+					type: "item"
+				}
+			]
+			title: "A rede tem boca"
+			x: 12.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2200000001013000"]
+			description: [
+				"O &bTerminal sem Fio&r abre um terminal que esteja a até 16 blocos: aponte e clique. Construir com o estoque à vista muda o ritmo da obra."
+				""
+				"A versão &bAvançada&r alcança 64 blocos. Agache e clique com o direito num terminal para vinculá-la; depois, &eCtrl + I&r abre de onde você estiver, dentro do alcance."
+				""
+				"&7Dica: um sinalizador perto do terminal estica o alcance do avançado. No nível 1 já vale a dimensão inteira.&r"
+			]
+			id: "2200000001016000"
+			rewards: [
+				{
+					id: "2200000003016001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003016002"
+					item: { count: 2, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			subtitle: "Preguiça com projeto"
+			tasks: [
+				{
+					id: "2200000002016001"
+					item: { count: 1, id: "toms_storage:wireless_terminal" }
+					type: "item"
+				}
+			]
+			title: "Do outro lado da sala"
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001013000"]
+			description: [
+				"O &bTerminal de Criação&r é o terminal com bancada embutida: ele puxa os ingredientes direto dos baús."
+				""
+				"&6Atenção:&r a receita deste pack pede um &6Sigilo Arcano&r, trabalho do Feiticeiro da colônia. É peça da &6Era II&r. Se ainda não chegou lá, deixe esta missão dormir: o terminal comum já resolve."
+				""
+				"&7Dica: enquanto isso, uma bancada ao lado do terminal faz quase o mesmo serviço.&r"
+			]
+			id: "2200000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003017001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2200000003017002"
+					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Coisa da Era II"
+			tasks: [
+				{
+					id: "2200000002017001"
+					item: { count: 1, id: "toms_storage:crafting_terminal" }
+					type: "item"
+				}
+			]
+			title: "A bancada que sabe tudo"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001013000"]
+			description: [
+				"Leve um &bTubo de Itens&r (ferro, redstone e ejetores) do baú até a máquina. Ele não vaza, não derruba nada e não pede energia."
+				""
+				"Cano ou esteira? Esteira para a oficina, onde você quer &ever&r e trabalhar o item no caminho. Cano para a distância e para o que ninguém precisa admirar."
+				""
+				"Colocou e nada andou? Normal. Falta dizer de que lado sai: é a próxima missão."
+				""
+				"&7Dica: tubos de itens, fluido e energia são redes diferentes. Podem correr lado a lado.&r"
+			]
+			hide_dependency_lines: true
+			id: "2200000001018000"
+			rewards: [
+				{
+					id: "2200000003018001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003018002"
+					item: { count: 2, id: "create:belt_connector" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Você não é mais o entregador"
+			tasks: [
+				{
+					count: 8L
+					id: "2200000002018001"
+					item: { count: 1, id: "pipez:item_pipe" }
+					type: "item"
+				}
+			]
+			title: "O primeiro cano"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2200000001018000"]
+			description: [
+				"Com a &bChave de Tubos&r na mão, &eagache e clique com o direito&r na ponta do tubo que encosta no baú de origem. Ela muda para o modo de extração, e os itens começam a andar."
+				""
+				"Só a origem precisa disso. As outras pontas já recebem sozinhas."
+				""
+				"&7Dica: insistir com a chave na mesma ponta alterna os estados, e um deles é desconectado. Se dois tubos vizinhos se grudaram sem querer, é assim que se separa.&r"
+			]
+			id: "2200000001019000"
+			rewards: [
+				{
+					id: "2200000003019001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003019002"
+					item: { count: 16, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Dois sílex, dois gravetos, zero mistério"
+			tasks: [
+				{
+					id: "2200000002019001"
+					item: { count: 1, id: "pipez:wrench" }
+					type: "item"
+				}
+				{
+					id: "2200000002019002"
+					title: "Um baú abastece outro sem mim"
+					type: "checkmark"
+				}
+			]
+			title: "De que lado sai"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2200000001019000"]
+			description: [
+				"Sem melhoria, a ponta que extrai move 4 itens por segundo. Com a &bMelhoria de Tubo Básico&r na mão, &eagache e clique&r nela: passa a mais de 10."
+				""
+				"A básica também libera o controle por redstone. A aprimorada, de ouro, libera a &bdistribuição&r: mais próximo, mais distante, alternado ou aleatório."
+				""
+				"&7Dica: a melhoria vai só na ponta que extrai. No resto do caminho ela não faz falta.&r"
+			]
+			id: "220000000101A000"
+			rewards: [
+				{
+					id: "220000000301A001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000301A002"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro por segundo não alimenta ninguém"
+			tasks: [
+				{
+					count: 2L
+					id: "220000000201A001"
+					item: { count: 1, id: "pipez:basic_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Mais depressa"
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["220000000101A000"]
+			description: [
+				"A &bMelhoria de Tubo Avançado&r libera o &bfiltro&r. Clique com o direito na ponta que extrai para abrir a tela e escolha: lista branca (só isto passa) ou lista negra (isto não)."
+				""
+				"É o que separa uma rede de um vazamento: minério para a fornalha, comida para o refeitório, e cada coisa no seu canto."
+				""
+				"&7Dica: um filtro pode ter destino próprio. Com isso, um tubo só atende várias máquinas.&r"
+			]
+			id: "220000000101B000"
+			rewards: [
+				{
+					id: "220000000301B001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "220000000301B002"
+					item: { count: 1, id: "minecolonies:blockhutsmeltery" }
+					type: "item"
+				}
+			]
+			subtitle: "O cano aprende a dizer não"
+			tasks: [
+				{
+					id: "220000000201B001"
+					item: { count: 1, id: "pipez:advanced_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Só o que interessa"
+			x: 18.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2200000001019000"]
+			description: [
+				"O &bTubo de Fluido&r segue a mesma regra dos itens: tubo entre os dois lados, Chave de Tubos na ponta de onde sai."
+				""
+				"Serve para tanques, caldeiras e qualquer máquina que beba alguma coisa. As melhorias são as mesmas do tubo de itens."
+				""
+				"&7Dica: antes de estender 40 blocos de tubo, veja se não é mais simples levar a máquina até a água.&r"
+			]
+			id: "220000000101C000"
+			rewards: [
+				{
+					id: "220000000301C001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000301C002"
+					item: { count: 2, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Água, lava e o que mais escorrer"
+			tasks: [
+				{
+					count: 8L
+					id: "220000000201C001"
+					item: { count: 1, id: "pipez:fluid_pipe" }
+					type: "item"
+				}
+			]
+			title: "Encanamento"
+			x: 19.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001019000"]
+			description: [
+				"O &bTubo de Energia&r leva força do gerador às máquinas. Extração na ponta do gerador ou da bateria, e o resto recebe."
+				""
+				"Sem melhoria ele já passa 256 por tick, bastante para as primeiras máquinas. Quando faltar, melhore a ponta que extrai antes de culpar o gerador."
+				""
+				"&7Dica: ainda não tem máquina elétrica? Guarde os tubos. Eles não estragam.&r"
+			]
+			id: "220000000101D000"
+			rewards: [
+				{
+					id: "220000000301D001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000301D002"
+					item: { count: 2, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Energia também anda de cano"
+			tasks: [
+				{
+					count: 8L
+					id: "220000000201D001"
+					item: { count: 1, id: "pipez:energy_pipe" }
+					type: "item"
+				}
+			]
+			title: "Fio de alta"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000116"]
+			description: [
+				"Este &bBaú do Fim&r tem três faixas coloridas na tampa. Dois baús com as &emesmas três cores&r dividem o mesmo conteúdo, a qualquer distância e entre dimensões."
+				""
+				"Um na mina, outro no armazém: o que você joga lá embaixo aparece em casa, e um cano leva o resto do caminho."
+				""
+				"Pede varas de blaze, então passe antes pelo Nether."
+				""
+				"&7Dica: não é o baú do fim comum, apesar do nome. Procure no EMI o do mod EnderStorage.&r"
+			]
+			hide_dependency_lines: true
+			id: "220000000101E000"
+			rewards: [
+				{
+					id: "220000000301E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "220000000301E002"
+					item: { count: 8, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "A distância é um detalhe"
+			tasks: [
+				{
+					count: 2L
+					id: "220000000201E001"
+					item: { count: 1, id: "enderstorage:ender_chest" }
+					type: "item"
+				}
+			]
+			title: "Dois baús, um fundo"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["220000000101E000"]
+			description: [
+				"Clique com um &ecorante&r em cada faixa da tampa para trocar a cor. As três juntas são o endereço do baú."
+				""
+				"Todo baú nasce branco. Se você deixar assim, vai dividir o conteúdo com todos os outros distraídos do servidor."
+				""
+				"Quer um endereço só seu? Clique com um &bdiamante&r: o baú passa a ser pessoal. Agache e clique para desfazer e receber o diamante de volta."
+				""
+				"&7Dica: anote as combinações do reino numa placa. A de comida e a de minério não devem ser a mesma.&r"
+			]
+			id: "220000000101F000"
+			rewards: [
+				{
+					id: "220000000301F001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000301F002"
+					item: { count: 4, id: "minecraft:oak_sign" }
+					type: "item"
+				}
+			]
+			subtitle: "Branco, branco, branco é a praça pública"
+			tasks: [
+				{
+					id: "220000000201F001"
+					title: "Troquei as cores dos meus baús"
+					type: "checkmark"
+				}
+			]
+			title: "Três cores, um endereço"
+			x: 24.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["220000000101F000"]
+			description: [
+				"Com a &bBolsa do Fim&r na mão, &eagache e clique com o direito&r num Baú do Fim do mod: ela copia as cores. Depois, clique direito no ar abre aquele baú de onde você estiver."
+				""
+				"Em expedição longa, é a diferença entre voltar cheio e voltar porque encheu."
+				""
+				"&7Dica: o Tanque do Fim faz o mesmo com fluidos. Lava do Nether chega em casa sem um balde sequer.&r"
+			]
+			id: "2200000001020000"
+			rewards: [
+				{
+					id: "2200000003020001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003020002"
+					item: { count: 2, id: "waystones:warp_scroll" }
+					type: "item"
+				}
+			]
+			subtitle: "Cabe na mão, dá na capital"
+			tasks: [
+				{
+					id: "2200000002020001"
+					item: { count: 1, id: "enderstorage:ender_pouch" }
+					type: "item"
+				}
+			]
+			title: "O armazém no bolso"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2200000001018000"]
+			description: [
+				"O &bRoteador Modular&r é uma caixa vazia que obedece aos &bmódulos&r que você põe dentro: até nove, executados em ordem, uma vez por segundo."
+				""
+				"Ele segura uma pilha por vez no meio. Pense assim: um módulo &etraz&r, outro &eleva&r. Não gasta energia."
+				""
+				"Quando vale: tarefas pequenas e esquisitas, em que um cano seria exagero ou não daria conta."
+				""
+				"&7Dica: todo módulo parte do Módulo em Branco. Faça uma dúzia de uma vez.&r"
+			]
+			hide_dependency_lines: true
+			id: "2200000001021000"
+			rewards: [
+				{
+					id: "2200000003021001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003021002"
+					item: { count: 4, id: "modularrouters:blank_module" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			subtitle: "O faz-tudo da oficina"
+			tasks: [
+				{
+					id: "2200000002021001"
+					item: { count: 1, id: "modularrouters:modular_router" }
+					type: "item"
+				}
+			]
+			title: "Um bloco, nove empregos"
+			x: 0.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2200000001021000"]
+			description: [
+				"O &bMódulo Puxador Mk1&r tira itens do inventário encostado no roteador. Com o módulo na mão, clique direito abre a configuração: escolha a &edireção&r e o filtro."
+				""
+				"Módulo novo vem &esem direção&r e não faz nada. Se o roteador está parado, comece olhando por aí."
+				""
+				"&7Dica: a direção é contada a partir da frente do roteador. O Mk2 dispensa a vizinhança e busca a até 12 blocos.&r"
+			]
+			id: "2200000001022000"
+			rewards: [
+				{
+					id: "2200000003022001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2200000003022002"
+					item: { count: 16, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "E de que lado, por favor"
+			tasks: [
+				{
+					id: "2200000002022001"
+					item: { count: 1, id: "modularrouters:puller_module_1" }
+					type: "item"
+				}
+			]
+			title: "O que traz"
+			x: 0.75d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2200000001022000"]
+			description: [
+				"O &bMódulo Emissor Mk1&r manda o que está no roteador para um inventário em linha reta, a até 8 blocos, desde que nada opaco esteja no meio."
+				""
+				"Puxador mais emissor é um cano invisível. Ponha o puxador primeiro na fila e o par já trabalha."
+				""
+				"&7Dica: o Mk2 alcança 24 blocos e atravessa parede. Agache e clique com o direito no baú de destino para mirar.&r"
+			]
+			id: "2200000001023000"
+			rewards: [
+				{
+					id: "2200000003023001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003023002"
+					item: { count: 2, id: "create:chute" }
+					type: "item"
+				}
+			]
+			subtitle: "Entrega pelo ar, sem cano"
+			tasks: [
+				{
+					id: "2200000002023001"
+					item: { count: 1, id: "modularrouters:sender_module_1" }
+					type: "item"
+				}
+				{
+					id: "2200000002023002"
+					title: "O roteador entrega sozinho"
+					type: "checkmark"
+				}
+			]
+			title: "O que leva"
+			x: 0.75d
+			y: 15.5d
+		}
+		{
+			dependencies: ["2200000001023000"]
+			description: [
+				"O &bMódulo Aspirador&r recolhe os itens caídos em volta do roteador. Um emissor em seguida guarda tudo no baú."
+				""
+				"Use onde as coisas caem no chão: fazenda de monstros, abate, plantação colhida por máquina."
+				""
+				"&7Dica: ele pede um olho do Ender. E não ponha perto da porta de casa, a menos que goste de ver sumir o que largou no chão.&r"
+			]
+			id: "2200000001024000"
+			rewards: [
+				{
+					id: "2200000003024001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003024002"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			subtitle: "O chão da fazenda, limpo"
+			tasks: [
+				{
+					id: "2200000002024001"
+					item: { count: 1, id: "modularrouters:vacuum_module" }
+					type: "item"
+				}
+			]
+			title: "Vassoura automática"
+			x: 0.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["2200000001023000"]
+			description: [
+				"O &bMódulo Quebrador&r quebra o bloco à frente e guarda o que cair. Ele herda o nível e os encantamentos da picareta usada na receita: escolha bem."
+				""
+				"De frente para um gerador de pedregulho, vira pedreira. Pedra é o que o Construtor mais pede, e ele não aceita desculpa."
+				""
+				"&7Dica: a Melhoria de Velocidade vai nos espaços do próprio roteador, não no módulo.&r"
+			]
+			id: "2200000001025000"
+			rewards: [
+				{
+					id: "2200000003025001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2200000003025002"
+					item: { count: 1, id: "minecolonies:blockhutcrusher" }
+					type: "item"
+				}
+			]
+			subtitle: "Ela não reclama do turno"
+			tasks: [
+				{
+					id: "2200000002025001"
+					item: { count: 1, id: "modularrouters:breaker_module" }
+					type: "item"
+				}
+			]
+			title: "Picareta sem dono"
+			x: 1.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["220000000101B000"]
+			description: [
+				"Há três redes para quando o cano comum não dá mais conta. Escolha &euma&r:"
+				""
+				"- &bLaserIO&r: poucas máquinas juntas, sem tubo atravessando a sala."
+				"- &bXNet&r: muitas máquinas, tudo comandado numa tela só."
+				"- &bLogistics Networks&r: nós grudados na face das máquinas, sem gastar um bloco sequer."
+				""
+				"Se a sua oficina tem três fornalhas, o cano já é a resposta certa."
+				""
+				"&7Dica: misturar as três na mesma sala é a receita para não entender mais nada em duas semanas.&r"
+			]
+			hide_dependency_lines: true
+			id: "2200000001026000"
+			rewards: [
+				{
+					id: "2200000003026001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Talvez não"
+			tasks: [
+				{
+					id: "2200000002026001"
+					title: "Sei qual rede eu quero, ou que não quero nenhuma"
+					type: "checkmark"
+				}
+			]
+			title: "Você precisa disto?"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2200000001026000"]
+			description: [
+				"Encoste um &bNó a Laser&r em cada máquina. Com a &bChave a Laser&r, agache e clique com o direito num nó, depois clique no outro: estão ligados, a até 8 blocos."
+				""
+				"Quem manda são os &bcartões&r. Um &bCartão de Item&r no modo Extrair do lado do baú, outro no modo Inserir do lado da máquina, os dois no mesmo canal."
+				""
+				"Uso real: um baú de minério alimentando uma fileira de fornalhas, e nenhum tubo à vista."
+				""
+				"&7Dica: o modo Estoque mantém uma quantidade fixa na máquina. Ele exige filtro.&r"
+			]
+			id: "2200000001027000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003027001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003027002"
+					item: { count: 16, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "LaserIO: a sala sem canos"
+			tasks: [
+				{
+					count: 2L
+					id: "2200000002027001"
+					item: { count: 1, id: "laserio:laser_node" }
+					type: "item"
+				}
+				{
+					id: "2200000002027002"
+					item: { count: 1, id: "laserio:laser_wrench" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2200000002027003"
+					item: { count: 1, id: "laserio:card_item" }
+					type: "item"
+				}
+			]
+			title: "Luz que carrega ferro"
+			x: 4.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2200000001026000"]
+			description: [
+				"Um &bConector&r encostado em cada máquina, &bcabo de rede&r da mesma cor entre eles, e um &bControlador&r com energia. Tudo se configura na tela do controlador: você não corre mais a sala."
+				""
+				"Uso real: dez máquinas numa linha, com itens, fluidos e energia no mesmo cabo, cada um no seu canal."
+				""
+				"Vale quando a fábrica cresceu. Para duas máquinas, dá mais trabalho do que resolve."
+				""
+				"&7Dica: dê nome aos conectores assim que colocar. Dez linhas iguais na tela não ajudam ninguém.&r"
+			]
+			id: "2200000001028000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003028001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2200000003028002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "XNet: uma tela para a fábrica"
+			tasks: [
+				{
+					id: "2200000002028001"
+					item: { count: 1, id: "xnet:controller" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2200000002028002"
+					item: { count: 1, id: "xnet:connector_blue" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2200000002028003"
+					item: { count: 1, id: "xnet:netcable_blue" }
+					type: "item"
+				}
+			]
+			title: "A central"
+			x: 6.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2200000001026000"]
+			description: [
+				"O &bNó Logístico&r gruda na face de uma máquina e não ocupa espaço. Clique nele com a &bChave Inglesa&r do mod, crie uma rede e ponha os outros nós na mesma."
+				""
+				"Num nó, o canal fica como &eEmissor&r (tira do bloco). No outro, o &emesmo canal&r como &eReceptor&r (põe no bloco). Canais diferentes não se falam."
+				""
+				"Uso real: uma oficina já pronta e apertada, em que não cabe cano nenhum."
+				""
+				"&7Dica: os filtros são criados na própria tela do nó. Não procure item de filtro para fabricar.&r"
+			]
+			id: "2200000001029000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003029001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003029002"
+					item: { count: 2, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			subtitle: "Logistics Networks: rede sem bloco"
+			tasks: [
+				{
+					count: 2L
+					id: "2200000002029001"
+					item: { count: 1, id: "logisticsnetworks:logistics_node" }
+					type: "item"
+				}
+				{
+					id: "2200000002029002"
+					item: { count: 1, id: "logisticsnetworks:wrench" }
+					type: "item"
+				}
+			]
+			title: "Grudado na parede"
+			x: 7.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["0B0000000000010B"]
+			description: [
+				"Construa a &bCabana do Entregador(a)&r. É ele quem recolhe a sobra das cabanas, guarda no Armazém e leva a cada um o que foi pedido."
+				""
+				"No nível 1 ele carrega uma pilha por viagem; no 4, oito. Se os pedidos demoram, o gargalo costuma estar nas pernas dele."
+				""
+				"&7Dica: cada cabana tem prioridade de coleta, de 1 a 10. Suba a do Fazendeiro e baixe a de quem quase não produz.&r"
+			]
+			hide_dependency_lines: true
+			id: "220000000102A000"
+			rewards: [
+				{
+					id: "220000000302A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "220000000302A002"
+					item: { count: 8, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			subtitle: "Armazém sem Entregador é só um galpão"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_delivery_person"
+					criterion: ""
+					id: "220000000202A001"
+					type: "advancement"
+				}
+			]
+			title: "Quem carrega o reino"
+			x: 11.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["220000000102A000"]
+			description: [
+				"Os colonos só enxergam as &bprateleiras que vieram na planta&r do Armazém. Prateleira ou baú que você acrescentar lá dentro não conta, e some na próxima melhoria do prédio."
+				""
+				"Por isso, não troque as prateleiras por gavetas nem deixe um cano &epuxando&r tudo para fora: a colônia fica sem estoque e os pedidos param."
+				""
+				"Faltou espaço? Melhore o Armazém. No nível 5, blocos de esmeralda aumentam cada prateleira, pela tela do prédio."
+				""
+				"&7Dica: a tela do Armazém lista tudo o que há nele e tem um botão de ordenar em nível mais alto.&r"
+			]
+			id: "220000000102B000"
+			rewards: [
+				{
+					id: "220000000302B001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "220000000302B002"
+					item: { count: 4, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			subtitle: "Nem toda caixa é do Armazém"
+			tasks: [
+				{
+					id: "220000000202B001"
+					title: "Vou deixar as prateleiras do Armazém em paz"
+					type: "checkmark"
+				}
+			]
+			title: "As prateleiras da casa"
+			x: 11.25d
+			y: 13.75d
+		}
+		{
+			dependencies: ["220000000102B000"]
+			description: [
+				"Na tela do Armazém há o &bEstoque Mínimo&r. Adicione um item e uma quantidade, e a colônia passa a pedir reposição quando o estoque fica abaixo."
+				""
+				"Comece por pão, tochas, tábuas e tijolos de pedra: é o que mais para obra. Se houver um artesão que saiba fazer o item, o pedido vai para ele. Se não, vem parar na sua Prancheta."
+				""
+				"&7Dica: o número de itens da lista tem limite. Escolha o que dói quando falta.&r"
+			]
+			id: "220000000102C000"
+			rewards: [
+				{
+					id: "220000000302C001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "220000000302C002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "O reino pede antes de faltar"
+			tasks: [
+				{
+					id: "220000000202C001"
+					title: "Defini um estoque mínimo"
+					type: "checkmark"
+				}
+			]
+			title: "Nunca menos que isto"
+			x: 10.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["220000000102B000"]
+			description: [
+				"Coloque um &6Esconderijo&r dentro do território da colônia. O que entra nele chama um Entregador, que leva tudo ao Armazém."
+				""
+				"É a ligação mais segura entre as suas máquinas e o reino: leve um cano &eaté o Esconderijo&r e deixe as pernas dele fazerem o resto. Os colonos acham cada item, porque foi um colono quem guardou."
+				""
+				"Ferro da sua fornalha vira ferramenta do Ferreiro sem passar pela sua mão."
+				""
+				"&7Dica: use filtro no cano. Mande o que a colônia gasta, não a sua coleção de pedregulho.&r"
+			]
+			id: "220000000102D000"
+			rewards: [
+				{
+					id: "220000000302D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "220000000302D002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Onde a sua fábrica encontra a colônia"
+			tasks: [
+				{
+					id: "220000000202D001"
+					item: { count: 1, id: "minecolonies:blockstash" }
+					type: "item"
+				}
+				{
+					id: "220000000202D002"
+					title: "Minhas máquinas abastecem a colônia"
+					type: "checkmark"
+				}
+			]
+			title: "A porta dos fundos"
+			x: 12.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["220000000102D000"]
+			description: [
+				"A &bCaixa postal&r é o contrário do Esconderijo: você pede um item do Armazém e o Entregador traz até ela."
+				""
+				"Ponha uma ao lado da sua oficina. Com artesãos na colônia, você pede o que eles sabem fazer e vai cuidar de outra coisa."
+				""
+				"&7Dica: ter as duas lado a lado, entrada e saída, rende o avanço Encomenda expressa.&r"
+			]
+			id: "220000000102E000"
+			rewards: [
+				{
+					id: "220000000302E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "220000000302E002"
+					item: { count: 1, id: "minecolonies:blockhutsawmill" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora o pedido é seu"
+			tasks: [
+				{
+					id: "220000000202E001"
+					item: { count: 1, id: "minecolonies:blockpostbox" }
+					type: "item"
+				}
+				{
+					advancement: "minecolonies:production/post_and_stash"
+					criterion: ""
+					id: "220000000202E002"
+					type: "advancement"
+				}
+			]
+			title: "Entregam em casa"
+			x: 12.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["220000000101B000"]
+			description: [
+				"Terminal, canos e colônia sustentam o reino por muito tempo. Quando a lista não couber mais na tela, vêm dois mods que guardam itens em &bdiscos&r e fabricam sob encomenda:"
+				""
+				"- &bApplied Energistics 2&r: fundo, cheio de possibilidades, pede estudo."
+				"- &bRefined Storage&r: mais direto, com menos para estudar."
+				""
+				"O controlador de qualquer um dos dois pede um &6Coração do Reino&r, da &6Era III&r. Até lá, dá para adiantar as peças."
+				""
+				"&7Dica: escolha um. Ter os dois é ter duas metades de um armazém.&r"
+			]
+			hide_dependency_lines: true
+			id: "220000000102F000"
+			rewards: [
+				{
+					id: "220000000302F001"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Dois caminhos, uma Era"
+			tasks: [
+				{
+					id: "220000000202F001"
+					title: "Já sei qual dos dois vou seguir"
+					type: "checkmark"
+				}
+			]
+			title: "O armazém digital"
+			x: 15.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["220000000102F000"]
+			description: [
+				"O &bCarregador&r é a porta de entrada do Applied Energistics 2 e não pede componente de era nenhuma: ferro, cobre e energia. Dele sai o cristal carregado que o resto do mod usa."
+				""
+				"Ponha também um &elivro comum&r no Carregador: ele vira o manual do mod."
+				""
+				"O Controlador ME fica para a Era III. No AE2 só o primeiro gasta um Coração: os próximos nascem dele."
+				""
+				"&7Dica: vá juntando quartzo certus desde já. Nunca é bastante.&r"
+			]
+			id: "2200000001030000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003030001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003030002"
+					item: { count: 16, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Primeiro, carregar um cristal"
+			tasks: [
+				{
+					id: "2200000002030001"
+					item: { count: 1, id: "ae2:charger" }
+					type: "item"
+				}
+			]
+			title: "Rumo ao AE2"
+			x: 15.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["220000000102F000"]
+			description: [
+				"Quase tudo no Refined Storage nasce do &bFerro enriquecido em quartzo&r: três lingotes de ferro e um quartzo na bancada. Deixe uma reserva pronta e a Era III começa no meio do caminho."
+				""
+				"O que espera a Era III é a Controladora, por causa do Coração do Reino."
+				""
+				"&7Dica: ferro e quartzo são também o que a colônia mais gasta em obra fina. Aumente a mina antes de aumentar o sonho.&r"
+			]
+			id: "2200000001031000"
+			optional: true
+			rewards: [
+				{
+					id: "2200000003031001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2200000003031002"
+					item: { count: 1, id: "minecolonies:blockhutminer" }
+					type: "item"
+				}
+			]
+			subtitle: "Ferro com um toque de quartzo"
+			tasks: [
+				{
+					count: 16L
+					id: "2200000002031001"
+					item: { count: 1, id: "refinedstorage:quartz_enriched_iron" }
+					type: "item"
+				}
+			]
+			title: "Rumo ao Refined Storage"
+			x: 16.5d
+			y: 13.75d
+		}
+	]
+	title: "Armazém e logística"
+}

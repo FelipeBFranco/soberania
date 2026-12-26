@@ -1,0 +1,234 @@
+titulo = "Caça e Rank"
+grupo = "tensura"
+icone = "tensura:monster_leather_c"
+ordem = 10
+prefixo = "30"
+era = 0
+modo = "flexible"
+
+# ── Antes da caçada: as regras que ninguém conta ──
+[[q]]
+nome = "duas_energias"
+ramo = "Antes da caçada"
+titulo = "Magicules e Aura"
+sub = "Dois tanques, um EP"
+texto = [
+  "Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo.",
+  "",
+  "Zerou os Magicules? Você apaga e entra em &bmodo de sono&r por uns três minutos, no meio de quem estava te batendo.",
+  "",
+  "&7Dica: o painel da tecla K mostra as duas barras. Recue antes do fim, não depois.&r",
+]
+depende = ["era0:primeiro_poder"]
+tarefas = ["marcar Vou olhar as barras"]
+premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+
+[[q]]
+nome = "morrer_custa"
+ramo = "Antes da caçada"
+titulo = "Morrer custa"
+sub = "Cinco por cento, sem parcelar"
+texto = [
+  "Cada morte leva &e5%&r do seu EP. Com mil pontos é troco. Com cem mil, é uma tarde inteira de caçada.",
+  "",
+  "Quanto mais forte você fica, mais caro é ser descuidado. Os reis que duram são os que sabem a hora de ir embora.",
+  "",
+  "&7Dica: antes de um chefe, deixe um Obelisco ativado por perto. Voltar rápido vale mais que uma espada nova.&r",
+]
+depende = ["duas_energias"]
+tarefas = ["marcar Entendi o preço"]
+premios = ["xp 15", "item minecraft:golden_apple"]
+
+[[q]]
+nome = "poco_vazio"
+ramo = "Antes da caçada"
+titulo = "Gaiola não dá poder"
+sub = "O mundo sabe quando você trapaceia"
+texto = [
+  "Monstro nascido de &bgerador&r vale só um décimo do EP. Fazenda de monstro serve para osso, linha e pólvora, não para subir de rank.",
+  "",
+  "Quem quer EP caça lá fora, e caça coisa maior que na semana passada.",
+]
+depende = ["morrer_custa"]
+tarefas = ["marcar Certo, lá fora então"]
+premios = ["xp 15", "item minecraft:arrow 32"]
+
+# ── Ranks: a espinha, vale para qualquer raça ──
+[[q]]
+nome = "primeiro_abate"
+ramo = "A escada"
+titulo = "Primeiro abate"
+sub = "O mais forte fica com tudo"
+texto = [
+  "Quem vence fica com uma parte do EP de quem perdeu. É assim que este mundo cresce, e é por isso que tanta coisa nele quer te morder.",
+  "",
+  "Mate um monstro e veja o seu número subir.",
+]
+depende = ["era0:primeiro_poder"]
+tarefas = ["avanco tensura:empowerment"]
+premios = ["xp 15", "item minecraft:cooked_beef 12"]
+
+[[q]]
+nome = "rank_d"
+ramo = "A escada"
+titulo = "Rank D"
+sub = "Um humano comum, com carteirinha"
+texto = [
+  "Mil pontos de existência: &bRank D&r. No papel você é um adulto saudável. Na floresta, você deixou de ser o prato principal.",
+  "",
+  "Chegue a &e1.000 EP&r.",
+]
+depende = ["primeiro_abate"]
+tarefas = ["avanco tensura:d_rank"]
+premios = ["xp 25", "item tensura:low_quality_magic_crystal 6"]
+
+[[q]]
+nome = "rank_c"
+ramo = "A escada"
+titulo = "Rank C, de novo"
+sub = "A guilda já sabe soletrar o seu nome"
+texto = [
+  "Três mil. A maior parte do que anda pela floresta de dia já não te assusta. A de noite, sim.",
+  "",
+  "A partir daqui a caça de verdade paga: couro bom, cristal médio e criatura que vale a pena nomear.",
+]
+depende = ["rank_d"]
+tarefas = ["avanco tensura:c_rank"]
+premios = ["xp 40", "item tensura:medium_quality_magic_crystal 2"]
+
+[[q]]
+nome = "rank_b"
+ramo = "A escada"
+titulo = "Rank B"
+sub = "Os guardas passam a pedir a sua opinião"
+texto = [
+  "Seis mil pontos: &bRank B&r. Um aventureiro assim defende uma vila sozinho por uma noite. Você tem uma vila. Faça as contas.",
+  "",
+  "Chegue a &e6.000 EP&r.",
+  "",
+  "&7Dica: um Lobo Temível sozinho já é luta justa. A alcateia é outra conversa.&r",
+]
+depende = ["rank_c"]
+tarefas = ["avanco tensura:b_rank"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6", "trouxa"]
+
+[[q]]
+nome = "rank_a"
+ramo = "A escada"
+titulo = "&6Rank A&r"
+sub = "Uma pessoa, um exército pequeno"
+texto = [
+  "Dez mil. &6Rank A&r é o topo do que uma pessoa comum alcança com treino, comida e teimosia. Daqui para cima, só quem deixou de ser comum.",
+  "",
+  "O próximo degrau é &bEspecial A&r: cem mil. Dez vezes isto. É lá que quase toda raça evolui e os chefes do mundo começam a prestar atenção no seu reino.",
+]
+depende = ["rank_b"]
+tarefas = ["avanco tensura:a_rank"]
+premios = ["xp 100", "item tensura:high_quality_magic_crystal 3", "bolsa"]
+forma = "hexagon"
+tamanho = 1.5
+
+# ── Presas, da mais mansa à menos ──
+[[q]]
+nome = "couro"
+ramo = "O que se caça"
+titulo = "Couro que presta"
+sub = "Vaca não resolve mais"
+texto = [
+  "&bCouro de monstro&r tem rank, como você. O mais simples vem de Cattlegado e de Cão de Caça, nas planícies e florestas.",
+  "",
+  "Consiga qualquer um. Ele vira armadura, sela e peça de forja, e guarda bem vestido volta para casa.",
+]
+depende = ["primeiro_abate"]
+tarefas = ["avanco tensura:getcha_better_leathers"]
+premios = ["xp 25", "item minecraft:leather 8"]
+
+[[q]]
+nome = "coelho"
+ramo = "O que se caça"
+titulo = "O coelho com chifre"
+sub = "Não é fofo. Repito: não é fofo"
+texto = [
+  "O &bCoelho com Chifres&r mora na taiga e tem EP de sobra para furar um novato. O couro dele já é de rank C.",
+  "",
+  "Mate dois.",
+  "",
+  "&7Dica: ele investe em linha reta. Fique com uma árvore nas costas e saia da frente.&r",
+]
+depende = ["couro", "rank_d"]
+tarefas = ["mata tensura:horned_rabbit 2"]
+premios = ["xp 30", "item tensura:monster_leather_c 2"]
+
+[[q]]
+nome = "morcego"
+ramo = "O que se caça"
+titulo = "Asas emprestadas"
+sub = "O morcego não vai precisar delas"
+texto = [
+  "O &bMorcego Gigante&r vive em montanhas e grutas. A asa dele é a peça principal do planador, o jeito barato de atravessar o reino por cima.",
+  "",
+  "Traga uma &bAsa de Morcego&r.",
+]
+depende = ["couro", "rank_d"]
+tarefas = ["avanco tensura:ripoff_elytra"]
+premios = ["xp 30", "item tensura:monster_leather_c"]
+
+[[q]]
+nome = "formiga"
+ramo = "O que se caça"
+titulo = "Problema no formigueiro"
+sub = "Elas também têm rainha e também querem o seu terreno"
+texto = [
+  "&bFormigas Gigantes&r cavam ninhos em savanas e florestas. Uma é treino. O ninho inteiro é problema.",
+  "",
+  "Derrote uma e leve a &bcarapaça&r: ela vira armadura leve e resistente.",
+  "",
+  "&7Dica: ninho perto da colônia não espera convite. Limpe antes que os cidadãos descubram.&r",
+]
+depende = ["rank_c", "couro"]
+tarefas = ["avanco tensura:vigilant"]
+premios = ["xp 40", "item tensura:medium_quality_magic_crystal 2"]
+
+[[q]]
+nome = "aranha"
+ramo = "O que se caça"
+titulo = "Fio negro"
+sub = "Oito pernas, zero paciência"
+texto = [
+  "A &bAranha Negra&r espera no escuro das cavernas. Ela solta o fio grudento e o &bfio de aço&r, que a forja usa em arma, corda e sela.",
+  "",
+  "Vença uma. Leve algo contra veneno.",
+]
+depende = ["rank_c", "couro"]
+tarefas = ["avanco tensura:arachnophobic"]
+premios = ["xp 40", "item minecraft:milk_bucket"]
+
+[[q]]
+nome = "cavaleira"
+ramo = "O que se caça"
+titulo = "Boa noite, Cavaleira"
+sub = "Esta usa armadura"
+texto = [
+  "A &bAranha Cavaleira&r é dona do deserto e dos ermos. Bate como cavalo e aguenta como muralha: perto de dez mil EP.",
+  "",
+  "Derrote uma e fique com a &bcarapaça&r. É armadura digna do capitão da sua guarda.",
+]
+depende = ["rank_b", "aranha"]
+tarefas = ["avanco tensura:goodnight_spider"]
+premios = ["xp 75", "item tensura:high_quality_magic_crystal", "trouxa"]
+forma = "diamond"
+
+[[q]]
+nome = "tigre"
+ramo = "O que se caça"
+titulo = "O rabo que corta"
+sub = "Ele ataca pelos dois lados"
+texto = [
+  "O &bTigre Lâmina&r ronda florestas, e a cauda dele é uma espada com opinião própria. O couro é &bRank A&r, o melhor que se tira de um bicho hoje.",
+  "",
+  "Mate um. Depois conte que foi fácil.",
+]
+depende = ["rank_b", "coelho"]
+tarefas = ["mata tensura:blade_tiger"]
+premios = ["xp 75", "item tensura:monster_leather_a", "trouxa"]
+forma = "diamond"

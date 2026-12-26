@@ -28,6 +28,9 @@ import java.io.IOException;
 
 /** Founds the capital when a world is created and looks after it from then on. */
 public final class CapitalEvents {
+    /** The palace stands north of the plaza: whoever arrives sees it first. */
+    private static final float NORTH = 180;
+
     public static final ResourceLocation ARRIVED = ResourceLocation.fromNamespaceAndPath("soberania", "capital/chegada");
 
     private static boolean toBuild;
@@ -50,7 +53,7 @@ public final class CapitalEvents {
             BlockPos site = CapitalSite.find(level, Math.max(plan.width, plan.length));
             plan(level.getServer(), plan, site);
             SoberaniaBridge.LOG.info("Capital lot at {} chosen in {} ms", site.toShortString(), (System.nanoTime() - start) / 1_000_000);
-            event.getSettings().setSpawn(CapitalData.of(level.getServer()).center(), 0);
+            event.getSettings().setSpawn(CapitalData.of(level.getServer()).center(), NORTH);
             event.setCanceled(true);
         } catch (IOException | RuntimeException e) {
             SoberaniaBridge.LOG.error("This world will have no capital", e);
@@ -133,7 +136,7 @@ public final class CapitalEvents {
         if (!toBuild || !(event.getEntity() instanceof ServerPlayer player)) return;
         finish(player.server);
         BlockPos center = CapitalData.of(player.server).center();
-        if (center != null) player.teleportTo(player.server.overworld(), center.getX() + 0.5, center.getY(), center.getZ() + 0.5, player.getYRot(), 0);
+        if (center != null) player.teleportTo(player.server.overworld(), center.getX() + 0.5, center.getY(), center.getZ() + 0.5, NORTH, 0);
     }
 
     /** A city from an older version receives the people it still lacks. Nothing else in it is touched. */

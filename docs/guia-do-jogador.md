@@ -143,7 +143,7 @@ brasileiro, **[** é a tecla do **´** e **]** é a tecla do **[**.
 - Com uma tela aberta, vale o item sob o mouse. Dentro de uma mochila ou de um baú melhorável, as duas teclas valem só para ele: **[**
   guarda o que ele já tem, **]** traz o que você já tem, e com **Shift** vai tudo.
 - **Ctrl + [** guarda mesmo onde não há item igual. Perto de máquinas, prefira a tecla simples: elas também contam como armazém.
-- Em terreno reivindicado por outro grupo, não funciona. Em colônia dos outros, combine antes: o mod não olha as permissões dela.
+- Em terreno reivindicado por outro grupo não funciona, e em colônia dos outros também não: só para quem pode abrir os baús dela.
 
 **Roda de atalhos.** Segure **=**, aponte e clique. Ela já vem com ações que não têm tecla: acessórios, armadura cosmética, trocar
 ferramenta da mochila, terminal sem fio do AE2, ligar o jato, lista de chefes, equipe e territórios. Algumas só fazem efeito com o

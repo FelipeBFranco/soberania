@@ -3706,11 +3706,11 @@
 	quest.250000000100C000.quest_subtitle: "Presente de dragão não se recusa"
 	quest.250000000100C000.title: "Trocas de pele"
 	quest.250000000100D000.quest_desc: [
-		"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma."
+		"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela começa a rondar no fim da primeira semana do mundo e não se impressiona com coroa nenhuma."
 		""
 		"Conquiste a confiança dela. Vá de mãos vazias."
 		""
-		"&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r"
+		"&7Dica: suba numa região fria e alta, de noite, longe de casa. São poucas no mundo inteiro: paciência.&r"
 	]
 	quest.250000000100D000.quest_subtitle: "Quando você ouve, já passou"
 	quest.250000000100D000.title: "A sombra sem barulho"

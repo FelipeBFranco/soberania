@@ -158,7 +158,7 @@ hash = "9258e7871c06e9ebc2120f399caa6c254cfc56054d687c920d1420d24de52988"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragoes.snbt"
-hash = "3ef85710758e9dd1dc04510695bc0d1863499b10ea80311f71417115f7e4c388"
+hash = "940f7985bf1acafe5e949de0b26b5105b47ab407e445e2b64584904687c7ebd6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ender_io.snbt"
@@ -302,7 +302,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "5eccf167c58a7f83b6f9c6e1fa83bc4b5f69216a6537d5981d6719f8e3bf029f"
+hash = "1305d6c9e759522db0896117a7e7b8ca4be59f128c016af2200fae6bda7d47f2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -3027,6 +3027,10 @@ hash = "6779b3404937ea523031ad631cb374a3dfb7d73626d2dde7d5685e58e704ad36"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/taverneiro.json"
 hash = "bcabeb89e9c43973862b62569575a41ef7f8c75430ab18469244af5e00dc4ec1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/spawn/sombra_cedo.json"
+hash = "f69b9481acc537e4fccf8203b7ede0c08aa1fb2ec972a332ead084cede84aa35"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/ameacas_da_estrada.json"
@@ -6386,7 +6390,7 @@ hash = "bf9ba76be12ea9948e8e72bf18ad9a44c0e6b0976bb9340113d465a5752afa10"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "d5e055d262f378f034afdc77e8b7cd0a81aa47594f7d7453c5c0411ba09c8cd2"
+hash = "38a573d0dbefed481c4776adb114bb01beae554d7bdaa02cd0b6e57725c71811"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

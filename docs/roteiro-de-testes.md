@@ -74,6 +74,6 @@ Em cada ponto vale a escolha mais simples. Tudo aqui se troca.
 3. **Experiência** nas Eras 0 e I: mantém os níveis que dá hoje, ou diminui?
 4. O **latão** (Create) pode sair sem ir ao Nether?
 5. O **despertar** do Tensura deve ser longo ou curto?
-6. O **Fúria da Noite** chega na Era III. Cedo ou tarde?
+6. ~~O **Fúria da Noite** chega na Era III. Cedo ou tarde?~~ Mais cedo: ronda a partir do dia 5 do mundo, e a missão abre na Era II.
 7. As **cartas de permissão** aos autores dos mods: quer mandar?
 8. Os **nomes no servidor**: quem entra na lista de convidados?

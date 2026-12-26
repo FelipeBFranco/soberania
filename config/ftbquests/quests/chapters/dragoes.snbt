@@ -449,13 +449,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["2500000001007000" "0C00000001009000"]
+			dependencies: ["2500000001005000" "0C00000001001000"]
 			description: [
-				"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma."
+				"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela começa a rondar no fim da primeira semana do mundo e não se impressiona com coroa nenhuma."
 				""
 				"Conquiste a confiança dela. Vá de mãos vazias."
 				""
-				"&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r"
+				"&7Dica: suba numa região fria e alta, de noite, longe de casa. São poucas no mundo inteiro: paciência.&r"
 			]
 			hide_dependency_lines: true
 			id: "250000000100D000"

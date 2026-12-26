@@ -205,13 +205,13 @@ ramo = "Nos ares"
 titulo = "A sombra sem barulho"
 sub = "Quando você ouve, já passou"
 texto = [
-  "Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma.",
+  "Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela começa a rondar no fim da primeira semana do mundo e não se impressiona com coroa nenhuma.",
   "",
   "Conquiste a confiança dela. Vá de mãos vazias.",
   "",
-  "&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r",
+  "&7Dica: suba numa região fria e alta, de noite, longe de casa. São poucas no mundo inteiro: paciência.&r",
 ]
-depende = ["vinculo", "era_2_ferro:porta"]
+depende = ["primeiro_dragao", "era_2_ferro:ferro"]
 tarefas = ["avanco bookofdragons:lightning_and_death"]
 premios = ["xp 200", "ep 3000", "dadiva"]
 opcional = true

@@ -8,6 +8,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.stats.Stats;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.level.GameRules;
@@ -133,8 +134,11 @@ public final class CapitalEvents {
     /** Someone quicker than the land: the city goes up at once and they are put on the plaza. */
     @SubscribeEvent
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
-        if (!toBuild || !(event.getEntity() instanceof ServerPlayer player)) return;
-        finish(player.server);
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        // The game does not turn a newcomer to the spawn's angle, only who comes back from death.
+        boolean newcomer = player.getStats().getValue(Stats.CUSTOM.get(Stats.PLAY_TIME)) == 0;
+        if (toBuild) finish(player.server);
+        else if (!newcomer) return;
         BlockPos center = CapitalData.of(player.server).center();
         if (center != null) player.teleportTo(player.server.overworld(), center.getX() + 0.5, center.getY(), center.getZ() + 0.5, NORTH, 0);
     }

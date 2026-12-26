@@ -1,0 +1,314 @@
+titulo = "Ruínas da superfície"
+grupo = "pilares"
+icone = "explorerscompass:explorerscompass"
+ordem = 50
+prefixo = "53"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# ── Rumo ──
+[[q]]
+nome = "bussola"
+ramo = "Rumo"
+titulo = "Bússola do Explorador"
+sub = "Aponta para problemas"
+texto = [
+  "Escolha uma &bestrutura&r na lista e a bússola aponta para a mais próxima. Pesquise por nome ou por mod, e use &ebuscar próxima&r quando essa já estiver vazia.",
+  "",
+  "Teias e tijolos de pedra rachados em volta de uma bússola comum. Este mundo tem ruína demais para andar sem uma.",
+]
+depende = ["era1:po"]
+tarefas = ["item explorerscompass:explorerscompass"]
+premios = ["xp 50", "item minecraft:bread 16"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "bussola_da_natureza"
+ramo = "Rumo"
+titulo = "Bússola da Natureza"
+sub = "E esta, para paisagens"
+texto = [
+  "Mudas e troncos em volta de uma bússola. Ela encontra &bbiomas&r, inclusive os que mods acrescentaram, e mostra a distância.",
+  "",
+  "Procura deserto para vidro, pântano para slime ou um lugar bonito para o próximo posto avançado? É esta.",
+]
+depende = ["era1:po"]
+tarefas = ["item naturescompass:naturescompass"]
+premios = ["xp 50", "item minecraft:oak_sapling 8"]
+
+[[q]]
+nome = "obelisco"
+ramo = "Rumo"
+titulo = "Obelisco"
+sub = "Ir a pé é para quem tem tempo"
+texto = [
+  "&bObeliscos&r aparecem em vilas e ruínas. Clique para ativar e, dali em diante, qualquer obelisco leva a qualquer outro que você já conheça.",
+  "",
+  "Ponha o seu no meio do reino. Um &bPergaminho de Retorno&r na mochila traz você de volta quando a ruína não ajuda.",
+]
+depende = ["era1:po"]
+tarefas = ["item waystones:waystone", "item waystones:return_scroll 2"]
+premios = ["xp 75", "item waystones:warp_scroll 2", "trouxa"]
+forma = "hexagon"
+
+# ── Subsolo ──
+[[q]]
+nome = "sala_de_monstros"
+ramo = "Subsolo"
+titulo = "Sala de monstros"
+sub = "Reformada, mobiliada e habitada"
+texto = [
+  "As masmorras pequenas ganharam cômodos, móveis e mais baús. O &bgerador&r continua no centro, trabalhando.",
+  "",
+  "Tochas nos cantos, balde de água na mão, e depois decida se quebra o gerador ou se leva para casa.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco betterdungeons:small_dungeon | Entrar numa Sala de Monstros"]
+premios = ["xp 50", "item minecraft:torch 64"]
+icone = "minecraft:mossy_cobblestone"
+forma = "hexagon"
+
+[[q]]
+nome = "catacumba"
+ramo = "Subsolo"
+titulo = "Catacumba"
+sub = "Muita gente. Pouco assunto."
+texto = [
+  "Corredores de túmulos debaixo da terra, com &bzumbis&r de sobra e um saque que paga a espada nova.",
+  "",
+  "Avance devagar e feche passagens atrás de você. Catacumba castiga quem corre.",
+]
+depende = ["sala_de_monstros"]
+tarefas = ["avanco betterdungeons:zombie_dungeon | Pisar numa Catacumba"]
+premios = ["xp 75", "item minecraft:iron_ingot 16"]
+icone = "minecraft:zombie_head"
+
+[[q]]
+nome = "caverna_de_aranhas"
+ramo = "Subsolo"
+titulo = "Caverna de Aranhas"
+sub = "Leve uma tesoura. E coragem."
+texto = [
+  "Um buraco forrado de &bteia&r com aranhas de caverna descendo de todos os lados. O veneno não mata, mas prepara o prato.",
+  "",
+  "Leite no cinto e tesoura na outra mão. A teia que você recolher faz mais bússolas.",
+]
+depende = ["sala_de_monstros"]
+tarefas = ["avanco betterdungeons:spider_dungeon | Descobrir uma Caverna de Aranhas"]
+premios = ["xp 75", "item minecraft:milk_bucket", "item minecraft:cobweb 8"]
+icone = "minecraft:cobweb"
+
+[[q]]
+nome = "fortaleza_morta"
+ramo = "Subsolo"
+titulo = "Fortaleza dos Mortos-Vivos"
+sub = "Eles aprenderam a mirar"
+texto = [
+  "Uma fortaleza inteira ocupada por &besqueletos&r. Os arqueiros ficam no alto e você, claro, chega por baixo.",
+  "",
+  "Escudo sempre levantado. No fim, há mais baú do que mochila.",
+]
+depende = ["catacumba", "caverna_de_aranhas"]
+minimo = 1
+tarefas = ["avanco betterdungeons:skeleton_dungeon | Entrar numa Fortaleza dos Mortos-Vivos"]
+premios = ["xp 100", "item minecraft:arrow 64", "trouxa"]
+icone = "minecraft:skeleton_skull"
+
+[[q]]
+nome = "calabouco"
+ramo = "Subsolo"
+titulo = "Dungeon Crawl"
+sub = "Mais um andar. O último. Juro."
+texto = [
+  "Uma entrada discreta na superfície e, embaixo, &bandares&r e mais andares, cada um de outro material e mais perigoso que o de cima.",
+  "",
+  "Procure &edungeoncrawl&r na Bússola do Explorador. Marque o caminho com tochas à esquerda: na volta, ficam à direita.",
+]
+depende = ["bussola", "sala_de_monstros"]
+tarefas = ["estrutura dungeoncrawl:dungeon | Encontrar um calabouço em andares"]
+premios = ["xp 100", "item minecraft:golden_carrot 16", "trouxa"]
+icone = "minecraft:cracked_stone_bricks"
+
+[[q]]
+nome = "cavernas_vivas"
+ramo = "Subsolo"
+titulo = "Cavernas de gelo e areia"
+sub = "Duas maneiras de se perder"
+texto = [
+  "Sob as terras geladas ficam as &bCavernas Geladas&r; sob os desertos, as &bCavernas Perdidas&r, com vento e tempestade de areia lá dentro.",
+  "",
+  "As duas têm blocos que não existem em outro lugar. O Pedreiro vai pedir amostras.",
+]
+depende = ["bussola_da_natureza"]
+tarefas = ["avanco yungscavebiomes:frosted_caves | Descobrir as Cavernas Geladas", "avanco yungscavebiomes:lost_caves | Pisar nas Cavernas Perdidas"]
+premios = ["xp 100", "item minecraft:packed_ice 16", "item minecraft:sandstone 32"]
+icone = "minecraft:packed_ice"
+opcional = true
+
+# ── Superfície ──
+[[q]]
+nome = "tumba"
+ramo = "Superfície"
+titulo = "Uma tumba antiga"
+sub = "O dono ainda recebe visitas"
+texto = [
+  "O templo do deserto virou uma &bpirâmide&r de verdade: salas, armadilhas e uma maldição que deixa a sua picareta &emuito lenta&r enquanto o morador viver.",
+  "",
+  "Então não adianta cavar. Desça pela porta, como convidado.",
+]
+depende = ["bussola"]
+tarefas = ["avanco betterdeserttemples:temple_entry | Entrar num templo do deserto"]
+premios = ["xp 75", "item minecraft:sandstone 32"]
+icone = "minecraft:chiseled_sandstone"
+forma = "hexagon"
+
+[[q]]
+nome = "farao"
+ramo = "Superfície"
+titulo = "Sono Eterno"
+sub = "Desta vez, eterno mesmo"
+texto = [
+  "O &bFaraó&r espera na câmara do fundo. Derrote-o e a maldição do templo some junto: agora sim, pode cavar.",
+  "",
+  "É a primeira ruína que você deixa mais segura do que encontrou. Guarde essa sensação.",
+]
+depende = ["tumba"]
+tarefas = ["avanco betterdeserttemples:temple_clear | Derrotar o Faraó"]
+premios = ["xp 150", "item minecraft:gold_ingot 32", "bolsa"]
+icone = "minecraft:gold_block"
+forma = "diamond"
+
+[[q]]
+nome = "bandidos"
+ramo = "Superfície"
+titulo = "Torres dos Bandidos"
+sub = "Eles também acham que são um reino"
+texto = [
+  "Nas &bterras áridas&r, torres e vilas de bandidos. Muita besta apontada, muito baú atrás delas.",
+  "",
+  "Suba por fora se souber construir, por dentro se souber brigar. Quem governa a região a partir de hoje é você.",
+]
+depende = ["bussola"]
+tarefas = ["avanco dungeons_arise:find_bandit_towers | Encontrar as Torres dos Bandidos"]
+premios = ["xp 100", "item minecraft:emerald 16", "trouxa"]
+icone = "minecraft:crossbow"
+
+[[q]]
+nome = "coliseu"
+ramo = "Superfície"
+titulo = "Coliseu"
+sub = "A plateia já chegou. A plateia morde."
+texto = [
+  "No meio das &bplanícies&r, uma arena de pedra. O chão é limpo por um motivo: ninguém que lutou ali ficou para varrer.",
+  "",
+  "Entre com a armadura inteira e a barriga cheia. Dá uma praça de guerra excelente quando esvazia.",
+]
+depende = ["bandidos", "tumba"]
+minimo = 1
+tarefas = ["avanco dungeons_arise:find_coliseum | Encontrar o Coliseu"]
+premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
+icone = "minecraft:iron_sword"
+
+[[q]]
+nome = "navio"
+ramo = "Superfície"
+titulo = "Navio dos mortos"
+sub = "A tripulação não desembarcou"
+texto = [
+  "No &boceano&r navega, ou quase, um navio pirata com gente que esqueceu de morrer. De longe parece bonito. De perto cheira.",
+  "",
+  "Aborde de noite só se quiser contar vantagem. De dia já é vantagem suficiente.",
+]
+depende = ["bandidos", "tumba"]
+minimo = 1
+tarefas = ["avanco dungeons_arise:find_undead_pirate_ship | Encontrar o Navio Pirata Morto-Vivo"]
+premios = ["xp 125", "item minecraft:heart_of_the_sea", "trouxa"]
+icone = "minecraft:oak_boat"
+
+[[q]]
+nome = "forte"
+ramo = "Superfície"
+titulo = "Forte Illager"
+sub = "Muralha bonita. Pena o dono."
+texto = [
+  "Nas terras &bnevadas&r, um forte inteiro de Illagers, com pátio, torres e patrulha. É o que uma guarnição faz quando ninguém a incomoda.",
+  "",
+  "Olhe bem o desenho das muralhas antes de tomar. O Construtor aceita ideias roubadas.",
+]
+depende = ["coliseu", "navio"]
+minimo = 1
+tarefas = ["avanco dungeons_arise:find_illager_fort | Encontrar o Forte Illager"]
+premios = ["xp 150", "item minecraft:totem_of_undying", "bolsa"]
+icone = "minecraft:white_banner"
+era = 2
+
+[[q]]
+nome = "shiraz"
+ramo = "Superfície"
+titulo = "Palácio de Shiraz"
+sub = "Mil e uma noites, todas perigosas"
+texto = [
+  "No &bdeserto&r há um palácio que vale por três ruínas, em ouro e em gente disposta a defendê-lo. Reserve uma tarde.",
+  "",
+  "Leve pérolas e uma saída marcada. O palácio é maior por dentro do que a sua pressa.",
+]
+depende = ["forte", "farao"]
+tarefas = ["avanco dungeons_arise:find_shiraz_palace | Encontrar o Palácio de Shiraz"]
+premios = ["xp 200", "item minecraft:diamond 8", "bolsa"]
+icone = "minecraft:blue_glazed_terracotta"
+era = 2
+forma = "hexagon"
+
+[[q]]
+nome = "kayra"
+ramo = "Superfície"
+titulo = "Fortaleza Kayra"
+sub = "Toda lenda tem um endereço"
+texto = [
+  "No &bpântano&r, a maior de todas: a &6Fortaleza Kayra&r. Ela se vê de longe e se sente de perto.",
+  "",
+  "Poucos exploradores voltam com o mapa completo. Vá em grupo, com vassalos ou com um testamento em ordem.",
+]
+depende = ["shiraz"]
+tarefas = ["avanco dungeons_arise:find_keep_kayra | Encontrar a Fortaleza Kayra"]
+premios = ["xp 350", "item minecraft:diamond_block 2", "dadiva"]
+icone = "minecraft:mossy_stone_bricks"
+era = 2
+forma = "gear"
+tamanho = 1.8
+
+# ── Longe ──
+[[q]]
+nome = "cidade_ardente"
+ramo = "Além do portal"
+titulo = "Cidade do Nether"
+sub = "Imóveis baratos, vizinhança quente"
+texto = [
+  "No &bNether&r há cidades inteiras onde ninguém paga imposto a ninguém. Entre numa delas e conte as casas acesas.",
+  "",
+  "Poção de resistência ao fogo antes, turismo depois. As fortalezas de lá também cresceram: não reconheça o caminho de memória.",
+]
+depende = ["bussola", "era1:nether"]
+tarefas = ["avanco repurposed_structures:city_nether | Entrar numa cidade do Nether"]
+premios = ["xp 125", "item minecraft:magma_cream 8", "trouxa"]
+icone = "minecraft:nether_bricks"
+forma = "hexagon"
+
+[[q]]
+nome = "aviario"
+ramo = "Além do portal"
+titulo = "Aviário"
+sub = "Os pássaros foram embora. Sobrou o resto."
+texto = [
+  "Nas ilhas de fora do &bEnd&r, uma gaiola do tamanho de um castelo. Não se sabe quem prendia o quê ali dentro.",
+  "",
+  "Pérolas, bloco para fazer ponte e nada de olhar para Enderman no meio da luta.",
+]
+depende = ["cidade_ardente", "era_2_ferro:dimensao"]
+tarefas = ["avanco dungeons_arise:find_aviary | Encontrar o Aviário"]
+premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
+icone = "minecraft:purpur_pillar"
+era = 2
+opcional = true

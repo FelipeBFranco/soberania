@@ -1,0 +1,234 @@
+titulo = "Aether"
+grupo = "pilares"
+icone = "aether:aether_grass_block"
+ordem = 52
+prefixo = "55"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Ilhas ──
+[[q]]
+nome = "ilhas"
+ramo = "Ilhas"
+titulo = "Terra no céu"
+sub = "Cuidado com o degrau de mil metros"
+texto = [
+  "Aqui tudo se faz de novo, com material daqui: madeira de &bSkyroot&r, pedra &bHolystone&r, luz de &bambrosium&r. Suas ferramentas de fora rendem pouco nestes blocos.",
+  "",
+  "A picareta de Skyroot solta holystone e ambrosium em &edobro&r. Comece por ela.",
+]
+depende = ["era_2_ferro:alem_aether"]
+tarefas = ["item aether:skyroot_pickaxe", "item aether:holystone 32"]
+sem_receita = "pedra das ilhas do Aether"
+premios = ["xp 60", "item minecraft:feather 8"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "paraquedas"
+ramo = "Ilhas"
+titulo = "Paraquedas"
+sub = "A nuvem perdoa"
+texto = [
+  "Quatro &bAernuvens frias&r viram um &bParaquedas&r. Leve no bolso: ele se abre sozinho quando você despenca.",
+  "",
+  "As nuvens azuis fazem pular alto. As douradas fazem um paraquedas que dura muito mais. Cair da borda devolve você ao mundo de cima, no ar.",
+]
+depende = ["ilhas"]
+tarefas = ["item aether:cold_parachute", "avanco aether:blue_aercloud | Quicar numa Aernuvem azul"]
+premios = ["xp 60", "item minecraft:string 16"]
+
+[[q]]
+nome = "altar"
+ramo = "Ilhas"
+titulo = "Altar"
+sub = "Reza com combustível"
+texto = [
+  "&bZanita&r no centro, holystone em volta. O &bAltar&r queima ambrosium e &eencanta&r: conserta ferramentas, melhora dardos e transforma o minério de gravitita.",
+  "",
+  "A ferramenta de zanita, aliás, fica mais rápida quanto mais gasta. É a única que melhora com maus-tratos.",
+]
+depende = ["ilhas"]
+tarefas = ["avanco aether:zanite | Achar zanita", "avanco aether:craft_altar | Fazer o Altar"]
+premios = ["xp 75", "item minecraft:glowstone_dust 16", "trouxa"]
+icone = "aether:altar"
+forma = "hexagon"
+
+[[q]]
+nome = "congelador"
+ramo = "Ilhas"
+titulo = "Congelador"
+sub = "Joia gelada, dedo dormente"
+texto = [
+  "A &bPedra de gelo&r alimenta o &bCongelador&r. Ponha um anel ou pingente de ferro e tire um de &bgelo&r, que solidifica a água debaixo dos seus pés.",
+  "",
+  "Serve também para fabricar aernuvens. Meia fábrica de paraquedas, portanto.",
+]
+depende = ["altar"]
+tarefas = ["avanco aether:icestone | Conseguir Pedra de gelo", "avanco aether:ice_accessory | Congelar um acessório"]
+premios = ["xp 75", "item minecraft:ice 16"]
+icone = "aether:ice_ring"
+opcional = true
+
+[[q]]
+nome = "gravitita"
+ramo = "Ilhas"
+titulo = "Gravitita"
+sub = "O minério que cai para cima"
+texto = [
+  "É o metal mais raro daqui. O bloco &esobe&r quando você cava por cima, então cave por baixo. Encantada no Altar, vira armadura.",
+  "",
+  "O conjunto completo dá um salto enorme, e a picareta faz blocos flutuarem. O Construtor pede para não brincar perto da obra.",
+]
+depende = ["altar"]
+tarefas = ["avanco aether:enchanted_gravitite | Encantar gravitita", "avanco aether:gravitite_armor | Juntar a armadura completa"]
+premios = ["xp 175", "item minecraft:diamond 4", "bolsa"]
+icone = "aether:enchanted_gravitite"
+
+# ── Bichos ──
+[[q]]
+nome = "phyg"
+ramo = "Bichos"
+titulo = "Phyg"
+sub = "Quando os porcos voarem é hoje"
+texto = [
+  "Porco com asas. Ponha uma &esela&r e ele leva você de ilha em ilha, aos saltos, com uma dignidade discutível.",
+  "",
+  "Guarde a frase do ferreiro que jurou pagar a dívida quando isso acontecesse.",
+]
+depende = ["ilhas"]
+tarefas = ["avanco aether:mount_phyg | Voar num Phyg"]
+premios = ["xp 60", "item minecraft:saddle"]
+icone = "minecraft:saddle"
+
+[[q]]
+nome = "moa"
+ramo = "Bichos"
+titulo = "Ovo de Moa"
+sub = "Paciência em casca"
+texto = [
+  "O &bMoa&r é a montaria do Aether. Ache um ovo, choque na &bIncubadora&r com tochas de ambrosium e alimente o filhote com &bPétalas de Aechor&r.",
+  "",
+  "A planta que dá a pétala cospe veneno. A maternidade tem dessas.",
+]
+depende = ["phyg"]
+tarefas = ["avanco aether:obtain_petal | Colher uma Pétala de Aechor", "avanco aether:incubate_moa | Chocar um Moa"]
+premios = ["xp 125", "item minecraft:hay_block 4", "trouxa"]
+icone = "aether:blue_moa_egg"
+forma = "hexagon"
+
+[[q]]
+nome = "moa_negro"
+ramo = "Bichos"
+titulo = "Moa Negro"
+sub = "Oito pulos sem tocar no chão"
+texto = [
+  "O azul dá três pulos no ar, o branco quatro. O &bnegro&r dá &6oito&r, e é o mais raro.",
+  "",
+  "Quem chega à masmorra de prata montado num desses não precisa explicar nada a ninguém.",
+]
+depende = ["moa"]
+tarefas = ["avanco aether:black_moa | Montar num Moa negro"]
+premios = ["xp 200", "item minecraft:golden_carrot 16", "bolsa"]
+icone = "aether:black_moa_egg"
+opcional = true
+
+[[q]]
+nome = "lore"
+ramo = "Bichos"
+titulo = "Livro de lore"
+sub = "Põe um item, lê a fofoca"
+texto = [
+  "Abra o &bLivro de lore&r e ponha dentro qualquer item do Aether: ele conta o que é, de onde vem e para que serve, em português.",
+  "",
+  "É o manual desta dimensão. A Bibliotecária já pediu uma cópia.",
+]
+depende = ["ilhas"]
+tarefas = ["avanco aether:read_lore | Ler o Livro de lore"]
+premios = ["xp 50", "item minecraft:book 4"]
+icone = "aether:book_of_lore"
+opcional = true
+
+# ── Masmorras ──
+[[q]]
+nome = "bronze"
+ramo = "Masmorras"
+titulo = "Masmorra de Bronze"
+sub = "Bata na parede. Ela bate de volta."
+texto = [
+  "Corredores de pedra dentro das ilhas e, no fim, um bloco enorme que não gosta de visita: o &6Slider&r. Só &epicareta&r o machuca.",
+  "",
+  "Ele desliza em linha reta e para um instante. Bata nessa hora e saia da frente. A chave que ele deixa abre o baú, onde pode estar a &blança&r boa contra Valquírias.",
+]
+depende = ["altar"]
+tarefas = ["avanco aether:bronze_dungeon | Derrotar o Slider"]
+premios = ["xp 150", "item minecraft:golden_apple 4", "bolsa"]
+icone = "aether:bronze_dungeon_key"
+forma = "diamond"
+tamanho = 1.4
+
+[[q]]
+nome = "medalhas"
+ramo = "Masmorras"
+titulo = "Dez medalhas"
+sub = "Marque hora com a Rainha"
+texto = [
+  "O templo flutuante de &bprata&r é casa das &bValquírias&r. Elas não atacam primeiro: fale, provoque e vença uma por vez. Cada uma entrega uma &bMedalha da vitória&r.",
+  "",
+  "Com &edez&r, a Rainha aceita conversar. Antes disso ela chama você de fracote, com educação.",
+]
+depende = ["bronze"]
+tarefas = ["item aether:victory_medal 10"]
+sem_receita = "Valquírias da masmorra de prata"
+premios = ["xp 150", "item minecraft:golden_carrot 16", "trouxa"]
+
+[[q]]
+nome = "prata"
+ramo = "Masmorras"
+titulo = "Rainha Valquíria"
+sub = "Ela avisou que não pegaria leve"
+texto = [
+  "Entregue as medalhas e lute. A &6Rainha Valquíria&r teleporta, corta rápido e chama raio sobre quem fica parado.",
+  "",
+  "No tesouro dela há armadura que dá &evoo temporário&r, com o conjunto completo, e ferramentas de alcance comprido. Às vezes, uma enxada. Acontece.",
+]
+depende = ["medalhas"]
+tarefas = ["avanco aether:silver_dungeon | Derrotar a Rainha Valquíria"]
+premios = ["xp 250", "item minecraft:diamond 6", "bolsa"]
+icone = "aether:silver_dungeon_key"
+forma = "diamond"
+tamanho = 1.5
+
+[[q]]
+nome = "ouro"
+ramo = "Masmorras"
+titulo = "Espírito do Sol"
+sub = "O problema de brigar com o meio-dia"
+texto = [
+  "Na ilha de &bouro&r, dentro do salão em brasa, espera o &6Espírito do Sol&r. Espada comum não o fere: &erebata os cristais de gelo&r contra ele e bata enquanto estiver congelado.",
+  "",
+  "No baú, um &bFragmento de vida&r dá um coração extra para sempre. E o Aether, enfim, ganha noite.",
+]
+depende = ["prata"]
+tarefas = ["avanco aether:gold_dungeon | Derrotar o Espírito do Sol"]
+premios = ["xp 400", "item minecraft:diamond_block 2", "dadiva"]
+icone = "aether:gold_dungeon_key"
+forma = "gear"
+tamanho = 1.7
+
+[[q]]
+nome = "sono"
+ramo = "Masmorras"
+titulo = "Descanso merecido"
+sub = "Primeira noite em muito tempo"
+texto = [
+  "Com o sol obediente, dá para &edormir&r no Aether. Ponha uma cama na ilha mais alta e faça dela a sua.",
+  "",
+  "Um rei que tem casa em dois mundos começa a desconfiar que existem mais.",
+]
+depende = ["ouro"]
+tarefas = ["avanco aether:aether_sleep | Dormir no Aether"]
+premios = ["xp 125", "item minecraft:white_wool 16"]
+icone = "minecraft:white_bed"
+opcional = true

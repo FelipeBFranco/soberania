@@ -1,0 +1,234 @@
+titulo = "Undergarden"
+grupo = "pilares"
+icone = "undergarden:catalyst"
+ordem = 53
+prefixo = "56"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Raízes ──
+[[q]]
+nome = "chegada"
+ramo = "Raízes"
+titulo = "Jardim de baixo"
+sub = "O sol nunca ouviu falar daqui"
+texto = [
+  "Uma floresta inteira no escuro, com cogumelos azuis, rios e coisas que acham você apetitoso. Marque o portal com luz: aqui tudo se parece.",
+  "",
+  "Faça um &bEstilingue&r com gravetos e um galho retorcido e recolha &bseixos&r. É arma barata e munição que se cata no chão.",
+]
+depende = ["era_2_ferro:alem_submundo"]
+tarefas = ["avanco undergarden:undergarden/slingshot | Fazer um Estilingue", "avanco undergarden:undergarden/shoot_slingshot | Acertar algo com um seixo"]
+premios = ["xp 60", "item minecraft:torch 64"]
+icone = "undergarden:slingshot"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "jerimum"
+ramo = "Raízes"
+titulo = "Jerimum Deprimido"
+sub = "Nem ele queria nascer aqui"
+texto = [
+  "Plante a semente do &bJerimum Deprimido&r. Cresce no escuro, vira torta, lanterna e, mais tarde, cabeça de máquina.",
+  "",
+  "O Fazendeiro acha triste. O Cozinheiro acha saboroso. Os dois têm razão.",
+]
+depende = ["chegada"]
+tarefas = ["avanco undergarden:undergarden/plant_gloomgourd | Plantar um Jerimum Deprimido"]
+premios = ["xp 50", "item minecraft:bone_meal 16"]
+icone = "undergarden:gloomgourd"
+
+[[q]]
+nome = "boixinho"
+ramo = "Raízes"
+titulo = "Boixinho"
+sub = "Meio boi, meio peixe, inteiro fofo"
+texto = [
+  "Nos lagos nada um bichinho que não decidiu o que é. Pegue um com um &ebalde&r de água.",
+  "",
+  "Um aquário na sala do trono impressiona mais que cabeça de dragão. E não cheira. Quase.",
+]
+depende = ["chegada"]
+tarefas = ["avanco undergarden:undergarden/catch_gwibling | Pescar um Boixinho com balde"]
+premios = ["xp 50", "item minecraft:bucket 2"]
+icone = "undergarden:gwibling_bucket"
+opcional = true
+
+# ── Metal ──
+[[q]]
+nome = "obstrumio"
+ramo = "Metal"
+titulo = "Obstrúmio"
+sub = "Pesado, teimoso, resistente"
+texto = [
+  "O metal comum daqui é o &bObstrúmio&r. A armadura dele é boa e as ferramentas servem de base para as melhores da dimensão.",
+  "",
+  "Nas terras frias há também &bAço Gélido&r, que esfria quem apanha.",
+]
+depende = ["chegada"]
+tarefas = ["avanco undergarden:undergarden/mine_ore | Tirar um minério do Undergarden", "avanco undergarden:undergarden/cloggrum_armor | Vestir a armadura completa de Obstrúmio"]
+premios = ["xp 100", "item minecraft:coal 32", "trouxa"]
+icone = "undergarden:cloggrum_ingot"
+forma = "hexagon"
+
+[[q]]
+nome = "pedrudo"
+ramo = "Metal"
+titulo = "Comércio com um Pedrudo"
+sub = "Freguês fiel, conversa curta"
+texto = [
+  "Os &bPedrudos&r são grandes, calmos e fazem negócio. A moeda deles é o &bRegálio&r, então mine um pouco antes de puxar assunto.",
+  "",
+  "Só ficam bravos se você bater. Trate como trataria o Mestre de Obras.",
+]
+depende = ["obstrumio"]
+tarefas = ["avanco undergarden:undergarden/stoneborn_trade | Fazer uma troca com um Pedrudo"]
+premios = ["xp 75", "item minecraft:emerald 8"]
+icone = "undergarden:regalium_crystal"
+
+[[q]]
+nome = "tocha"
+ramo = "Metal"
+titulo = "Tocha de Fragmento"
+sub = "Luz que morde"
+texto = [
+  "Os &bApodrecidos&r carregam &bfragmentos utáricos&r. Com um graveto, viram uma tocha que &efere&r os que chegam perto.",
+  "",
+  "Cerque o portal com elas antes de dormir deste lado. Depois, durma do outro.",
+]
+depende = ["chegada"]
+tarefas = ["avanco undergarden:undergarden/kill_rotling | Matar um Podrito", "avanco undergarden:undergarden/shard_torch | Fazer a Tocha de Fragmento"]
+premios = ["xp 75", "item minecraft:stick 32"]
+icone = "undergarden:shard_torch"
+
+# ── Esquecidos ──
+[[q]]
+nome = "catacumbas"
+ramo = "Esquecidos"
+titulo = "Corredores Esquecidos"
+sub = "Quem esqueceu, esqueceu lá dentro"
+texto = [
+  "As &bCatacumbas&r são um emaranhado de tijolo cinza, com os antigos donos ainda de serviço. Alguns carregam um &bMachado de Batalha&r de Obstrúmio.",
+  "",
+  "Tome um deles. É a melhor arma que se acha antes do que está no fundo.",
+]
+depende = ["obstrumio"]
+tarefas = ["avanco undergarden:undergarden/catacombs | Entrar nas Catacumbas", "avanco undergarden:undergarden/cloggrum_battleaxe | Tomar um Machado de Batalha"]
+premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
+icone = "undergarden:cloggrum_battleaxe"
+forma = "hexagon"
+
+[[q]]
+nome = "guardiao"
+ramo = "Esquecidos"
+titulo = "Guardião Esquecido"
+sub = "Fora de garantia"
+texto = [
+  "Uma máquina de guerra ainda guarda as Catacumbas, sem saber de quê. O golpe do &6Guardião Esquecido&r joga longe: lute com espaço atrás de você.",
+  "",
+  "As pepitas que ele larga formam o &bLingote Esquecido&r.",
+]
+depende = ["catacumbas"]
+tarefas = ["avanco undergarden:undergarden/kill_forgotten_guardian | Derrotar o Guardião Esquecido"]
+premios = ["xp 200", "item minecraft:diamond 4", "bolsa"]
+icone = "undergarden:forgotten_nugget"
+forma = "diamond"
+tamanho = 1.4
+
+[[q]]
+nome = "arsenal"
+ramo = "Esquecidos"
+titulo = "Ferramentas Esquecidas"
+sub = "Alguém lembrou como se faz"
+texto = [
+  "Na mesa de ferraria, com o &bMolde&r e um &bLingote Esquecido&r, o que era Obstrúmio vira equipamento &6Esquecido&r. Comece pela &epicareta&r: é a única que abre o chão desta dimensão.",
+  "",
+  "O molde sai dos baús das Catacumbas e se copia com sete diamantes. Copie antes de gastar o último. Depois, o Machado de Batalha.",
+]
+depende = ["guardiao"]
+tarefas = ["avanco undergarden:undergarden/forgotten_ingot | Forjar um Lingote Esquecido", "item undergarden:forgotten_pickaxe"]
+sem_receita = "molde nos baús das Catacumbas"
+premios = ["xp 200", "item minecraft:diamond 7", "bolsa"]
+icone = "undergarden:forgotten_pickaxe"
+
+[[q]]
+nome = "maquina"
+ramo = "Esquecidos"
+titulo = "Máquina Esquecida"
+sub = "Agora é sua. Boa sorte."
+texto = [
+  "Ponha um &bJerimum Deprimido esculpido&r em cima de um &bBloco Esquecido&r. O pequeno que aparece atira nos monstros por você.",
+  "",
+  "É o guarda mais barato desta terra, se você não contar o Guardião que precisou derrubar.",
+]
+depende = ["guardiao", "jerimum"]
+tarefas = ["avanco undergarden:undergarden/summon_minion | Montar uma Máquina Esquecida"]
+premios = ["xp 150", "item minecraft:iron_block 2", "trouxa"]
+icone = "undergarden:carved_gloomgourd"
+opcional = true
+
+# ── Profundezas ──
+[[q]]
+nome = "profundezas"
+ramo = "Profundezas"
+titulo = "Cada vez mais fundo"
+sub = "Havia um motivo para a barreira"
+texto = [
+  "O fundo do Undergarden é uma camada de &bPavorrocha&r, que só cede à &epicareta Esquecida&r. Abra passagem e desça para as &6Profundezas&r, onde a doença dos Apodrecidos começa.",
+  "",
+  "Lá embaixo a &bInfecção Utárica&r pega em você também. Não fique até a barra encher.",
+]
+depende = ["arsenal", "tocha"]
+tarefas = ["avanco undergarden:undergarden/enter_depths | Entrar nas Profundezas"]
+premios = ["xp 175", "item minecraft:golden_carrot 16", "trouxa"]
+icone = "undergarden:dreadrock"
+forma = "hexagon"
+
+[[q]]
+nome = "cura"
+ramo = "Profundezas"
+titulo = "Antídoto"
+sub = "Coma a pedra. Confie."
+texto = [
+  "O &bRogdório&r é minério da Pavorrocha, nas Profundezas, e baixa a infecção: &ecoma&r um pedaço ou uma pepita.",
+  "",
+  "Ande sempre com alguns no bolso. O Curandeiro da colônia não atende neste andar.",
+]
+depende = ["profundezas"]
+tarefas = ["avanco undergarden:undergarden/cure_utheric_infection | Curar a Infecção Utárica"]
+premios = ["xp 125", "item minecraft:honey_bottle 4", "trouxa"]
+icone = "undergarden:rogdorium"
+
+[[q]]
+nome = "infusor"
+ramo = "Profundezas"
+titulo = "Infusor"
+sub = "Doença de um lado, cura do outro"
+texto = [
+  "Pavorrocha, rogdório e um aglomerado utárico fazem o &bInfusor&r. Ele tem dois combustíveis, &bUtário&r e &bRogdório&r, e o resultado muda conforme qual você queima.",
+  "",
+  "O EMI mostra as duas metades. Com rogdório queimando, o aglomerado vira &bCristal de Utário&r.",
+]
+depende = ["cura"]
+tarefas = ["avanco undergarden:undergarden/craft_infuser | Fazer o Infusor"]
+premios = ["xp 150", "item minecraft:diamond 4", "bolsa"]
+icone = "undergarden:infuser"
+
+[[q]]
+nome = "cidadaos"
+ramo = "Profundezas"
+titulo = "Acampamento dos Cidadãos"
+sub = "Eles chegaram primeiro"
+texto = [
+  "Há gente morando nas Profundezas: os &bCidadãos&r, de máscara, em volta da fogueira. Olhe sem apagar o fogo deles, a menos que queira brigar com todos.",
+  "",
+  "Um povo inteiro que você não sabia que existia. Reinos têm disso, e a sua Coroa um dia vai ter que decidir o que fazer.",
+]
+depende = ["profundezas"]
+tarefas = ["avanco undergarden:undergarden/enter_denizen_camp | Encontrar um acampamento"]
+premios = ["xp 200", "item minecraft:campfire 4", "bolsa"]
+icone = "undergarden:denizen_mask"
+forma = "gear"
+tamanho = 1.6

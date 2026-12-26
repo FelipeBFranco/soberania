@@ -1,0 +1,266 @@
+titulo = "Floresta do Crepúsculo"
+grupo = "pilares"
+icone = "twilightforest:twilight_portal_miniature_structure"
+ordem = 51
+prefixo = "54"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Mateiro ──
+[[q]]
+nome = "mapa"
+ramo = "Mateiro"
+titulo = "Mapa Mágico"
+sub = "Um corvo pagou por ele. Com a pena."
+texto = [
+  "Pena de corvo, &bbagas-tocha&r e pó de pedra luminosa fazem o &bFoco&r. Com papel em volta, vira o &bMapa Mágico&r, que mostra &6onde está cada chefe&r.",
+  "",
+  "A floresta abre aos poucos: cada terra tem uma barreira, e quem a derruba é o chefe da terra anterior. O mapa mostra o caminho, não a permissão.",
+]
+depende = ["era1:crepusculo"]
+tarefas = ["avanco twilightforest:magic_map | Fazer o Mapa Mágico"]
+premios = ["xp 60", "item minecraft:paper 16"]
+icone = "twilightforest:magic_map"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "madeira_ferro"
+ramo = "Mateiro"
+titulo = "Madeira-ferro"
+sub = "Não pergunte qual das duas ganhou"
+texto = [
+  "&bRaiz viva&r, ferro bruto e uma pepita de ouro, no forno: &bmadeira-ferro&r. A armadura e as ferramentas dela já saem &eencantadas&r da bancada.",
+  "",
+  "Também vale abrir baús atrás de &bFolha de Aço&r. É o melhor uniforme para as primeiras terras.",
+]
+depende = ["mapa"]
+tarefas = ["item twilightforest:ironwood_ingot 8"]
+premios = ["xp 60", "item minecraft:raw_iron 16"]
+
+[[q]]
+nome = "colinas"
+ramo = "Mateiro"
+titulo = "Colinas Ocas"
+sub = "Montanha com porta costuma ter dono"
+texto = [
+  "Colinas perfeitas demais são &bocas&r: três tamanhos, três níveis de encrenca, minério pendurado no teto como estalactite.",
+  "",
+  "Vá do menor ao maior. Na &bgrande&r moram espectros que você só percebe quando já estão batendo.",
+]
+depende = ["mapa"]
+tarefas = ["avanco twilightforest:hill1 | Vencer numa Colina Oca Pequena", "avanco twilightforest:hill3 | Vencer numa Colina Oca Grande"]
+premios = ["xp 100", "item minecraft:diamond 2", "trouxa"]
+icone = "minecraft:lantern"
+
+[[q]]
+nome = "carneiro"
+ramo = "Mateiro"
+titulo = "Carneiro de Missão"
+sub = "Dezesseis lãs e um olhar pidão"
+texto = [
+  "Numa clareira encantada mora um carneiro sem cor. Dê a ele &elã das dezesseis cores&r, uma de cada, e receba blocos preciosos e um &bChifre de Desmoronamento&r.",
+  "",
+  "O Pastor do reino tem tinta de sobra. Leve tudo numa viagem só.",
+]
+depende = ["mapa"]
+tarefas = ["avanco twilightforest:quest_ram | Completar a missão do carneiro"]
+premios = ["xp 125", "item minecraft:white_wool 16", "trouxa"]
+icone = "twilightforest:quest_ram_trophy"
+opcional = true
+
+# ── Coroa quebrada ──
+[[q]]
+nome = "naga"
+ramo = "Chefes"
+titulo = "Escama de Naga"
+sub = "O couro que abriu a porta"
+texto = [
+  "A &bNaga&r é a primeira fechadura da floresta. Com as escamas dela faça a túnica e as calças: protegem bem e já vêm encantadas.",
+  "",
+  "Sem uma escama no bolso, a barreira em volta da &bTorre do Lich&r não cede.",
+]
+depende = ["mapa", "era_2_ferro:naga"]
+tarefas = ["avanco twilightforest:naga_armors | Fazer a túnica e as calças de Naga"]
+premios = ["xp 100", "item minecraft:leather 16"]
+icone = "twilightforest:naga_scale"
+forma = "hexagon"
+
+[[q]]
+nome = "cetro"
+ramo = "Chefes"
+titulo = "Quatro cetros"
+sub = "Herança de quem não morreu direito"
+texto = [
+  "O &bLich&r larga sempre um dos quatro &bcetros&r: atirar, drenar vida, chamar zumbis ou erguer escudos. Só um por vez.",
+  "",
+  "Com ele derrotado, três terras se abrem ao mesmo tempo: o &bPântano&r, a &bFloresta Sombria&r e a &bFloresta Nevada&r. Escolha a ordem que quiser.",
+]
+depende = ["naga", "era_2_ferro:lich"]
+tarefas = ["avanco twilightforest:progress_lich | Derrotar o Lich"]
+premios = ["xp 125", "item minecraft:ender_pearl 8", "trouxa"]
+icone = "twilightforest:lifedrain_scepter"
+forma = "hexagon"
+
+[[q]]
+nome = "labirinto"
+ramo = "Pântano"
+titulo = "Labirinto do Pântano"
+sub = "O dono é meio boi, meio cogumelo"
+texto = [
+  "No &bPântano do Crepúsculo&r, uma colina pequena esconde um labirinto de dois andares. No fundo espera o &6Minogumelo&r, que divide a receita com quem vence: &bEstrogonofe de Carne&r.",
+  "",
+  "Coma. É o prato que deixa o seu corpo aguentar o &bPântano de Fogo&r.",
+]
+depende = ["cetro"]
+tarefas = ["avanco twilightforest:progress_labyrinth | Comer o Estrogonofe do Minogumelo"]
+premios = ["xp 150", "item minecraft:mushroom_stew 2", "trouxa"]
+icone = "twilightforest:meef_stroganoff"
+
+[[q]]
+nome = "quebra_labirinto"
+ramo = "Pântano"
+titulo = "Quebra-Labirinto"
+sub = "Trapacear também é cartografia"
+texto = [
+  "Um cofre secreto do labirinto guarda a picareta &bQuebra-Labirinto&r, a única que não se cansa com aquelas paredes. Outro baú tem o &bFoco do Mapa de Labirinto&r.",
+  "",
+  "Guarde o foco: com uma &6Peça de Mestre&r, ele vira a &bBancada de desfabricação&r, que devolve os ingredientes de um item.",
+]
+depende = ["labirinto"]
+tarefas = ["avanco twilightforest:mazebreaker | Achar a Quebra-Labirinto"]
+premios = ["xp 125", "item minecraft:diamond 4", "trouxa"]
+icone = "twilightforest:mazebreaker_pickaxe"
+opcional = true
+
+[[q]]
+nome = "hidra"
+ramo = "Pântano"
+titulo = "Hidra"
+sub = "Corte uma. Não, não corte."
+texto = [
+  "No &bPântano de Fogo&r a &6Hidra&r dorme na boca de uma caverna. Ela só se machuca de verdade quando está com a &eboca aberta&r. Cabeça derrubada volta, às vezes em dobro.",
+  "",
+  "O sangue dela vira &bmetal ardente&r: espada que queima e armadura que devolve o fogo.",
+]
+depende = ["labirinto"]
+tarefas = ["avanco twilightforest:progress_hydra | Derrotar a Hidra"]
+premios = ["xp 250", "item minecraft:fire_charge 16", "bolsa"]
+icone = "twilightforest:hydra_trophy"
+forma = "diamond"
+tamanho = 1.4
+
+[[q]]
+nome = "cavaleiros"
+ramo = "Floresta Sombria"
+titulo = "Fortaleza dos Cavaleiros"
+sub = "Entrada só com troféu na mão"
+texto = [
+  "Na &bFloresta Sombria&r não se enxerga um palmo. A fortaleza fica embaixo, e a porta só abre quando você põe um &etroféu de chefe&r no pedestal das ruínas.",
+  "",
+  "Lá dentro, seis &6Cavaleiros Espectrais&r. Vença e a torre vizinha para de ignorar você.",
+]
+depende = ["cetro"]
+tarefas = ["avanco twilightforest:progress_trophy_pedestal | Pôr um troféu no pedestal", "avanco twilightforest:progress_knights | Derrotar os Cavaleiros Espectrais"]
+premios = ["xp 200", "item minecraft:iron_block 4", "bolsa"]
+icone = "twilightforest:knight_phantom_trophy"
+
+[[q]]
+nome = "ur_ghast"
+ramo = "Floresta Sombria"
+titulo = "Ur-Ghast"
+sub = "Chora. Desvie das lágrimas."
+texto = [
+  "Suba a &bTorre Sombria&r mexendo nos dispositivos de carminita. No topo, a céu aberto, a &6Ur-Ghast&r.",
+  "",
+  "Mate os &bGhastlings de Carminite&r perto de uma &bArmadilha de Ghast&r até ela carregar e acione: o bicho desce até a altura da sua espada.",
+]
+depende = ["cavaleiros"]
+tarefas = ["avanco twilightforest:progress_ur_ghast | Derrotar a Ur-Ghast"]
+premios = ["xp 250", "item minecraft:ghast_tear 4", "bolsa"]
+icone = "twilightforest:ur_ghast_trophy"
+forma = "diamond"
+tamanho = 1.4
+
+[[q]]
+nome = "ieti"
+ramo = "Neve"
+titulo = "Iéti Alfa"
+sub = "Fofo. De longe."
+texto = [
+  "A caverna do &6Iéti Alfa&r fica na &bFloresta Nevada&r. Ele pega, joga e derruba gelo do teto quando perde a paciência.",
+  "",
+  "O pelo dele faz a roupa que segura o frio da &bGeleira&r. Sem isso, a aurora é só bonita.",
+]
+depende = ["cetro"]
+tarefas = ["avanco twilightforest:progress_yeti | Conseguir o pelo do Iéti Alfa"]
+premios = ["xp 175", "item minecraft:packed_ice 16", "trouxa"]
+icone = "twilightforest:alpha_yeti_trophy"
+
+[[q]]
+nome = "rainha"
+ramo = "Neve"
+titulo = "Palácio Aurora"
+sub = "Todos os andares são o errado"
+texto = [
+  "O palácio da &6Rainha da Neve&r brilha no meio da Geleira. Suba salas e mais salas de gelo e, no alto, enfrente-a na nuvem de gelo em que ela se senta.",
+  "",
+  "Ela larga um arco. O &btriplo&r solta três flechas, o &bperseguidor&r corrige a sua pontaria.",
+]
+depende = ["ieti"]
+tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]
+premios = ["xp 250", "item minecraft:blue_ice 16", "bolsa"]
+icone = "twilightforest:snow_queen_trophy"
+forma = "diamond"
+tamanho = 1.4
+
+# ── Planalto ──
+[[q]]
+nome = "planalto"
+ramo = "Planalto"
+titulo = "Céu limpo"
+sub = "A chuva ácida pediu demissão"
+texto = [
+  "Com &bHidra&r, &bUr-Ghast&r e &bRainha da Neve&r fora do caminho, a chuva que protegia o &bPlanalto&r para de cair. É a parte alta da floresta, e a menos visitada.",
+  "",
+  "Três chefes, três ramos. Pouca gente do reino vai acreditar.",
+]
+depende = ["hidra", "ur_ghast", "rainha"]
+tarefas = ["avanco twilightforest:progress_merge | Derrotar os três grandes"]
+premios = ["xp 300", "item minecraft:diamond_block", "dadiva"]
+icone = "twilightforest:uberous_soil"
+forma = "gear"
+tamanho = 1.7
+
+[[q]]
+nome = "feijao"
+ramo = "Planalto"
+titulo = "Pé de feijão"
+sub = "Não troque a vaca. Já basta o feijão."
+texto = [
+  "Nas &bCavernas dos Trolls&r ache &bfeijões mágicos&r e plante no solo que brilha debaixo das nuvens. Suba.",
+  "",
+  "Lá em cima há &bgigantes&r. A picareta deles quebra pedra do tamanho de casa, e é ela que abre o cofre das cavernas, lá embaixo.",
+]
+depende = ["planalto"]
+tarefas = ["avanco twilightforest:beanstalk | Plantar o pé de feijão", "avanco twilightforest:giants | Vencer um gigante nas nuvens"]
+premios = ["xp 250", "item minecraft:golden_apple 8", "bolsa"]
+icone = "twilightforest:magic_beans"
+
+[[q]]
+nome = "cinzas"
+ramo = "Planalto"
+titulo = "Lâmpada de Cinzas"
+sub = "Jardinagem definitiva"
+texto = [
+  "O cofre dos trolls guarda a &bLâmpada de Cinzas&r. Com ela você queima os espinhos das &bTerras de Espinhos&r e chega ao &6Platô Final&r.",
+  "",
+  "O castelo lá em cima ainda está em obras: o próprio mod termina ali. Aproveite a vista, você é dos poucos que a viram.",
+]
+depende = ["feijao"]
+tarefas = ["avanco twilightforest:progress_troll | Achar a Lâmpada de Cinzas", "avanco twilightforest:progression_end | Chegar ao Platô Final"]
+premios = ["xp 400", "item minecraft:diamond_block 2", "dadiva"]
+icone = "twilightforest:lamp_of_cinders"
+forma = "gear"
+tamanho = 1.6

@@ -93,8 +93,6 @@
 				"Quem é Majin ou do Caos e passa de &e200.000 EP&r ganha a &bSemente de Lorde Demônio&r sozinho. Ninguém entrega, ninguém carimba."
 				""
 				"O que você matou antes dela não conta. A partir de agora, conta."
-				""
-				"&7Dica: clique na tarefa para o livro conferir. Isso vale para todas deste ramo.&r"
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -344,8 +342,6 @@
 				"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
 				""
 				"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
-				""
-				"&7Dica: clique em cada tarefa para conferir o contrato.&r"
 			]
 			hide_dependency_lines: true
 			icon: {

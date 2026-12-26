@@ -4129,14 +4129,14 @@
 	quest.3200000001018000.quest_subtitle: "Pede desculpa depois"
 	quest.3200000001018000.title: "Homem-Fera"
 	quest.3300000001001000.quest_desc: [
-		"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, feito alcançado."
+		"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, raça nova, habilidade aprendida, despertar."
 		""
-		"Três coisas não: &bRaça&r, &bhabilidade&r e &bdespertar&r. Nessas, abra a quest e &eclique no ícone da tarefa&r. Se você já tem o que ela pede, ela se completa na hora."
+		"Só duas coisas esperam a sua mão: a tarefa de &emarcar&r, que é uma promessa sua, e a de &eentregar&r, que leva os itens embora. Nessas, clique no ícone da tarefa."
 		""
-		"&7Dica: quest de raça ou de habilidade que parece travada quase sempre está só esperando o clique.&r"
+		"&7Dica: o prêmio também espera você. Missão completa não paga sozinha.&r"
 	]
-	quest.3300000001001000.quest_subtitle: "Ele confere, mas quer ser perguntado"
-	quest.3300000001001000.title: "O livro não adivinha"
+	quest.3300000001001000.quest_subtitle: "E anota tudo, até o que você queria esconder"
+	quest.3300000001001000.title: "O livro está olhando"
 	quest.3300000001002000.quest_desc: [
 		"Todo ser vivo daqui tem uma letra, e a letra sai do EP máximo:"
 		""
@@ -4522,7 +4522,7 @@
 		""
 		"Metade do que rasteja por aqui depende de veneno. Vai ser bonito ver a cara deles."
 		""
-		"&7Dica: o progresso conta por dano forte de cada vez. Depois de aprender, clique na tarefa.&r"
+		"&7Dica: o progresso conta por dano forte de cada vez.&r"
 	]
 	quest.3600000001009000.quest_subtitle: "Uma gota por dia, dizia o avô"
 	quest.3600000001009000.title: "O chá da manhã"
@@ -4638,8 +4638,6 @@
 		"Continue rezando até ter um contrato &bMédio&r, de qualquer elemento. As chances são razoáveis: três em dez, mais ou menos."
 		""
 		"Entre uma reza e outra, a floresta tem fragmento e o reino tem obra. Vinte minutos passam."
-		""
-		"&7Dica: depois do contrato, clique na tarefa para o livro conferir.&r"
 	]
 	quest.3700000001007000.quest_subtitle: "Agora ele tem nome próprio"
 	quest.3700000001007000.title: "Um espírito que se preze"
@@ -4797,8 +4795,6 @@
 		"Quem é Majin ou do Caos e passa de &e200.000 EP&r ganha a &bSemente de Lorde Demônio&r sozinho. Ninguém entrega, ninguém carimba."
 		""
 		"O que você matou antes dela não conta. A partir de agora, conta."
-		""
-		"&7Dica: clique na tarefa para o livro conferir. Isso vale para todas deste ramo.&r"
 	]
 	quest.3900000001003000.quest_subtitle: "Brotou sem pedir licença"
 	quest.3900000001003000.title: "A Semente"
@@ -4843,8 +4839,6 @@
 		"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
 		""
 		"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
-		""
-		"&7Dica: clique em cada tarefa para conferir o contrato.&r"
 	]
 	quest.3900000001009000.quest_subtitle: "Reza que alguém escuta"
 	quest.3900000001009000.title: "Cinco vozes"
@@ -5045,7 +5039,7 @@
 		""
 		"Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda."
 		""
-		"&7Dica: clique na tarefa para conferir. Se ela não marcar, ainda existe um degrau.&r"
+		"&7Dica: enquanto a tarefa não se marcar, ainda existe um degrau.&r"
 	]
 	quest.3B00000001002000.quest_subtitle: "O espelho desistiu de adivinhar"
 	quest.3B00000001002000.title: "Forma final"
@@ -5940,7 +5934,7 @@
 	reward.3100000002001001.title: "Bater, parar, nomear"
 	reward.3100000002002001.title: "Vou escolher com calma"
 	reward.3200000002001001.title: "Já sei quem eu sou"
-	reward.3300000002001001.title: "Vou clicar quando for a hora"
+	reward.3300000002001002.title: "Entendi as regras da casa"
 	reward.3300000002002001.title: "Decorei a escada"
 	reward.3300000002005001.title: "Entendi. Vai doer."
 	reward.3300000002006001.title: "Eles lutam, eu anoto"
@@ -6116,7 +6110,7 @@
 	task.3100000002001001.title: "Bater, parar, nomear"
 	task.3100000002002001.title: "Vou escolher com calma"
 	task.3200000002001001.title: "Já sei quem eu sou"
-	task.3300000002001001.title: "Vou clicar quando for a hora"
+	task.3300000002001002.title: "Entendi as regras da casa"
 	task.3300000002002001.title: "Decorei a escada"
 	task.3300000002005001.title: "Entendi. Vai doer."
 	task.3300000002006001.title: "Eles lutam, eu anoto"

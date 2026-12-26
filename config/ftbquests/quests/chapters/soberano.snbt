@@ -60,7 +60,7 @@
 				""
 				"Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda."
 				""
-				"&7Dica: clique na tarefa para conferir. Se ela não marcar, ainda existe um degrau.&r"
+				"&7Dica: enquanto a tarefa não se marcar, ainda existe um degrau.&r"
 			]
 			icon: {
 				id: "tensura:labyrinth_crystal"

@@ -14,11 +14,11 @@
 		{
 			dependencies: ["0A00000000000101"]
 			description: [
-				"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, feito alcançado."
+				"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, raça nova, habilidade aprendida, despertar."
 				""
-				"Três coisas não: &bRaça&r, &bhabilidade&r e &bdespertar&r. Nessas, abra a quest e &eclique no ícone da tarefa&r. Se você já tem o que ela pede, ela se completa na hora."
+				"Só duas coisas esperam a sua mão: a tarefa de &emarcar&r, que é uma promessa sua, e a de &eentregar&r, que leva os itens embora. Nessas, clique no ícone da tarefa."
 				""
-				"&7Dica: quest de raça ou de habilidade que parece travada quase sempre está só esperando o clique.&r"
+				"&7Dica: o prêmio também espera você. Missão completa não paga sozinha.&r"
 			]
 			hide_dependency_lines: true
 			id: "3300000001001000"
@@ -34,15 +34,15 @@
 					type: "item"
 				}
 			]
-			subtitle: "Ele confere, mas quer ser perguntado"
+			subtitle: "E anota tudo, até o que você queria esconder"
 			tasks: [
 				{
-					id: "3300000002001001"
-					title: "Vou clicar quando for a hora"
+					id: "3300000002001002"
+					title: "Entendi as regras da casa"
 					type: "checkmark"
 				}
 			]
-			title: "O livro não adivinha"
+			title: "O livro está olhando"
 			x: 0.75d
 			y: 0.0d
 		}

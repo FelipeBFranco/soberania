@@ -13,6 +13,6 @@ public abstract class MobMixin {
     @Inject(method = "isSunBurnTick", at = @At("HEAD"), cancellable = true)
     private void soberania$shadowsWalkInTheSun(CallbackInfoReturnable<Boolean> callback) {
         Mob self = (Mob) (Object) this;
-        if (!self.level().isClientSide() && Legions.ownerOf(self) != null) callback.setReturnValue(false);
+        if (!self.level().isClientSide() && Legions.isShadow(self)) callback.setReturnValue(false);
     }
 }

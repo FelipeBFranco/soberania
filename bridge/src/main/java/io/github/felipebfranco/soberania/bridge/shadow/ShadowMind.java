@@ -5,6 +5,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.RandomSource;
+import net.minecraft.util.Unit;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -83,6 +84,19 @@ final class ShadowMind {
         } else if (mob instanceof Warden warden) {
             warden.increaseAngerAt(foe, 100, false);
         }
+        // Bored for a minute, a warden digs itself away for good.
+        if (mob instanceof Warden) brain.setMemoryWithExpiry(MemoryModuleType.DIG_COOLDOWN, Unit.INSTANCE, 1200);
+    }
+
+    /** Every tick: some minds point at whoever they like without asking. */
+    static void restrain(RaisedShadow raised) {
+        Mob mob = raised.mob;
+        LivingEntity target = mob.getTarget();
+        if (target != null && target != raised.foe && !Legions.isFoe(raised.owner, target)) mob.setTarget(raised.foe);
+        Brain<?> brain = mob.getBrain();
+        if (!brain.checkMemory(MemoryModuleType.ATTACK_TARGET, MemoryStatus.VALUE_PRESENT)) return;
+        LivingEntity wanted = brain.getMemory(MemoryModuleType.ATTACK_TARGET).orElse(null);
+        if (wanted != null && !Legions.isFoe(raised.owner, wanted)) brain.eraseMemory(MemoryModuleType.ATTACK_TARGET);
     }
 
     /** Brings it back next to its owner when it got lost, whatever way it moves. */

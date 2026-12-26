@@ -22,6 +22,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
@@ -59,6 +60,10 @@ public final class ShadowCommand {
                 .then(Commands.literal("dano").then(Commands.argument("valor", FloatArgumentType.floatArg(0)).executes(ShadowCommand::hurt)))
                 .then(Commands.literal("matar").then(slot()
                     .executes(c -> Legions.kill(player(c), index(c)) ? say(c, "A sombra caiu, como em combate.") : fail(c, "Não há sombra desse espaço em campo."))))
+                .then(Commands.literal("paz").executes(c -> done(c, Legions::makePeace, "Nenhum inimigo marcado.")))
+                .then(Commands.literal("relacao").then(Commands.argument("quem", EntityArgument.entity()).executes(ShadowCommand::relation)))
+                .then(Commands.literal("aliado").then(Commands.argument("quem", EntityArgument.entity()).executes(ShadowCommand::pretend)))
+                .then(Commands.literal("prova").executes(ShadowCommand::prove))
                 .then(Commands.literal("maestria").then(Commands.argument("valor", DoubleArgumentType.doubleArg(0)).executes(ShadowCommand::mastery))))));
     }
 
@@ -150,6 +155,25 @@ public final class ShadowCommand {
         float after = player.getHealth() + player.getAbsorptionAmount();
         if (!landed) return fail(context, "O dano não pegou (criativo, invulnerável ou outro mod).");
         return say(context, String.format("Vida do portador: %.2f -> %.2f (sentiu %.2f).", before, after, before - after));
+    }
+
+    private static int relation(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        Component line = ShadowTies.explain(player(context).getUUID(), EntityArgument.getEntity(context, "quem"));
+        context.getSource().sendSuccess(() -> line, false);
+        return 1;
+    }
+
+    /** As if it belonged to somebody of the bearer's group, so that nobody else has to be there. Until the server stops. */
+    private static int pretend(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        Entity who = EntityArgument.getEntity(context, "quem");
+        if (who instanceof ServerPlayer) return fail(context, "Um jogador só vira aliado pelo time do FTB ou pelo grupo da guilda.");
+        return say(context, who.getName().getString() + (ShadowTies.pretend(who) ? " agora é de um aliado de mentira." : " não é mais do aliado de mentira."));
+    }
+
+    private static int prove(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        List<String> lines = ShadowProof.run(player(context));
+        for (String line : lines) say(context, line);
+        return lines.size();
     }
 
     private static int mastery(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {

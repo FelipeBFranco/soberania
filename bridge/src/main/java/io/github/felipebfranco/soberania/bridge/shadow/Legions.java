@@ -3,7 +3,6 @@ package io.github.felipebfranco.soberania.bridge.shadow;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.SoberaniaContent;
-import io.github.felipebfranco.soberania.bridge.compat.TeamCompat;
 import io.github.felipebfranco.soberania.bridge.network.LegionPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
@@ -17,7 +16,6 @@ import io.github.manasmods.manascore.skill.api.Skills;
 import io.github.manasmods.tensura.storage.TensuraStorages;
 import io.github.manasmods.tensura.storage.ep.IExistence;
 import io.github.manasmods.tensura.util.EnergyHelper;
-import io.github.manasmods.tensura.util.SubordinateHelper;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
@@ -33,8 +31,6 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.OwnableEntity;
-import net.minecraft.world.entity.TraceableEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -66,16 +62,19 @@ public final class Legions {
     static final int RISE_TICKS = 30;
     /** Between one shadow and the next when all are called. */
     private static final int STAGGER = 5;
-    private static final int FOE_TICKS = 30 * ShadowRules.TICKS;
     private static final double FOE_RANGE = 40;
-    private static final int MAX_FOES = 32;
     private static final int THINK_EVERY = 10;
+    /** What a shadow left in the air or on the ground may still do harm for this long after the last one is gone. */
+    private static final int AFTERMATH = 60 * ShadowRules.TICKS;
     /** What one screen may ask for in a second. */
     private static final int REQUESTS = 40;
 
     /** Every shadow out, by the id of its body. */
     private static final Map<UUID, RaisedShadow> RAISED = new HashMap<>();
     private static final Map<UUID, Session> SESSIONS = new HashMap<>();
+    /** Until this server tick there may be something of a shadow in the world. */
+    private static int awakeUntil;
+    private static boolean awake;
 
     /** Swallows whatever a shadow drops while it lives. */
     private static final Collection<ItemEntity> NOWHERE = new AbstractCollection<>() {
@@ -95,15 +94,13 @@ public final class Legions {
         }
     };
 
-    private record Foe(LivingEntity who, int until) {}
-
     /** A player with the skill, while online. */
     private static final class Session {
         final MinecraftServer server;
         final UUID id;
         final Legion legion;
         final RaisedShadow[] out = new RaisedShadow[ShadowRules.MAX_SLOTS];
-        final Map<UUID, Foe> foes = new HashMap<>();
+        final FoeBook<LivingEntity> foes = new FoeBook<>();
         final ArrayDeque<Integer> called = new ArrayDeque<>();
         int nextCall;
         int requests;
@@ -164,14 +161,31 @@ public final class Legions {
 
     // Who is whose.
 
+    /** Whether there is, or was a moment ago, any shadow in the world. While there is none, none of the rules has anything to say. */
+    static boolean awake() {
+        return awake;
+    }
+
     /** The shadow itself, or the one behind an arrow, a blast or a summoned helper. */
     @Nullable
     static RaisedShadow behind(@Nullable Entity entity) {
-        if (entity == null || RAISED.isEmpty()) return null;
-        RaisedShadow raised = RAISED.get(entity.getUUID());
-        if (raised != null || !(entity instanceof TraceableEntity traceable)) return raised;
-        Entity owner = traceable.getOwner();
-        return owner == null || owner == entity ? null : RAISED.get(owner.getUUID());
+        return entity == null || RAISED.isEmpty() ? null : ShadowTies.shadowBehind(entity);
+    }
+
+    /** The bearer of this very shadow, out or already taken from the world. */
+    @Nullable
+    static UUID markOf(Entity entity) {
+        RaisedShadow raised = raised(entity);
+        if (raised != null) return raised.owner;
+        if (!(entity instanceof Mob) || !entity.isRemoved()) return null;
+        CompoundTag mark = entity.getPersistentData().getCompound(MARK);
+        return mark.hasUUID("dono") ? mark.getUUID("dono") : null;
+    }
+
+    @Nullable
+    static ServerPlayer bearer(UUID id) {
+        Session session = SESSIONS.get(id);
+        return session == null ? null : session.player();
     }
 
     /** The player a shadow belongs to, or null for anything else. */
@@ -191,7 +205,7 @@ public final class Legions {
         return owner == null ? entity : owner;
     }
 
-    static boolean isShadow(Entity entity) {
+    public static boolean isShadow(Entity entity) {
         return !RAISED.isEmpty() && RAISED.containsKey(entity.getUUID());
     }
 
@@ -200,29 +214,41 @@ public final class Legions {
         return RAISED.isEmpty() ? null : RAISED.get(entity.getUUID());
     }
 
-    /** The owner, the owner's team, and everything that belongs to any of them. */
-    static boolean isFriend(UUID owner, Entity other) {
-        RaisedShadow raised = behind(other);
-        if (raised != null) return TeamCompat.sameTeam(owner, raised.owner);
-        if (other instanceof Player player) return TeamCompat.sameTeam(owner, player.getUUID());
-        if (other instanceof OwnableEntity pet && pet.getOwnerUUID() != null && TeamCompat.sameTeam(owner, pet.getOwnerUUID())) return true;
-        if (!(other instanceof LivingEntity living)) return false;
-        UUID master = SubordinateHelper.getSubordinateOwnerUUID(living);
-        return master != null && TeamCompat.sameTeam(owner, master);
-    }
-
     static boolean isFoe(UUID owner, Entity other) {
         Session session = SESSIONS.get(owner);
-        return session != null && session.foes.containsKey(other.getUUID());
+        return session != null && session.foes.has(other.getUUID());
     }
 
-    /** Somebody hurt the bearer or one of the shadows, or was hurt by the bearer: all of them turn on it. */
+    static boolean hasFoes(UUID owner) {
+        Session session = SESSIONS.get(owner);
+        return session != null && session.foes.size() > 0;
+    }
+
+    /** Whether one must leave the other alone because of a legion. Shadows, whoever is not their foe; and the friends of the bearer, the shadows. */
+    public static boolean isTruce(Entity one, @Nullable Entity other) {
+        if (!awake || other == null || one == other || one.level().isClientSide()) return false;
+        RaisedShadow raised = raised(one);
+        if (raised != null) return !isFoe(raised.owner, other);
+        RaisedShadow prey = raised(other);
+        return prey != null && !isFoe(prey.owner, one) && ShadowTies.isFriend(prey.owner, one);
+    }
+
+    /** Somebody hurt the bearer or one of the shadows, or was hurt by the bearer: all of them turn on it, at once. */
     static void quarrel(UUID owner, @Nullable Entity other) {
         Session session = SESSIONS.get(owner);
-        if (session == null || !(other instanceof LivingEntity foe) || !foe.isAlive() || foe.getUUID().equals(owner)) return;
-        if (session.foes.size() >= MAX_FOES && !session.foes.containsKey(foe.getUUID())) return;
-        if (isFriend(owner, foe) || ShadowGuests.isNeighbour(session.player(), foe)) return;
-        session.foes.put(foe.getUUID(), new Foe(foe, session.server.getTickCount() + FOE_TICKS));
+        if (session == null || !(other instanceof LivingEntity foe) || !foe.isAlive() || ShadowTies.isFriend(owner, foe)) return;
+        if (!session.foes.mark(foe.getUUID(), foe, session.server.getTickCount())) return;
+        for (RaisedShadow raised : session.out) {
+            if (raised != null && raised.risen && raised.foe == null) ShadowMind.aim(raised, nearestFoe(session, raised.mob), session.server.getTickCount());
+        }
+    }
+
+    /** The same for whoever sent it: somebody else's creature does not go to fight on its own. */
+    static void quarrelWithAll(UUID owner, Entity striker) {
+        if (!SESSIONS.containsKey(owner)) return;
+        quarrel(owner, striker);
+        // A friend's creature that got out of hand has no friends to blame.
+        if (!ShadowTies.isFriend(owner, striker)) for (LivingEntity sender : ShadowTies.sendersOf(striker)) quarrel(owner, sender);
     }
 
     // The collection.
@@ -445,6 +471,7 @@ public final class Legions {
 
         Mob mob = raised.mob;
         RAISED.put(mob.getUUID(), raised);
+        awake = true;
         // Before the body: whoever sees it appear already knows that it comes from below.
         ShadowScenePayload.send(level, mob, player, true);
         boolean added;
@@ -632,6 +659,9 @@ public final class Legions {
 
     static void tick(MinecraftServer server) {
         int now = server.getTickCount();
+        ShadowTies.stopActing();
+        if (!RAISED.isEmpty()) awakeUntil = now + AFTERMATH;
+        awake = now < awakeUntil;
         if (now % ShadowRules.TICKS == 0) {
             for (ServerPlayer player : server.getPlayerList().getPlayers()) everySecond(player);
         }
@@ -641,9 +671,16 @@ public final class Legions {
         }
         if (RAISED.isEmpty()) return;
         for (RaisedShadow raised : List.copyOf(RAISED.values())) {
-            if (raised.risen || now < raised.risenAt || raised.mob.isRemoved()) continue;
-            raised.risen = true;
-            raised.mob.setNoAi(false);
+            if (raised.mob.isRemoved()) continue;
+            Session session = SESSIONS.get(raised.owner);
+            if (raised.risen) {
+                ShadowMind.restrain(raised);
+            } else if (now >= raised.risenAt) {
+                raised.risen = true;
+                raised.mob.setNoAi(false);
+                // Called in the middle of a fight, it goes straight to it.
+                if (session != null) ShadowMind.aim(raised, nearestFoe(session, raised.mob), now);
+            }
         }
     }
 
@@ -692,11 +729,8 @@ public final class Legions {
     private static void think(Session session, int now) {
         ServerPlayer player = session.player();
         if (player == null) return;
-        Iterator<Foe> foes = session.foes.values().iterator();
-        while (foes.hasNext()) {
-            Foe foe = foes.next();
-            if (now > foe.until() || !foe.who().isAlive() || foe.who().isRemoved() || foe.who().level() != player.level()) foes.remove();
-        }
+        // Who joined the team or was tamed since then is no foe anymore.
+        session.foes.forget(now, foe -> !foe.isAlive() || foe.isRemoved() || foe.level() != player.level() || ShadowTies.isFriend(session.id, foe));
         for (RaisedShadow raised : session.out) {
             if (raised == null) continue;
             Mob mob = raised.mob;
@@ -726,11 +760,11 @@ public final class Legions {
     private static LivingEntity nearestFoe(Session session, Mob mob) {
         LivingEntity best = null;
         double nearest = FOE_RANGE * FOE_RANGE;
-        for (Foe foe : session.foes.values()) {
-            double distance = foe.who().distanceToSqr(mob);
-            if (distance < nearest && mob.canAttack(foe.who())) {
+        for (LivingEntity foe : session.foes.all()) {
+            double distance = foe.distanceToSqr(mob);
+            if (distance < nearest && foe.isAlive() && mob.canAttack(foe)) {
                 nearest = distance;
-                best = foe.who();
+                best = foe;
             }
         }
         return best;
@@ -770,6 +804,9 @@ public final class Legions {
         List.copyOf(RAISED.values()).forEach(Legions::forget);
         SESSIONS.clear();
         RAISED.clear();
+        ShadowTies.clear();
+        awake = false;
+        awakeUntil = 0;
     }
 
     // What the player sees.
@@ -828,6 +865,7 @@ public final class Legions {
             player.getGameProfile().getName(), player.getHealth(), player.getMaxHealth(), energy == null ? 0 : energy.getMagicule(),
             skill == null ? 0 : skill.getMastery(), skill == null ? 0 : skill.getMaxMastery(), strengthOf(player), slotsOf(player), legion.chosen() + 1,
             legion.known().size(), session.foes.size())));
+        for (LivingEntity foe : session.foes.all()) lines.add(Component.literal(String.format("inimigo: %s, a %.1f, uuid %s", foe.getName().getString(), foe.distanceTo(player), foe.getUUID())));
         for (int i = 0; i < slotsOf(player); i++) {
             Slot slot = legion.slot(i);
             Shadow shadow = legion.in(i);
@@ -861,6 +899,22 @@ public final class Legions {
         session.legion.reset();
         for (RaisedShadow raised : session.out) if (raised != null) raised.mob.setHealth(raised.mob.getMaxHealth());
         showState(session, player, true);
+    }
+
+    /** For testing: nobody is a foe anymore. */
+    static void makePeace(ServerPlayer player) {
+        Session session = session(player);
+        if (session == null) return;
+        session.foes.clear();
+        for (RaisedShadow raised : session.out) if (raised != null) ShadowMind.aim(raised, null, session.server.getTickCount());
+    }
+
+    /** The ones out that already stand on their feet. */
+    static List<RaisedShadow> ready(ServerPlayer player) {
+        Session session = session(player);
+        List<RaisedShadow> ready = new ArrayList<>();
+        if (session != null) for (RaisedShadow raised : session.out) if (raised != null && raised.risen && raised.mob.isAlive()) ready.add(raised);
+        return ready;
     }
 
     /** For testing: one shadow dies as in a fight. */

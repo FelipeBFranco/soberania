@@ -10,13 +10,15 @@ import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.TraceableEntity;
 import net.minecraft.world.entity.monster.Enemy;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.Projectile;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
 import net.neoforged.neoforge.event.entity.EntityMobGriefingEvent;
 import net.neoforged.neoforge.event.entity.EntityMountEvent;
+import net.neoforged.neoforge.event.entity.EntityStruckByLightningEvent;
 import net.neoforged.neoforge.event.entity.EntityTravelToDimensionEvent;
 import net.neoforged.neoforge.event.entity.living.AnimalTameEvent;
 import net.neoforged.neoforge.event.entity.living.BabyEntitySpawnEvent;
@@ -28,6 +30,7 @@ import net.neoforged.neoforge.event.entity.living.LivingDestroyBlockEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 import net.neoforged.neoforge.event.entity.living.LivingExperienceDropEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
+import net.neoforged.neoforge.event.entity.living.LivingKnockBackEvent;
 import net.neoforged.neoforge.event.entity.living.MobDespawnEvent;
 import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
 import net.neoforged.neoforge.event.entity.living.MobSplitEvent;
@@ -36,7 +39,10 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.level.ExplosionEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
+import net.neoforged.neoforge.event.tick.EntityTickEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
+
+import java.util.UUID;
 
 /** Where the shadow legions meet the game: every rule about what a shadow may do, and what may be done to it. */
 public final class ShadowEvents {
@@ -48,20 +54,28 @@ public final class ShadowEvents {
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onIncomingDamage(LivingIncomingDamageEvent event) {
         LivingEntity victim = event.getEntity();
-        if (victim.level().isClientSide()) return;
+        if (victim.level().isClientSide() || !Legions.awake()) return;
         DamageSource source = event.getSource();
+        UUID legion = ShadowTies.legionBehind(source, victim);
         RaisedShadow hurt = Legions.raised(victim);
         if (hurt != null && !source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)
-            && (!hurt.risen || isNuisance(source) || source.getEntity() != null && Legions.isFriend(hurt.owner, source.getEntity()))) {
+            && (!hurt.risen || isNuisance(source) || isFromFriend(source, hurt.owner) || legion != null && ShadowTies.areAllies(hurt.owner, legion))) {
             event.setCanceled(true);
             return;
         }
+        if (legion == null || victim == source.getEntity()) return;
+        if (!Legions.isFoe(legion, victim)) {
+            event.setCanceled(true);
+            return;
+        }
+        ShadowTies.struck();
         RaisedShadow striker = Legions.behind(source.getEntity());
         if (striker == null) striker = Legions.behind(source.getDirectEntity());
-        if (striker == null) return;
-        if (victim == striker.mob) return;
-        if (!Legions.isFoe(striker.owner, victim)) event.setCanceled(true);
-        else event.setAmount(event.getAmount() * striker.strength);
+        if (striker != null) event.setAmount(event.getAmount() * striker.strength);
+    }
+
+    private static boolean isFromFriend(DamageSource source, UUID owner) {
+        return ShadowTies.isFriend(owner, source.getEntity()) || ShadowTies.isFriend(owner, source.getDirectEntity());
     }
 
     /** Small deaths of a creature taken out of its place, that teach nothing about a fight. */
@@ -73,12 +87,13 @@ public final class ShadowEvents {
     @SubscribeEvent
     public static void onQuarrel(LivingIncomingDamageEvent event) {
         LivingEntity victim = event.getEntity();
-        Entity striker = event.getSource().getEntity();
-        if (victim.level().isClientSide() || striker == null || striker == victim) return;
-        if (victim instanceof ServerPlayer bearer) Legions.quarrel(bearer.getUUID(), striker);
-        if (striker instanceof ServerPlayer bearer) Legions.quarrel(bearer.getUUID(), victim);
+        if (victim.level().isClientSide()) return;
+        Entity striker = event.getSource().getEntity() != null ? event.getSource().getEntity() : event.getSource().getDirectEntity();
+        if (striker == null || striker == victim) return;
         RaisedShadow hurt = Legions.raised(victim);
-        if (hurt != null) Legions.quarrel(hurt.owner, striker);
+        if (hurt != null) Legions.quarrelWithAll(hurt.owner, striker);
+        else if (victim instanceof ServerPlayer bearer) Legions.quarrelWithAll(bearer.getUUID(), striker);
+        if (striker instanceof ServerPlayer bearer) Legions.quarrel(bearer.getUUID(), victim);
     }
 
     /** Last of all, after armor and everything else: the shield of the bearer, and the end of a shadow without a death. */
@@ -141,34 +156,49 @@ public final class ShadowEvents {
         if (Legions.isShadow(event.getEntity())) event.setCanceled(true);
     }
 
-    /** A shadow only turns on the legion's foes, and peaceful creatures only turn on a shadow that hurt them. */
+    /** A shadow only turns on the legion's foes. Friends never turn on a shadow, and peaceful creatures only on one that hurt them. */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onTarget(LivingChangeTargetEvent event) {
-        LivingEntity target = event.getNewAboutToBeSetTarget();
-        if (target == null || event.getEntity().level().isClientSide()) return;
-        RaisedShadow hunter = Legions.raised(event.getEntity());
-        if (hunter != null) {
-            if (!Legions.isFoe(hunter.owner, target)) event.setCanceled(true);
+        LivingEntity hunter = event.getEntity(), target = event.getNewAboutToBeSetTarget();
+        if (target == null || !Legions.awake() || hunter.level().isClientSide()) return;
+        UUID legion = ShadowTies.bearerOf(hunter);
+        if (legion != null) {
+            if (!Legions.isFoe(legion, target)) event.setCanceled(true);
             return;
         }
         RaisedShadow prey = Legions.raised(target);
-        if (prey != null && !(event.getEntity() instanceof Enemy) && !Legions.isFoe(prey.owner, event.getEntity())) event.setCanceled(true);
+        if (prey != null && !Legions.isFoe(prey.owner, hunter) && (!(hunter instanceof Enemy) || ShadowTies.isFriend(prey.owner, hunter))) event.setCanceled(true);
     }
 
-    /** The witch's bad potions and the warden's darkness are not for friends. */
+    /** The witch's bad potions and the warden's darkness are only for foes. */
     @SubscribeEvent
     public static void onEffect(MobEffectEvent.Applicable event) {
-        RaisedShadow source = event.getEffectInstance() == null ? null : Legions.behind(event.getEffectSource());
-        if (source != null && event.getEffectInstance().getEffect().value().getCategory() == MobEffectCategory.HARMFUL && !Legions.isFoe(source.owner, event.getEntity())) {
-            event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
-        }
+        if (!Legions.awake() || event.getEntity().level().isClientSide() || event.getEffectInstance() == null
+            || event.getEffectInstance().getEffect().value().getCategory() != MobEffectCategory.HARMFUL) return;
+        Entity source = event.getEffectSource();
+        UUID legion = source == null ? ShadowTies.actingOn(event.getEntity()) : ShadowTies.legionOf(source);
+        if (legion != null && source != event.getEntity() && !Legions.isFoe(legion, event.getEntity())) event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
+    }
+
+    /** A blow that does no harm does not push either. */
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onKnockBack(LivingKnockBackEvent event) {
+        UUID legion = event.getEntity().level().isClientSide() ? null : ShadowTies.actingOn(event.getEntity());
+        if (legion != null && !Legions.isFoe(legion, event.getEntity())) event.setCanceled(true);
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onLightning(EntityStruckByLightningEvent event) {
+        if (!Legions.awake() || event.getEntity().level().isClientSide()) return;
+        UUID legion = ShadowTies.legionOf(event.getLightning());
+        if (legion != null && !Legions.isFoe(legion, event.getEntity())) event.setCanceled(true);
     }
 
     // The world stays as it is.
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onGriefing(EntityMobGriefingEvent event) {
-        if (Legions.behind(event.getEntity()) != null) event.setCanGrief(false);
+        if (Legions.awake() && (ShadowTies.legionOf(event.getEntity()) != null || event.getEntity() == null && ShadowTies.actingOn(null) != null)) event.setCanGrief(false);
     }
 
     @SubscribeEvent
@@ -178,13 +208,14 @@ public final class ShadowEvents {
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onExplosion(ExplosionEvent.Detonate event) {
-        if (event.getLevel().isClientSide()) return;
-        RaisedShadow source = Legions.behind(event.getExplosion().getDirectSourceEntity());
-        if (source == null) source = Legions.behind(event.getExplosion().getIndirectSourceEntity());
+        if (event.getLevel().isClientSide() || !Legions.awake()) return;
+        UUID source = ShadowTies.legionOf(event.getExplosion().getDirectSourceEntity());
+        if (source == null) source = ShadowTies.legionOf(event.getExplosion().getIndirectSourceEntity());
+        if (source == null && event.getExplosion().getDirectSourceEntity() == null) source = ShadowTies.actingOn(null);
         if (source == null) return;
-        RaisedShadow bomber = source;
+        UUID legion = source;
         event.getAffectedBlocks().clear();
-        event.getAffectedEntities().removeIf(entity -> !(entity instanceof LivingEntity) || !Legions.isFoe(bomber.owner, entity));
+        event.getAffectedEntities().removeIf(entity -> !(entity instanceof LivingEntity) || !Legions.isFoe(legion, entity));
     }
 
     // Nobody keeps one.
@@ -243,14 +274,37 @@ public final class ShadowEvents {
         if (Legions.isShadow(event.getEntity())) event.setResult(MobDespawnEvent.Result.DENY);
     }
 
-    /** What a crash left behind never comes back, and a shadow brings nobody along. */
+    /** What a crash left behind never comes back. A shadow brings nobody along, and shoots at nothing while it has no foe. */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onJoin(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide()) return;
         Entity entity = event.getEntity();
-        boolean leftBehind = event.loadedFromDisk() && entity instanceof Mob && entity.getPersistentData().contains(Legions.MARK) && !Legions.isShadow(entity);
-        boolean helper = entity instanceof Mob && entity instanceof TraceableEntity && !Legions.isShadow(entity) && Legions.behind(entity) != null;
-        if (leftBehind || helper) event.setCanceled(true);
+        if (event.loadedFromDisk()) {
+            if (entity instanceof Mob && entity.getPersistentData().contains(Legions.MARK) && !Legions.isShadow(entity)) event.setCanceled(true);
+            return;
+        }
+        if (!Legions.awake() || entity instanceof Player || Legions.isShadow(entity)) return;
+        UUID legion = ShadowTies.bringerOf(entity);
+        if (legion == null) return;
+        if (entity instanceof Mob ? !isLimb(entity) : entity instanceof Projectile && !Legions.hasFoes(legion)) event.setCanceled(true);
+        else ShadowTies.made(entity, legion);
+    }
+
+    /** Long creatures are made of several, and each piece of the tail comes as somebody else. */
+    private static boolean isLimb(Entity entity) {
+        String name = entity.getClass().getSimpleName();
+        return name.contains("Body") || name.contains("Part") || name.contains("Segment") || name.contains("Tail");
+    }
+
+    /** The turn of each one in the world, so that what is done without a name still has an author. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void onTurn(EntityTickEvent.Pre event) {
+        if (Legions.awake() && !event.getEntity().level().isClientSide()) ShadowTies.startActing(event.getEntity());
+    }
+
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onTurnEnd(EntityTickEvent.Post event) {
+        if (Legions.awake() && !event.getEntity().level().isClientSide()) ShadowTies.stopActing();
     }
 
     // Time, and the bearer coming and going.

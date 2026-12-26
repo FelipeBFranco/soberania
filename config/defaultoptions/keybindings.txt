@@ -159,4 +159,9 @@ key_key.nextDestination:key.keyboard.unknown:
 key_key.prevDestination:key.keyboard.unknown:
 key_key.invtweaks_sort_player.desc:key.keyboard.unknown:
 key_key.invtweaks_sort_inventory.desc:key.keyboard.unknown:
+key_key.sophisticateditemactions.deposit_item:key.keyboard.left.bracket:
+key_key.sophisticateditemactions.restock_item:key.keyboard.right.bracket:
+key_key.sophisticateditemactions.item_highlight:key.keyboard.f12:
+key_key.keybindbundles.bundle_7b1f4c52-3d0e-4a86-9c1b-50be2a4e0d17:key.keyboard.equal:
+key_key.keybindbundles.open_radial_menu:key.keyboard.right.alt:
 key_key.unmountVehicle:key.keyboard.unknown:

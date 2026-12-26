@@ -30,7 +30,7 @@ hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "09ad27e8d9f288278bac3ab442ac92316db4323c2b834628cd85cd8fb0f4ea1d"
+hash = "7338577b1e1a27a59544777489e8ce3d64bb3a89b2805e975ba7b441b9955dd0"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -5222,11 +5222,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "02dfd117be79155e389ba349e93c6e0169b5152b89c8b7e3ab847b07401fa502"
+hash = "dd013747a377db0354f3b57b71505aff9ccb19694c9d070fac26e05ba6c0047e"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "1ff6cca131e913d73a459dfa23b29035ed49a4e2219ead8f7e1e9582b9f8f61f"
+hash = "fa5c17e855857bce8d701f81e8f5680c2d742ec7afe6f62a3584d67e40571183"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -5766,7 +5766,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "319a455539b57a918984785ad9a84fca5f590fe274303c931005fa2cd011ca00"
+hash = "cb52dc011aef4333d4a2d0cb57bf331c3c85c555935b7b10fe11c6838a234d6a"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

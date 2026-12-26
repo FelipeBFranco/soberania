@@ -86,7 +86,7 @@ O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. D�
 | **G** / **H** | Lançar magia do grimório / escolher a magia |
 | **O**, **,** e **.** | Livro do Ars Nouveau: abrir, magia anterior, próxima |
 | **K** | Mochila |
-| **Ctrl + B** | Terminal de armazenamento sem fio |
+| **Ctrl + I** | Terminal de armazenamento sem fio |
 | **`** (crase) | Segure para minerar o veio inteiro |
 | **L** | Livro de missões |
 | **M** / **J** | Mapa-múndi / marcar este lugar |
@@ -95,6 +95,7 @@ O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. D�
 | **R** / **U** sobre um item | EMI: receita / usos |
 | **Y** | Console da Grande Sábia (só com a habilidade) |
 | **Shift + Y** | Grande Sábia lê as criaturas ao redor |
+| **'** (no teclado brasileiro, a tecla do **~**) | Segure para falar com a Grande Sábia |
 
 ## Tantas máquinas: por onde ir
 
@@ -112,7 +113,7 @@ O Livro da Soberania tem um capítulo sobre isso em **Ferro → Outras fábricas
 ## A Grande Sábia
 
 Se você tem a habilidade **Grande Sábio**, ela anuncia cada habilidade nova, lê criaturas e conversa por voz: segure a
-tecla de falar e diga uma frase da lista. Ela só entende frases exatas. Lista completa:
+tecla de falar (**'**; no teclado brasileiro, a tecla do **~**) e diga uma frase da lista. Ela só entende frases exatas. Lista completa:
 [grande-sabia-comandos-de-voz.md](grande-sabia-comandos-de-voz.md).
 
 ## Problemas comuns

@@ -62,7 +62,7 @@ LIVRO = [
     T('E mais ferro', '**Immersive Engineering:** fornos de coque, aço, fios e máquinas gigantes.' + N + '**Mineradora Digital:** busca sozinha os minérios que você escolher. É o sonho do meio do jogo, e pede um Coração do Reino.')]),
   ('ae2', 'Tudo num lugar só', 'Armazenamento digital', 'ae2:controller', 4, 0, (0, 0), ['energia'], [
     I('ae2:controller', 'Controlador ME', 'O **Applied Energistics 2** guarda tudo numa rede e fabrica sob encomenda.' + N + 'O primeiro controlador pede um Coração do Reino. Os seguintes saem dele, sem gastar outro.'),
-    T('Antes disso', 'O **Terminal de armazenamento** (do Tom) junta todos os seus baús numa tela, e é barato.' + N + 'Mochilas e barris melhoráveis resolvem o resto. **Ctrl + B** abre o terminal sem fio.')]),
+    T('Antes disso', 'O **Terminal de armazenamento** (do Tom) junta todos os seus baús numa tela, e é barato.' + N + 'Mochilas e barris melhoráveis resolvem o resto. **Ctrl + I** abre o terminal sem fio.')]),
   ('fabricas', 'Outras fábricas', 'Escolha uma e vá fundo', 'enderio:alloy_smelter', 0, 2, (0, 1), ['create'], [
     T('Um mundo de máquinas', 'São muitas, e você **não precisa de todas**. Cada família resolve quase tudo do seu jeito. Comece por uma.' + N + 'A primeira máquina de cada uma pede uma Peça de Mestre ou um cristal de monstro. Depois disso, o caminho é livre.'),
     T('Qual é a sua?', '**Ender IO:** compacto, com cabos que dividem o mesmo bloco.' + N + '**Industrial Foregoing:** fazenda, criação e plástico.' + N + '**PneumaticCraft:** ar comprimido, drones e elevadores.' + N + '**Modern Industrialization:** do vapor à fábrica gigante, devagar e sempre.'),

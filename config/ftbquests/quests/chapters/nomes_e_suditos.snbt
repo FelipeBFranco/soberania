@@ -1,0 +1,457 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nomes_e_suditos"
+	group: "0A000000000000E4"
+	icon: {
+		id: "minecraft:name_tag"
+	}
+	id: "3100000000000000"
+	order_index: 20
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000106"]
+			description: [
+				"Um monstro só aceita nome de quem respeita. Deixe-o com &emenos de 25% da vida&r, mire nele e aperte &eN&r. Se você for cem vezes mais forte, ele nem espera a surra."
+				""
+				"O nome se paga em &bMagicules&r, e o preço sobe com o EP do bicho. Faltou saldo, faltou súdito."
+				""
+				"&7Dica: bata com arma fraca no fim da luta. Súdito morto não assina nada.&r"
+			]
+			hide_dependency_lines: true
+			id: "3100000001001000"
+			rewards: [
+				{
+					id: "3100000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3100000003001002"
+					item: { count: 2, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			subtitle: "Existe etiqueta para isso"
+			tasks: [
+				{
+					id: "3100000002001001"
+					title: "Bater, parar, nomear"
+					type: "checkmark"
+				}
+			]
+			title: "Quem se curva"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001001000"]
+			description: [
+				"Na tela do nome há três escolhas. &bSubjugar&r custa metade do EP do alvo em Magicules. &bEvoluir&r custa uma vez e meia, com uma chance em cinco de encolher o seu máximo para sempre. &bDotar&r custa nove vezes e faz um campeão; aí a chance de perda é de metade."
+				""
+				"Um rei escolhe poucos campeões, e escolhe bem."
+				""
+				"&7Dica: comece por Subjugar. Guarde o Dotar para quem vai ficar com você até o fim.&r"
+			]
+			id: "3100000001002000"
+			rewards: [
+				{
+					id: "3100000003002001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3100000003002002"
+					item: { count: 1, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Quanto de você vai junto com o nome"
+			tasks: [
+				{
+					id: "3100000002002001"
+					title: "Vou escolher com calma"
+					type: "checkmark"
+				}
+			]
+			title: "Subjugar, Evoluir ou Dotar"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3100000001001000"]
+			description: [
+				"Traga um &bmonstro&r de Tensura para o seu lado, do jeito que preferir: pela comida, pela força ou pela fama."
+				""
+				"Súdito luta por você, fica mais forte com você e, com o papel certo, vira gente da sua colônia."
+			]
+			id: "3100000001003000"
+			rewards: [
+				{
+					id: "3100000003003001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3100000003003002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O primeiro da fila"
+			tasks: [
+				{
+					advancement: "tensura:monster_tamer"
+					criterion: ""
+					id: "3100000002003001"
+					type: "advancement"
+				}
+			]
+			title: "Domador de Monstros"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3100000001003000"]
+			description: [
+				"Slimes aceitam &bcristal mágico&r como quem aceita doce. Ofereça até um deles gostar de você."
+				""
+				"Parece pouco. Neste mundo, já teve slime que virou rei."
+			]
+			hide_dependency_lines: true
+			id: "3100000001004000"
+			rewards: [
+				{
+					id: "3100000003004001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3100000003004002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Todo mundo começa pequeno"
+			tasks: [
+				{
+					advancement: "tensura:tamed_a_slime"
+					criterion: ""
+					id: "3100000002004001"
+					type: "advancement"
+				}
+			]
+			title: "Ele não é um slime mau"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001004000"]
+			description: [
+				"O &bNúcleo de Slime&r cai do Slime Supermassivo. Dê um ao seu slime domesticado e ele cresce."
+				""
+				"O dono do núcleo tem mais de cinquenta mil EP e pula em cima de quem discorda. Volte aqui quando tiver exército."
+			]
+			id: "3100000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "3100000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3100000003005002"
+					item: { count: 16, id: "tensura:slime_chunk" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3100000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Aumente o teto do estábulo"
+			tasks: [
+				{
+					advancement: "tensura:grow_a_slime"
+					criterion: ""
+					id: "3100000002005001"
+					type: "advancement"
+				}
+			]
+			title: "Cresça, meu filho"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3100000001003000"]
+			description: [
+				"O &bLobo Temível&r anda em bando em quase todo campo, floresta e montanha. O bando segue o &blíder&r: nomeie ele e os que estiverem por perto vêm junto."
+				""
+				"Uma alcateia no portão é o alarme mais barato que existe."
+				""
+				"&7Dica: ele tem cerca de quatro mil EP. Para subjugar, chegue com uns dois mil Magicules cheios.&r"
+			]
+			hide_dependency_lines: true
+			id: "3100000001006000"
+			rewards: [
+				{
+					id: "3100000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3100000003006002"
+					item: { count: 32, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3100000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Convença o líder e leve a alcateia"
+			tasks: [
+				{
+					advancement: "tensura:hear_me_direwolves"
+					criterion: ""
+					id: "3100000002006001"
+					type: "advancement"
+				}
+			]
+			title: "Ouçam-me, Lobos Temíveis"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001003000"]
+			description: [
+				"Goblins montam &baldeias&r em florestas e savanas. São fracos sozinhos, e é por isso que respeitam tanto quem os protege."
+				""
+				"Encontre uma aldeia e ganhe um goblin. Com nome, ele rende mais do que o tamanho promete."
+				""
+				"&7Dica: a Bússola do Explorador aponta para a aldeia. Procure por goblin.&r"
+			]
+			hide_dependency_lines: true
+			id: "3100000001007000"
+			rewards: [
+				{
+					id: "3100000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3100000003007002"
+					item: { count: 32, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Pequenos, medrosos e muito trabalhadores"
+			tasks: [
+				{
+					advancement: "soberania:suditos/goblin"
+					criterion: ""
+					id: "3100000002007001"
+					type: "advancement"
+				}
+			]
+			title: "A aldeia goblin"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001003000"]
+			description: [
+				"&bOrcs&r vivem em desertos e ermos, onde comida é lenda. Força eles têm. Falta quem dê rumo e jantar."
+				""
+				"Traga um orc para o seu lado."
+			]
+			hide_dependency_lines: true
+			id: "3100000001008000"
+			rewards: [
+				{
+					id: "3100000003008001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3100000003008002"
+					item: { count: 32, id: "minecraft:baked_potato" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele come por três e carrega por cinco"
+			tasks: [
+				{
+					advancement: "soberania:suditos/orc"
+					criterion: ""
+					id: "3100000002008001"
+					type: "advancement"
+				}
+			]
+			title: "Fome de deserto"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001003000"]
+			description: [
+				"O povo &bHomem-Lagarto&r mora em pântanos e não se ajoelha para qualquer um: um guerreiro deles passa dos cinco mil EP."
+				""
+				"Conquiste um. Para subjugar, reserve uns quatro mil Magicules."
+			]
+			hide_dependency_lines: true
+			id: "3100000001009000"
+			rewards: [
+				{
+					id: "3100000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3100000003009002"
+					item: { count: 32, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Fale baixo e bata certo"
+			tasks: [
+				{
+					advancement: "soberania:suditos/homem_lagarto"
+					criterion: ""
+					id: "3100000002009001"
+					type: "advancement"
+				}
+			]
+			title: "Orgulho de pântano"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3100000001004000" "3100000001006000" "3100000001007000" "3100000001008000" "3100000001009000"]
+			description: [
+				"Lobo, slime, goblin, orc e lagarto. Povos que se matavam na semana passada e agora dividem a mesma cozinha. A briga continua, mas é pela última batata."
+				""
+				"Tenha um súdito de cada um dos &6cinco povos&r. Isso também libera o esquema do &bConjunto das Trevas&r na forja."
+			]
+			id: "310000000100A000"
+			rewards: [
+				{
+					id: "310000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "310000000300A002"
+					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "310000000300A003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Cinco povos, uma bandeira"
+			tasks: [
+				{
+					advancement: "tensura:ruler_of_monster"
+					criterion: ""
+					id: "310000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "&6Soberano dos Monstros&r"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3100000001003000" "0B00000000000103"]
+			description: [
+				"Súdito te segue. &bVassalo&r mora com você. A diferença é um pedaço de papel com cera."
+				""
+				"Faça um &bSelo de Vassalagem&r. Cada receita rende dois, porque o segundo é sempre para quem você não esperava."
+			]
+			hide_dependency_lines: true
+			id: "310000000100B000"
+			rewards: [
+				{
+					id: "310000000300B001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "310000000300B002"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Papel, ouro, tinta e um pouco de alma"
+			tasks: [
+				{
+					id: "310000000200B001"
+					item: { count: 1, id: "soberania:selo_de_vassalagem" }
+					type: "item"
+				}
+			]
+			title: "Selo de Vassalagem"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["310000000100B000"]
+			description: [
+				"Leve um monstro &enomeado&r para dentro da colônia, com a Taverna pronta, e use o Selo nele. Ele jura lealdade e vai esperar na &bTaverna&r. Contrate-o lá, como qualquer visitante."
+				""
+				"Ele trabalha, dorme e reclama igual aos outros, com a cara que sempre teve."
+				""
+				"&7Dica: quem jura deixa de te seguir em viagem. Dragão não jura: o Selo recusa.&r"
+			]
+			id: "310000000100C000"
+			rewards: [
+				{
+					id: "310000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "310000000300C002"
+					item: { count: 2, id: "soberania:selo_de_vassalagem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "310000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Só neste reino monstro paga imposto"
+			tasks: [
+				{
+					advancement: "soberania:suditos/juramento"
+					criterion: ""
+					id: "310000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "&6O juramento&r"
+			x: 15.0d
+			y: 1.75d
+		}
+	]
+	title: "Nomes e Súditos"
+}

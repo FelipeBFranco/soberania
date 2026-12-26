@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "town_hall_4": {
+      "trigger": "minecolonies:complete_build_request",
+      "conditions": { "hut_name": "townhall", "level": 4 }
+    }
+  }
+}

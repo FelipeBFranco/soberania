@@ -305,7 +305,7 @@
 				""
 				"Faça uma roda e 4 eixos. Coloque a roda com água passando por ela e veja girar. Se girar devagar, mais água; se não girar, você colocou ao contrário."
 				""
-				"&7Dica: segure a roda na mão e ela mostra a direção. Água fluindo em volta de mais lados = mais força."
+				"&7Dica: segure a roda na mão e ela mostra a direção. Quer mais força? Ponha outra roda no mesmo eixo."
 			]
 			id: "0A0000000000010D"
 			optional: true

@@ -1,0 +1,549 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "caca_e_rank"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:monster_leather_c"
+	}
+	id: "3000000000000000"
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000103"]
+			description: [
+				"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
+				""
+				"Zerou os Magicules? Você apaga e entra em &bmodo de sono&r por uns três minutos, no meio de quem estava te batendo."
+				""
+				"&7Dica: o painel da tecla K mostra as duas barras. Recue antes do fim, não depois.&r"
+			]
+			hide_dependency_lines: true
+			id: "3000000001001000"
+			rewards: [
+				{
+					id: "3000000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3000000003001002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Dois tanques, um EP"
+			tasks: [
+				{
+					id: "3000000002001001"
+					title: "Vou olhar as barras"
+					type: "checkmark"
+				}
+			]
+			title: "Magicules e Aura"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000001001000"]
+			description: [
+				"Cada morte leva &e5%&r do seu EP. Com mil pontos é troco. Com cem mil, é uma tarde inteira de caçada."
+				""
+				"Quanto mais forte você fica, mais caro é ser descuidado. Os reis que duram são os que sabem a hora de ir embora."
+				""
+				"&7Dica: antes de um chefe, deixe um Obelisco ativado por perto. Voltar rápido vale mais que uma espada nova.&r"
+			]
+			id: "3000000001002000"
+			rewards: [
+				{
+					id: "3000000003002001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3000000003002002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Cinco por cento, sem parcelar"
+			tasks: [
+				{
+					id: "3000000002002001"
+					title: "Entendi o preço"
+					type: "checkmark"
+				}
+			]
+			title: "Morrer custa"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001002000"]
+			description: [
+				"Monstro nascido de &bgerador&r vale só um décimo do EP. Fazenda de monstro serve para osso, linha e pólvora, não para subir de rank."
+				""
+				"Quem quer EP caça lá fora, e caça coisa maior que na semana passada."
+			]
+			id: "3000000001003000"
+			rewards: [
+				{
+					id: "3000000003003001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3000000003003002"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			subtitle: "O mundo sabe quando você trapaceia"
+			tasks: [
+				{
+					id: "3000000002003001"
+					title: "Certo, lá fora então"
+					type: "checkmark"
+				}
+			]
+			title: "Gaiola não dá poder"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0A00000000000103"]
+			description: [
+				"Quem vence fica com uma parte do EP de quem perdeu. É assim que este mundo cresce, e é por isso que tanta coisa nele quer te morder."
+				""
+				"Mate um monstro e veja o seu número subir."
+			]
+			hide_dependency_lines: true
+			id: "3000000001004000"
+			rewards: [
+				{
+					id: "3000000003004001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3000000003004002"
+					item: { count: 12, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "O mais forte fica com tudo"
+			tasks: [
+				{
+					advancement: "tensura:empowerment"
+					criterion: ""
+					id: "3000000002004001"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro abate"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000001004000"]
+			description: [
+				"Mil pontos de existência: &bRank D&r. No papel você é um adulto saudável. Na floresta, você deixou de ser o prato principal."
+				""
+				"Chegue a &e1.000 EP&r."
+			]
+			id: "3000000001005000"
+			rewards: [
+				{
+					id: "3000000003005001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3000000003005002"
+					item: { count: 6, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Um humano comum, com carteirinha"
+			tasks: [
+				{
+					advancement: "tensura:d_rank"
+					criterion: ""
+					id: "3000000002005001"
+					type: "advancement"
+				}
+			]
+			title: "Rank D"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001005000"]
+			description: [
+				"Três mil. A maior parte do que anda pela floresta de dia já não te assusta. A de noite, sim."
+				""
+				"A partir daqui a caça de verdade paga: couro bom, cristal médio e criatura que vale a pena nomear."
+			]
+			id: "3000000001006000"
+			rewards: [
+				{
+					id: "3000000003006001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3000000003006002"
+					item: { count: 2, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "A guilda já sabe soletrar o seu nome"
+			tasks: [
+				{
+					advancement: "tensura:c_rank"
+					criterion: ""
+					id: "3000000002006001"
+					type: "advancement"
+				}
+			]
+			title: "Rank C, de novo"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3000000001006000"]
+			description: [
+				"Seis mil pontos: &bRank B&r. Um aventureiro assim defende uma vila sozinho por uma noite. Você tem uma vila. Faça as contas."
+				""
+				"Chegue a &e6.000 EP&r."
+				""
+				"&7Dica: um Lobo Temível sozinho já é luta justa. A alcateia é outra conversa.&r"
+			]
+			id: "3000000001007000"
+			rewards: [
+				{
+					id: "3000000003007001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3000000003007002"
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3000000003007003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Os guardas passam a pedir a sua opinião"
+			tasks: [
+				{
+					advancement: "tensura:b_rank"
+					criterion: ""
+					id: "3000000002007001"
+					type: "advancement"
+				}
+			]
+			title: "Rank B"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3000000001007000"]
+			description: [
+				"Dez mil. &6Rank A&r é o topo do que uma pessoa comum alcança com treino, comida e teimosia. Daqui para cima, só quem deixou de ser comum."
+				""
+				"O próximo degrau é &bEspecial A&r: cem mil. Dez vezes isto. É lá que quase toda raça evolui e os chefes do mundo começam a prestar atenção no seu reino."
+			]
+			id: "3000000001008000"
+			rewards: [
+				{
+					id: "3000000003008001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3000000003008002"
+					item: { count: 3, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3000000003008003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Uma pessoa, um exército pequeno"
+			tasks: [
+				{
+					advancement: "tensura:a_rank"
+					criterion: ""
+					id: "3000000002008001"
+					type: "advancement"
+				}
+			]
+			title: "&6Rank A&r"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3000000001004000"]
+			description: [
+				"&bCouro de monstro&r tem rank, como você. O mais simples vem de Cattlegado e de Cão de Caça, nas planícies e florestas."
+				""
+				"Consiga qualquer um. Ele vira armadura, sela e peça de forja, e guarda bem vestido volta para casa."
+			]
+			hide_dependency_lines: true
+			id: "3000000001009000"
+			rewards: [
+				{
+					id: "3000000003009001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3000000003009002"
+					item: { count: 8, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			subtitle: "Vaca não resolve mais"
+			tasks: [
+				{
+					advancement: "tensura:getcha_better_leathers"
+					criterion: ""
+					id: "3000000002009001"
+					type: "advancement"
+				}
+			]
+			title: "Couro que presta"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000001009000" "3000000001005000"]
+			description: [
+				"O &bCoelho com Chifres&r mora na taiga e tem EP de sobra para furar um novato. O couro dele já é de rank C."
+				""
+				"Mate dois."
+				""
+				"&7Dica: ele investe em linha reta. Fique com uma árvore nas costas e saia da frente.&r"
+			]
+			id: "300000000100A000"
+			rewards: [
+				{
+					id: "300000000300A001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "300000000300A002"
+					item: { count: 2, id: "tensura:monster_leather_c" }
+					type: "item"
+				}
+			]
+			subtitle: "Não é fofo. Repito: não é fofo"
+			tasks: [
+				{
+					entity: "tensura:horned_rabbit"
+					id: "300000000200A001"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "O coelho com chifre"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001009000" "3000000001005000"]
+			description: [
+				"O &bMorcego Gigante&r vive em montanhas e grutas. A asa dele é a peça principal do planador, o jeito barato de atravessar o reino por cima."
+				""
+				"Traga uma &bAsa de Morcego&r."
+			]
+			id: "300000000100B000"
+			rewards: [
+				{
+					id: "300000000300B001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "300000000300B002"
+					item: { count: 1, id: "tensura:monster_leather_c" }
+					type: "item"
+				}
+			]
+			subtitle: "O morcego não vai precisar delas"
+			tasks: [
+				{
+					advancement: "tensura:ripoff_elytra"
+					criterion: ""
+					id: "300000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "Asas emprestadas"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001006000" "3000000001009000"]
+			description: [
+				"&bFormigas Gigantes&r cavam ninhos em savanas e florestas. Uma é treino. O ninho inteiro é problema."
+				""
+				"Derrote uma e leve a &bcarapaça&r: ela vira armadura leve e resistente."
+				""
+				"&7Dica: ninho perto da colônia não espera convite. Limpe antes que os cidadãos descubram.&r"
+			]
+			id: "300000000100C000"
+			rewards: [
+				{
+					id: "300000000300C001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "300000000300C002"
+					item: { count: 2, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Elas também têm rainha e também querem o seu terreno"
+			tasks: [
+				{
+					advancement: "tensura:vigilant"
+					criterion: ""
+					id: "300000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "Problema no formigueiro"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001006000" "3000000001009000"]
+			description: [
+				"A &bAranha Negra&r espera no escuro das cavernas. Ela solta o fio grudento e o &bfio de aço&r, que a forja usa em arma, corda e sela."
+				""
+				"Vença uma. Leve algo contra veneno."
+			]
+			id: "300000000100D000"
+			rewards: [
+				{
+					id: "300000000300D001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "300000000300D002"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Oito pernas, zero paciência"
+			tasks: [
+				{
+					advancement: "tensura:arachnophobic"
+					criterion: ""
+					id: "300000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "Fio negro"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001007000" "300000000100D000"]
+			description: [
+				"A &bAranha Cavaleira&r é dona do deserto e dos ermos. Bate como cavalo e aguenta como muralha: perto de dez mil EP."
+				""
+				"Derrote uma e fique com a &bcarapaça&r. É armadura digna do capitão da sua guarda."
+			]
+			id: "300000000100E000"
+			rewards: [
+				{
+					id: "300000000300E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "300000000300E002"
+					item: { count: 1, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "300000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Esta usa armadura"
+			tasks: [
+				{
+					advancement: "tensura:goodnight_spider"
+					criterion: ""
+					id: "300000000200E001"
+					type: "advancement"
+				}
+			]
+			title: "Boa noite, Cavaleira"
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3000000001007000" "300000000100A000"]
+			description: [
+				"O &bTigre Lâmina&r ronda florestas, e a cauda dele é uma espada com opinião própria. O couro é &bRank A&r, o melhor que se tira de um bicho hoje."
+				""
+				"Mate um. Depois conte que foi fácil."
+			]
+			id: "300000000100F000"
+			rewards: [
+				{
+					id: "300000000300F001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "300000000300F002"
+					item: { count: 1, id: "tensura:monster_leather_a" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "300000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Ele ataca pelos dois lados"
+			tasks: [
+				{
+					entity: "tensura:blade_tiger"
+					id: "300000000200F001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "O rabo que corta"
+			x: 6.0d
+			y: 3.5d
+		}
+	]
+	title: "Caça e Rank"
+}

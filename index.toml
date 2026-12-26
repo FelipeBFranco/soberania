@@ -90,19 +90,55 @@ hash = "bd27b9181498c174667a3344093aeaf38a6682938a9402358a8df7d3ac88154e"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "b9cc1c0b8256d0a7ce460149bbd8e3f16103e206bd81593132fe0ca68a8a2226"
+hash = "41a33ad595cc2c92ee46bdd59bf8ca91a87528d11bc6c352add118e929d0131c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/armazem.snbt"
+hash = "dfb638224257fe8eaa69e8896a7e5137563efc0ec01324ee23de27bcc8689270"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
+hash = "d72b5f443e6fea394260f5699138d93b200810a017df7995e0c17b84dca11f42"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/caca_e_rank.snbt"
+hash = "d62a5a61a40f3d229a76bcd1342b9b7dcabf95cf787e084a33154e11ba563944"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/caminho_da_raca.snbt"
+hash = "6b7490dcdbc0a2663a4e7c876719fdc6067fe01e9463ef64540060aaa5b09e6d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "90b22f52b1e844fa7a4ed245c7b4112f76f2d40df71a2964f6cd99de56bca0f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
-hash = "7103f89b524b1557622dc729de5828ee24d6e8c08cd8a69e2b37b9ceff8375bc"
+hash = "92e146ae09eb8fc0610b9adbb6625630fe33a43193828041c5f6835a564e22f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
-hash = "6f408a9de2f93b3ebf23ddff91b7f49d806c20bf2f73704461b9d1c9caca5a49"
+hash = "8b8eafbc0420a6c53e656466cfaf98504a66607e8da108f0ddacd386d8abccb2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/era_2_ferro.snbt"
+hash = "30f7ed269687d145137ec727adf25a38cdeb9f437a9c84c891b86381897b392e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grande_sabia.snbt"
 hash = "bc1cc523697685f5e06e95c6311a8891c65584e3854ddcd919ce68bd92581e74"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/manual.snbt"
+hash = "98e8cae16f96902fc9d2a03bd781a8dc4f6c9302194f9aa446e9a527261ea981"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/nomes_e_suditos.snbt"
+hash = "acb51caa1128b42832628b62a4e102ff752b9e8ece7bffb9331160fd675cb2b7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/oficios_da_colonia.snbt"
+hash = "8d4cf0b72b070870612bc35b99f5d8794e6a81a5bf2927c14474bd355feda110"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -110,7 +146,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "e6fb8f981bd63df1697626ecd4e3bacb5fb97384675d671ac0cb7bb2baa6b8ef"
+hash = "f884b36e54bf40d4100c31f414384eb26e16c483c1e95b32fab9ebfad2afa24d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -2351,6 +2387,62 @@ hash = "443dd53968457f977af5a1f411c0b3c6a84f11bceadaec5e21439508761c233d"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/advancement/era1/prefeitura_3.json"
 hash = "5d04c5f09ebc5f0450d9f62a387b40e336478e1f335e4858bfe6949554b3d2e8"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/era2/prefeitura_4.json"
+hash = "6d08aaedae768b31b44e273d0bae883e8a0d38c138390d205914313b8eb59a17"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/alquimista.json"
+hash = "1736421a421c59e4c94c70131ac5f2237584e5414478c6a0442e69548b7bc9d6"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/armazem_2.json"
+hash = "43661de12c12780ebe109bb58d18eb588734c77d8c964ee63f017dbb2469072a"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/cozinha.json"
+hash = "2aeaabc862af74f1f191ddf0944a5231832de65224d206599dcc64cc0f178719"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/escola.json"
+hash = "3f8c467ca4a941be6d9821c7d930b9d00b22a0005c227609408f5a333e9e9cf3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/guarita.json"
+hash = "853c2948c792ca0b49a0878c82fbdd54567cc4616d01f662fb2f54d07ed96e8b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/hospital.json"
+hash = "6f6e78a30a65b68a081860569d3d763c3213785e52be9e5b9b8337712345fa5f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/mecanico.json"
+hash = "5df83879284a75a12859d60270b4f3222f8c706c16e73ed37a2cc79de165249d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/universidade.json"
+hash = "abb5c74c831c6b02f21e10bacf5757cc03be48ca466217cd77a04863ca4559fd"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficios/vacas.json"
+hash = "963a91f6b392a638c26b4e0958f35b6e35fce99077b2528fa2442ee354b6300a"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/suditos/goblin.json"
+hash = "a6c49caf860980720e9da2465290ca1c3fc759a6ba2d1a63df68a23dfea8e478"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/suditos/homem_lagarto.json"
+hash = "ea8a86664144c3bab619c80bfe2f0bc2e0fb16a99951b261293030c72e3aaed6"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/suditos/juramento.json"
+hash = "94dab3bbb0edbab03ead1780b1921671f87406fc91cf98599fa1a5e637b4de20"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/suditos/orc.json"
+hash = "5742df692559857092eb6a81d1ff4a88ad9c4ed27828f613542c9bd98f4a4601"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/blacksmith/peca_de_mestre.json"

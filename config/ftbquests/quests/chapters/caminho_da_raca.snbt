@@ -1,0 +1,854 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "caminho_da_raca"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:royal_blood"
+	}
+	id: "3200000000000000"
+	order_index: 30
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000101"]
+			description: [
+				"Cada raça cresce de um jeito. Umas mudam cedo e barato. Outras passam muito tempo iguais e depois assustam todo mundo."
+				""
+				"O &bMenu de Evolução&r, dentro do painel (&eK&r), mostra o que falta para a sua próxima forma. Este capítulo revela só o ramo da raça que você tem. Num grupo, cada um abre o seu."
+				""
+				"&7Dica: a opção Acompanhar deixa o requisito à vista enquanto você joga.&r"
+			]
+			hide_dependency_lines: true
+			id: "3200000001001000"
+			rewards: [
+				{
+					id: "3200000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003001002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Ninguém reencarna igual"
+			tasks: [
+				{
+					id: "3200000002001001"
+					title: "Já sei quem eu sou"
+					type: "checkmark"
+				}
+			]
+			title: "O espelho"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Evolua a sua raça &euma vez&r. Goblin e orc chegam aqui em poucos dias; humano, elfo, anão, tritão e homem-fera só com cem mil EP. Não é atraso, é o preço de começar com uma cara conhecida."
+				""
+				"Nenhuma era do reino depende disto. Quando acontecer, aconteceu."
+			]
+			id: "3200000001002000"
+			rewards: [
+				{
+					id: "3200000003002001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3200000003002002"
+					item: { count: 2, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3200000003002003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "O espelho não te reconhece"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3200000002002001"
+					type: "advancement"
+				}
+			]
+			title: "&6Primeira evolução&r"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Verde, baixinho e subestimado. Ótimo: quem te subestima abaixa a guarda."
+				""
+				"A sua primeira mudança é a mais barata do mundo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "3200000001003000"
+			rewards: [
+				{
+					id: "3200000003003001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003003002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Último na fila da comida"
+			tasks: [
+				{
+					id: "3200000002003001"
+					race: "tensura:goblin"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Goblin"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3200000001003000"]
+			description: [
+				"Com &e2.000 EP&r você cresce dois palmos, ganha ombro e passa a ser ouvido em reunião."
+				""
+				"Depois desta forma o caminho se divide: a trilha dos iluminados pede cem mil EP, e a outra leva a &bOgro&r."
+			]
+			hide_until_deps_complete: true
+			id: "3200000001004000"
+			rewards: [
+				{
+					id: "3200000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3200000003004002"
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "As calças não servem mais"
+			tasks: [
+				{
+					id: "3200000002004001"
+					race: "tensura:hobgoblin"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Hobgoblin"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Corpo de muralha, estômago de armazém. Você aguenta mais que os outros, e o reino vai precisar de quem aguente."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:porkchop"
+			}
+			id: "3200000001005000"
+			rewards: [
+				{
+					id: "3200000003005001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003005002"
+					item: { count: 16, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+			]
+			subtitle: "Fome é um estado permanente"
+			tasks: [
+				{
+					id: "3200000002005001"
+					race: "tensura:orc"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Orc"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3200000001005000"]
+			description: [
+				"Aos &e5.000 EP&r a força encontra juízo. Você vira um &bAlto Orc&r."
+				""
+				"Junto disso abrem duas estradas: a do espírito, longa e limpa, e a do &bSangue Real&r, curta e faminta."
+			]
+			hide_until_deps_complete: true
+			id: "3200000001006000"
+			rewards: [
+				{
+					id: "3200000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3200000003006002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora com postura"
+			tasks: [
+				{
+					id: "3200000002006001"
+					race: "tensura:high_orc"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Alto Orc"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001006000"]
+			description: [
+				"Consuma &e10 Sangues Reais&r. Eles caem de Lordes Orc e do Orc do Desastre, e nenhum dos dois entrega de bom grado."
+				""
+				"&7Dica: esta estrada continua até o Orc do Desastre. Pergunte-se se o seu reino quer isso no trono.&r"
+			]
+			hide_until_deps_complete: true
+			id: "3200000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "3200000003007001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3200000003007002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Dez goles de realeza"
+			tasks: [
+				{
+					id: "3200000002007001"
+					race: "tensura:orc_lord"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Lorde Orc"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Você é uma poça com ambição. O último que começou assim terminou com um país."
+				""
+				"EP não te evolui por enquanto. &bMinério&r, sim."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:slime_chunk"
+			}
+			id: "3200000001008000"
+			rewards: [
+				{
+					id: "3200000003008001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003008002"
+					item: { count: 8, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem olhos, sem boca, sem limites"
+			tasks: [
+				{
+					id: "3200000002008001"
+					race: "tensura:slime"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Slime"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3200000001008000"]
+			description: [
+				"Junte &e100 Fragmentos de Minério Mágico&r. Você vai consumir todos."
+				""
+				"O minério fica no subsolo e brilha. Um vilarejo cobraria caro por isto; você só precisa de picareta e paciência."
+				""
+				"&7Dica: não gaste esses fragmentos na forja antes da hora.&r"
+			]
+			hide_until_deps_complete: true
+			id: "3200000001009000"
+			rewards: [
+				{
+					id: "3200000003009001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3200000003009002"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "Cem porções por dia"
+			tasks: [
+				{
+					count: 100L
+					id: "3200000002009001"
+					item: { count: 1, id: "tensura:magic_ore_shard" }
+					type: "item"
+				}
+			]
+			title: "Dieta de pedra"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001009000"]
+			description: [
+				"Consuma os cem e vire um &bSlime Metálico&r: duro por fora, ainda mole por dentro, como todo bom governante."
+				""
+				"A forma seguinte pede o despertar de Lorde Demônio. Isso é assunto de outra era."
+			]
+			hide_until_deps_complete: true
+			id: "320000000100A000"
+			rewards: [
+				{
+					id: "320000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					exclude_from_claim_all: true
+					id: "320000000300A002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Agora faz barulho quando pula"
+			tasks: [
+				{
+					id: "320000000200A001"
+					race: "tensura:metal_slime"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Slime Metálico"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Escama, lança e orgulho. Em algum lugar do seu sangue há um dragão muito distante e muito decepcionado."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:serpent_scale"
+			}
+			id: "320000000100B000"
+			rewards: [
+				{
+					id: "320000000300B001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "320000000300B002"
+					item: { count: 16, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+			]
+			subtitle: "Nobreza de brejo"
+			tasks: [
+				{
+					id: "320000000200B001"
+					race: "tensura:lizardman"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Homem-Lagarto"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["320000000100B000"]
+			description: [
+				"Consuma &e10 Essências de Dragão&r e o sangue antigo acorda."
+				""
+				"Quem carrega essência: o Basilisco, raramente; outros &bDragonewts&r, uma em quatro; o &bDragão do Fim&r, metade das vezes; e Charybdis, que ainda está longe do seu tamanho."
+			]
+			hide_until_deps_complete: true
+			id: "320000000100C000"
+			rewards: [
+				{
+					id: "320000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "320000000300C002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O parente distante ligou"
+			tasks: [
+				{
+					id: "320000000200C001"
+					race: "tensura:dragonewt"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Dragonewt"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Você já nasce mais forte que quase todo mundo. O que falta não é músculo: é alguém do outro lado que te escute."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "320000000100D000"
+			rewards: [
+				{
+					id: "320000000300D001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "320000000300D002"
+					item: { count: 8, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Chifre não é enfeite"
+			tasks: [
+				{
+					id: "320000000200D001"
+					race: "tensura:ogre"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Ogro"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["320000000100D000"]
+			description: [
+				"Firme contrato com &eum espírito&r, de qualquer elemento e tamanho. Eles escutam melhor no &bLabirinto&r, onde uma prece de dez segundos pode render um."
+				""
+				"&7Dica: a entrada fica numa árvore enorme na Floresta Anciã. Rezou e não veio? Espere vinte minutos.&r"
+			]
+			hide_until_deps_complete: true
+			id: "320000000100E000"
+			rewards: [
+				{
+					id: "320000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "320000000300E002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Dois corações, um deles emprestado"
+			tasks: [
+				{
+					id: "320000000200E001"
+					race: "tensura:kijin"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Kijin"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Morrer uma vez já foi suficiente, obrigado. Você anda, pensa e tem fome, o que é mais do que muito vivo consegue."
+				""
+				"Sua próxima forma não pede poder. Pede &eum gole&r da garrafa certa."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "320000000100F000"
+			rewards: [
+				{
+					id: "320000000300F001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "320000000300F002"
+					item: { count: 16, id: "minecraft:beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Morto, mas com planos"
+			tasks: [
+				{
+					id: "320000000200F001"
+					race: "tensura:ghoul"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Ghoul"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["320000000100F000"]
+			description: [
+				"Consuma &eum Sangue de Zane&r e levante como &bVampiro&r."
+				""
+				"Ele se acha em baús velhos: tesouro enterrado, templo da selva, ruína submersa, biblioteca de fortaleza e cofres das Câmaras de Provação."
+				""
+				"&7Dica: o templo da selva costuma ser o mais perto. O tesouro enterrado, o mais seguro.&r"
+			]
+			hide_until_deps_complete: true
+			id: "3200000001010000"
+			rewards: [
+				{
+					id: "3200000003010001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3200000003010002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "A capa vem depois"
+			tasks: [
+				{
+					id: "3200000002010001"
+					race: "tensura:vampire"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Vampiro"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Magicules você tem de sobra; o corpo é que não acompanha. Pense menos em espada e mais em magia."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:daemon_essence"
+			}
+			id: "3200000001011000"
+			rewards: [
+				{
+					id: "3200000003011001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003011002"
+					item: { count: 2, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Estagiário do inferno"
+			tasks: [
+				{
+					id: "3200000002011001"
+					race: "tensura:lesser_daemon"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Demônio Inferior"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3200000001011000"]
+			description: [
+				"Chegue a &e20.000 EP&r. Os outros demônios param de te mandar buscar café."
+				""
+				"O degrau de cima, &bArquidemônio&r, pede cento e quarenta mil."
+			]
+			hide_until_deps_complete: true
+			id: "3200000001012000"
+			rewards: [
+				{
+					id: "3200000003012001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3200000003012002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Promovido"
+			tasks: [
+				{
+					id: "3200000002012001"
+					race: "tensura:greater_daemon"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Demônio Maior"
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Sem garra, sem escama, sem desculpa. Humanos demoram a mudar e compensam com o que carregam: arma boa, magia, máquina e amigos."
+				""
+				"É a raça que mais ganha com um reino forte às costas."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "3200000001013000"
+			rewards: [
+				{
+					id: "3200000003013001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003013002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "O mais comum dos milagres"
+			tasks: [
+				{
+					id: "3200000002013001"
+					race: "tensura:human"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Humano"
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3200000001013000"]
+			description: [
+				"Aos &e100.000 EP&r você vira um &bHumano Iluminado&r. Para Santo, são quatrocentos mil e quatro chefes diferentes."
+				""
+				"&7Dica: existe um atalho com cinco Sangues de Zane. Ele leva a Vampiro, e não tem volta barata.&r"
+			]
+			hide_until_deps_complete: true
+			id: "3200000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "3200000003014001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3200000003014002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Cem mil passos"
+			tasks: [
+				{
+					id: "3200000002014001"
+					race: "tensura:enlightened_human"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Humano Iluminado"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"A sua forma seguinte é &bElfo Iluminado&r, com cem mil EP. Até lá, o seu lugar é onde a magia mora."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "3200000001015000"
+			rewards: [
+				{
+					id: "3200000003015001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003015002"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			subtitle: "Tem tempo de sobra e sabe disso"
+			tasks: [
+				{
+					id: "3200000002015001"
+					race: "tensura:elf"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Elfo"
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"A forma seguinte, &bAnão Iluminado&r, chega com cem mil EP. Enquanto isso, a forja te conhece pelo nome."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "3200000001016000"
+			rewards: [
+				{
+					id: "3200000003016001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003016002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Mede tudo em marteladas"
+			tasks: [
+				{
+					id: "3200000002016001"
+					race: "tensura:dwarf"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Anão"
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"&bTritão Iluminado&r pede cem mil EP. Uma colônia perto da água vai te agradar mais do que parece."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "3200000001017000"
+			rewards: [
+				{
+					id: "3200000003017001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003017002"
+					item: { count: 16, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Terra firme é superestimada"
+			tasks: [
+				{
+					id: "3200000002017001"
+					race: "tensura:merfolk"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Tritão"
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3200000001001000"]
+			description: [
+				"Os seus instintos chegam antes do seu juízo, e quase sempre acertam."
+				""
+				"Com cem mil EP você se torna &bLorde das Feras&r. Até lá, corra, morda e confie no faro."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "3200000001018000"
+			rewards: [
+				{
+					id: "3200000003018001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3200000003018002"
+					item: { count: 16, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+			]
+			subtitle: "Pede desculpa depois"
+			tasks: [
+				{
+					id: "3200000002018001"
+					race: "tensura:beastfolk"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Homem-Fera"
+			x: 6.0d
+			y: 6.75d
+		}
+	]
+	title: "O Caminho da Raça"
+}

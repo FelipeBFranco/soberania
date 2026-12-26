@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "obra": {
+      "trigger": "minecolonies:complete_build_request",
+      "conditions": {
+        "hut_name": "alchemist",
+        "level": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,2342 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oficios_da_colonia"
+	group: "0A000000000000E2"
+	icon: {
+		id: "minecolonies:blockhutbuilder"
+	}
+	id: "2400000000000000"
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A0000000000010B"]
+			description: [
+				"Procure um lugar &bplano&r, com água e árvores por perto. A Prefeitura fica no meio: a colônia nasce com 4 chunks para cada lado dela, e nada pode ser construído fora da fronteira."
+				""
+				"Uma vila começa apertada e termina cidade. Se uma montanha ou um lago ocupa metade dos seus chunks, metade do reino nasceu perdida."
+				""
+				"&7Dica: água de pelo menos 7x7 serve ao Pescador. Outra colônia precisa ficar a 8 chunks ou mais da sua.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "2400000001001000"
+			rewards: [
+				{
+					id: "2400000003001001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003001002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Antes da primeira pedra, olhe em volta"
+			tasks: [
+				{
+					id: "2400000002001001"
+					title: "Escolhi o lugar do reino"
+					type: "checkmark"
+				}
+			]
+			title: "Escolha o terreno"
+			x: 2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400000001001000"]
+			description: [
+				"Marque os lotes antes de construir. Tamanho típico, em blocos, deixando folga para os estilos maiores:"
+				""
+				"&bPrefeitura, Universidade e Quartel&r: 38x38"
+				"&bArmazém&r: 29x23. &bRefeitório&r: 25x25. &bFazenda&r: 32x32 com os campos por perto"
+				"&bHospital&r: 26x22. &bResidência&r: 22x18. &bConstrutor&r: 20x20"
+				"&bOficinas&r: cerca de 20x15. &bTorre de Guarda&r: 16x11"
+				""
+				"Quase todo prédio ocupa a mesma área do nível 1 ao 5: reserve uma vez e só cresça para cima."
+				""
+				"&7Dica: estilos variam. O contorno da Ferramenta de Construção mostra o tamanho certo, e com os Óculos de Construtor a tecla F10 liga e desliga a prévia. Deixe uns 5 blocos entre vizinhos para a rua.&r"
+			]
+			icon: {
+				id: "structurize:shapetool"
+			}
+			id: "2400000001002000"
+			rewards: [
+				{
+					id: "2400000003002001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003002002"
+					item: { count: 32, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+			]
+			subtitle: "O prédio cresce, o terreno não"
+			tasks: [
+				{
+					id: "2400000002002001"
+					title: "Marquei os lotes no chão"
+					type: "checkmark"
+				}
+			]
+			title: "Reserve o espaço"
+			x: 2.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2400000001001000"]
+			description: [
+				"Abra a &eFerramenta de Construção&r e use o botão de trocar pacote. São cerca de 40 estilos; passeie pelos prédios antes de decidir."
+				""
+				"O estilo decide quais blocos o Construtor vai pedir pelo resto da vida. Bonito é bom; bonito com material que você tem no quintal é melhor."
+				""
+				"&7Dica: para começar, prefira os marcados como Beginner, como Colonial e Urban Birch. Evite Crimson Keep e Rebel Base: faltam prédios neles.&r"
+			]
+			icon: {
+				id: "structurize:sceptergold"
+			}
+			id: "2400000001003000"
+			rewards: [
+				{
+					id: "2400000003003001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003003002"
+					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Quarenta arquitetos, uma vila só"
+			tasks: [
+				{
+					id: "2400000002003001"
+					title: "Escolhi o estilo da colônia"
+					type: "checkmark"
+				}
+			]
+			title: "Escolha um estilo"
+			x: 3.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2400000001002000" "2400000001003000"]
+			description: [
+				"Quando não souber o que erguer, siga esta fila:"
+				""
+				"&b1.&r Construtor, Taverna, Lenhador, Fazenda e Mina"
+				"&b2.&r Residências, Refeitório e Torre de Guarda"
+				"&b3.&r Armazém e Entregador"
+				"&b4.&r Universidade, que libera Hospital, Escola, Serraria, Pedreiro e Ferreiro"
+				"&b5.&r Prefeitura 3, segunda torre e o resto das fábricas"
+				""
+				"A lógica é simples: primeiro quem produz material e comida, depois quem carrega, por fim quem transforma. Fábrica sem Entregador é você carregando caixa."
+				""
+				"&7Dica: um nível 2 no prédio que trava a fila vale mais que um prédio novo parado.&r"
+			]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2400000001004000"
+			rewards: [
+				{
+					id: "2400000003004001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003004002"
+					item: { count: 8, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "Fome primeiro, vaidade depois"
+			tasks: [
+				{
+					id: "2400000002004001"
+					title: "Entendi a ordem"
+					type: "checkmark"
+				}
+			]
+			title: "A ordem dos prédios"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2400000001002000"]
+			description: [
+				"Ligue as portas dos prédios com &bcaminho de terra, cascalho ou tijolos de pedra&r. Tábuas, tapetes, tijolos, pedra lisa, concreto e andesito polido também valem."
+				""
+				"Para o colono, andar na rua custa muito menos que andar no mato. Rua boa é Entregador rápido, Construtor pontual e menos gente perdida atrás do galinheiro."
+				""
+				"&7Dica: pedregulho comum não conta. Parece rua para você, parece mato para eles.&r"
+			]
+			id: "2400000001005000"
+			rewards: [
+				{
+					id: "2400000003005001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003005002"
+					item: { count: 64, id: "minecraft:gravel" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedregulho não é rua"
+			tasks: [
+				{
+					count: 64L
+					id: "2400000002005001"
+					item: { count: 1, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			title: "Ruas que o povo enxerga"
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2400000001005000"]
+			description: [
+				"Faça calçadas do &bMacaw's Paths&r no Cortador de Pedras. Neste pack os colonos reconhecem todas elas como rua."
+				""
+				"É a mesma velocidade do cascalho, com a diferença de que ninguém confunde a sua capital com um canteiro de obras."
+				""
+				"&7Dica: use uma pedra para a avenida principal e outra para as ruas dos ofícios. Você também vai se perder menos.&r"
+			]
+			id: "2400000001006000"
+			rewards: [
+				{
+					id: "2400000003006001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003006002"
+					item: { count: 64, id: "minecraft:stone" }
+					type: "item"
+				}
+			]
+			subtitle: "O reino também é vitrine"
+			tasks: [
+				{
+					count: 32L
+					id: "2400000002006001"
+					item: { count: 1, id: "mcwpaths:stone_flagstone_path" }
+					type: "item"
+				}
+			]
+			title: "Calçada de respeito"
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2400000001005000"]
+			description: [
+				"Faça pontes com &b3 blocos de largura&r e nada no meio, troque escada de mão por &bdegraus&r e use portas comuns no caminho deles. Ponha um &bMarcador como ponto de orientação&r em cada ponta de ponte ou passagem difícil."
+				""
+				"Portão de garagem, porta de correr e ponte com parapeito atravessado são parede para o povo. Metade dos colonos parados começa num enfeite."
+				""
+				"&7Dica: o marcador não tem colisão; dá para deixar no chão da própria rua.&r"
+			]
+			id: "2400000001007000"
+			rewards: [
+				{
+					id: "2400000003007001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003007002"
+					item: { count: 32, id: "minecraft:stone_brick_stairs" }
+					type: "item"
+				}
+			]
+			subtitle: "O colono não pula como você"
+			tasks: [
+				{
+					count: 4L
+					id: "2400000002007001"
+					item: { count: 1, id: "minecolonies:blockwaypoint" }
+					type: "item"
+				}
+			]
+			title: "Pontes, portas e desníveis"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2400000001002000"]
+			description: [
+				"Ilumine ruas, telhados, campos e os lotes ainda vazios. Lanterna em poste resolve e fica bonita."
+				""
+				"Colono trabalha, anda e se mete onde não deve. Uma esquina escura custa um trabalhador, e uma morte derruba a felicidade de todos os outros."
+				""
+				"&7Dica: os lotes reservados são os que mais juntam monstro, porque ninguém lembra deles.&r"
+			]
+			id: "2400000001008000"
+			rewards: [
+				{
+					id: "2400000003008001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003008002"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "Monstro não paga imposto"
+			tasks: [
+				{
+					count: 16L
+					id: "2400000002008001"
+					item: { count: 1, id: "minecraft:lantern" }
+					type: "item"
+				}
+			]
+			title: "Luz em toda esquina"
+			x: 3.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2400000001004000" "0B0000000000010C"]
+			description: [
+				"Para crescer o território, erga &bTorres de Guarda&r perto da borda. Uma torre nível 1 reivindica 2 chunks em volta, nível 4 chega a 4 e nível 5 a 5. Melhorar a Prefeitura quase não ajuda: só o nível 5 passa do terreno inicial."
+				""
+				"É assim que nasce um posto avançado: uma torre na borda, uma rua até ela, e depois a mina ou a floresta que ficava fora do alcance."
+				""
+				"&7Dica: cabana comum só reivindica 1 chunk em volta. E o Construtor só aceita sozinho obras a até 100 blocos; mais longe, escolha o construtor nas opções de construção.&r"
+			]
+			id: "2400000001009000"
+			rewards: [
+				{
+					id: "2400000003009001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003009002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Terra se conquista com torre"
+			tasks: [
+				{
+					id: "2400000002009001"
+					item: { count: 1, id: "minecolonies:blockhutguardtower" }
+					type: "item"
+				}
+			]
+			title: "Empurre a fronteira"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0B00000000000102"]
+			description: [
+				"Clique na &bCabana do Construtor&r, leia a página de ajuda que aparece na primeira vez e aperte &eEntendido&r. Depois passeie pelas outras páginas dela: é ali que ficam os materiais, o estoque e as ordens de trabalho."
+				""
+				"Toda cabana segue o mesmo desenho. E vale para todas: pôr o bloco no chão não começa obra nenhuma; é preciso abrir a tela e &emandar construir&r."
+				""
+				"&7Dica: o Construtor novo só sabe construir a própria cabana. Ela é sempre a primeira obra.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "240000000100A000"
+			rewards: [
+				{
+					id: "240000000300A001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "240000000300A002"
+					item: { count: 64, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+			]
+			subtitle: "Cinco minutos que poupam cinco horas"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/check_out_guide"
+					criterion: ""
+					id: "240000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "Leia o guia da cabana"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["240000000100A000"]
+			description: [
+				"Faça um &bPergaminho de Recursos&r e use &eagachar + botão direito&r na Cabana do Construtor. Daí em diante ele mostra o que a obra atual ainda pede."
+				""
+				"Quase toda obra travada é falta de material ou de ferramenta. Leve o que falta, ponha na cabana, e o martelo volta a cantar."
+				""
+				"&7Dica: a Prancheta mostra os pedidos da colônia toda; o pergaminho mostra só a obra. Use os dois.&r"
+			]
+			id: "240000000100B000"
+			rewards: [
+				{
+					id: "240000000300B001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "240000000300B002"
+					item: { count: 32, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele não está parado, está esperando"
+			tasks: [
+				{
+					id: "240000000200B001"
+					item: { count: 1, id: "minecolonies:resourcescroll" }
+					type: "item"
+				}
+			]
+			title: "A lista de compras"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240000000100A000"]
+			description: [
+				"Abra uma cabana que fabrica, entre na aba de fabricação e use &eEnsinar&r para gravar a receita da &btocha&r."
+				""
+				"Colono só fabrica o que aprendeu. Cada receita ensinada é um pedido a menos na sua Prancheta e um motivo a menos para a obra parar."
+				""
+				"&7Dica: comece pelo que o Construtor mais pede. Se a cabana recusar a receita, ela pertence a outro ofício.&r"
+			]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "240000000100C000"
+			rewards: [
+				{
+					id: "240000000300C001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "240000000300C002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem sabe fazer não precisa pedir"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/building_add_recipe_torch"
+					criterion: ""
+					id: "240000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "Ensine uma receita"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240000000100B000"]
+			description: [
+				"Melhore a &bCabana do Construtor&r para o nível 2. O Construtor só leva outro prédio até o nível da cabana dele: para ter tudo em 3, ele precisa estar em 3."
+				""
+				"Cabana melhor também aceita ferramenta melhor: madeira no início, pedra no 1, ferro no 2, diamante no 3. Ferramenta boa demais ele recusa, sem nem agradecer."
+				""
+				"&7Dica: depois disso, pense num segundo Construtor. Enquanto um ergue o Armazém, o outro cuida das casas.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "240000000100D000"
+			rewards: [
+				{
+					id: "240000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "240000000300D002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					id: "240000000300D003"
+					item: { count: 1, id: "minecolonies:blockhutbuilder" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Ninguém ergue mais alto que a própria casa"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder_2"
+					criterion: ""
+					id: "240000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "Construtor nível 2"
+			x: 6.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["240000000100B000"]
+			description: [
+				"Colono parado? Confira nesta ordem:"
+				""
+				"&b1.&r É hora de dormir ou de comer?"
+				"&b2.&r A Prancheta tem pedido dele sem resposta?"
+				"&b3.&r Falta ferramenta do nível que a cabana aceita?"
+				"&b4.&r Há caminho a pé até a obra, sem parede, porta estranha ou água funda?"
+				""
+				"Se tudo está certo, abra a cabana e use &eChamar o trabalhador&r. Colono preso costuma se soltar sozinho depois de alguns minutos."
+				""
+				"&7Dica: item na prateleira e ele não viu? Tire e ponha de novo. Chuva não é desculpa: aqui se trabalha molhado.&r"
+			]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "240000000100E000"
+			rewards: [
+				{
+					id: "240000000300E001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "240000000300E002"
+					item: { count: 16, id: "minecraft:ladder" }
+					type: "item"
+				}
+			]
+			subtitle: "Diagnóstico, não desespero"
+			tasks: [
+				{
+					id: "240000000200E001"
+					title: "Sei o que conferir"
+					type: "checkmark"
+				}
+			]
+			title: "Quando ele para"
+			x: 8.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000104"]
+			description: [
+				"Construa uma &bResidência&r. O nível dela é o número de moradores: de 1 a 5."
+				""
+				"A Taverna abriga só os quatro primeiros. Depois disso, sem cama não chega ninguém, e quem fica sem casa reclama em uma semana. Com um casal na mesma casa e cama sobrando, a vila começa a ter crianças."
+				""
+				"&7Dica: o nível da casa também limita o quanto o morador aprende no trabalho. Casa ruim, mestre medíocre.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "240000000100F000"
+			rewards: [
+				{
+					id: "240000000300F001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "240000000300F002"
+					item: { count: 2, id: "minecraft:white_bed" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Dormir na Taverna tem limite"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_citizen"
+					criterion: ""
+					id: "240000000200F001"
+					type: "advancement"
+				}
+			]
+			title: "Um teto para cada um"
+			x: 14.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["240000000100F000"]
+			description: [
+				"Abra a ficha de um colono e olhe as habilidades. Depois, na cabana, use a tela de gerenciar trabalhadores para trocar quem está no posto errado."
+				""
+				"&bConstrutor&r: Adaptabilidade e Atletismo. &bEntregador&r: Agilidade e Adaptabilidade"
+				"&bMineiro&r: Força e Resistência. &bLenhador&r: Força e Foco. &bFazendeiro&r: Resistência e Atletismo"
+				"&bFerreiro&r: Força e Foco. &bPadeiro&r: Conhecimento e Destreza"
+				"&bPesquisador, Feiticeiro e Curandeiro&r: Mana e Conhecimento"
+				""
+				"&7Dica: comece pelo Construtor. Tudo no reino anda na velocidade dele.&r"
+			]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "2400000001010000"
+			rewards: [
+				{
+					id: "2400000003010001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003010002"
+					item: { count: 16, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			subtitle: "Nem todo mundo nasceu para o machado"
+			tasks: [
+				{
+					id: "2400000002010001"
+					title: "Conferi as habilidades do meu povo"
+					type: "checkmark"
+				}
+			]
+			title: "A pessoa certa no lugar certo"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240000000100F000" "0B00000000000109"]
+			description: [
+				"Construa o &bRefeitório&r e dê a ele combustível e comida. Colono faminto larga o serviço para procurar o que comer."
+				""
+				"O Refeitório só serve o que está no &bCardápio&r: abra a tela da cabana e escolha os pratos. Com o Armazém e o Entregador funcionando, a comida produzida na colônia chega sozinha."
+				""
+				"&7Dica: cardápio vazio é o motivo mais comum de fila com fome na frente de um baú cheio.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutcook"
+			}
+			id: "2400000001011000"
+			rewards: [
+				{
+					id: "2400000003011001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003011002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Reino com fome não marcha"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_cook"
+					criterion: ""
+					id: "2400000002011001"
+					type: "advancement"
+				}
+			]
+			title: "Refeitório"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2400000001011000"]
+			description: [
+				"Sirva a primeira refeição e depois varie. O nível da casa é o número de comidas &bdiferentes&r que o morador quer ver entre as últimas dez refeições."
+				""
+				"Morador de casa 1 aceita pão todo dia. Em casa 3, ele quer três pratos, recusa comida fraca e começa a exigir cozinha de verdade."
+				""
+				"&7Dica: pão, carne assada, peixe e batata assada já seguram as casas pequenas com folga.&r"
+			]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "2400000001012000"
+			rewards: [
+				{
+					id: "2400000003012001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003012002"
+					item: { count: 16, id: "minecraft:baked_potato" }
+					type: "item"
+				}
+				{
+					id: "2400000003012003"
+					item: { count: 16, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+			]
+			subtitle: "Pão de novo?"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_eat_food_first"
+					criterion: ""
+					id: "2400000002012001"
+					type: "advancement"
+				}
+			]
+			title: "Cardápio variado"
+			x: 12.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2400000001012000"]
+			description: [
+				"Construa a &bCozinha do Chef&r. É ela que prepara os pratos da colônia, que os moradores de casas de nível alto passam a exigir."
+				""
+				"Os ingredientes são novos: alho, cebola, tomate, repolho, trigo duro. As sementes aparecem ao quebrar grama e arbustos com uma &eenxada&r; daí o Fazendeiro assume."
+				""
+				"&7Dica: só vale a pena quando as primeiras casas chegarem ao nível 3. Antes disso é luxo.&r"
+			]
+			id: "2400000001013000"
+			rewards: [
+				{
+					id: "2400000003013001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003013002"
+					item: { count: 16, id: "minecraft:bowl" }
+					type: "item"
+				}
+				{
+					id: "2400000003013003"
+					item: { count: 16, id: "minecraft:carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "O povo aprendeu a ser exigente"
+			tasks: [
+				{
+					advancement: "soberania:oficios/cozinha"
+					criterion: ""
+					id: "2400000002013001"
+					type: "advancement"
+				}
+			]
+			title: "Cozinha do Chef"
+			x: 12.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["240000000100F000" "0B0000000000010D"]
+			description: [
+				"Pesquise &bResistência&r na Universidade (custa uma cenoura) e construa o &bHospital&r. O Curandeiro trata feridos e doentes, desde que tenha remédio:"
+				""
+				"&bGripe&r: cenoura e batata"
+				"&bSarampo&r: papoula, dente-de-leão e alga"
+				"&bVaríola&r: garrafa de mel e maçã dourada"
+				""
+				"Doença aqui é comum, e doente não trabalha nem fica feliz. Deixe os ingredientes baratos guardados no Hospital antes do primeiro surto."
+				""
+				"&7Dica: a tela da Universidade mostra o ramo civil, onde essa pesquisa está.&r"
+			]
+			id: "2400000001014000"
+			rewards: [
+				{
+					id: "2400000003014001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003014002"
+					item: { count: 16, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					id: "2400000003014003"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Espirro também derruba reino"
+			tasks: [
+				{
+					advancement: "soberania:oficios/hospital"
+					criterion: ""
+					id: "2400000002014001"
+					type: "advancement"
+				}
+			]
+			title: "Hospital"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240000000100F000" "0B0000000000010D"]
+			description: [
+				"Pesquise &bEnsino superior&r (as residências precisam somar 3 níveis, e custa 3 livros) e construa a &bEscola&r. Ela pede um Professor e papel para as aulas."
+				""
+				"Aluno que estuda ganha Inteligência e fica mais feliz. É o investimento mais lento do reino: você planta uma criança hoje e colhe um adulto mais esperto depois."
+				""
+				"&7Dica: sem crianças ainda? Casal na mesma casa, cama livre e paciência. Se os alunos reclamarem que não há onde sentar, mande reparar o prédio.&r"
+			]
+			id: "2400000001015000"
+			rewards: [
+				{
+					id: "2400000003015001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003015002"
+					item: { count: 32, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			subtitle: "Criança solta quebra coisa"
+			tasks: [
+				{
+					advancement: "soberania:oficios/escola"
+					criterion: ""
+					id: "2400000002015001"
+					type: "advancement"
+				}
+			]
+			title: "Escola"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2400000001011000"]
+			description: [
+				"Abra a &bPrefeitura&r e veja a felicidade geral e o que puxa ela para cima ou para baixo."
+				""
+				"Sobem: casa boa, emprego, barriga cheia, noite dormida, guardas, criança na escola. Descem: mortes, ferimentos, doença, fome e trabalhador sem ferramenta. Tristeza ainda contagia: um colono infeliz pesa nos vizinhos."
+				""
+				"&7Dica: ataque da pior linha da lista para cima. Quase sempre é comida ou moradia.&r"
+			]
+			icon: {
+				id: "minecraft:sunflower"
+			}
+			id: "2400000001016000"
+			rewards: [
+				{
+					id: "2400000003016001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2400000003016002"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			subtitle: "De zero a dez"
+			tasks: [
+				{
+					id: "2400000002016001"
+					title: "Li o humor da colônia"
+					type: "checkmark"
+				}
+			]
+			title: "O humor do reino"
+			x: 14.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B0000000000010A"]
+			description: [
+				"Construa a &bMina&r. O Mineiro abre um poço e galerias sozinho, desde que tenha picareta, pá e o material do poço: lajes, cercas, escadas de mão e tochas."
+				""
+				"Pedra e minério passam a chegar todo dia. No nível 1 ele para na altura 50; no 2 desce até a 30; no 3 chega à 5, passando pela faixa boa do ferro."
+				""
+				"&7Dica: níveis da Mina contam para liberar Pedreiro, Ferreiro e Fundição na Universidade. Suba cedo.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutminer"
+			}
+			id: "2400000001017000"
+			rewards: [
+				{
+					id: "2400000003017001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003017002"
+					item: { count: 32, id: "minecraft:ladder" }
+					type: "item"
+				}
+				{
+					id: "2400000003017003"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Alguém precisa cavar, e não é você"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_miner"
+					criterion: ""
+					id: "2400000002017001"
+					type: "advancement"
+				}
+			]
+			title: "Mina"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000109"]
+			description: [
+				"Faça mais dois &bCampos&r para o Fazendeiro. A cabana aceita &bum campo por nível&r, então melhore a Fazenda junto. Ponha o bloco, escolha a semente e designe o campo na tela dele."
+				""
+				"Um campo de trigo vira pão; o segundo vira cenoura para porcos e doentes; do terceiro em diante, os ingredientes do Chef. Cana, cacto e bambu são trabalho da Plantação, não dele."
+				""
+				"&7Dica: campo sem semente definida é só um espantalho caro. E campo sem luz vira arena.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutfield"
+			}
+			id: "2400000001018000"
+			rewards: [
+				{
+					id: "2400000003018001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003018002"
+					item: { count: 32, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "O celeiro agradece"
+			tasks: [
+				{
+					count: 2L
+					id: "2400000002018001"
+					item: { count: 1, id: "minecolonies:blockhutfield" }
+					type: "item"
+				}
+			]
+			title: "Mais campos"
+			x: 21.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2400000001017000"]
+			description: [
+				"Construa a &bCabana do Pescador&r na altura da água, a no máximo uns 10 blocos de um lago de pelo menos &b7x7&r. Dê uma vara a ele."
+				""
+				"Peixe é a segunda comida mais fácil da colônia e já garante variedade no Refeitório, sem campo, sem ração e sem pressa."
+				""
+				"&7Dica: sem lago por perto? Cave um. Ele não sabe a diferença e não vai perguntar.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutfisherman"
+			}
+			id: "2400000001019000"
+			rewards: [
+				{
+					id: "2400000003019001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003019002"
+					item: { count: 16, id: "minecraft:cooked_cod" }
+					type: "item"
+				}
+			]
+			subtitle: "Salário para olhar a água"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_fisherman"
+					criterion: ""
+					id: "2400000002019001"
+					type: "advancement"
+				}
+			]
+			title: "Pescador"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2400000001018000"]
+			description: [
+				"Construa a cabana do &bCriador de Vacas&r e leve você mesmo &bdois animais&r para dentro. O criador cuida da reprodução e do abate, mas não sai caçando rebanho."
+				""
+				"Vaca e ovelha comem trigo, porco come cenoura, galinha come semente. Ele pede machado; quem cuida de ovelhas quer também tesoura. Couro e carne saem daí."
+				""
+				"&7Dica: cada nível da cabana sustenta mais dois animais. Rebanho enorme em cabana pequena não rende mais, só faz barulho.&r"
+			]
+			id: "240000000101A000"
+			rewards: [
+				{
+					id: "240000000301A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "240000000301A002"
+					item: { count: 2, id: "minecraft:lead" }
+					type: "item"
+				}
+				{
+					id: "240000000301A003"
+					item: { count: 32, id: "minecraft:wheat" }
+					type: "item"
+				}
+			]
+			subtitle: "Traga dois, o resto é com eles"
+			tasks: [
+				{
+					advancement: "soberania:oficios/vacas"
+					criterion: ""
+					id: "240000000201A001"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro rebanho"
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240000000101A000"]
+			description: [
+				"Construa os cinco: &bCriador de Vacas, Criador de Porcos, Criador de Galinhas, Pastor e Coelheira&r."
+				""
+				"Com todos funcionando, carne, couro, lã, ovo e pena deixam de ser problema seu. O Refeitório ganha variedade e a Universidade ganha matéria para pesquisar."
+				""
+				"&7Dica: junte os cinco num bairro longe das casas e perto dos campos de ração. O vento agradece.&r"
+			]
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "240000000101B000"
+			optional: true
+			rewards: [
+				{
+					id: "240000000301B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "240000000301B002"
+					item: { count: 16, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
+					id: "240000000301B003"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "O reino cheira a progresso"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_all_herders"
+					criterion: ""
+					id: "240000000201B001"
+					type: "advancement"
+				}
+			]
+			title: "Todos os rebanhos"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2400000001018000" "0B0000000000010D"]
+			description: [
+				"Some 3 níveis de Fazenda, pesquise &bBiodegradável&r na Universidade (64 farinhas de osso) e construa a &bCabana do Compostor&r."
+				""
+				"Ele transforma sobras em composto, que aduba os campos. Carne podre, semente encalhada e folha voltam como colheita."
+				""
+				"&7Dica: na segunda página da cabana você escolhe o que pode ir para o barril. Sem escolher nada, ele não faz nada.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutcomposter"
+			}
+			id: "240000000101C000"
+			rewards: [
+				{
+					id: "240000000301C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "240000000301C002"
+					item: { count: 16, id: "minecolonies:compost" }
+					type: "item"
+				}
+			]
+			subtitle: "Nada se perde, tudo fede"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_composter"
+					criterion: ""
+					id: "240000000201C001"
+					type: "advancement"
+				}
+			]
+			title: "Compostor"
+			x: 22.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0B0000000000010D"]
+			description: [
+				"Construa a &bUniversidade&r, empregue um Pesquisador e abra a árvore de pesquisas. Quase todo ofício de fábrica começa &bbloqueado&r até a pesquisa dele terminar."
+				""
+				"Cada pesquisa tem um preço em itens e um requisito, que costuma ser a soma dos níveis de um tipo de prédio: duas Minas, uma nível 1 e outra nível 2, somam 3."
+				""
+				"&7Dica: confira duas vezes antes de começar. Pesquisa cancelada não devolve o material.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "240000000101D000"
+			rewards: [
+				{
+					id: "240000000301D001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "240000000301D002"
+					item: { count: 6, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Oficina se conquista estudando"
+			tasks: [
+				{
+					advancement: "soberania:oficios/universidade"
+					criterion: ""
+					id: "240000000201D001"
+					type: "advancement"
+				}
+			]
+			title: "Ligue a Universidade"
+			x: 2.25d
+			y: 8.5d
+		}
+		{
+			dependencies: ["240000000101D000" "0B00000000000108"]
+			description: [
+				"Some 3 níveis de Lenhador, pesquise &bCarpintaria&r (64 tábuas) e construa a &bSerraria&r. Depois ensine a ela as receitas de madeira."
+				""
+				"É a oficina que mais alivia o Construtor: porta, cerca, escada, laje e boa parte dos blocos de estilo saem daqui, sem passar pela sua bancada."
+				""
+				"&7Dica: ensine primeiro o que o Pergaminho de Recursos mais cobra. Cada nível da cabana dobra quantas receitas ela guarda.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutsawmill"
+			}
+			id: "240000000101E000"
+			rewards: [
+				{
+					id: "240000000301E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "240000000301E002"
+					item: { count: 64, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Porta, escada, laje, repita"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_sawmill"
+					criterion: ""
+					id: "240000000201E001"
+					type: "advancement"
+				}
+			]
+			title: "Serraria"
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["240000000101D000" "2400000001017000"]
+			description: [
+				"Some 3 níveis de Mina, pesquise &bBolo de Pedra&r (64 tijolos de pedra talhados) e construa a &bCabana do Pedreiro&r."
+				""
+				"Ele corta e lapida tudo que é pedra: tijolo, laje, degrau, muro. Daí em diante a rua e a muralha saem da pedra que o Mineiro já traz."
+				""
+				"&7Dica: o Pedreiro também abre caminho para a Fábrica de Tijolos e o Triturador na árvore de pesquisas.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutstonemason"
+			}
+			id: "240000000101F000"
+			rewards: [
+				{
+					id: "240000000301F001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "240000000301F002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "Reino de madeira queima"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_stonemason"
+					criterion: ""
+					id: "240000000201F001"
+					type: "advancement"
+				}
+			]
+			title: "Pedreiro"
+			x: 1.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["240000000101D000" "2400000001017000"]
+			description: [
+				"Some 3 níveis de Mina, pesquise &bBatendo Ferro!&r (uma bigorna) e construa a &bCabana do Ferreiro&r."
+				""
+				"Ferramentas, armas e armaduras da colônia passam a sair daqui: picareta para o Mineiro, espada para o guarda, enxada para o Fazendeiro. E é ele quem faz a &bPeça de Mestre&r."
+				""
+				"&7Dica: ensine as receitas de ferramentas de ferro antes de melhorar as cabanas para o nível 2.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutblacksmith"
+			}
+			id: "2400000001020000"
+			rewards: [
+				{
+					id: "2400000003020001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003020002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "O dono da bigorna"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_blacksmith"
+					criterion: ""
+					id: "2400000002020001"
+					type: "advancement"
+				}
+			]
+			title: "Ferreiro"
+			x: 3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2400000001020000"]
+			description: [
+				"Peça uma &bPeça de Mestre&r ao Ferreiro, por uma Caixa Postal. Ele usa 4 lingotes de ferro e 2 ligas de andesito e entrega duas; a partir do nível 3, quatro."
+				""
+				"É a trava da Era I: as máquinas de verdade e o Quartel pedem essa peça. Feita à mão ela custa bem mais, com direito a cristal mágico médio."
+				""
+				"&7Dica: a liga de andesito vem do Create. A colônia e a oficina de engrenagens são o mesmo reino, só fingem que não.&r"
+			]
+			id: "2400000001021000"
+			rewards: [
+				{
+					id: "2400000003021001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003021002"
+					item: { count: 16, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003021003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Assinada por quem fez"
+			tasks: [
+				{
+					count: 2L
+					id: "2400000002021001"
+					item: { count: 1, id: "soberania:peca_de_mestre" }
+					type: "item"
+				}
+			]
+			title: "Peça de Mestre"
+			x: 2.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["240000000101D000" "2400000001017000"]
+			description: [
+				"Some 2 níveis de Mina, pesquise &bQuente!&r (4 baldes de lava) e construa a &bFundição&r. Escolha na tela dela o combustível e os minérios."
+				""
+				"Ela funde o que a Mina traz e também quebra blocos de minério para você. No nível 3 quebra como quem tem Fortuna 2, e no 5 como Fortuna 4: guarde os blocos de minério para ela."
+				""
+				"&7Dica: carvão no filtro de combustível, minério na lista e um baú de sobra. Sem combustível ela só olha para o fogo.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutsmeltery"
+			}
+			id: "2400000001022000"
+			rewards: [
+				{
+					id: "2400000003022001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003022002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Quente, barulhenta e lucrativa"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_smeltery"
+					criterion: ""
+					id: "2400000002022001"
+					type: "advancement"
+				}
+			]
+			title: "Fundição"
+			x: 4.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0B00000000000109"]
+			description: [
+				"Construa a &bPadaria&r, que não pede pesquisa. O Padeiro transforma trigo em massa e assa o pão; níveis mais altos liberam biscoito, torta e bolo."
+				""
+				"Ela tira o pão das suas costas e abastece o Refeitório. Com trigo duro e manteiga, faz também os pães da cozinha da colônia."
+				""
+				"&7Dica: o ideal é ficar entre a Fazenda e o Refeitório. O Entregador anda menos e o pão chega antes da fila.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutbaker"
+			}
+			id: "2400000001023000"
+			rewards: [
+				{
+					id: "2400000003023001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003023002"
+					item: { count: 64, id: "minecraft:wheat" }
+					type: "item"
+				}
+			]
+			subtitle: "Finalmente, algo que cheira bem"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_baker"
+					criterion: ""
+					id: "2400000002023001"
+					type: "advancement"
+				}
+			]
+			title: "Padaria"
+			x: 6.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2400000001020000"]
+			description: [
+				"Some 3 níveis de Ferreiro, pesquise &bO que você precisa?&r (64 redstones) e construa a &bCabana do Mecânico&r."
+				""
+				"No nível 2, ele monta &bcarcaças de máquina&r em dobro pelo preço de uma, para o Mekanism, o Ender IO e o Industrial Foregoing. A partir daí, cada linha da sua fábrica fica mais barata."
+				""
+				"&7Dica: ele também cuida de redstone e mecanismos. Conhecimento e Agilidade fazem um bom Mecânico.&r"
+			]
+			id: "2400000001024000"
+			rewards: [
+				{
+					id: "2400000003024001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2400000003024002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "2400000003024003"
+					item: { count: 16, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "O elo entre a vila e a fábrica"
+			tasks: [
+				{
+					advancement: "soberania:oficios/mecanico"
+					criterion: ""
+					id: "2400000002024001"
+					type: "advancement"
+				}
+			]
+			title: "Mecânico"
+			x: 3.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0B0000000000010B"]
+			description: [
+				"Construa a &bCabana do Entregador&r perto do Armazém e confira, na tela do Armazém, se ele foi contratado."
+				""
+				"Ele recolhe o que cada cabana produz e leva o que cada cabana pede. No nível 1 carrega uma pilha por vez; depois 2, 4, 8 e, no 5, sem limite. Sem ele, o Armazém é só um baú com pretensões."
+				""
+				"&7Dica: o Armazém aceita 2 Entregadores por nível. Se os pedidos demoram, falta gente, não falta baú.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutdeliveryman"
+			}
+			id: "2400000001025000"
+			rewards: [
+				{
+					id: "2400000003025001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003025002"
+					item: { count: 1, id: "minecraft:leather_boots" }
+					type: "item"
+				}
+				{
+					id: "2400000003025003"
+					item: { count: 16, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "As pernas do Armazém"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_delivery_person"
+					criterion: ""
+					id: "2400000002025001"
+					type: "advancement"
+				}
+			]
+			title: "Entregador"
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2400000001025000"]
+			description: [
+				"Abra a tela de uma cabana e use &eEstoque Mínimo&r para dizer o que ela deve ter sempre: ferramentas na Mina, tochas no Construtor, remédio no Hospital."
+				""
+				"Quando baixar do limite, a própria colônia faz o pedido e o Entregador leva. É a diferença entre um reino que funciona e um rei que faz ronda de caixote."
+				""
+				"&7Dica: peça pouco. Dez cabanas exigindo 64 de tudo esvaziam o Armazém em um dia.&r"
+			]
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+			id: "2400000001026000"
+			rewards: [
+				{
+					id: "2400000003026001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003026002"
+					item: { count: 4, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "Nunca mais falte tocha"
+			tasks: [
+				{
+					id: "2400000002026001"
+					title: "Defini um estoque mínimo"
+					type: "checkmark"
+				}
+			]
+			title: "Estoque mínimo"
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2400000001025000"]
+			description: [
+				"Coloque uma &bCaixa postal&r e um &bEsconderijo&r. Na caixa você pede itens à colônia; no esconderijo você larga o que quer mandar para o Armazém."
+				""
+				"É por aqui que se encomenda Peça de Mestre, ferramenta e bloco de estilo. A colônia fabrica, o Entregador traz, e você assina o recebimento."
+				""
+				"&7Dica: deixe os dois na porta da sua oficina do Create. O caminho entre a fábrica e a vila passa a ser problema deles.&r"
+			]
+			icon: {
+				id: "minecolonies:blockpostbox"
+			}
+			id: "2400000001027000"
+			rewards: [
+				{
+					id: "2400000003027001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003027002"
+					item: { count: 16, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "Encomende sem sair de casa"
+			tasks: [
+				{
+					advancement: "minecolonies:production/post_and_stash"
+					criterion: ""
+					id: "2400000002027001"
+					type: "advancement"
+				}
+			]
+			title: "Correio do reino"
+			x: 10.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2400000001025000"]
+			description: [
+				"Suba o &bArmazém&r para o nível 2 ou mais. Mais nível é mais prateleira e mais Entregadores."
+				""
+				"As prateleiras fazem parte do prédio: não acrescente, não mude de lugar e não quebre. Quer espaço, melhore o prédio; quer guardar tranqueira pessoal, faça o seu próprio galpão."
+				""
+				"&7Dica: no nível 5, blocos de esmeralda ainda compram espaço extra, até três vezes.&r"
+			]
+			icon: {
+				id: "minecolonies:blockminecoloniesrack"
+			}
+			id: "2400000001028000"
+			rewards: [
+				{
+					id: "2400000003028001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003028002"
+					item: { count: 2, id: "functionalstorage:oak_1" }
+					type: "item"
+				}
+			]
+			subtitle: "Não encoste nas prateleiras"
+			tasks: [
+				{
+					advancement: "soberania:oficios/armazem_2"
+					criterion: ""
+					id: "2400000002028001"
+					type: "advancement"
+				}
+			]
+			title: "Armazém maior"
+			x: 12.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0B0000000000010D"]
+			description: [
+				"Some 3 níveis de Residência, pesquise &bPerspicaz&r (3 livros) e construa a &bBiblioteca&r. Colonos designados como Estudantes passam o dia lendo, em vez de coçar a cabeça."
+				""
+				"É onde um colono comum vira especialista antes de assumir um ofício. Também fica no caminho da pesquisa &bPosto avançado&r, que deixa a colônia passar de 25 almas."
+				""
+				"&7Dica: mande estudar o futuro Pesquisador e o futuro Feiticeiro. Os dois vivem de cabeça.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutlibrary"
+			}
+			id: "2400000001029000"
+			rewards: [
+				{
+					id: "2400000003029001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003029002"
+					item: { count: 32, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					id: "2400000003029003"
+					item: { count: 16, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Silêncio, gente aprendendo"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_library"
+					criterion: ""
+					id: "2400000002029001"
+					type: "advancement"
+				}
+			]
+			title: "Biblioteca"
+			x: 15.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2400000001029000"]
+			description: [
+				"Construa a &bTorre do Feiticeiro&r. Ela não pede pesquisa, só uma mesa de encantamento na receita. Escolha na tela dela as cabanas de onde ele vai recolher experiência."
+				""
+				"Ele faz pergaminhos de teletransporte e transforma Livro arcaico em livro encantado. E é o prédio que, no nível 2, aprende o &bSigilo Arcano&r da Era II."
+				""
+				"&7Dica: Mana e Conhecimento fazem um bom Feiticeiro. Olhe a ficha antes de contratar: goblins, por exemplo, são melhores com as mãos do que com a varinha.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutenchanter"
+			}
+			id: "240000000102A000"
+			rewards: [
+				{
+					id: "240000000302A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "240000000302A002"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Funcionário público com chapéu"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_enchanter"
+					criterion: ""
+					id: "240000000202A001"
+					type: "advancement"
+				}
+			]
+			title: "Torre do Feiticeiro"
+			x: 15.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["240000000102A000"]
+			description: [
+				"&6Era II.&r Com a Torre do Feiticeiro no nível 2, peça o &bSigilo Arcano&r por uma Caixa Postal: 2 papéis, 2 lápis-lazúli e uma gema de Fonte viram dois. No nível 4, quatro."
+				""
+				"É a trava da Era II. Se você ainda está na Era I, deixe esta quest esperando; ela não vai a lugar nenhum."
+				""
+				"&7Dica: feito à mão, cada Sigilo pede essência arcana e cristal mágico médio. O Feiticeiro cobra bem menos.&r"
+			]
+			id: "240000000102B000"
+			optional: true
+			rewards: [
+				{
+					id: "240000000302B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "240000000302B002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Coisa da próxima era"
+			tasks: [
+				{
+					count: 2L
+					id: "240000000202B001"
+					item: { count: 1, id: "soberania:sigilo_arcano" }
+					type: "item"
+				}
+			]
+			title: "Sigilo Arcano"
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["240000000102A000"]
+			description: [
+				"O caminho é longo: na Universidade, &bMais Pergaminhos&r, depois &bAbrir o Nether&r, depois &bPoções Mágicas&r. Só então construa a &bTorre do Alquimista&r, cuja cabana leva suporte de poções e grama Hipokute."
+				""
+				"Ele fermenta poções sem você ficar de olho no suporte. É luxo de reino estável, não socorro de reino em crise."
+				""
+				"&7Dica: a primeira pesquisa quer 3 níveis de Feiticeiro e um Livro arcaico. Ele costuma cair de invasores; guarde os que aparecerem.&r"
+			]
+			id: "240000000102C000"
+			optional: true
+			rewards: [
+				{
+					id: "240000000302C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "240000000302C002"
+					item: { count: 8, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+				{
+					id: "240000000302C003"
+					item: { count: 16, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Não prove nada"
+			tasks: [
+				{
+					advancement: "soberania:oficios/alquimista"
+					criterion: ""
+					id: "240000000202C001"
+					type: "advancement"
+				}
+			]
+			title: "Torre do Alquimista"
+			x: 16.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0B0000000000010C"]
+			description: [
+				"Na tela da &bTorre de Guarda&r, escolha se o guarda patrulha, segue você ou fica num ponto. Diga também que monstros ele deve atacar e dê armadura e arma."
+				""
+				"A ronda alcança 80 blocos no nível 1 e cresce 30 a cada nível. Uma torre em cada lado da vila cobre mais que duas do mesmo lado."
+				""
+				"&7Dica: guarda dorme na própria torre e não ocupa Residência. E as torres ainda empurram a fronteira.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutguardtower"
+			}
+			id: "240000000102D000"
+			rewards: [
+				{
+					id: "240000000302D001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "240000000302D002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "240000000302D003"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Guarda parado é estátua"
+			tasks: [
+				{
+					id: "240000000202D001"
+					title: "Meus guardas têm ordens"
+					type: "checkmark"
+				}
+			]
+			title: "Quem vigia o quê"
+			x: 21.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["240000000102D000"]
+			description: [
+				"Sobreviva a uma invasão e derrube pelo menos &bum invasor&r. Elas vêm, em média, a cada 14 noites, e crescem junto com a colônia."
+				""
+				"Invasor quebra bloco e porta, então trancar tudo não resolve. Guardas acordados, ruas iluminadas e você em campo resolvem. Passar por um ataque sem mortes ainda deixa o povo mais feliz."
+				""
+				"&7Dica: piratas e nórdicos chegam de navio. Enquanto o navio existir, eles continuam vindo: destrua-o.&r"
+			]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "240000000102E000"
+			rewards: [
+				{
+					id: "240000000302E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "240000000302E002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "240000000302E003"
+					item: { count: 6, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Sinal de que você tem o que roubar"
+			tasks: [
+				{
+					advancement: "soberania:era1/invasor"
+					criterion: ""
+					id: "240000000202E001"
+					type: "advancement"
+				}
+			]
+			title: "A primeira invasão"
+			x: 19.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["240000000102D000" "0B0000000000010D"]
+			description: [
+				"Some 3 níveis de Torre de Guarda, pesquise &bTreinamento Tático&r (3 blocos de ferro) e construa o &bQuartel&r. A cabana pede uma &bPeça de Mestre&r."
+				""
+				"Cada nível libera uma &bTorre do Quartel&r, até quatro, e cada torre abriga um guarda por nível. É o jeito de ter muitos soldados sem espalhar vinte torres pelo mapa."
+				""
+				"&7Dica: as Torres do Quartel não têm receita; fazem parte da obra dele. Reserve uns 38x38, longe das casas.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutbarracks"
+			}
+			id: "240000000102F000"
+			rewards: [
+				{
+					id: "240000000302F001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "240000000302F002"
+					item: { count: 32, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "De vigias a exército"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "240000000202F001"
+					type: "advancement"
+				}
+			]
+			title: "Quartel"
+			x: 21.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["240000000102F000"]
+			description: [
+				"Tenha &b8 guardas&r empregados ao mesmo tempo, somando torres, guaritas e quartel."
+				""
+				"Mais guardas deixam o povo mais seguro e mais feliz, e dão chance de verdade contra as invasões grandes. Só não esqueça que oito soldados também almoçam."
+				""
+				"&7Dica: a Bandeira de reunião chama os guardas das torres que você cadastrar nela com agachar + botão direito.&r"
+			]
+			icon: {
+				id: "minecolonies:banner_rally_guards"
+			}
+			id: "2400000001030000"
+			rewards: [
+				{
+					id: "2400000003030001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003030002"
+					item: { count: 32, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003030003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Já dá para chamar de exército"
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_8"
+					criterion: ""
+					id: "2400000002030001"
+					type: "advancement"
+				}
+			]
+			title: "Oito espadas"
+			x: 21.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["240000000102D000" "2400000001004000"]
+			description: [
+				"Construa a &bGuarita&r, que abriga 2 guardas, e feche o resto com muralha. Quase todo estilo já traz &bmuros, cantos e portões prontos&r na Ferramenta de Construção, e o Construtor ergue por você."
+				""
+				"Muralha não segura invasor para sempre, mas decide por onde ele entra. Um portão bem guardado vale mais que quatro buracos."
+				""
+				"&7Dica: na pasta infrastructure do mesmo pacote há ruas, praças e pontes prontas. Deixe a rua passar pelo portão.&r"
+			]
+			id: "2400000001031000"
+			rewards: [
+				{
+					id: "2400000003031001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003031002"
+					item: { count: 64, id: "minecraft:stone_brick_wall" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedra em volta, porteiro na frente"
+			tasks: [
+				{
+					advancement: "soberania:oficios/guarita"
+					criterion: ""
+					id: "2400000002031001"
+					type: "advancement"
+				}
+			]
+			title: "Muralha e Guarita"
+			x: 22.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0B00000000000103"]
+			description: [
+				"Faça um &bSelo de Vassalagem&r com papel, lingote de ouro, cristal mágico de baixa qualidade e bolsa de tinta. A receita rende dois."
+				""
+				"Com ele, uma criatura do Tensura que você já &bnomeou&r pode largar a vida de monstro e virar cidadã do reino, com ofício, cama e direito a reclamar da comida."
+				""
+				"&7Dica: a criatura precisa ser sua e ter nome. Dragões não assinam contrato com ninguém.&r"
+			]
+			hide_dependency_lines: true
+			id: "2400000001032000"
+			rewards: [
+				{
+					id: "2400000003032001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003032002"
+					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Contrato, não coleira"
+			tasks: [
+				{
+					id: "2400000002032001"
+					item: { count: 1, id: "soberania:selo_de_vassalagem" }
+					type: "item"
+				}
+			]
+			title: "Selo de Vassalagem"
+			x: 25.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2400000001032000"]
+			description: [
+				"Dentro da sua colônia e com a &bTaverna&r de pé, use o Selo na criatura nomeada. Ela aparece na Taverna como visitante: contrate por um cristal mágico de baixa qualidade."
+				""
+				"O vassalo mantém nome, aparência e habilidades, e quanto mais EP tinha, melhores as aptidões que traz. Um goblin forte pode ser o melhor artesão da cidade."
+				""
+				"&7Dica: a criatura sai do mundo e passa a existir como cidadã; tire dela o que quiser guardar antes. Usar o Selo em quem já jurou só mostra a ficha, sem gastar.&r"
+			]
+			icon: {
+				id: "tensura:low_quality_magic_crystal"
+			}
+			id: "2400000001033000"
+			rewards: [
+				{
+					id: "2400000003033001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					existence: "MAX_EP"
+					id: "2400000003033002"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+				{
+					id: "2400000003033003"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Um goblin entra numa taverna"
+			tasks: [
+				{
+					advancement: "soberania:suditos/juramento"
+					criterion: ""
+					id: "2400000002033001"
+					type: "advancement"
+				}
+			]
+			title: "O juramento"
+			x: 25.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2400000001033000"]
+			description: [
+				"Leia a ficha do vassalo com o Selo e dê a ele um ofício que combine. Goblins e hobgoblins têm bônus de Destreza e Agilidade: Entregador e oficinas são uma boa casa para eles."
+				""
+				"Os que lutam ao seu lado também podem circular sem susto: os guardas da colônia &bnão atacam&r criaturas do Tensura que pertencem a membros da colônia."
+				""
+				"&7Dica: vassalo cidadão come, dorme e adoece como todo mundo. Reserve cama antes de jurar meia floresta.&r"
+			]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "2400000001034000"
+			rewards: [
+				{
+					id: "2400000003034001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2400000003034002"
+					item: { count: 32, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Talento não se desperdiça no galinheiro"
+			tasks: [
+				{
+					id: "2400000002034001"
+					title: "Dei um ofício ao meu vassalo"
+					type: "checkmark"
+				}
+			]
+			title: "Um lugar para cada vassalo"
+			x: 25.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0B00000000000105"]
+			description: [
+				"Leve a &6Prefeitura&r ao nível 3. Para isso o Construtor também precisa estar no 3."
+				""
+				"É aqui que a colônia deixa de parecer acampamento. É também uma das provas da passagem para a Era II."
+				""
+				"&7Dica: é uma obra grande. Encha o Armazém antes e deixe as casas para o segundo Construtor.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "2400000001035000"
+			rewards: [
+				{
+					id: "2400000003035001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003035002"
+					item: { count: 64, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					id: "2400000003035003"
+					item: { count: 16, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O reino ganha um centro"
+			tasks: [
+				{
+					advancement: "soberania:era1/prefeitura_3"
+					criterion: ""
+					id: "2400000002035001"
+					type: "advancement"
+				}
+			]
+			title: "Prefeitura nível 3"
+			x: 0.0d
+			y: 15.25d
+		}
+		{
+			dependencies: ["0B00000000000105"]
+			description: [
+				"Chegue a &625 cidadãos&r. O caminho é sempre o mesmo: cama livre, comida variada, visitantes contratados na Taverna e casais com espaço para filhos."
+				""
+				"Este é também o &blimite&r da colônia sem pesquisa. Se parou de chegar gente e há cama sobrando, não é azar: é o teto."
+				""
+				"&7Dica: antes de cada casa nova, confira se o Refeitório dá conta. Boca chega mais rápido que pão.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "2400000001036000"
+			rewards: [
+				{
+					id: "2400000003036001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003036002"
+					item: { count: 32, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003036003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Você já não sabe o nome de todos"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "2400000002036001"
+					type: "advancement"
+				}
+			]
+			title: "Vinte e cinco almas"
+			x: 1.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["2400000001036000" "0B0000000000010D"]
+			description: [
+				"Depois de &bPerspicaz&r, some 4 níveis de Residência e pesquise &bPosto avançado&r na Universidade. Custa 64 bifes assados, e o limite sobe para 50 pessoas."
+				""
+				"Mais tarde, &bAldeia&r leva a 100 (5 níveis de Residência), &bVila&r a 150 (Prefeitura 4) e &bCidade&r ao máximo do servidor (Prefeitura 5)."
+				""
+				"&7Dica: esse degrau pede Universidade de nível maior. Se a pesquisa está apagada, melhore o prédio primeiro.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "2400000001037000"
+			rewards: [
+				{
+					id: "2400000003037001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2400000003037002"
+					item: { count: 4, id: "minecraft:white_bed" }
+					type: "item"
+				}
+			]
+			subtitle: "Quebre o teto de 25"
+			tasks: [
+				{
+					id: "2400000002037001"
+					title: "A pesquisa terminou"
+					type: "checkmark"
+				}
+			]
+			title: "Pesquisa Posto avançado"
+			x: 1.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["2400000001037000"]
+			description: [
+				"Chegue a &650 cidadãos&r. Aqui a vila vira cidade: dois Construtores, Refeitório forte, Hospital abastecido e guarda em toda borda."
+				""
+				"Com essa gente toda, nenhum ofício precisa ficar vazio. Se há desempregado, falta cabana; se há cabana vazia, falta cama."
+				""
+				"&7Dica: invasões crescem com a cidade. Suba as torres junto com as casas.&r"
+			]
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "2400000001038000"
+			rewards: [
+				{
+					id: "2400000003038001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003038002"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003038003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Já tem fofoca que você não ouviu"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "2400000002038001"
+					type: "advancement"
+				}
+			]
+			title: "Cinquenta almas"
+			x: 1.5d
+			y: 18.75d
+		}
+		{
+			dependencies: ["2400000001035000"]
+			description: [
+				"Leve a &6Prefeitura&r ao nível 4. A Cabana do Construtor precisa chegar ao 4 antes dela."
+				""
+				"Além do prestígio, ela abre a pesquisa &bVila&r, que leva o limite a 150 pessoas."
+				""
+				"&7Dica: a partir daqui, obra grande só com Serraria, Pedreiro e Entregador trabalhando juntos.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "2400000001039000"
+			rewards: [
+				{
+					id: "2400000003039001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2400000003039002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+				{
+					id: "2400000003039003"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Burocracia com vista panorâmica"
+			tasks: [
+				{
+					advancement: "soberania:era2/prefeitura_4"
+					criterion: ""
+					id: "2400000002039001"
+					type: "advancement"
+				}
+			]
+			title: "Prefeitura nível 4"
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["2400000001039000"]
+			description: [
+				"Leve a &6Prefeitura&r ao nível 5, o último. A fronteira passa a alcançar 5 chunks em volta dela, e a pesquisa &bCidade&r fica ao seu alcance."
+				""
+				"Poucos reinos chegam aqui. O que começou com uma barraca e um baú agora tem rua, exército, escola e gente que reclama do trânsito."
+				""
+				"&7Dica: sem pressa. É a maior obra da colônia e ninguém vai a lugar nenhum enquanto ela sobe.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "240000000103A000"
+			rewards: [
+				{
+					id: "240000000303A001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					existence: "MAX_EP"
+					id: "240000000303A002"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+				{
+					id: "240000000303A003"
+					item: { count: 32, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Capital, com todas as letras"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "240000000203A001"
+					type: "advancement"
+				}
+			]
+			title: "Prefeitura nível 5"
+			x: 0.0d
+			y: 18.75d
+		}
+	]
+	title: "Ofícios da colônia"
+}

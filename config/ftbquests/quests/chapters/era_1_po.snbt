@@ -448,7 +448,7 @@
 		{
 			dependencies: ["0B00000000000112"]
 			description: [
-				"A &bCâmara de Imbuição&r carrega itens comuns com Source e os transforma: ametista em gema de Source, lápis em essência, papel em pergaminho de feitiço."
+				"A &bCâmara de Imbuição&r carrega itens comuns com Source (a Fonte do Ars Nouveau) e os transforma: ametista ou lápis viram gema de Source, e a gema, com os ingredientes certos em volta, vira essência."
 				""
 				"Construa uma. Ela consome Source de um jarro por perto."
 			]

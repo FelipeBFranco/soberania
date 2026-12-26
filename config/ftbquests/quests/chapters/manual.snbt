@@ -1,0 +1,964 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "manual"
+	group: "0A000000000000E3"
+	icon: {
+		id: "minecraft:knowledge_book"
+	}
+	id: "2300000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"A tecla &eL&r abre este livro. À esquerda ficam os capítulos; no meio, as missões, ligadas por linhas."
+				""
+				"As &6Eras&r são a estrada principal. Os &6Pilares&r (máquinas, magia, armazém) são os ramais: entre quando precisar. Este manual é para consultar quando algo não fizer sentido."
+				""
+				"Leia uma missão, marque a caixa embaixo, pegue o prêmio e siga a linha."
+				""
+				"&7Dica: não existe ordem errada neste capítulo. Vá direto ao ramo da sua dúvida.&r"
+			]
+			id: "2300000001001000"
+			rewards: [
+				{
+					id: "2300000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2300000003001002"
+					item: { count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Morrer foi a parte fácil"
+			tasks: [
+				{
+					id: "2300000002001001"
+					title: "Entendi, próxima"
+					type: "checkmark"
+				}
+			]
+			title: "Comece por aqui"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Joga com amigos? Montem a &6equipe&r agora. Abra o inventário, clique em &eMinha Equipe&r na barra de botões e escolha &eCriar um Grupo&r. Só uma pessoa cria; ela convida as outras pela mesma tela."
+				""
+				"Também dá pelo chat: &e/ftbteams party create&r, depois &e/ftbteams party invite&r com o nome do amigo. Ele entra com &e/ftbteams party join&r."
+				""
+				"Na equipe, o &bprogresso é de todos&r: um faz, conta para o reino. O &bprêmio é de cada um&r: cada jogador abre a missão e pega o seu."
+				""
+				"&7Dica: joga sozinho? Marque e siga. Nada aqui exige companhia.&r"
+			]
+			id: "2300000001002000"
+			rewards: [
+				{
+					id: "2300000003002001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003002002"
+					item: { count: 1, id: "minecraft:white_banner" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Façam isto antes de qualquer outra coisa"
+			tasks: [
+				{
+					id: "2300000002002001"
+					title: "Minha equipe está formada, ou jogo sozinho"
+					type: "checkmark"
+				}
+			]
+			title: "O reino joga junto"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Abra uma missão e clique em &eFixar&r. Ela fica no canto da tela enquanto você joga, com o que falta."
+				""
+				"Saiu para buscar ferro e voltou com três flores e um lobo? É para isso que serve."
+				""
+				"&7Dica: há também o Auto-fixar, que mostra sozinho as missões disponíveis. Se a tela ficar cheia, desligue e fixe só uma.&r"
+			]
+			id: "2300000001003000"
+			rewards: [
+				{
+					id: "2300000003003001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Para não esquecer no meio do caminho"
+			tasks: [
+				{
+					id: "2300000002003001"
+					title: "Fixei uma missão"
+					type: "checkmark"
+				}
+			]
+			title: "Um bilhete na tela"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Quando uma missão pede um item, &eclique nele&r dentro da missão: a receita abre na hora. Clique nos ingredientes para ver a receita deles também."
+				""
+				"Assim você nunca precisa decorar nada, nem sair do jogo para pesquisar. Muitas receitas deste pack são diferentes das que você viu por aí: confie na tela, e não na memória."
+				""
+				"&7Dica: as missões que pedem item só conferem se você tem. O item continua seu.&r"
+			]
+			id: "2300000001004000"
+			rewards: [
+				{
+					id: "2300000003004001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2300000003004002"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+			]
+			subtitle: "O livro sabe a receita"
+			tasks: [
+				{
+					id: "2300000002004001"
+					title: "Abri uma receita pelo livro"
+					type: "checkmark"
+				}
+			]
+			title: "Clique no item"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001003000"]
+			description: [
+				"Missão completa não entrega sozinha: abra-a e clique no prêmio. Há um botão que &epega todas as recompensas&r de uma vez."
+				""
+				"As &btrouxas&r e &bbolsas&r são sorteio e ficam de fora desse botão. Pegue-as uma a uma, na própria missão."
+				""
+				"&7Dica: um prêmio que não sai costuma sair depois de fechar e abrir o jogo. Se teimar, avise quem cuida do pack e diga o nome da missão.&r"
+			]
+			id: "2300000001005000"
+			rewards: [
+				{
+					id: "2300000003005001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2300000003005002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Prêmio parado não alimenta colono"
+			tasks: [
+				{
+					id: "2300000002005001"
+					title: "Peguei os meus prêmios"
+					type: "checkmark"
+				}
+			]
+			title: "O que é seu"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"As teclas de combate não dividem função com nenhum mod:"
+				""
+				"- &eZ&r, &eX&r e &eC&r: suas três habilidades. &eAlt&r troca o modo."
+				"- &eV&r: esquiva. &eR&r: habilidade de raça."
+				"- &eG&r: lançar magia do grimório. &eH&r: escolher qual."
+				"- &eN&r: nomear uma criatura. &eK&r: painel com raça, EP e habilidades."
+				""
+				"&7Dica: comece com Z e V. Atacar e sair da frente resolve a primeira semana.&r"
+			]
+			hide_dependency_lines: true
+			id: "2300000001006000"
+			rewards: [
+				{
+					id: "2300000003006001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003006002"
+					item: { count: 8, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Decore quatro, o resto vem"
+			tasks: [
+				{
+					id: "2300000002006001"
+					title: "Usei uma habilidade e uma esquiva"
+					type: "checkmark"
+				}
+			]
+			title: "Mãos na luta"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000001006000"]
+			description: [
+				"- &eB&r: abre a mochila. &eShift + B&r, com um baú à frente, guarda ou pega."
+				"- &eCtrl + I&r: terminal de armazenamento sem fio, quando você tiver um."
+				"- &eO&r: livro do Ars Nouveau."
+				"- &eI&r: troca o modo da ferramenta do Mekanism."
+				""
+				"Não precisa de todas hoje. Volte aqui quando ganhar o aparelho."
+				""
+				"&7Dica: no Mac, o Ctrl das combinações é a tecla Command.&r"
+			]
+			id: "2300000001007000"
+			rewards: [
+				{
+					id: "2300000003007001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2300000003007002"
+					item: { count: 16, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem abrir metade dos menus"
+			tasks: [
+				{
+					id: "2300000002007001"
+					title: "Abri a mochila com a tecla"
+					type: "checkmark"
+				}
+			]
+			title: "O que você carrega"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001006000"]
+			description: [
+				"Segure a &ecrase&r (a tecla do acento grave) e quebre um bloco: os iguais que estão encostados vão junto, até 64. Serve para veio, árvore e areia."
+				""
+				"Com a crase segurada, &eShift e a roda do mouse&r trocam a forma: túnel, escada e outras."
+				""
+				"Na lavoura, &eclique direito&r na planta madura colhe sem arrancar. Não precisa replantar."
+				""
+				"&7Dica: minerar em veio gasta fome. Leve pão, ou volte de barriga vazia e mochila cheia.&r"
+			]
+			id: "2300000001008000"
+			rewards: [
+				{
+					id: "2300000003008001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003008002"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma picaretada, vinte minérios"
+			tasks: [
+				{
+					id: "2300000002008001"
+					title: "Quebrei um veio de uma vez"
+					type: "checkmark"
+				}
+			]
+			title: "O veio inteiro"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001007000"]
+			description: [
+				"Jatos, varinhas e outros aparelhos raros vêm &esem tecla&r, para não atrapalhar o resto. Quando for usar um, abra &eOpções, Controles&r, procure o nome do mod na busca e escolha a sua."
+				""
+				"Se uma tecla deste manual faz outra coisa, ela foi trocada na sua instalação. Na mesma tela, &eRedefinir teclas&r devolve o padrão do pack, e apaga os ajustes que você fez."
+				""
+				"&7Dica: dentro de Controles, vermelho quer dizer que duas funções brigam pela mesma tecla.&r"
+			]
+			id: "2300000001009000"
+			rewards: [
+				{
+					id: "2300000003009001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Provavelmente é verdade"
+			tasks: [
+				{
+					id: "2300000002009001"
+					title: "Sei onde mudar uma tecla"
+					type: "checkmark"
+				}
+			]
+			title: "Essa tecla não faz nada"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Com o inventário aberto, a lista à direita é o &bEMI&r: tudo o que existe no pack. Escreva o nome na barra de busca, embaixo."
+				""
+				"Com o mouse sobre um item: &eR&r mostra como se faz, &eU&r mostra para que serve. Funciona no inventário, no baú e na própria receita."
+				""
+				"&eU&r é a tecla mais subestimada do jogo. Achou uma coisa estranha? Pergunte para que serve antes de jogar fora."
+				""
+				"&7Dica: a lista sumiu? Ctrl + O esconde e mostra.&r"
+			]
+			hide_dependency_lines: true
+			id: "230000000100A000"
+			rewards: [
+				{
+					id: "230000000300A001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "230000000300A002"
+					item: { count: 2, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Quase quinhentos mods, uma busca"
+			tasks: [
+				{
+					id: "230000000200A001"
+					title: "Vi a receita e os usos de um item"
+					type: "checkmark"
+				}
+			]
+			title: "A lista da direita"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230000000100A000"]
+			description: [
+				"Com o mouse sobre um item, &eA&r guarda-o nos &bfavoritos&r, à esquerda da tela. Dá para favoritar uma receita inteira, e não só o item."
+				""
+				"Vai construir algo grande? Favorite as três ou quatro peças principais e trabalhe só com elas à vista."
+				""
+				"&7Dica: A de novo tira da lista. Favorito velho é bagunça com outro nome.&r"
+			]
+			id: "230000000100B000"
+			rewards: [
+				{
+					id: "230000000300B001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Do lado esquerdo, onde a mão alcança"
+			tasks: [
+				{
+					id: "230000000200B001"
+					title: "Tenho um favorito"
+					type: "checkmark"
+				}
+			]
+			title: "Lista de compras"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["230000000100A000"]
+			description: [
+				"Na tela de uma receita há o botão &eVer Árvore de Receitas&r. Ele abre a peça até a matéria-prima, etapa por etapa."
+				""
+				"É o jeito de descobrir, antes de sair de casa, que o item de uma linha pede uma tarde de mina."
+				""
+				"Ao lado, &eFabricar Receita&r põe os ingredientes na bancada para você, se estiverem no inventário."
+				""
+				"&7Dica: metal de vários mods parece igual na lista. Neste pack eles foram unificados, então qualquer um serve.&r"
+			]
+			id: "230000000100C000"
+			rewards: [
+				{
+					id: "230000000300C001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "230000000300C002"
+					item: { count: 4, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Quanto ferro, afinal?"
+			tasks: [
+				{
+					id: "230000000200C001"
+					title: "Abri uma árvore de receitas"
+					type: "checkmark"
+				}
+			]
+			title: "A conta fechada"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["230000000100A000"]
+			description: [
+				"Você nasceu com dois livros. O &6Livro da Soberania&r explica este pack: a primeira hora, a colônia, as máquinas, a magia e o que vem depois."
+				""
+				"O &6Tomo dos Guias&r reúne os manuais de dezenas de mods. Abra o de um mod só quando for mexer nele, ou você passa o fim de semana lendo."
+				""
+				"Perdeu o Livro da Soberania? Livro, lingote de ferro e um Cristal Mágico de Baixa Qualidade fazem outro."
+				""
+				"&7Dica: receita diz o que juntar. Guia diz o que fazer depois. Se travou, é o guia que falta.&r"
+			]
+			id: "230000000100D000"
+			rewards: [
+				{
+					id: "230000000300D001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "230000000300D002"
+					item: { count: 1, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém escreveu isto para você"
+			tasks: [
+				{
+					id: "230000000200D001"
+					title: "Folheei os dois livros"
+					type: "checkmark"
+				}
+			]
+			title: "Os dois livros da mochila"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Ao morrer, seus itens ficam numa &bLápide&r no lugar da morte. Volte e quebre-a: tudo retorna para você."
+				""
+				"Você também recebe um &bObituário&r, com o lugar, a dimensão e a hora. É ele que diz para onde voltar."
+				""
+				"Qualquer jogador pode quebrar a lápide de outro. Entre amigos é resgate; combine antes que vire piada."
+				""
+				"&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"
+			]
+			hide_dependency_lines: true
+			id: "230000000100E000"
+			rewards: [
+				{
+					id: "230000000300E001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "230000000300E002"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			subtitle: "Tem uma lápide com o seu nome"
+			tasks: [
+				{
+					id: "230000000200E001"
+					title: "Sei onde ficam meus itens"
+					type: "checkmark"
+				}
+			]
+			title: "Morreu? Calma"
+			x: 17.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["230000000100E000"]
+			description: [
+				"Com um &bÍmã&r no inventário, os itens do chão vêm até você. A tecla &e;&r liga e desliga; no teclado brasileiro, é o &eÇ&r."
+				""
+				"Leva ferro, lápis-lazúli, redstone e uma pérola do Ender. Depois de um dia na mina você não volta atrás."
+				""
+				"&7Dica: desligue perto de fazendas e máquinas. O ímã não sabe que aquele item na esteira tinha dono.&r"
+			]
+			id: "230000000100F000"
+			rewards: [
+				{
+					id: "230000000300F001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "230000000300F002"
+					item: { count: 8, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "Os itens, não os zumbis"
+			tasks: [
+				{
+					id: "230000000200F001"
+					item: { count: 1, id: "simplemagnets:basicmagnet" }
+					type: "item"
+				}
+			]
+			title: "Venha a mim"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["230000000100E000"]
+			description: [
+				"Três coisas que já funcionam:"
+				""
+				"- &eBotão do meio&r do mouse organiza o baú ou o inventário sob o cursor."
+				"- Os dois botões no canto do baú &eguardam&r o que ele já tem ou &etrazem&r o que você já tem."
+				"- Quebrou a ferramenta? Outra igual sai do inventário para a sua mão. Sem igual, vem uma do mesmo tipo."
+				""
+				"O capítulo &6Armazém e logística&r continua daqui."
+				""
+				"&7Dica: ande com duas picaretas. A segunda só aparece quando a primeira acaba.&r"
+			]
+			id: "2300000001010000"
+			rewards: [
+				{
+					id: "2300000003010001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2300000003010002"
+					item: { count: 2, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "Pequenas gentilezas"
+			tasks: [
+				{
+					id: "2300000002010001"
+					title: "Organizei um baú com o botão do meio"
+					type: "checkmark"
+				}
+			]
+			title: "Arrumado sem você"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001010000"]
+			description: [
+				"Vários mods trazem o mesmo metal: aço, estanho, prata. Aqui eles foram &bunificados&r: o de um serve na receita de todos."
+				""
+				"Então não monte cinco baús de cobre, nem procure o minério do mod certo. Achou, serve."
+				""
+				"&7Dica: se dois itens de mesmo nome não se empilham, veja com U para que serve cada um antes de descartar.&r"
+			]
+			id: "2300000001011000"
+			rewards: [
+				{
+					id: "2300000003011001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2300000003011002"
+					item: { count: 8, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Um metal, uma versão"
+			tasks: [
+				{
+					id: "2300000002011001"
+					title: "Vou juntar meus metais num baú só"
+					type: "checkmark"
+				}
+			]
+			title: "Estanho é estanho"
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"&eM&r abre o mapa-múndi. &eJ&r marca o lugar onde você está: dê um nome e uma cor. &eShift + J&r marca na hora, sem perguntar."
+				""
+				"Marque primeiro a casa. Depois, tudo que for longe e bom: vila, masmorra, montanha de minério, lugar onde você jurou voltar com armadura."
+				""
+				"&eP&r aproxima a visão, para olhar um chefe de longe e decidir que hoje não."
+				""
+				"&7Dica: Ctrl + J abre a lista de marcas. Apague as velhas de vez em quando.&r"
+			]
+			hide_dependency_lines: true
+			id: "2300000001012000"
+			rewards: [
+				{
+					id: "2300000003012001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003012002"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			subtitle: "Antes de se perder, de preferência"
+			tasks: [
+				{
+					id: "2300000002012001"
+					title: "Marquei minha casa no mapa"
+					type: "checkmark"
+				}
+			]
+			title: "Marque a casa"
+			x: 21.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000001012000"]
+			description: [
+				"&bObeliscos&r ligam lugares distantes. Clique num para ativá-lo e ele entra na sua lista. A &bPedra de Teletransporte&r leva você a qualquer um da lista, de onde estiver."
+				""
+				"A viagem custa &eexperiência&r, e o preço cresce com a distância. Trocar de dimensão é o mais caro."
+				""
+				"Achou um obelisco perdido no mato? Ative, mesmo sem precisar. Um dia precisa."
+				""
+				"&7Dica: gaste a experiência em encantamento antes de viajar, ou viaje antes de juntar demais.&r"
+			]
+			id: "2300000001013000"
+			rewards: [
+				{
+					id: "2300000003013001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2300000003013002"
+					item: { count: 1, id: "waystones:warp_scroll" }
+					type: "item"
+				}
+			]
+			subtitle: "Teleporte cobra por bloco"
+			tasks: [
+				{
+					id: "2300000002013001"
+					title: "Ativei um obelisco"
+					type: "checkmark"
+				}
+			]
+			title: "O preço da pressa"
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001012000"]
+			description: [
+				"&eShift + M&r abre o mapa de territórios. Nele, &eC&r abre a tela de reivindicação: arraste com o &ebotão esquerdo&r para tomar os chunks, com o &edireito&r para soltar."
+				""
+				"&eShift e esquerdo&r deixa o chunk &bcarregado&r: as máquinas dali seguem trabalhando com você longe, enquanto alguém da equipe estiver no jogo."
+				""
+				"São 500 chunks para reivindicar e 25 para manter carregados. Use os 25 na fábrica."
+				""
+				"&7Dica: a colônia já mantém carregada a própria área. Não gaste os seus nela.&r"
+			]
+			id: "2300000001014000"
+			rewards: [
+				{
+					id: "2300000003014001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2300000003014002"
+					item: { count: 2, id: "minecraft:white_banner" }
+					type: "item"
+				}
+			]
+			subtitle: "Reivindicar e manter acordada"
+			tasks: [
+				{
+					id: "2300000002014001"
+					title: "Reivindiquei minha base"
+					type: "checkmark"
+				}
+			]
+			title: "Esta terra tem dono"
+			x: 22.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0A0000000000011B"]
+			description: [
+				"A &bPrancheta&r lista todos os pedidos abertos da colônia. Agache e clique com o direito na Prefeitura para ligá-la ao seu reino; depois, abra de onde estiver."
+				""
+				"Obra parada quase sempre é pedido parado. Antes de achar que o jogo quebrou, leia a lista."
+				""
+				"&7Dica: entregue primeiro o que o Construtor pede. Ele é quem destrava os outros.&r"
+			]
+			hide_dependency_lines: true
+			id: "2300000001015000"
+			rewards: [
+				{
+					id: "2300000003015001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003015002"
+					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Papelada, versão de bolso"
+			tasks: [
+				{
+					id: "2300000002015001"
+					item: { count: 1, id: "minecolonies:clipboard" }
+					type: "item"
+				}
+			]
+			title: "O que eles querem agora"
+			x: 26.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2300000001015000"]
+			description: [
+				"Os &bÓculos de Construtor&r mostram no mundo o desenho das obras da colônia, bloco a bloco. &eF10&r liga e desliga a visão."
+				""
+				"Bom para descobrir que o Armazém vai engolir a sua horta antes que o Construtor descubra por você."
+				""
+				"&7Dica: a receita leva a Ferramenta de Construção. Faça uma segunda para não ficar sem.&r"
+			]
+			id: "2300000001016000"
+			rewards: [
+				{
+					id: "2300000003016001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003016002"
+					item: { count: 32, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "Eles não fazem nada, diz a etiqueta"
+			tasks: [
+				{
+					id: "2300000002016001"
+					item: { count: 1, id: "minecolonies:build_goggles" }
+					type: "item"
+				}
+			]
+			title: "Ver antes de existir"
+			x: 25.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001015000"]
+			description: [
+				"Confira nesta ordem:"
+				""
+				"- &eA hora&r: de noite e em invasão ninguém trabalha. Chuva não é desculpa: aqui eles trabalham molhados."
+				"- &eO ícone&r sobre a cabeça dele, que diz o que falta."
+				"- &eA Prancheta&r: pedido em aberto quer dizer falta de item."
+				"- &eO caminho&r: ligue as cabanas com estrada de caminho de terra, cascalho, tijolos de pedra ou tábuas. Pedregulho não conta."
+				""
+				"Pontes com 3 blocos de largura e portas comuns. Porta de garagem e portão duplo, para um colono, são parede."
+				""
+				"&7Dica: trava sempre no mesmo ponto? Troque aquele bloco. O problema costuma ser o chão, não o colono.&r"
+			]
+			id: "2300000001017000"
+			rewards: [
+				{
+					id: "2300000003017001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003017002"
+					item: { count: 32, id: "minecraft:gravel" }
+					type: "item"
+				}
+			]
+			subtitle: "Nem sempre é preguiça"
+			tasks: [
+				{
+					id: "2300000002017001"
+					title: "Conferi a lista"
+					type: "checkmark"
+				}
+			]
+			title: "Por que ele está parado?"
+			x: 27.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Quem tem o computador mais forte abre o mundo, aperta Esc e escolhe &eAbrir para LAN&r. Os outros entram pela lista de Multijogador."
+				""
+				"Todos precisam da &6mesma versão do pack&r. A mensagem de &eregistros com chaves desconhecidas&r quer dizer exatamente isso: alguém não atualizou."
+				""
+				"Quem hospeda ajusta em Opções de Vídeo: &edistância de simulação 8&r, renderização 10 e shaders desligados."
+				""
+				"&7Dica: o mundo só existe enquanto quem hospeda está nele. Combinem o horário.&r"
+			]
+			hide_dependency_lines: true
+			id: "2300000001018000"
+			rewards: [
+				{
+					id: "2300000003018001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003018002"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem tem o PC mais forte hospeda"
+			tasks: [
+				{
+					id: "2300000002018001"
+					title: "Entendi como jogar junto"
+					type: "checkmark"
+				}
+			]
+			title: "Abrir a casa"
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2300000001018000"]
+			description: [
+				"Quem hospeda digita &e/spark tps&r. O normal é 20. &eAbaixo de 18&r, o computador não está dando conta: diminua a distância de simulação. Em 20, o problema é a rede, e cabo ganha de Wi-Fi."
+				""
+				"O que mais pesa é &bterreno novo&r. Antes da primeira sessão, quem hospeda pode gerar o mapa sozinho: &e/chunky radius 2000&r e &e/chunky start&r. Leva perto de 40 minutos."
+				""
+				"&7Dica: /chunky progress mostra o andamento. Nunca use /chunky trim: ele apaga terreno.&r"
+			]
+			id: "2300000001019000"
+			rewards: [
+				{
+					id: "2300000003019001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2300000003019002"
+					item: { count: 1, id: "minecraft:clock" }
+					type: "item"
+				}
+			]
+			subtitle: "Quebrou o bloco e ele voltou"
+			tasks: [
+				{
+					id: "2300000002019001"
+					title: "Sei medir de quem é a culpa"
+					type: "checkmark"
+				}
+			]
+			title: "Voltando no tempo"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Na pasta da instância, procure &ecrash-reports&r e o arquivo &elatest.log&r, dentro de &elogs&r. Mande os dois para quem cuida do pack, com uma frase sobre o que você fazia."
+				""
+				"Demora ou trava para abrir? Confira a memória do perfil: &e10 GB&r, ou 12 para quem hospeda e tem 32 no computador."
+				""
+				"Uns 20 segundos parado ao entrar no mundo é normal: é a lista de receitas carregando. Respire."
+				""
+				"&7Dica: abra o jogo de novo antes de se desesperar. O mundo salva sozinho de tempos em tempos.&r"
+			]
+			hide_dependency_lines: true
+			id: "230000000101A000"
+			rewards: [
+				{
+					id: "230000000301A001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Ele deixou um bilhete"
+			tasks: [
+				{
+					id: "230000000201A001"
+					title: "Sei onde ficam os registros"
+					type: "checkmark"
+				}
+			]
+			title: "O jogo fechou sozinho"
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["230000000101A000"]
+			description: [
+				"Não gostou da raça ou da habilidade? A &6Ampulheta do Renascimento&r veio com você: segure o &ebotão direito&r por 3 segundos e escolha outra vez."
+				""
+				"São &eduas vezes por jogador&r em cada mundo. Você perde raça, habilidades, EP, magia e o ponto de retorno da cama. Itens, construções e colônia ficam."
+				""
+				"&7Dica: use cedo ou não use. Com 200 de EP dói pouco; com 20 mil, você vai querer conversar com alguém antes.&r"
+			]
+			id: "230000000101B000"
+			rewards: [
+				{
+					id: "230000000301B001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "230000000301B002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Reencarnar de novo, com hora marcada"
+			tasks: [
+				{
+					id: "230000000201B001"
+					title: "Entendi o que se perde"
+					type: "checkmark"
+				}
+			]
+			title: "Escolhi errado"
+			x: 3.0d
+			y: 8.5d
+		}
+	]
+	title: "Manual do reencarnado"
+}

@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "jurou": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

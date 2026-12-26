@@ -1,0 +1,3331 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "0A000000000000E2"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "2000000000000000"
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A0000000000010C"]
+			description: [
+				"No Create nada funciona com botão: funciona com &bgiro&r. Uma coisa gira, um &bEixo&r leva o giro em linha reta, uma &bEngrenagem&r passa o giro para a engrenagem do lado, e a máquina da ponta trabalha."
+				""
+				"Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os ramos ao lado podem ser feitos na ordem que você quiser."
+				""
+				"&7Dica: passe o mouse sobre qualquer peça do Create e segure W. Abre uma animação que mostra como usar. Quando este livro não bastar, ela basta.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "2000000001001000"
+			rewards: [
+				{
+					id: "2000000003001001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2000000003001002"
+					item: { count: 12, id: "minecraft:dried_kelp" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Comece por aqui"
+			tasks: [
+				{
+					count: 8L
+					id: "2000000002001001"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2000000002001002"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+			]
+			title: "Abra a oficina"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000001001000"]
+			description: [
+				"Sem rio por perto? O motor é você. A &bManivela&r gira enquanto você segura o &ebotão direito&r nela; agachado, gira para o outro lado."
+				""
+				"Faça uma e encoste num eixo. É fraca e dá fome, mas serve para testar uma máquina antes de construir o resto em volta dela."
+				""
+				"&7Dica: se a máquina não reage, teste com a manivela primeiro. Você descobre na hora se o problema é a máquina ou a força.&r"
+			]
+			id: "2000000001002000"
+			rewards: [
+				{
+					id: "2000000003002001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2000000003002002"
+					item: { count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Movida a almoço"
+			tasks: [
+				{
+					id: "2000000002002001"
+					item: { count: 1, id: "create:hand_crank" }
+					type: "item"
+				}
+			]
+			title: "Manivela"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001001000"]
+			description: [
+				"Encaixe uma &bEngrenagem Grande&r na diagonal de uma pequena. Da grande para a pequena a velocidade &edobra&r; da pequena para a grande, &ecai pela metade&r."
+				""
+				"Encadeie pares e você escolhe a velocidade que quiser. Para virar a esquina sem ocupar meia parede, faça também uma &bCaixa de Transmissão&r: ela leva o giro para os quatro lados."
+				""
+				"&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o ramo de força.&r"
+			]
+			icon: {
+				id: "create:large_cogwheel"
+			}
+			id: "2000000001003000"
+			rewards: [
+				{
+					id: "2000000003003001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2000000003003002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Velocidade se fabrica"
+			tasks: [
+				{
+					advancement: "create:shifting_gears"
+					criterion: ""
+					id: "2000000002003001"
+					title: "Ligar uma engrenagem grande a uma pequena"
+					type: "advancement"
+				}
+				{
+					id: "2000000002003002"
+					item: { count: 1, id: "create:gearbox" }
+					type: "item"
+				}
+			]
+			title: "Grande gira pequena"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001001000" "0A0000000000010E"]
+			description: [
+				"Colocou torto? Todo mundo coloca. A &bChave-inglesa&r gira a peça com um clique e, se você &eagachar&r, desmonta e devolve o bloco na hora."
+				""
+				"Ela leva três Chapas de Ouro, então a sua Prensa Mecânica já precisa estar batendo. Use a chave também para inverter funil, virar bomba e abrir janela em cano."
+				""
+				"&7Dica: agachar e clicar é muito mais rápido do que quebrar no soco. Guarde a chave na barra rápida e não tire mais.&r"
+			]
+			id: "2000000001004000"
+			rewards: [
+				{
+					id: "2000000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003004002"
+					item: { count: 2, id: "minecolonies:blockminecoloniesrack" }
+					type: "item"
+				}
+			]
+			subtitle: "A mão direita do engenheiro"
+			tasks: [
+				{
+					id: "2000000002004001"
+					item: { count: 1, id: "create:wrench" }
+					type: "item"
+				}
+			]
+			title: "Chave-inglesa"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001004000"]
+			description: [
+				"Vista os &bÓculos de Engenheiro&r e olhe para uma máquina: aparece quanto ela pesa na rede. Olhe para uma fonte de força: aparece quanto ela aguenta. Tanques e bacias mostram o que têm dentro."
+				""
+				"Metade das dúvidas sobre o Create se resolve com isto no rosto. A outra metade, com a tecla &eW&r."
+				""
+				"&7Dica: tenha a chave-inglesa e os óculos ao mesmo tempo para completar a missão.&r"
+			]
+			id: "2000000001005000"
+			rewards: [
+				{
+					id: "2000000003005001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003005002"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora você enxerga o problema"
+			tasks: [
+				{
+					id: "2000000002005001"
+					item: { count: 1, id: "create:goggles" }
+					type: "item"
+				}
+				{
+					advancement: "create:wrench_goggles"
+					criterion: ""
+					id: "2000000002005002"
+					title: "Usar os óculos e segurar a chave-inglesa"
+					type: "advancement"
+				}
+			]
+			title: "Óculos de Engenheiro"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2000000001001000"]
+			description: [
+				"Toda máquina pesa. Cada fonte de força aguenta um tanto de peso, chamado &bestresse&r. Passou do limite, a rede &einteira&r trava, até a máquina que não tem culpa."
+				""
+				"O peso cresce junto com a velocidade: dobrou o giro, dobrou o peso. O &bVelocímetro&r mostra a velocidade e o &bTensômetro&r mostra quanto da força já está em uso. Faça os dois e encoste-os na sua linha de eixos."
+				""
+				"&7Dica: travou? Desligue uma máquina, diminua a velocidade ou some outra fonte. O Tensômetro se faz a partir do Velocímetro, então você vai precisar de dois.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001006000"
+			rewards: [
+				{
+					id: "2000000003006001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003006002"
+					item: { count: 16, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Estresse não é só seu"
+			tasks: [
+				{
+					id: "2000000002006001"
+					item: { count: 1, id: "create:speedometer" }
+					type: "item"
+				}
+				{
+					id: "2000000002006002"
+					item: { count: 1, id: "create:stressometer" }
+					type: "item"
+				}
+			]
+			title: "Por que tudo parou?"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000001006000" "0A0000000000010D"]
+			description: [
+				"A &bRoda d'Água Grande&r gira na metade da velocidade da pequena, mas sustenta quatro vezes mais peso por volta. Na conta final, dá o dobro da força no mesmo rio."
+				""
+				"Faça uma: oito tábuas em volta da roda que você já tem. Se a máquina ficar lenta, acelere na ponta com um par de engrenagens."
+				""
+				"&7Dica: basta uma correnteza encostando na roda. Cobrir os outros lados de água não aumenta a força. Prefira pôr outra roda no mesmo eixo.&r"
+			]
+			id: "2000000001007000"
+			rewards: [
+				{
+					id: "2000000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003007002"
+					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Devagar e com muita vontade"
+			tasks: [
+				{
+					id: "2000000002007001"
+					item: { count: 1, id: "create:large_water_wheel" }
+					type: "item"
+				}
+			]
+			title: "Roda d'Água Grande"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001006000"]
+			description: [
+				"Coloque um &bRolamento de Moinho&r, ponha &eVelas de Moinho&r na frente dele e clique no rolamento com o botão direito. A partir de 8 velas, a estrutura inteira vira um motor que não gasta nada."
+				""
+				"Mais velas, mais velocidade: cada 8 somam 1 RPM. Parece pouco, mas o moinho aguenta dezesseis vezes o peso da roda d'água comum em cada volta. É a força da oficina longe do rio."
+				""
+				"&7Dica: velas grudam umas nas outras sem cola. Deixe espaço livre para o giro e clique de novo no rolamento quando quiser parar e aumentar.&r"
+			]
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "2000000001008000"
+			rewards: [
+				{
+					id: "2000000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003008002"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			subtitle: "Oito velas e um pouco de céu"
+			tasks: [
+				{
+					id: "2000000002008001"
+					item: { count: 1, id: "create:windmill_bearing" }
+					type: "item"
+				}
+				{
+					advancement: "create:windmill"
+					criterion: ""
+					id: "2000000002008002"
+					title: "Pôr um moinho de vento para girar"
+					type: "advancement"
+				}
+			]
+			title: "Moinho de vento"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001006000"]
+			description: [
+				"A &bEmbreagem Mecânica&r corta o giro quando recebe redstone. O &bCâmbio&r, também com redstone, inverte o sentido."
+				""
+				"Com a primeira você desliga a máquina que não está usando e devolve a força para as outras. Com o segundo você faz pistão voltar, elevador descer e mangueira subir. Faça um de cada."
+				""
+				"&7Dica: uma embreagem por setor da oficina e uma alavanca em cada. Quando a rede travar, você acha o culpado em dez segundos.&r"
+			]
+			id: "2000000001009000"
+			rewards: [
+				{
+					id: "2000000003009001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2000000003009002"
+					item: { count: 4, id: "minecraft:lever" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma alavanca muda tudo"
+			tasks: [
+				{
+					id: "2000000002009001"
+					item: { count: 1, id: "create:clutch" }
+					type: "item"
+				}
+				{
+					id: "2000000002009002"
+					item: { count: 1, id: "create:gearshift" }
+					type: "item"
+				}
+			]
+			title: "Ligar, desligar, inverter"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001008000" "2000000001027000"]
+			description: [
+				"Junte 4 &bTanques de Fluidos&r, bombeie água para dentro, acenda calor embaixo e prenda um &bMotor a Vapor&r do lado. Clique no motor com um eixo para criar a saída."
+				""
+				"Fogueira, bloco de magma ou lava já aquecem a caldeira o bastante para começar. É a primeira fonte que não depende de rio nem de vento: você põe onde a fábrica está."
+				""
+				"&7Dica: de óculos, olhe para o tanque. Ele mostra o nível de calor, de água e de tamanho; o menor dos três é o que está segurando a caldeira.&r"
+			]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "200000000100A000"
+			rewards: [
+				{
+					id: "200000000300A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "200000000300A002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.25d
+			subtitle: "O reino ferve"
+			tasks: [
+				{
+					id: "200000000200A001"
+					item: { count: 1, id: "create:steam_engine" }
+					type: "item"
+				}
+				{
+					advancement: "create:steam_engine"
+					criterion: ""
+					id: "200000000200A002"
+					title: "Gerar força com um motor a vapor"
+					type: "advancement"
+				}
+			]
+			title: "Motor a Vapor"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["200000000100A000" "200000000101B000"]
+			description: [
+				"Fogueira só começa a conversa. Troque o calor de baixo por &bQueimadores de Blaze&r alimentados, aumente o tanque e traga mais água: a cada nível, a caldeira sustenta mais um motor no máximo."
+				""
+				"Leve uma caldeira à &epotência máxima&r. Uma dessas move uma cidade inteira de máquinas."
+				""
+				"&7Dica: é um projeto grande e não tranca nada. Automatize a comida dos blazes com um Braço Mecânico ou um Implantador antes de crescer.&r"
+			]
+			icon: {
+				id: "create:steam_whistle"
+			}
+			id: "200000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "200000000300B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "200000000300B002"
+					item: { count: 16, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					id: "200000000300B003"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Não encoste na caldeira"
+			tasks: [
+				{
+					advancement: "create:steam_engine_maxed"
+					criterion: ""
+					id: "200000000200B001"
+					title: "Operar uma caldeira na potência máxima"
+					type: "advancement"
+				}
+			]
+			title: "Pressão máxima"
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2000000001006000" "2000000001023000"]
+			description: [
+				"O &bControlador de Velocidade Rotacional&r recebe qualquer giro e entrega, numa engrenagem grande em cima dele, a velocidade exata que você escrever no painel."
+				""
+				"Ele leva um Mecanismo de Precisão e substitui aquela escada de engrenagens que você jurou que ia arrumar depois."
+				""
+				"&7Dica: ele muda a velocidade, não cria força. Pediu o dobro do giro, pagou o dobro do estresse.&r"
+			]
+			icon: {
+				id: "create:rotation_speed_controller"
+			}
+			id: "200000000100C000"
+			rewards: [
+				{
+					id: "200000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000300C002"
+					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Adeus, torre de engrenagens"
+			tasks: [
+				{
+					id: "200000000200C001"
+					item: { count: 1, id: "create:rotation_speed_controller" }
+					type: "item"
+				}
+				{
+					advancement: "create:speed_controller"
+					criterion: ""
+					id: "200000000200C002"
+					title: "Ajustar uma velocidade com o controlador"
+					type: "advancement"
+				}
+			]
+			title: "Velocidade sob medida"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0B00000000000110"]
+			description: [
+				"Fabricar a esteira você já sabe. Para usar: com ela na mão, clique num &eeixo&r e depois no &eoutro&r. Podem ficar a até 20 blocos, na horizontal, na vertical ou na diagonal."
+				""
+				"Faça também 2 &bDepósitos&r. Um Depósito é uma esteira que não anda: ponha embaixo da prensa, largue o lingote e pegue a chapa."
+				""
+				"&7Dica: prensa, bica e implantador trabalham em cima da esteira em movimento. O item para, é processado e segue sozinho.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "200000000100D000"
+			rewards: [
+				{
+					id: "200000000300D001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "200000000300D002"
+					item: { count: 4, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "Dois eixos e uma esteira"
+			tasks: [
+				{
+					advancement: "create:belt"
+					criterion: ""
+					id: "200000000200D001"
+					title: "Ligar dois eixos com uma esteira"
+					type: "advancement"
+				}
+				{
+					count: 2L
+					id: "200000000200D002"
+					item: { count: 1, id: "create:depot" }
+					type: "item"
+				}
+			]
+			title: "Ligue os pontos"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000100D000"]
+			description: [
+				"O &bFunil Bidirecional de Andesito&r tira coisas de um baú ou põe coisas nele. Colocado normalmente, &etira&r; colocado agachado, &epõe&r. Se errar, a chave-inglesa inverte."
+				""
+				"Na ponta de uma esteira, ele encosta no baú e guarda tudo o que chegar. Baú, funil, esteira, máquina, esteira, funil, baú: essa é a planta de toda fábrica do reino."
+				""
+				"&7Dica: funil não passa item direto de um baú para outro. Entre dois baús, use calha ou esteira.&r"
+			]
+			icon: {
+				id: "create:andesite_funnel"
+			}
+			id: "200000000100E000"
+			rewards: [
+				{
+					id: "200000000300E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "200000000300E002"
+					item: { count: 2, id: "minecolonies:blockminecoloniesrack" }
+					type: "item"
+				}
+			]
+			subtitle: "Entra por um lado, sai pelo outro"
+			tasks: [
+				{
+					count: 4L
+					id: "200000000200E001"
+					item: { count: 1, id: "create:andesite_funnel" }
+					type: "item"
+				}
+				{
+					advancement: "create:funnel"
+					criterion: ""
+					id: "200000000200E002"
+					title: "Mover um item com um funil"
+					type: "advancement"
+				}
+			]
+			title: "Funil"
+			x: 15.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["200000000100D000"]
+			description: [
+				"A &bCalha&r leva itens de um inventário para o que está embaixo, sem precisar de eixo nem de força. Ponha outra de lado e ela faz a descida na diagonal."
+				""
+				"Faça 4. Com um &bVentilador Revestido&r soprando por baixo ou puxando por cima, a calha funciona ao contrário e sobe os itens."
+				""
+				"&7Dica: montar a oficina em andares e deixar tudo cair de uma máquina para a outra economiza metade das esteiras.&r"
+			]
+			icon: {
+				id: "create:chute"
+			}
+			id: "200000000100F000"
+			rewards: [
+				{
+					id: "200000000300F001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "200000000300F002"
+					item: { count: 16, id: "minecraft:ladder" }
+					type: "item"
+				}
+			]
+			subtitle: "A gravidade não cobra aluguel"
+			tasks: [
+				{
+					count: 4L
+					id: "200000000200F001"
+					item: { count: 1, id: "create:chute" }
+					type: "item"
+				}
+				{
+					advancement: "create:chute"
+					criterion: ""
+					id: "200000000200F002"
+					title: "Mover itens por uma calha"
+					type: "advancement"
+				}
+			]
+			title: "Calha"
+			x: 17.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["200000000100E000"]
+			description: [
+				"Coloque &bCofres de Itens&r encostados e eles se juntam num só, com até 3 blocos de largura e o triplo disso de comprimento. É o depósito da fábrica."
+				""
+				"Só tem um detalhe: ele &enão abre com a mão&r. Funil, calha, braço e empacotadora entram e saem; você, não. Faça 2."
+				""
+				"&7Dica: guarde no cofre o que as máquinas consomem e deixe num baú comum o que você mesmo vai pegar.&r"
+			]
+			id: "2000000001010000"
+			rewards: [
+				{
+					id: "2000000003010001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003010002"
+					item: { count: 8, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem porta, de propósito"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002010001"
+					item: { count: 1, id: "create:item_vault" }
+					type: "item"
+				}
+			]
+			title: "Cofre de Itens"
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["200000000100E000"]
+			description: [
+				"Para que construir ponte se dá para arremessar? Agachado, com a &bCatapulta&r na mão, clique onde quer que as coisas caiam; depois coloque a catapulta e ligue-a num eixo."
+				""
+				"Ela atira pilhas de itens a até 32 blocos, por cima de muro, rio e vizinho. Também atira quem pisar nela. Isso inclui você."
+				""
+				"&7Dica: se o alvo for um baú, ela espera ter espaço antes de atirar. O alvo precisa estar em linha reta, não de lado.&r"
+			]
+			id: "2000000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003011001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003011002"
+					item: { count: 4, id: "minecraft:hay_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Entrega expressa"
+			tasks: [
+				{
+					id: "2000000002011001"
+					item: { count: 1, id: "create:weighted_ejector" }
+					type: "item"
+				}
+			]
+			title: "Catapulta"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["200000000100E000" "2000000001020000"]
+			description: [
+				"O &bFunil Bidirecional de Latão&r faz duas coisas que o de andesito não faz: puxa até uma pilha inteira de uma vez e tem um &eespaço de filtro&r. Clique nele com um item e só aquele item passa."
+				""
+				"Para liberar vários itens de uma vez, configure um &bFiltro de Lista&r e ponha no lugar. Faça 2 funis e 1 filtro."
+				""
+				"&7Dica: foi filtro que faltou quando o seu baú de chapas encheu de semente. Acontece uma vez com cada um.&r"
+			]
+			icon: {
+				id: "create:brass_funnel"
+			}
+			id: "2000000001012000"
+			rewards: [
+				{
+					id: "2000000003012001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003012002"
+					item: { count: 1, id: "minecolonies:resourcescroll" }
+					type: "item"
+				}
+			]
+			subtitle: "Funil de latão e filtro"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002012001"
+					item: { count: 1, id: "create:brass_funnel" }
+					type: "item"
+				}
+				{
+					id: "2000000002012002"
+					item: { count: 1, id: "create:filter" }
+					type: "item"
+				}
+			]
+			title: "Só passa quem está na lista"
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2000000001012000"]
+			description: [
+				"Ponha um &bTúnel de Latão&r sobre a esteira e ela vira um cruzamento: cada lado aberto tem um filtro, e cada coisa sai pela porta certa. Sem filtro, ele divide a carga entre as saídas do jeito que você escolher no painel."
+				""
+				"É assim que uma mina despejando tudo misturado vira quatro baús arrumados. Faça 2."
+				""
+				"&7Dica: o Túnel de Andesito é o primo barato: só separa um item por vez para cada lado. Para dividir trabalho entre duas máquinas iguais, já serve.&r"
+			]
+			id: "2000000001013000"
+			rewards: [
+				{
+					id: "2000000003013001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003013002"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			subtitle: "Trânsito organizado"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002013001"
+					item: { count: 1, id: "create:brass_tunnel" }
+					type: "item"
+				}
+			]
+			title: "Túnel de Latão"
+			x: 16.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["200000000100E000" "2000000001023000"]
+			description: [
+				"Antes de colocar o &bBraço Mecânico&r, segure-o e clique nos blocos: uma vez para &eentrada&r (azul), de novo para &esaída&r (amarelo). Só depois ponha o braço no chão, a até 5 blocos de todos eles."
+				""
+				"Ele pega, gira, entrega, alimenta blaze e nunca pede aumento. Leva um Mecanismo de Precisão, então escolha bem o primeiro posto."
+				""
+				"&7Dica: ele não mexe em qualquer inventário direto. Use depósitos e funis como ponto de apoio; funil de latão com filtro ensina ao braço o que pegar.&r"
+			]
+			icon: {
+				id: "create:mechanical_arm"
+			}
+			id: "2000000001014000"
+			rewards: [
+				{
+					id: "2000000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003014002"
+					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Funcionário do mês"
+			tasks: [
+				{
+					id: "2000000002014001"
+					item: { count: 1, id: "create:mechanical_arm" }
+					type: "item"
+				}
+				{
+					advancement: "create:mechanical_arm"
+					criterion: ""
+					id: "2000000002014002"
+					title: "Ver o braço entregar o primeiro item"
+					type: "advancement"
+				}
+			]
+			title: "Braço Mecânico"
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0A0000000000010E"]
+			description: [
+				"Chapa entra em quase tudo daqui para a frente. Ponha um Depósito ou uma esteira sob a prensa, com um bloco vazio entre os dois, e deixe-a bater: ferro para máquinas, cobre para canos, ouro para ferramentas."
+				""
+				"Junte 16 de &bferro&r, 8 de &bcobre&r e 4 de &bouro&r. O reino também lucra: a Peça de Mestre feita à mão leva chapa de ferro."
+				""
+				"&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o ramo de força antes de culpar a prensa.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001015000"
+			rewards: [
+				{
+					id: "2000000003015001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003015002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Baque, baque, baque"
+			tasks: [
+				{
+					count: 16L
+					id: "2000000002015001"
+					item: { count: 1, id: "create:iron_sheet" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2000000002015002"
+					item: { count: 1, id: "create:copper_sheet" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2000000002015003"
+					item: { count: 1, id: "create:golden_sheet" }
+					type: "item"
+				}
+			]
+			title: "Chapas aos montes"
+			x: 21.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000001015000"]
+			description: [
+				"Ponha uma &bBacia&r embaixo da prensa, com um espaço no meio, e ela passa a &ecompactar&r: qualquer receita cheia de 2x2 ou 3x3 sai prensada, de pepita a lingote, de lingote a bloco."
+				""
+				"A bacia guarda item e líquido ao mesmo tempo. É nela que a batedeira vai trabalhar logo depois."
+				""
+				"&7Dica: deixe um baú, depósito ou esteira logo abaixo do lado da bacia. Ela cria um bico e despeja o produto pronto ali.&r"
+			]
+			icon: {
+				id: "create:basin"
+			}
+			id: "2000000001016000"
+			rewards: [
+				{
+					id: "2000000003016001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003016002"
+					item: { count: 32, id: "minecraft:sand" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora ela também amassa"
+			tasks: [
+				{
+					id: "2000000002016001"
+					item: { count: 1, id: "create:basin" }
+					type: "item"
+				}
+				{
+					advancement: "create:compacting"
+					criterion: ""
+					id: "2000000002016002"
+					title: "Compactar algo na bacia com a prensa"
+					type: "advancement"
+				}
+			]
+			title: "Bacia"
+			x: 21.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001016000"]
+			description: [
+				"A &bBatedeira Mecânica&r mexe o que estiver na bacia. Ela faz qualquer receita sem forma da bancada e algumas que a bancada nem sonha."
+				""
+				"Comece pela &eliga de andesito&r: na bancada uma liga custa dois andesitos e duas pepitas; na batedeira, uma de cada. &6Metade do preço, para sempre.&r Junte 32 ligas."
+				""
+				"&7Dica: ponha um funil enchendo a bacia de pepita e outro de andesito. A partir daí o Ferreiro da colônia e a sua oficina bebem da mesma fonte.&r"
+			]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "2000000001017000"
+			rewards: [
+				{
+					id: "2000000003017001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003017002"
+					item: { count: 1, id: "minecolonies:blockhutstonemason" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mexa até virar liga"
+			tasks: [
+				{
+					advancement: "create:mechanical_mixer"
+					criterion: ""
+					id: "2000000002017001"
+					title: "Misturar algo na batedeira"
+					type: "advancement"
+				}
+				{
+					count: 32L
+					id: "2000000002017002"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			title: "Batedeira Mecânica"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B0000000000010F"]
+			description: [
+				"Vire a &bSerra Mecânica&r para &ecima&r e ela deixa de ser lenhador e vira marceneiro. Largue um item em cima: tronco vira tábua, pedra vira tijolo talhado, liga vira eixo."
+				""
+				"Na serra, uma liga de andesito rende 6 eixos; na bancada, rende 4. Corte algo e guarde 24 eixos."
+				""
+				"&7Dica: um bloco de pedra tem muitos cortes possíveis. Diga qual você quer no espaço de filtro da serra, ou ela faz um de cada.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "2000000001018000"
+			rewards: [
+				{
+					id: "2000000003018001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003018002"
+					item: { count: 32, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Seis eixos por liga"
+			tasks: [
+				{
+					advancement: "create:saw_processing"
+					criterion: ""
+					id: "2000000002018001"
+					title: "Processar algo na serra virada para cima"
+					type: "advancement"
+				}
+				{
+					count: 24L
+					id: "2000000002018002"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+			]
+			title: "Serra de pé"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000111"]
+			description: [
+				"Sopre o &bVentilador Revestido&r através de &eágua&r e tudo o que estiver do outro lado é lavado. Areia solta argila, cascalho solta sílex e pepita de ferro, areia vermelha solta pepita de ouro."
+				""
+				"Junte 16 bolas de argila. Tijolo, telha e vaso do reino saem daí, sem cavar uma margem de rio sequer."
+				""
+				"&7Dica: a velocidade do ventilador só muda o alcance do vento. O tempo de lavagem é sempre o mesmo, então lave pilhas inteiras de uma vez.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "2000000001019000"
+			rewards: [
+				{
+					id: "2000000003019001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003019002"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Vento, água e um pouco de ouro"
+			tasks: [
+				{
+					advancement: "create:fan_processing"
+					criterion: ""
+					id: "2000000002019001"
+					title: "Processar algo com o ventilador"
+					type: "advancement"
+				}
+				{
+					count: 16L
+					id: "2000000002019002"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			title: "Lavar em massa"
+			x: 26.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000001019000"]
+			description: [
+				"Troque a água por &elava&r e o vento funde: minério, areia, pedregulho. Troque por &efogo&r e o vento defuma: carne, peixe, massa de pão."
+				""
+				"Nunca confunda os dois: comida soprada na lava vira cinza. Faça 32 vidros com lava e 16 bifes com fogo."
+				""
+				"&7Dica: há um quarto vento. Fogo das almas assombra: areia vira areia das almas e pedregulho vira pedra-negra, sem pisar no Nether.&r"
+			]
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "200000000101A000"
+			rewards: [
+				{
+					id: "200000000301A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "200000000301A002"
+					item: { count: 1, id: "minecolonies:blockhutcook" }
+					type: "item"
+				}
+			]
+			subtitle: "Cuidado com o almoço"
+			tasks: [
+				{
+					count: 32L
+					id: "200000000201A001"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "200000000201A002"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			title: "Fundir e defumar"
+			x: 25.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2000000001016000" "0B00000000000116"]
+			description: [
+				"Faça um &bQueimador de Blaze Vazio&r, vá a uma Fortaleza do Nether e clique com ele num &eBlaze&r. Ou direto no gerador deles. Pronto: você tem um fogão com personalidade."
+				""
+				"Embaixo da bacia e alimentado com coisa que queima, ele esquenta as receitas que pedem calor: latão na batedeira, chocolate, chá. Embaixo da caldeira, faz o vapor subir de nível."
+				""
+				"&7Dica: capturar é mais seguro que lutar. Leve vários queimadores vazios na mesma viagem.&r"
+			]
+			id: "200000000101B000"
+			rewards: [
+				{
+					id: "200000000301B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000301B002"
+					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mal-humorado, porém pontual"
+			tasks: [
+				{
+					id: "200000000201B001"
+					item: { count: 1, id: "create:blaze_burner" }
+					type: "item"
+				}
+			]
+			title: "Queimador de Blaze"
+			x: 22.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2000000001024000" "2000000001019000"]
+			description: [
+				"Duas &bRodas Moedoras&r lado a lado, girando &euma contra a outra&r, engolem o que cair no meio. Elas são montadas no Fabricador Mecânico, e cada fabricação rende o par."
+				""
+				"Ferro bruto sai esmagado e quase sempre solta uma Pepita de Experiência. O bloco de minério inteiro, tirado com Toque Suave, costuma render dois. Depois é só fundir, ou lavar, que dá 9 pepitas e muitas vezes uma redstone de brinde."
+				""
+				"&7Dica: se as duas girarem para o mesmo lado, nada acontece. Inverta uma delas. E sim, elas também trituram visita: há quem use de propósito.&r"
+			]
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "200000000101C000"
+			rewards: [
+				{
+					id: "200000000301C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "200000000301C002"
+					item: { count: 1, id: "minecolonies:blockhutminer" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Não ponha a mão"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000201C001"
+					item: { count: 1, id: "create:crushing_wheel" }
+					type: "item"
+				}
+				{
+					advancement: "create:crushing_wheel"
+					criterion: ""
+					id: "200000000201C002"
+					title: "Pôr um par de rodas para girar"
+					type: "advancement"
+				}
+			]
+			title: "Rodas Moedoras"
+			x: 27.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["200000000101C000" "200000000101B000" "2000000001029000"]
+			description: [
+				"Triture netherrack para fazer farinha. Prense a farinha com ovo e açúcar na bacia. Encha a base com lava na &bBica&r. O resultado é um bolo que ninguém deveria comer, exceto o seu blaze."
+				""
+				"Com um &bBolo de Blaze&r, o queimador passa de quente para &esuperaquecido&r. Com esse calor, a batedeira derrete pedregulho em lava."
+				""
+				"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r"
+			]
+			id: "200000000101D000"
+			optional: true
+			rewards: [
+				{
+					id: "200000000301D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000301D002"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Receita de família"
+			tasks: [
+				{
+					count: 4L
+					id: "200000000201D001"
+					item: { count: 1, id: "create:blaze_cake" }
+					type: "item"
+				}
+			]
+			title: "Bolo de Blaze"
+			x: 22.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2000000001001000"]
+			description: [
+				"Metade do Create está esperando por um metal que você talvez já tenha visto e ignorado: o &bZinco&r. Ele aparece em qualquer profundidade abaixo da altura 70."
+				""
+				"Junte 16 barras. Uma parte vira latão, a peça-chave da próxima fase; outra vira liga de andesito, porque a pepita de zinco substitui a de ferro na receita."
+				""
+				"&7Dica: há zinco na pedra comum e também na ardósia profunda. O bruto derrete em qualquer fornalha.&r"
+			]
+			hide_dependency_lines: true
+			id: "200000000101E000"
+			rewards: [
+				{
+					id: "200000000301E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "200000000301E002"
+					item: { count: 16, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "O metal que faltava"
+			tasks: [
+				{
+					count: 16L
+					id: "200000000201E001"
+					item: { count: 1, id: "create:zinc_ingot" }
+					type: "item"
+				}
+			]
+			title: "Zinco"
+			x: 0.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["200000000101E000"]
+			description: [
+				"Latão é cobre com zinco. Há dois caminhos: na &ebancada&r, uma barra de zinco e três de cobre viram quatro de latão; na &ebatedeira&r, com um Queimador de Blaze embaixo, uma de cada vira duas."
+				""
+				"Junte 16 &bBarras de Latão&r e aplique uma num tronco descascado, com o botão direito, para fazer o &bRevestimento de Latão&r. Máquina de andesito faz força; máquina de latão &6decide&r."
+				""
+				"&7Dica: não tem blaze ainda? Vá de bancada, não precisa esperar o Nether. Quem tem pouco cobre economiza na batedeira.&r"
+			]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "200000000101F000"
+			rewards: [
+				{
+					id: "200000000301F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "200000000301F002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "A segunda era das máquinas"
+			tasks: [
+				{
+					count: 16L
+					id: "200000000201F001"
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000201F002"
+					item: { count: 1, id: "create:brass_casing" }
+					type: "item"
+				}
+			]
+			title: "Latão"
+			x: 0.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["200000000101F000" "0B00000000000116"]
+			description: [
+				"Quartzo do Nether com oito redstones dá &bQuartzo Rosa&r. Segure-o na mão esquerda, a &bLixa&r na direita, e lixe até brilhar. Com uma chapa de ferro, vira &bTubo de Elétron&r."
+				""
+				"Todo aparelho que pensa leva um: funil de latão, túnel, fabricador, implantador. Faça 4 agora e muitos mais depois."
+				""
+				"&7Dica: lixar um por um cansa. O Implantador segurando uma lixa faz isso na esteira.&r"
+			]
+			id: "2000000001020000"
+			rewards: [
+				{
+					id: "2000000003020001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003020002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Lixe com carinho"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002020001"
+					item: { count: 1, id: "create:polished_rose_quartz" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2000000002020002"
+					item: { count: 1, id: "create:electron_tube" }
+					type: "item"
+				}
+			]
+			title: "Tubo de Elétron"
+			x: 0.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0A0000000000010C"]
+			description: [
+				"Aqui o ferro precisa do reino. A &6Peça de Mestre&r abre o Implantador, o Canhão de Esquemas e a porta de quase todo mod de máquinas. São dois caminhos:"
+				""
+				"&ePela colônia (barato):&r leve a Mina ao nível 3, pesquise &bBatendo Ferro!&r na Universidade, que custa uma bigorna, e construa a Cabana do Ferreiro. Ele faz 2 Peças com 4 ferros e 2 ligas. No nível 3, faz 4 pelo mesmo preço."
+				""
+				"&eÀ mão (perigoso):&r quatro chapas de ferro, quatro ligas e um &bCristal Mágico de Qualidade Intermediária&r, que cai de monstros com 3.000 EP ou mais."
+				""
+				"&7Dica: com uma Caixa postal na colônia, você faz a encomenda sem atravessar a vila.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001021000"
+			rewards: [
+				{
+					id: "2000000003021001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003021002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Isto máquina nenhuma faz"
+			tasks: [
+				{
+					id: "2000000002021001"
+					item: { count: 1, id: "soberania:peca_de_mestre" }
+					type: "item"
+				}
+			]
+			title: "Peça de Mestre"
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["200000000101F000" "2000000001020000" "2000000001021000"]
+			description: [
+				"A &bMão de Latão&r leva uma Peça de Mestre e quatro chapas de latão. Com ela, um tubo de elétron e um revestimento de andesito você monta o &bImplantador&r."
+				""
+				"Dê a ele um item e ele faz o que você faria com o botão direito: põe bloco, usa ferramenta, aplica peça em cima de peça. Com a chave-inglesa ele passa a bater, e aí colhe e ataca."
+				""
+				"&7Dica: ele age dois blocos à frente, não no bloco colado nele. Se o seu implantador parece preguiçoso, é quase sempre isso.&r"
+			]
+			icon: {
+				id: "create:deployer"
+			}
+			id: "2000000001022000"
+			rewards: [
+				{
+					id: "2000000003022001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003022002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Uma cópia sua, sem opinião"
+			tasks: [
+				{
+					id: "2000000002022001"
+					item: { count: 1, id: "create:deployer" }
+					type: "item"
+				}
+				{
+					advancement: "create:deployer"
+					criterion: ""
+					id: "2000000002022002"
+					title: "Pôr um implantador para trabalhar"
+					type: "advancement"
+				}
+			]
+			title: "Mão de Latão"
+			x: 0.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2000000001022000"]
+			description: [
+				"Esta receita não cabe em bancada: é uma &bmontagem em sequência&r. Uma chapa de ouro passa sob o Implantador e recebe, nesta ordem, uma &eengrenagem&r, uma &eengrenagem grande&r e uma &epepita de ferro&r. Repita a volta inteira cinco vezes."
+				""
+				"Dá para começar com um implantador só, trocando a peça na mão dele. O jeito certo é uma esteira em círculo com três implantadores, um para cada peça."
+				""
+				"Em média, quatro em cada cinco dão certo; o resto vira sucata. O que sai bom move o Braço Mecânico, os trens e a logística do reino."
+				""
+				"&7Dica: passe o mouse na peça incompleta. Ela diz qual é o próximo passo.&r"
+			]
+			id: "2000000001023000"
+			rewards: [
+				{
+					id: "2000000003023001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2000000003023002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+				{
+					existence: "MAX_EP"
+					id: "2000000003023003"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Montagem em sequência"
+			tasks: [
+				{
+					id: "2000000002023001"
+					item: { count: 1, id: "create:precision_mechanism" }
+					type: "item"
+				}
+			]
+			title: "Mecanismo de Precisão"
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["200000000101F000" "2000000001020000"]
+			description: [
+				"Cada &bFabricador Mecânico&r é um quadradinho de uma bancada. Encoste vários na parede, dê giro, e a receita pode ter o tamanho que você quiser. É assim que nascem as rodas moedoras e o alternador."
+				""
+				"Com a &echave-inglesa&r, aponte as setas de um para o outro até todas chegarem a uma única saída. Depois ponha os itens clicando na frente. Faça 9."
+				""
+				"&7Dica: receita que não enche todos os quadros precisa de um pulso de redstone para começar. A Roda Moedora pede uma grade de 5 por 5.&r"
+			]
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "2000000001024000"
+			rewards: [
+				{
+					id: "2000000003024001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003024002"
+					item: { count: 1, id: "minecolonies:blockhutfletcher" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma bancada do seu tamanho"
+			tasks: [
+				{
+					count: 9L
+					id: "2000000002024001"
+					item: { count: 1, id: "create:mechanical_crafter" }
+					type: "item"
+				}
+				{
+					advancement: "create:mechanical_crafter"
+					criterion: ""
+					id: "2000000002024002"
+					title: "Pôr fabricadores para funcionar"
+					type: "advancement"
+				}
+			]
+			title: "Fabricador Mecânico"
+			x: 1.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2000000001021000"]
+			description: [
+				"O Construtor ergue a cidade; o &bCanhão de Esquemas&r ergue a fábrica. Salve uma construção com o &eEsquema e pena&r, passe pela &bMesa de Esquema&r e o canhão atira os blocos no lugar."
+				""
+				"Ele usa os materiais dos baús encostados nele e gasta pólvora. Neste reino a receita leva uma &6Peça de Mestre&r."
+				""
+				"&7Dica: montou uma linha que funciona? Salve o esquema. A segunda fábrica sai em minutos, e a terceira, sem você olhar.&r"
+			]
+			id: "2000000001025000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003025001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003025002"
+					item: { count: 16, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			subtitle: "Construção à queima-roupa"
+			tasks: [
+				{
+					id: "2000000002025001"
+					item: { count: 1, id: "create:schematicannon" }
+					type: "item"
+				}
+				{
+					id: "2000000002025002"
+					item: { count: 1, id: "create:schematic_table" }
+					type: "item"
+				}
+			]
+			title: "Canhão de Esquemas"
+			x: 3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2000000001015000"]
+			description: [
+				"Cano parado é só enfeite. Quem manda é a &bBomba Mecânica&r: ela puxa de um lado, empurra do outro, e a &eseta&r mostra para onde. A chave-inglesa inverte."
+				""
+				"Faça 8 &bTubos de Fluidos&r e uma bomba. Aponte a boca do cano para uma fonte de água e ligue a bomba num eixo."
+				""
+				"&7Dica: cada bomba alcança 16 blocos de cano. Mais longe que isso, ponha outra no caminho, apontando para o mesmo lado.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "2000000001026000"
+			rewards: [
+				{
+					id: "2000000003026001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003026002"
+					item: { count: 2, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "A água sobe o morro"
+			tasks: [
+				{
+					count: 8L
+					id: "2000000002026001"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
+					advancement: "create:mechanical_pump_0"
+					criterion: ""
+					id: "2000000002026002"
+					title: "Pôr uma bomba para trabalhar"
+					type: "advancement"
+				}
+			]
+			title: "Cano e bomba"
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2000000001026000"]
+			description: [
+				"&bTanques de Fluidos&r encostados viram um tanque só: base de até 3 por 3 e 32 blocos de altura. Cano entra e sai por qualquer lado."
+				""
+				"Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no ramo de força."
+				""
+				"&7Dica: balde não funciona no tanque. Para encher à mão, despeje num Dreno de Itens e deixe a bomba levar.&r"
+			]
+			id: "2000000001027000"
+			rewards: [
+				{
+					id: "2000000003027001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003027002"
+					item: { count: 1, id: "ars_nouveau:source_jar" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma caixa d'água de respeito"
+			tasks: [
+				{
+					count: 4L
+					id: "2000000002027001"
+					item: { count: 1, id: "create:fluid_tank" }
+					type: "item"
+				}
+			]
+			title: "Tanque de Fluidos"
+			x: 6.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2000000001026000"]
+			description: [
+				"O &bDreno de Itens&r tira o líquido de dentro das coisas: balde de lava, garrafa de mel, frasco de experiência. Clique com o item na mão ou deixe a esteira passar por cima."
+				""
+				"O líquido fica no dreno até um cano vir buscar, e o recipiente sai vazio do outro lado, pronto para voltar."
+				""
+				"&7Dica: ele leva Revestimento de Cobre, que se faz como o de andesito: clique com a barra de cobre num tronco descascado.&r"
+			]
+			icon: {
+				id: "create:item_drain"
+			}
+			id: "2000000001028000"
+			rewards: [
+				{
+					id: "2000000003028001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003028002"
+					item: { count: 8, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Esvazie aqui"
+			tasks: [
+				{
+					id: "2000000002028001"
+					item: { count: 1, id: "create:item_drain" }
+					type: "item"
+				}
+				{
+					advancement: "create:drain"
+					criterion: ""
+					id: "2000000002028002"
+					title: "Esvaziar um item no dreno"
+					type: "advancement"
+				}
+			]
+			title: "Dreno de Itens"
+			x: 7.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2000000001028000"]
+			description: [
+				"A &bBica&r é o contrário do dreno: recebe líquido por cano e enche o item que parar embaixo dela, em depósito ou esteira."
+				""
+				"Balde, garrafa e bolo passam por ela. Chapa de obsidiana também: a bica é um dos passos para chegar aos trens."
+				""
+				"&7Dica: deixe um espaço entre a bica e a esteira, como na prensa. Nada escorre se não houver nada para encher.&r"
+			]
+			icon: {
+				id: "create:spout"
+			}
+			id: "2000000001029000"
+			rewards: [
+				{
+					id: "2000000003029001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003029002"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Encha aqui"
+			tasks: [
+				{
+					id: "2000000002029001"
+					item: { count: 1, id: "create:spout" }
+					type: "item"
+				}
+				{
+					advancement: "create:spout"
+					criterion: ""
+					id: "2000000002029002"
+					title: "Encher um item na bica"
+					type: "advancement"
+				}
+			]
+			title: "Bica"
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2000000001027000"]
+			description: [
+				"Pendure a &bRoldana de Mangueira&r sobre um lago, dê giro para a mangueira descer e ligue canos no lado oposto. Ela drena, ou enche, o corpo d'água inteiro."
+				""
+				"Num corpo de água ou lava grande o bastante, com dez mil blocos ou mais, o nível nunca baixa. Um mar de lava do Nether vira combustível eterno para as forjas do reino."
+				""
+				"&7Dica: com a mangueira toda recolhida, ela não funciona. Desça pelo menos um bloco.&r"
+			]
+			icon: {
+				id: "create:hose_pulley"
+			}
+			id: "200000000102A000"
+			rewards: [
+				{
+					id: "200000000302A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000302A002"
+					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Beba o oceano"
+			tasks: [
+				{
+					id: "200000000202A001"
+					item: { count: 1, id: "create:hose_pulley" }
+					type: "item"
+				}
+				{
+					advancement: "create:hose_pulley"
+					criterion: ""
+					id: "200000000202A002"
+					title: "Drenar ou encher com a roldana"
+					type: "advancement"
+				}
+			]
+			title: "Roldana de Mangueira"
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2000000001026000"]
+			description: [
+				"A &bMochila-tanque de Cobre&r guarda ar comprimido: coloque-a no chão, ligue num eixo e ela enche. Vista-a com o &bCapacete de mergulho de cobre&r e respire debaixo d'água enquanto o ar durar."
+				""
+				"Serve para ruína submersa, para monumento e para consertar aquela roda d'água que você pôs fundo demais."
+				""
+				"&7Dica: as Botas de mergulho fazem você andar no fundo em vez de boiar. De quebra, esteira nenhuma carrega quem está com elas.&r"
+			]
+			icon: {
+				id: "create:copper_diving_helmet"
+			}
+			id: "200000000102B000"
+			optional: true
+			rewards: [
+				{
+					id: "200000000302B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000302B002"
+					item: { count: 2, id: "minecraft:nautilus_shell" }
+					type: "item"
+				}
+			]
+			subtitle: "O fundo do rio tem dono"
+			tasks: [
+				{
+					id: "200000000202B001"
+					item: { count: 1, id: "create:copper_backtank" }
+					type: "item"
+				}
+				{
+					id: "200000000202B002"
+					item: { count: 1, id: "create:copper_diving_helmet" }
+					type: "item"
+				}
+				{
+					advancement: "create:diving_suit"
+					criterion: ""
+					id: "200000000202B003"
+					title: "Mergulhar com o traje"
+					type: "advancement"
+				}
+			]
+			title: "Traje de mergulho"
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2000000001015000"]
+			description: [
+				"Engenhoca é qualquer construção que sai do lugar inteira. Para os blocos irem juntos, eles precisam estar colados: com a &bSuper Cola&r na mão, clique em &edois cantos&r e tudo dentro da caixa vira uma peça só."
+				""
+				"Leva uma bola de slime. Errou a área? Soque a caixa com a cola na mão e ela some."
+				""
+				"&7Dica: colar demais é o erro clássico. Se o chão da oficina decolar junto, a caixa ficou grande.&r"
+			]
+			hide_dependency_lines: true
+			id: "200000000102C000"
+			rewards: [
+				{
+					id: "200000000302C001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "200000000302C002"
+					item: { count: 4, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			subtitle: "Ninguém solta de ninguém"
+			tasks: [
+				{
+					id: "200000000202C001"
+					item: { count: 1, id: "create:super_glue" }
+					type: "item"
+				}
+			]
+			title: "Super Cola"
+			x: 13.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["200000000102C000"]
+			description: [
+				"O &bRolamento Mecânico&r agarra a estrutura na frente dele e gira tudo junto. Dê giro e pronto: ponte giratória, porta redonda, braço de fazenda."
+				""
+				"É o irmão do Rolamento de Moinho, só que ao contrário: um gasta força para girar, o outro gira para dar força. Faça um."
+				""
+				"&7Dica: teste com três blocos colados antes de montar o castelo inteiro em cima.&r"
+			]
+			id: "200000000102D000"
+			rewards: [
+				{
+					id: "200000000302D001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "200000000302D002"
+					item: { count: 16, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+			]
+			subtitle: "O mundo dá voltas"
+			tasks: [
+				{
+					id: "200000000202D001"
+					item: { count: 1, id: "create:mechanical_bearing" }
+					type: "item"
+				}
+			]
+			title: "Rolamento Mecânico"
+			x: 12.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["200000000102C000"]
+			description: [
+				"O &bPistão Mecânico&r empurra em linha reta. O alcance depende de quantos &bExtensores de Pistão&r você põe nas costas dele: sem nenhum, não sai do lugar."
+				""
+				"Portão de muralha, ponte levadiça, frente de escavação. O sentido do giro decide se ele vai ou volta. Faça um pistão e 8 extensores."
+				""
+				"&7Dica: o comum só empurra. O Pistão Mecânico Grudento também puxa de volta. Um Câmbio com alavanca faz o vai e vem.&r"
+			]
+			id: "200000000102E000"
+			rewards: [
+				{
+					id: "200000000302E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "200000000302E002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Empurra que vai"
+			tasks: [
+				{
+					id: "200000000202E001"
+					item: { count: 1, id: "create:mechanical_piston" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "200000000202E002"
+					item: { count: 1, id: "create:piston_extension_pole" }
+					type: "item"
+				}
+			]
+			title: "Pistão Mecânico"
+			x: 13.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["200000000102D000"]
+			description: [
+				"Prenda uma fileira de &bColheitadeiras Mecânicas&r num braço, ponha um baú colado no meio e gire tudo com um Rolamento Mecânico em cima da plantação."
+				""
+				"A cada volta elas colhem o que está maduro, &ereplantam&r e guardam no baú que viaja junto. Trigo sem fim, sem uma enxada."
+				""
+				"O Fazendeiro da colônia continua útil: ele cuida do que é variado, a máquina cuida do que é muito."
+				""
+				"&7Dica: as colheitadeiras passam na altura da planta, não da terra. Gire devagar.&r"
+			]
+			icon: {
+				id: "create:mechanical_harvester"
+			}
+			id: "200000000102F000"
+			rewards: [
+				{
+					id: "200000000302F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "200000000302F002"
+					item: { count: 1, id: "minecolonies:blockhutbaker" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "O espantalho perdeu o emprego"
+			tasks: [
+				{
+					count: 3L
+					id: "200000000202F001"
+					item: { count: 1, id: "create:mechanical_harvester" }
+					type: "item"
+				}
+				{
+					advancement: "create:contraption_actors"
+					criterion: ""
+					id: "200000000202F002"
+					title: "Montar uma engenhoca que trabalha"
+					type: "advancement"
+				}
+			]
+			title: "Fazenda que se colhe"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["200000000102E000"]
+			description: [
+				"A &bBroca Mecânica&r quebra o bloco à frente dela. Parada, é um gerador de pedregulho. Presa num pistão ou num carrinho de mina, é uma &6perfuratriz&r: tudo o que ela quebra cai no baú que você colou junto."
+				""
+				"Faça 4 brocas e ponha a sua para andar. O que sobra de pedra vai para o Construtor; o minério, para a sua fundição."
+				""
+				"&7Dica: o Montador de Carrinho de Mina, com redstone, prende a engenhoca ao carrinho que passar por ele. Assim o túnel não acaba quando acabam os extensores.&r"
+			]
+			id: "2000000001030000"
+			rewards: [
+				{
+					id: "2000000003030001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003030002"
+					item: { count: 1, id: "minecolonies:blockhutcrusher" }
+					type: "item"
+				}
+			]
+			subtitle: "Um túnel não se cava sozinho. Ou cava."
+			tasks: [
+				{
+					count: 4L
+					id: "2000000002030001"
+					item: { count: 1, id: "create:mechanical_drill" }
+					type: "item"
+				}
+				{
+					id: "2000000002030002"
+					title: "Minha perfuratriz andou"
+					type: "checkmark"
+				}
+			]
+			title: "Perfuratriz"
+			x: 13.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["200000000102F000"]
+			description: [
+				"O baú da fazenda está cheio e girando. Como esvaziar? Cole uma &bInterface de Armazenamento Portátil&r na engenhoca e ponha outra parada no caminho, virada para ela, com um ou dois blocos de distância."
+				""
+				"Quando uma passa pela outra, elas se conectam, a carga desce por um funil e a engenhoca segue viagem."
+				""
+				"&7Dica: ligue a interface parada a uma esteira que termina no Armazém e a fazenda passa a abastecer a colônia sozinha.&r"
+			]
+			icon: {
+				id: "create:portable_storage_interface"
+			}
+			id: "2000000001031000"
+			rewards: [
+				{
+					id: "2000000003031001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003031002"
+					item: { count: 4, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem parar a máquina"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002031001"
+					item: { count: 1, id: "create:portable_storage_interface" }
+					type: "item"
+				}
+				{
+					advancement: "create:portable_storage_interface"
+					criterion: ""
+					id: "2000000002031002"
+					title: "Trocar itens com uma engenhoca"
+					type: "advancement"
+				}
+			]
+			title: "Descarregar em movimento"
+			x: 12.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["200000000102C000" "200000000101F000"]
+			description: [
+				"Construa uma cabine, cole-a sob a &bPolia de Elevador&r e ponha um &bContato de Redstone&r na cabine e outro em cada andar, um virado para o outro. Clique na polia e a cabine passa a parar em cada um."
+				""
+				"O castelo, a mina e a torre da guarda agradecem. Os joelhos também."
+				""
+				"&7Dica: um Controle de Engenhoca dentro da cabine deixa escolher o andar com a roda do mouse.&r"
+			]
+			id: "2000000001032000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003032001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003032002"
+					item: { count: 8, id: "minecraft:lantern" }
+					type: "item"
+				}
+			]
+			subtitle: "Escada é para quem não estudou"
+			tasks: [
+				{
+					id: "2000000002032001"
+					item: { count: 1, id: "create:elevator_pulley" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2000000002032002"
+					item: { count: 1, id: "create:redstone_contact" }
+					type: "item"
+				}
+			]
+			title: "Elevador"
+			x: 15.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["200000000101C000" "2000000001029000"]
+			description: [
+				"Trem pesa. Triture &eobsidiana&r nas Rodas Moedoras, encha o pó de lava na Bica e prense duas vezes, nesta ordem. É uma montagem em sequência que dispensa implantador."
+				""
+				"Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste ramo."
+				""
+				"&7Dica: a bica gasta meio balde de lava de cada vez. Um tanque cheio ao lado evita a viagem.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001033000"
+			rewards: [
+				{
+					id: "2000000003033001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003033002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Obsidiana, só que útil"
+			tasks: [
+				{
+					count: 4L
+					id: "2000000002033001"
+					item: { count: 1, id: "create:sturdy_sheet" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2000000002033002"
+					item: { count: 1, id: "create:railway_casing" }
+					type: "item"
+				}
+			]
+			title: "Chapa Resistente"
+			x: 18.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2000000001033000" "2000000001022000"]
+			description: [
+				"Laje de pedra ou andesito, duas pepitas aplicadas por Implantador, uma batida de prensa: um &bTrilho de Trem&r. Monte a linha numa esteira e deixe correr, porque você vai precisar de muitos."
+				""
+				"Faça 64. Para assentar, clique num trilho já colocado e depois no destino, a até 32 blocos: as curvas e rampas se desenham sozinhas."
+				""
+				"&7Dica: com blocos na mão esquerda, o jogo pavimenta embaixo do trilho enquanto você coloca.&r"
+			]
+			id: "2000000001034000"
+			rewards: [
+				{
+					id: "2000000003034001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003034002"
+					item: { count: 64, id: "minecraft:gravel" }
+					type: "item"
+				}
+			]
+			subtitle: "Um caminho de ferro, literalmente"
+			tasks: [
+				{
+					count: 64L
+					id: "2000000002034001"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+			]
+			title: "Trilhos de trem"
+			x: 18.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2000000001034000"]
+			description: [
+				"Com a &bEstação de Trem&r na mão, clique num trilho e depois coloque o bloco ali perto. A estação é a parada, a oficina de montagem e o endereço da linha, tudo num só."
+				""
+				"Dê um nome a ela. A primeira costuma ficar na capital: perto do Armazém, longe da cama de quem dorme cedo."
+				""
+				"&7Dica: o trem só chega pela direção que a estação indica. E ele só pode ser montado em trecho reto, nunca em curva ou diagonal.&r"
+			]
+			id: "2000000001035000"
+			rewards: [
+				{
+					id: "2000000003035001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003035002"
+					item: { count: 4, id: "minecraft:lantern" }
+					type: "item"
+				}
+			]
+			subtitle: "Próxima parada: o reino"
+			tasks: [
+				{
+					id: "2000000002035001"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+			]
+			title: "Estação de Trem"
+			x: 18.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2000000001035000" "2000000001023000" "200000000102C000"]
+			description: [
+				"Abra a estação e entre no &eModo de Montagem&r. Clique nos trilhos com Revestimento de Trem para criar as rodas, construa o vagão em cima, cole tudo e ponha os &bControles de Trem&r, que levam um Mecanismo de Precisão. Confirme."
+				""
+				"Clique nos controles e dirija com as teclas de andar; segure espaço para encostar numa estação. &6Você acabou de unir o reino por terra.&r"
+				""
+				"&7Dica: carregue um baú ou barril com combustível a bordo e o trem corre mais. Combustível dentro de Cofre não conta.&r"
+			]
+			icon: {
+				id: "create:controls"
+			}
+			id: "2000000001036000"
+			rewards: [
+				{
+					id: "2000000003036001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2000000003036002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+				{
+					existence: "MAX_EP"
+					id: "2000000003036003"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Todos a bordo"
+			tasks: [
+				{
+					id: "2000000002036001"
+					item: { count: 1, id: "create:controls" }
+					type: "item"
+				}
+				{
+					advancement: "create:train"
+					criterion: ""
+					id: "2000000002036002"
+					title: "Montar um trem"
+					type: "advancement"
+				}
+			]
+			title: "O primeiro trem"
+			x: 18.75d
+			y: 13.75d
+		}
+		{
+			dependencies: ["2000000001036000"]
+			description: [
+				"Uma &bProgramação do trem&r diz para quais estações ir, em que ordem e quanto esperar. Configure com o botão direito e entregue a quem estiver sentado na frente dos controles."
+				""
+				"Quem? Qualquer criatura num assento, ou um Queimador de Blaze. O trem passa a rodar sem você, inclusive nas partes do mundo que ninguém está vendo."
+				""
+				"&7Dica: traga a criatura numa coleira para acomodá-la no assento. O blaze tem a vantagem de não fugir.&r"
+			]
+			icon: {
+				id: "create:schedule"
+			}
+			id: "2000000001037000"
+			rewards: [
+				{
+					id: "2000000003037001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003037002"
+					item: { count: 2, id: "minecolonies:blockhutcitizen" }
+					type: "item"
+				}
+			]
+			subtitle: "Experiência não exigida"
+			tasks: [
+				{
+					id: "2000000002037001"
+					item: { count: 1, id: "create:schedule" }
+					type: "item"
+				}
+				{
+					advancement: "create:conductor"
+					criterion: ""
+					id: "2000000002037002"
+					title: "Entregar um programa a um maquinista"
+					type: "advancement"
+				}
+			]
+			title: "Contrate um maquinista"
+			x: 18.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["2000000001036000"]
+			description: [
+				"&bSinais de Trem&r cortam a linha em trechos, e em cada trecho só entra um trem por vez. Quem chegar depois espera no vermelho."
+				""
+				"Uma fabricação já rende 4. Ponha na entrada e na saída de cada desvio e as duas composições nunca vão se conhecer pessoalmente."
+				""
+				"&7Dica: trem programado não cruza sinal pelo lado errado. Em via de mão dupla, ponha um sinal virado para cada direção. Trem dirigido por jogador ignora tudo isso.&r"
+			]
+			id: "2000000001038000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003038001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003038002"
+					item: { count: 8, id: "minecraft:redstone_torch" }
+					type: "item"
+				}
+			]
+			subtitle: "Prefira não testar sem sinal"
+			tasks: [
+				{
+					count: 4L
+					id: "2000000002038001"
+					item: { count: 1, id: "create:track_signal" }
+					type: "item"
+				}
+			]
+			title: "Dois trens, uma linha"
+			x: 19.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["2000000001017000"]
+			description: [
+				"Bambu, cana-de-açúcar ou muda de árvore, quatro de cada vez, com um pouco de água na batedeira: vira polpa. Prense a polpa e sai &bPapelão&r."
+				""
+				"Junte 16. É dele que se faz a Empacotadora, a primeira peça do correio do reino."
+				""
+				"&7Dica: o Lenhador da colônia sobra com mudas que ninguém quer. Agora alguém quer.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001039000"
+			rewards: [
+				{
+					id: "2000000003039001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003039002"
+					item: { count: 16, id: "minecraft:bamboo" }
+					type: "item"
+				}
+			]
+			subtitle: "O começo de toda mudança"
+			tasks: [
+				{
+					count: 16L
+					id: "2000000002039001"
+					item: { count: 1, id: "create:cardboard" }
+					type: "item"
+				}
+			]
+			title: "Papelão"
+			x: 24.75d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2000000001039000"]
+			description: [
+				"Encoste a &bEmpacotadora&r num baú ou cofre e dê um sinal de redstone: ela embala o conteúdo numa caixa. Mande a caixa a outra empacotadora e ela desembala no inventário ao lado."
+				""
+				"Uma &eplaca&r colada na empacotadora escreve o &eendereço&r em cada caixa. É por ele que a encomenda acha o caminho."
+				""
+				"&7Dica: a caixa é um item comum e aceita esteira, funil, trem ou a sua mochila. Só se abre onde couber tudo.&r"
+			]
+			icon: {
+				id: "create:packager"
+			}
+			id: "200000000103A000"
+			rewards: [
+				{
+					id: "200000000303A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000303A002"
+					item: { count: 4, id: "minecolonies:blockminecoloniesrack" }
+					type: "item"
+				}
+			]
+			subtitle: "Frágil, este lado para cima"
+			tasks: [
+				{
+					id: "200000000203A001"
+					item: { count: 1, id: "create:packager" }
+					type: "item"
+				}
+				{
+					advancement: "create:packager"
+					criterion: ""
+					id: "200000000203A002"
+					title: "Embalar itens de um inventário"
+					type: "advancement"
+				}
+			]
+			title: "Empacotadora"
+			x: 24.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["200000000103A000" "2000000001010000"]
+			description: [
+				"Um &bConector de Estoque&r preso à empacotadora põe o baú dela na &brede de estoque&r. A partir daí, a rede sabe o que há ali dentro e pode pedir."
+				""
+				"Faça 2. O segundo entra na mesma rede assim: com ele na mão, clique no primeiro &eantes&r de colocar."
+				""
+				"&7Dica: o sinal não tem limite de distância, mas a caixa ainda precisa ser transportada. Rede é informação; esteira, corrente e trem são o caminhão.&r"
+			]
+			id: "200000000103B000"
+			rewards: [
+				{
+					id: "200000000303B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000303B002"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Os baús começam a conversar"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000203B001"
+					item: { count: 1, id: "create:stock_link" }
+					type: "item"
+				}
+			]
+			title: "Conector de Estoque"
+			x: 23.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["200000000103B000"]
+			description: [
+				"Ligue o &bTelégrafo de Estoque&r à rede (clique num conector antes de colocar) e ponha uma criatura sentada, ou um Queimador de Blaze, na frente dele. Esse é o seu &eestoquista&r."
+				""
+				"Clique no estoquista e veja tudo o que o reino guarda. Escolha, escreva o endereço, confirme: as caixas saem sozinhas dos cofres. &6A fábrica virou um balcão.&r"
+				""
+				"&7Dica: entregue a ele a prancheta que o Canhão de Esquemas gera e ele separa o material da obra inteira.&r"
+			]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "200000000103C000"
+			rewards: [
+				{
+					id: "200000000303C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "200000000303C002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O balcão do reino"
+			tasks: [
+				{
+					id: "200000000203C001"
+					item: { count: 1, id: "create:stock_ticker" }
+					type: "item"
+				}
+				{
+					advancement: "create:stock_ticker"
+					criterion: ""
+					id: "200000000203C002"
+					title: "Fazer o primeiro pedido ao estoquista"
+					type: "advancement"
+				}
+			]
+			title: "Telégrafo de Estoque"
+			x: 22.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["200000000103A000"]
+			description: [
+				"Ligue dois &bTransportadores de Corrente&r com um clique em cada, dê giro, e a corrente leva caixas penduradas por cima da cidade. A &bRã-Porto Transportadora&r pega com a língua as que têm o nome dela."
+				""
+				"Faça 2 de cada. Clique na corrente com a rã na mão, coloque-a por perto e dê a ela um endereço. O que não for para ela segue viagem."
+				""
+				"&7Dica: a corrente também transmite giro, a até 32 blocos. Com a chave-inglesa na mão, clique nela e vá de carona.&r"
+			]
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "200000000103D000"
+			rewards: [
+				{
+					id: "200000000303D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "200000000303D002"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Entrega pela língua"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000203D001"
+					item: { count: 1, id: "create:chain_conveyor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000203D002"
+					item: { count: 1, id: "create:package_frogport" }
+					type: "item"
+				}
+				{
+					advancement: "create:frogport"
+					criterion: ""
+					id: "200000000203D003"
+					title: "Receber uma caixa com a rã"
+					type: "advancement"
+				}
+			]
+			title: "Rã-Porto"
+			x: 24.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["200000000103B000" "2000000001023000"]
+			description: [
+				"Prenda o &bControlador de Estoque&r numa empacotadora, mostre a ele um item e diga quanto quer manter. Faltou, ele pede à rede. Sozinho, de madrugada, sem reclamar."
+				""
+				"Numa parede, vários deles ligados entre si viram uma linha de produção: um pede chapa, outro pede tubo, e o último entrega a máquina pronta."
+				""
+				"&7Dica: na animação da tecla W ele aparece como Medidor de Fábrica. É a mesma peça. Uma fabricação leva um Mecanismo de Precisão e rende dois.&r"
+			]
+			icon: {
+				id: "create:factory_gauge"
+			}
+			id: "200000000103E000"
+			rewards: [
+				{
+					id: "200000000303E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "200000000303E002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Nunca mais acaba"
+			tasks: [
+				{
+					id: "200000000203E001"
+					item: { count: 1, id: "create:factory_gauge" }
+					type: "item"
+				}
+				{
+					advancement: "create:factory_gauge"
+					criterion: ""
+					id: "200000000203E002"
+					title: "Disparar um pedido automático"
+					type: "advancement"
+				}
+			]
+			title: "Controlador de Estoque"
+			x: 24.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["200000000103A000" "2000000001037000"]
+			description: [
+				"Clique numa Estação de Trem com uma &bCaixa de Correio&r na mão e coloque-a por perto. Caixa com endereço de fora embarca no próximo trem; caixa com o endereço dela desembarca."
+				""
+				"Com uma em cada cidade, a segunda colônia recebe da primeira o que não produz. A entrega acontece mesmo com ninguém por perto."
+				""
+				"&7Dica: qualquer cor serve no jogo, mas a missão pede a branca. Um corante branco troca a cor de outra que você já tenha.&r"
+			]
+			id: "200000000103F000"
+			optional: true
+			rewards: [
+				{
+					id: "200000000303F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "200000000303F002"
+					item: { count: 1, id: "minecolonies:blockpostbox" }
+					type: "item"
+				}
+			]
+			subtitle: "De uma cidade à outra"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000203F001"
+					item: { count: 1, id: "create:white_postbox" }
+					type: "item"
+				}
+			]
+			title: "Correio ferroviário"
+			x: 26.25d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2000000001015000"]
+			description: [
+				"Aqui começa o &bCrafts & Additions&r, que ensina eletricidade ao Create. A &bLaminadora&r estica metal: lingote vira haste, chapa vira fio."
+				""
+				"Faça a máquina e 4 &bCarretéis de Cobre&r, fio de cobre enrolado num carretel vazio. São o miolo do alternador e também os fios da sua rede elétrica."
+				""
+				"&7Dica: jogue o metal em cima e recolha com o botão direito. Com dois funis e uma esteira, ela trabalha sozinha.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001040000"
+			rewards: [
+				{
+					id: "2000000003040001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003040002"
+					item: { count: 16, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Do lingote ao fio"
+			tasks: [
+				{
+					id: "2000000002040001"
+					item: { count: 1, id: "createaddition:rolling_mill" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2000000002040002"
+					item: { count: 1, id: "createaddition:copper_spool" }
+					type: "item"
+				}
+			]
+			title: "Laminadora"
+			x: 0.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["2000000001040000" "2000000001024000"]
+			description: [
+				"O &bAlternador&r transforma giro em &beletricidade&r, a mesma que Mekanism e companhia usam. A partir de 32 RPM ele liga; quanto mais rápido, mais energia."
+				""
+				"É montado no Fabricador Mecânico e, neste reino, leva um &6Cristal Mágico de Qualidade Intermediária&r: cace um monstro com 3.000 EP ou mais. Faça também 3 &bConectores Pequenos&r."
+				""
+				"&7Dica: no alternador, conector em Puxar; na máquina, conector em Empurrar. A chave-inglesa alterna. Depois clique nos dois com um carretel de cobre, a até 16 blocos.&r"
+			]
+			id: "2000000001041000"
+			rewards: [
+				{
+					id: "2000000003041001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003041002"
+					item: { count: 4, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Giro vira raio"
+			tasks: [
+				{
+					id: "2000000002041001"
+					item: { count: 1, id: "createaddition:alternator" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2000000002041002"
+					item: { count: 1, id: "createaddition:connector" }
+					type: "item"
+				}
+			]
+			title: "Alternador"
+			x: 0.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001041000"]
+			description: [
+				"O caminho de volta: o &bMotor Elétrico&r come energia e devolve giro, na velocidade que você marcar no painel de trás."
+				""
+				"Serve para levar força aonde eixo não chega: um fio atravessa a cidade, um eixo de cem blocos não. Também aproveita a energia de qualquer outro gerador do pack."
+				""
+				"&7Dica: não ligue um alternador num motor que gira o próprio alternador. A conta não fecha: o alternador só devolve parte do que recebe.&r"
+			]
+			id: "2000000001042000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003042001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003042002"
+					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Raio vira giro"
+			tasks: [
+				{
+					id: "2000000002042001"
+					item: { count: 1, id: "createaddition:electric_motor" }
+					type: "item"
+				}
+			]
+			title: "Motor Elétrico"
+			x: 0.0d
+			y: 22.25d
+		}
+		{
+			dependencies: ["2000000001028000" "200000000101C000"]
+			description: [
+				"No &bEnchantment Industry&r, experiência é um líquido. Faça 2 &bMós Mecânicas&r: clique com uma num Dreno de Itens e ponha a outra em cima. Pepita de Experiência entra, experiência líquida sai."
+				""
+				"As pepitas vêm de triturar minério. A mesma mó tira encantamento de item velho e também lixa quartzo rosa."
+				""
+				"&7Dica: para guardar a experiência do seu próprio corpo, existe a Escotilha de Experiência. Botão direito guarda; agachado, devolve.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001043000"
+			rewards: [
+				{
+					id: "2000000003043001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2000000003043002"
+					item: { count: 1, id: "minecolonies:ancienttome" }
+					type: "item"
+				}
+			]
+			subtitle: "O que você sabe, em galões"
+			tasks: [
+				{
+					count: 2L
+					id: "2000000002043001"
+					item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2000000002043002"
+					item: { count: 1, id: "create:experience_nugget" }
+					type: "item"
+				}
+			]
+			title: "Experiência líquida"
+			x: 1.5d
+			y: 18.75d
+		}
+		{
+			dependencies: ["2000000001043000" "200000000101B000"]
+			description: [
+				"Ache um &bModelo de Forjamento&r de Blaze em baús de Fortaleza do Nether ou de Bastião. Na mesa de ferraria, junte-o a um Queimador de Blaze e a uma mesa de encantamento."
+				""
+				"Encha de experiência líquida, escolha o nível no painel e o &bEncantador Blaze&r trabalha como uma mesa de encantar que aceita Braço Mecânico. Guarda nenhum da sua muralha precisa mais lutar com espada lisa."
+				""
+				"&7Dica: trocando a mesa de encantamento por uma bigorna, sai o Forjador Blaze, que une encantamentos sem encarecer o conserto.&r"
+			]
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "2000000001044000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003044001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "2000000003044002"
+					item: { count: 8, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele também sabe magia"
+			tasks: [
+				{
+					id: "2000000002044001"
+					item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+					type: "item"
+				}
+				{
+					advancement: "create_enchantment_industry:blazing_enchantment"
+					criterion: ""
+					id: "2000000002044002"
+					title: "Encantar um item com o blaze"
+					type: "advancement"
+				}
+			]
+			title: "Encantador Blaze"
+			x: 1.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001012000"]
+			description: [
+				"Uma &bEntrada do Hypertubo&r em cada ponta, &bHypertubos&r no meio, e você atravessa a cidade dentro de um cano de vidro a uma velocidade que o Construtor não aprovaria."
+				""
+				"Para ligar dois tubos, clique num deles com outro na mão e coloque o segundo onde quiser: a curva se faz sozinha. Junte 16 tubos e 2 entradas."
+				""
+				"&7Dica: a entrada só funciona a partir de 16 RPM, e quanto mais rápido ela gira, mais rápido você vai. Comece devagar. Sério.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001045000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003045001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003045002"
+					item: { count: 4, id: "waystones:warp_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "Prenda a respiração"
+			tasks: [
+				{
+					count: 16L
+					id: "2000000002045001"
+					item: { count: 1, id: "create_hypertube:hypertube" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2000000002045002"
+					item: { count: 1, id: "create_hypertube:hypertube_entrance" }
+					type: "item"
+				}
+			]
+			title: "Hipertubo"
+			x: 3.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["200000000101E000"]
+			description: [
+				"O &bCopycats+&r tem blocos que copiam a aparência de outros. Ponha uma barra de zinco no cortador de pedra, faça 8 &bImitadores de Bloco&r e clique neles com o bloco que quiser imitar."
+				""
+				"No mesmo cortador há laje, escada, viga e camada. É o jeito de fazer degrau de madeira que nunca teve degrau, ou de esconder um eixo dentro da parede do palácio."
+				""
+				"&7Dica: errou o material? A chave-inglesa devolve o imitador ao estado original.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001046000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003046001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2000000003046002"
+					item: { count: 32, id: "minecraft:terracotta" }
+					type: "item"
+				}
+			]
+			subtitle: "Parece pedra, mas é zinco"
+			tasks: [
+				{
+					count: 8L
+					id: "2000000002046001"
+					item: { count: 1, id: "copycats:copycat_block" }
+					type: "item"
+				}
+			]
+			title: "Blocos imitadores"
+			x: 4.5d
+			y: 18.75d
+		}
+		{
+			dependencies: ["2000000001026000" "2000000001019000"]
+			description: [
+				"O &bAquatic Ambitions&r põe um aqueduto numa gaiola. Junte Prismarinho e pepita de cobre para a &bLiga de Prismarinho&r, monte a &bGaiola de Aqueduto&r e bombeie água por baixo: ela desperta e fortalece quem estiver por perto."
+				""
+				"Sopre um ventilador através dela e surge um quinto vento: sílex às vezes vira fragmento de prismarinho, pó de glowstone vira cristal, coral morto revive e olho do ender vira &6Coração do Mar&r."
+				""
+				"&7Dica: o primeiro aqueduto ainda sai do jeito antigo, com oito conchas de náutilo e um Coração do Mar. Leve o traje de mergulho.&r"
+			]
+			hide_dependency_lines: true
+			id: "2000000001047000"
+			optional: true
+			rewards: [
+				{
+					id: "2000000003047001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2000000003047002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "O mar dentro de casa"
+			tasks: [
+				{
+					count: 8L
+					id: "2000000002047001"
+					item: { count: 1, id: "create_aquatic_ambitions:prismarine_alloy" }
+					type: "item"
+				}
+				{
+					id: "2000000002047002"
+					item: { count: 1, id: "create_aquatic_ambitions:mechanical_conduit" }
+					type: "item"
+				}
+			]
+			title: "Gaiola de Aqueduto"
+			x: 6.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["200000000100E000" "0B0000000000010B"]
+			description: [
+				"Leve a ponta de uma esteira até o &bArmazém&r e termine-a com um funil virado para uma das &ePrateleiras&r. O que a sua máquina fizer cai no estoque da colônia, e os Entregadores levam a quem pediu."
+				""
+				"&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste ramo é só escolher o que vai passar nessa esteira."
+				""
+				"&7Dica: não quebre nem mude de lugar as prateleiras do prédio, ou os Entregadores deixam de enxergá-las. E ponha um filtro: Armazém cheio de pedregulho não atende ninguém.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "2000000001048000"
+			rewards: [
+				{
+					id: "2000000003048001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003048002"
+					item: { count: 1, id: "minecolonies:blockhutdeliveryman" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "A fábrica encontra a cidade"
+			tasks: [
+				{
+					id: "2000000002048001"
+					title: "Minha esteira chega ao Armazém"
+					type: "checkmark"
+				}
+			]
+			title: "Linha direta ao Armazém"
+			x: 12.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["2000000001048000" "200000000101A000" "0B0000000000010E"]
+			description: [
+				"Trigo no &emoedor&r vira farinha. Farinha na água do &eventilador&r vira massa. Massa no vento de &efogo&r vira pão. Três máquinas, nenhuma bancada, comida para a vila inteira."
+				""
+				"Produza 64 pães e mande ao Refeitório. Depois abra o prédio e ponha o pão no &ecardápio&r: o que não está no cardápio ninguém come."
+				""
+				"&7Dica: pão enche a barriga, mas cidadão de casa boa quer variedade e comida da Padaria ou da Cozinha do Chef. Trate a sua linha como garantia, não como banquete.&r"
+			]
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "2000000001049000"
+			rewards: [
+				{
+					id: "2000000003049001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "2000000003049002"
+					item: { count: 1, id: "minecolonies:blockhutkitchen" }
+					type: "item"
+				}
+			]
+			subtitle: "Ninguém trabalha de barriga vazia"
+			tasks: [
+				{
+					count: 16L
+					id: "2000000002049001"
+					item: { count: 1, id: "create:wheat_flour" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "2000000002049002"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			title: "A linha do pão"
+			x: 9.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001048000" "200000000101A000" "2000000001018000"]
+			description: [
+				"O Construtor pede pedra como criança pede doce. Pedregulho no vento de &elava&r vira pedra lisa; pedra na &eserra de pé&r, com o filtro certo, vira tijolo de pedra."
+				""
+				"Junte 64 pedras e 128 tijolos de pedra e mande pela linha do Armazém. Com uma broca num gerador de pedregulho na entrada, isso nunca mais para."
+				""
+				"&7Dica: antes de escolher o que fabricar, olhe a lista de materiais da próxima obra na cabana do Construtor. Cada estilo de cidade gasta um bloco diferente.&r"
+			]
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "200000000104A000"
+			rewards: [
+				{
+					id: "200000000304A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000304A002"
+					item: { count: 1, id: "minecolonies:blockhutstonesmeltery" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele pede, a máquina responde"
+			tasks: [
+				{
+					count: 64L
+					id: "200000000204A001"
+					item: { count: 1, id: "minecraft:stone" }
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "200000000204A002"
+					item: { count: 1, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			title: "Pedreira do Construtor"
+			x: 10.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001048000" "200000000102D000" "0B00000000000108"]
+			description: [
+				"Prenda 2 &bSerras Mecânicas&r num Rolamento Mecânico, com um baú colado, e deixe-as varrer um círculo de árvores. A que encostar no tronco derruba a árvore inteira."
+				""
+				"Um &bImplantador&r com mudas na mão replanta. A madeira segue para o Armazém e a obra não espera mais o Lenhador voltar do almoço."
+				""
+				"&7Dica: cerque a área. Serra em movimento não sabe a diferença entre um carvalho e um cidadão curioso.&r"
+			]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "200000000104B000"
+			rewards: [
+				{
+					id: "200000000304B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000304B002"
+					item: { count: 16, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "O Lenhador ganhou um colega"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000204B001"
+					item: { count: 1, id: "create:mechanical_saw" }
+					type: "item"
+				}
+				{
+					id: "200000000204B002"
+					title: "O bosque trabalha sozinho"
+					type: "checkmark"
+				}
+			]
+			title: "Bosque mecânico"
+			x: 12.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001048000" "2000000001017000" "2000000001021000"]
+			description: [
+				"Construa a &bCabana do Ferreiro&r, se ainda não tem, e mande ao Armazém tudo o que ele gasta: ferro e &eliga de andesito&r. O Entregador leva até a bigorna."
+				""
+				"Com liga saindo da batedeira e ferro saindo da sua fundição, a &6Peça de Mestre&r deixa de ser um evento e vira encomenda. No nível 3 a mesma quantia rende o dobro."
+				""
+				"&7Dica: guarde sempre um maço de Peças. Mekanism, Ender IO, PneumaticCraft e o foguete pedem uma cada para começar.&r"
+			]
+			icon: {
+				id: "minecolonies:blockhutblacksmith"
+			}
+			id: "200000000104C000"
+			rewards: [
+				{
+					id: "200000000304C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "200000000304C002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Peça de Mestre em série"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_blacksmith"
+					criterion: ""
+					id: "200000000204C001"
+					title: "Construir a Cabana do Ferreiro"
+					type: "advancement"
+				}
+				{
+					count: 64L
+					id: "200000000204C002"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "200000000204C003"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			title: "O Ferreiro agradece"
+			x: 13.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["2000000001048000" "2000000001024000" "0B0000000000010C"]
+			description: [
+				"Um quadro de &bFabricadores Mecânicos&r 3 por 3 faz espada, peitoral e capacete de ferro até acabar o ferro. Junte 2 de cada e mande para a colônia antes da próxima invasão."
+				""
+				"A torre decide o que o guarda sabe usar: a partir do &enível 2&r ele aceita ferro, e no nível 3, diamante. Equipar bem uma torre fraca é desperdício."
+				""
+				"&7Dica: o guarda só pede equipamento melhor depois de gastar o que tem. Se ele insiste na espada velha, tenha paciência.&r"
+			]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "200000000104D000"
+			rewards: [
+				{
+					id: "200000000304D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000304D002"
+					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Muralha se defende com aço"
+			tasks: [
+				{
+					count: 2L
+					id: "200000000204D001"
+					item: { count: 1, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000204D002"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "200000000204D003"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+			]
+			title: "Arsenal da guarda"
+			x: 15.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["200000000104C000"]
+			description: [
+				"Com uma engrenagem do Create e um bloco de redstone sai a &bCabana do Mecânico&r. Na Universidade, a pesquisa é &bO que você precisa?&r: pede o Ferreiro no nível 3 e 64 redstones."
+				""
+				"No nível 2 ele monta o miolo das máquinas de Mekanism, Ender IO e Industrial Foregoing, dois pelo preço de um. A sua oficina fornece a matéria; ele devolve a peça difícil."
+				""
+				"&7Dica: esta é a ponte para os outros capítulos de máquina. Se vai montar fábrica grande, comece por ele.&r"
+			]
+			id: "200000000104E000"
+			rewards: [
+				{
+					id: "200000000304E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "200000000304E002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém que fala a sua língua"
+			tasks: [
+				{
+					id: "200000000204E001"
+					item: { count: 1, id: "minecolonies:blockhutmechanic" }
+					type: "item"
+				}
+			]
+			title: "Contrate um Mecânico"
+			x: 13.5d
+			y: 22.25d
+		}
+		{
+			dependencies: ["2000000001049000" "200000000104A000" "200000000104B000" "200000000104C000" "200000000104D000" "200000000104E000"]
+			description: [
+				"Pão, pedra, madeira, armas, Peças de Mestre: cada linha que você ligou é um pedido que nunca mais vai chegar à sua mesa."
+				""
+				"Complete pelo menos &e4&r das missões deste ramo e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r."
+				""
+				"&7Dica: daqui saem três estradas. Mekanism e companhia querem a sua energia, a magia quer as suas chapas de ouro, e a Era II quer tudo ao mesmo tempo.&r"
+			]
+			icon: {
+				id: "create:flywheel"
+			}
+			id: "200000000104F000"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					id: "200000000304F001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					exclude_from_claim_all: true
+					id: "200000000304F002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+				{
+					existence: "MAX_EP"
+					id: "200000000304F003"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Sente-se. Você merece."
+			tasks: [
+				{
+					id: "200000000204F001"
+					title: "O reino trabalha sem mim"
+					type: "checkmark"
+				}
+			]
+			title: "Um reino que anda sozinho"
+			x: 13.5d
+			y: 24.0d
+		}
+	]
+	title: "Create"
+}

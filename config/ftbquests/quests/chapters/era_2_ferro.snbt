@@ -1,0 +1,1441 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era_2_ferro"
+	group: "0A000000000000E1"
+	icon: {
+		id: "soberania:peca_de_mestre"
+	}
+	id: "0C00000000000000"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000119"]
+			description: [
+				"A vila tem muro, e muro pede pedra, aço, comida e gente. Braço não dá conta. A Era II é quando o seu reino aprende a trabalhar enquanto dorme."
+				""
+				"São seis metas, na ordem que você quiser: &benergia&r, &bduas famílias de máquina&r, &buma dimensão&r, o &bSigilo Arcano&r, a &bPrefeitura 4&r e &bdois chefes&r. O resto deste capítulo é caminho até elas."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001001000"
+			rewards: [
+				{
+					id: "0C00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C00000003001002"
+					item: { count: 32, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O reino cresce. O que o alimenta agora é máquina."
+			tasks: [
+				{
+					id: "0C00000002001001"
+					title: "Que o ferro cante"
+					type: "checkmark"
+				}
+			]
+			title: "【História】 Ferro"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Quase toda família de máquina pede uma &bPeça de Mestre&r na primeira porta. Dá para fazer à mão, mas o &bFerreiro&r da colônia faz melhor e sem reclamar."
+				""
+				"Tenha &e2 Peças&r. Cada uma abre uma família inteira, então pense antes de gastar."
+				""
+				"&7Dica: ensine a receita ao Ferreiro na cabana dele e peça pela Prancheta.&r"
+			]
+			id: "0C00000001002000"
+			rewards: [
+				{
+					id: "0C00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C00000003002002"
+					item: { count: 32, id: "create:andesite_alloy" }
+					type: "item"
+				}
+			]
+			subtitle: "Toda fábrica começa numa bigorna"
+			tasks: [
+				{
+					count: 2L
+					id: "0C00000002002001"
+					item: { count: 1, id: "soberania:peca_de_mestre" }
+					type: "item"
+				}
+			]
+			title: "【História】 Peça de Mestre"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C0000000100F000" "0C00000001012000" "0C00000001014000" "0C00000001015000" "0C00000001016000"]
+			description: [
+				"Existem muitas famílias de máquina neste mundo, e cada uma resolve quase tudo do seu jeito. Você não precisa de todas. Precisa de &eduas&r que se completem."
+				""
+				"Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001003000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "0C00000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C00000003003002"
+					item: { count: 1, id: "soberania:peca_de_mestre" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003003003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Fábrica é teimosia com telhado"
+			tasks: [
+				{
+					id: "0C00000002003001"
+					title: "O reino tem fábrica"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Duas famílias"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001018000" "0C00000001019000" "0C00000001017000" "0C0000000101A000"]
+			description: [
+				"Máquina parada é estátua. Ponha &eum gerador&r para trabalhar, seja de água, calor ou eixo, e leve a energia por cabo até onde ela é usada."
+				""
+				"&7Dica: comece pequeno e guarde sobra. Rede que vive no limite apaga na pior noite.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C00000001004000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "0C00000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003004002"
+					item: { count: 8, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Haja luz, e que ela não caia no meio do jantar"
+			tasks: [
+				{
+					count: 8L
+					id: "0C00000002004001"
+					item: { count: 1, id: "pipez:energy_pipe" }
+					title: "Oito Tubos de Energia"
+					type: "item"
+				}
+			]
+			title: "【Marco】 Energia do reino"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bSigilo Arcano&r é para a magia o que a Peça de Mestre é para a máquina. Leva Essência Arcana, lápis-lazúli, papel e um cristal médio."
+				""
+				"Faça um à mão, ou suba um &bFeiticeiro&r ao nível 2 e deixe que ele escreva por você."
+				""
+				"&7Dica: Essência Arcana cai de magos e enche os baús das torres deles.&r"
+			]
+			id: "0C00000001005000"
+			rewards: [
+				{
+					id: "0C00000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003005002"
+					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O ferro abre a porta. Isto abre a outra"
+			tasks: [
+				{
+					id: "0C00000002005001"
+					item: { count: 1, id: "soberania:sigilo_arcano" }
+					type: "item"
+				}
+			]
+			title: "【Marco】 Sigilo Arcano"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C0000000101B000" "0C0000000101C000" "0C0000000101D000" "0C0000000101E000"]
+			description: [
+				"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001006000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "0C00000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003006002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O reino tem fronteira. Você, não"
+			tasks: [
+				{
+					id: "0C00000002006001"
+					title: "Eu vi com meus olhos"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Outro céu"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C0000000100C000"]
+			description: [
+				"Suba a &bPrefeitura ao nível 4&r. O Construtor precisa estar no nível 4 antes dela, e a lista de material não é gentil."
+				""
+				"Em troca o reino comporta mais gente, e mais gente é tudo o que você vai precisar na próxima era."
+				""
+				"&7Dica: deixe o Armazém cheio de pedra, tábua e vidro antes de encomendar a obra.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C00000001007000"
+			rewards: [
+				{
+					id: "0C00000003007001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0C00000003007002"
+					item: { count: 6, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Agora com sala de espera"
+			tasks: [
+				{
+					advancement: "soberania:era2/prefeitura_4"
+					criterion: ""
+					id: "0C00000002007001"
+					title: "Prefeitura no nível 4"
+					type: "advancement"
+				}
+			]
+			title: "【Marco】 Prefeitura 4"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C0000000101F000" "0C00000001020000" "0C00000001021000" "0C00000001022000" "0C00000001023000"]
+			description: [
+				"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001008000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "0C00000003008001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "0C00000003008002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003008003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O bairro ficou mais calmo"
+			tasks: [
+				{
+					id: "0C00000002008001"
+					title: "Dois troféus na parede"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Dois a menos"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001003000" "0C00000001004000" "0C00000001005000" "0C00000001006000" "0C00000001007000" "0C00000001008000"]
+			description: [
+				"Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada."
+				""
+				"Feche as seis metas e a &6Era III: Mana&r se abre. Ferro move um reino. O que vem agora o transforma."
+				""
+				"&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r"
+			]
+			id: "0C00000001009000"
+			rewards: [
+				{
+					id: "0C00000003009001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "0C00000003009002"
+					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003009003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Do outro lado não tem parafuso"
+			tasks: [
+				{
+					id: "0C00000002009001"
+					title: "Abrir o Portão"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 O Portão"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Fábrica come minério todo dia. A &bMina&r põe um cidadão para cavar andar por andar, e o Armazém recebe tudo."
+				""
+				"Construa uma. Escolha o lugar com calma: o buraco fica."
+			]
+			hide_dependency_lines: true
+			id: "0C0000000100A000"
+			rewards: [
+				{
+					id: "0C0000000300A001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0C0000000300A002"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele desce para você não descer"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_miner"
+					criterion: ""
+					id: "0C0000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Mina"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C0000000100A000"]
+			description: [
+				"O &bFundidor&r transforma o que o mineiro traz em lingote, sem ocupar o seu forno. No nível 3 ele rende mais por minério."
+				""
+				"Construa a Fundição."
+			]
+			id: "0C0000000100B000"
+			rewards: [
+				{
+					id: "0C0000000300B001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C0000000300B002"
+					item: { count: 8, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "O cheiro do progresso"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_smeltery"
+					criterion: ""
+					id: "0C0000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Fundição"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C0000000100A000"]
+			description: [
+				"Chegue a &e25 cidadãos&r. Isso pede casa, comida variada e um motivo para ficar."
+				""
+				"&7Dica: criança só nasce se houver cama sobrando. Construa antes de precisar.&r"
+			]
+			id: "0C0000000100C000"
+			rewards: [
+				{
+					id: "0C0000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C0000000300C002"
+					item: { count: 4, id: "minecraft:white_bed" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C0000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Alguém abriu uma padaria sem te avisar"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "0C0000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Vinte e cinco almas"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C0000000100C000" "0C00000001002000"]
+			description: [
+				"O &bQuartel&r abriga guardas em quatro torres e transforma vigia em tropa. Ele pede uma Peça de Mestre, e vale cada martelada."
+				""
+				"Construa um."
+			]
+			id: "0C0000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C0000000300D002"
+					item: { count: 2, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "0C0000000300D003"
+					item: { count: 2, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+			]
+			subtitle: "Guarda sozinho é só um homem com frio"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "0C0000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Quartel"
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C0000000100D000"]
+			description: [
+				"Tenha &e8 guardas&r em serviço. Misture cavaleiro com arqueiro: um segura, o outro resolve."
+				""
+				"A caçada deste capítulo fica mais leve quando alguém cuida da casa."
+			]
+			id: "0C0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000300E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C0000000300E002"
+					item: { count: 4, id: "minecraft:shield" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C0000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Dá para fazer uma fila bonita"
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_8"
+					criterion: ""
+					id: "0C0000000200E001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Oito lanças"
+			x: 13.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"O &bInfusor Metalúrgico&r é a porta do &bMekanism&r: aço, circuitos e máquinas que dobram o que cada minério rende. Lá na frente, triplicam."
+				""
+				"Escolha esta se o seu problema é falta de metal."
+			]
+			hide_dependency_lines: true
+			id: "0C0000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000300F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C0000000300F002"
+					item: { count: 16, id: "mekanism:ingot_osmium" }
+					type: "item"
+				}
+			]
+			subtitle: "Família Mekanism"
+			tasks: [
+				{
+					id: "0C0000000200F001"
+					item: { count: 1, id: "mekanism:metallurgic_infuser" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Infusor Metalúrgico"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C0000000100F000"]
+			description: [
+				"Faça &e4 Circuitos de Controle Básicos&r e uma &bCarcaça de Aço&r no caminho que o Infusor abriu. Quase toda máquina da família começa com esses dois."
+			]
+			id: "0C00000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003010001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003010002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "O corpo e o cérebro"
+			tasks: [
+				{
+					count: 4L
+					id: "0C00000002010001"
+					item: { count: 1, id: "mekanism:basic_control_circuit" }
+					type: "item"
+				}
+				{
+					id: "0C00000002010002"
+					item: { count: 1, id: "mekanism:steel_casing" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Circuito e carcaça"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C00000001010000"]
+			description: [
+				"A &bCâmara de Enriquecimento&r tira dois pós de cada minério. O mineiro continua cavando igual, e o Armazém enche em dobro."
+			]
+			id: "0C00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003011001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003011002"
+					item: { count: 4, id: "minecraft:raw_iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003011003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Matemática que o Ferreiro aprova"
+			tasks: [
+				{
+					id: "0C00000002011001"
+					item: { count: 1, id: "mekanism:enrichment_chamber" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Um vira dois"
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"A &bBancada do Engenheiro&r abre o &bImmersive Engineering&r: moinho, forno de coque e estruturas de metal do tamanho de uma casa."
+				""
+				"Escolha esta se quer que o reino pareça uma cidade industrial de verdade."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003012001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003012002"
+					item: { count: 32, id: "immersiveengineering:treated_wood_horizontal" }
+					type: "item"
+				}
+			]
+			subtitle: "Família Immersive Engineering"
+			tasks: [
+				{
+					id: "0C00000002012001"
+					item: { count: 1, id: "immersiveengineering:workbench" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Bancada do Engenheiro"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001012000"]
+			description: [
+				"Faça &e27 Tijolos de Coque&r, empilhe num cubo de três por três e bata nele com o Martelo do Engenheiro. O forno troca carvão por &bcoque&r, que queima o dobro e vira aço, e ainda solta creosoto para tratar madeira."
+			]
+			id: "0C00000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003013001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003013002"
+					item: { count: 8, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Carvão que fez faculdade"
+			tasks: [
+				{
+					count: 27L
+					id: "0C00000002013001"
+					item: { count: 1, id: "immersiveengineering:cokebrick" }
+					type: "item"
+				}
+				{
+					id: "0C00000002013002"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Forno de coque"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"A &bFundidora de Ligas&r mistura metais que não queriam se misturar. É a entrada do &bEnder IO&r, a família dos cabos discretos e das máquinas compactas."
+				""
+				"Escolha esta se o seu problema é fio passando no meio da sala."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003014001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003014002"
+					item: { count: 16, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Família Ender IO"
+			tasks: [
+				{
+					id: "0C00000002014001"
+					item: { count: 1, id: "enderio:alloy_smelter" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Fundidora de Ligas"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"Aqui a força não é elétrica, é &bar comprimido&r. A &bVálvula&r fecha a Câmara de Pressão, onde nascem plástico, circuitos e drones que trabalham por você."
+				""
+				"Escolha esta se gosta de máquina que apita antes de explodir."
+				""
+				"&7Dica: respeite o manômetro. O amarelo é aviso, o vermelho é obra nova.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C00000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003015001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003015002"
+					item: { count: 16, id: "pneumaticcraft:ingot_iron_compressed" }
+					type: "item"
+				}
+			]
+			subtitle: "Família PneumaticCraft"
+			tasks: [
+				{
+					id: "0C00000002015001"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Válvula de pressão"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"Látex vira plástico, plástico vira máquina, máquina cuida de &bplantação e rebanho&r. A &bCâmara de Dissolução&r é onde o &bIndustrial Foregoing&r fica sério."
+				""
+				"Escolha esta se o seu problema é gente demais para alimentar."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001016000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003016001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003016002"
+					item: { count: 64, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Família Industrial Foregoing"
+			tasks: [
+				{
+					id: "0C00000002016001"
+					item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Câmara de Dissolução"
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O gerador do &bJust Dire Things&r queima carvão e entrega energia, sem multibloco nem mistério. Ele pede lingotes de ferricore e dois cristais fracos de monstro."
+				""
+				"É o jeito mais direto de acender a primeira lâmpada."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003017001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C00000003017002"
+					item: { count: 64, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Simples, quente e honesto"
+			tasks: [
+				{
+					id: "0C00000002017001"
+					item: { count: 1, id: "justdirethings:generatort1" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Gerador a carvão"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C0000000100F000"]
+			description: [
+				"O &bGerador de Calor&r tira energia de lava encostada nele, e de graça. Queimando combustível, tira mais."
+				""
+				"&7Dica: uma poça de lava no porão resolve a primeira fábrica inteira. Avise os cidadãos.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C00000001018000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003018001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C00000003018002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Lava também paga conta"
+			tasks: [
+				{
+					id: "0C00000002018001"
+					item: { count: 1, id: "mekanismgenerators:heat_generator" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Gerador de Calor"
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bAlternador&r transforma o giro do Create em eletricidade. Tudo o que você montou com eixo e engrenagem desde a Era 0 passa a alimentar as máquinas novas."
+				""
+				"Ele se monta em &bFabricadores Mecânicos&r e pede um cristal médio de monstro."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001019000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003019001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C00000003019002"
+					item: { count: 32, id: "create:shaft" }
+					type: "item"
+				}
+			]
+			subtitle: "A roda d'água arranjou outro emprego"
+			tasks: [
+				{
+					id: "0C00000002019001"
+					item: { count: 1, id: "createaddition:alternator" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Alternador"
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001012000"]
+			description: [
+				"Um &bDínamo Cinético&r mais uma &bRoda d'Água&r do Immersive Engineering, e o rio paga a conta de luz."
+				""
+				"&7Dica: até três rodas cabem no mesmo eixo. Água caindo empurra mais que água passando.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101A000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C0000000301A002"
+					item: { count: 8, id: "immersiveengineering:wirecoil_copper" }
+					type: "item"
+				}
+			]
+			subtitle: "O rio trabalha de noite"
+			tasks: [
+				{
+					id: "0C0000000201A001"
+					item: { count: 1, id: "immersiveengineering:dynamo" }
+					type: "item"
+				}
+				{
+					id: "0C0000000201A002"
+					item: { count: 1, id: "immersiveengineering:watermill" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Dínamo e roda"
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Moldura de &bpedra luminosa&r, igual à do Nether, e um &ebalde de água&r no meio. Do outro lado, ilhas no céu, bichos alados e masmorras de três metais."
+				""
+				"&7Dica: cair de lá te devolve ao mundo de cima, com toda a altura incluída. Leve paraquedas ou reza.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101B000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301B001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C0000000301B002"
+					item: { count: 16, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			subtitle: "Olhe para baixo só uma vez"
+			tasks: [
+				{
+					dimension: "aether:the_aether"
+					id: "0C0000000201B001"
+					type: "dimension"
+				}
+			]
+			title: "[Mundo] Aether"
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Faça uma moldura de &btijolos de pedra&r e use nela o &bCatalisador&r, que leva cobre, pedra e uma pérola do End."
+				""
+				"Embaixo há uma floresta que nunca viu sol, metais próprios e moradores que acham você colorido demais."
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101C000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301C001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C0000000301C002"
+					item: { count: 16, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+			]
+			subtitle: "O porão tem porão"
+			tasks: [
+				{
+					dimension: "undergarden:undergarden"
+					id: "0C0000000201C001"
+					type: "dimension"
+				}
+			]
+			title: "[Mundo] Undergarden"
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Jogue uma &bPérola do End&r numa &bcolmeia&r. É isso. Você entra numa terra inteira de abelhas, mel e boas maneiras."
+				""
+				"&7Dica: não roube mel na casa delas. A rainha tem memória longa e ferrão curto.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101D000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301D001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0C0000000301D002"
+					item: { count: 8, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Tire os sapatos, o chão é mel"
+			tasks: [
+				{
+					dimension: "the_bumblezone:the_bumblezone"
+					id: "0C0000000201D001"
+					type: "dimension"
+				}
+			]
+			title: "[Mundo] Bumblezone"
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Uma terra de luz de estrela, com chefes próprios e caminho mais longo que os outros: a passagem usa &bPedra do Vazio Cinzelada&r e o &bOrbe da Profecia&r."
+				""
+				"Deixe esta para quando as outras parecerem fáceis."
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101E000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C0000000301E002"
+					item: { count: 16, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C0000000301E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Onde a noite não pede licença"
+			tasks: [
+				{
+					dimension: "eternal_starlight:starlight"
+					id: "0C0000000201E001"
+					type: "dimension"
+				}
+			]
+			title: "[Mundo] Eternal Starlight"
+			x: 12.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000" "0B00000000000118"]
+			description: [
+				"Na &bFloresta do Crepúsculo&r, procure um pátio de pedra cercado por muro baixo. A &bNaga&r corre em círculos e quebra o que encosta."
+				""
+				"É a primeira porta daquela terra: sem a escama dela, o resto da floresta não te deixa entrar."
+				""
+				"&7Dica: ela perde o rumo quando bate num escudo. Bata nela nessa hora.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C0000000101F000"
+			optional: true
+			rewards: [
+				{
+					id: "0C0000000301F001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C0000000301F002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Comprida, brava e apaixonada por jardins"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_naga"
+					criterion: ""
+					id: "0C0000000201F001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Naga"
+			x: 15.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C0000000101F000"]
+			description: [
+				"A &bTorre do Lich&r se vê de longe. Suba, limpe os andares e vá até o topo."
+				""
+				"Ele começa atrás de escudos que espada nenhuma fura: &erebata os projéteis dele de volta&r. Depois é briga comum, contra alguém que já morreu uma vez e não gostou."
+			]
+			id: "0C00000001020000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003020001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C00000003020002"
+					item: { count: 16, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003020003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ele mora na cobertura"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_lich"
+					criterion: ""
+					id: "0C00000002020001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] O Lich"
+			x: 15.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Numa câmara fechada, bem fundo, uma armadura espera ajoelhada. Ela acorda quando você chega perto, e o machado dela decide discussões."
+				""
+				"De frente nada entra. Espere o golpe pesado e acerte &epelas costas&r enquanto ela puxa o machado do chão."
+				""
+				"&7Dica: a Bússola do Explorador aponta para a câmara.&r"
+			]
+			hide_dependency_lines: true
+			id: "0C00000001021000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003021001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C00000003021002"
+					item: { count: 4, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003021003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "A armadura não está vazia"
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+					criterion: ""
+					id: "0C00000002021001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Ferrous Wroughtnaut"
+			x: 16.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Nas terras geladas dorme um monte de pelo do tamanho de uma casa, abraçado num &bcristal de gelo&r. Dá para levar o cristal e correr. Muita gente tentou."
+				""
+				"Derrote o &bFrostmaw&r. Leve fogo e não fique parado na frente do sopro."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001022000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003022001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0C00000003022002"
+					item: { count: 8, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003022003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Não acorde quem dorme na neve"
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_frostmaw"
+					criterion: ""
+					id: "0C00000002022001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Frostmaw"
+			x: 18.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000" "0B00000000000116"]
+			description: [
+				"No Nether, dentro da &bForja das Almas&r, há uma coisa de metal, magma e rancor. É a luta mais dura deste capítulo."
+				""
+				"Quem volta traz matéria-prima para equipamento de outra era. Vá em grupo, com resistência a fogo e um Obelisco perto do portal."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001023000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003023001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "0C00000003023002"
+					item: { count: 4, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003023003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Uma máquina de guerra que ninguém desligou"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_monstrosity"
+					criterion: ""
+					id: "0C00000002023001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Monstruosidade de Netherita"
+			x: 19.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Junte &e8 Essências Arcanas&r. Magos errantes, torres e bibliotecas em ruína guardam o bastante."
+				""
+				"Quatro vão para o Sigilo. As outras você vai agradecer por ter."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001024000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003024001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C00000003024002"
+					item: { count: 16, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			subtitle: "O pó que sobra de quem sabia demais"
+			tasks: [
+				{
+					count: 8L
+					id: "0C00000002024001"
+					item: { count: 1, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Essência Arcana"
+			x: 22.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001005000"]
+			description: [
+				"Gaste um Sigilo no &bLivro de Feitiços de Aprendiz&r. Ele aceita glifos mais fortes e aguenta frases mais longas."
+				""
+				"É a escola do &bArs Nouveau&r passando de curiosidade a ofício."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001025000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003025001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003025002"
+					item: { count: 16, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C00000003025003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O novato ficou no volume um"
+			tasks: [
+				{
+					id: "0C00000002025001"
+					item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Livro de Aprendiz"
+			x: 24.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0C00000001005000"]
+			description: [
+				"O outro jeito de gastar um Sigilo. O &bInfusor de Sangue&r é a entrada do &bEvilCraft&r, onde a tinta é vermelha e o livro não tem capítulo de ética."
+			]
+			hide_dependency_lines: true
+			id: "0C00000001026000"
+			optional: true
+			rewards: [
+				{
+					id: "0C00000003026001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "0C00000003026002"
+					item: { count: 16, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Pergunte menos, limpe mais"
+			tasks: [
+				{
+					id: "0C00000002026001"
+					item: { count: 1, id: "evilcraft:blood_infuser" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Infusor de Sangue"
+			x: 25.5d
+			y: 8.5d
+		}
+	]
+	title: "Era II: Ferro"
+}

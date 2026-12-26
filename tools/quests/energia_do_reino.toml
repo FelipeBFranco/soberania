@@ -1,0 +1,375 @@
+titulo = "Energia do reino"
+grupo = "pilares"
+icone = "powah:crystal_niotic"
+ordem = 25
+prefixo = "42"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Fornalhas que dão troco ──
+[[q]]
+nome = "cobre"
+ramo = "Fornalhas"
+titulo = "Gerador de Cobre"
+sub = "Uma fornalha com ambição"
+texto = [
+  "Sete lingotes de cobre, uma fornalha e um bloco de redstone. O &bGerador de Cobre&r queima carvão, lenha, o que você tiver, e devolve energia aos blocos encostados nele.",
+  "",
+  "É pouco, e é tudo de que a primeira máquina do reino precisa. Cada gerador seguinte leva o anterior dentro, então nada aqui vira lixo.",
+  "",
+  "&7Dica: encoste um Tubo de Energia do Pipez e leve a luz para onde quiser.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item generatorgalore:copper_generator"]
+premios = ["xp 50", "item minecraft:coal 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "ferro_e_ouro"
+ramo = "Fornalhas"
+titulo = "Ferro, depois ouro"
+sub = "O dobro, e o dobro de novo"
+texto = [
+  "O &bGerador de Ferro&r nasce do de cobre e rende o dobro. O de &bOuro&r nasce do de ferro e dobra outra vez, gastando menos lenha.",
+  "",
+  "Se o gerador já está no chão e ligado, há &bMelhorias&r que se aplicam nele ali mesmo, sem desmontar a sala.",
+]
+depende = ["cobre"]
+tarefas = ["item generatorgalore:gold_generator"]
+premios = ["xp 60", "item minecraft:redstone_block 4"]
+
+[[q]]
+nome = "cozinha_eletrica"
+ramo = "Fornalhas"
+titulo = "Gerador Culinário"
+sub = "Sobrou bolo? Sobrou luz."
+texto = [
+  "Este come &bcomida&r. Quanto mais a comida enche a barriga, mais energia sai, e a colônia produz batata mais depressa do que o povo mastiga.",
+  "",
+  "É o destino honesto daquele baú de cenouras que ninguém admite ter plantado.",
+]
+depende = ["ferro_e_ouro"]
+tarefas = ["item generatorgalore:culinary_generator"]
+premios = ["xp 60", "item minecraft:bread 32"]
+opcional = true
+
+[[q]]
+nome = "obsidiana"
+ramo = "Fornalhas"
+titulo = "Gerador de Obsidiana"
+sub = "Pesado, escuro e com fome moderada"
+texto = [
+  "Um gerador de &bDiamante&r cercado de &bObsidiana&r. Queima devagar e entrega oito vezes o que o de ferro entregava.",
+  "",
+  "Dele saem os ramos estranhos da família: o &bMagmático&r, que bebe lava, o de &bEncantamentos&r, que lê livros até o fim, e o de &bEnder&r.",
+]
+depende = ["ferro_e_ouro"]
+tarefas = ["item generatorgalore:obsidian_generator"]
+premios = ["xp 75", "item minecraft:obsidian 16", "trouxa"]
+
+[[q]]
+nome = "magmatico"
+ramo = "Fornalhas"
+titulo = "Gerador Magmático"
+sub = "Lava no copo, por favor"
+texto = [
+  "Leve &blava&r por cano até ele e esqueça a carvoaria. O Nether tem um oceano inteiro disso, e ninguém lá pediu recibo.",
+  "",
+  "&7Dica: uma bomba no Nether e um tanque de ender resolvem o abastecimento da cidade.&r",
+]
+depende = ["obsidiana"]
+tarefas = ["item generatorgalore:magmatic_generator"]
+premios = ["xp 75", "item minecraft:lava_bucket"]
+opcional = true
+
+[[q]]
+nome = "estrela_acesa"
+ramo = "Fornalhas"
+titulo = "Gerador de Estrela do Nether"
+sub = "Queimar troféu também é um jeito"
+era = 3
+texto = [
+  "O topo da família come &bEstrelas do Nether&r, e uma só dura muito. A energia que sai dele faz os outros geradores parecerem velas de aniversário.",
+  "",
+  "Vale quando matar Wither virou rotina. Até lá, a estrela rende mais num Sinalizador.",
+]
+depende = ["obsidiana"]
+tarefas = ["item generatorgalore:netherstar_generator"]
+sem_receita = "sobe do Gerador de Netherita"
+premios = ["xp 125", "item minecraft:soul_sand 16", "bolsa"]
+opcional = true
+
+# ── Powah ──
+[[q]]
+nome = "pasta"
+ramo = "Powah"
+titulo = "Pasta Dielétrica"
+sub = "Barro, carvão e um balde de coragem"
+texto = [
+  "Carvão, argila e um &ebalde de lava&r viram &bPasta Dielétrica&r. Com ela se fazem hastes, capacitores e o &bInvólucro Dielétrico&r, que está dentro de tudo o que é do Powah.",
+  "",
+  "Pasta e um livro dão o manual do mod, em inglês, mas com figuras.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item powah:dielectric_paste 16", "item powah:dielectric_casing"]
+premios = ["xp 50", "item minecraft:clay_ball 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "termo"
+ramo = "Powah"
+titulo = "Gerador Térmico"
+sub = "Sente em cima do calor e tome água"
+texto = [
+  "O &bGerador Térmico&r fica &eem cima&r de algo quente, como lava, e precisa de &eágua&r dentro para funcionar. Não gasta a lava. Só a água, aos poucos.",
+  "",
+  "É a primeira energia do reino que não pede lenha nem gente.",
+]
+depende = ["pasta"]
+tarefas = ["item powah:thermo_generator_starter"]
+premios = ["xp 60", "item minecraft:lava_bucket"]
+
+[[q]]
+nome = "sol"
+ramo = "Powah"
+titulo = "Painel Solar"
+sub = "O patrão de folga à noite"
+texto = [
+  "O &bPainel Solar&r rende enquanto vê o céu. Qualquer bloco em cima dele acaba com a festa.",
+  "",
+  "Cubra o telhado do Armazém, guarde a sobra numa &bCélula de Energia&r e a cidade atravessa a noite acesa.",
+  "",
+  "&7Dica: uma Lente de Ender aplicada no painel faz ele enxergar através dos blocos.&r",
+]
+depende = ["pasta"]
+tarefas = ["item powah:solar_panel_starter 4"]
+premios = ["xp 60", "item minecraft:glass 32"]
+opcional = true
+
+[[q]]
+nome = "celula"
+ramo = "Powah"
+titulo = "Célula de Energia"
+sub = "O celeiro da luz"
+texto = [
+  "Ferro, capacitores e um invólucro. A &bCélula de Energia&r guarda o que os geradores fazem de sobra e devolve quando a conta aperta.",
+  "",
+  "Reino sem reserva apaga no meio da invasão. Os níveis seguintes da célula reaproveitam a anterior.",
+]
+depende = ["pasta"]
+tarefas = ["item powah:energy_cell_starter"]
+premios = ["xp 60", "item minecraft:redstone_block 4"]
+
+[[q]]
+nome = "orbe"
+ramo = "Powah"
+titulo = "Orbe Energizante"
+sub = "O raio aprendeu a ter pontaria"
+texto = [
+  "O coração do Powah pede um &6Sigilo Arcano&r. O &bOrbe&r não usa energia: quem usa são as &bHastes Energizantes&r em volta dele, a até quatro blocos de distância, cada uma sobre um cabo ou uma célula.",
+  "",
+  "Ponha os itens no Orbe e deixe as hastes atirarem. Mais hastes, mais depressa.",
+  "",
+  "&7Dica: a Chave Inglesa do mod, no modo de ligação, liga haste e Orbe à mão.&r",
+]
+depende = ["celula", "era_2_ferro:sigilo"]
+tarefas = ["item powah:energizing_orb", "item powah:energizing_rod_starter 2"]
+premios = ["xp 125", "item minecraft:quartz 32", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "aco_energizado"
+ramo = "Powah"
+titulo = "Aço Energizado"
+sub = "Ferro e ouro, apresentados com violência"
+texto = [
+  "Um lingote de &eferro&r e um de &eouro&r no Orbe, juntos. O raio faz a apresentação e sai &bAço Energizado&r.",
+  "",
+  "Com ele, geradores, painéis e células sobem para o nível &bEndurecido&r.",
+]
+depende = ["orbe"]
+tarefas = ["item powah:steel_energized 16"]
+premios = ["xp 75", "item minecraft:gold_ingot 16"]
+
+[[q]]
+nome = "cristais"
+ramo = "Powah"
+titulo = "Três cristais"
+sub = "Blaze, diamante e esmeralda, nessa ordem"
+texto = [
+  "O mesmo Orbe dá os cristais dos níveis seguintes. Vara de blaze vira cristal &bFlamejante&r, diamante vira &bNiótico&r, esmeralda vira &bVibrante&r.",
+  "",
+  "Cada um é um degrau inteiro de geradores e células. Deixe um baú alimentando o Orbe e vá cuidar da vida.",
+]
+depende = ["aco_energizado"]
+tarefas = ["item powah:crystal_blazing 4", "item powah:crystal_niotic 4", "item powah:crystal_spirited 4"]
+premios = ["xp 100", "item minecraft:blaze_rod 8", "trouxa"]
+
+[[q]]
+nome = "uraninita"
+ramo = "Powah"
+titulo = "Uraninita"
+sub = "Brilha no escuro. Não lamba."
+texto = [
+  "Um minério verde que aparece fundo, em veios de um a cinco blocos. Os &bdensos&r ficam abaixo da camada 0, e picareta de ferro já basta.",
+  "",
+  "É o combustível do reator do Powah. Passe o minério pelo Orbe para tirar mais de cada bloco.",
+]
+depende = ["pasta"]
+tarefas = ["item powah:uraninite 16"]
+premios = ["xp 60", "item minecraft:iron_pickaxe"]
+
+[[q]]
+nome = "reator_powah"
+ramo = "Powah"
+titulo = "Reator do Powah"
+sub = "Trinta e seis blocos e nenhuma planta baixa"
+texto = [
+  "Junte &e36 blocos de Reator&r do mesmo nível na mão e ponha um no chão, numa área livre de 3 por 3 com 4 de altura. Ele se ergue sozinho.",
+  "",
+  "Queima &bUraninita&r e pede refrigeração: água no tanque e, se quiser caprichar, &bGelo Seco&r. É a fonte que sustenta uma cidade inteira de máquinas.",
+]
+depende = ["uraninita", "aco_energizado"]
+tarefas = ["item powah:reactor_starter 36"]
+premios = ["xp 150", "item minecraft:blue_ice 16", "bolsa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "nitro"
+ramo = "Powah"
+titulo = "Cristal de Nitro"
+sub = "O último degrau tem estrela"
+era = 3
+texto = [
+  "Estrela do Nether, dois blocos de redstone e um &ebloco&r de Cristal Flamejante no Orbe. O raio demora e o resultado é o &bCristal de Nitro&r, topo da escada do Powah.",
+  "",
+  "Ponha mais hastes, e melhores, antes de tentar. Com as iniciais, dá tempo de plantar uma floresta.",
+]
+depende = ["cristais"]
+tarefas = ["item powah:crystal_nitro 4"]
+premios = ["xp 150", "item minecraft:nether_star", "bolsa"]
+opcional = true
+
+# ── Rede ──
+[[q]]
+nome = "medidor"
+ramo = "Rede"
+titulo = "Medidor de energia"
+sub = "O que não se mede, apaga"
+texto = [
+  "Um &bMedidor de energia&r no meio do cabo mostra quanto passa por ali. Um de cada lado da sala conta quem produz e quem só come.",
+  "",
+  "Todo reino descobre, cedo ou tarde, qual máquina estava roubando a luz da escola.",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item energymeter:meter"]
+premios = ["xp 50", "item minecraft:comparator 4"]
+opcional = true
+
+[[q]]
+nome = "flux"
+ramo = "Rede"
+titulo = "Flux"
+sub = "Redstone prensada contra o fundo do mundo"
+texto = [
+  "Desça até a &brocha-mãe&r. Deixe um bloco de ar em cima dela, uma &eobsidiana&r sobre o vão e jogue &eredstone&r no buraco. Agora dê um soco na obsidiana.",
+  "",
+  "A pancada prensa tudo e a redstone vira &bFlux&r. Às vezes a obsidiana não aguenta e vira pedregulho; leve algumas.",
+  "",
+  "&7Dica: um Bloco de Flux no lugar da rocha-mãe faz o mesmo serviço. Traga a oficina para casa.&r",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item fluxnetworks:flux_dust 32"]
+sem_receita = "redstone prensada entre a rocha-mãe e a obsidiana"
+premios = ["xp 75", "item minecraft:obsidian 8"]
+forma = "hexagon"
+
+[[q]]
+nome = "plugue_e_ponto"
+ramo = "Rede"
+titulo = "Plugue e Ponto"
+sub = "Cabo é coisa de quem não tem Flux"
+texto = [
+  "O &bPlugue de Flux&r engole a energia do bloco encostado nele. O &bPonto de Flux&r cospe do outro lado, a qualquer distância. Os dois precisam estar na &emesma rede&r, que você cria na janela de qualquer um deles.",
+  "",
+  "A usina pode morar no Nether e a luz, no quarto do rei. Compartilhe a rede com o grupo na aba de membros.",
+]
+depende = ["flux"]
+tarefas = ["item fluxnetworks:flux_plug", "item fluxnetworks:flux_point"]
+premios = ["xp 100", "item minecraft:ender_eye 4", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "controlador_flux"
+ramo = "Rede"
+titulo = "Controlador de Flux"
+sub = "Ferramenta que se carrega no seu bolso"
+texto = [
+  "Um &bControlador de Flux&r por rede liga o &bcarregamento sem fio&r: o que você veste e segura se enche de energia enquanto a rede tiver o que dar.",
+  "",
+  "Escolha na janela dele quais partes do inventário recebem. Broca, mochila a jato e escudo param de morrer no meio do serviço.",
+]
+depende = ["plugue_e_ponto"]
+tarefas = ["item fluxnetworks:flux_controller"]
+premios = ["xp 100", "item minecraft:redstone_block 8", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "deposito_flux"
+ramo = "Rede"
+titulo = "Armazenamento de Flux"
+sub = "Uma caixa-d'água para raios"
+texto = [
+  "O &bArmazenamento Básico de Flux&r guarda dois milhões de unidades direto na rede, sem cabo. Os maiores, Hercúleo e Gigantesco, guardam muito mais.",
+  "",
+  "Ponha um e pare de perder o que os painéis fazem ao meio-dia.",
+]
+depende = ["plugue_e_ponto"]
+tarefas = ["item fluxnetworks:basic_flux_storage"]
+premios = ["xp 75", "item minecraft:glass_pane 16"]
+opcional = true
+
+# ── Reator ──
+[[q]]
+nome = "grafite"
+ramo = "Reator"
+titulo = "Grafite e urânio"
+sub = "Lápis de um lado, juízo do outro"
+texto = [
+  "Asse carvão para ter &bBarras de Grafite&r e fure o fundo do mundo atrás de &burânio&r. Os dois são o começo do Extreme Reactors.",
+  "",
+  "Urânio serve de combustível e entra nas &bBarras de Combustível&r. Junte bastante antes de erguer a primeira parede.",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item bigreactors:graphite_ingot 32", "item mekanism:ingot_uranium 8"]
+premios = ["xp 60", "item minecraft:iron_ingot 32"]
+
+[[q]]
+nome = "reator_basico"
+ramo = "Reator"
+titulo = "O primeiro reator"
+sub = "Três por três por três, e um pouco de fé"
+texto = [
+  "O controlador pede uma &6Peça de Mestre&r. O menor reator é um cubo de 3: revestimento em toda a volta, uma &bBarra de Combustível&r no centro e uma &bHaste de Controle&r logo acima dela.",
+  "",
+  "Nas paredes, o &bControlador&r, uma &bPorta de Acesso de Sólidos&r em modo de entrada, por onde vai o urânio, e uma &bSaída de Energia&r ativa.",
+  "",
+  "&7Dica: se ele não se formar, clique num bloco com o botão direito. Ele diz o que está errado.&r",
+]
+depende = ["grafite", "era_2_ferro:peca_de_mestre"]
+tarefas = [
+  "item bigreactors:basic_reactorcontroller",
+  "item bigreactors:basic_reactorcasing 22",
+  "item bigreactors:basic_reactorfuelrod",
+  "item bigreactors:basic_reactorcontrolrod",
+  "item bigreactors:basic_reactorsolidaccessport",
+  "item bigreactors:basic_reactorpowertapfe_active",
+]
+premios = ["xp 200", "item mekanism:ingot_uranium 8", "bolsa"]
+forma = "gear"
+tamanho = 1.6

@@ -1,0 +1,347 @@
+titulo = "Ender IO"
+grupo = "pilares"
+icone = "enderio:vibrant_crystal"
+ordem = 28
+prefixo = "45"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Oficina ──
+[[q]]
+nome = "graos"
+ramo = "Oficina"
+titulo = "Grãos do Infinito"
+sub = "Pôr fogo no chão, com método"
+texto = [
+  "Desça até a camada da &bardósia&r ou da rocha-mãe e acenda &efogo&r em cima dela com pederneira. Quando a chama apaga, sobra um pó escuro: são os &bGrãos do Infinito&r.",
+  "",
+  "Na rocha-mãe rende mais e quase sempre. Na ardósia, menos da metade das vezes, e o bloco vira pedregulho.",
+  "",
+  "&7Dica: só funciona na Superfície. Não adianta queimar o chão do Nether, ele já está acostumado.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item enderio:grains_of_infinity 16"]
+sem_receita = "fogo aceso sobre rocha-mãe ou ardósia"
+premios = ["xp 50", "item minecraft:flint_and_steel"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "chassi"
+ramo = "Oficina"
+titulo = "Chassis do Vazio"
+sub = "Uma caixa cheia de nada, na medida certa"
+texto = [
+  "Ferro nos lados e grãos nos cantos fazem o &bChassis do Vazio&r, o corpo de quase toda máquina do mod.",
+  "",
+  "Com ele, uma fornalha e obsidiana, o &bGerador Stirling&r queima carvão e dá a primeira energia. É feio e funciona.",
+]
+depende = ["graos"]
+tarefas = ["item enderio:void_chassis 2", "item enderio:stirling_generator"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:coal 64"]
+
+[[q]]
+nome = "fundicao"
+ramo = "Oficina"
+titulo = "Fundição de Ligas"
+sub = "Três entradas, nenhuma desculpa"
+texto = [
+  "Pede uma &6Peça de Mestre&r e abre o mod inteiro. Três metais entram, uma liga sai, e cada liga tem um serviço.",
+  "",
+  "Vem com um seletor: só ligas, só forno comum ou os dois. Deixe em ligas, a menos que goste de surpresa.",
+]
+depende = ["chassi", "era_2_ferro:peca_de_mestre"]
+tarefas = ["item enderio:alloy_smelter"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:gold_ingot 16", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "aco_sombrio"
+ramo = "Oficina"
+titulo = "Aço Sombrio"
+sub = "Ferro, carvão e má companhia"
+texto = [
+  "Um ferro, um pó de carvão e uma obsidiana. Sai o &bAço Sombrio&r, que uma explosão não arranha.",
+  "",
+  "Vira espada, asa de planador, bigorna que não quebra e a carcaça das máquinas maiores.",
+]
+depende = ["fundicao"]
+tarefas = ["item enderio:dark_steel_ingot 8"]
+premios = ["xp 60", "item minecraft:obsidian 16"]
+
+[[q]]
+nome = "ligas"
+ramo = "Oficina"
+titulo = "Energética e Vibrante"
+sub = "Uma zumbe, a outra canta"
+texto = [
+  "Ouro, redstone e &bLiga Condutora&r dão a &bLiga Energética&r. Ela com pérola do End e pó de pedra luminosa dá a &bLiga Vibrante&r.",
+  "",
+  "São o sangue dos capacitores bons e dos condutores rápidos. Faça de baciada.",
+]
+depende = ["fundicao"]
+tarefas = ["item enderio:energetic_alloy_ingot 8", "item enderio:vibrant_alloy_ingot 4"]
+premios = ["xp 75", "item minecraft:glowstone_dust 16"]
+
+[[q]]
+nome = "capacitor"
+ramo = "Oficina"
+titulo = "Capacitores"
+sub = "A máquina só anda com um dentro"
+texto = [
+  "Quase nada do Ender IO liga sem um &bcapacitor&r no espaço dele. O básico faz funcionar, o de &bCamada Dupla&r faz correr e o &bOctádico&r faz voar.",
+  "",
+  "&7Dica: baús de ruína guardam Capacitores de Saque com poderes próprios. Um deles pode ser melhor que qualquer um da bancada.&r",
+]
+depende = ["ligas"]
+tarefas = ["item enderio:double_layer_capacitor 2", "item enderio:octadic_capacitor"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:glowstone 8", "trouxa"]
+
+[[q]]
+nome = "sag"
+ramo = "Oficina"
+titulo = "Triturador SAG"
+sub = "Um tambor com bolas de aço"
+texto = [
+  "O &bTriturador SAG&r mói minério em pó e às vezes joga um subproduto de brinde. Ponha uma &bbola de moagem&r dentro e o brinde vem mais vezes.",
+  "",
+  "É a trituração mais compacta do reino: uma máquina, um cabo, uma saída.",
+]
+depende = ["fundicao"]
+tarefas = ["item enderio:sag_mill"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:raw_iron 32"]
+
+# ── Condutores ──
+[[q]]
+nome = "aglomerante"
+ramo = "Condutores"
+titulo = "Aglomerante de Condutor"
+sub = "A cola de toda a fiação"
+texto = [
+  "Cascalho, areia e argila viram um composto; o forno faz o resto. Com &bAglomerante&r e a liga certa se fazem &bcondutores&r de energia, itens, fluidos e redstone.",
+  "",
+  "Todos passam pelo &emesmo bloco&r. Quatro redes, um buraco na parede.",
+]
+depende = ["fundicao"]
+tarefas = ["item enderio:conduit_binder 32"]
+premios = ["xp 60", "item minecraft:gravel 32"]
+forma = "hexagon"
+
+[[q]]
+nome = "fachada"
+ramo = "Condutores"
+titulo = "Fachada de Condutor"
+sub = "O que os olhos não veem"
+texto = [
+  "Pinte uma &bFachada&r com o bloco que quiser na &bMáquina de Pintura&r e ponha por cima do condutor. A parede continua parede, e a fábrica some dentro dela.",
+  "",
+  "O decorador do reino chora de alegria. É a primeira vez.",
+]
+depende = ["aglomerante"]
+tarefas = ["item enderio:conduit_facade 4", "item enderio:painting_machine"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:stone_bricks 64"]
+opcional = true
+
+[[q]]
+nome = "banco"
+ramo = "Condutores"
+titulo = "Banco de Capacitores"
+sub = "Cresce de lado e guarda calado"
+texto = [
+  "Blocos de &bBanco de Capacitores&r encostados viram um só, com a soma de todos. Clique para escolher o que cada lado faz: entra, sai ou os dois.",
+  "",
+  "A reserva do reino pode ser uma coluna inteira na praça. Com o medidor na cara, vira relógio.",
+]
+depende = ["capacitor"]
+tarefas = ["avanco enderio:place_capacitor_bank | Colocar um Banco de Capacitores"]
+premios = ["xp 75", "item minecraft:redstone_block 8"]
+icone = "enderio:basic_capacitor_bank"
+
+# ── Viagem ──
+[[q]]
+nome = "ancora"
+ramo = "Viagem"
+titulo = "Âncora de Viagem"
+sub = "Pule para lá olhando para lá"
+texto = [
+  "Um &bCristal Pulsante&r, ferro e aglomerante. Suba numa &bÂncora&r, olhe para outra que esteja à vista e &epule&r: você já chegou.",
+  "",
+  "Ponha uma no pé e uma no alto de cada torre. O elevador do reino custa um diamante e não toca musiquinha.",
+]
+depende = ["aglomerante"]
+tarefas = ["item enderio:travel_anchor 2"]
+premios = ["xp 75", "item minecraft:ender_pearl 8"]
+
+[[q]]
+nome = "cajado"
+ramo = "Viagem"
+titulo = "Cajado de Viagem"
+sub = "A âncora mora na sua mão"
+texto = [
+  "Um &bCristal do Ender&r em dois lingotes de Aço Sombrio. Carregado, o &bCajado&r pula entre âncoras de longe, e &eagachado&r avança alguns blocos para onde você olha.",
+  "",
+  "O cristal nasce no Vinculador, com a alma de um &eenderman&r e um Cristal Vibrante.",
+]
+depende = ["ancora", "vinculador"]
+tarefas = ["item enderio:staff_of_travelling"]
+premios = ["xp 125", "item minecraft:ender_pearl 16", "bolsa"]
+forma = "hexagon"
+
+# ── Almas ──
+[[q]]
+nome = "almario"
+ramo = "Almas"
+titulo = "Lingote de Almário"
+sub = "Areia que geme e ouro que ouve"
+texto = [
+  "&eAreia das almas&r e ouro na Fundição dão o &bAlmário&r. Com ele, correntes e quartzo sai o &bChassis de Almas&r, o corpo das máquinas mais estranhas.",
+  "",
+  "Se ouvir sussurros vindo do baú, é normal. Se responderem, feche o baú.",
+]
+depende = ["fundicao"]
+tarefas = ["item enderio:soularium_ingot 8", "item enderio:ensouled_chassis"]
+premios = ["xp 60", "item minecraft:soul_sand 32"]
+
+[[q]]
+nome = "frasco"
+ramo = "Almas"
+titulo = "Frasco de Alma"
+sub = "Cabe um zumbi inteiro, sem dobrar"
+texto = [
+  "Clique com o &bFrasco&r num monstro ou bicho e ele vai morar lá dentro. Clique no chão e ele sai, um pouco ofendido.",
+  "",
+  "Serve para mudar vaca de pasto e para alimentar o Vinculador de Almas. Chefe não cabe. Tentaram.",
+]
+depende = ["almario"]
+tarefas = ["item enderio:soul_vial 4"]
+premios = ["xp 60", "item minecraft:glass_bottle 8"]
+
+[[q]]
+nome = "fatiar"
+ramo = "Almas"
+titulo = "Fatiar e Emendar"
+sub = "O dentista do submundo"
+texto = [
+  "Cabeça de monstro, almário e grade de ferro. Com um &emachado&r e uma &etesoura&r dentro, a máquina junta cabeça, silício e redstone em peças que &epensam&r.",
+  "",
+  "A mais pedida é o &bControlador Lógico Z&r. É um zumbi decidindo por você. Não conte ao povo.",
+]
+depende = ["almario", "ligas"]
+tarefas = ["item enderio:slice_and_splice", "item enderio:z_logic_controller"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:rotten_flesh 32", "trouxa"]
+
+[[q]]
+nome = "vinculador"
+ramo = "Almas"
+titulo = "Vinculador de Almas"
+sub = "Assina-se com um Frasco"
+texto = [
+  "Ponha um &bFrasco cheio&r, um item e um pouco da sua experiência. A alma passa para o item e o frasco volta vazio.",
+  "",
+  "Alma de enderman num Cristal Vibrante dá o &bCristal do Ender&r. Alma num gerador quebrado diz o que ele vai gerar.",
+]
+depende = ["frasco", "fatiar"]
+tarefas = ["item enderio:soul_binder", "item enderio:ender_crystal"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:experience_bottle 16", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "gerador_quebrado"
+ramo = "Almas"
+titulo = "Gerador Quebrado"
+sub = "Quebrou, mas lembra de tudo"
+texto = [
+  "Quebre um &bgerador de monstros&r de masmorra e guarde o que cair. O &bGerador Quebrado&r ainda sabe que bicho fazia.",
+  "",
+  "Com vinculação, dá para trocar a alma dele por outra que você tenha no Frasco.",
+]
+depende = ["vinculador"]
+tarefas = ["item enderio:broken_spawner"]
+sem_receita = "cai ao quebrar um gerador de monstros"
+premios = ["xp 100", "item minecraft:torch 64"]
+
+[[q]]
+nome = "gerador_energizado"
+ramo = "Almas"
+titulo = "Gerador Energizado"
+sub = "Monstro com hora marcada"
+texto = [
+  "Junte o Gerador Quebrado ao Chassis de Almas e a dois &bCristais Vibrantes&r. O &bGerador Energizado&r trabalha com eletricidade, sem precisar de você por perto o tempo todo.",
+  "",
+  "&7Dica: os chefes e as criaturas do Tensura não se deixam gerar. EP ainda se conquista a pé.&r",
+]
+depende = ["gerador_quebrado"]
+tarefas = ["item enderio:powered_spawner"]
+premios = ["xp 150", "item minecraft:bone 32", "bolsa"]
+forma = "hexagon"
+
+[[q]]
+nome = "estacao_agricola"
+ramo = "Almas"
+titulo = "Estação Agrícola"
+sub = "Uma fazenda com um só empregado, e ele é uma caixa"
+texto = [
+  "A &bEstação Agrícola&r ara, planta, colhe e corta árvore em volta dela. Dê sementes, ferramentas e energia, e venha buscar o resultado.",
+  "",
+  "Junte ao Refeitório da colônia por um condutor de itens e o cozinheiro nunca mais vai ao campo.",
+]
+depende = ["fatiar"]
+tarefas = ["item enderio:farming_station"]
+premios = ["xp 100", "item minecraft:bone_block 8", "trouxa"]
+opcional = true
+
+# ── Conforto ──
+[[q]]
+nome = "experiencia"
+ramo = "Conforto"
+titulo = "Obelisco de XP"
+sub = "Poupança com juros morais"
+texto = [
+  "Guarde os seus níveis no &bObelisco&r antes de descer para uma luta e retire na volta. Morrer passa a custar só o orgulho.",
+  "",
+  "É também o caixa do Vinculador e do Encantador, que cobram em experiência.",
+]
+depende = ["almario", "ligas"]
+tarefas = ["item enderio:xp_obelisk"]
+premios = ["xp 100", "item minecraft:experience_bottle 16"]
+opcional = true
+
+[[q]]
+nome = "encantador"
+ramo = "Conforto"
+titulo = "Encantador"
+sub = "Sem sorteio, sem reza"
+texto = [
+  "Livro com pena, lápis-lazúli e o ingrediente certo no &bEncantador&r dão exatamente o &blivro encantado&r que você pediu, no nível que você pagou.",
+  "",
+  "A Mesa de Encantamentos é loteria. Isto é encomenda.",
+]
+depende = ["aco_sombrio"]
+tarefas = ["item enderio:enchanter"]
+premios = ["xp 75", "item minecraft:lapis_lazuli 32"]
+opcional = true
+
+[[q]]
+nome = "eletroima"
+ramo = "Conforto"
+titulo = "Eletroímã"
+sub = "Tudo vem até você"
+texto = [
+  "Ligado, ele puxa para o seu bolso o que estiver caído em volta. &eAgache e clique&r para ligar ou desligar.",
+  "",
+  "Desligue perto de máquina com esteira. O ferreiro não achou graça.",
+]
+depende = ["ligas"]
+tarefas = ["item enderio:electromagnet"]
+premios = ["xp 60", "item minecraft:iron_ingot 16"]
+opcional = true

@@ -295,6 +295,11 @@ Se você tem a habilidade **Grande Sábio**, ela anuncia cada habilidade nova, l
 tecla de falar (**'**; no teclado brasileiro, a tecla do **~**) e diga uma frase da lista. Ela só entende frases exatas. Lista completa:
 [grande-sabia-comandos-de-voz.md](grande-sabia-comandos-de-voz.md).
 
+Quem tem a única **Adaptabilidade** carrega uma **roda do dharma** sobre a cabeça. Com a habilidade ligada, cada ataque é aprendido
+separado: a cada golpe repetido a roda gira e o próximo machuca 25% menos. No quarto giro, aquele ataque não fere mais e você
+recupera 30% da vida. Contra quem resiste aos seus golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de
+cada lado, ou 6 com a habilidade dominada. Morrer apaga tudo, e um dia do jogo sem aquele ataque também.
+
 ## Problemas comuns
 
 - **Demora para abrir ou trava**: confira a memória do perfil: **10 GB** (12 para quem hospeda e tem 32 GB; com 16 GB no PC, feche o navegador).

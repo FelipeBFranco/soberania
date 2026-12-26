@@ -18,6 +18,10 @@ public final class BridgeConfig {
         .comment("Conta no chat, uma vez por dia de jogo, o que aconteceu no mundo.")
         .define("nacoes.noticias_no_chat", true);
 
+    public static final ModConfigSpec.BooleanValue ADAPTATION = BUILDER
+        .comment("A Adaptabilidade aprende cada tipo de ataque: o mesmo golpe repetido gira a roda e machuca cada vez menos. Desligada, vale só a regra original do mod dela.")
+        .define("adaptabilidade.aprende_cada_ataque", true);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private BridgeConfig() {}

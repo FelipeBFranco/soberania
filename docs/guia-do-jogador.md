@@ -102,6 +102,9 @@ As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum m
 | **Ctrl + ,** | Liga ou desliga a ponte rápida |
 | **F10** | Óculos do construtor da colônia |
 | **'** (no teclado brasileiro, a tecla do **~**) | Segure para falar com a Grande Sábia |
+| **[** e **]** (no teclado brasileiro, **´** e **[**) | Guardar nos baús próximos / pegar deles |
+| **F12** | Mostrar em que baú está o item da mão |
+| **=** | Segure para abrir a roda de atalhos |
 
 **Montado num dragão:** o sopro é o botão esquerdo; **↑** segunda habilidade, **→** agarrar, **←** alforje, **↓** duas vezes para
 desmontar, **Shift direito** trava o alvo e **Ctrl** dá a arrancada.
@@ -123,6 +126,32 @@ Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você f
 - **Morreu:** os itens ficam num túmulo, no lugar da morte.
 - **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
 - **Dragão domado** não quebra blocos. O selvagem quebra.
+
+## Baús próximos e roda de atalhos
+
+**Guardar e pegar sem abrir baú.** Vale para baús, barris, mochilas no chão e outros armazéns a até 10 blocos de você. No teclado
+brasileiro, **[** é a tecla do **´** e **]** é a tecla do **[**.
+
+| Tecla | O que faz |
+|---|---|
+| **[** | Guarda o item da mão onde já existe um igual |
+| **Shift + [** | Guarda tudo do inventário que já tem um igual em algum baú. A barra rápida fica com você |
+| **]** | Completa a pilha da mão com o que há nos baús |
+| **Shift + ]** | Completa as pilhas já começadas do inventário, fora da barra rápida |
+| **F12** | Acende os baús com aquele item, a até 32 blocos: verde é igual, azul é do mesmo tipo |
+
+- Com uma tela aberta, vale o item sob o mouse. Dentro de uma mochila ou de um baú melhorável, as duas teclas valem só para ele: **[**
+  guarda o que ele já tem, **]** traz o que você já tem, e com **Shift** vai tudo.
+- **Ctrl + [** guarda mesmo onde não há item igual. Perto de máquinas, prefira a tecla simples: elas também contam como armazém.
+- Em terreno reivindicado por outro grupo, não funciona. Em colônia dos outros, combine antes: o mod não olha as permissões dela.
+
+**Roda de atalhos.** Segure **=**, aponte e clique. Ela já vem com ações que não têm tecla: acessórios, armadura cosmética, trocar
+ferramenta da mochila, terminal sem fio do AE2, ligar o jato, lista de chefes, equipe e territórios. Algumas só fazem efeito com o
+item no corpo ou no inventário.
+
+- **Mudar a roda:** Opções → Controles → Teclas → *KeyBind Bundles* → **Editar**.
+- Clicar com o botão **direito** numa ação faz dela a favorita: **=** passa a dispará-la direto. Para ver a roda de novo, segure
+  **Alt direito** e aperte **=**.
 
 ## A Capital
 

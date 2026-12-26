@@ -78,15 +78,13 @@ public final class DharmaWheels {
         if (spin == null) SPINS.put(playerId, new WheelSpin(clock, strong));
         else spin.again(clock, strong);
 
-        play(player, TURN_SOUND, 0.8F, 0);
-        if (strong) play(player, COMPLETE_SOUND, 2, WheelSpin.STRONG_TURN);
+        if (strong) play(player, COMPLETE_SOUND, 2);
+        else play(player, TURN_SOUND, 1);
     }
 
-    private static void play(Player player, SoundEvent sound, float volume, int delay) {
-        SimpleSoundInstance instance = new SimpleSoundInstance(sound, SoundSource.PLAYERS, volume, 1, player.getRandom(),
-            player.getX(), player.getEyeY(), player.getZ());
-        if (delay == 0) Minecraft.getInstance().getSoundManager().play(instance);
-        else Minecraft.getInstance().getSoundManager().playDelayed(instance, delay);
+    private static void play(Player player, SoundEvent sound, float volume) {
+        Minecraft.getInstance().getSoundManager().play(new SimpleSoundInstance(sound, SoundSource.PLAYERS, volume, 1, player.getRandom(),
+            player.getX(), player.getEyeY(), player.getZ()));
     }
 
     static void tick() {

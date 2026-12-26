@@ -2,15 +2,16 @@ package io.github.felipebfranco.soberania.bridge.client;
 
 /**
  * One adaptation of a wheel of the dharma: it jerks into motion, stops dead on the next spoke with a small recoil, and the glow dies out.
+ * A strong one jumps spoke by spoke, on the beats of its sound, and stops with the last.
  * Every turn is a whole number of spokes, so a wheel that has finished looks just like one that never turned. Times are in ticks, with
  * fractions; angles in degrees.
  */
 final class WheelSpin {
     static final float SPOKE = 45;
     static final int TURN = 5;
-    static final int STRONG_TURN = 9;
+    static final int STRONG_TURN = 31;
 
-    private static final int STRONG_SPOKES = 4;
+    private static final int STRONG_SPOKES = 10;
     private static final float GLOW_FADE = 20;
     private static final float STRONG_GLOW_FADE = 34;
     private static final float RECOIL = 4;
@@ -18,6 +19,7 @@ final class WheelSpin {
 
     private float startedAt;
     private float turn;
+    private int jumps;
     private float fade;
     private float fromAngle;
     private float toAngle;
@@ -37,7 +39,8 @@ final class WheelSpin {
 
     private void start(float now, boolean strong) {
         startedAt = now;
-        toAngle += SPOKE * (strong ? STRONG_SPOKES : 1);
+        jumps = strong ? STRONG_SPOKES : 1;
+        toAngle += SPOKE * jumps;
         turn = strong ? STRONG_TURN : TURN;
         // The flash of a strong turn is not cut short by a common one.
         this.strong |= strong;
@@ -59,8 +62,10 @@ final class WheelSpin {
     float angle(float now) {
         float time = now - startedAt;
         if (time < turn) {
-            float done = Math.max(0, time / turn);
-            return fromAngle + (toAngle - fromAngle) * done * done;
+            float done = Math.max(0, time / turn) * jumps;
+            int whole = (int) done;
+            float jump = done - whole;
+            return fromAngle + (toAngle - fromAngle) * (whole + jump * jump) / jumps;
         }
         float after = (time - turn) / RECOIL;
         return after >= 1 ? toAngle : toAngle - RECOIL_DEGREES * (float) Math.sin(after * Math.PI) * (1 - after);

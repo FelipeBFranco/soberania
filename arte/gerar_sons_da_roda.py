@@ -64,42 +64,48 @@ def pancada(saida, inicio, de, ate, dura, volume):
         saida[zero + i] += volume * min(1, i / 90) * math.exp(-5 * x) * math.sin(fase)
 
 
-def arrasto(saida, inicio, dura, volume):
-    """A massa se movendo antes de travar: um ronco que cresce."""
-    zero, y, z = int(inicio * TAXA), 0.0, 0.0
-    for i in range(int(dura * TAXA)):
-        x = i / (dura * TAXA)
-        y += .03 * (random.uniform(-1, 1) - y); z += .03 * (y - z)
-        saida[zero + i] += volume * 9 * z * x * x * (1 - x ** 12)
+def faixa(saida, inicio, dura, de, ate, volume, forma):
+    """Ruído só entre duas frequências, com o volume desenhado por forma(0 a 1): a massa rangendo."""
+    zero, a1, a2 = int(inicio * TAXA), 1 - math.exp(-math.tau * ate / TAXA), 1 - math.exp(-math.tau * de / TAXA)
+    x1 = x2 = g1 = g2 = 0.0
+    total = min(int(dura * TAXA), len(saida) - zero)
+    bruto = []
+    for _ in range(total):
+        x1 += a1 * (random.uniform(-1, 1) - x1); x2 += a1 * (x1 - x2)
+        g1 += a2 * (x2 - g1); g2 += a2 * (x2 - g1 - g2)
+        bruto.append(x2 - g1 - g2)
+    forca = math.sqrt(sum(x * x for x in bruto) / total)
+    for i, x in enumerate(bruto): saida[zero + i] += volume * x / forca * forma(i / total)
 
 
-def giro(n, versao='bronze'):
-    """A roda gira um passo: a massa se arrasta e trava com uma pancada só, grave, que ecoa."""
+def giro(n):
+    """A roda gira um passo: uma massa enorme de metal que arranca de uma vez, ronca, range e vai parando no eco."""
     random.seed(80 + n)
-    som, tom, t = silencio(2.6), 1 + (n - 2) * .02, .16
-    arrasto(som, 0, t + .02, .8)
-    if versao == 'bronze':   # sino de templo, grave e longo
-        pancada(som, t, 150, 62, .55, 1.3)
-        ruido(som, t, .05, .8, 700)
-        modos(som, t, [(98 * tom, .9, 2.0), (147.5 * tom, .8, 2.2), (148.6 * tom, .5, 2.2), (196 * tom, .7, 1.8), (247 * tom, .5, 1.5),
-                       (294 * tom, .42, 1.2), (392 * tom, .3, .9), (523 * tom, .18, .6), (698 * tom, .09, .35)], .75, .003)
-    else:                    # porta de cofre: pedra e ferro, seco e pesado
-        pancada(som, t, 190, 48, .7, 1.8)
-        ruido(som, t, .16, 2.2, 420)
-        modos(som, t, [(73 * tom, 1.0, .9), (118 * tom, .9, .8), (171 * tom, .7, .7), (229 * tom, .55, .6), (318 * tom, .4, .45),
-                       (437 * tom, .22, .3)], .8, .002)
-    return fechar(eco(som, .5 if versao == 'bronze' else .8), .92)
+    som, tom = silencio(2.2), 1 + (n - 2) * .025
+    corpo = lambda x: min(1, x / .035) * (1 if x < .3 else math.exp(-3.4 * (x - .3)))
+    pancada(som, .02, 130, 41 * tom, 1.0, 1.1)
+    faixa(som, 0, 2.1, 26, 62, .62, corpo)                                   # o ronco que se sente no peito
+    faixa(som, 0, 2.0, 130, 620, .24, corpo)                                 # o arrasto do metal
+    faixa(som, .02, .55, 900, 1700, .10, lambda x: math.sin(math.pi * x) ** .7)   # o rangido, curto
+    modos(som, .02, [(67 * tom, .5, 1.9), (113 * tom, .4, 1.8), (149 * tom, .34, 1.7), (187 * tom, .3, 1.6), (283 * tom, .24, 1.4),
+                     (353 * tom, .2, 1.2), (467 * tom, .15, 1.0), (631 * tom, .1, .8)], .8, .012)
+    modos(som, .1, [(1087 * tom, .1, .7), (1171 * tom, .09, .7), (1289 * tom, .08, .6), (1433 * tom, .06, .5)], .8, .05)
+    return fechar(eco(som, .45, 1.2), .95)
 
 
 def completa():
-    """Gongo grave: a pancada, o corpo que bate em par e os agudos que florescem depois."""
+    """Dez batidas, uma por raio, e o gongo grave quando a roda trava. O tempo é o de WheelSpin.STRONG_TURN: 31 tiques."""
     random.seed(8)
-    som = silencio(4.6)
-    ruido(som, 0, .12, 1.4, 900)
-    modos(som, 0, [(58, 1.0, 1.6), (87.3, 1.0, 4.4), (88.1, .8, 4.4), (131, .55, 3.8), (173.5, .6, 3.5), (174.9, .45, 3.5), (233, .4, 2.9),
-                   (311, .3, 2.4), (397, .25, 2.0), (521, .18, 1.6)], .8, .004)
-    modos(som, 0, [(642, .16, 2.2), (811, .14, 2.0), (1033, .06, 1.3)], .9, .22)
-    pancada(som, 0, 170, 46, .9, 1.4)
+    som, trava = silencio(4.4), 31 / 20
+    for k in range(1, 10):
+        t, v = trava * k / 10, .35 + .04 * k
+        pancada(som, t, 140, 52, .3, v)
+        modos(som, t, [(113, .5, .35), (187, .4, .3), (283, .25, .25), (467, .12, .18)], v, .003)
+    faixa(som, 0, trava, 28, 70, .3, lambda x: x)
+    pancada(som, trava, 170, 46, .9, 1.4)
+    ruido(som, trava, .12, 1.4, 900)
+    modos(som, trava, [(58, 1.0, 1.5), (87.3, 1.0, 2.8), (88.1, .8, 2.8), (131, .55, 2.7), (173.5, .6, 2.6), (174.9, .45, 2.6), (233, .4, 2.3),
+                       (311, .3, 2.0), (397, .25, 1.7), (521, .18, 1.4), (642, .12, 1.2)], .9, .004)
     return fechar(eco(som, .45, 1.3), .95)
 
 

@@ -6249,6 +6249,10 @@ file = "docs/guia-do-jogador.md"
 hash = "bf9ba76be12ea9948e8e72bf18ad9a44c0e6b0976bb9340113d465a5752afa10"
 
 [[files]]
+file = "docs/roteiro-de-testes.md"
+hash = "8bd50305cb3144be215365b914676086edf43749ee0f2b8507b694620588997c"
+
+[[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
 hash = "4a106083086bfd9a18d6fddc601ea825194b0fac4219c28d987ba0004435a6d7"
 
@@ -8287,7 +8291,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "c033d03dfa80ad553039f356ecb3a20696abcdd259636bdff63dced979bff524"
+hash = "759321c30c7dc6a51d99ce86f8637f7a928369504e2a433106eb14f3125e1190"
 metafile = true
 
 [[files]]

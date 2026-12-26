@@ -141,7 +141,7 @@ public final class Missions {
 
     @SubscribeEvent
     public static void onPlayerTick(PlayerTickEvent.Post event) {
-        if (!(event.getEntity() instanceof ServerPlayer player) || player.tickCount % 20 != 0) return;
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.level().getGameTime() % 20 != 0) return;
         forEachActive(player, (mission, state) -> {
             BlockPos target = state.target;
             if (target == null || player.level().dimension() != net.minecraft.world.level.Level.OVERWORLD) return;

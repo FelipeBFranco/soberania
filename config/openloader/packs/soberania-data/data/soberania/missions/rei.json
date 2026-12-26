@@ -115,7 +115,7 @@
       "objectives": [
         {
           "text": "Chegar ao posto marcado no mapa",
-          "visit": "minecraft:pillager_outpost"
+          "visit": "#soberania:contratos/posto_de_saqueadores"
         },
         {
           "text": "Saqueadores derrotados",

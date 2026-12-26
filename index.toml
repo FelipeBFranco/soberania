@@ -93,6 +93,10 @@ file = "config/fml.toml"
 hash = "bd27b9181498c174667a3344093aeaf38a6682938a9402358a8df7d3ac88154e"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "2dc4fc009a4b915755627e2d9b03735c8ed1c3166eabc4eba31e67cb3ba8c77b"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "41a33ad595cc2c92ee46bdd59bf8ca91a87528d11bc6c352add118e929d0131c"
 
@@ -111,6 +115,10 @@ hash = "d62a5a61a40f3d229a76bcd1342b9b7dcabf95cf787e084a33154e11ba563944"
 [[files]]
 file = "config/ftbquests/quests/chapters/caminho_da_raca.snbt"
 hash = "6b7490dcdbc0a2663a4e7c876719fdc6067fe01e9463ef64540060aaa5b09e6d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/capital.snbt"
+hash = "f757165bbc5fe7430e453c22952a30c6e116ebeeebfed16a884cf358fc57a176"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -154,7 +162,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "f6ec8313f0f7fb68714747338f95f3a732b4e87154b51f739c1194445fb8d936"
+hash = "5c1cd6d5d20c07c281c7d7f4b0db673ac0d0307d28cf833feffb3db91837aa3b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -194,7 +202,7 @@ hash = "a68331903015f9f27e04cfc19eaef7c3e7e3881032879d8fc8ff5c5c9d460251"
 
 [[files]]
 file = "config/minecolonies-server.toml"
-hash = "169c7c9c8d1f3e7492916f19602d356aec8bd91f519fc71a152241762340d18e"
+hash = "2119cef08c949dbd0cae7c65a4a154cdb48eeaca2ec90ea9571a15ecf34d4050"
 
 [[files]]
 file = "config/modern_industrialization-client.toml"
@@ -2429,6 +2437,10 @@ file = "config/openloader/packs/soberania-data/data/shiny/entity_existence/shiny
 hash = "d74e13686c51ab2684ac7150856c84da58a6d0484a1007d01f0ff2c90467b930"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/capital/chegada.json"
+hash = "910470d59e661097a766384adf154125d267b3f7b14f1500062c7bbb889bc867"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/advancement/era1/invasor.json"
 hash = "443dd53968457f977af5a1f411c0b3c6a84f11bceadaec5e21439508761c233d"
 
@@ -2477,6 +2489,26 @@ file = "config/openloader/packs/soberania-data/data/soberania/advancement/oficio
 hash = "963a91f6b392a638c26b4e0958f35b6e35fce99077b2528fa2442ee354b6300a"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/rei/1_estrada.json"
+hash = "8bf9c9633ea6bc610057c32764d2a37a8da9598938ecf141ca608a89e73f96a1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/rei/2_celeiro.json"
+hash = "8bf9c9633ea6bc610057c32764d2a37a8da9598938ecf141ca608a89e73f96a1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/rei/3_vizinhos.json"
+hash = "8bf9c9633ea6bc610057c32764d2a37a8da9598938ecf141ca608a89e73f96a1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/rei/4_terra.json"
+hash = "8bf9c9633ea6bc610057c32764d2a37a8da9598938ecf141ca608a89e73f96a1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/advancement/rei/5_estandarte.json"
+hash = "8bf9c9633ea6bc610057c32764d2a37a8da9598938ecf141ca608a89e73f96a1"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/advancement/suditos/goblin.json"
 hash = "a6c49caf860980720e9da2465290ca1c3fc759a6ba2d1a63df68a23dfea8e478"
 
@@ -2521,6 +2553,126 @@ file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/mec
 hash = "1a6aec89a658e9c10276298c47700d91bc2139a9b64a96b7a8159004b9b99c63"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/a_cidade_antiga.json"
+hash = "3c167869cc63c9d407983dff60b508aa807977e2b25355e12cbdd9643ee15cdd"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/a_controladores.json"
+hash = "ffa048d01e4bb1198262d9b7644c85d7d808f64f0407e170d3fc27e3429ee8aa"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/a_monstruosidade.json"
+hash = "97d3f9f3eff74a0aacadd0d94df21278d8b9534eb56393afd8db4e1263f3cd5b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/a_rei_morto.json"
+hash = "8c5e52b476d9f78d5adb211b0182543066f3bc6164e1e8f341f3de19c6acc66b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/b_catacumbas.json"
+hash = "97749f97bf79f15b7cf2849043a3ad88aeb47cf17454132fb5bdc31a78f3a52e"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/b_hidra.json"
+hash = "3e4fd7e9bc0061d6eb33d7e1652a36e4cf15e8234edd1b8f19c260ca5aa1303a"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/b_orbe_de_mana.json"
+hash = "919018468f8b0cd9dfb07ec90c0a6b5f1343ca5b3183da977e5f5c4a850669f9"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/b_quimera_wilden.json"
+hash = "1356dd645c0a0546fe75a1e75fd005ddd48ab815fe09030d3957c778733e9490"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/b_rodas_moedoras.json"
+hash = "c8f5d6064ee185b28c0772cbeefda29e0a5288aaf4e2f12240e04dc334cb0c97"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/c_covil_de_dragao.json"
+hash = "0d50f571db3b1e33a326e9b8125fd578ddd3112eb2b4f13238e48e07ed50596d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/c_forjonauta.json"
+hash = "27e738da792dd78c297a3c52043929acd45e0469b4aa48da5f1f0697fcfc2981"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/c_mecanismos.json"
+hash = "ad050d71f234a4f3851f4689990b4d5062ec60104f18d126e4aed01314342f37"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/c_metal_arcano.json"
+hash = "f7aaeb064ea3fc1dd62f88c64739ed458f8bd4af2d25d1d964130b81b42f7185"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/d_banquete.json"
+hash = "2c88526fdab89073ca4add04efd2778f175d8fe12467a90743b16f7b9a19dfcf"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/d_barbaros.json"
+hash = "f45c52fee35ab6afb5f75ff3c70705eb053439697f8666da0d27bac92656da56"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/d_gemas_de_fonte.json"
+hash = "091f1921d5f6774f0c29946ea4be1c176bc0c704c618935b63d0433a39d197fb"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/d_toca_wilden.json"
+hash = "33b9a3684c471dc93133b4023471bd5400da988d101eb91f4f0f9143793f0075"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/d_tubos_de_eletron.json"
+hash = "0a47b55fb646d8998025e85c4475a6a59ad62e60aac87c7463c386c1f167767f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/e_aldeia_goblin.json"
+hash = "cc194bb366e4363a2cc119ed784e1989aef80bd096b1d61c72a2595f0536944e"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/e_creepers_da_mina.json"
+hash = "14e403f99f7b71f9e56d450c1cdb5e78812111f3a61f23e59bbd25513dc0791d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/e_ensopado.json"
+hash = "4c1bd37d3a421b2bbca6b49c23ddc263c4cc0952e4fc2aee4edbb7e9069ab964"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/e_essencia_arcana.json"
+hash = "40f1c150a25cf2a1503b3e88c0ce75099de8c37d3c0f0564d2bf8042689ab74b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/e_latao.json"
+hash = "5e281185ceb664fe0507aeeef1ffe2e4250848af6b008ffa3255e3eb4b59af49"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/f_bagas_de_fonte.json"
+hash = "427b6b69b72ba6789415e317a883c62e565fe6d0e4aaad177077c0d5c2ad2fe3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/f_coelhos_com_chifres.json"
+hash = "62afa8a78b98a8d0261c8de16ccc1cacf61fa320e9b25a69e58b098fad30c555"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/f_liga_de_andesito.json"
+hash = "9f295e1821c16b971e91f7afad2685eee677c0506cb9677d15c3f53009a47b18"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/f_pao_da_guarda.json"
+hash = "2167c087fd0410887a1d358ce63035fde508171440192f1d8ba3d7015dbe20b0"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/f_pedra_da_muralha.json"
+hash = "5c7786823f3b5c1cdab74b212db217f5afffcb37bc3eb6401ebe696321ef156f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/s_ignis.json"
+hash = "a5b6317adbda71600d4eac776e97e41a4092f4031a95cc753f726ebf45c346d5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/s_leviata.json"
+hash = "e733975f59aed5d8c0b9b01857d3ef6f9205bb393adcc1dfc74b5a0de47b3cbf"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/loot_table/kit_arcano.json"
 hash = "4ce1e96a9f0de3215aacbf063fdc16809a647a39716cbdbd07a87f19aea4abf7"
 
@@ -2531,6 +2683,10 @@ hash = "3336a5ffa65d253bd81862d2027ef87e8bc2456dadea0d77219f39596287fb15"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/loot_table/kit_engenheiro.json"
 hash = "ca6be8ca61fdc7878ed37a9bca89b108b1eb6c5b5d7b54f965c221cf01b94a4c"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/missions/rei.json"
+hash = "d95405ed8b8d9a8bb6b142738b4bd5fe2b0fa0df481895c5ae8b8794dad9fdda"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/book.json"
@@ -2661,12 +2817,72 @@ file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/
 hash = "2b1aa72de265f4937bb571df32554c62a9f581c488fdef9457c59c7fbc177e3b"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/alquimista.json"
+hash = "5b426e2fafe627b6ab7f43fcdbb129b3eb88b122061e87194674b78a442276ed"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/cambista.json"
+hash = "3c55260570ff28573b5bb41088b493784ed5c069d7ae483cd19feceb1540997d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/capitao.json"
+hash = "ae02e9e63d166fd5ba74fb755df8b436276667797e7dcd24f83e43390f6d9295"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/ferreiro.json"
+hash = "62db23df64f32f64d0418a7e12aa22321be8712806621c5fb06e5897e4beef6d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/guilda.json"
+hash = "f4f0ed7253d0e714314e816e6f8f6bba08062bfb27f53470ea8ae71a5b5bf518"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/mercador_de_mapas.json"
+hash = "9da9e07d9a01214ada3f9489bd58eda896c3b97b29e5296b5c81e0e0c69bc080"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/padeiro.json"
+hash = "4d3a28a457e59b0e070ff295904a187967f406a0ee9ec4d012b1d2a6c6ae3afa"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/rei.json"
+hash = "019994e20e372ab439d12496cecdb7dd6e20b5c92082c366110a8971bbe69d89"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/sacerdote.json"
+hash = "6779b3404937ea523031ad631cb374a3dfb7d73626d2dde7d5685e58e704ad36"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/taverneiro.json"
+hash = "bcabeb89e9c43973862b62569575a41ef7f8c75430ab18469244af5e00dc4ec1"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/ameacas_da_estrada.json"
+hash = "cbe77251f369e3889e518da006c4a336a190a1e9ca29a232206d7cced1586df4"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/invasores.json"
 hash = "149f915a0ebb5b9e02788d947d54c0a29e7dab638e830741db11d97b7157de0b"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/nao_jura_vassalagem.json"
 hash = "77431f8ec7a12c814fa43265f327c29d67d3f4a76ee63358c90560e84f076e23"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/worldgen/structure/contratos/aldeia_goblin.json"
+hash = "0288a5495118d7e8839b6ff49dbd8001a9bea21f9e1965e2489596dce4d6a604"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/worldgen/structure/contratos/catacumbas.json"
+hash = "8168a794c9107fc404c74731c7583e914706178bbafe68c4b2b2df439cd8f5ae"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/worldgen/structure/contratos/cidade_antiga.json"
+hash = "77275c960fbe6916a7098db82b08ed14a4f0a42b4a15da32f350a5979330de0d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/worldgen/structure/contratos/posto_de_saqueadores.json"
+hash = "675425353d4ba04295316c7ae9539c3d907bcf6f83f98c4ea5fef2a16a9cea65"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/tensura/tags/entity_type/can_be_named.json"
@@ -5394,7 +5610,7 @@ hash = "4049b6d2e786f9a9bcf7d52a5c9756f05888435757bf88b8c5cb965b3e48fe24"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "a1ee4d48fafd2e1e85b703d17fd21d15542924bc4134f3cc0c4f4acf53072380"
+hash = "fb0adb0f8a05bbf35be245574b7f630f89f8c82f8af1c2312543bed74efc39a8"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -5938,7 +6154,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "568adc0212f754e9a3f60ff7ef30afc5068c476a865f53b5b5f2ce78e7f0f083"
+hash = "5be03431f08b2c7e88a6c1dec2bb6cd68679723d0b67c5fb592aa784fb62703d"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

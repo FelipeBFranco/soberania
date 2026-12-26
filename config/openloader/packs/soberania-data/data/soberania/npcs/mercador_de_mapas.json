@@ -32,7 +32,7 @@
         {
           "text": "Posto de saqueadores (2 pratas)",
           "trip": {
-            "structure": "minecraft:pillager_outpost",
+            "structure": "#soberania:contratos/posto_de_saqueadores",
             "name": "Posto de saqueadores",
             "cost": {
               "id": "tensura:silver_coin",

@@ -28,7 +28,7 @@
 	quest.0A00000000000103.quest_desc: [
 		"Toda criatura deste mundo tem um número: os &bPontos de Existência&r, ou EP. É o quanto você existe. Um coelho tem alguns. Um dragão tem milhões. Você, agora, tem vergonha de dizer."
 		""
-		"O EP sobe com tudo o que você faz: lutar, comer, treinar habilidades, sobreviver. Chegue a &e500&r. Acompanhe no painel do Tensura, tecla &eB&r."
+		"O EP sobe com tudo o que você faz: lutar, comer, treinar habilidades, sobreviver. Chegue a &e500&r. Acompanhe no painel do Tensura, tecla &eK&r."
 		""
 		"&7Dica: matar monstros é o caminho rápido; comer carne de monstro ajuda; morrer não ajuda em nada."
 	]
@@ -175,11 +175,11 @@
 	quest.0A00000000000114.quest_subtitle: "Onde os elfos não querem visita"
 	quest.0A00000000000114.title: "[Mundo] Floresta Antiga (opcional)"
 	quest.0A00000000000115.quest_desc: [
-		"A tecla &eB&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
+		"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
 		""
 		"É o seu espelho. Tudo o que você é está nessa tela, e tudo o que você vai ser passa por ela. Abra, olhe em volta e marque esta missão."
 	]
-	quest.0A00000000000115.quest_subtitle: "Tecla B"
+	quest.0A00000000000115.quest_subtitle: "Tecla K"
 	quest.0A00000000000115.title: "[Como funciona] O painel"
 	quest.0A00000000000116.quest_desc: [
 		"Há quatro tipos de habilidade. &eComuns&r e &eExtras&r se aprendem usando o corpo (lutar, cair, queimar, cozinhar), e cada uma tem uma barra de maestria que, cheia, a evolui. &eÚnicas&r vêm de marcos, evoluções e desejos no Mar das Almas: são raras e definem quem você é. &eSupremas&r... deixa para a Era IV."

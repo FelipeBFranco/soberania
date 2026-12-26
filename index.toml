@@ -30,7 +30,7 @@ hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "7338577b1e1a27a59544777489e8ce3d64bb3a89b2805e975ba7b441b9955dd0"
+hash = "89e13b56a8800e0e2e88a326fd7badaccc8cbd7180bd5fba2d6e6fad49a5ce69"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -94,7 +94,7 @@ hash = "b9cc1c0b8256d0a7ce460149bbd8e3f16103e206bd81593132fe0ca68a8a2226"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
-hash = "de5eb8140f0a5959e56fb471d1f477fa4914e330c2845eb03cf221896b7e36e5"
+hash = "bbcf8bb27b75a81c6348714141a622352812ea4e422b55c468f216d342ed9e4b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
@@ -110,7 +110,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "32261021ab9963ef8fbc7d804bbf269c4880628b2d43d219dd0ee621f78da5cd"
+hash = "f663d00c99ea419004653b45f5564af0b1caa2ead23ee6f54e8d210af77c5441"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -5222,11 +5222,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "dd013747a377db0354f3b57b71505aff9ccb19694c9d070fac26e05ba6c0047e"
+hash = "4049b6d2e786f9a9bcf7d52a5c9756f05888435757bf88b8c5cb965b3e48fe24"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "fa5c17e855857bce8d701f81e8f5680c2d742ec7afe6f62a3584d67e40571183"
+hash = "a1ee4d48fafd2e1e85b703d17fd21d15542924bc4134f3cc0c4f4acf53072380"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -5766,7 +5766,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "cb52dc011aef4333d4a2d0cb57bf331c3c85c555935b7b10fe11c6838a234d6a"
+hash = "b4835a5a141b162ad4fd875d16b009375efe504a857c2b4ccd7567fb88e835ff"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

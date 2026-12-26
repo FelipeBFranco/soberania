@@ -6,7 +6,7 @@ Ação rara fica sem tecla ('unknown'); quem usa o mod define a tecla pela busca
 """
 import os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'config', 'defaultoptions'); os.makedirs(R, exist_ok=True)
-MOCHILA_EM_B = False    # True: mochila em B e painel do Tensura em K. False: como era até a 0.15.0 (painel em B, mochila em K)
+MOCHILA_EM_B = True     # True: mochila em B e painel do Tensura em K. False: como era até a 0.15.0 (painel em B, mochila em K)
 # ação: (tecla nova, modificador, tecla original do mod)
 T = {
  'key.ftbquests.quests': ('l', '', 'unknown'),

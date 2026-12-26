@@ -73,7 +73,7 @@
 			description: [
 				"Toda criatura deste mundo tem um número: os &bPontos de Existência&r, ou EP. É o quanto você existe. Um coelho tem alguns. Um dragão tem milhões. Você, agora, tem vergonha de dizer."
 				""
-				"O EP sobe com tudo o que você faz: lutar, comer, treinar habilidades, sobreviver. Chegue a &e500&r. Acompanhe no painel do Tensura, tecla &eB&r."
+				"O EP sobe com tudo o que você faz: lutar, comer, treinar habilidades, sobreviver. Chegue a &e500&r. Acompanhe no painel do Tensura, tecla &eK&r."
 				""
 				"&7Dica: matar monstros é o caminho rápido; comer carne de monstro ajuda; morrer não ajuda em nada."
 			]
@@ -510,7 +510,7 @@
 		{
 			dependencies: ["0A00000000000101"]
 			description: [
-				"A tecla &eB&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
+				"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
 				""
 				"É o seu espelho. Tudo o que você é está nessa tela, e tudo o que você vai ser passa por ela. Abra, olhe em volta e marque esta missão."
 			]
@@ -518,7 +518,7 @@
 			optional: true
 			rewards: [{ id: "0A00000000000415", type: "xp_levels", xp_levels: 5 }]
 			shape: "diamond"
-			subtitle: "Tecla B"
+			subtitle: "Tecla K"
 			tasks: [{ id: "0A00000000000215", title: "Abri o painel", type: "checkmark" }]
 			title: "[Como funciona] O painel"
 			x: 10.5d

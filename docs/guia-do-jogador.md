@@ -79,13 +79,13 @@ O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. D�
 
 | Tecla | O quê |
 |---|---|
-| **B** | Painel do Tensura: raça, EP, habilidades |
+| **B** | Mochila (**Shift + B** com um baú à frente: guardar ou pegar) |
 | **Z** / **X** / **C** | Habilidades do Tensura 1, 2 e 3 (**Alt** troca o modo) |
 | **V** / **R** | Esquiva / habilidade de raça |
 | **N** | Nomear uma criatura |
 | **G** / **H** | Lançar magia do grimório / escolher a magia |
 | **O**, **,** e **.** | Livro do Ars Nouveau: abrir, magia anterior, próxima |
-| **K** | Mochila |
+| **K** | Painel do Tensura: raça, EP, habilidades |
 | **Ctrl + I** | Terminal de armazenamento sem fio |
 | **`** (crase) | Segure para minerar o veio inteiro |
 | **L** | Livro de missões |

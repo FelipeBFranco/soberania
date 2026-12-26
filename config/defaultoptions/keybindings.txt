@@ -3,12 +3,12 @@ key_key.advancements:key.keyboard.l:CONTROL
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.g:
 key_key.irons_spellbooks.spell_wheel:key.keyboard.h:
 key_key.irons_spellbooks.spell_bar_modifier:key.keyboard.unknown:
-key_key.sophisticatedbackpacks.open_backpack:key.keyboard.k:
-key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.k:SHIFT
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b:
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.b:SHIFT
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown:
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown:
 key_key.toms_storage.open_terminal:key.keyboard.i:CONTROL
-key_key.tensuraplunder.mimicry_ability:key.keyboard.b:SHIFT
+key_key.tensuraplunder.mimicry_ability:key.keyboard.k:SHIFT
 key_key.greatsage.menu:key.keyboard.y:
 key_key.greatsage.scan:key.keyboard.y:CONTROL
 key_key.greatsage.assess:key.keyboard.y:SHIFT
@@ -54,7 +54,7 @@ key_iris.keybind.reload:key.keyboard.unknown:
 key_iris.keybind.toggleShaders:key.keyboard.unknown:
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown:
 key_key.kubejs.kubedex:key.keyboard.unknown:
-key_tensura.keybinding.main_gui:key.keyboard.b:
+key_tensura.keybinding.main_gui:key.keyboard.k:
 key_key.greatsage.voice:key.keyboard.apostrophe:
 key_key.toolbelt.open:key.keyboard.minus:
 key_key.relics.active_abilities_list:key.keyboard.f4:

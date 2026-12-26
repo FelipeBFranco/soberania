@@ -101,7 +101,7 @@ public final class NpcDialogue {
         switch (action) {
             case SHOP -> {
                 close(player);
-                if (!npc.openShop(player)) say(player, npc, "Estou atendendo outra pessoa. Já falo com você.");
+                if (!npc.openShop(player)) say(player, npc, "Hoje não tenho nada para vender.");
             }
             case MISSION -> definition.missions().ifPresent(chain -> MissionTalk.show(player, npc, chain));
             case ACCEPT_MISSION -> definition.missions().ifPresent(chain -> MissionTalk.accept(player, npc, chain));

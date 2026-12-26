@@ -28,7 +28,7 @@ public final class EnvoyTalk {
     private static final Item SILVER = item("tensura:silver_coin");
     private static final Item BRONZE = item("tensura:bronze_coin");
     private static final Item GOLD = item("tensura:gold_coin");
-    private static final int BRONZE_PER_SILVER = 10;
+    static final int BRONZE_PER_SILVER = 10;
     private static final int SILVER_PER_GOLD = 25;
 
     /** Everything a line of the talk needs. Looked up again at each answer, because a day may have passed. */
@@ -312,7 +312,7 @@ public final class EnvoyTalk {
     }
 
     /** Pays with whatever mix of bronze, silver and gold the player has, and gives the change. */
-    private static boolean payBronze(ServerPlayer player, int amount) {
+    static boolean payBronze(ServerPlayer player, int amount) {
         int silverValue = BRONZE_PER_SILVER;
         int goldValue = BRONZE_PER_SILVER * SILVER_PER_GOLD;
         int bronze = count(player, stack -> stack.is(BRONZE));
@@ -338,7 +338,7 @@ public final class EnvoyTalk {
         return true;
     }
 
-    private static void giveBronze(ServerPlayer player, int bronze) {
+    static void giveBronze(ServerPlayer player, int bronze) {
         give(player, SILVER, bronze / BRONZE_PER_SILVER);
         give(player, BRONZE, bronze % BRONZE_PER_SILVER);
     }

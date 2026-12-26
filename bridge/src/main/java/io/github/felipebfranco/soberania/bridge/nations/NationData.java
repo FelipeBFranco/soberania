@@ -14,7 +14,12 @@ import net.minecraft.nbt.Tag;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.saveddata.SavedData;
 
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
 import java.util.function.Consumer;
 import java.util.function.Function;
 
@@ -26,6 +31,9 @@ public final class NationData extends SavedData {
 
     public final NationWorld world = new NationWorld();
     public final ColonyDiplomacy diplomacy = new ColonyDiplomacy(world);
+    final List<KingdomWar> wars = new ArrayList<>();
+    /** Silver kept for players who were away when their war ended. */
+    final Map<UUID, Integer> owed = new HashMap<>();
     /** The game day of the last step. */
     long lastDay = -1;
 
@@ -76,6 +84,13 @@ public final class NationData extends SavedData {
         }));
         tag.put("routes", list(diplomacy.routes, NationData::saveRoute));
         tag.putInt("next_route", diplomacy.nextRoute);
+        tag.put("wars", list(wars, NationData::saveWar));
+        tag.put("owed", list(owed.entrySet(), entry -> {
+            CompoundTag out = new CompoundTag();
+            out.putUUID("who", entry.getKey());
+            out.putInt("silver", entry.getValue());
+            return out;
+        }));
         return tag;
     }
 
@@ -139,6 +154,19 @@ public final class NationData extends SavedData {
         return out;
     }
 
+    private static CompoundTag saveWar(KingdomWar w) {
+        CompoundTag out = new CompoundTag();
+        out.putIntArray("sides", w.sides);
+        out.putIntArray("points", w.points);
+        out.putUUID("payer", w.payers[0]);
+        out.putUUID("other_payer", w.payers[1]);
+        out.putInt("stake", w.stake);
+        out.putInt("state", w.state);
+        out.putLong("starts", w.starts);
+        out.putLong("ends", w.ends);
+        return out;
+    }
+
     private static <T> ListTag list(Collection<T> values, Function<T, CompoundTag> save) {
         ListTag list = new ListTag();
         for (T value : values) list.add(save.apply(value));
@@ -178,6 +206,17 @@ public final class NationData extends SavedData {
             data.diplomacy.routes.add(route);
         });
         data.diplomacy.nextRoute = Math.max(1, tag.getInt("next_route"));
+        each(tag, "wars", t -> {
+            int[] sides = t.getIntArray("sides");
+            KingdomWar war = new KingdomWar(sides[0], sides[1], t.getUUID("payer"), t.getUUID("other_payer"), t.getInt("stake"), t.getLong("ends"));
+            System.arraycopy(t.getIntArray("points"), 0, war.points, 0, 2);
+            war.state = t.getInt("state");
+            war.starts = t.getLong("starts");
+            // The clock of who is online starts again with the server.
+            war.seen[0] = war.seen[1] = KingdomWar.NOT_YET;
+            data.wars.add(war);
+        });
+        each(tag, "owed", t -> data.owed.put(t.getUUID("who"), t.getInt("silver")));
         return data;
     }
 

@@ -69,7 +69,7 @@ public final class Adaptation {
         NeoForge.EVENT_BUS.addListener(EventPriority.LOW, Adaptation::onIncomingDamage);
         NeoForge.EVENT_BUS.addListener(Adaptation::onDamageDone);
         NeoForge.EVENT_BUS.addListener(Adaptation::onServerTick);
-        NeoForge.EVENT_BUS.addListener(Adaptation::onClone);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, Adaptation::onClone);
     }
 
     private static void onIncomingDamage(LivingIncomingDamageEvent event) {
@@ -128,10 +128,11 @@ public final class Adaptation {
         learn(bearer, FOES, who, Component.literal("defesa de ").append(foe instanceof Player ? foe.getName() : foe.getType().getDescription()), 1, LESSON_TICKS);
     }
 
-    /** Coming back from the End also makes a new player: only death forgets. */
+    /** Only death forgets, not coming back from the End. Other mods may have copied the old player's data by now, even after death. */
     private static void onClone(PlayerEvent.Clone event) {
         CompoundTag old = event.getOriginal().getPersistentData();
-        if (!event.isWasDeath() && old.contains(ROOT)) event.getEntity().getPersistentData().put(ROOT, old.getCompound(ROOT));
+        if (event.isWasDeath()) event.getEntity().getPersistentData().remove(ROOT);
+        else if (old.contains(ROOT)) event.getEntity().getPersistentData().put(ROOT, old.getCompound(ROOT));
     }
 
     /** How far something was learned, or nothing if it was too long ago. */

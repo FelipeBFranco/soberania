@@ -42,6 +42,7 @@ public final class SoberaniaContent {
     private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(Registries.SOUND_EVENT, SoberaniaBridge.MOD_ID);
 
     public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_RISES = sound("sombra.surgir");
+    public static final DeferredHolder<SoundEvent, SoundEvent> LEGION_RISES = sound("sombra.surgir_todas");
     public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_RETURNS = sound("sombra.voltar");
     public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_DIES = sound("sombra.morta");
 

@@ -46,6 +46,7 @@
   "soberania_bridge.sombras.recusa.agora_nao": "Not now.",
   "soberania_bridge.sombras.recusa.sem_magiculas": "Not enough magicules: it takes %s.",
   "soberania_bridge.legenda.sombra.surgir": "A shadow rises",
+  "soberania_bridge.legenda.sombra.surgir_todas": "The legion rises",
   "soberania_bridge.legenda.sombra.voltar": "A shadow returns",
   "soberania_bridge.legenda.sombra.morta": "A shadow falls apart"
 }

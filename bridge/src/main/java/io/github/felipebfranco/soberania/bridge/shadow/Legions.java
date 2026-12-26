@@ -338,7 +338,7 @@ public final class Legions {
         Session session = session(player);
         if (session == null) return text("sem_habilidade");
         Component why = whyNot(session, player, index);
-        return why != null ? why : raise(session, player, index, true);
+        return why != null ? why : raise(session, player, index, SoberaniaContent.SHADOW_RISES.get());
     }
 
     /** Calls everyone that can come, one after the other. */
@@ -410,7 +410,7 @@ public final class Legions {
     // Coming and going.
 
     @Nullable
-    private static Component raise(Session session, ServerPlayer player, int index, boolean loud) {
+    private static Component raise(Session session, ServerPlayer player, int index, @Nullable SoundEvent rise) {
         Shadow shadow = session.legion.in(index);
         if (shadow == null) return text("recusa.vazio");
         double cost = costOf(shadow);
@@ -465,7 +465,7 @@ public final class Legions {
         if (cost > 0) EnergyHelper.isOutOfEnergy(player, 0, cost);
         ManasSkillInstance skill = skillOf(player);
         if (skill != null && cost > 0) skill.addMasteryPoint(player);
-        if (loud) sound(level, mob.position(), SoberaniaContent.SHADOW_RISES.get());
+        if (rise != null) sound(level, mob.position(), rise);
         showState(session, player, true);
         return null;
     }
@@ -672,7 +672,10 @@ public final class Legions {
         }
         boolean first = now == session.nextCall && noneOut(session);
         Component why = whyNot(session, player, index);
-        if (why == null) why = raise(session, player, index, first);
+        if (why == null) {
+            SoundEvent rise = (session.called.isEmpty() ? SoberaniaContent.SHADOW_RISES : SoberaniaContent.LEGION_RISES).get();
+            why = raise(session, player, index, first ? rise : null);
+        }
         if (why != null) {
             // Without magicules for this one, a cheaper one may still come.
             tell(player, why);

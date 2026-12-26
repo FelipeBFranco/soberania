@@ -14,6 +14,7 @@ import com.minecolonies.core.entity.pathfinding.navigation.PathingStuckHandler;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
@@ -210,9 +211,12 @@ public final class ColonyWatch {
     private static List<IRequest<?>> waiting(IColony colony) {
         IRequestManager manager = colony.getRequestManager();
         List<IRequest<?>> found = new ArrayList<>();
-        for (IToken<?> token : manager.getPlayerResolver().getAllAssignedRequests()) {
-            IRequest<?> request = manager.getRequestForToken(token);
-            if (request != null && !(request.getRequest() instanceof IDeliverymanRequestable)) found.add(request);
+        // A new request spends its first minutes being retried before MineColonies hands it to the player. Nobody has the item by then either.
+        for (Collection<IToken<?>> tokens : List.of(manager.getPlayerResolver().getAllAssignedRequests(), manager.getRetryingRequestResolver().getAllAssignedRequests())) {
+            for (IToken<?> token : tokens) {
+                IRequest<?> request = manager.getRequestForToken(token);
+                if (request != null && !(request.getRequest() instanceof IDeliverymanRequestable)) found.add(request);
+            }
         }
         return found;
     }

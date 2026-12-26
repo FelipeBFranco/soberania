@@ -39,7 +39,7 @@
 		""
 		"Escolha uma habilidade qualquer e use até dominar. A primeira maestria ensina como funcionam todas as outras."
 		""
-		"&7Dica: as de resistência são as mais fáceis de dominar. Veja a barra no painel (B), aba de habilidades."
+		"&7Dica: as de resistência são as mais fáceis de dominar. Veja a barra no painel (K), aba de habilidades."
 	]
 	quest.0A00000000000105.quest_subtitle: "Use até virar parte de você"
 	quest.0A00000000000105.title: "【História】 Primeira maestria"
@@ -48,7 +48,7 @@
 		""
 		"Nomeie uma criatura. Ela será o seu primeiro súdito e, daqui a algumas eras, o primeiro cidadão de um reino."
 		""
-		"&7Dica: olhe para a criatura e use o comando de nomear do Tensura (no painel B). Escolha bem: você vai gastar quase toda a sua magia e vai ficar fraco por um tempo."
+		"&7Dica: olhe para a criatura e use o comando de nomear do Tensura (no painel K). Escolha bem: você vai gastar quase toda a sua magia e vai ficar fraco por um tempo."
 	]
 	quest.0A00000000000106.quest_subtitle: "Um nome é um presente caro"
 	quest.0A00000000000106.title: "【Marco】 Um nome"

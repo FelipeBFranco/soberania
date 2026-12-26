@@ -94,7 +94,7 @@ hash = "b9cc1c0b8256d0a7ce460149bbd8e3f16103e206bd81593132fe0ca68a8a2226"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
-hash = "bbcf8bb27b75a81c6348714141a622352812ea4e422b55c468f216d342ed9e4b"
+hash = "7103f89b524b1557622dc729de5828ee24d6e8c08cd8a69e2b37b9ceff8375bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
@@ -110,7 +110,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "f663d00c99ea419004653b45f5564af0b1caa2ead23ee6f54e8d210af77c5441"
+hash = "e6fb8f981bd63df1697626ecd4e3bacb5fb97384675d671ac0cb7bb2baa6b8ef"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"

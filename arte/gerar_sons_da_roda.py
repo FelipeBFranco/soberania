@@ -41,18 +41,54 @@ def fechar(som, pico):
     return [x / teto * pico * min(1, (len(som) - i) / fim) for i, x in enumerate(som)]
 
 
-def giro(n):
-    """Catraca pesada: dois dentes que passam arranhando e a trava que cai no lugar."""
+def eco(som, volume, tamanho=1.0, queda=.8):
+    """Um salão de pedra em volta: ecos cada vez mais abafados (quatro filtros pente em paralelo)."""
+    soma = [0.0] * len(som)
+    for atraso in (.0437, .0531, .0613, .0719):
+        n = int(atraso * tamanho * TAXA); linha, y = [0.0] * n, 0.0
+        for i, x in enumerate(som):
+            volta = linha[i % n]
+            y += .22 * (volta - y)
+            linha[i % n] = x + y * queda
+            soma[i] += volta
+    return [x + volume * .25 * s for x, s in zip(som, soma)]
+
+
+def pancada(saida, inicio, de, ate, dura, volume):
+    """O peso: um grave que desce enquanto some."""
+    zero, fase = int(inicio * TAXA), 0.0
+    for i in range(int(dura * TAXA)):
+        if zero + i >= len(saida): break
+        x = i / (dura * TAXA)
+        fase += math.tau * (ate + (de - ate) * math.exp(-9 * x)) / TAXA
+        saida[zero + i] += volume * min(1, i / 90) * math.exp(-5 * x) * math.sin(fase)
+
+
+def arrasto(saida, inicio, dura, volume):
+    """A massa se movendo antes de travar: um ronco que cresce."""
+    zero, y, z = int(inicio * TAXA), 0.0, 0.0
+    for i in range(int(dura * TAXA)):
+        x = i / (dura * TAXA)
+        y += .03 * (random.uniform(-1, 1) - y); z += .03 * (y - z)
+        saida[zero + i] += volume * 9 * z * x * x * (1 - x ** 12)
+
+
+def giro(n, versao='bronze'):
+    """A roda gira um passo: a massa se arrasta e trava com uma pancada só, grave, que ecoa."""
     random.seed(80 + n)
-    som, tom = silencio(.95), 1 + (n - 1) * .045
-    for t, v in ((0, .3), (.085, .42)):
-        ruido(som, t, .03, v * 1.5, 3800)
-        modos(som, t, [(740 * tom, .5, .07), (1510 * tom, .4, .05), (2630 * tom, .25, .04)], v)
-    t = .2
-    ruido(som, t, .06, 1.7, 2200)
-    modos(som, t, [(96 * tom, 1.0, .22), (187 * tom, .7, .3), (418 * tom, .5, .5), (683 * tom, .42, .6), (1127 * tom, .3, .5),
-                   (1864 * tom, .2, .35), (2911 * tom, .1, .22)], .9)
-    return fechar(som, .8)
+    som, tom, t = silencio(2.6), 1 + (n - 2) * .02, .16
+    arrasto(som, 0, t + .02, .8)
+    if versao == 'bronze':   # sino de templo, grave e longo
+        pancada(som, t, 150, 62, .55, 1.3)
+        ruido(som, t, .05, .8, 700)
+        modos(som, t, [(98 * tom, .9, 2.0), (147.5 * tom, .8, 2.2), (148.6 * tom, .5, 2.2), (196 * tom, .7, 1.8), (247 * tom, .5, 1.5),
+                       (294 * tom, .42, 1.2), (392 * tom, .3, .9), (523 * tom, .18, .6), (698 * tom, .09, .35)], .75, .003)
+    else:                    # porta de cofre: pedra e ferro, seco e pesado
+        pancada(som, t, 190, 48, .7, 1.8)
+        ruido(som, t, .16, 2.2, 420)
+        modos(som, t, [(73 * tom, 1.0, .9), (118 * tom, .9, .8), (171 * tom, .7, .7), (229 * tom, .55, .6), (318 * tom, .4, .45),
+                       (437 * tom, .22, .3)], .8, .002)
+    return fechar(eco(som, .5 if versao == 'bronze' else .8), .92)
 
 
 def completa():
@@ -62,9 +98,9 @@ def completa():
     ruido(som, 0, .12, 1.4, 900)
     modos(som, 0, [(58, 1.0, 1.6), (87.3, 1.0, 4.4), (88.1, .8, 4.4), (131, .55, 3.8), (173.5, .6, 3.5), (174.9, .45, 3.5), (233, .4, 2.9),
                    (311, .3, 2.4), (397, .25, 2.0), (521, .18, 1.6)], .8, .004)
-    modos(som, 0, [(642, .16, 2.2), (811, .14, 2.0), (1033, .11, 1.7), (1379, .08, 1.4), (1811, .05, 1.1)], .9, .22)
-    modos(som, 0, [(1240, .22, .12), (2210, .16, .08)], .8)
-    return fechar(som, .92)
+    modos(som, 0, [(642, .16, 2.2), (811, .14, 2.0), (1033, .06, 1.3)], .9, .22)
+    pancada(som, 0, 170, 46, .9, 1.4)
+    return fechar(eco(som, .45, 1.3), .95)
 
 
 class Vorbis:

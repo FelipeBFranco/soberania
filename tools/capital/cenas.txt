@@ -1,0 +1,31 @@
+# nome tipo parâmetros (veja o LEIA.md)
+01-geral-sudeste iso 0 7
+02-geral-sudoeste iso 1 7
+03-geral-noroeste iso 2 7
+04-geral-nordeste iso 3 7
+05-planta topo 7
+06-geral-noite iso 0 7 noite
+10-palacio iso 0 12 84 18 172 96
+11-academia iso 0 12 20 20 86 90
+12-industria iso 1 12 172 20 240 90
+13-porto-e-estacao iso 0 11 172 90 240 184
+14-guilda-e-casas-de-mago iso 0 13 20 90 86 124
+15-quartel-e-taverna iso 0 13 20 132 90 170
+16-bairro-sudoeste iso 0 12 20 168 88 236
+17-mercado-e-padaria iso 0 12 88 168 122 236
+18-casas-do-sudeste iso 1 13 134 168 172 236
+19-jardins iso 0 12 170 179 240 238
+20-praca iso 0 12 88 88 168 168
+30-chegada-olhando-o-palacio olho 128.5 8.7 146 128 40 60 80 1600 950
+31-chegada-a-noite olho 128.5 8.7 146 128 40 60 80 1600 950 noite
+32-rua-da-academia olho 51.5 8.7 91 50 24 60 85 1600 950
+33-avenida-sul olho 126.5 8.7 214 126 26 150 80 1600 950
+34-industria olho 173.5 24 95 202 9 48 85 1600 950
+35-jardins-a-noite olho 175 8.7 197 212 14 200 85 1600 950 noite
+36-alto-da-muralha olho 34 26 236 120 34 110 80 1600 950
+40-sala-do-trono olho 128.5 13 66 128.5 17 30 80 1600 950
+41-santuario olho 51.5 9.7 68 51 15 40 85 1600 950
+42-biblioteca olho 73.5 8.7 62 73.5 11 30 85 1600 950
+43-casa-de-forca olho 191 8.7 52 191 12 32 85 1600 950
+44-estacao olho 219 20 120 230 20 100 85 1600 950
+45-estufa olho 187 8.7 229 187 13 212 90 1600 950

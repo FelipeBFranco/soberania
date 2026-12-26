@@ -11,7 +11,7 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 
 ## 2. Teclas e conforto (10 minutos)
 - [ ] Z X C V R N G H fazem só o que devem, também agachado e correndo.
-- [ ] **[** guarda e **]** pega de um baú perto. **F12** acende o baú com aquele item.
+- [ ] **[** guarda e **]** pega de um baú perto (no teclado brasileiro, as teclas **´** e **[**). **F12** acende o baú com aquele item.
 - [ ] **=** abre a roda de atalhos já preenchida, e as ações disparam.
 - [ ] Uma ferramenta que quebra é trocada por outra igual da mochila.
 

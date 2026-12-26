@@ -828,7 +828,7 @@ sub = "Sinal de que você tem o que roubar"
 texto = [
   "Sobreviva a uma invasão e derrube pelo menos &bum invasor&r. Elas vêm, em média, a cada 14 noites, e crescem junto com a colônia.",
   "",
-  "Invasor quebra bloco e porta, então trancar tudo não resolve. Guardas acordados, ruas iluminadas e você em campo resolvem. Passar por um ataque sem mortes ainda deixa o povo mais feliz.",
+  "Invasor arromba porta, então trancar tudo não resolve; já as paredes ele respeita. Guardas acordados, ruas iluminadas e você em campo resolvem. Passar por um ataque sem mortes ainda deixa o povo mais feliz.",
   "",
   "&7Dica: piratas e nórdicos chegam de navio. Enquanto o navio existir, eles continuam vindo: destrua-o.&r",
 ]

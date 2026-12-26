@@ -7,6 +7,7 @@ import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Proposal;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Route;
+import io.github.felipebfranco.soberania.bridge.npc.ItemNames;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue.Choice;
 import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
@@ -410,7 +411,7 @@ public final class EnvoyTalk {
     }
 
     static String name(String id) {
-        return item(id).getDescription().getString();
+        return ItemNames.mark(item(id));
     }
 
     static String coins(Nation nation, int count) {

@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.client;
 
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
+import io.github.felipebfranco.soberania.bridge.npc.ItemNames;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.Screen;
@@ -64,7 +65,7 @@ public final class WorldScreen extends Screen {
         if (!view.nations().isEmpty()) {
             for (String line : view.nations().get(selected).lines()) {
                 if (line.isEmpty()) lines.add(FormattedCharSequence.EMPTY);
-                else lines.addAll(font.split(Component.literal(line), panelWidth - LIST_WIDTH - 3 * PADDING));
+                else lines.addAll(font.split(Component.literal(ItemNames.read(line)), panelWidth - LIST_WIDTH - 3 * PADDING));
             }
         }
         page = lines;

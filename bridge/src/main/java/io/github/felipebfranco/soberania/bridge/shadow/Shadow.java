@@ -55,7 +55,7 @@ public record Shadow(ResourceLocation type, CompoundTag look, ListTag attributes
         "manascorestorage", "owner", "owneruuid", "sitting", "tame", "items", "inventory", "offers", "gossips", "leash", "handdropchances", "armordropchances",
         "body_armor_drop_chance", "deathloottable", "deathloottableseed", "noai", "invul", "invulnerable", "persistencerequired", "canpickuploot", "fallflying",
         "sleepingx", "sleepingy", "sleepingz", "fire", "air", "onground", "falldistance", "portalcooldown", "ticksfrozen", "hasvisualfire", "glowing", "silent",
-        "nogravity", "ignited", "fuse", "hasstung", "conversiontime", "strayconversiontime", "drownedconversiontime", "conversionplayer", "inwatertime",
+        "ignited", "fuse", "hasstung", "conversiontime", "strayconversiontime", "drownedconversiontime", "conversionplayer", "inwatertime",
         "timeinoverworld", "lifeticks", "listener", "anger", "angertime", "angryat", "johnny", "patrolling", "patrol_target", "patrolleader", "raidid", "wave",
         "canjoinraid", "inlove", "lovecause", "forcedage", "trusted", "team", "spellticks", "attachments", "dead");
     /** Places it used to live in. */

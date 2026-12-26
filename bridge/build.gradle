@@ -173,7 +173,9 @@ publishing {
         classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
         mainClass = "io.github.felipebfranco.soberania.bridge.shadow.${name}"
         // The game's classes write a log wherever they run.
-        workingDir = temporaryDir
+        def folder = temporaryDir
+        workingDir = folder
+        doFirst { folder.mkdirs() }
     }
     tasks.named('check') { dependsOn run }
 }

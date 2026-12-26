@@ -1,0 +1,204 @@
+titulo = "Espíritos e Labirinto"
+grupo = "tensura"
+icone = "tensura:element_core_empty"
+ordem = 70
+prefixo = "37"
+era = 2
+modo = "flexible"
+
+# ── A floresta ──
+[[q]]
+nome = "biomas"
+ramo = "A floresta"
+titulo = "Terras de outro mapa"
+sub = "O cartógrafo pediu demissão"
+texto = [
+  "Quatro terras deste mundo têm a marca do Tensura: a &bFloresta Anciã&r, as &bTerras Áridas&r, o &bDeserto da Morte&r e as &bPlanícies Miásmicas&r.",
+  "",
+  "Pise nas quatro. Só a primeira deseja o seu bem, e mesmo ela tem dúvidas.",
+]
+depende = ["caca_e_rank:rank_a"]
+tarefas = ["avanco tensura:otherworldly_biomes"]
+premios = ["xp 100", "item minecraft:map 4", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "floresta"
+ramo = "A floresta"
+titulo = "A Floresta Anciã"
+sub = "As árvores te ouviram chegar"
+texto = [
+  "Rank A na mão, você já pode bater na porta dos espíritos. Ela fica na &bFloresta Anciã&r: troncos do tamanho de torre e hipokute brotando entre as raízes.",
+  "",
+  "&7Dica: bússola de biomas ajuda. O mapa do cartógrafo anão, se a sorte for boa, leva direto à árvore certa.&r",
+]
+depende = ["caca_e_rank:rank_a"]
+tarefas = ["bioma tensura:ancient_forest"]
+premios = ["xp 50", "item minecraft:torch 32"]
+
+[[q]]
+nome = "feras"
+ramo = "A floresta"
+titulo = "O que mora na copa"
+sub = "Cinco elementos com dentes"
+texto = [
+  "Rã Aquática, Gnomo Bestial, Serpente Alada, Gato Alado e Salamandra são &bespíritos médios&r. Cada um derrama &bessência&r e &bfragmentos&r do seu elemento.",
+  "",
+  "O Gato Alado é o do espaço, e é o fragmento mais disputado: sem ele não há núcleo de dobra.",
+  "",
+  "&7Dica: um espírito médio selvagem às vezes aceita contrato em vez de briga. É raro, mas educação ajuda.&r",
+]
+depende = ["floresta"]
+tarefas = ["item tensura:elemental_essence 2"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6"]
+sem_receita = "cai de espíritos médios e maiores"
+
+[[q]]
+nome = "fragmentos"
+ramo = "A floresta"
+titulo = "Um de cada"
+sub = "Coleção de meteorologia"
+texto = [
+  "Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço.",
+  "",
+  "Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora.",
+]
+depende = ["feras"]
+tarefas = ["item tensura:earth_elemental_shard 4", "item tensura:fire_elemental_shard 4", "item tensura:water_elemental_shard 4", "item tensura:wind_elemental_shard 4", "item tensura:space_elemental_shard 4"]
+premios = ["xp 100", "item tensura:element_core_empty", "trouxa"]
+sem_receita = "cai do espírito de cada elemento"
+
+# ── O Labirinto ──
+[[q]]
+nome = "labirinto"
+ramo = "O Labirinto"
+titulo = "&6O Labirinto&r"
+sub = "Entre pela raiz"
+texto = [
+  "Uma das árvores da floresta é maior do que devia e tem uma porta na base. Dentro dela há um portal; do outro lado, o &bLabirinto&r.",
+  "",
+  "Lá você não quebra nem constrói. Leve comida, poções e paciência; o resto fica na porta.",
+]
+depende = ["floresta"]
+tarefas = ["avanco tensura:labyrinth"]
+premios = ["xp 100", "item minecraft:golden_carrot 16"]
+forma = "hexagon"
+tamanho = 1.3
+icone = "tensura:labyrinth_stone"
+
+[[q]]
+nome = "oracao"
+ramo = "O Labirinto"
+titulo = "O caminho de oração"
+sub = "Joelho no chão, coroa na mão"
+texto = [
+  "Ache o &bCaminho de Oração&r, suba nele e &efique agachado por dez segundos&r. A visão some; não se levante.",
+  "",
+  "Um espírito pode responder, de elemento e tamanho sorteados. Se vier, você ganha a magia dele. Se não vier, espere &evinte minutos&r e tente de novo.",
+  "",
+  "&7Dica: espírito igual ou menor que o que você já tem não soma nada. Acontece, e dói.&r",
+]
+depende = ["labirinto"]
+tarefas = ["avanco tensura:elementalist"]
+premios = ["xp 100", "item minecraft:golden_apple 2", "trouxa"]
+
+[[q]]
+nome = "espirito_medio"
+ramo = "O Labirinto"
+titulo = "Um espírito que se preze"
+sub = "Agora ele tem nome próprio"
+texto = [
+  "Continue rezando até ter um contrato &bMédio&r, de qualquer elemento. As chances são razoáveis: três em dez, mais ou menos.",
+  "",
+  "Entre uma reza e outra, a floresta tem fragmento e o reino tem obra. Vinte minutos passam.",
+  "",
+  "&7Dica: depois do contrato, clique na tarefa para o livro conferir.&r",
+]
+depende = ["oracao"]
+tarefas = ["espirito UNIDENTIFIED MEDIUM | Contrato com um espírito médio ou maior"]
+premios = ["xp 75", "item tensura:high_quality_magic_crystal"]
+icone = "tensura:elemental_essence"
+
+[[q]]
+nome = "teste"
+ramo = "O Labirinto"
+titulo = "Só um teste"
+sub = "Você não foi reprovado. Foi esmagado."
+texto = [
+  "No fundo do Labirinto mora o &bColosso Elemental&r. Quase todo mundo o conhece do mesmo jeito: de baixo.",
+  "",
+  "Se já aconteceu com você, aqui está a sua recompensa por sinceridade.",
+]
+depende = ["labirinto"]
+tarefas = ["avanco tensura:just_a_test"]
+premios = ["xp 50", "item minecraft:totem_of_undying"]
+opcional = true
+escondida = true
+
+[[q]]
+nome = "preparo"
+ramo = "O Labirinto"
+titulo = "Antes do Colosso"
+sub = "A mala do otimista"
+texto = [
+  "O Colosso tem mais de &etrezentos mil&r de EP. É mais do que quase tudo que você já viu respirar, e ele nem respira.",
+  "",
+  "Leve &eduas Poções Completas&r, pérolas para sair do alcance do punho e alguém que grite \"para trás\".",
+  "",
+  "&7Dica: ele acorda quando você entra no salão. Coma antes da porta.&r",
+]
+depende = ["espirito_medio", "escola_de_habilidades:pocao", "forja_magica:magipedra_superior"]
+tarefas = ["item tensura:full_potion 2", "item minecraft:ender_pearl 16"]
+premios = ["xp 60", "item minecraft:golden_apple 4"]
+minimo = 1
+sem_receita = "refino ou alquimista anão"
+
+[[q]]
+nome = "colosso"
+ramo = "O Labirinto"
+titulo = "&6O Colosso Elemental&r"
+sub = "Cinco elementos e um único mau humor"
+texto = [
+  "Derrube o guardião do Labirinto. Ele larga Magipedra Pura em blocos, mas não foi por isso que você veio.",
+  "",
+  "Quem o vence de verdade recebe a &bbênção&r: na próxima oração, os espíritos param de sortear e simplesmente vêm.",
+  "",
+  "&7Dica: a vitória vale por jogador. Num grupo, combinem de quem é a vez.&r",
+]
+depende = ["preparo"]
+tarefas = ["avanco tensura:spirit_protector"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
+forma = "gear"
+tamanho = 1.7
+
+[[q]]
+nome = "bencao"
+ramo = "O Labirinto"
+titulo = "&6Abençoado&r"
+sub = "Vieram todos, e ficou apertado"
+texto = [
+  "Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto.",
+  "",
+  "Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto.",
+]
+depende = ["colosso"]
+tarefas = ["avanco tensura:blessed_one"]
+premios = ["xp 200", "item tensura:elemental_essence 8", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+# ── O reino agradece ──
+[[q]]
+nome = "jardim"
+ramo = "O reino agradece"
+titulo = "Jardim elemental"
+sub = "Agora o parque tem história"
+texto = [
+  "Traga um pedaço da floresta para dentro dos muros. Entregue &e4 essências elementais&r e musgo, e reserve um canto da colônia para árvore grande, água e silêncio.",
+  "",
+  "Cidadão feliz trabalha melhor, e uma cidade que só tem muro parece uma prisão com boa administração.",
+]
+depende = ["fragmentos"]
+tarefas = ["consome tensura:elemental_essence 4", "consome minecraft:moss_block 32"]
+premios = ["xp 100", "item minecraft:flowering_azalea 8", "bolsa"]
+sem_receita = "cai de espíritos médios e maiores"

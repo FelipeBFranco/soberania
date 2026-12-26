@@ -1,0 +1,313 @@
+titulo = "Inferno e Grandes Caçadas II"
+grupo = "tensura"
+icone = "tensura:daemon_core"
+ordem = 100
+prefixo = "3A"
+era = 3
+modo = "flexible"
+laterais = "texto"
+
+# ── O portão de baixo ──
+[[q]]
+nome = "portao"
+ramo = "O portão de baixo"
+titulo = "O Portão do Inferno"
+sub = "Bata antes de entrar. Ou não."
+texto = [
+  "Ninguém constrói um portal desses: ele já existe, em ruína, em campo aberto, savana, terra vermelha ou deserto. É &emuito raro&r.",
+  "",
+  "O jeito são é o mapa do &bcartógrafo anão&r experiente, que aponta para o Portão, para o Labirinto ou para Charybdis conforme a sorte.",
+  "",
+  "&7Dica: marque o lugar no mapa. Você vai voltar mais vezes do que gostaria.&r",
+]
+depende = ["era_2_ferro:porta", "caca_e_rank:rank_a"]
+tarefas = ["estrutura tensura:hell/hell_gate"]
+premios = ["xp 100", "item minecraft:obsidian 16"]
+
+[[q]]
+nome = "inferno"
+ramo = "O portão de baixo"
+titulo = "&6O Inferno&r"
+sub = "Faz jus ao nome"
+texto = [
+  "Atravesse. O chão é areia ou espinho, o céu não ajuda, e tudo que anda quer negociar a sua alma, começando por um lance baixo.",
+  "",
+  "O mesmo tipo de portal traz de volta. Decore onde ele fica antes de dar o primeiro passo.",
+]
+depende = ["portao"]
+tarefas = ["avanco tensura:hell"]
+premios = ["xp 150", "item minecraft:fire_charge 8", "trouxa"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "tensura:dead_end_rainbow"
+
+[[q]]
+nome = "turismo"
+ramo = "O portão de baixo"
+titulo = "Turismo profano"
+sub = "O guia desistiu no segundo dia"
+texto = [
+  "O Inferno tem quatro regiões: o &bDeserto&r, os &bEspinhos&r, as &bAreias&r e as &bAreias Vermelhas do Submundo&r. Pise em todas.",
+  "",
+  "O reino precisa de um mapa disso. Alguém precisa fazer o mapa. Olhe em volta.",
+]
+depende = ["inferno"]
+tarefas = ["avanco tensura:unholy_tourism"]
+premios = ["xp 125", "item minecraft:map 4", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "essencia"
+ramo = "O portão de baixo"
+titulo = "Essência de Demônio"
+sub = "Não tem cheiro. Pior: tem opinião."
+texto = [
+  "Demônio que cai deixa &bEssência&r. Os Inferiores dão pouco, os Maiores dão mais, e os &bArquidemônios&r dão o bastante para você se perguntar se valeu.",
+  "",
+  "Junte &e16&r. Oito em volta de uma Pedra Mágica viram um Núcleo de Demônio.",
+]
+depende = ["inferno"]
+tarefas = ["item tensura:daemon_essence 16"]
+premios = ["xp 100", "item tensura:high_quality_magic_crystal 2"]
+sem_receita = "cai dos demônios do Inferno"
+
+[[q]]
+nome = "corpo"
+ramo = "O portão de baixo"
+titulo = "Construindo um corpo"
+sub = "Tamanho único, serve em qualquer mal"
+texto = [
+  "Demônio é espírito: invocado, dura pouco e some. Para ficar, precisa de &bcorpo&r.",
+  "",
+  "Um &bNúcleo de Demônio&r, uma armadura completa e quatro lingotes do mesmo metal dão um &bGolem de Osso&r. Quanto melhor o metal, mais forte tem de ser o demônio que vai vesti-lo.",
+]
+depende = ["essencia"]
+tarefas = ["avanco tensura:build_body"]
+premios = ["xp 125", "item tensura:magic_stone 2", "trouxa"]
+
+[[q]]
+nome = "subdito"
+ramo = "O portão de baixo"
+titulo = "&6Alguém do outro lado&r"
+sub = "Contrato lido, assinado e fumegante"
+texto = [
+  "Tenha um &bdemônio como súdito&r. Subjugue um no Inferno, ou use o &eGolem de Osso&r num demônio invocado: ele ganha corpo e fica com você de vez.",
+  "",
+  "Depois, dê um nome. É a parte que eles nunca esperam, e a única que lembram.",
+]
+depende = ["corpo"]
+tarefas = ["avanco tensura:hella_cool"]
+premios = ["xp 200", "item soberania:selo_de_vassalagem 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "arquidemonio"
+ramo = "O portão de baixo"
+titulo = "Arquidemônio"
+sub = "Educado, bem vestido e letal"
+texto = [
+  "Vença um &bArquidemônio&r. Eles vêm em sete linhagens, cada uma de uma cor, todas convencidas de que são a principal.",
+  "",
+  "&7Dica: um em cada vinte não é um Arquidemônio comum. É bem pior, e tem quest própria no capítulo Soberano.&r",
+]
+depende = ["essencia"]
+tarefas = ["mata tensura:arch_daemon"]
+premios = ["xp 200", "item tensura:daemon_essence 8", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "arco_iris"
+ramo = "O portão de baixo"
+titulo = "Sete cores"
+sub = "O álbum mais caro do mundo"
+texto = [
+  "Tenha &eum súdito Arquidemônio de cada linhagem&r. Sete. É provável que ninguém no servidor consiga, e é por isso que está escrito aqui.",
+]
+depende = ["subdito", "arquidemonio"]
+tarefas = ["avanco tensura:rainbow_in_hell"]
+premios = ["xp 400", "item tensura:daemon_core 2", "dadiva"]
+opcional = true
+forma = "gear"
+
+[[q]]
+nome = "embaixada"
+ramo = "O portão de baixo"
+titulo = "Embaixada de baixo"
+sub = "Com janela, a pedido deles"
+texto = [
+  "Demônio súdito precisa morar em algum lugar, e a Taverna já reclamou. Entregue a pedra e as lanternas e erga uma &bembaixada&r na colônia.",
+  "",
+  "Uma cidade onde orc, goblin e demônio pagam o mesmo imposto é mais segura que qualquer muralha. E bem mais barulhenta.",
+]
+depende = ["subdito"]
+tarefas = ["consome minecraft:polished_blackstone_bricks 64", "consome minecraft:soul_lantern 8"]
+premios = ["xp 150", "item minecraft:lodestone", "bolsa"]
+
+# ── Nomes que pesam ──
+[[q]]
+nome = "arena"
+ramo = "Nomes que pesam"
+titulo = "A arena do rei slime"
+sub = "Ele nem está bravo"
+texto = [
+  "Num lugar que cartógrafo de vila experiente conhece há uma arena, e nela um slime em forma de gente que já foi como você: caiu aqui sem nada e fez um país.",
+  "",
+  "Perto de cento e sessenta mil de EP. Vença-o e ele vai achar divertido.",
+  "",
+  "&7Dica: qualquer cartógrafo comum no último nível vende o Mapa da Arena do Rimuru por esmeraldas, se houver uma ao alcance.&r",
+]
+depende = ["era_2_ferro:porta", "grandes_cacadas_1:orc_desastre"]
+tarefas = ["avanco tensura_neb:monster_ruler"]
+premios = ["xp 250", "item tensura:slime_core 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+icone = "tensura_boss_structure:rimuru_arena_map"
+
+[[q]]
+nome = "preparo_feras"
+ramo = "Nomes que pesam"
+titulo = "O reino das feras"
+sub = "Convite impossível de recusar"
+texto = [
+  "No deserto ou na terra vermelha fica o reino de &bCarrion&r, e o portão está aberto porque ninguém é louco de invadir.",
+  "",
+  "Mostre que está equipado: Magipedra Pura para consertar o que quebrar, poções para o resto. O mapa é seu.",
+]
+depende = ["arena", "espiritos_e_labirinto:espirito_medio"]
+tarefas = ["item tensura:pure_magisteel_ingot 8", "item tensura:high_potion 16"]
+premios = ["xp 100", "item tensura_boss_structure:beast_kingdom_of_eurazania_map"]
+sem_receita = "refino, alquimista anão ou baú"
+
+[[q]]
+nome = "carrion"
+ramo = "Nomes que pesam"
+titulo = "&6Carrion, Rei das Feras&r"
+sub = "Ele sorriu. É mau sinal."
+texto = [
+  "Mais de &eseiscentos mil&r de EP e nenhuma vontade de conversar. Coma antes, beba durante, comemore só depois.",
+  "",
+  "Vencido, ele respeita. Rei que respeita rei é o começo de uma fronteira tranquila.",
+]
+depende = ["preparo_feras"]
+tarefas = ["avanco tensura_neb:lion_king"]
+premios = ["xp 350", "item tensura:high_quality_magic_crystal 12", "dadiva"]
+forma = "gear"
+tamanho = 1.4
+icone = "tensura_neb:white_tiger_azure_dragon_halberd"
+
+[[q]]
+nome = "preparo_hinata"
+ramo = "Nomes que pesam"
+titulo = "A igreja no caminho"
+sub = "Ela já sabia que você vinha"
+texto = [
+  "&bHinata&r defende gente comum de coisas como você. É a pior inimiga possível: a que tem um bom motivo.",
+  "",
+  "Poções Completas e um Totem. O mapa leva à igreja; ela prefere resolver do lado de dentro.",
+]
+depende = ["carrion"]
+tarefas = ["item tensura:full_potion 4", "item minecraft:totem_of_undying"]
+premios = ["xp 100", "item tensura_boss_structure:hinata_church_map"]
+sem_receita = "refino ou alquimista anão"
+
+[[q]]
+nome = "hinata"
+ramo = "Nomes que pesam"
+titulo = "&6A Santa do Ocidente&r"
+sub = "Um duelo sem vilão"
+texto = [
+  "Rápida, precisa e sem desperdício. Não troque golpes com ela: troque distância, terreno e paciência.",
+  "",
+  "Quando acabar, o reino ganha algo raro, uma ex-inimiga que confere as suas leis.",
+]
+depende = ["preparo_hinata"]
+tarefas = ["avanco tensura:great_saint_of_the_west"]
+premios = ["xp 350", "item minecraft:enchanted_golden_apple", "dadiva"]
+forma = "gear"
+tamanho = 1.4
+icone = "minecraft:golden_sword"
+
+[[q]]
+nome = "amigo_do_rei"
+ramo = "Nomes que pesam"
+titulo = "Reputação cem"
+sub = "O rei quer ver a sua cara"
+texto = [
+  "&bGazel&r, o rei dos anões, só recebe dois tipos de gente: herói da nação ou inimigo dela. Os dois acabam na mesma sala.",
+  "",
+  "Compre, venda e proteja aldeias anãs até a reputação bater no teto.",
+  "",
+  "&7Dica: ser o inimigo é mais rápido e fecha todas as lojas. Pense bem.&r",
+]
+depende = ["a_guilda:reputacao"]
+tarefas = ["existencia REPUTATION 100 | Reputação 100 com os anões"]
+premios = ["xp 200", "item tensura:gold_coin 8", "bolsa"]
+icone = "tensura:gold_coin"
+
+[[q]]
+nome = "gazel"
+ramo = "Nomes que pesam"
+titulo = "&6O Rei Herói&r"
+sub = "Treino de rei"
+texto = [
+  "Suba a &btorre real&r de uma aldeia de anões que tenha uma, e &eagache sobre a placa de dobra&r. Ele chama de treino.",
+  "",
+  "Passa de um milhão de EP e luta como quem ensina. Aprenda o que der antes que ele decida que a aula acabou.",
+]
+depende = ["amigo_do_rei"]
+tarefas = ["avanco tensura:hero_king"]
+premios = ["xp 400", "item tensura:orichalcum_ingot 8", "dadiva"]
+forma = "gear"
+tamanho = 1.4
+icone = "tensura:orichalcum_long_sword"
+
+[[q]]
+nome = "preparo_charybdis"
+ramo = "Nomes que pesam"
+titulo = "A caverna que respira"
+sub = "Não acorde o teto"
+texto = [
+  "Debaixo de planície, gelo, deserto ou terra vermelha há uma caverna com um &bnúcleo&r no meio. Ele se alimenta: tudo que morre a até uns dezesseis blocos dele entrega o EP a ele, e não a você.",
+  "",
+  "Quando junta &e100.000&r, começa a pulsar, explode, e &bCharybdis&r sai voando por cima do que sobrou.",
+  "",
+  "&7Dica: escolha a hora. Leve os monstros até o núcleo quando o grupo estiver pronto, e corra dez segundos antes.&r",
+]
+depende = ["era_2_ferro:porta", "semente_e_ovo:cem_mil"]
+tarefas = ["marcar Achei a caverna e saí na ponta dos pés"]
+premios = ["xp 100", "item minecraft:arrow 64", "item tensura:high_potion 4"]
+
+[[q]]
+nome = "charybdis"
+ramo = "Nomes que pesam"
+titulo = "&6Charybdis&r"
+sub = "O céu tem dentes"
+texto = [
+  "Um milhão e meio de EP com asas, e ela não vem só: chama &bMegalodons&r para o banquete.",
+  "",
+  "Arqueiro, magia, dragão: leve tudo que alcança o alto. Espada serve para quando ela resolve descer, e aí é tarde para trocar.",
+  "",
+  "Ela deixa &bEssência de Dragão&r e escamas. O esquema da armadura vem junto com a vitória.",
+]
+depende = ["preparo_charybdis"]
+tarefas = ["avanco tensura:ruler_of_the_skies"]
+premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+forma = "gear"
+tamanho = 1.5
+icone = "tensura:charybdis_scale"
+
+[[q]]
+nome = "couraca"
+ramo = "Nomes que pesam"
+titulo = "Escama por escama"
+sub = "Vista o problema"
+texto = [
+  "Forje o &bPeitoral de Escama de Charybdis&r na Bancada de Ferraria.",
+  "",
+  "Poucos reinos têm uma armadura que já tentou comê-los. Pendure o resto das escamas na sala do trono; visita entende o recado.",
+]
+depende = ["charybdis", "forja_magica:esquema"]
+tarefas = ["item tensura:charybdis_scalemail_chestplate"]
+premios = ["xp 200", "item minecraft:elytra", "bolsa"]

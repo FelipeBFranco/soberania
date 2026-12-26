@@ -1,0 +1,39 @@
+{
+  "name": "Mestra Odila",
+  "skin": "guilda",
+  "hand": {
+    "id": "minecraft:writable_book",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Bem-vindo ao balcão da guilda. Contrato bom, pagamento certo, e o chá é por sua conta.",
+      "options": [
+        {
+          "text": "Quero ver os contratos.",
+          "action": "contracts"
+        },
+        {
+          "text": "Quero me registrar.",
+          "action": "join_guild"
+        },
+        {
+          "text": "Como funciona?",
+          "next": "como"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "como": {
+      "text": "Você pega um papel no quadro, cumpre o que está escrito e volta para receber em moeda. Quanto mais contratos, maior o seu rank, e melhor o serviço.\n\nTodo mundo começa no F. Sem vergonha nisso.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

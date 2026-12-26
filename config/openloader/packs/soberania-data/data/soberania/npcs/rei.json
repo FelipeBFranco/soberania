@@ -1,0 +1,52 @@
+{
+  "name": "Rei Aldemar",
+  "skin": "rei",
+  "hand": {
+    "id": "minecraft:golden_sword",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Ah, {player}. Levante-se, aqui ninguém fica de joelhos por muito tempo: dá dor nas costas.\n\nEsta cidade abre o portão para qualquer um, de pele, de escama ou de gosma. O que me interessa é o que a pessoa faz.",
+      "options": [
+        {
+          "text": "Tem trabalho para mim?",
+          "action": "mission"
+        },
+        {
+          "text": "Que lugar é este?",
+          "next": "reino"
+        },
+        {
+          "text": "Aceitam monstros aqui?",
+          "next": "monstros"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "reino": {
+      "text": "Soberania já foi um reino só. Hoje são muitos, cada um com a sua coroa e a sua mania de grandeza.\n\nEu cuido desta cidade. Do muro para fora, a terra é de quem conseguir erguer um povo nela. Pode ser você.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "monstros": {
+      "text": "Goblin, orc, homem-lagarto... pagam o mesmo imposto e reclamam dele do mesmo jeito. Para mim, isso é ser gente.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "bye": {
+      "text": "Vá com cuidado. E limpe os pés na próxima vez."
+    }
+  },
+  "missions": "soberania:rei"
+}

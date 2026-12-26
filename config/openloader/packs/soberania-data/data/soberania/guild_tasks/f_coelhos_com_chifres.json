@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.f_coelhos_com_chifres.title",
+  "description": "task.soberania.f_coelhos_com_chifres.description",
+  "rank": "F",
+  "required_mod": "tensura",
+  "target": "tensura:horned_rabbit",
+  "amount": 6,
+  "reward_item": "tensura:bronze_coin",
+  "reward_count": 6,
+  "experience": 5
+}

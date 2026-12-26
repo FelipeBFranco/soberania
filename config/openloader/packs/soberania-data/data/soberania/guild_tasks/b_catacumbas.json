@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.b_catacumbas.title",
+  "description": "task.soberania.b_catacumbas.description",
+  "rank": "B",
+  "required_mod": "irons_spellbooks",
+  "amount": 1,
+  "visit_structure_tag": "soberania:contratos/catacumbas",
+  "visit_radius": 16,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 2,
+  "experience": 30
+}

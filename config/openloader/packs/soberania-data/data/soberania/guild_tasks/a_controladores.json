@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.a_controladores.title",
+  "description": "task.soberania.a_controladores.description",
+  "rank": "A",
+  "required_mod": "create",
+  "required_item": "create:rotation_speed_controller",
+  "amount": 8,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 3,
+  "experience": 30,
+  "time_limit_ticks": 288000
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Zuleica",
+  "skin": "alquimista",
+  "hand": {
+    "id": "tensura:low_potion",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Não encoste no frasco verde. Nem no azul. Aliás, mãos nos bolsos.",
+      "options": [
+        {
+          "text": "Quero comprar poções.",
+          "action": "shop"
+        },
+        {
+          "text": "Do que são feitas?",
+          "next": "erva"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "erva": {
+      "text": "A erva hipokute cresce onde tem muita magia no ar. Leve uma muda, plante perto de casa e nunca mais pague caro por poção.\n\nEu não devia ter dito isso.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 8
+      },
+      "result": {
+        "id": "tensura:low_potion",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "tensura:high_potion",
+        "count": 1
+      },
+      "stock": 16
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 6
+      },
+      "result": {
+        "id": "tensura:hipokute_grass",
+        "count": 2
+      },
+      "stock": 32
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:glass_bottle",
+        "count": 4
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "minecraft:glowstone_dust",
+        "count": 8
+      }
+    }
+  ]
+}

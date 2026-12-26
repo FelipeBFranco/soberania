@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "chegou": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

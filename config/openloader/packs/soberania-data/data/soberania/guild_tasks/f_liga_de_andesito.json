@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.f_liga_de_andesito.title",
+  "description": "task.soberania.f_liga_de_andesito.description",
+  "rank": "F",
+  "required_mod": "create",
+  "required_item": "create:andesite_alloy",
+  "amount": 32,
+  "reward_item": "tensura:bronze_coin",
+  "reward_count": 4,
+  "experience": 5
+}

@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.d_barbaros.title",
+  "description": "task.soberania.d_barbaros.description",
+  "rank": "D",
+  "required_mod": "minecolonies",
+  "target": "minecolonies:campbarbarian",
+  "amount": 8,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 10,
+  "experience": 20
+}

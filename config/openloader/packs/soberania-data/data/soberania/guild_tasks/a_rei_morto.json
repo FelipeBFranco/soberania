@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.a_rei_morto.title",
+  "description": "task.soberania.a_rei_morto.description",
+  "rank": "A",
+  "required_mod": "irons_spellbooks",
+  "target": "irons_spellbooks:dead_king",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 5,
+  "experience": 30
+}

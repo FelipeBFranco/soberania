@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.e_essencia_arcana.title",
+  "description": "task.soberania.e_essencia_arcana.description",
+  "rank": "E",
+  "required_mod": "irons_spellbooks",
+  "required_item": "irons_spellbooks:arcane_essence",
+  "amount": 12,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 2,
+  "experience": 10
+}

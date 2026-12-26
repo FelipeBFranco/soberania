@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.c_forjonauta.title",
+  "description": "task.soberania.c_forjonauta.description",
+  "rank": "C",
+  "required_mod": "mowziesmobs",
+  "target": "mowziesmobs:ferrous_wroughtnaut",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 1,
+  "experience": 25
+}

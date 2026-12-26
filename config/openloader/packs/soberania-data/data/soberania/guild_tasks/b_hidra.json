@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.b_hidra.title",
+  "description": "task.soberania.b_hidra.description",
+  "rank": "B",
+  "required_mod": "iceandfire",
+  "target": "iceandfire:hydra",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 2,
+  "experience": 30
+}

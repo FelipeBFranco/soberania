@@ -1,0 +1,180 @@
+{
+  "name": "Caio das Rotas",
+  "skin": "mercador_de_mapas",
+  "hand": {
+    "id": "minecraft:filled_map",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Já fui a todo canto deste mundo. De alguns eu até voltei. Quer saber o caminho para onde?",
+      "options": [
+        {
+          "text": "Quero visitar algum povo.",
+          "next": "povos"
+        },
+        {
+          "text": "Quero um lugar perigoso.",
+          "next": "perigos"
+        },
+        {
+          "text": "Tem bússola ou mapa em branco?",
+          "action": "shop"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "perigos": {
+      "text": "Lugares para quem sabe se defender. Não aceito devolução, nem de viúva.",
+      "options": [
+        {
+          "text": "Posto de saqueadores (2 pratas)",
+          "trip": {
+            "structure": "#soberania:contratos/posto_de_saqueadores",
+            "name": "Posto de saqueadores",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 2
+            }
+          }
+        },
+        {
+          "text": "Câmaras do desafio (4 pratas)",
+          "trip": {
+            "structure": "minecraft:trial_chambers",
+            "name": "Câmaras do desafio",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 4
+            }
+          }
+        },
+        {
+          "text": "Torre de mago (6 pratas)",
+          "trip": {
+            "structure": "#tensura_guild:wizard_towers",
+            "name": "Torre de mago",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 6
+            }
+          }
+        },
+        {
+          "text": "Cidade antiga (1 ouro)",
+          "trip": {
+            "structure": "minecraft:ancient_city",
+            "name": "Cidade antiga",
+            "cost": {
+              "id": "tensura:gold_coin",
+              "count": 1
+            }
+          }
+        },
+        {
+          "text": "Voltar.",
+          "next": "start"
+        }
+      ]
+    },
+    "povos": {
+      "text": "Gente de todo tipo mora por aí. Chegue com calma e com as mãos à vista.",
+      "options": [
+        {
+          "text": "Vila mais próxima (5 bronzes)",
+          "trip": {
+            "structure": "#minecraft:village",
+            "name": "Vila",
+            "cost": {
+              "id": "tensura:bronze_coin",
+              "count": 5
+            }
+          }
+        },
+        {
+          "text": "Aldeia goblin (1 prata)",
+          "trip": {
+            "structure": "#soberania:contratos/aldeia_goblin",
+            "name": "Aldeia goblin",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 1
+            }
+          }
+        },
+        {
+          "text": "Vila dos anões (8 pratas)",
+          "trip": {
+            "structure": "tensura:villages/dwarf_village",
+            "name": "Vila dos anões",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 8
+            }
+          }
+        },
+        {
+          "text": "Sede da guilda (8 pratas)",
+          "trip": {
+            "structure": "tensura_guild:adventurer_guild",
+            "name": "Sede da guilda",
+            "cost": {
+              "id": "tensura:silver_coin",
+              "count": 8
+            }
+          }
+        },
+        {
+          "text": "Voltar.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:map",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 6
+      },
+      "result": {
+        "id": "minecraft:compass",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "naturescompass:naturescompass",
+        "count": 1
+      },
+      "stock": 4
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "waystones:return_scroll",
+        "count": 1
+      },
+      "stock": 16
+    }
+  ]
+}

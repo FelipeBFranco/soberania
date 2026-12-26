@@ -1,0 +1,110 @@
+{
+  "name": "Capitã Ivone",
+  "skin": "capitao",
+  "hand": {
+    "id": "minecraft:iron_sword",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Portão aberto, espada na bainha. Dentro destes muros ninguém briga, nem monstro nem gente.",
+      "options": [
+        {
+          "text": "Quero comprar equipamento.",
+          "action": "shop"
+        },
+        {
+          "text": "Algum conselho?",
+          "next": "dicas"
+        },
+        {
+          "text": "Posso construir aqui?",
+          "next": "muro"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "dicas": {
+      "text": "De noite, volte para dentro ou acenda uma luz. Escudo salva mais que espada.\n\nE olhe a força do bicho antes de bater. Se o número for muito maior que o seu, corra. Correr também é tática.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "muro": {
+      "text": "Aqui não se quebra nem se constrói nada. Quer erguer a sua casa? Ande uns trezentos blocos para fora e escolha um lugar com água por perto.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 4
+      },
+      "result": {
+        "id": "minecraft:arrow",
+        "count": 16
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 8
+      },
+      "result": {
+        "id": "minecraft:shield",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:iron_helmet",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:iron_chestplate",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:iron_leggings",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:iron_boots",
+        "count": 1
+      }
+    }
+  ]
+}

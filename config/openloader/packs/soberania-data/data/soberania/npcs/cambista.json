@@ -1,0 +1,103 @@
+{
+  "name": "Tobias, o cambista",
+  "skin": "cambista",
+  "hand": {
+    "id": "tensura:gold_coin",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Bronze, prata, ouro! Troco tudo, com uma taxinha que mal se vê.",
+      "options": [
+        {
+          "text": "Quero trocar moedas.",
+          "action": "shop"
+        },
+        {
+          "text": "Quanto vale cada uma?",
+          "next": "taxa"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "taxa": {
+      "text": "Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar.\n\nPara juntar, eu cobro uma moeda a mais. Para trocar por miúdos, é de graça. Sou cambista, não santo.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 11
+      },
+      "result": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "stock": 999
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "tensura:bronze_coin",
+        "count": 10
+      },
+      "stock": 999
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 26
+      },
+      "result": {
+        "id": "tensura:gold_coin",
+        "count": 1
+      },
+      "stock": 999
+    },
+    {
+      "cost": {
+        "id": "tensura:gold_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "tensura:silver_coin",
+        "count": 25
+      },
+      "stock": 999
+    },
+    {
+      "cost": {
+        "id": "tensura:gold_coin",
+        "count": 11
+      },
+      "result": {
+        "id": "tensura:stellar_gold_coin",
+        "count": 1
+      },
+      "stock": 99
+    },
+    {
+      "cost": {
+        "id": "tensura:stellar_gold_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "tensura:gold_coin",
+        "count": 10
+      },
+      "stock": 99
+    }
+  ]
+}

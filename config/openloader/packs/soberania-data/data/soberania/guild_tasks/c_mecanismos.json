@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.c_mecanismos.title",
+  "description": "task.soberania.c_mecanismos.description",
+  "rank": "C",
+  "required_mod": "create",
+  "required_item": "create:precision_mechanism",
+  "amount": 6,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 15,
+  "experience": 25,
+  "time_limit_ticks": 288000
+}

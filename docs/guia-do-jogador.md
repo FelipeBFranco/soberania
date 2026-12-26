@@ -124,6 +124,28 @@ Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você f
 - **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
 - **Dragão domado** não quebra blocos. O selvagem quebra.
 
+## A Capital
+
+Em mundo novo, você nasce na praça da **Capital**, a cidade do Rei Aldemar. Lá dentro não nasce monstro, ninguém se fere em
+briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir nem quebrar.
+
+- **Falar com alguém:** botão direito. Escolha a resposta com o mouse ou com os números do teclado.
+- **Rei Aldemar**, no castelo ao norte da praça: cinco missões que levam da primeira espada até a sua própria colônia. São
+  opcionais. Volte a ele para entregar cada uma.
+- **Mestra Odila**, na casa da guilda: registro de aventureiro e quadro de **contratos**, pagos em moedas.
+- **Caio das Rotas**, na praça: vende o caminho até vilas, torres e ruínas. O lugar aparece com um X no mapa que ele entrega
+  e como ponto no seu minimapa. Se ele não achar nada por perto, não cobra.
+- **Cambista**, na praça: troca moedas. **10 bronzes = 1 prata, 25 pratas = 1 ouro, 10 ouros = 1 estelar.** Para juntar
+  moedas pequenas numa grande, ele fica com uma a mais. Desfazer é de graça.
+- **Ferreiro, padeiro, alquimista, sacerdote e taverneiro** vendem o básico do ofício. Eles não compram: moeda vem de missão,
+  contrato e aventura.
+- **Perdeu-se?** `/soberania capital onde` diz a posição da cidade.
+
+**A sua colônia** precisa ficar a pelo menos 250 blocos do ponto onde se nasce. Conte uns 300 a partir da praça.
+
+Mundo criado antes da 0.17 não ganha a cidade sozinho. Quem tem comandos liberados pode erguer uma com
+`/soberania capital fundar`; faça uma cópia do mundo antes.
+
 ## Dragões
 
 Há dois tipos, e eles não se misturam:

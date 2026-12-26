@@ -1,0 +1,100 @@
+{
+  "name": "Dona Firmina",
+  "skin": "taverneiro",
+  "hand": {
+    "id": "minecraft:honey_bottle",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Senta que a mesa é sua. Fiado só para maiores de noventa anos acompanhados dos pais.",
+      "options": [
+        {
+          "text": "Quero comer e beber.",
+          "action": "shop"
+        },
+        {
+          "text": "Quais são os boatos?",
+          "next": "boatos"
+        },
+        {
+          "text": "Como arrumo moradores para a minha terra?",
+          "next": "suditos"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "boatos": {
+      "text": "Ouvi que o Rei Aldemar anda procurando gente disposta. E que a Capitã ri, mas só às terças.\n\nSe quiser serviço, fale com ele no castelo. Se quiser moeda, fale com a Odila no balcão da guilda.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "suditos": {
+      "text": "Visitante de colônia gosta de taverna, igual aqui. Quando você tiver a sua, construa uma: é nela que monstro com nome vira morador.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:mushroom_stew",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 4
+      },
+      "result": {
+        "id": "minecraft:rabbit_stew",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:honey_bottle",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:baked_potato",
+        "count": 4
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "minecraft:cookie",
+        "count": 4
+      }
+    }
+  ]
+}

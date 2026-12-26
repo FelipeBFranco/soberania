@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.a_cidade_antiga.title",
+  "description": "task.soberania.a_cidade_antiga.description",
+  "rank": "A",
+  "amount": 1,
+  "visit_structure_tag": "soberania:contratos/cidade_antiga",
+  "visit_radius": 16,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 5,
+  "experience": 30
+}

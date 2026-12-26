@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.c_metal_arcano.title",
+  "description": "task.soberania.c_metal_arcano.description",
+  "rank": "C",
+  "required_mod": "irons_spellbooks",
+  "required_item": "irons_spellbooks:arcane_ingot",
+  "amount": 8,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 15,
+  "experience": 25,
+  "time_limit_ticks": 288000
+}

@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.c_covil_de_dragao.title",
+  "description": "task.soberania.c_covil_de_dragao.description",
+  "rank": "C",
+  "required_mod": "iceandfire",
+  "amount": 1,
+  "visit_structure_tag": "iceandfire:dragon_cave",
+  "visit_radius": 16,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 1,
+  "experience": 25
+}

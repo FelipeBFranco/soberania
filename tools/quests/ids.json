@@ -1724,6 +1724,102 @@
    }
   }
  },
+ "capital": {
+  "cambio": {
+   "n": 3,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "item tensura:silver_coin": 1
+   }
+  },
+  "celeiro": {
+   "n": 7,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:rei/2_celeiro": 1
+   }
+  },
+  "chegada": {
+   "n": 1,
+   "p": {
+    "item tensura:bronze_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:capital/chegada": 1
+   }
+  },
+  "contratos": {
+   "n": 4,
+   "p": {
+    "item tensura:bronze_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Peguei um contrato": 1
+   }
+  },
+  "estandarte": {
+   "n": 10,
+   "p": {
+    "trouxa": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:rei/5_estandarte": 1
+   }
+  },
+  "estrada": {
+   "n": 6,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:rei/1_estrada": 1
+   }
+  },
+  "gente": {
+   "n": 2,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Conversei com os moradores": 1
+   }
+  },
+  "mapas": {
+   "n": 5,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:filled_map": 1
+   }
+  },
+  "terra": {
+   "n": 9,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:rei/4_terra": 1
+   }
+  },
+  "vizinhos": {
+   "n": 8,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:rei/3_vizinhos": 1
+   }
+  }
+ },
  "create": {
   "alternador": {
    "n": 65,

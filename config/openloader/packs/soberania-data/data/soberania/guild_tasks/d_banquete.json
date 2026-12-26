@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.d_banquete.title",
+  "description": "task.soberania.d_banquete.description",
+  "rank": "D",
+  "required_mod": "farmersdelight",
+  "required_item": "farmersdelight:honey_glazed_ham_block",
+  "amount": 4,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 7,
+  "experience": 20
+}

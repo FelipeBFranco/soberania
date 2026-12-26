@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.e_latao.title",
+  "description": "task.soberania.e_latao.description",
+  "rank": "E",
+  "required_mod": "create",
+  "required_item": "create:brass_ingot",
+  "required_item_tag": "c:ingots/brass",
+  "amount": 24,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 2,
+  "experience": 10
+}

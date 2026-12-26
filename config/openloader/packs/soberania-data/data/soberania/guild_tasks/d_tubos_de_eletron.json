@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.d_tubos_de_eletron.title",
+  "description": "task.soberania.d_tubos_de_eletron.description",
+  "rank": "D",
+  "required_mod": "create",
+  "required_item": "create:electron_tube",
+  "amount": 24,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 7,
+  "experience": 20
+}

@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "cumprida": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

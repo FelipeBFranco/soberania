@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tensura:villages/goblin_village/acacia",
+      "required": false
+    },
+    {
+      "id": "tensura:villages/goblin_village/birch",
+      "required": false
+    },
+    {
+      "id": "tensura:villages/goblin_village/jungle",
+      "required": false
+    },
+    {
+      "id": "tensura:villages/goblin_village/oak",
+      "required": false
+    },
+    {
+      "id": "tensura:villages/goblin_village/palm",
+      "required": false
+    },
+    {
+      "id": "tensura:villages/goblin_village/spruce",
+      "required": false
+    }
+  ]
+}

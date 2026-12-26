@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.b_quimera_wilden.title",
+  "description": "task.soberania.b_quimera_wilden.description",
+  "rank": "B",
+  "required_mod": "ars_nouveau",
+  "target": "ars_nouveau:wilden_boss",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 3,
+  "experience": 30
+}

@@ -27,6 +27,8 @@ public final class WorldScreen extends Screen {
     private List<FormattedCharSequence> page = List.of();
     private int selected;
     private int scroll;
+    /** First nation in sight: with many kingdoms the list does not fit. */
+    private int firstRow;
     private int left;
     private int top;
     private int panelWidth;
@@ -57,6 +59,7 @@ public final class WorldScreen extends Screen {
 
     private void select(int index) {
         selected = Mth.clamp(index, 0, Math.max(0, view.nations().size() - 1));
+        firstRow = Mth.clamp(firstRow, Math.max(0, selected - listRows() + 1), selected);
         List<FormattedCharSequence> lines = new ArrayList<>();
         if (!view.nations().isEmpty()) {
             for (String line : view.nations().get(selected).lines()) {
@@ -69,7 +72,16 @@ public final class WorldScreen extends Screen {
 
     private int rowAt(double x, double y) {
         int row = Mth.floor((y - listTop()) / ROW);
-        return x >= left + PADDING && x < left + PADDING + LIST_WIDTH && row >= 0 && row < view.nations().size() && y < chronicleTop ? row : -1;
+        boolean inside = overList(x, y) && row >= 0 && row < listRows() && firstRow + row < view.nations().size();
+        return inside ? firstRow + row : -1;
+    }
+
+    private boolean overList(double x, double y) {
+        return x >= left + PADDING && x < left + PADDING + LIST_WIDTH && y >= listTop() && y < chronicleTop;
+    }
+
+    private int listRows() {
+        return Math.max(1, (chronicleTop - 3 - listTop()) / ROW);
     }
 
     private int listTop() {
@@ -86,6 +98,10 @@ public final class WorldScreen extends Screen {
 
     @Override
     public boolean mouseScrolled(double x, double y, double horizontal, double vertical) {
+        if (overList(x, y)) {
+            firstRow = Mth.clamp(firstRow - (int) Math.signum(vertical), 0, Math.max(0, view.nations().size() - listRows()));
+            return true;
+        }
         scroll = Mth.clamp(scroll - (int) Math.signum(vertical) * 2, 0, Math.max(0, chronicle.size() - chronicleRows()));
         return true;
     }
@@ -113,13 +129,15 @@ public final class WorldScreen extends Screen {
         graphics.fill(left, top, left + panelWidth, top + panelHeight, PARCHMENT);
         heading(graphics, title, top + PADDING);
         int y = listTop();
-        for (int i = 0; i < view.nations().size() && y + ROW <= chronicleTop; i++, y += ROW) {
+        for (int i = firstRow; i < Math.min(view.nations().size(), firstRow + listRows()); i++, y += ROW) {
             WorldView.Entry nation = view.nations().get(i);
             if (i == selected || rowAt(mouseX, mouseY) == i) graphics.fill(left + PADDING, y, left + PADDING + LIST_WIDTH, y + ROW - 1, SELECTED);
             graphics.fill(left + PADDING + 2, y + 2, left + PADDING + 9, y + 9, BORDER);
             graphics.fill(left + PADDING + 3, y + 3, left + PADDING + 8, y + 8, 0xFF000000 | nation.color());
             graphics.drawString(font, font.plainSubstrByWidth(nation.name(), LIST_WIDTH - 14), left + PADDING + 13, y + 2, INK, false);
         }
+        if (firstRow + listRows() < view.nations().size()) graphics.drawString(font, "▼", left + PADDING + LIST_WIDTH - 7, y - ROW + 2, TITLE, false);
+        if (firstRow > 0) graphics.drawString(font, "▲", left + PADDING + LIST_WIDTH - 7, listTop() + 2, TITLE, false);
         draw(graphics, page, 0, left + 2 * PADDING + LIST_WIDTH, listTop() + 1, chronicleTop - 4);
         heading(graphics, Component.literal("Crônica"), chronicleTop);
         draw(graphics, chronicle, scroll, left + PADDING, chronicleTop + font.lineHeight + 6, top + panelHeight - PADDING + 2);

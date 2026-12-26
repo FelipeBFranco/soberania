@@ -270,7 +270,7 @@ public final class EnvoyTalk {
 
     /** The keeper deals with anyone, but buys loads only from who governs a colony with a treaty: carried in person, they pay better. */
     private static void atPost(ServerPlayer player, SoberaniaNpc npc, NationData data, Nation nation) {
-        Nation home = homeOf(player, data);
+        Nation home = homeOf(player, data, nation);
         Relation relation = home == null ? null : data.world.between(home, nation);
         if (relation != null && (relation.opinion() <= -30 || relation.state == Relation.State.WAR)) {
             NpcDialogue.showChoices(player, npc, "Você tem coragem de aparecer aqui, sendo de " + home.name + ". Dê meia-volta.", List.of());
@@ -292,12 +292,13 @@ public final class EnvoyTalk {
             : relation != null && ColonyDiplomacy.hasTreaty(relation) ? "Gente de " + home.name + "! Sente. A estrada cansa." : "De " + home.name + ", não é? Ainda não temos tratado, mas o fogo é de todos.", choices);
     }
 
-    private static @Nullable Nation homeOf(ServerPlayer player, NationData data) {
-        for (Nation nation : data.world.nations.values()) {
+    /** The colony the player speaks for before this nation. An officer of several speaks for the one it likes best. */
+    private static @Nullable Nation homeOf(ServerPlayer player, NationData data, Nation before) {
+        return data.world.nations.values().stream().filter(nation -> {
             IColony colony = nation.isPlayer() ? Nations.colony(nation) : null;
-            if (colony != null && Nations.governs(player, colony)) return nation;
-        }
-        return null;
+            return colony != null && Nations.governs(player, colony);
+        }).max(Comparator.comparing((Nation nation) -> ColonyDiplomacy.hasTreaty(data.world.between(nation, before)))
+            .thenComparing(nation -> data.world.between(nation, before).opinion())).orElse(null);
     }
 
     /** No caravan to pay and no bandits: a quarter more. */
@@ -308,7 +309,7 @@ public final class EnvoyTalk {
     private static void carry(ServerPlayer player, SoberaniaNpc npc, int nationId, String item, int price) {
         NationData data = NationData.of(player.server);
         Nation nation = data.world.nations.get(nationId);
-        Nation home = homeOf(player, data);
+        Nation home = homeOf(player, data, nation);
         if (nation == null || home == null || !item.equals(nation.needs) || price != carriedPrice(data, nation)) {
             open(player, npc);
             return;

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "7b1f4c52-3d0e-4a86-9c1b-50be2a4e0d17",
+    "name": "Atalhos",
+    "entries": [
+      {
+        "key": "key.curios.open.desc",
+        "title": "Acessórios",
+        "icon": {
+          "id": "minecraft:emerald",
+          "count": 1
+        }
+      },
+      {
+        "key": "cos.key.opencosarmorinventory",
+        "title": "Armadura cosmética",
+        "icon": {
+          "id": "minecraft:leather_chestplate",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.sophisticatedbackpacks.tool_swap",
+        "title": "Mochila: trocar ferramenta",
+        "icon": {
+          "id": "minecraft:iron_pickaxe",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ae2.wireless_terminal",
+        "title": "Terminal sem fio (AE2)",
+        "icon": {
+          "id": "ae2:wireless_terminal",
+          "count": 1
+        }
+      },
+      {
+        "key": "keybind.ironjetpacks.engine",
+        "title": "Jato: ligar ou desligar",
+        "icon": {
+          "id": "minecraft:firework_rocket",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.boss_checklist.open_checklist",
+        "title": "Lista de chefes",
+        "icon": {
+          "id": "minecraft:wither_skeleton_skull",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ftbteams.open_gui",
+        "title": "Equipe",
+        "icon": {
+          "id": "minecraft:white_banner",
+          "count": 1
+        }
+      },
+      {
+        "key": "key.ftbchunks.claim_manager",
+        "title": "Territórios",
+        "icon": {
+          "id": "minecraft:filled_map",
+          "count": 1
+        }
+      }
+    ]
+  }
+]

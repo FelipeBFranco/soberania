@@ -170,6 +170,12 @@ T = {
  'key.prevDestination': ('unknown', '', 'left.bracket'),
  'key.invtweaks_sort_player.desc': ('unknown', '', 'backslash'),
  'key.invtweaks_sort_inventory.desc': ('unknown', '', 'grave.accent'),
+ 'key.sophisticateditemactions.deposit_item': ('left.bracket', '', 'apostrophe'),
+ 'key.sophisticateditemactions.restock_item': ('right.bracket', '', 'backslash'),
+ 'key.sophisticateditemactions.item_highlight': ('f12', '', 'semicolon'),
+ # Roda de atalhos: o número é o "id" da roda em config/defaultoptions/extra/keybind_bundles.json. O Alt esquerdo, padrão do mod, é do Tensura.
+ 'key.keybindbundles.bundle_7b1f4c52-3d0e-4a86-9c1b-50be2a4e0d17': ('equal', '', 'unknown'),
+ 'key.keybindbundles.open_radial_menu': ('right.alt', '', 'left.alt'),
  'key.unmountVehicle': ('unknown', '', 'backslash'),}
 # o que o pack usava até a 0.15.0 nas ações que mudaram de lugar: quem joga desde então tem estes valores, e eles também contam como "nunca mudou"
 ANTES = {

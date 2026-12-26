@@ -17,6 +17,8 @@ import net.neoforged.neoforge.network.PacketDistributor;
 import net.neoforged.neoforge.network.handling.IPayloadContext;
 
 import com.minecolonies.api.colony.IColony;
+import net.minecraft.core.BlockPos;
+
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
@@ -74,8 +76,10 @@ public record WorldView(int day, List<Entry> nations, List<String> chronicle) im
             lines.add("Humor do povo: " + mood(nation.stability));
         }
         if (!mine.contains(nation)) {
-            double dx = nation.x - player.getX(), dz = nation.z - player.getZ();
+            BlockPos post = nation.isPlayer() ? new BlockPos(nation.x, 0, nation.z) : Posts.where(data, nation);
+            double dx = post.getX() - player.getX(), dz = post.getZ() - player.getZ();
             lines.add("A uns " + Math.round(Math.hypot(dx, dz) / 100) * 100 + " blocos, a " + direction(dx, dz));
+            if (!nation.isPlayer()) lines.add("Posto de fronteira: x " + post.getX() + ", z " + post.getZ());
         }
         for (Nation other : data.world.nations.values()) {
             if (other == nation) continue;
@@ -103,6 +107,7 @@ public record WorldView(int day, List<Entry> nations, List<String> chronicle) im
             case ALLIANCE -> "aliança";
             case WAR -> "guerra";
             case TRUCE -> "trégua";
+            case VASSALAGE -> "vassalagem";
         };
     }
 

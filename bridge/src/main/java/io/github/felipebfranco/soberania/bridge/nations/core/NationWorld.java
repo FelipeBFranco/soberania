@@ -393,7 +393,7 @@ public final class NationWorld {
     }
 
     /** What was lacking has just arrived: tomorrow it will be something else. */
-    void changeNeeds(Nation nation, Random random) {
+    public void changeNeeds(Nation nation, Random random) {
         Culture culture = cultures.get(nation.culture);
         if (culture == null) return;
         List<String> goods = otherGoods(culture).stream().filter(g -> !g.equals(nation.needs)).toList();

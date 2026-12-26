@@ -9,7 +9,7 @@ import net.minecraft.world.level.levelgen.RandomState;
 import java.util.Arrays;
 
 /** Looks for flat, dry land around the origin before any chunk exists, asking only the terrain noise. */
-final class CapitalSite {
+public final class CapitalSite {
     private static final int STEP = 192;
     private static final int RINGS = 6;
     private static final int SAMPLES = 5;
@@ -37,6 +37,26 @@ final class CapitalSite {
             }
             // The further out, the less picky.
             if (bestScore <= FLAT + ring * 0.5) break;
+        }
+        return best;
+    }
+
+    /** Flat, dry land for something small, as close as possible to a point. */
+    public static BlockPos near(ServerLevel level, int centerX, int centerZ, int size) {
+        BlockPos best = null;
+        double bestScore = Double.MAX_VALUE;
+        for (int ring = 0; ring <= 4; ring++) {
+            for (int x = -ring; x <= ring; x++) {
+                for (int z = -ring; z <= ring; z++) {
+                    if (Math.max(Math.abs(x), Math.abs(z)) != ring) continue;
+                    int[] heights = new int[SAMPLES * SAMPLES];
+                    double score = rate(level, centerX + x * size * 2, centerZ + z * size * 2, size, heights);
+                    if (score >= bestScore) continue;
+                    bestScore = score;
+                    best = new BlockPos(centerX + x * size * 2, heights[heights.length / 2] - 1, centerZ + z * size * 2);
+                }
+            }
+            if (bestScore <= 1 + ring * 0.5) break;
         }
         return best;
     }

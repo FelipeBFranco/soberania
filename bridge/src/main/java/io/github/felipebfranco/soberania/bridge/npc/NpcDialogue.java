@@ -125,7 +125,7 @@ public final class NpcDialogue {
     private static void guide(ServerPlayer player, SoberaniaNpc npc, NpcDefinition.Trip trip) {
         ItemCost cost = trip.cost();
         if (!player.isCreative() && count(player, cost) < cost.count()) {
-            say(player, npc, "Mapa bom custa caro: " + cost.count() + "x " + cost.itemStack().getHoverName().getString() + ". Volte quando tiver.");
+            say(player, npc, "Mapa bom custa caro: " + cost.count() + "x " + ItemNames.mark(cost.itemStack().getItem()) + ". Volte quando tiver.");
             return;
         }
         say(player, npc, "Um instante, deixe eu achar o pergaminho certo...");

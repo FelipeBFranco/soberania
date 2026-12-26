@@ -2,6 +2,7 @@ package io.github.felipebfranco.soberania.bridge.client;
 
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
+import io.github.felipebfranco.soberania.bridge.npc.ItemNames;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
@@ -44,7 +45,7 @@ public final class DialogueScreen extends Screen {
     @Override
     protected void init() {
         panelWidth = Math.min(MAX_WIDTH, width - 20);
-        lines = font.split(Component.literal(talk.text()), panelWidth - 2 * PADDING);
+        lines = font.split(Component.literal(ItemNames.read(talk.text())), panelWidth - 2 * PADDING);
         int textHeight = lines.size() * (font.lineHeight + 1);
         panelHeight = PADDING + font.lineHeight + 6 + textHeight + 8 + talk.options().size() * (OPTION_HEIGHT + 2) + PADDING - 2;
         left = (width - panelWidth) / 2;
@@ -52,7 +53,7 @@ public final class DialogueScreen extends Screen {
         int y = top + panelHeight - PADDING + 2 - talk.options().size() * (OPTION_HEIGHT + 2);
         for (int i = 0; i < talk.options().size(); i++) {
             int option = i;
-            addRenderableWidget(Button.builder(Component.literal((i + 1) + ". " + talk.options().get(i)), b -> choose(option))
+            addRenderableWidget(Button.builder(Component.literal((i + 1) + ". " + ItemNames.read(talk.options().get(i))), b -> choose(option))
                 .bounds(left + PADDING, y, panelWidth - 2 * PADDING, OPTION_HEIGHT).build());
             y += OPTION_HEIGHT + 2;
         }

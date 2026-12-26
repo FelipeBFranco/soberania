@@ -1,0 +1,57 @@
+{
+  "name": "Otto Rendel",
+  "skin": "engenheiro",
+  "hand": {
+    "id": "create:wrench",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Não encoste na alavanca. Nessa também não. Otto Rendel, conselheiro do Imperador e responsável por tudo que gira nesta cidade.",
+      "options": [
+        {
+          "text": "Por onde começo com máquinas?",
+          "next": "maquinas"
+        },
+        {
+          "text": "O que é uma tecnocracia?",
+          "next": "tecnocracia"
+        },
+        {
+          "text": "O trono também gira?",
+          "next": "trono"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "maquinas": {
+      "text": "Com água, uma roda e um eixo. O livro de missões tem o capítulo Create: siga a ordem e não pule a parte chata, porque é ela que segura o resto.\n\nMáquina boa é a que trabalha enquanto você dorme. O colono pensa a mesma coisa, só que ao contrário.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "tecnocracia": {
+      "text": "É quando o governo pede a opinião de quem entende do assunto. Parece óbvio, eu sei. Levou trezentos anos e dois incêndios.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "trono": {
+      "text": "Girava. O Imperador ficou tonto na posse e mandou soldar.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

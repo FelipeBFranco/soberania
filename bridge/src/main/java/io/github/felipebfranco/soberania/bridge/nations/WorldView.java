@@ -6,6 +6,7 @@ import io.github.felipebfranco.soberania.bridge.nations.core.Culture;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.News;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
+import io.github.felipebfranco.soberania.bridge.nations.core.Words;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;
@@ -27,7 +28,7 @@ import java.util.Locale;
 /** The state of the world as one player sees it, ready to be drawn. The client keeps nothing. */
 public record WorldView(int day, List<Entry> nations, List<String> chronicle) implements CustomPacketPayload {
     private static final int LINES = 40;
-    private static final String[] STAGES = {"", "acampamento", "aldeia", "vila", "cidade", "reino"};
+    private static final String[] STAGES = {"", "acampamento", "aldeia", "vila", "cidade", "potência"};
 
     /** One nation: a title for the list and finished lines for its page. */
     public record Entry(String name, int color, List<String> lines) {
@@ -67,11 +68,14 @@ public record WorldView(int day, List<Entry> nations, List<String> chronicle) im
         List<String> lines = new ArrayList<>();
         Culture culture = NationRules.culture(nation.culture);
         if (nation.isPlayer()) {
-            lines.add("Colônia, " + STAGES[nation.stage()]);
+            IColony colony = Nations.colony(nation);
+            lines.add(Government.of(nation.title).label + ", " + STAGES[nation.stage()]);
+            if (colony != null) lines.add("Governo " + (nation.title.isEmpty() ? "de " + Governments.ruler(nation, colony) : Words.of(Governments.ruler(nation, colony))));
             lines.add((int) nation.population + " moradores");
         } else {
+            if (culture != null && !culture.formal().isEmpty()) lines.add("§l" + culture.formal() + "§r");
             lines.add(capital(STAGES[nation.stage()]) + (culture == null ? "" : " do " + culture.people()));
-            lines.add(nation.ruler + ", da " + nation.house);
+            lines.add(nation.ruler + ", " + Words.of(nation.house));
             lines.add(String.format(Locale.of("pt", "BR"), "%,d almas, %d regiões", (long) nation.population * 100, nation.land));
             lines.add("Humor do povo: " + mood(nation.stability));
         }

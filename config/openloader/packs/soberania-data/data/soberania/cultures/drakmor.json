@@ -1,0 +1,44 @@
+{
+  "formal": "Clãs de Drakmor",
+  "people": "povo dos clãs",
+  "aggression": 0.75,
+  "commerce": 0.3,
+  "honor": 0.6,
+  "raiders": "norsemen_raid",
+  "color": 10692650,
+  "nations": [
+    "Drakmor"
+  ],
+  "houses": [
+    "Clã do Lobo",
+    "Clã do Machado Partido",
+    "Clã da Pedra Negra",
+    "Clã do Corvo",
+    "Clã do Trovão",
+    "Clã do Urso Velho"
+  ],
+  "rulers": [
+    "Senhor da Guerra Gorrak",
+    "Senhora da Guerra Hilda",
+    "Senhor da Guerra Varg",
+    "Senhora da Guerra Brenna",
+    "Senhor da Guerra Torvin",
+    "Senhora da Guerra Yrsa"
+  ],
+  "coins": [
+    {
+      "singular": "presa",
+      "plural": "presas"
+    },
+    {
+      "singular": "machadinha",
+      "plural": "machadinhas"
+    }
+  ],
+  "goods": {
+    "minecraft:iron_ingot": 90,
+    "minecraft:leather": 48,
+    "minecraft:spruce_log": 16,
+    "minecraft:coal": 32
+  }
+}

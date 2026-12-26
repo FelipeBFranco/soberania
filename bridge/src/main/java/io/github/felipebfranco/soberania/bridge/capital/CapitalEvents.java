@@ -28,6 +28,7 @@ public final class CapitalEvents {
     public static final ResourceLocation ARRIVED = ResourceLocation.fromNamespaceAndPath("soberania", "capital/chegada");
 
     private static boolean toBuild;
+    private static boolean toSettle;
 
     private CapitalEvents() {}
 
@@ -66,10 +67,12 @@ public final class CapitalEvents {
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onServerStarted(ServerStartedEvent event) {
         toBuild = false;
+        toSettle = false;
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
             CapitalProtection.apply(event.getServer());
+            toSettle = true;
             return;
         }
         toBuild = true;
@@ -81,12 +84,24 @@ public final class CapitalEvents {
      */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onFirstTick(ServerTickEvent.Pre event) {
+        if (toSettle) settle(event.getServer());
         if (!toBuild) return;
         toBuild = false;
         try {
             build(event.getServer());
         } catch (IOException | RuntimeException e) {
             SoberaniaBridge.LOG.error("The capital could not be built", e);
+        }
+    }
+
+    /** A city from an older version receives the people it still lacks. Nothing else in it is touched. */
+    private static void settle(MinecraftServer server) {
+        toSettle = false;
+        try {
+            int people = new CapitalBuilder(server.overworld(), CapitalPlan.load(server.registryAccess()), CapitalData.of(server).origin()).settle();
+            if (people > 0) SoberaniaBridge.LOG.info("{} new people moved into the capital", people);
+        } catch (IOException | RuntimeException e) {
+            SoberaniaBridge.LOG.error("The capital's new people could not come", e);
         }
     }
 

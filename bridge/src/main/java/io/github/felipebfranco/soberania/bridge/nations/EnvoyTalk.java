@@ -2,11 +2,13 @@ package io.github.felipebfranco.soberania.bridge.nations;
 
 import com.minecolonies.api.colony.IColony;
 import io.github.felipebfranco.soberania.bridge.nations.core.ColonyDiplomacy;
+import io.github.felipebfranco.soberania.bridge.nations.core.Culture;
 import io.github.felipebfranco.soberania.bridge.nations.core.Contract;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Proposal;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Route;
+import io.github.felipebfranco.soberania.bridge.nations.core.Words;
 import io.github.felipebfranco.soberania.bridge.npc.ItemNames;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue.Choice;
@@ -68,7 +70,7 @@ public final class EnvoyTalk {
 
     private static void start(Scene s) {
         if (!Nations.governs(s.player, s.colony)) {
-            s.say("Trago palavras " + of(s.nation.ruler) + " para quem governa " + s.host.name + ". Você não é essa pessoa, é?",
+            s.say("Trago palavras " + Words.of(s.nation.ruler) + " para quem governa " + s.host.name + ". Você não é essa pessoa, é?",
                 choice("O que se passa no mundo?", EnvoyTalk::world), BYE);
             return;
         }
@@ -81,7 +83,8 @@ public final class EnvoyTalk {
     // Proposals.
 
     private static void propose(Scene s, Proposal proposal) {
-        String greeting = "Venho em nome " + of(s.nation.ruler) + ", da " + s.nation.house + ", que reina em " + s.nation.name + ". ";
+        String greeting = (Governments.isOwner(s.player, s.colony) && !s.host.title.isEmpty() ? Governments.ruler(s.host, s.colony) + ", venho" : "Venho")
+            + " em nome " + Words.of(s.nation.ruler) + ", " + Words.of(s.nation.house) + ", que governa " + s.nation.name + ". ";
         String coins = coins(proposal.amount());
         String text = switch (proposal.kind()) {
             case TRADE -> greeting + "Vimos fumaça de chaminé onde antes só havia mato. Propomos um tratado de comércio: suas cargas chegam a nós, e as nossas a vocês.";
@@ -89,7 +92,7 @@ public final class EnvoyTalk {
             case TRIBUTE -> greeting + "As estradas daqui são seguras porque nós deixamos. Segurança tem preço: " + coins + ".";
             case PEACE -> greeting + "Isto já custou gente demais dos dois lados. Paguem " + coins + " pelos nossos mortos e teremos trinta dias de paz.";
             case ULTIMATUM -> greeting + "Não vim conversar. " + coins(proposal.amount()) + " em " + days(Math.max(1, Proposal.PATIENCE - (s.data.world.day - proposal.day())))
-                + ", ou o exército vem buscar. Há um terceiro caminho: jurar lealdade " + (s.nation.ruler.startsWith("Rainha ") || s.nation.ruler.startsWith("Capitã ") ? "à " : "ao ") + s.nation.ruler + ".";
+                + ", ou o exército vem buscar. Há um terceiro caminho: jurar lealdade " + Words.to(s.nation.ruler) + ".";
         };
         boolean paid = proposal.amount() > 0;
         List<Choice> choices = new ArrayList<>();
@@ -286,8 +289,8 @@ public final class EnvoyTalk {
             choices.add(new Choice("Levar " + ColonyDiplomacy.LOAD + " de " + name(nation.makes) + ", por " + coins(nation, cost), (p, n) -> pickUp(p, n, nation.id, nation.makes, cost)));
         }
         choices.add(new Choice("Há trabalho para mim?", (p, n) -> work(p, n, data, nation, home, back)));
-        choices.add(new Choice("Que terra é esta?", (p, n) -> NpcDialogue.showChoices(p, n, "É " + nation.name + ", do " + NationRules.culture(nation.culture).people() + ". Quem reina é "
-            + nation.ruler + ", da " + nation.house + ". Aqui se faz " + name(nation.makes) + ", e falta " + name(nation.needs) + ".", List.of(back))));
+        choices.add(new Choice("Que terra é esta?", (p, n) -> NpcDialogue.showChoices(p, n, "É " + land(nation) + ". Quem governa é "
+            + nation.ruler + ", " + Words.of(nation.house) + ". Aqui se faz " + name(nation.makes) + ", e falta " + name(nation.needs) + ".", List.of(back))));
         choices.add(BYE);
         NpcDialogue.showChoices(player, npc, home == null ? "Viajante? O fogo é de todos. Negócio de carga é só com quem governa uma terra com tratado."
             : relation != null && ColonyDiplomacy.hasTreaty(relation) ? "Gente de " + home.name + "! Sente. A estrada cansa." : "De " + home.name + ", não é? Ainda não temos tratado, mas o fogo é de todos.", choices);
@@ -392,11 +395,9 @@ public final class EnvoyTalk {
             : "Hoje pago isto. Amanhã, só o mundo sabe.", choices);
     }
 
-    /** "da Rainha", "do Rei": a title takes its article. */
-    private static String of(String ruler) {
-        if (ruler.startsWith("Rainha ") || ruler.startsWith("Capitã ")) return "da " + ruler;
-        if (ruler.startsWith("Rei ") || ruler.startsWith("Capitão ")) return "do " + ruler;
-        return "de " + ruler;
+    private static String land(Nation nation) {
+        Culture culture = NationRules.culture(nation.culture);
+        return culture == null ? nation.name : (culture.formal().isEmpty() ? nation.name : culture.formal()) + ", terra do " + culture.people();
     }
 
     // Goods and coins.

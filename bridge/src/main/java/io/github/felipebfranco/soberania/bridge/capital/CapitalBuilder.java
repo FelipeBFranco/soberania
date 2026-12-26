@@ -52,6 +52,7 @@ final class CapitalBuilder {
             for (int z = 0; z < plan.length; z++) column(x, z);
         }
         placeBlockEntities();
+        CapitalData.of(level.getServer()).people().clear();
         int people = settle();
         SoberaniaBridge.LOG.info("Capital built at {} ({}x{}x{}, {} people) in {} ms", origin.toShortString(),
             plan.width, plan.height, plan.length, people, (System.nanoTime() - start) / 1_000_000);
@@ -135,10 +136,13 @@ final class CapitalBuilder {
         }
     }
 
-    private int settle() {
+    /** Brings whoever the plan has and the city still lacks. */
+    int settle() {
         int count = 0;
+        CapitalData data = CapitalData.of(level.getServer());
         BlockPos plaza = origin.offset(plan.center);
         for (CapitalPlan.NpcSpot spot : plan.npcs) {
+            if (data.people().contains(spot.id())) continue;
             SoberaniaNpc npc = SoberaniaContent.NPC.get().create(level);
             if (npc == null) continue;
             BlockPos pos = origin.offset(spot.pos());
@@ -147,7 +151,11 @@ final class CapitalBuilder {
             npc.setYHeadRot(facing);
             npc.setYBodyRot(facing);
             npc.become(ResourceLocation.fromNamespaceAndPath("soberania", spot.id()));
-            if (level.addFreshEntity(npc)) count++;
+            level.getChunk(pos);
+            if (!level.addFreshEntity(npc)) continue;
+            data.people().add(spot.id());
+            data.setDirty();
+            count++;
         }
         return count;
     }

@@ -1,0 +1,44 @@
+{
+  "formal": "Concílio de Velaris",
+  "people": "povo da magia",
+  "aggression": 0.35,
+  "commerce": 0.5,
+  "honor": 0.8,
+  "raiders": "egyptian_raid",
+  "color": 9064400,
+  "nations": [
+    "Velaris"
+  ],
+  "houses": [
+    "Torre da Aurora",
+    "Torre do Véu",
+    "Torre de Cristal",
+    "Torre da Maré Baixa",
+    "Torre do Silêncio",
+    "Torre das Cinzas"
+  ],
+  "rulers": [
+    "Arquimaga Selene",
+    "Arquimago Théron",
+    "Arquimaga Ysolde",
+    "Arquimago Corvin",
+    "Arquimaga Miravel",
+    "Arquimago Aurel"
+  ],
+  "coins": [
+    {
+      "singular": "lume",
+      "plural": "lumes"
+    },
+    {
+      "singular": "cristal",
+      "plural": "cristais"
+    }
+  ],
+  "goods": {
+    "minecraft:amethyst_shard": 60,
+    "minecraft:lapis_lazuli": 48,
+    "minecraft:glass": 20,
+    "minecraft:glowstone_dust": 64
+  }
+}

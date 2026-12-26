@@ -12,14 +12,15 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-/** An NPC described by {@code data/<ns>/npcs/<id>.json}: looks, dialogue and shop. */
-public record NpcDefinition(String name, String skin, Optional<ItemStack> hand, Map<String, Node> dialogue,
+/** An NPC described by {@code data/<ns>/npcs/<id>.json}: looks, dialogue and shop. With {@code player}, it wears that player's skin, whatever it is today. */
+public record NpcDefinition(String name, String skin, Optional<String> player, Optional<ItemStack> hand, Map<String, Node> dialogue,
                             List<Trade> trades, Optional<ResourceLocation> missions) {
     public static final String START = "start";
 
     public static final Codec<NpcDefinition> CODEC = RecordCodecBuilder.create(i -> i.group(
         Codec.STRING.fieldOf("name").forGetter(NpcDefinition::name),
         Codec.STRING.fieldOf("skin").forGetter(NpcDefinition::skin),
+        Codec.STRING.optionalFieldOf("player").forGetter(NpcDefinition::player),
         ItemStack.CODEC.optionalFieldOf("hand").forGetter(NpcDefinition::hand),
         Codec.unboundedMap(Codec.STRING, Node.CODEC).fieldOf("dialogue").forGetter(NpcDefinition::dialogue),
         Trade.CODEC.listOf().optionalFieldOf("trades", List.of()).forGetter(NpcDefinition::trades),
@@ -81,7 +82,7 @@ public record NpcDefinition(String name, String skin, Optional<ItemStack> hand, 
     }
 
     public enum Action implements net.minecraft.util.StringRepresentable {
-        SHOP, MISSION, ACCEPT_MISSION, DELIVER_MISSION, CONTRACTS, JOIN_GUILD, EXCHANGE, WORLD;
+        SHOP, MISSION, ACCEPT_MISSION, DELIVER_MISSION, CONTRACTS, JOIN_GUILD, EXCHANGE, WORLD, GOVERNMENT;
 
         static final Codec<Action> CODEC = net.minecraft.util.StringRepresentable.fromEnum(Action::values);
 

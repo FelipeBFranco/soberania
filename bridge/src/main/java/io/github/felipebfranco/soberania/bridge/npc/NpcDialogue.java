@@ -4,6 +4,7 @@ import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.mission.MissionTalk;
 import io.github.felipebfranco.soberania.bridge.nations.EnvoyTalk;
+import io.github.felipebfranco.soberania.bridge.nations.Governments;
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import net.minecraft.network.chat.Component;
@@ -114,6 +115,7 @@ public final class NpcDialogue {
                 close(player);
                 if (!GuildCompat.register(player, npc)) say(player, npc, "Não encontro o livro de registros. Volte depois.");
             }
+            case GOVERNMENT -> Governments.talk(player, npc);
             case EXCHANGE -> EnvoyTalk.exchange(player, npc);
             case WORLD -> {
                 close(player);

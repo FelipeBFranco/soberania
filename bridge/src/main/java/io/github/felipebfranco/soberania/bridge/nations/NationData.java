@@ -137,6 +137,7 @@ public final class NationData extends SavedData {
         out.putString("name", n.name);
         out.putString("house", n.house);
         out.putString("ruler", n.ruler);
+        out.putString("title", n.title);
         out.putString("coin", n.coin);
         out.putString("coins", n.coins);
         out.putString("makes", n.makes);
@@ -268,6 +269,7 @@ public final class NationData extends SavedData {
         Nation n = new Nation(t.getInt("id"), t.getString("culture"), t.getInt("colony"));
         n.name = t.getString("name");
         n.house = t.getString("house");
+        n.title = t.getString("title");
         n.ruler = t.getString("ruler");
         n.coin = t.getString("coin");
         n.coins = t.getString("coins");

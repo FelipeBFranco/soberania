@@ -515,7 +515,7 @@ def trilhas():
                 if ler(x, G, z).startswith('minecraft:grass_block') and apoio(ler(x, G + 1, z)) is None and c[1] == G + 1:
                     por(x, G, z, mistura(TRILHA, x, 0, z)); por(x, G + 1, z, AR)
             c = v[c][1]
-NPCS = {'rei': (80, 10, 30), 'capitao': (76, 7, 50), 'guilda': (51, 7, 66), 'ferreiro': (110, 8, 99), 'padeiro': (65, 7, 109), 'alquimista': (112, 8, 66), 'sacerdote': (24, 9, 48), 'taverneiro': (41, 7, 94)}
+NPCS = {'rei': (80, 10, 30), 'capitao': (76, 7, 50), 'guilda': (51, 7, 66), 'ferreiro': (110, 8, 99), 'padeiro': (65, 7, 109), 'alquimista': (112, 8, 66), 'sacerdote': (24, 9, 48), 'taverneiro': (41, 7, 94), 'engenheiro': (77, 9, 32), 'mago_da_corte': (83, 9, 32)}
 def marcadores():
     por(80, 9, 30, 'red_nether_bricks')                          # degrau do trono: chão cheio para o rei
     npcs.update(NPCS); npcs['capital'] = (C, G + 1, C)

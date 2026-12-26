@@ -72,6 +72,13 @@ public final class ColonyDiplomacy {
         routes.removeIf(route -> route.colony == colony.id);
     }
 
+    /** A nation left the world: nobody waits for its envoys, armies or carts any more. */
+    public void lose(Nation nation) {
+        proposals.values().removeIf(proposal -> proposal.nation() == nation.id);
+        sieges.values().removeIf(raid -> raid.nation() == nation.id);
+        routes.removeIf(route -> route.nation == nation.id);
+    }
+
     public Agenda agenda(Nation colony) {
         return agendas.computeIfAbsent(colony.id, id -> new Agenda());
     }

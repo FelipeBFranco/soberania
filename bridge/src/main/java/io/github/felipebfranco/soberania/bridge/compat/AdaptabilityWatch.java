@@ -2,6 +2,7 @@ package io.github.felipebfranco.soberania.bridge.compat;
 
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
 import io.github.manasmods.manascore.skill.api.ManasSkillInstance;
 import io.github.manasmods.manascore.skill.api.SkillAPI;
@@ -78,6 +79,11 @@ public final class AdaptabilityWatch {
         return skill != null && skill.isToggled();
     }
 
+    public static boolean isMastered(ServerPlayer player) {
+        ManasSkillInstance skill = skillOf(player);
+        return skill != null && skill.isMastered(player);
+    }
+
     /** Everyone near sees the player's wheel turn one spoke, or make the big turn. */
     public static void turn(ServerPlayer player, boolean strong) {
         AdaptationPayload.sendNear(player, strong);
@@ -107,8 +113,9 @@ public final class AdaptabilityWatch {
         });
     }
 
+    /** With {@link Adaptation} on, the wheel turns for what it learns instead. */
     private static boolean gainedStack(Before before, Before after) {
-        return after.stacks() > before.stacks();
+        return !BridgeConfig.ADAPTATION.get() && after.stacks() > before.stacks();
     }
 
     private static boolean becameImmune(Before before, Before after) {

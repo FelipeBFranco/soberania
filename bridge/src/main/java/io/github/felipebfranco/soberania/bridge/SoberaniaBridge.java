@@ -5,6 +5,7 @@ import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
 import io.github.felipebfranco.soberania.bridge.colony.ColonyWatch;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
+import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
 import io.github.felipebfranco.soberania.bridge.compat.ColonyLand;
 import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
@@ -70,7 +71,10 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
-        if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) AdaptabilityWatch.register();
+        if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
+            AdaptabilityWatch.register();
+            Adaptation.register();
+        }
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);
         NeoForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedOutEvent event) -> NpcDialogue.forget(event.getEntity().getUUID()));

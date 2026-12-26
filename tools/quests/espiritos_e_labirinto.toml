@@ -111,8 +111,6 @@ texto = [
   "Continue rezando até ter um contrato &bMédio&r, de qualquer elemento. As chances são razoáveis: três em dez, mais ou menos.",
   "",
   "Entre uma reza e outra, a floresta tem fragmento e o reino tem obra. Vinte minutos passam.",
-  "",
-  "&7Dica: depois do contrato, clique na tarefa para o livro conferir.&r",
 ]
 depende = ["oracao"]
 tarefas = ["espirito UNIDENTIFIED MEDIUM | Contrato com um espírito médio ou maior"]

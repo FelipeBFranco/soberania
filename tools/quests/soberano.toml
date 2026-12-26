@@ -35,7 +35,7 @@ texto = [
   "",
   "Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda.",
   "",
-  "&7Dica: clique na tarefa para conferir. Se ela não marcar, ainda existe um degrau.&r",
+  "&7Dica: enquanto a tarefa não se marcar, ainda existe um degrau.&r",
 ]
 depende = ["calamidade"]
 tarefas = ["desperta FINAL_RACE | Chegar à última forma da raça"]

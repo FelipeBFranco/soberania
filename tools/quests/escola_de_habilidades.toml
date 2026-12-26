@@ -136,7 +136,7 @@ texto = [
   "",
   "Metade do que rasteja por aqui depende de veneno. Vai ser bonito ver a cara deles.",
   "",
-  "&7Dica: o progresso conta por dano forte de cada vez. Depois de aprender, clique na tarefa.&r",
+  "&7Dica: o progresso conta por dano forte de cada vez.&r",
 ]
 depende = ["manual"]
 tarefas = ["habilidade tensura:poison_resistance"]

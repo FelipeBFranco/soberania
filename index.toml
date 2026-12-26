@@ -150,7 +150,7 @@ hash = "a68331903015f9f27e04cfc19eaef7c3e7e3881032879d8fc8ff5c5c9d460251"
 
 [[files]]
 file = "config/minecolonies-server.toml"
-hash = "4b4a5de5418c108fccd1743b9058f6499cf45dc2f33f3857d94798a7c676fea2"
+hash = "169c7c9c8d1f3e7492916f19602d356aec8bd91f519fc71a152241762340d18e"
 
 [[files]]
 file = "config/modern_industrialization-client.toml"
@@ -5790,7 +5790,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "3ac53e7d5467864c711f5da1b8a88423d1b332daedf8c8f46a49314cc645a7b8"
+hash = "65816bdc84b39c1cc9755dff4c5d3a20f4acb585aa92f2f762572adc624927de"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

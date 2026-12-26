@@ -19,7 +19,7 @@
 	#Os nomes dos cidadãos devem ser renderizados? [Default: true]
 	alwaysrendernametag = true
 	#Trabalhadores devem trabalhar durante a chuva? [Default: false]
-	workersalwaysworkinrain = false
+	workersalwaysworkinrain = true
 	#Chance do Mineiro pegar um minério quando minerando pedregulho ou pedra (por padrão, pode ser expandido para outros materiais através de datapacks). Esta é uma porcentagem. (Para mudar quais minérios o Mineiro pode achar, veja "Lista de Minérios Raros".) [Default: 1, min: 0, max: 100]
 	# Default: 1
 	# Range: 0 ~ 100

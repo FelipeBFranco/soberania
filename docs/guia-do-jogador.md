@@ -134,7 +134,7 @@ Quem tem o computador mais forte abre o mundo e escolhe **Abrir para LAN**. Todo
 
 ## Colono parado? Confira em 10 minutos
 
-1. Olhe o ícone sobre a cabeça dele, a hora e o tempo. Com chuva, de noite ou em invasão, ele não trabalha.
+1. Olhe o ícone sobre a cabeça dele, a hora e o tempo. De noite ou em invasão, ele não trabalha. Chuva não para ninguém: neste pack os colonos trabalham na chuva.
 2. Abra a **Prancheta** perto da colônia. Pedido em aberto quer dizer que falta item, e não que ele se perdeu.
 3. `/mc citizens info <colônia> <cidadão>` mostra o que ele está fazendo.
 4. `/mc citizens trackPath <colônia> <cidadão>` desenha o caminho. Se a linha acaba antes do destino, o bloqueio é ali.

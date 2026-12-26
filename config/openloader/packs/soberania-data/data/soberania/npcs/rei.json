@@ -30,6 +30,10 @@
       "text": "Soberania já foi um reino só. Hoje são muitos, cada um com a sua coroa e a sua mania de grandeza.\n\nEu cuido desta cidade. Do muro para fora, a terra é de quem conseguir erguer um povo nela. Pode ser você.",
       "options": [
         {
+          "text": "Que outras coroas existem hoje?",
+          "action": "world"
+        },
+        {
           "text": "Entendi.",
           "next": "start"
         }

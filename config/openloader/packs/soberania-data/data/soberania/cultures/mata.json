@@ -1,0 +1,48 @@
+{
+  "people": "povo da mata",
+  "aggression": 0.5,
+  "commerce": 0.45,
+  "honor": 0.75,
+  "raiders": "amazon_raid",
+  "color": 3107663,
+  "nations": [
+    "Yaramé",
+    "Caapora",
+    "Itaúna",
+    "Araporã",
+    "Jurema",
+    "Tapirá"
+  ],
+  "houses": [
+    "Casa da Onça",
+    "Casa do Cedro",
+    "Casa do Rio Escuro",
+    "Casa da Arara",
+    "Casa da Raiz",
+    "Casa do Trovão"
+  ],
+  "rulers": [
+    "Rainha Iara",
+    "Rei Ubirajara",
+    "Rainha Jaci",
+    "Rei Cauê",
+    "Rainha Potira",
+    "Rei Aruã"
+  ],
+  "coins": [
+    {
+      "singular": "conta",
+      "plural": "contas"
+    },
+    {
+      "singular": "pena azul",
+      "plural": "penas azuis"
+    }
+  ],
+  "goods": {
+    "minecraft:cocoa_beans": 32,
+    "minecraft:jungle_log": 18,
+    "minecraft:string": 36,
+    "minecraft:honey_bottle": 70
+  }
+}

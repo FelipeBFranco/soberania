@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "soberania:item/moeda_de_nacao",
+    "layer1": "soberania:item/moeda_de_nacao_brilho"
+  }
+}

@@ -81,7 +81,7 @@ public record NpcDefinition(String name, String skin, Optional<ItemStack> hand, 
     }
 
     public enum Action implements net.minecraft.util.StringRepresentable {
-        SHOP, MISSION, ACCEPT_MISSION, DELIVER_MISSION, CONTRACTS, JOIN_GUILD;
+        SHOP, MISSION, ACCEPT_MISSION, DELIVER_MISSION, CONTRACTS, JOIN_GUILD, EXCHANGE, WORLD;
 
         static final Codec<Action> CODEC = net.minecraft.util.StringRepresentable.fromEnum(Action::values);
 

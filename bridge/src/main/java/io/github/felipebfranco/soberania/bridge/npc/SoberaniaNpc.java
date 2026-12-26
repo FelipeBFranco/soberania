@@ -31,12 +31,19 @@ import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.Nullable;
 
-/** A person of the capital: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
+/** A person of the capital, or an envoy from another nation: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
 public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SKIN = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
     private static final String TAG_NPC = "SoberaniaNpc";
+    private static final String TAG_NATION = "SoberaniaNation";
+    private static final String TAG_HOST = "SoberaniaHost";
+    private static final String TAG_TITLE = "SoberaniaTitle";
 
     private ResourceLocation npcId = ResourceLocation.fromNamespaceAndPath("soberania", "desconhecido");
+    /** For an envoy: the nation it speaks for and the one it was sent to. Zero for everyone else. */
+    private int nation;
+    private int host;
+    private String title = "";
     private @Nullable Player customer;
     private MerchantOffers offers = new MerchantOffers();
 
@@ -70,11 +77,30 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         refresh();
     }
 
+    public void represent(ResourceLocation id, int nation, int host, String title) {
+        this.nation = nation;
+        this.host = host;
+        this.title = title;
+        become(id);
+    }
+
+    public boolean isEnvoy() {
+        return nation != 0;
+    }
+
+    public int nation() {
+        return nation;
+    }
+
+    public int host() {
+        return host;
+    }
+
     /** Applies name, skin and held item again, so that edited files reach NPCs that already exist. */
     private void refresh() {
         NpcDefinition definition = definition();
         if (definition == null) return;
-        setCustomName(Component.literal(definition.name()));
+        setCustomName(Component.literal(title.isEmpty() ? definition.name() : title));
         setCustomNameVisible(true);
         entityData.set(SKIN, definition.skin());
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
@@ -97,6 +123,11 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putString(TAG_NPC, npcId.toString());
+        if (isEnvoy()) {
+            tag.putInt(TAG_NATION, nation);
+            tag.putInt(TAG_HOST, host);
+            tag.putString(TAG_TITLE, title);
+        }
     }
 
     @Override
@@ -104,6 +135,9 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         super.readAdditionalSaveData(tag);
         ResourceLocation id = ResourceLocation.tryParse(tag.getString(TAG_NPC));
         if (id != null) npcId = id;
+        nation = tag.getInt(TAG_NATION);
+        host = tag.getInt(TAG_HOST);
+        title = tag.getString(TAG_TITLE);
         refresh();
     }
 

@@ -1,0 +1,48 @@
+{
+  "people": "povo do norte",
+  "aggression": 0.65,
+  "commerce": 0.35,
+  "honor": 0.7,
+  "raiders": "norsemen_raid",
+  "color": 5995673,
+  "nations": [
+    "Norholt",
+    "Skarvik",
+    "Gelmar",
+    "Ulfheim",
+    "Brannfell",
+    "Istra"
+  ],
+  "houses": [
+    "Casa Ulfgar",
+    "Casa Brann",
+    "Casa Hroald",
+    "Casa Skeld",
+    "Casa Isvar",
+    "Casa Torvin"
+  ],
+  "rulers": [
+    "Rei Halvard",
+    "Rainha Sigrun",
+    "Rei Orm",
+    "Rainha Yrsa",
+    "Rei Eirik",
+    "Rainha Runa"
+  ],
+  "coins": [
+    {
+      "singular": "runa",
+      "plural": "runas"
+    },
+    {
+      "singular": "machadinha",
+      "plural": "machadinhas"
+    }
+  ],
+  "goods": {
+    "minecraft:iron_ingot": 90,
+    "minecraft:spruce_log": 16,
+    "minecraft:cod": 30,
+    "minecraft:coal": 32
+  }
+}

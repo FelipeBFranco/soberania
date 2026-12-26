@@ -1,0 +1,48 @@
+{
+  "people": "povo da areia",
+  "aggression": 0.4,
+  "commerce": 0.8,
+  "honor": 0.5,
+  "raiders": "egyptian_raid",
+  "color": 13214283,
+  "nations": [
+    "Khepri",
+    "Sahurat",
+    "Amenti",
+    "Nebira",
+    "Dahsur",
+    "Meret"
+  ],
+  "houses": [
+    "Casa do Sol Baixo",
+    "Casa das Dunas",
+    "Casa do Escaravelho",
+    "Casa da Lua Seca",
+    "Casa do Poço Fundo",
+    "Casa dos Mil Passos"
+  ],
+  "rulers": [
+    "Rainha Nefira",
+    "Rei Hamon",
+    "Rainha Tiye",
+    "Rei Seker",
+    "Rainha Iaret",
+    "Rei Paneb"
+  ],
+  "coins": [
+    {
+      "singular": "escaravelho",
+      "plural": "escaravelhos"
+    },
+    {
+      "singular": "disco solar",
+      "plural": "discos solares"
+    }
+  ],
+  "goods": {
+    "minecraft:gold_ingot": 120,
+    "minecraft:sandstone": 14,
+    "minecraft:terracotta": 24,
+    "minecraft:glass": 20
+  }
+}

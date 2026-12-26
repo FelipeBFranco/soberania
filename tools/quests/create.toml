@@ -4,6 +4,7 @@ icone = "create:cogwheel"
 ordem = 10
 prefixo = "20"
 era = 1
+laterais = "texto"
 modo = "flexible"
 
 # ───────────────────────── Primeiros passos ─────────────────────────

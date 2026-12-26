@@ -370,11 +370,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["2000000001008000" "2000000001027000"]
+			dependencies: ["2000000001008000"]
 			description: [
 				"Junte 4 &bTanques de Fluidos&r, bombeie água para dentro, acenda calor embaixo e prenda um &bMotor a Vapor&r do lado. Clique no motor com um eixo para criar a saída."
 				""
 				"Fogueira, bloco de magma ou lava já aquecem a caldeira o bastante para começar. É a primeira fonte que não depende de rio nem de vento: você põe onde a fábrica está."
+				""
+				"&7Veja antes: Tanque de Fluidos.&r"
 				""
 				"&7Dica: de óculos, olhe para o tanque. Ele mostra o nível de calor, de água e de tamanho; o menor dos três é o que está segurando a caldeira.&r"
 			]
@@ -417,11 +419,13 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["200000000100A000" "200000000101B000"]
+			dependencies: ["200000000100A000"]
 			description: [
 				"Fogueira só começa a conversa. Troque o calor de baixo por &bQueimadores de Blaze&r alimentados, aumente o tanque e traga mais água: a cada nível, a caldeira sustenta mais um motor no máximo."
 				""
 				"Leve uma caldeira à &epotência máxima&r. Uma dessas move uma cidade inteira de máquinas."
+				""
+				"&7Veja antes: Queimador de Blaze.&r"
 				""
 				"&7Dica: é um projeto grande e não tranca nada. Automatize a comida dos blazes com um Braço Mecânico ou um Implantador antes de crescer.&r"
 			]
@@ -462,11 +466,13 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["2000000001006000" "2000000001023000"]
+			dependencies: ["2000000001006000"]
 			description: [
 				"O &bControlador de Velocidade Rotacional&r recebe qualquer giro e entrega, numa engrenagem grande em cima dele, a velocidade exata que você escrever no painel."
 				""
 				"Ele leva um Mecanismo de Precisão e substitui aquela escada de engrenagens que você jurou que ia arrumar depois."
+				""
+				"&7Veja antes: Mecanismo de Precisão.&r"
 				""
 				"&7Dica: ele muda a velocidade, não cria força. Pediu o dobro do giro, pagou o dobro do estresse.&r"
 			]
@@ -712,11 +718,13 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["200000000100E000" "2000000001020000"]
+			dependencies: ["200000000100E000"]
 			description: [
 				"O &bFunil Bidirecional de Latão&r faz duas coisas que o de andesito não faz: puxa até uma pilha inteira de uma vez e tem um &eespaço de filtro&r. Clique nele com um item e só aquele item passa."
 				""
 				"Para liberar vários itens de uma vez, configure um &bFiltro de Lista&r e ponha no lugar. Faça 2 funis e 1 filtro."
+				""
+				"&7Veja antes: Tubo de Elétron.&r"
 				""
 				"&7Dica: foi filtro que faltou quando o seu baú de chapas encheu de semente. Acontece uma vez com cada um.&r"
 			]
@@ -790,11 +798,13 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["200000000100E000" "2000000001023000"]
+			dependencies: ["200000000100E000"]
 			description: [
 				"Antes de colocar o &bBraço Mecânico&r, segure-o e clique nos blocos: uma vez para &eentrada&r (azul), de novo para &esaída&r (amarelo). Só depois ponha o braço no chão, a até 5 blocos de todos eles."
 				""
 				"Ele pega, gira, entrega, alimenta blaze e nunca pede aumento. Leva um Mecanismo de Precisão, então escolha bem o primeiro posto."
+				""
+				"&7Veja antes: Mecanismo de Precisão.&r"
 				""
 				"&7Dica: ele não mexe em qualquer inventário direto. Use depósitos e funis como ponto de apoio; funil de latão com filtro ensina ao braço o que pegar.&r"
 			]
@@ -1144,11 +1154,13 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["2000000001024000" "2000000001019000"]
+			dependencies: ["2000000001019000"]
 			description: [
 				"Duas &bRodas Moedoras&r lado a lado, girando &euma contra a outra&r, engolem o que cair no meio. Elas são montadas no Fabricador Mecânico, e cada fabricação rende o par."
 				""
 				"Ferro bruto sai esmagado e quase sempre solta uma Pepita de Experiência. O bloco de minério inteiro, tirado com Toque Suave, costuma render dois. Depois é só fundir, ou lavar, que dá 9 pepitas e muitas vezes uma redstone de brinde."
+				""
+				"&7Veja antes: Fabricador Mecânico.&r"
 				""
 				"&7Dica: se as duas girarem para o mesmo lado, nada acontece. Inverta uma delas. E sim, elas também trituram visita: há quem use de propósito.&r"
 			]
@@ -1190,11 +1202,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["200000000101C000" "200000000101B000" "2000000001029000"]
+			dependencies: ["200000000101C000" "200000000101B000"]
 			description: [
 				"Triture netherrack para fazer farinha. Prense a farinha com ovo e açúcar na bacia. Encha a base com lava na &bBica&r. O resultado é um bolo que ninguém deveria comer, exceto o seu blaze."
 				""
 				"Com um &bBolo de Blaze&r, o queimador passa de quente para &esuperaquecido&r. Com esse calor, a batedeira derrete pedregulho em lava."
+				""
+				"&7Veja antes: Bica.&r"
 				""
 				"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r"
 			]
@@ -1389,7 +1403,7 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["200000000101F000" "2000000001020000" "2000000001021000"]
+			dependencies: ["2000000001020000" "2000000001021000"]
 			description: [
 				"A &bMão de Latão&r leva uma Peça de Mestre e quatro chapas de latão. Com ela, um tubo de elétron e um revestimento de andesito você monta o &bImplantador&r."
 				""
@@ -1479,7 +1493,7 @@
 			y: 15.5d
 		}
 		{
-			dependencies: ["200000000101F000" "2000000001020000"]
+			dependencies: ["2000000001020000"]
 			description: [
 				"Cada &bFabricador Mecânico&r é um quadradinho de uma bancada. Encoste vários na parede, dê giro, e a receita pode ter o tamanho que você quiser. É assim que nascem as rodas moedoras e o alternador."
 				""
@@ -2069,11 +2083,13 @@
 			y: 13.75d
 		}
 		{
-			dependencies: ["200000000102C000" "200000000101F000"]
+			dependencies: ["200000000102C000"]
 			description: [
 				"Construa uma cabine, cole-a sob a &bPolia de Elevador&r e ponha um &bContato de Redstone&r na cabine e outro em cada andar, um virado para o outro. Clique na polia e a cabine passa a parar em cada um."
 				""
 				"O castelo, a mina e a torre da guarda agradecem. Os joelhos também."
+				""
+				"&7Veja antes: Latão.&r"
 				""
 				"&7Dica: um Controle de Engenhoca dentro da cabine deixa escolher o andar com a roda do mouse.&r"
 			]
@@ -2152,11 +2168,13 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["2000000001033000" "2000000001022000"]
+			dependencies: ["2000000001033000"]
 			description: [
 				"Laje de pedra ou andesito, duas pepitas aplicadas por Implantador, uma batida de prensa: um &bTrilho de Trem&r. Monte a linha numa esteira e deixe correr, porque você vai precisar de muitos."
 				""
 				"Faça 64. Para assentar, clique num trilho já colocado e depois no destino, a até 32 blocos: as curvas e rampas se desenham sozinhas."
+				""
+				"&7Veja antes: Mão de Latão.&r"
 				""
 				"&7Dica: com blocos na mão esquerda, o jogo pavimenta embaixo do trilho enquanto você coloca.&r"
 			]
@@ -2221,11 +2239,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["2000000001035000" "2000000001023000" "200000000102C000"]
+			dependencies: ["2000000001035000"]
 			description: [
 				"Abra a estação e entre no &eModo de Montagem&r. Clique nos trilhos com Revestimento de Trem para criar as rodas, construa o vagão em cima, cole tudo e ponha os &bControles de Trem&r, que levam um Mecanismo de Precisão. Confirme."
 				""
 				"Clique nos controles e dirija com as teclas de andar; segure espaço para encostar numa estação. &6Você acabou de unir o reino por terra.&r"
+				""
+				"&7Veja antes: Mecanismo de Precisão, Super Cola.&r"
 				""
 				"&7Dica: carregue um baú ou barril com combustível a bordo e o trem corre mais. Combustível dentro de Cofre não conta.&r"
 			]
@@ -2434,11 +2454,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["200000000103A000" "2000000001010000"]
+			dependencies: ["200000000103A000"]
 			description: [
 				"Um &bConector de Estoque&r preso à empacotadora põe o baú dela na &brede de estoque&r. A partir daí, a rede sabe o que há ali dentro e pode pedir."
 				""
 				"Faça 2. O segundo entra na mesma rede assim: com ele na mão, clique no primeiro &eantes&r de colocar."
+				""
+				"&7Veja antes: Cofre de Itens.&r"
 				""
 				"&7Dica: o sinal não tem limite de distância, mas a caixa ainda precisa ser transportada. Rede é informação; esteira, corrente e trem são o caminhão.&r"
 			]
@@ -2567,11 +2589,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["200000000103B000" "2000000001023000"]
+			dependencies: ["200000000103B000"]
 			description: [
 				"Prenda o &bControlador de Estoque&r numa empacotadora, mostre a ele um item e diga quanto quer manter. Faltou, ele pede à rede. Sozinho, de madrugada, sem reclamar."
 				""
 				"Numa parede, vários deles ligados entre si viram uma linha de produção: um pede chapa, outro pede tubo, e o último entrega a máquina pronta."
+				""
+				"&7Veja antes: Mecanismo de Precisão.&r"
 				""
 				"&7Dica: na animação da tecla W ele aparece como Medidor de Fábrica. É a mesma peça. Uma fabricação leva um Mecanismo de Precisão e rende dois.&r"
 			]
@@ -2611,11 +2635,13 @@
 			y: 13.75d
 		}
 		{
-			dependencies: ["200000000103A000" "2000000001037000"]
+			dependencies: ["200000000103A000"]
 			description: [
 				"Clique numa Estação de Trem com uma &bCaixa de Correio&r na mão e coloque-a por perto. Caixa com endereço de fora embarca no próximo trem; caixa com o endereço dela desembarca."
 				""
 				"Com uma em cada cidade, a segunda colônia recebe da primeira o que não produz. A entrega acontece mesmo com ninguém por perto."
+				""
+				"&7Veja antes: Contrate um maquinista.&r"
 				""
 				"&7Dica: qualquer cor serve no jogo, mas a missão pede a branca. Um corante branco troca a cor de outra que você já tenha.&r"
 			]
@@ -2688,11 +2714,13 @@
 			y: 18.75d
 		}
 		{
-			dependencies: ["2000000001040000" "2000000001024000"]
+			dependencies: ["2000000001040000"]
 			description: [
 				"O &bAlternador&r transforma giro em &beletricidade&r, a mesma que Mekanism e companhia usam. A partir de 32 RPM ele liga; quanto mais rápido, mais energia."
 				""
 				"É montado no Fabricador Mecânico e, neste reino, leva um &6Cristal Mágico de Qualidade Intermediária&r: cace um monstro com 3.000 EP ou mais. Faça também 3 &bConectores Pequenos&r."
+				""
+				"&7Veja antes: Fabricador Mecânico.&r"
 				""
 				"&7Dica: no alternador, conector em Puxar; na máquina, conector em Empurrar. A chave-inglesa alterna. Depois clique nos dois com um carretel de cobre, a até 16 blocos.&r"
 			]
@@ -2806,11 +2834,13 @@
 			y: 18.75d
 		}
 		{
-			dependencies: ["2000000001043000" "200000000101B000"]
+			dependencies: ["2000000001043000"]
 			description: [
 				"Ache um &bModelo de Forjamento&r de Blaze em baús de Fortaleza do Nether ou de Bastião. Na mesa de ferraria, junte-o a um Queimador de Blaze e a uma mesa de encantamento."
 				""
 				"Encha de experiência líquida, escolha o nível no painel e o &bEncantador Blaze&r trabalha como uma mesa de encantar que aceita Braço Mecânico. Guarda nenhum da sua muralha precisa mais lutar com espada lisa."
+				""
+				"&7Veja antes: Queimador de Blaze.&r"
 				""
 				"&7Dica: trocando a mesa de encantamento por uma bigorna, sai o Forjador Blaze, que une encantamentos sem encarecer o conserto.&r"
 			]
@@ -3013,11 +3043,13 @@
 			y: 18.75d
 		}
 		{
-			dependencies: ["2000000001048000" "200000000101A000" "0B0000000000010E"]
+			dependencies: ["2000000001048000" "0B0000000000010E"]
 			description: [
 				"Trigo no &emoedor&r vira farinha. Farinha na água do &eventilador&r vira massa. Massa no vento de &efogo&r vira pão. Três máquinas, nenhuma bancada, comida para a vila inteira."
 				""
 				"Produza 64 pães e mande ao Refeitório. Depois abra o prédio e ponha o pão no &ecardápio&r: o que não está no cardápio ninguém come."
+				""
+				"&7Veja antes: Fundir e defumar.&r"
 				""
 				"&7Dica: pão enche a barriga, mas cidadão de casa boa quer variedade e comida da Padaria ou da Cozinha do Chef. Trate a sua linha como garantia, não como banquete.&r"
 			]
@@ -3057,11 +3089,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["2000000001048000" "200000000101A000" "2000000001018000"]
+			dependencies: ["2000000001048000"]
 			description: [
 				"O Construtor pede pedra como criança pede doce. Pedregulho no vento de &elava&r vira pedra lisa; pedra na &eserra de pé&r, com o filtro certo, vira tijolo de pedra."
 				""
 				"Junte 64 pedras e 128 tijolos de pedra e mande pela linha do Armazém. Com uma broca num gerador de pedregulho na entrada, isso nunca mais para."
+				""
+				"&7Veja antes: Fundir e defumar, Serra de pé.&r"
 				""
 				"&7Dica: antes de escolher o que fabricar, olhe a lista de materiais da próxima obra na cabana do Construtor. Cada estilo de cidade gasta um bloco diferente.&r"
 			]
@@ -3101,11 +3135,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["2000000001048000" "200000000102D000" "0B00000000000108"]
+			dependencies: ["2000000001048000" "0B00000000000108"]
 			description: [
 				"Prenda 2 &bSerras Mecânicas&r num Rolamento Mecânico, com um baú colado, e deixe-as varrer um círculo de árvores. A que encostar no tronco derruba a árvore inteira."
 				""
 				"Um &bImplantador&r com mudas na mão replanta. A madeira segue para o Armazém e a obra não espera mais o Lenhador voltar do almoço."
+				""
+				"&7Veja antes: Rolamento Mecânico.&r"
 				""
 				"&7Dica: cerque a área. Serra em movimento não sabe a diferença entre um carvalho e um cidadão curioso.&r"
 			]
@@ -3144,11 +3180,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["2000000001048000" "2000000001017000" "2000000001021000"]
+			dependencies: ["2000000001048000"]
 			description: [
 				"Construa a &bCabana do Ferreiro&r, se ainda não tem, e mande ao Armazém tudo o que ele gasta: ferro e &eliga de andesito&r. O Entregador leva até a bigorna."
 				""
 				"Com liga saindo da batedeira e ferro saindo da sua fundição, a &6Peça de Mestre&r deixa de ser um evento e vira encomenda. No nível 3 a mesma quantia rende o dobro."
+				""
+				"&7Veja antes: Batedeira Mecânica, Peça de Mestre.&r"
 				""
 				"&7Dica: guarde sempre um maço de Peças. Mekanism, Ender IO, PneumaticCraft e o foguete pedem uma cada para começar.&r"
 			]
@@ -3196,11 +3234,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["2000000001048000" "2000000001024000" "0B0000000000010C"]
+			dependencies: ["2000000001048000" "0B0000000000010C"]
 			description: [
 				"Um quadro de &bFabricadores Mecânicos&r 3 por 3 faz espada, peitoral e capacete de ferro até acabar o ferro. Junte 2 de cada e mande para a colônia antes da próxima invasão."
 				""
 				"A torre decide o que o guarda sabe usar: a partir do &enível 2&r ele aceita ferro, e no nível 3, diamante. Equipar bem uma torre fraca é desperdício."
+				""
+				"&7Veja antes: Fabricador Mecânico.&r"
 				""
 				"&7Dica: o guarda só pede equipamento melhor depois de gastar o que tem. Se ele insiste na espada velha, tenha paciência.&r"
 			]

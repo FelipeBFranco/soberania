@@ -4,6 +4,7 @@ icone = "minecolonies:blockhutbuilder"
 ordem = 5
 prefixo = "24"
 era = 1
+laterais = "texto"
 modo = "flexible"
 
 # ───────────────────────── Guia de construção ─────────────────────────

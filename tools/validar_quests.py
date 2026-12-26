@@ -30,7 +30,7 @@ for c in caps:
         o = f"{cap}:{q.get('nome')}"
         for k in ('nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios'):
             if not q.get(k): E(o, f'falta {k}')
-        if sobra := set(q) - {'nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios', 'depende', 'minimo', 'ramo', 'x', 'y', '_x', '_y', 'icone', 'forma', 'tamanho', 'opcional', 'escondida', 'so_quando_abrir', 'sem_receita'}: E(o, f'campo desconhecido {sobra}')
+        if sobra := set(q) - {'nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios', 'depende', 'minimo', 'ramo', 'x', 'y', '_x', '_y', 'icone', 'forma', 'tamanho', 'opcional', 'escondida', 'so_quando_abrir', 'sem_receita', 'era'}: E(o, f'campo desconhecido {sobra}')
         txt = '\n'.join(q.get('texto', []))
         if len(txt) < 90: E(o, 'texto curto demais')
         if len(txt) > 1100: A(o, f'texto longo ({len(txt)})')

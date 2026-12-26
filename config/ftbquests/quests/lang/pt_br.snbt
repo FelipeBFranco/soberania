@@ -3,7 +3,7 @@
 	chapter.0A00000000000100.title: "Era 0 — Despertar"
 	chapter.0A00000000000200.title: "Era I — Pó"
 	chapter.0A00000000000900.title: "A Grande Sábia"
-	chapter.0C00000000000000.title: "Era II: Ferro"
+	chapter.0C00000000000000.title: "Era II — Ferro"
 	chapter.2000000000000000.title: "Create"
 	chapter.2100000000000000.title: "Ars Nouveau"
 	chapter.2200000000000000.title: "Armazém e logística"
@@ -526,7 +526,12 @@
 	quest.0C00000001009000.quest_desc: [
 		"Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada."
 		""
-		"Feche as seis metas e a &6Era III: Mana&r se abre. Ferro move um reino. O que vem agora o transforma."
+		"Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:"
+		"- duas famílias de máquinas e uma fonte de energia"
+		"- o &bSigilo Arcano&r e a &bPrefeitura 4&r"
+		"- um pé em outra dimensão e dois chefes no chão"
+		""
+		"Ferro move um reino. O que vem agora o transforma."
 		""
 		"&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r"
 	]
@@ -557,6 +562,8 @@
 		"O &bQuartel&r abriga guardas em quatro torres e transforma vigia em tropa. Ele pede uma Peça de Mestre, e vale cada martelada."
 		""
 		"Construa um."
+		""
+		"&7Veja antes: 【História】 Peça de Mestre.&r"
 	]
 	quest.0C0000000100D000.quest_subtitle: "Guarda sozinho é só um homem com frio"
 	quest.0C0000000100D000.title: "[Reino] Quartel"
@@ -819,6 +826,8 @@
 		""
 		"Fogueira, bloco de magma ou lava já aquecem a caldeira o bastante para começar. É a primeira fonte que não depende de rio nem de vento: você põe onde a fábrica está."
 		""
+		"&7Veja antes: Tanque de Fluidos.&r"
+		""
 		"&7Dica: de óculos, olhe para o tanque. Ele mostra o nível de calor, de água e de tamanho; o menor dos três é o que está segurando a caldeira.&r"
 	]
 	quest.200000000100A000.quest_subtitle: "O reino ferve"
@@ -828,6 +837,8 @@
 		""
 		"Leve uma caldeira à &epotência máxima&r. Uma dessas move uma cidade inteira de máquinas."
 		""
+		"&7Veja antes: Queimador de Blaze.&r"
+		""
 		"&7Dica: é um projeto grande e não tranca nada. Automatize a comida dos blazes com um Braço Mecânico ou um Implantador antes de crescer.&r"
 	]
 	quest.200000000100B000.quest_subtitle: "Não encoste na caldeira"
@@ -836,6 +847,8 @@
 		"O &bControlador de Velocidade Rotacional&r recebe qualquer giro e entrega, numa engrenagem grande em cima dele, a velocidade exata que você escrever no painel."
 		""
 		"Ele leva um Mecanismo de Precisão e substitui aquela escada de engrenagens que você jurou que ia arrumar depois."
+		""
+		"&7Veja antes: Mecanismo de Precisão.&r"
 		""
 		"&7Dica: ele muda a velocidade, não cria força. Pediu o dobro do giro, pagou o dobro do estresse.&r"
 	]
@@ -891,6 +904,8 @@
 		""
 		"Para liberar vários itens de uma vez, configure um &bFiltro de Lista&r e ponha no lugar. Faça 2 funis e 1 filtro."
 		""
+		"&7Veja antes: Tubo de Elétron.&r"
+		""
 		"&7Dica: foi filtro que faltou quando o seu baú de chapas encheu de semente. Acontece uma vez com cada um.&r"
 	]
 	quest.2000000001012000.quest_subtitle: "Funil de latão e filtro"
@@ -908,6 +923,8 @@
 		"Antes de colocar o &bBraço Mecânico&r, segure-o e clique nos blocos: uma vez para &eentrada&r (azul), de novo para &esaída&r (amarelo). Só depois ponha o braço no chão, a até 5 blocos de todos eles."
 		""
 		"Ele pega, gira, entrega, alimenta blaze e nunca pede aumento. Leva um Mecanismo de Precisão, então escolha bem o primeiro posto."
+		""
+		"&7Veja antes: Mecanismo de Precisão.&r"
 		""
 		"&7Dica: ele não mexe em qualquer inventário direto. Use depósitos e funis como ponto de apoio; funil de latão com filtro ensina ao braço o que pegar.&r"
 	]
@@ -981,6 +998,8 @@
 		""
 		"Ferro bruto sai esmagado e quase sempre solta uma Pepita de Experiência. O bloco de minério inteiro, tirado com Toque Suave, costuma render dois. Depois é só fundir, ou lavar, que dá 9 pepitas e muitas vezes uma redstone de brinde."
 		""
+		"&7Veja antes: Fabricador Mecânico.&r"
+		""
 		"&7Dica: se as duas girarem para o mesmo lado, nada acontece. Inverta uma delas. E sim, elas também trituram visita: há quem use de propósito.&r"
 	]
 	quest.200000000101C000.quest_subtitle: "Não ponha a mão"
@@ -989,6 +1008,8 @@
 		"Triture netherrack para fazer farinha. Prense a farinha com ovo e açúcar na bacia. Encha a base com lava na &bBica&r. O resultado é um bolo que ninguém deveria comer, exceto o seu blaze."
 		""
 		"Com um &bBolo de Blaze&r, o queimador passa de quente para &esuperaquecido&r. Com esse calor, a batedeira derrete pedregulho em lava."
+		""
+		"&7Veja antes: Bica.&r"
 		""
 		"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r"
 	]
@@ -1185,6 +1206,8 @@
 		""
 		"O castelo, a mina e a torre da guarda agradecem. Os joelhos também."
 		""
+		"&7Veja antes: Latão.&r"
+		""
 		"&7Dica: um Controle de Engenhoca dentro da cabine deixa escolher o andar com a roda do mouse.&r"
 	]
 	quest.2000000001032000.quest_subtitle: "Escada é para quem não estudou"
@@ -1203,6 +1226,8 @@
 		""
 		"Faça 64. Para assentar, clique num trilho já colocado e depois no destino, a até 32 blocos: as curvas e rampas se desenham sozinhas."
 		""
+		"&7Veja antes: Mão de Latão.&r"
+		""
 		"&7Dica: com blocos na mão esquerda, o jogo pavimenta embaixo do trilho enquanto você coloca.&r"
 	]
 	quest.2000000001034000.quest_subtitle: "Um caminho de ferro, literalmente"
@@ -1220,6 +1245,8 @@
 		"Abra a estação e entre no &eModo de Montagem&r. Clique nos trilhos com Revestimento de Trem para criar as rodas, construa o vagão em cima, cole tudo e ponha os &bControles de Trem&r, que levam um Mecanismo de Precisão. Confirme."
 		""
 		"Clique nos controles e dirija com as teclas de andar; segure espaço para encostar numa estação. &6Você acabou de unir o reino por terra.&r"
+		""
+		"&7Veja antes: Mecanismo de Precisão, Super Cola.&r"
 		""
 		"&7Dica: carregue um baú ou barril com combustível a bordo e o trem corre mais. Combustível dentro de Cofre não conta.&r"
 	]
@@ -1266,6 +1293,8 @@
 		""
 		"Faça 2. O segundo entra na mesma rede assim: com ele na mão, clique no primeiro &eantes&r de colocar."
 		""
+		"&7Veja antes: Cofre de Itens.&r"
+		""
 		"&7Dica: o sinal não tem limite de distância, mas a caixa ainda precisa ser transportada. Rede é informação; esteira, corrente e trem são o caminhão.&r"
 	]
 	quest.200000000103B000.quest_subtitle: "Os baús começam a conversar"
@@ -1293,6 +1322,8 @@
 		""
 		"Numa parede, vários deles ligados entre si viram uma linha de produção: um pede chapa, outro pede tubo, e o último entrega a máquina pronta."
 		""
+		"&7Veja antes: Mecanismo de Precisão.&r"
+		""
 		"&7Dica: na animação da tecla W ele aparece como Medidor de Fábrica. É a mesma peça. Uma fabricação leva um Mecanismo de Precisão e rende dois.&r"
 	]
 	quest.200000000103E000.quest_subtitle: "Nunca mais acaba"
@@ -1301,6 +1332,8 @@
 		"Clique numa Estação de Trem com uma &bCaixa de Correio&r na mão e coloque-a por perto. Caixa com endereço de fora embarca no próximo trem; caixa com o endereço dela desembarca."
 		""
 		"Com uma em cada cidade, a segunda colônia recebe da primeira o que não produz. A entrega acontece mesmo com ninguém por perto."
+		""
+		"&7Veja antes: Contrate um maquinista.&r"
 		""
 		"&7Dica: qualquer cor serve no jogo, mas a missão pede a branca. Um corante branco troca a cor de outra que você já tenha.&r"
 	]
@@ -1319,6 +1352,8 @@
 		"O &bAlternador&r transforma giro em &beletricidade&r, a mesma que Mekanism e companhia usam. A partir de 32 RPM ele liga; quanto mais rápido, mais energia."
 		""
 		"É montado no Fabricador Mecânico e, neste reino, leva um &6Cristal Mágico de Qualidade Intermediária&r: cace um monstro com 3.000 EP ou mais. Faça também 3 &bConectores Pequenos&r."
+		""
+		"&7Veja antes: Fabricador Mecânico.&r"
 		""
 		"&7Dica: no alternador, conector em Puxar; na máquina, conector em Empurrar. A chave-inglesa alterna. Depois clique nos dois com um carretel de cobre, a até 16 blocos.&r"
 	]
@@ -1346,6 +1381,8 @@
 		"Ache um &bModelo de Forjamento&r de Blaze em baús de Fortaleza do Nether ou de Bastião. Na mesa de ferraria, junte-o a um Queimador de Blaze e a uma mesa de encantamento."
 		""
 		"Encha de experiência líquida, escolha o nível no painel e o &bEncantador Blaze&r trabalha como uma mesa de encantar que aceita Braço Mecânico. Guarda nenhum da sua muralha precisa mais lutar com espada lisa."
+		""
+		"&7Veja antes: Queimador de Blaze.&r"
 		""
 		"&7Dica: trocando a mesa de encantamento por uma bigorna, sai o Forjador Blaze, que une encantamentos sem encarecer o conserto.&r"
 	]
@@ -1392,6 +1429,8 @@
 		""
 		"Produza 64 pães e mande ao Refeitório. Depois abra o prédio e ponha o pão no &ecardápio&r: o que não está no cardápio ninguém come."
 		""
+		"&7Veja antes: Fundir e defumar.&r"
+		""
 		"&7Dica: pão enche a barriga, mas cidadão de casa boa quer variedade e comida da Padaria ou da Cozinha do Chef. Trate a sua linha como garantia, não como banquete.&r"
 	]
 	quest.2000000001049000.quest_subtitle: "Ninguém trabalha de barriga vazia"
@@ -1400,6 +1439,8 @@
 		"O Construtor pede pedra como criança pede doce. Pedregulho no vento de &elava&r vira pedra lisa; pedra na &eserra de pé&r, com o filtro certo, vira tijolo de pedra."
 		""
 		"Junte 64 pedras e 128 tijolos de pedra e mande pela linha do Armazém. Com uma broca num gerador de pedregulho na entrada, isso nunca mais para."
+		""
+		"&7Veja antes: Fundir e defumar, Serra de pé.&r"
 		""
 		"&7Dica: antes de escolher o que fabricar, olhe a lista de materiais da próxima obra na cabana do Construtor. Cada estilo de cidade gasta um bloco diferente.&r"
 	]
@@ -1410,6 +1451,8 @@
 		""
 		"Um &bImplantador&r com mudas na mão replanta. A madeira segue para o Armazém e a obra não espera mais o Lenhador voltar do almoço."
 		""
+		"&7Veja antes: Rolamento Mecânico.&r"
+		""
 		"&7Dica: cerque a área. Serra em movimento não sabe a diferença entre um carvalho e um cidadão curioso.&r"
 	]
 	quest.200000000104B000.quest_subtitle: "O Lenhador ganhou um colega"
@@ -1419,6 +1462,8 @@
 		""
 		"Com liga saindo da batedeira e ferro saindo da sua fundição, a &6Peça de Mestre&r deixa de ser um evento e vira encomenda. No nível 3 a mesma quantia rende o dobro."
 		""
+		"&7Veja antes: Batedeira Mecânica, Peça de Mestre.&r"
+		""
 		"&7Dica: guarde sempre um maço de Peças. Mekanism, Ender IO, PneumaticCraft e o foguete pedem uma cada para começar.&r"
 	]
 	quest.200000000104C000.quest_subtitle: "Peça de Mestre em série"
@@ -1427,6 +1472,8 @@
 		"Um quadro de &bFabricadores Mecânicos&r 3 por 3 faz espada, peitoral e capacete de ferro até acabar o ferro. Junte 2 de cada e mande para a colônia antes da próxima invasão."
 		""
 		"A torre decide o que o guarda sabe usar: a partir do &enível 2&r ele aceita ferro, e no nível 3, diamante. Equipar bem uma torre fraca é desperdício."
+		""
+		"&7Veja antes: Fabricador Mecânico.&r"
 		""
 		"&7Dica: o guarda só pede equipamento melhor depois de gastar o que tem. Se ele insiste na espada velha, tenha paciência.&r"
 	]
@@ -1555,6 +1602,8 @@
 		""
 		"Com dois relés você já junta a produção da fazenda com o porão onde guarda os segredos."
 		""
+		"&7Veja antes: Varinha do Domínio.&r"
+		""
 		"&7Dica: sinal de redstone desliga o relé. Serve de torneira.&r"
 	]
 	quest.210000000100B000.quest_subtitle: "Relé de Fonte"
@@ -1592,6 +1641,8 @@
 		"Manipulação é a escola de mexer no mundo: glifos de colocar bloco e interagir, runas e varinhas passam por ela."
 		""
 		"Faça duas. Essa acaba rápido."
+		""
+		"&7Veja antes: Jarra de Fonte.&r"
 	]
 	quest.210000000100F000.quest_subtitle: "Botão, redstone e relógio"
 	quest.210000000100F000.title: "Essência de Manipulação"
@@ -1603,6 +1654,8 @@
 		"&bÁgua&r: balde de água, bloco de neve e alga."
 		""
 		"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden."
+		""
+		"&7Veja antes: Jarra de Fonte.&r"
 	]
 	quest.2100000001010000.quest_subtitle: "O ar está de férias"
 	quest.2100000001010000.title: "Terra, fogo e água"
@@ -1620,6 +1673,8 @@
 		"&bConjuração&r: Chifre de Wilden, Símbolo de Starbuncle e livro."
 		""
 		"Ar serve para saltos, voo e empurrões; Conjuração, para chamar coisas que não estavam ali."
+		""
+		"&7Veja antes: Os Wilden, Suborno em pepitas.&r"
 		""
 		"&7Dica: pedestal da câmara não gasta o item. Uma asa e um chifre bastam para sempre, se você não os esquecer num baú qualquer.&r"
 	]
@@ -1675,6 +1730,8 @@
 		""
 		"É um degrau por vez: para o nível III, o item já precisa ter o II. Em compensação, nada de sair com dano contra aranhas quando você queria Fortuna."
 		""
+		"&7Veja antes: Jarra de Fonte.&r"
+		""
 		"&7Dica: só entra encantamento que o item aceitaria. Fortuna em espada, nem pagando.&r"
 	]
 	quest.2100000001018000.quest_subtitle: "Você escolhe, você leva"
@@ -1697,6 +1754,8 @@
 		"Uma Essência de Terra e uma enxada de ferro. O glifo &bColher&r tira o produto da planta madura e deixa o pé no lugar, pronto para crescer de novo."
 		""
 		"Serve para a sua horta de Flor de Mago. A dos Fazendeiros da colônia, deixe com eles: gente ociosa dá mais trabalho que trigo."
+		""
+		"&7Veja antes: Terra, fogo e água.&r"
 	]
 	quest.210000000101B000.quest_subtitle: "A foice que não corta raiz"
 	quest.210000000101B000.title: "Para plantar: Colher"
@@ -1720,6 +1779,8 @@
 		"Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais."
 		""
 		"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes."
+		""
+		"&7Veja antes: Essência de Abjuração.&r"
 	]
 	quest.210000000101E000.quest_subtitle: "Leite, só que arremessável"
 	quest.210000000101E000.title: "Para desfazer: Dissipar"
@@ -1736,6 +1797,8 @@
 		"Uma Essência de Ar e três peles de coelho. &eSi Mesmo + Lançar&r te joga para o alto; em um inimigo, joga ele, e o chão cobra a conta."
 		""
 		"Bom para subir na muralha da vila sem escada. Para a volta, um telhado mais baixo ou um segundo Lançar pouco antes do chão ajudam, com treino."
+		""
+		"&7Veja antes: Ar e Conjuração.&r"
 	]
 	quest.2100000001020000.quest_subtitle: "Descer é por sua conta"
 	quest.2100000001020000.title: "Para subir: Lançar"
@@ -1771,6 +1834,8 @@
 		""
 		"&eSi Mesmo + Curar&r devolve vida e cobra fome. &eProjétil + Curar&r salva um guarda à distância e, em morto-vivo, machuca em vez de curar."
 		""
+		"&7Veja antes: Essência de Abjuração.&r"
+		""
 		"&7Dica: leve comida boa. Mago de barriga vazia é só um sujeito de vestido.&r"
 	]
 	quest.2100000001024000.quest_subtitle: "Paga-se com o estômago"
@@ -1790,6 +1855,8 @@
 		"&bFundir&r assa blocos e itens no mundo. Com &eSensível&r, só os itens no chão, o que poupa a sua parede. São 100 de mana por vez."
 		""
 		"Com Atenuar depois, usa as receitas do defumador: jantar para a taverna, à distância."
+		""
+		"&7Veja antes: Terra, fogo e água.&r"
 	]
 	quest.2100000001026000.quest_subtitle: "Quatro alto-fornos num dedo"
 	quest.2100000001026000.title: "Para forjar: Fundir"
@@ -1799,6 +1866,8 @@
 		"Em troca, os glifos de &bnível III&r: Piscar, para se teletransportar; Raio, que é o que parece; Planar, para quem já foi ao End."
 		""
 		"Não há pressa. Este livro é o fim da estrada, não o acostamento."
+		""
+		"&7Veja antes: A Quimera.&r"
 	]
 	quest.2100000001027000.quest_subtitle: "Nível III, e um reino inteiro por trás"
 	quest.2100000001027000.title: "Livro de Arquimago"
@@ -1818,6 +1887,8 @@
 		""
 		"Sozinho, ele também colhe Bagas de Fonte maduras e junta o que está caído por perto."
 		""
+		"&7Veja antes: Varinha do Domínio.&r"
+		""
 		"&7Dica: um Pergaminho de Itens: Permitir na mão dele limita o que carrega. Sem lista, ele leva até o que você não queria.&r"
 	]
 	quest.2100000001029000.quest_subtitle: "Um funil com orelhas"
@@ -1827,6 +1898,8 @@
 		""
 		"Use o amuleto numa &eflor&r. Num raio de 10 blocos, ele observa o que existe de natureza e produz igual: madeira, sementes, plantas. Precisa de um baú ao lado da flor e de Fonte por perto."
 		""
+		"&7Veja antes: Flor de Mago.&r"
+		""
 		"&7Dica: ele trabalha pelo humor. Varie as plantas em vez de repetir; clique nele de mão vazia para saber o que está achando.&r"
 	]
 	quest.210000000102A000.quest_subtitle: "Amuleto de Whirlisprig"
@@ -1835,6 +1908,8 @@
 		"O &bDrygmy&r cuida de animais. Jogue um &eChifre de Wilden&r perto de um selvagem para ganhar o símbolo. O amuleto leva peixe, trigo, maçã, cenoura, sementes e três gemas."
 		""
 		"Use-o em &epedregulho musgoso&r, com um baú e uma jarra ao lado. Ele passa a produzir os itens que os bichos em volta dariam se morressem, só que ninguém morre. Também rende gemas de experiência."
+		""
+		"&7Veja antes: Os Wilden, Aparato de Encantamento.&r"
 		""
 		"&7Dica: espécies diferentes deixam ele mais feliz e produtivo. Cinco vacas valem menos que uma vaca, uma ovelha e uma galinha.&r"
 	]
@@ -1846,6 +1921,8 @@
 		"Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto."
 		""
 		"Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria."
+		""
+		"&7Veja antes: Para desfazer: Dissipar, Aparato de Encantamento.&r"
 	]
 	quest.210000000102C000.quest_subtitle: "Amuleto de Wixie"
 	quest.210000000102C000.title: "A artesã do caldeirão"
@@ -1862,6 +1939,8 @@
 		"Ajudante trabalha; &bfamiliar&r anda com você. Faça a Tábua de &bVinculação&r (tronco Inquietante, pergaminho, pérola do End e três gemas) e realize o ritual perto da criatura. Ela vira um Escrito Vinculado: use-o para aprender."
 		""
 		"Depois, chame pela seção Familiares na tela do livro. Starbuncle dá velocidade, Drygmy ajuda no saque, Whirlisprig faz a comida render mais. Ele ocupa parte da sua mana enquanto estiver com você."
+		""
+		"&7Veja antes: O primeiro ritual, Pergaminho em Branco.&r"
 		""
 		"&7Dica: a tecla de chamar e dispensar familiar vem sem atribuição. Escolha uma nos Controles.&r"
 	]
@@ -1881,6 +1960,8 @@
 		""
 		"Dentro dela a criatura continua viva: galinha bota ovo, vaca dá leite, Blaze vira luminária. E um Drygmy conta a jarra como vizinho, o que resolve o problema de espaço."
 		""
+		"&7Veja antes: Essência de Manipulação.&r"
+		""
 		"&7Dica: Dissipar na jarra solta o morador. Gente da colônia não entra: os seus cidadãos têm direitos, por incrível que pareça.&r"
 	]
 	quest.2100000001030000.quest_subtitle: "Jarra de Contenção"
@@ -1890,6 +1971,8 @@
 		""
 		"Junto ao pé de uma &earchwood&r, ela vira um &bAndarilho do Bosque&r, guarda de madeira. Perto de &eAmetista em Broto&r, nasce um &bGolem de Ametista&r, que cultiva, colhe e guarda ametista: Gema de Fonte sem picareta."
 		""
+		"&7Veja antes: Varinha do Domínio.&r"
+		""
 		"&7Dica: com a Varinha do Domínio, clique no golem e depois num baú perto da ametista. Sem casa, ele não trabalha.&r"
 	]
 	quest.2100000001031000.quest_subtitle: "A árvore levanta e pergunta quem foi"
@@ -1898,6 +1981,8 @@
 		"Tronco Inquietante, três Asas de Wilden, dois diamantes e uma pérola do End. Enquanto o braseiro arder e houver Fonte, quem &epular&r por perto sai voando, como construtor em modo criativo."
 		""
 		"O efeito se renova dentro da área e gasta Fonte a cada vez. Acenda no canteiro da próxima muralha e termine em uma tarde o que levaria uma semana."
+		""
+		"&7Veja antes: Os Wilden.&r"
 		""
 		"&7Dica: o voo é curto fora do alcance. Confira a altura antes de ir ver o vizinho.&r"
 	]
@@ -1916,6 +2001,8 @@
 		"Não achou toca? A Tábua de &bInvocar Wilden&r traz um sortimento deles até o seu braseiro, por pouco tempo. A versão sem troféus leva tronco Inquietante, bloco de esmeralda, espada de ferro, arco e bloco de lápis."
 		""
 		"Falta ainda o &bDefensor&r, lento e pesado, dono do &eEspinho&r. As tocas dele ficam em taigas e outros lugares frios."
+		""
+		"&7Veja antes: O primeiro ritual.&r"
 		""
 		"&7Dica: faça isso longe da colônia. Os cidadãos não assinaram para isso.&r"
 	]
@@ -1945,6 +2032,8 @@
 		"Ela aceita feitiços com &eToque&r ou &eProjétil&r. Com Colocar Bloco e Coleta de Itens, usa o baú encostado nela."
 		""
 		"Toque + Quebrar virado para um gerador de pedregulho já é uma mina que não reclama de salário."
+		""
+		"&7Veja antes: Jarra de Fonte.&r"
 	]
 	quest.2100000001037000.quest_subtitle: "Um ejetor que estudou"
 	quest.2100000001037000.title: "Torreta de Feitiços"
@@ -1971,6 +2060,8 @@
 		""
 		"Depois do disparo, recarrega sozinha se houver uma jarra de Fonte por perto."
 		""
+		"&7Veja antes: Essência de Manipulação.&r"
+		""
 		"&7Dica: a runa não escolhe quem pisa. Dano na porta de casa funciona uma vez, e em você. Já Curar na entrada da vila é gentileza.&r"
 	]
 	quest.210000000103A000.quest_subtitle: "Giz Rúnico"
@@ -1990,6 +2081,8 @@
 		"Depois de aberto, o portal não gasta mais nada e serve para todo mundo. É de mão única: faça outro do lado de lá, ou volte a pé pensando na vida."
 		""
 		"Vila, mina e fazenda a um passo umas das outras: agora isso é um reino, não três acampamentos."
+		""
+		"&7Veja antes: Jarra de Fonte.&r"
 	]
 	quest.210000000103C000.quest_subtitle: "A estrada que ninguém precisa varrer"
 	quest.210000000103C000.title: "Portal de Teletransporte"
@@ -2022,6 +2115,8 @@
 		"Armadura mágica tem três níveis. Ponha a peça no centro do Aparato, com duas varas de blaze nos pedestais e 2.500 de Fonte, e ela sobe para o &bnível 2&r: mais regeneração de mana, mais espaços e espaços maiores."
 		""
 		"O nível 3 pede duas pérolas do End, uma fruta do coro e 5.000 de Fonte. Fica para quando você tiver ido ao End e, de preferência, voltado."
+		""
+		"&7Veja antes: Jarra de Fonte.&r"
 	]
 	quest.2100000001040000.quest_subtitle: "Armadura de nível 2"
 	quest.2100000001040000.title: "Mais bolsos na mesma roupa"
@@ -2058,6 +2153,8 @@
 		"A Marca transforma foco menor em &bfoco maior&r, sem a penalidade nas outras escolas, e vira armadura elemental junto com netherita."
 		""
 		"É um enfeite de prateleira que, por acaso, muda a sua vida."
+		""
+		"&7Veja antes: A Quimera, Ar e Conjuração.&r"
 	]
 	quest.2100000001044000.quest_subtitle: "Tudo o que você aprendeu, numa câmara"
 	quest.2100000001044000.title: "Marca da Maestria"
@@ -3227,6 +3324,8 @@
 		""
 		"Ele corta e lapida tudo que é pedra: tijolo, laje, degrau, muro. Daí em diante a rua e a muralha saem da pedra que o Mineiro já traz."
 		""
+		"&7Veja antes: Mina.&r"
+		""
 		"&7Dica: o Pedreiro também abre caminho para a Fábrica de Tijolos e o Triturador na árvore de pesquisas.&r"
 	]
 	quest.240000000101F000.quest_subtitle: "Reino de madeira queima"
@@ -3235,6 +3334,8 @@
 		"Some 3 níveis de Mina, pesquise &bBatendo Ferro!&r (uma bigorna) e construa a &bCabana do Ferreiro&r."
 		""
 		"Ferramentas, armas e armaduras da colônia passam a sair daqui: picareta para o Mineiro, espada para o guarda, enxada para o Fazendeiro. E é ele quem faz a &bPeça de Mestre&r."
+		""
+		"&7Veja antes: Mina.&r"
 		""
 		"&7Dica: ensine as receitas de ferramentas de ferro antes de melhorar as cabanas para o nível 2.&r"
 	]
@@ -3253,6 +3354,8 @@
 		"Some 2 níveis de Mina, pesquise &bQuente!&r (4 baldes de lava) e construa a &bFundição&r. Escolha na tela dela o combustível e os minérios."
 		""
 		"Ela funde o que a Mina traz e também quebra blocos de minério para você. No nível 3 quebra como quem tem Fortuna 2, e no 5 como Fortuna 4: guarde os blocos de minério para ela."
+		""
+		"&7Veja antes: Mina.&r"
 		""
 		"&7Dica: carvão no filtro de combustível, minério na lista e um baú de sobra. Sem combustível ela só olha para o fogo.&r"
 	]
@@ -3388,6 +3491,8 @@
 		"Construa a &bGuarita&r, que abriga 2 guardas, e feche o resto com muralha. Quase todo estilo já traz &bmuros, cantos e portões prontos&r na Ferramenta de Construção, e o Construtor ergue por você."
 		""
 		"Muralha não segura invasor para sempre, mas decide por onde ele entra. Um portão bem guardado vale mais que quatro buracos."
+		""
+		"&7Veja antes: A ordem dos prédios.&r"
 		""
 		"&7Dica: na pasta infrastructure do mesmo pacote há ruas, praças e pontes prontas. Deixe a rua passar pelo portão.&r"
 	]

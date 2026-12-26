@@ -409,13 +409,15 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["2100000001007000" "2100000001017000"]
+			dependencies: ["2100000001007000"]
 			description: [
 				"A horta fica num lado, o laboratório no outro. O &bRelé de Fonte&r leva a Fonte pelo ar, em saltos de até 30 blocos."
 				""
 				"Com a &bVarinha do Domínio&r, a ordem é sempre de onde sai para onde vai: clique na &ejarra&r, depois no &erelé&r. Do relé, clique no &epróximo relé&r ou na &ejarra final&r. Para limpar as ligações, agache e use a varinha nele."
 				""
 				"Com dois relés você já junta a produção da fazenda com o porão onde guarda os segredos."
+				""
+				"&7Veja antes: Varinha do Domínio.&r"
 				""
 				"&7Dica: sinal de redstone desliga o relé. Serve de torneira.&r"
 			]
@@ -446,7 +448,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["210000000100B000" "2100000001014000"]
+			dependencies: ["210000000100B000"]
 			description: [
 				"Quando uma jarra vira cinco, ligar tudo à mão cansa. O &bDivisor&r puxa e envia para várias jarras de uma vez, com vazão muito maior. O &bDepositador&r despeja sozinho nas jarras a até 5 blocos, sem precisar de varinha para cada uma."
 				""
@@ -566,13 +568,15 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["210000000100E000" "2100000001006000"]
+			dependencies: ["210000000100E000"]
 			description: [
 				"Sua primeira essência. Gema de Fonte na câmara; nos pedestais, um botão de pedra, uma redstone e um relógio. Custa 2.000 de Fonte, então confira a jarra antes."
 				""
 				"Manipulação é a escola de mexer no mundo: glifos de colocar bloco e interagir, runas e varinhas passam por ela."
 				""
 				"Faça duas. Essa acaba rápido."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 			]
 			id: "210000000100F000"
 			rewards: [
@@ -601,7 +605,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["210000000100E000" "2100000001006000"]
+			dependencies: ["210000000100E000"]
 			description: [
 				"Mesma câmara, outros pedestais, sempre com uma Gema de Fonte no centro e 2.000 de Fonte:"
 				""
@@ -610,6 +614,8 @@
 				"&bÁgua&r: balde de água, bloco de neve e alga."
 				""
 				"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 			]
 			icon: {
 				id: "ars_nouveau:earth_essence"
@@ -683,7 +689,7 @@
 			y: 5.25d
 		}
 		{
-			dependencies: ["2100000001010000" "2100000001033000" "2100000001028000"]
+			dependencies: ["2100000001010000"]
 			description: [
 				"As duas últimas dependem de troféus dos &bWilden&r e de um amigo de pelo dourado."
 				""
@@ -691,6 +697,8 @@
 				"&bConjuração&r: Chifre de Wilden, Símbolo de Starbuncle e livro."
 				""
 				"Ar serve para saltos, voo e empurrões; Conjuração, para chamar coisas que não estavam ali."
+				""
+				"&7Veja antes: Os Wilden, Suborno em pepitas.&r"
 				""
 				"&7Dica: pedestal da câmara não gasta o item. Uma asa e um chifre bastam para sempre, se você não os esquecer num baú qualquer.&r"
 			]
@@ -920,13 +928,15 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["2100000001014000" "2100000001006000"]
+			dependencies: ["2100000001014000"]
 			description: [
 				"O Aparato aplica encantamentos à escolha. Procure o encantamento no EMI, ponha os ingredientes nos pedestais, uma jarra cheia por perto e a ferramenta no centro."
 				""
 				"Para estrear: &bAfiação I&r pede dois blocos de quartzo, um Bloco de Gema de Fonte, um bloco de lápis e 2.000 de Fonte."
 				""
 				"É um degrau por vez: para o nível III, o item já precisa ter o II. Em compensação, nada de sair com dano contra aranhas quando você queria Fortuna."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 				""
 				"&7Dica: só entra encantamento que o item aceitaria. Fortuna em espada, nem pagando.&r"
 			]
@@ -1032,11 +1042,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["210000000101A000" "2100000001010000"]
+			dependencies: ["210000000101A000"]
 			description: [
 				"Uma Essência de Terra e uma enxada de ferro. O glifo &bColher&r tira o produto da planta madura e deixa o pé no lugar, pronto para crescer de novo."
 				""
 				"Serve para a sua horta de Flor de Mago. A dos Fazendeiros da colônia, deixe com eles: gente ociosa dá mais trabalho que trigo."
+				""
+				"&7Veja antes: Terra, fogo e água.&r"
 			]
 			icon: {
 				id: "ars_nouveau:glyph_harvest"
@@ -1148,11 +1160,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["210000000101D000" "2100000001011000"]
+			dependencies: ["210000000101D000"]
 			description: [
 				"Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais."
 				""
 				"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes."
+				""
+				"&7Veja antes: Essência de Abjuração.&r"
 			]
 			icon: {
 				id: "ars_nouveau:glyph_dispel"
@@ -1222,11 +1236,13 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["210000000101F000" "2100000001012000"]
+			dependencies: ["210000000101F000"]
 			description: [
 				"Uma Essência de Ar e três peles de coelho. &eSi Mesmo + Lançar&r te joga para o alto; em um inimigo, joga ele, e o chão cobra a conta."
 				""
 				"Bom para subir na muralha da vila sem escada. Para a volta, um telhado mais baixo ou um segundo Lançar pouco antes do chão ajudam, com treino."
+				""
+				"&7Veja antes: Ar e Conjuração.&r"
 			]
 			icon: {
 				id: "ars_nouveau:glyph_launch"
@@ -1377,11 +1393,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["2100000001023000" "2100000001011000"]
+			dependencies: ["2100000001023000"]
 			description: [
 				"Pede o Livro de Mago (Era II). Na mesa: Essência de Abjuração, quatro fatias de melancia reluzente e uma maçã dourada."
 				""
 				"&eSi Mesmo + Curar&r devolve vida e cobra fome. &eProjétil + Curar&r salva um guarda à distância e, em morto-vivo, machuca em vez de curar."
+				""
+				"&7Veja antes: Essência de Abjuração.&r"
 				""
 				"&7Dica: leve comida boa. Mago de barriga vazia é só um sujeito de vestido.&r"
 			]
@@ -1455,13 +1473,15 @@
 			y: 13.75d
 		}
 		{
-			dependencies: ["2100000001023000" "2100000001010000"]
+			dependencies: ["2100000001023000"]
 			description: [
 				"Pede o Livro de Mago (Era II). Custa Essência de Fogo, quatro alto-fornos e uma vara de blaze. Exagerado, mas você nunca mais espera carvão queimar."
 				""
 				"&bFundir&r assa blocos e itens no mundo. Com &eSensível&r, só os itens no chão, o que poupa a sua parede. São 100 de mana por vez."
 				""
 				"Com Atenuar depois, usa as receitas do defumador: jantar para a taverna, à distância."
+				""
+				"&7Veja antes: Terra, fogo e água.&r"
 			]
 			icon: {
 				id: "ars_nouveau:glyph_smelt"
@@ -1494,13 +1514,15 @@
 			y: 13.75d
 		}
 		{
-			dependencies: ["2100000001023000" "2100000001035000"]
+			dependencies: ["2100000001023000"]
 			description: [
 				"Coisa de &6Era III&r. Leva um &6Coração do Reino&r, que junta o ferreiro, o feiticeiro e um cristal de monstro de 9.000 EP, mais uma Estrela do Nether, um Totem da Imortalidade, pérolas, esmeraldas, o seu Livro de Mago e o &bTributo de Wilden&r que a Quimera deixa."
 				""
 				"Em troca, os glifos de &bnível III&r: Piscar, para se teletransportar; Raio, que é o que parece; Planar, para quem já foi ao End."
 				""
 				"Não há pressa. Este livro é o fim da estrada, não o acostamento."
+				""
+				"&7Veja antes: A Quimera.&r"
 			]
 			id: "2100000001027000"
 			optional: true
@@ -1576,13 +1598,15 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["2100000001028000" "2100000001017000"]
+			dependencies: ["2100000001028000"]
 			description: [
 				"Símbolo no centro do Aparato, quatro lingotes de ouro nos pedestais: sai o &bAmuleto&r. Use-o no chão e o Starbuncle volta, agora com emprego."
 				""
 				"Com a Varinha do Domínio: clique no &ebaú de origem&r e depois &enele&r para buscar; clique &enele&r e depois no &ebaú de destino&r para entregar. Quantos baús quiser."
 				""
 				"Sozinho, ele também colhe Bagas de Fonte maduras e junta o que está caído por perto."
+				""
+				"&7Veja antes: Varinha do Domínio.&r"
 				""
 				"&7Dica: um Pergaminho de Itens: Permitir na mão dele limita o que carrega. Sem lista, ele leva até o que você não queria.&r"
 			]
@@ -1622,11 +1646,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["2100000001028000" "2100000001015000"]
+			dependencies: ["2100000001028000"]
 			description: [
 				"O &bWhirlisprig&r é um espírito de floresta. Faça uma &eárvore crescer&r perto de um selvagem e ele deixa um símbolo. O amuleto pede ainda flor e semente de Mago, um diamante e mudas de carvalho, abeto e bétula."
 				""
 				"Use o amuleto numa &eflor&r. Num raio de 10 blocos, ele observa o que existe de natureza e produz igual: madeira, sementes, plantas. Precisa de um baú ao lado da flor e de Fonte por perto."
+				""
+				"&7Veja antes: Flor de Mago.&r"
 				""
 				"&7Dica: ele trabalha pelo humor. Varie as plantas em vez de repetir; clique nele de mão vazia para saber o que está achando.&r"
 			]
@@ -1659,11 +1685,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["2100000001028000" "2100000001033000" "2100000001014000"]
+			dependencies: ["2100000001028000"]
 			description: [
 				"O &bDrygmy&r cuida de animais. Jogue um &eChifre de Wilden&r perto de um selvagem para ganhar o símbolo. O amuleto leva peixe, trigo, maçã, cenoura, sementes e três gemas."
 				""
 				"Use-o em &epedregulho musgoso&r, com um baú e uma jarra ao lado. Ele passa a produzir os itens que os bichos em volta dariam se morressem, só que ninguém morre. Também rende gemas de experiência."
+				""
+				"&7Veja antes: Os Wilden, Aparato de Encantamento.&r"
 				""
 				"&7Dica: espécies diferentes deixam ele mais feliz e produtivo. Cinco vacas valem menos que uma vaca, uma ovelha e uma galinha.&r"
 			]
@@ -1696,13 +1724,15 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["2100000001028000" "210000000101E000" "2100000001014000"]
+			dependencies: ["2100000001028000"]
 			description: [
 				"Ache uma &ebruxa&r, tire metade da vida dela e lance &bDissipar&r. A bruxa some e sobra um Símbolo de Wixie. Ninguém pergunta muito sobre o processo."
 				""
 				"Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto."
 				""
 				"Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria."
+				""
+				"&7Veja antes: Para desfazer: Dissipar, Aparato de Encantamento.&r"
 			]
 			icon: {
 				id: "ars_nouveau:wixie_charm"
@@ -1771,11 +1801,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["2100000001029000" "210000000102F000" "2100000001016000"]
+			dependencies: ["2100000001029000"]
 			description: [
 				"Ajudante trabalha; &bfamiliar&r anda com você. Faça a Tábua de &bVinculação&r (tronco Inquietante, pergaminho, pérola do End e três gemas) e realize o ritual perto da criatura. Ela vira um Escrito Vinculado: use-o para aprender."
 				""
 				"Depois, chame pela seção Familiares na tela do livro. Starbuncle dá velocidade, Drygmy ajuda no saque, Whirlisprig faz a comida render mais. Ele ocupa parte da sua mana enquanto estiver com você."
+				""
+				"&7Veja antes: O primeiro ritual, Pergaminho em Branco.&r"
 				""
 				"&7Dica: a tecla de chamar e dispensar familiar vem sem atribuição. Escolha uma nos Controles.&r"
 			]
@@ -1856,11 +1888,13 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["210000000102F000" "210000000100F000"]
+			dependencies: ["210000000102F000"]
 			description: [
 				"Archwood e vidro fazem a &bJarra de Contenção&r. Para enchê-la, ponha a jarra e o bicho a até 3 blocos do braseiro e realize o ritual de &bContenção&r (tronco Inquietante, Essência de Manipulação e três frascos)."
 				""
 				"Dentro dela a criatura continua viva: galinha bota ovo, vaca dá leite, Blaze vira luminária. E um Drygmy conta a jarra como vizinho, o que resolve o problema de espaço."
+				""
+				"&7Veja antes: Essência de Manipulação.&r"
 				""
 				"&7Dica: Dissipar na jarra solta o morador. Gente da colônia não entra: os seus cidadãos têm direitos, por incrível que pareça.&r"
 			]
@@ -1899,11 +1933,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["210000000102F000" "2100000001017000"]
+			dependencies: ["210000000102F000"]
 			description: [
 				"Um tronco Florescente, as mudas das quatro cores clássicas de archwood e quatro gemas. O que acorda depende de onde você faz o ritual."
 				""
 				"Junto ao pé de uma &earchwood&r, ela vira um &bAndarilho do Bosque&r, guarda de madeira. Perto de &eAmetista em Broto&r, nasce um &bGolem de Ametista&r, que cultiva, colhe e guarda ametista: Gema de Fonte sem picareta."
+				""
+				"&7Veja antes: Varinha do Domínio.&r"
 				""
 				"&7Dica: com a Varinha do Domínio, clique no golem e depois num baú perto da ametista. Sem casa, ele não trabalha.&r"
 			]
@@ -1937,11 +1973,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["210000000102F000" "2100000001033000"]
+			dependencies: ["210000000102F000"]
 			description: [
 				"Tronco Inquietante, três Asas de Wilden, dois diamantes e uma pérola do End. Enquanto o braseiro arder e houver Fonte, quem &epular&r por perto sai voando, como construtor em modo criativo."
 				""
 				"O efeito se renova dentro da área e gasta Fonte a cada vez. Acenda no canteiro da próxima muralha e termine em uma tarde o que levaria uma semana."
+				""
+				"&7Veja antes: Os Wilden.&r"
 				""
 				"&7Dica: o voo é curto fora do alcance. Confira a altura antes de ir ver o vizinho.&r"
 			]
@@ -2021,11 +2059,13 @@
 			y: 8.5d
 		}
 		{
-			dependencies: ["2100000001033000" "210000000102F000"]
+			dependencies: ["2100000001033000"]
 			description: [
 				"Não achou toca? A Tábua de &bInvocar Wilden&r traz um sortimento deles até o seu braseiro, por pouco tempo. A versão sem troféus leva tronco Inquietante, bloco de esmeralda, espada de ferro, arco e bloco de lápis."
 				""
 				"Falta ainda o &bDefensor&r, lento e pesado, dono do &eEspinho&r. As tocas dele ficam em taigas e outros lugares frios."
+				""
+				"&7Veja antes: O primeiro ritual.&r"
 				""
 				"&7Dica: faça isso longe da colônia. Os cidadãos não assinaram para isso.&r"
 			]
@@ -2157,13 +2197,15 @@
 			y: 17.0d
 		}
 		{
-			dependencies: ["2100000001036000" "2100000001006000"]
+			dependencies: ["2100000001036000"]
 			description: [
 				"Gemas, ouro e um bloco de redstone. A &bTorreta de Feitiços Básica&r lança o que estiver no pergaminho que você usar nela, a cada sinal de redstone, gastando Fonte de uma jarra próxima em vez da sua mana."
 				""
 				"Ela aceita feitiços com &eToque&r ou &eProjétil&r. Com Colocar Bloco e Coleta de Itens, usa o baú encostado nela."
 				""
 				"Toque + Quebrar virado para um gerador de pedregulho já é uma mina que não reclama de salário."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 			]
 			id: "2100000001037000"
 			rewards: [
@@ -2193,7 +2235,7 @@
 			y: 18.75d
 		}
 		{
-			dependencies: ["2100000001037000" "2100000001014000"]
+			dependencies: ["2100000001037000"]
 			description: [
 				"Torreta mais relógio, no Aparato: ela dispara sozinha, sem redstone. Vem marcada para um segundo."
 				""
@@ -2268,11 +2310,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["2100000001036000" "210000000100F000"]
+			dependencies: ["2100000001036000"]
 			description: [
 				"Essência de Manipulação, farinha de osso e uma fibra. O &bGiz Rúnico&r desenha no chão uma runa &epermanente&r; use nela um Pergaminho de Feitiço e ela lança aquilo em quem passar por cima."
 				""
 				"Depois do disparo, recarrega sozinha se houver uma jarra de Fonte por perto."
+				""
+				"&7Veja antes: Essência de Manipulação.&r"
 				""
 				"&7Dica: a runa não escolhe quem pisa. Dano na porta de casa funciona uma vez, e em você. Já Curar na entrada da vila é gentileza.&r"
 			]
@@ -2344,13 +2388,15 @@
 			y: 17.0d
 		}
 		{
-			dependencies: ["210000000103B000" "2100000001006000"]
+			dependencies: ["210000000103B000"]
 			description: [
 				"Monte uma moldura de &bPedra de Fonte&r, de 1x1 até 21x21 por dentro, em pé ou deitada. Com uma jarra &echeia&r por perto, jogue nela um Pergaminho de Teletransporte já gravado."
 				""
 				"Depois de aberto, o portal não gasta mais nada e serve para todo mundo. É de mão única: faça outro do lado de lá, ou volte a pé pensando na vida."
 				""
 				"Vila, mina e fazenda a um passo umas das outras: agora isso é um reino, não três acampamentos."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 			]
 			icon: {
 				id: "ars_nouveau:sourcestone"
@@ -2497,11 +2543,13 @@
 			y: 20.5d
 		}
 		{
-			dependencies: ["210000000103E000" "2100000001006000"]
+			dependencies: ["210000000103E000"]
 			description: [
 				"Armadura mágica tem três níveis. Ponha a peça no centro do Aparato, com duas varas de blaze nos pedestais e 2.500 de Fonte, e ela sobe para o &bnível 2&r: mais regeneração de mana, mais espaços e espaços maiores."
 				""
 				"O nível 3 pede duas pérolas do End, uma fruta do coro e 5.000 de Fonte. Fica para quando você tiver ido ao End e, de preferência, voltado."
+				""
+				"&7Veja antes: Jarra de Fonte.&r"
 			]
 			icon: {
 				id: "minecraft:blaze_rod"
@@ -2571,7 +2619,7 @@
 			y: 17.0d
 		}
 		{
-			dependencies: ["2100000001041000" "210000000100D000"]
+			dependencies: ["2100000001041000"]
 			description: [
 				"Espada de diamante no centro; um diamante, dois blocos de ouro e dois Blocos de Gema de Fonte em volta. A &bEspada do Encantador&r lança um feitiço em quem ela acerta."
 				""
@@ -2647,13 +2695,15 @@
 			y: 17.0d
 		}
 		{
-			dependencies: ["2100000001043000" "2100000001035000" "2100000001012000"]
+			dependencies: ["2100000001043000"]
 			description: [
 				"O &bTributo de Wilden&r na câmara, cercado pelas sete essências do Ars e pela de &bAnima&r (gema, com crânio de esqueleto Wither, farinha de osso e maçã dourada nos pedestais)."
 				""
 				"A Marca transforma foco menor em &bfoco maior&r, sem a penalidade nas outras escolas, e vira armadura elemental junto com netherita."
 				""
 				"É um enfeite de prateleira que, por acaso, muda a sua vida."
+				""
+				"&7Veja antes: A Quimera, Ar e Conjuração.&r"
 			]
 			icon: {
 				id: "ars_elemental:mark_of_mastery"
@@ -2880,7 +2930,7 @@
 			y: 23.75d
 		}
 		{
-			dependencies: ["210000000102C000" "2100000001011000"]
+			dependencies: ["210000000102C000"]
 			description: [
 				"Jarra de Fonte e Essência de Abjuração fazem a &bJarra de Poção&r: cem doses de uma só poção no espaço de um bloco."
 				""

@@ -94,11 +94,11 @@ hash = "41a33ad595cc2c92ee46bdd59bf8ca91a87528d11bc6c352add118e929d0131c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazem.snbt"
-hash = "dfb638224257fe8eaa69e8896a7e5137563efc0ec01324ee23de27bcc8689270"
+hash = "8b67e1bdcbdd1edf68287082b4e6d9b47b86b998d6586bd9a45e86009a25487b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "d72b5f443e6fea394260f5699138d93b200810a017df7995e0c17b84dca11f42"
+hash = "3783ea69d61ad94022a5e5489c8846abf3e9b309a8a987bc0435e0daf75fc5ea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caca_e_rank.snbt"
@@ -110,7 +110,7 @@ hash = "6b7490dcdbc0a2663a4e7c876719fdc6067fe01e9463ef64540060aaa5b09e6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "90b22f52b1e844fa7a4ed245c7b4112f76f2d40df71a2964f6cd99de56bca0f4"
+hash = "9258e7871c06e9ebc2120f399caa6c254cfc56054d687c920d1420d24de52988"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
@@ -122,7 +122,7 @@ hash = "8b8eafbc0420a6c53e656466cfaf98504a66607e8da108f0ddacd386d8abccb2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_2_ferro.snbt"
-hash = "30f7ed269687d145137ec727adf25a38cdeb9f437a9c84c891b86381897b392e"
+hash = "178ec9b52ced03bcaf97af9d40a861129c979da620fddc06f694ebdb617e983f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grande_sabia.snbt"
@@ -138,7 +138,7 @@ hash = "acb51caa1128b42832628b62a4e102ff752b9e8ece7bffb9331160fd675cb2b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficios_da_colonia.snbt"
-hash = "8d4cf0b72b070870612bc35b99f5d8794e6a81a5bf2927c14474bd355feda110"
+hash = "a55305bdb047f7bf69d5e621e344711db6bdf3ac326692683c23fc56700626ac"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -146,7 +146,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "f884b36e54bf40d4100c31f414384eb26e16c483c1e95b32fab9ebfad2afa24d"
+hash = "4427f88916254ff9fad65bbbe4eb66789b28e57b15004577ddd0733389e5a74d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"

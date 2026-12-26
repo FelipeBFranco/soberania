@@ -42,7 +42,7 @@
 				}
 			]
 			title: "【História】 Ferro"
-			x: 0.75d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -87,7 +87,6 @@
 				""
 				"Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé."
 			]
-			hide_dependency_lines: true
 			id: "0C00000001003000"
 			min_required_dependencies: 2
 			rewards: [
@@ -119,8 +118,8 @@
 				}
 			]
 			title: "【Marco】 Duas famílias"
-			x: 3.0d
-			y: 0.0d
+			x: 4.5d
+			y: 1.75d
 		}
 		{
 			dependencies: ["0C00000001018000" "0C00000001019000" "0C00000001017000" "0C0000000101A000"]
@@ -129,7 +128,6 @@
 				""
 				"&7Dica: comece pequeno e guarde sobra. Rede que vive no limite apaga na pior noite.&r"
 			]
-			hide_dependency_lines: true
 			id: "0C00000001004000"
 			min_required_dependencies: 1
 			rewards: [
@@ -163,8 +161,8 @@
 				}
 			]
 			title: "【Marco】 Energia do reino"
-			x: 4.5d
-			y: 0.0d
+			x: 16.5d
+			y: 1.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -175,6 +173,7 @@
 				""
 				"&7Dica: Essência Arcana cai de magos e enche os baús das torres deles.&r"
 			]
+			hide_dependency_lines: true
 			id: "0C00000001005000"
 			rewards: [
 				{
@@ -205,15 +204,14 @@
 				}
 			]
 			title: "【Marco】 Sigilo Arcano"
-			x: 1.5d
-			y: 1.75d
+			x: 23.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C0000000101B000" "0C0000000101C000" "0C0000000101D000" "0C0000000101E000"]
 			description: [
 				"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história."
 			]
-			hide_dependency_lines: true
 			id: "0C00000001006000"
 			min_required_dependencies: 1
 			rewards: [
@@ -245,8 +243,8 @@
 				}
 			]
 			title: "【Marco】 Outro céu"
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["0C0000000100C000"]
@@ -257,7 +255,6 @@
 				""
 				"&7Dica: deixe o Armazém cheio de pedra, tábua e vidro antes de encomendar a obra.&r"
 			]
-			hide_dependency_lines: true
 			id: "0C00000001007000"
 			rewards: [
 				{
@@ -290,15 +287,14 @@
 				}
 			]
 			title: "【Marco】 Prefeitura 4"
-			x: 7.5d
-			y: 0.0d
+			x: 8.25d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0C0000000101F000" "0C00000001020000" "0C00000001021000" "0C00000001022000" "0C00000001023000"]
 			description: [
 				"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver."
 			]
-			hide_dependency_lines: true
 			id: "0C00000001008000"
 			min_required_dependencies: 2
 			rewards: [
@@ -330,18 +326,24 @@
 				}
 			]
 			title: "【Marco】 Dois a menos"
-			x: 9.0d
-			y: 0.0d
+			x: 12.75d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0C00000001003000" "0C00000001004000" "0C00000001005000" "0C00000001006000" "0C00000001007000" "0C00000001008000"]
 			description: [
 				"Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada."
 				""
-				"Feche as seis metas e a &6Era III: Mana&r se abre. Ferro move um reino. O que vem agora o transforma."
+				"Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:"
+				"- duas famílias de máquinas e uma fonte de energia"
+				"- o &bSigilo Arcano&r e a &bPrefeitura 4&r"
+				"- um pé em outra dimensão e dois chefes no chão"
+				""
+				"Ferro move um reino. O que vem agora o transforma."
 				""
 				"&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r"
 			]
+			hide_dependency_lines: true
 			id: "0C00000001009000"
 			rewards: [
 				{
@@ -372,8 +374,8 @@
 				}
 			]
 			title: "【Marco】 O Portão"
-			x: 1.5d
-			y: 3.5d
+			x: 13.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -406,8 +408,8 @@
 				}
 			]
 			title: "[Reino] Mina"
-			x: 12.75d
-			y: 0.0d
+			x: 8.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C0000000100A000"]
@@ -439,8 +441,8 @@
 				}
 			]
 			title: "[Reino] Fundição"
-			x: 12.0d
-			y: 1.75d
+			x: 7.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["0C0000000100A000"]
@@ -479,15 +481,17 @@
 				}
 			]
 			title: "[Reino] Vinte e cinco almas"
-			x: 13.5d
-			y: 1.75d
+			x: 9.0d
+			y: 8.5d
 		}
 		{
-			dependencies: ["0C0000000100C000" "0C00000001002000"]
+			dependencies: ["0C0000000100C000"]
 			description: [
 				"O &bQuartel&r abriga guardas em quatro torres e transforma vigia em tropa. Ele pede uma Peça de Mestre, e vale cada martelada."
 				""
 				"Construa um."
+				""
+				"&7Veja antes: 【História】 Peça de Mestre.&r"
 			]
 			id: "0C0000000100D000"
 			optional: true
@@ -518,8 +522,8 @@
 				}
 			]
 			title: "[Reino] Quartel"
-			x: 13.5d
-			y: 3.5d
+			x: 9.75d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0C0000000100D000"]
@@ -558,8 +562,8 @@
 				}
 			]
 			title: "[Reino] Oito lanças"
-			x: 13.5d
-			y: 5.25d
+			x: 9.75d
+			y: 12.0d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -592,7 +596,7 @@
 				}
 			]
 			title: "[Ferro] Infusor Metalúrgico"
-			x: 16.5d
+			x: 5.25d
 			y: 0.0d
 		}
 		{
@@ -629,7 +633,7 @@
 				}
 			]
 			title: "[Ferro] Circuito e carcaça"
-			x: 16.5d
+			x: 6.0d
 			y: 1.75d
 		}
 		{
@@ -666,7 +670,7 @@
 				}
 			]
 			title: "[Ferro] Um vira dois"
-			x: 16.5d
+			x: 6.0d
 			y: 3.5d
 		}
 		{
@@ -700,7 +704,7 @@
 				}
 			]
 			title: "[Ferro] Bancada do Engenheiro"
-			x: 18.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -737,7 +741,7 @@
 				}
 			]
 			title: "[Ferro] Forno de coque"
-			x: 18.0d
+			x: 7.5d
 			y: 1.75d
 		}
 		{
@@ -771,7 +775,7 @@
 				}
 			]
 			title: "[Ferro] Fundidora de Ligas"
-			x: 19.5d
+			x: 9.0d
 			y: 0.0d
 		}
 		{
@@ -807,7 +811,7 @@
 				}
 			]
 			title: "[Ferro] Válvula de pressão"
-			x: 21.0d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -841,7 +845,7 @@
 				}
 			]
 			title: "[Ferro] Câmara de Dissolução"
-			x: 22.5d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -875,8 +879,8 @@
 				}
 			]
 			title: "[Ferro] Gerador a carvão"
-			x: 0.0d
-			y: 8.5d
+			x: 15.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C0000000100F000"]
@@ -909,8 +913,8 @@
 				}
 			]
 			title: "[Ferro] Gerador de Calor"
-			x: 1.5d
-			y: 8.5d
+			x: 16.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -943,8 +947,8 @@
 				}
 			]
 			title: "[Ferro] Alternador"
-			x: 3.0d
-			y: 8.5d
+			x: 18.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C00000001012000"]
@@ -982,8 +986,8 @@
 				}
 			]
 			title: "[Ferro] Dínamo e roda"
-			x: 4.5d
-			y: 8.5d
+			x: 19.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1016,8 +1020,8 @@
 				}
 			]
 			title: "[Mundo] Aether"
-			x: 7.5d
-			y: 8.5d
+			x: 0.0d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1050,8 +1054,8 @@
 				}
 			]
 			title: "[Mundo] Undergarden"
-			x: 9.0d
-			y: 8.5d
+			x: 1.5d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1084,8 +1088,8 @@
 				}
 			]
 			title: "[Mundo] Bumblezone"
-			x: 10.5d
-			y: 8.5d
+			x: 3.0d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1124,8 +1128,8 @@
 				}
 			]
 			title: "[Mundo] Eternal Starlight"
-			x: 12.0d
-			y: 8.5d
+			x: 4.5d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000" "0B00000000000118"]
@@ -1161,8 +1165,8 @@
 				}
 			]
 			title: "[Caçada] Naga"
-			x: 15.0d
-			y: 8.5d
+			x: 12.75d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C0000000101F000"]
@@ -1201,8 +1205,8 @@
 				}
 			]
 			title: "[Caçada] O Lich"
-			x: 15.0d
-			y: 10.25d
+			x: 12.75d
+			y: 8.5d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1244,8 +1248,8 @@
 				}
 			]
 			title: "[Caçada] Ferrous Wroughtnaut"
-			x: 16.5d
-			y: 8.5d
+			x: 14.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1285,8 +1289,8 @@
 				}
 			]
 			title: "[Caçada] Frostmaw"
-			x: 18.0d
-			y: 8.5d
+			x: 15.75d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000" "0B00000000000116"]
@@ -1326,8 +1330,8 @@
 				}
 			]
 			title: "[Caçada] Monstruosidade de Netherita"
-			x: 19.5d
-			y: 8.5d
+			x: 17.25d
+			y: 6.75d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1361,8 +1365,8 @@
 				}
 			]
 			title: "[Mana] Essência Arcana"
-			x: 22.5d
-			y: 8.5d
+			x: 25.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C00000001005000"]
@@ -1371,7 +1375,6 @@
 				""
 				"É a escola do &bArs Nouveau&r passando de curiosidade a ofício."
 			]
-			hide_dependency_lines: true
 			id: "0C00000001025000"
 			optional: true
 			rewards: [
@@ -1401,15 +1404,14 @@
 				}
 			]
 			title: "[Mana] Livro de Aprendiz"
-			x: 24.0d
-			y: 8.5d
+			x: 22.5d
+			y: 1.75d
 		}
 		{
 			dependencies: ["0C00000001005000"]
 			description: [
 				"O outro jeito de gastar um Sigilo. O &bInfusor de Sangue&r é a entrada do &bEvilCraft&r, onde a tinta é vermelha e o livro não tem capítulo de ética."
 			]
-			hide_dependency_lines: true
 			id: "0C00000001026000"
 			optional: true
 			rewards: [
@@ -1433,9 +1435,9 @@
 				}
 			]
 			title: "[Mana] Infusor de Sangue"
-			x: 25.5d
-			y: 8.5d
+			x: 24.0d
+			y: 1.75d
 		}
 	]
-	title: "Era II: Ferro"
+	title: "Era II — Ferro"
 }

@@ -1702,7 +1702,7 @@
 			y: 17.25d
 		}
 		{
-			dependencies: ["2200000001013000" "220000000101B000"]
+			dependencies: ["220000000101B000"]
 			description: [
 				"Terminal, canos e colônia sustentam o reino por muito tempo. Quando a lista não couber mais na tela, vêm dois mods que guardam itens em &bdiscos&r e fabricam sob encomenda:"
 				""

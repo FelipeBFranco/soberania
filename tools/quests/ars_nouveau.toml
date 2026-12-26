@@ -4,6 +4,7 @@ icone = "ars_nouveau:novice_spell_book"
 ordem = 20
 prefixo = "21"
 era = 1
+laterais = "texto"
 modo = "flexible"
 
 # ─── Primeiras letras ────────────────────────────────────────────────────────

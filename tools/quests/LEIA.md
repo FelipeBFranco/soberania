@@ -11,6 +11,7 @@ ordem = 10
 prefixo = "20"               # 2 dígitos hexadecimais, um por capítulo, nunca muda
 era = 1                      # era em que o capítulo abre; o validador avisa se pedir componente de era posterior
 modo = "flexible"            # opcional; capítulos de mod usam flexible, história não usa
+laterais = "texto"           # opcional; dependência de outro ramo vira "Veja antes: …" no texto, em vez de linha cruzando a tela
 
 [[q]]
 nome = "liga"                # curto, sem acento, NUNCA muda depois de publicado (é a chave do id)

@@ -1,9 +1,10 @@
-titulo = "Era II: Ferro"
+titulo = "Era II — Ferro"
 grupo = "eras"
 icone = "soberania:peca_de_mestre"
 ordem = 2
 prefixo = "0C"
 era = 2
+laterais = "texto"
 
 # ── Fio principal ──
 [[q]]
@@ -40,7 +41,7 @@ premios = ["xp 50", "item create:andesite_alloy 32"]
 
 [[q]]
 nome = "duas_familias"
-ramo = "Fio principal"
+ramo = "Fábrica"
 titulo = "【Marco】 Duas famílias"
 sub = "Fábrica é teimosia com telhado"
 texto = [
@@ -57,7 +58,7 @@ tamanho = 1.3
 
 [[q]]
 nome = "energia"
-ramo = "Fio principal"
+ramo = "Energia"
 titulo = "【Marco】 Energia do reino"
 sub = "Haja luz, e que ela não caia no meio do jantar"
 texto = [
@@ -74,7 +75,7 @@ tamanho = 1.3
 
 [[q]]
 nome = "sigilo"
-ramo = "Fio principal"
+ramo = "Magia"
 titulo = "【Marco】 Sigilo Arcano"
 sub = "O ferro abre a porta. Isto abre a outra"
 texto = [
@@ -92,7 +93,7 @@ tamanho = 1.3
 
 [[q]]
 nome = "dimensao"
-ramo = "Fio principal"
+ramo = "Além"
 titulo = "【Marco】 Outro céu"
 sub = "O reino tem fronteira. Você, não"
 texto = [
@@ -107,7 +108,7 @@ tamanho = 1.3
 
 [[q]]
 nome = "prefeitura_4"
-ramo = "Fio principal"
+ramo = "Reino"
 titulo = "【Marco】 Prefeitura 4"
 sub = "Agora com sala de espera"
 texto = [
@@ -125,7 +126,7 @@ tamanho = 1.3
 
 [[q]]
 nome = "dois_chefes"
-ramo = "Fio principal"
+ramo = "Caçada"
 titulo = "【Marco】 Dois a menos"
 sub = "O bairro ficou mais calmo"
 texto = [
@@ -146,7 +147,12 @@ sub = "Do outro lado não tem parafuso"
 texto = [
   "Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada.",
   "",
-  "Feche as seis metas e a &6Era III: Mana&r se abre. Ferro move um reino. O que vem agora o transforma.",
+  "Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:",
+  "- duas famílias de máquinas e uma fonte de energia",
+  "- o &bSigilo Arcano&r e a &bPrefeitura 4&r",
+  "- um pé em outra dimensão e dois chefes no chão",
+  "",
+  "Ferro move um reino. O que vem agora o transforma.",
   "",
   "&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r",
 ]
@@ -155,6 +161,8 @@ tarefas = ["marcar Abrir o Portão"]
 premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
 forma = "gear"
 tamanho = 2.0
+x = 13.0
+y = 14.5
 
 # ── Reino ──
 [[q]]

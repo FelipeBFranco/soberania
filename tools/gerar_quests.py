@@ -124,6 +124,29 @@ def posicionar(c):
         cx += larg + ESPACO_X + FOLGA; alto = max(alto, fundo)
 
 
+def enxugar(c):
+    """Tira dependência que outra já garante. Com `laterais = "texto"` no capítulo, a que vem de outro ramo vira "Veja antes" no texto,
+    quando a quest já tem pai no próprio ramo: linha comprida cruzando a tela não ajuda ninguém."""
+    Q = {q['nome']: q for q in c['q']}; ramo = lambda n: Q[n].get('ramo', '')
+    def acima(n, visto):
+        for d in Q[n].get('depende', []) if n in Q and not Q[n].get('minimo') else []:
+            if d not in visto: visto.add(d); acima(d, visto)
+        return visto
+    novo = {}
+    for n, q in Q.items():
+        deps = q.get('depende', [])
+        if not q.get('minimo'): deps = [d for d in deps if not any(d in acima(o, set()) for o in deps if o != d)]
+        longe = [d for d in deps if d in Q and ramo(d) != ramo(n)] if c.get('laterais') == 'texto' and not q.get('minimo') else []
+        if longe and any(d in Q and ramo(d) == ramo(n) for d in deps):
+            deps = [d for d in deps if d not in longe]
+            aviso = '&7Veja antes: ' + ', '.join(re.sub('&.', '', Q[d]['titulo']) for d in longe) + '.&r'
+            t = q['texto']; i = next((k for k, l in enumerate(t) if l.startswith('&7Dica')), len(t))
+            q['texto'] = t[:i] + [aviso, ''] + t[i:] if i < len(t) else t + ['', aviso]
+        novo[n] = deps
+    for n, deps in novo.items():
+        if Q[n].get('depende'): Q[n]['depende'] = deps
+
+
 def escrever(c, ids, externas, prefixos):
     pref = c['prefixo']; d = ids[c['_nome']]; onde = c['_nome']; L = []
     def ref(dep):
@@ -177,7 +200,7 @@ def main():
     erros = []
     if conferir and json.dumps(ids, sort_keys=True) != antes: erros.append('ids.json desatualizado')
     for c in caps:
-        posicionar(c); txt = escrever(c, ids, externas, prefixos); f = os.path.join(SAIDA, 'chapters', c['_nome'] + '.snbt')
+        posicionar(c); enxugar(c); txt = escrever(c, ids, externas, prefixos); f = os.path.join(SAIDA, 'chapters', c['_nome'] + '.snbt')
         if conferir:
             if not os.path.exists(f) or open(f, encoding='utf-8').read() != txt: erros.append(f"{c['_nome']}.snbt diferente da fonte")
         else: open(f, 'w', encoding='utf-8', newline='\n').write(txt)

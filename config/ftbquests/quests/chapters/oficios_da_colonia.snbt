@@ -1189,11 +1189,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["240000000101D000" "2400000001017000"]
+			dependencies: ["240000000101D000"]
 			description: [
 				"Some 3 níveis de Mina, pesquise &bBolo de Pedra&r (64 tijolos de pedra talhados) e construa a &bCabana do Pedreiro&r."
 				""
 				"Ele corta e lapida tudo que é pedra: tijolo, laje, degrau, muro. Daí em diante a rua e a muralha saem da pedra que o Mineiro já traz."
+				""
+				"&7Veja antes: Mina.&r"
 				""
 				"&7Dica: o Pedreiro também abre caminho para a Fábrica de Tijolos e o Triturador na árvore de pesquisas.&r"
 			]
@@ -1227,11 +1229,13 @@
 			y: 10.25d
 		}
 		{
-			dependencies: ["240000000101D000" "2400000001017000"]
+			dependencies: ["240000000101D000"]
 			description: [
 				"Some 3 níveis de Mina, pesquise &bBatendo Ferro!&r (uma bigorna) e construa a &bCabana do Ferreiro&r."
 				""
 				"Ferramentas, armas e armaduras da colônia passam a sair daqui: picareta para o Mineiro, espada para o guarda, enxada para o Fazendeiro. E é ele quem faz a &bPeça de Mestre&r."
+				""
+				"&7Veja antes: Mina.&r"
 				""
 				"&7Dica: ensine as receitas de ferramentas de ferro antes de melhorar as cabanas para o nível 2.&r"
 			]
@@ -1308,11 +1312,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["240000000101D000" "2400000001017000"]
+			dependencies: ["240000000101D000"]
 			description: [
 				"Some 2 níveis de Mina, pesquise &bQuente!&r (4 baldes de lava) e construa a &bFundição&r. Escolha na tela dela o combustível e os minérios."
 				""
 				"Ela funde o que a Mina traz e também quebra blocos de minério para você. No nível 3 quebra como quem tem Fortuna 2, e no 5 como Fortuna 4: guarde os blocos de minério para ela."
+				""
+				"&7Veja antes: Mina.&r"
 				""
 				"&7Dica: carvão no filtro de combustível, minério na lista e um baú de sobra. Sem combustível ela só olha para o fogo.&r"
 			]
@@ -1919,11 +1925,13 @@
 			y: 12.0d
 		}
 		{
-			dependencies: ["240000000102D000" "2400000001004000"]
+			dependencies: ["240000000102D000"]
 			description: [
 				"Construa a &bGuarita&r, que abriga 2 guardas, e feche o resto com muralha. Quase todo estilo já traz &bmuros, cantos e portões prontos&r na Ferramenta de Construção, e o Construtor ergue por você."
 				""
 				"Muralha não segura invasor para sempre, mas decide por onde ele entra. Um portão bem guardado vale mais que quatro buracos."
+				""
+				"&7Veja antes: A ordem dos prédios.&r"
 				""
 				"&7Dica: na pasta infrastructure do mesmo pacote há ruas, praças e pontes prontas. Deixe a rua passar pelo portão.&r"
 			]

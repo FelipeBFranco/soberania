@@ -1,0 +1,1450 @@
+titulo = "Ars Nouveau"
+grupo = "pilares"
+icone = "ars_nouveau:novice_spell_book"
+ordem = 20
+prefixo = "21"
+era = 1
+modo = "flexible"
+
+# ─── Primeiras letras ────────────────────────────────────────────────────────
+
+[[q]]
+nome = "montar_feitico"
+ramo = "Primeiras letras"
+titulo = "A primeira frase"
+sub = "Forma, efeito, ponto final"
+forma = "gear"
+tamanho = 1.5
+icone = "ars_nouveau:novice_spell_book"
+texto = [
+  "Todo feitiço é uma frase: primeiro uma &bForma&r (como a magia chega lá), depois um &bEfeito&r (o que ela faz). Seu livro já vem sabendo cinco palavras: Projétil, Toque, Si Mesmo, Quebrar e Dano.",
+  "",
+  "Segure o Livro de Feitiços de Novato e aperte &eO&r. Clique em &eToque&r, depois em &eQuebrar&r, dê um nome e clique em &eCriar&r. Feche, mire numa pedra e use o &ebotão direito&r. A pedra discorda, mas perde.",
+  "",
+  "Daqui saem todos os ramos deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia.",
+  "",
+  "&7Dica: falhou? Ou falta mana, ou o feitiço não começa com uma Forma, ou não tem nenhum Efeito.&r",
+]
+depende = ["era0:primeiro_feitico"]
+tarefas = ["marcar Quebrei uma pedra com Toque + Quebrar"]
+premios = ["xp 25", "item minecraft:lapis_lazuli 8"]
+
+[[q]]
+nome = "formas"
+ramo = "Primeiras letras"
+titulo = "Perto, longe e em mim"
+sub = "Três jeitos de entregar"
+icone = "minecraft:arrow"
+texto = [
+  "A Forma decide quem leva o feitiço. &bToque&r pega o que está ao alcance da mão e é a mais barata. &bProjétil&r voa até bater em algo. &bSi Mesmo&r acerta você, então pense duas vezes antes de juntar com Dano.",
+  "",
+  "Monte &eProjétil + Dano&r em outro espaço do livro e estreie num zumbi. Dá para pôr vários efeitos na mesma frase: eles acontecem na ordem em que você escreveu.",
+  "",
+  "A barra no canto inferior esquerdo é a sua &bmana&r. Ela começa em 100 e volta sozinha. Projétil + Dano gasta 25; faça a conta antes de provocar cinco esqueletos.",
+]
+depende = ["montar_feitico"]
+tarefas = ["marcar Lancei Projétil + Dano"]
+premios = ["xp 25", "item minecraft:arrow 16"]
+
+[[q]]
+nome = "bolsos"
+ramo = "Primeiras letras"
+titulo = "Dez feitiços num livro"
+sub = "Vírgula, ponto, Ctrl+O"
+icone = "minecraft:bookshelf"
+texto = [
+  "O livro guarda até dez feitiços. Os marcadores na lateral da tela escolhem qual você está escrevendo; fora dela, as teclas &e,&r e &e.&r voltam e avançam, e &eCtrl+O&r abre a roda de escolha.",
+  "",
+  "Deixe três prontos: um para minerar, um para lutar e um vazio para experimentar. Mago que reescreve o livro no meio da briga vira história de taverna, contada por outra pessoa.",
+  "",
+  "&7Dica: nos Controles do jogo dá para atribuir uma tecla a cada espaço do livro (procure por Conjuração Rápida).&r",
+]
+depende = ["formas"]
+tarefas = ["marcar Troco de feitiço sem abrir o livro"]
+premios = ["xp 25", "item minecraft:bread 8"]
+
+[[q]]
+nome = "amplificar"
+ramo = "Primeiras letras"
+titulo = "O adjetivo"
+sub = "Mais forte, por favor"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "A terceira categoria são os &bAprimoramentos&r. Eles mudam o glifo que está à esquerda deles: Toque + Quebrar + &bAmplificar&r quebra blocos mais duros, Projétil + Dano + Amplificar dói mais.",
+  "",
+  "Use o livro na &bMesa do Escriba&r, escolha Amplificar e jogue os materiais em cima da mesa (uma picareta de diamante; ela também puxa de baús próximos). Cobra experiência: 27 pontos, o que dá três níveis para quem está no zero. O glifo pronto sai como item. Use-o para aprender.",
+  "",
+  "Cada glifo aprendido aumenta a sua mana máxima em 15. Estudar engorda.",
+  "",
+  "&7Dica: a missão conta quando o glifo passa pela sua mochila. Pegue primeiro, aprenda depois.&r",
+]
+depende = ["montar_feitico", "era1:mesa_escriba"]
+tarefas = ["item ars_nouveau:glyph_amplify | Glifo de Amplificar"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item create:andesite_alloy 16"]
+
+[[q]]
+nome = "madeira"
+ramo = "Primeiras letras"
+titulo = "Madeira de mago"
+sub = "Cinco cores, um cheiro só"
+icone = "ars_nouveau:archwood_planks"
+texto = [
+  "&bArchwood&r é a madeira de quase tudo daqui para a frente: mesa, câmara, jarras. As árvores aparecem de vez em quando em qualquer bioma e em massa na Floresta de Archwood. São cinco cores: Cascata, Flamejante, Florescente, Inquietante e a dourada Cintilante.",
+  "",
+  "Junte tábuas e faça uma &bVareta de Radiestesia&r (ouro e duas tábuas). Usada, ela faz criaturas mágicas brilharem ao longe e revela Ametista em Broto através da pedra.",
+  "",
+  "&7Dica: guarde troncos e mudas separados por cor. Cada ritual pede um tronco específico, e a cor errada só serve de lenha.&r",
+]
+depende = ["montar_feitico"]
+tarefas = ["item ars_nouveau:archwood_planks 16", "item ars_nouveau:dowsing_rod"]
+premios = ["xp 50", "item minecraft:bone_meal 16"]
+
+# ─── Fonte ───────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "jarra"
+ramo = "Fonte"
+titulo = "Jarra de Fonte"
+sub = "Não é água, não beba"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "Mana é sua; &bFonte&r (que outros capítulos chamam de Source) é das máquinas. A &bJarra de Fonte&r guarda, e tudo o que precisa bebe da jarra mais próxima, sem cano nenhum.",
+  "",
+  "Faça duas, com lajes de archwood e vidro, e ponha uma encostada na sua Câmara de Impregnação (a Câmara de Imbuição da Era I). Ela só alcança jarras a dois blocos.",
+  "",
+  "Vazia, a jarra é um vaso caro. As próximas missões são sobre enchê-la.",
+  "",
+  "&7Dica: quebrar a jarra não derrama. Dá para mudar o laboratório de lugar com ela cheia.&r",
+]
+depende = ["madeira", "era1:imbuicao"]
+tarefas = ["item ars_nouveau:source_jar 2"]
+premios = ["xp 50", "item minecraft:glass 16"]
+
+[[q]]
+nome = "agronomico"
+ramo = "Fonte"
+titulo = "A horta que rende duas vezes"
+sub = "Vínculo de Fonte Agronômico"
+texto = [
+  "Vínculos de Fonte são os geradores deste mod: cada um transforma um acontecimento em Fonte. O &bAgronômico&r colhe do crescimento de plantas e árvores num raio de 15 blocos e entrega às jarras a até 5.",
+  "",
+  "Ponha um no meio de uma horta, com uma jarra ao lado. Plantas mágicas rendem mais: arbustos de &bBaga de Fonte&r (nascem em taiga e Floresta de Archwood) são o começo ideal.",
+  "",
+  "É o vínculo mais fácil do reino: o trigo cresce de qualquer jeito.",
+  "",
+  "&7Dica: farinha de osso não conta. A planta tem que crescer com as próprias pernas.&r",
+]
+depende = ["jarra"]
+tarefas = ["item ars_nouveau:agronomic_sourcelink", "item ars_nouveau:sourceberry_bush 8"]
+sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
+premios = ["xp 50", "item minecolonies:blockhutfield"]
+
+[[q]]
+nome = "vulcanico"
+ramo = "Fonte"
+titulo = "Fogueira com diploma"
+sub = "Vínculo de Fonte Vulcânico"
+texto = [
+  "O &bVulcânico&r queima o que for combustível: jogue o item perto dele, ou deixe num pedestal ao lado. Archwood rende bônus, e a Flamejante é a que mais rende.",
+  "",
+  "É a escolha de quem tem um lenhador trabalhando e lenha sobrando.",
+  "",
+  "&7Dica: ele esquenta. A pedra em volta vira magma e, depois, lava. Construa longe da biblioteca, da vila e de qualquer coisa com telhado de madeira.&r",
+]
+depende = ["jarra"]
+tarefas = ["item ars_nouveau:volcanic_sourcelink"]
+premios = ["xp 50", "item minecraft:coal 16"]
+
+[[q]]
+nome = "micelial"
+ramo = "Fonte"
+titulo = "Comida para o chão"
+sub = "Vínculo de Fonte Micelial"
+texto = [
+  "O &bMicelial&r come. Quanto mais nutritivo o prato, mais Fonte sai, e comida feita com Baga de Fonte vale muito mais do que a comum. Ele também aceita o que estiver em pedestais próximos.",
+  "",
+  "Faça um e sirva um &bRocambole de Baga de Fonte&r (três trigos e uma baga). Sim, você está cozinhando para um cogumelo.",
+  "",
+  "&7Dica: a terra do 3x3 embaixo dele vira micélio e brota cogumelo. Se a cozinha da colônia está sobrando pão, já sabe para onde mandar.&r",
+]
+depende = ["jarra"]
+tarefas = ["item ars_nouveau:mycelial_sourcelink", "item ars_nouveau:source_berry_roll 4"]
+sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
+premios = ["xp 50", "item minecraft:wheat 16"]
+
+[[q]]
+nome = "vida_e_pocao"
+ramo = "Fonte"
+titulo = "Vida, morte e poção"
+sub = "Os vínculos de quem já tem estrutura"
+opcional = true
+icone = "ars_nouveau:vitalic_sourcelink"
+texto = [
+  "Dois vínculos para mais tarde. O &bVitálico&r recolhe Fonte da morte de criaturas e da reprodução de animais por perto; filhotes rendem um pouco só por existir, e ainda crescem mais rápido.",
+  "",
+  "O &bAlquímico&r bebe poções de Jarras de Poção encostadas nele. Quanto mais complexa a poção, mais Fonte: bom destino para o excesso de uma Wixie.",
+  "",
+  "Faça os dois. O Vitálico ao lado de um curral é quase de graça.",
+]
+depende = ["agronomico"]
+tarefas = ["item ars_nouveau:vitalic_sourcelink", "item ars_nouveau:alchemical_sourcelink"]
+premios = ["xp 75", "item minecolonies:blockhutcowboy"]
+
+[[q]]
+nome = "rele"
+ramo = "Fonte"
+titulo = "Encanamento sem cano"
+sub = "Relé de Fonte"
+texto = [
+  "A horta fica num lado, o laboratório no outro. O &bRelé de Fonte&r leva a Fonte pelo ar, em saltos de até 30 blocos.",
+  "",
+  "Com a &bVarinha do Domínio&r, a ordem é sempre de onde sai para onde vai: clique na &ejarra&r, depois no &erelé&r. Do relé, clique no &epróximo relé&r ou na &ejarra final&r. Para limpar as ligações, agache e use a varinha nele.",
+  "",
+  "Com dois relés você já junta a produção da fazenda com o porão onde guarda os segredos.",
+  "",
+  "&7Dica: sinal de redstone desliga o relé. Serve de torneira.&r",
+]
+depende = ["agronomico", "varinha"]
+tarefas = ["item ars_nouveau:relay 2"]
+premios = ["xp 50", "item create:belt_connector 4"]
+
+[[q]]
+nome = "reles_especiais"
+ramo = "Fonte"
+titulo = "Repartir e despejar"
+sub = "Divisor e Depositador"
+opcional = true
+icone = "ars_nouveau:relay_splitter"
+texto = [
+  "Quando uma jarra vira cinco, ligar tudo à mão cansa. O &bDivisor&r puxa e envia para várias jarras de uma vez, com vazão muito maior. O &bDepositador&r despeja sozinho nas jarras a até 5 blocos, sem precisar de varinha para cada uma.",
+  "",
+  "Os dois saem de um relé comum no Aparato de Encantamento: quartzo e lápis para o primeiro, quatro funis para o segundo.",
+  "",
+  "&7Dica: o Coletor faz o contrário do Depositador, e o Teletransportador liga pontos a qualquer distância, com alguma perda além de 30 blocos.&r",
+]
+depende = ["rele", "aparato"]
+tarefas = ["item ars_nouveau:relay_splitter", "item ars_nouveau:relay_deposit"]
+premios = ["xp 75", "item minecraft:gold_ingot 6"]
+
+# ─── Imbuição e essências ────────────────────────────────────────────────────
+
+[[q]]
+nome = "bloco_gema"
+ramo = "Imbuição e essências"
+titulo = "Gema em bloco"
+sub = "Comprar no atacado"
+icone = "ars_nouveau:source_gem_block"
+texto = [
+  "Ponha ametista ou lápis na Câmara de Impregnação e espere: sai uma &bGema de Fonte&r por 500 de Fonte. Ela junta Fonte do ar sozinha, bem devagar; com uma jarra por perto, é outra conversa.",
+  "",
+  "Faça dois &bBlocos de Gema de Fonte&r. Quatro gemas na bancada resolvem, mas um bloco de ametista inteiro na câmara custa o mesmo e poupa três viagens.",
+  "",
+  "Relés, armas de encantador e quase todo encantamento pedem o bloco. É a moeda de cinquenta deste capítulo.",
+]
+depende = ["era1:imbuicao"]
+tarefas = ["item ars_nouveau:source_gem_block 2"]
+premios = ["xp 50", "item tensura:low_quality_magic_crystal 2"]
+
+[[q]]
+nome = "pedestais"
+ramo = "Imbuição e essências"
+titulo = "Três pedestais"
+sub = "Mobília que participa"
+icone = "ars_nouveau:arcane_pedestal"
+texto = [
+  "A câmara também faz &bessências&r, e aí precisa de plateia: três &bPedestais Arcanos&r encostados nela, cada um com um ingrediente em cima.",
+  "",
+  "A &bPedra de Fonte&r sai de oito pedras em volta de uma gema (dá oito). Com ela e pepitas de ouro você faz os pedestais.",
+  "",
+  "&7Dica: na câmara, o que está no pedestal não é consumido. Só a gema do centro vira essência, então um relógio serve para a vida toda.&r",
+]
+depende = ["bloco_gema"]
+tarefas = ["item ars_nouveau:arcane_pedestal 3"]
+premios = ["xp 50", "item minecraft:stone 32"]
+
+[[q]]
+nome = "manipulacao"
+ramo = "Imbuição e essências"
+titulo = "Essência de Manipulação"
+sub = "Botão, redstone e relógio"
+texto = [
+  "Sua primeira essência. Gema de Fonte na câmara; nos pedestais, um botão de pedra, uma redstone e um relógio. Custa 2.000 de Fonte, então confira a jarra antes.",
+  "",
+  "Manipulação é a escola de mexer no mundo: glifos de colocar bloco e interagir, runas e varinhas passam por ela.",
+  "",
+  "Faça duas. Essa acaba rápido.",
+]
+depende = ["pedestais", "jarra"]
+tarefas = ["item ars_nouveau:manipulation_essence 2"]
+premios = ["xp 50", "item minecraft:redstone 16"]
+
+[[q]]
+nome = "elementos"
+ramo = "Imbuição e essências"
+titulo = "Terra, fogo e água"
+sub = "O ar está de férias"
+icone = "ars_nouveau:earth_essence"
+texto = [
+  "Mesma câmara, outros pedestais, sempre com uma Gema de Fonte no centro e 2.000 de Fonte:",
+  "",
+  "&bTerra&r: lingote de ferro, sementes e terra.",
+  "&bFogo&r: isqueiro, tocha e pólvora.",
+  "&bÁgua&r: balde de água, bloco de neve e alga.",
+  "",
+  "Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden.",
+]
+depende = ["pedestais", "jarra"]
+tarefas = ["item ars_nouveau:earth_essence", "item ars_nouveau:fire_essence", "item ars_nouveau:water_essence"]
+premios = ["xp 75", "item create:andesite_alloy 16"]
+
+[[q]]
+nome = "abjuracao"
+ramo = "Imbuição e essências"
+titulo = "Essência de Abjuração"
+sub = "Desfazer também é arte"
+texto = [
+  "Nos pedestais: olho de aranha fermentado, açúcar e um balde de leite. No centro, a gema de sempre.",
+  "",
+  "Abjuração cancela, protege e cura. Com ela saem o glifo &bDissipar&r, as Jarras de Poção e, com um livro melhor, o glifo &bCurar&r. É a essência que a colônia mais agradece.",
+]
+depende = ["manipulacao"]
+tarefas = ["item ars_nouveau:abjuration_essence 2"]
+premios = ["xp 50", "item minecolonies:large_milk_bottle 4"]
+
+[[q]]
+nome = "ar_e_conjuracao"
+ramo = "Imbuição e essências"
+titulo = "Ar e Conjuração"
+sub = "Peças de caça"
+icone = "ars_nouveau:air_essence"
+texto = [
+  "As duas últimas dependem de troféus dos &bWilden&r e de um amigo de pelo dourado.",
+  "",
+  "&bAr&r: pena, Asa de Wilden e flecha.",
+  "&bConjuração&r: Chifre de Wilden, Símbolo de Starbuncle e livro.",
+  "",
+  "Ar serve para saltos, voo e empurrões; Conjuração, para chamar coisas que não estavam ali.",
+  "",
+  "&7Dica: pedestal da câmara não gasta o item. Uma asa e um chifre bastam para sempre, se você não os esquecer num baú qualquer.&r",
+]
+depende = ["elementos", "wilden", "starbuncle"]
+tarefas = ["item ars_nouveau:air_essence", "item ars_nouveau:conjuration_essence"]
+sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
+premios = ["xp 75", "item minecraft:feather 16"]
+
+# ─── Aparato de Encantamento ─────────────────────────────────────────────────
+
+[[q]]
+nome = "nucleo"
+ramo = "Aparato de Encantamento"
+titulo = "Núcleo Arcano"
+sub = "O alicerce"
+texto = [
+  "A câmara transforma; o &bAparato de Encantamento&r constrói. Antes dele vem o chão: o &bNúcleo Arcano&r, feito de Pedra de Fonte, ouro e uma gema.",
+  "",
+  "Escolha um lugar com espaço livre de três blocos para cada lado. Os pedestais vão morar em volta, e mudar altar de lugar é pior do que mudar de casa.",
+]
+depende = ["pedestais"]
+tarefas = ["item ars_nouveau:arcane_core"]
+premios = ["xp 50", "item minecraft:gold_nugget 9"]
+
+[[q]]
+nome = "aparato"
+ramo = "Aparato de Encantamento"
+titulo = "Aparato de Encantamento"
+sub = "Onde a magia vira oficina"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Neste reino a receita leva &bplacas de ouro&r: passe dois lingotes na sua Prensa Mecânica. Magia de respeito tem ferreiro por trás.",
+  "",
+  "Coloque o Aparato &eem cima&r do Núcleo Arcano. Distribua os ingredientes nos pedestais, a até três blocos, e por último use o &eitem do centro&r no Aparato. Se tudo bater, o show começa sozinho.",
+  "",
+  "Daqui saem a varinha, os amuletos dos ajudantes, as armaduras e os encantamentos sem sorteio. Metade do capítulo passa por este bloco.",
+  "",
+  "&7Dica: aqui, ao contrário da câmara, os itens dos pedestais são gastos. A receita no EMI mostra qual vai no centro.&r",
+]
+depende = ["nucleo"]
+tarefas = ["item ars_nouveau:enchanting_apparatus"]
+premios = ["xp 125", "item create:shaft 8", "trouxa"]
+
+[[q]]
+nome = "flor_de_mago"
+ramo = "Aparato de Encantamento"
+titulo = "Flor de Mago"
+sub = "O algodão dos magos"
+icone = "ars_nouveau:magebloom_crop"
+texto = [
+  "Primeiro trabalho do Aparato: quatro Gemas de Fonte nos pedestais e uma semente comum no centro. Sai uma &bSemente de Flor de Mago&r.",
+  "",
+  "Plante. Cada flor colhida vira quatro &bFibras&r na bancada, e fibra é pano, papel e linha: vestes, pergaminhos e fios dependem dela. Junte 16.",
+  "",
+  "&7Dica: plante a horta de flores perto do Vínculo Agronômico. Elas dão Fonte extra enquanto crescem.&r",
+]
+depende = ["aparato"]
+tarefas = ["item ars_nouveau:magebloom_crop", "item ars_nouveau:magebloom_fiber 16"]
+premios = ["xp 50", "item minecolonies:compost 8"]
+
+[[q]]
+nome = "pergaminho_em_branco"
+ramo = "Aparato de Encantamento"
+titulo = "Pergaminho em Branco"
+sub = "Papel que presta atenção"
+icone = "ars_nouveau:blank_parchment"
+texto = [
+  "Um papel cercado de oito fibras. É caro para papel, mas este aceita feitiço, lugar e lista de compras.",
+  "",
+  "Com ele você inscreve torretas, grava pontos de teletransporte e diz aos Starbuncles o que podem ou não carregar. Faça três e já deixe a próxima leva plantada.",
+]
+depende = ["flor_de_mago"]
+tarefas = ["item ars_nouveau:blank_parchment 3"]
+premios = ["xp 50", "item minecraft:paper 16"]
+
+[[q]]
+nome = "varinha"
+ramo = "Aparato de Encantamento"
+titulo = "Varinha do Domínio"
+sub = "Isto aqui, para lá"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "Graveto no centro; duas gemas e um lingote de ouro nos pedestais. A &bVarinha do Domínio&r não lança nada: ela &eliga&r. Relé com jarra, ajudante com baú, difusor com poção.",
+  "",
+  "A regra vale para quase tudo: clique primeiro em &ede onde sai&r, depois em &epara onde vai&r. Agachar e usar costuma limpar as ligações.",
+  "",
+  "&7Dica: ela tem um modo Estrito, que escolhe até o lado do bloco. Se um item insiste em entrar pela porta errada, é esse.&r",
+]
+depende = ["aparato"]
+tarefas = ["item ars_nouveau:dominion_wand"]
+premios = ["xp 50", "item create:cogwheel 4"]
+
+[[q]]
+nome = "encantar"
+ramo = "Aparato de Encantamento"
+titulo = "Encantar sem roleta"
+sub = "Você escolhe, você leva"
+icone = "minecraft:enchanted_book"
+texto = [
+  "O Aparato aplica encantamentos à escolha. Procure o encantamento no EMI, ponha os ingredientes nos pedestais, uma jarra cheia por perto e a ferramenta no centro.",
+  "",
+  "Para estrear: &bAfiação I&r pede dois blocos de quartzo, um Bloco de Gema de Fonte, um bloco de lápis e 2.000 de Fonte.",
+  "",
+  "É um degrau por vez: para o nível III, o item já precisa ter o II. Em compensação, nada de sair com dano contra aranhas quando você queria Fortuna.",
+  "",
+  "&7Dica: só entra encantamento que o item aceitaria. Fortuna em espada, nem pagando.&r",
+]
+depende = ["aparato", "jarra"]
+tarefas = ["marcar Encantei um item no Aparato"]
+premios = ["xp 75", "item minecraft:lapis_lazuli 9"]
+
+# ─── Glifos úteis ────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "luz"
+ramo = "Glifos úteis"
+titulo = "Para ver: Luz Mágica"
+sub = "Uma lanterna, uma tocha, para sempre"
+icone = "ars_nouveau:glyph_light"
+texto = [
+  "O glifo &bConjurar Luz Mágica&r custa uma lanterna e uma tocha na Mesa do Escriba, e nunca mais uma tocha depois disso. Num bloco, deixa uma luz permanente. Com Si Mesmo, dá visão noturna.",
+  "",
+  "&eProjétil + Luz&r ilumina o teto de uma caverna sem você precisar visitar quem mora lá.",
+]
+depende = ["amplificar"]
+tarefas = ["item ars_nouveau:glyph_light | Glifo de Conjurar Luz Mágica"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 25", "item minecraft:torch 32"]
+
+[[q]]
+nome = "coletar"
+ramo = "Glifos úteis"
+titulo = "Para juntar: Coleta de Itens"
+sub = "O chão não é armário"
+icone = "ars_nouveau:glyph_pickup"
+texto = [
+  "Dois funis e o livro aprende a recolher tudo o que caiu em volta do alvo.",
+  "",
+  "Ponha &bColeta de Itens&r no fim da frase: &eProjétil + Quebrar + Coleta de Itens&r minera de longe e o que caiu vem para você. A ordem importa: coletar antes de quebrar recolhe ar.",
+]
+depende = ["luz"]
+tarefas = ["item ars_nouveau:glyph_pickup | Glifo de Coleta de Itens"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 25", "item minecraft:chest 4"]
+
+[[q]]
+nome = "colher"
+ramo = "Glifos úteis"
+titulo = "Para plantar: Colher"
+sub = "A foice que não corta raiz"
+icone = "ars_nouveau:glyph_harvest"
+texto = [
+  "Uma Essência de Terra e uma enxada de ferro. O glifo &bColher&r tira o produto da planta madura e deixa o pé no lugar, pronto para crescer de novo.",
+  "",
+  "Serve para a sua horta de Flor de Mago. A dos Fazendeiros da colônia, deixe com eles: gente ociosa dá mais trabalho que trigo.",
+]
+depende = ["coletar", "elementos"]
+tarefas = ["item ars_nouveau:glyph_harvest | Glifo de Colher"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item minecraft:bone_meal 16"]
+
+[[q]]
+nome = "derrubar"
+ramo = "Glifos úteis"
+titulo = "Para lenhar: Derrubar"
+sub = "A árvore inteira, de uma vez"
+icone = "ars_nouveau:glyph_fell"
+texto = [
+  "Uma Essência de Terra e um machado de diamante ensinam a derrubar a árvore toda com um toque.",
+  "",
+  "O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (ramo Equipamento).",
+  "",
+  "&7Dica: se o feitiço só faz um chiado triste, é falta de mana, não de talento.&r",
+]
+depende = ["colher"]
+tarefas = ["item ars_nouveau:glyph_fell | Glifo de Derrubar"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item minecolonies:blockhutlumberjack"]
+
+[[q]]
+nome = "incendiar"
+ramo = "Glifos úteis"
+titulo = "Para lutar: Incendiar"
+sub = "Longe da vila, por favor"
+icone = "ars_nouveau:glyph_ignite"
+texto = [
+  "Um isqueiro e três carvões. &eProjétil + Incendiar + Dano&r põe fogo e machuca na mesma viagem, por 40 de mana.",
+  "",
+  "O fogo é de verdade e se espalha. Perto de casa, aprenda também o &bSensível&r (andaime, papoula e balde de água) e ponha depois de Incendiar: ele troca a chama por Fogo de Mago, que não queima bloco nenhum.",
+]
+depende = ["luz"]
+tarefas = ["item ars_nouveau:glyph_ignite | Glifo de Incendiar", "item ars_nouveau:glyph_sensitive | Glifo de Sensível"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item minecraft:cooked_beef 8"]
+
+[[q]]
+nome = "dissipar"
+ramo = "Glifos úteis"
+titulo = "Para desfazer: Dissipar"
+sub = "Leite, só que arremessável"
+icone = "ars_nouveau:glyph_dispel"
+texto = [
+  "Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais.",
+  "",
+  "Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes.",
+]
+depende = ["incendiar", "abjuracao"]
+tarefas = ["item ars_nouveau:glyph_dispel | Glifo de Dissipar"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item tensura:low_quality_magic_crystal 2"]
+
+[[q]]
+nome = "bloco_magico"
+ramo = "Glifos úteis"
+titulo = "Para construir: Bloco Mágico"
+sub = "Andaime de mentira"
+icone = "ars_nouveau:glyph_phantom_block"
+texto = [
+  "Oito vidros e você cria apoio onde não havia nada: ponte sobre lava, degrau num penhasco, tampa para um buraco cheio de olhos.",
+  "",
+  "&bConjurar Bloco Mágico&r some depois de um tempo. Com &eAmplificar&r depois dele, fica para sempre. Custa 5 de mana, o mais barato dos seus luxos.",
+  "",
+  "&7Dica: não pare no meio da ponte para admirar a vista.&r",
+]
+depende = ["luz"]
+tarefas = ["item ars_nouveau:glyph_phantom_block | Glifo de Conjurar Bloco Mágico"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 25", "item minecolonies:assistanthammer_iron"]
+
+[[q]]
+nome = "lancar"
+ramo = "Glifos úteis"
+titulo = "Para subir: Lançar"
+sub = "Descer é por sua conta"
+icone = "ars_nouveau:glyph_launch"
+texto = [
+  "Uma Essência de Ar e três peles de coelho. &eSi Mesmo + Lançar&r te joga para o alto; em um inimigo, joga ele, e o chão cobra a conta.",
+  "",
+  "Bom para subir na muralha da vila sem escada. Para a volta, um telhado mais baixo ou um segundo Lançar pouco antes do chão ajudam, com treino.",
+]
+depende = ["bloco_magico", "ar_e_conjuracao"]
+tarefas = ["item ars_nouveau:glyph_launch | Glifo de Lançar"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item minecraft:hay_block 8"]
+
+# ─── Livros maiores ──────────────────────────────────────────────────────────
+
+[[q]]
+nome = "feiticeiro"
+ramo = "Livros maiores"
+titulo = "O feiticeiro da colônia"
+sub = "Alguém que escreva por você"
+opcional = true
+icone = "minecolonies:blockhutenchanter"
+texto = [
+  "O Livro de Novato só lança glifos de nível I. O próximo pede um &6Sigilo Arcano&r, e quem escreve sigilo barato é o &bFeiticeiro&r da colônia.",
+  "",
+  "A cabana leva uma mesa de encantamento, tábuas e a Ferramenta de Construção. Erga a &bTorre do Feiticeiro&r e contrate alguém. Ele também faz livros encantados a partir de Livros arcaicos.",
+  "",
+  "&7Dica: para o sigilo a torre precisa chegar ao nível 2. Já deixe a melhoria na fila do Construtor.&r",
+]
+depende = ["amplificar", "era1:pedido"]
+tarefas = ["avanco minecolonies:production/build_enchanter"]
+premios = ["xp 75", "item minecolonies:ancienttome 2"]
+
+[[q]]
+nome = "sigilo"
+ramo = "Livros maiores"
+titulo = "Sigilo Arcano"
+sub = "O feiticeiro escreve, o mago lê"
+opcional = true
+texto = [
+  "Este é um componente da &6Era II&r. Não precisa dele agora; quando a vila tiver um Feiticeiro de nível 2, volte aqui.",
+  "",
+  "Pela colônia, dois papéis, dois lápis e uma Gema de Fonte rendem dois sigilos. À mão também dá, com Essências Arcanas e um Cristal Mágico de Qualidade Média, que cai de monstro com 3.000 EP ou mais.",
+  "",
+  "A colônia sai mais barato e ninguém tenta te morder.",
+]
+depende = ["feiticeiro"]
+tarefas = ["item soberania:sigilo_arcano"]
+premios = ["xp 75", "item minecraft:quartz 16"]
+
+[[q]]
+nome = "livro_mago"
+ramo = "Livros maiores"
+titulo = "Livro de Feitiços de Mago"
+sub = "Nível II destrancado"
+opcional = true
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "O livro de aprendiz se chama aqui &bLivro de Feitiços de Mago&r. Leva o seu Livro de Novato, um &6Sigilo Arcano&r (Era II), obsidiana, dois diamantes, dois blocos de quartzo e duas varas de blaze, tudo na bancada.",
+  "",
+  "Tudo o que você aprendeu vai junto. A mana máxima sobe, e os glifos de &bnível II&r passam a funcionar: curar, fundir, abrir a área do feitiço. Na Mesa do Escriba, cada um cobra 55 pontos de experiência.",
+  "",
+  "&7Dica: use o seu livro de verdade na receita, não um novato novo. O novo não sabe nada.&r",
+]
+depende = ["sigilo"]
+tarefas = ["item ars_nouveau:apprentice_spell_book"]
+premios = ["xp 125", "ep 100", "bolsa"]
+
+[[q]]
+nome = "curar"
+ramo = "Livros maiores"
+titulo = "Para viver: Curar"
+sub = "Paga-se com o estômago"
+opcional = true
+icone = "ars_nouveau:glyph_heal"
+texto = [
+  "Pede o Livro de Mago (Era II). Na mesa: Essência de Abjuração, quatro fatias de melancia reluzente e uma maçã dourada.",
+  "",
+  "&eSi Mesmo + Curar&r devolve vida e cobra fome. &eProjétil + Curar&r salva um guarda à distância e, em morto-vivo, machuca em vez de curar.",
+  "",
+  "&7Dica: leve comida boa. Mago de barriga vazia é só um sujeito de vestido.&r",
+]
+depende = ["livro_mago", "abjuracao"]
+tarefas = ["item ars_nouveau:glyph_heal | Glifo de Curar"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 75", "item minecraft:golden_carrot 8"]
+
+[[q]]
+nome = "area"
+ramo = "Livros maiores"
+titulo = "Para exagerar: AdE"
+sub = "Um bloco era pouco"
+opcional = true
+icone = "ars_nouveau:glyph_aoe"
+texto = [
+  "Pede o Livro de Mago (Era II). Uma estrela de fogos de artifício compra o &bAdE&r, Área de Efeito, o aprimoramento que alarga quase tudo.",
+  "",
+  "&eToque + Quebrar + AdE&r abre um túnel largo de uma vez; em Colher, passa a horta inteira. Cada AdE soma 35 de mana, então escolha o quanto exagerar.",
+  "",
+  "&7Dica: não teste dentro de casa. O telhado também é bloco.&r",
+]
+depende = ["livro_mago"]
+tarefas = ["item ars_nouveau:glyph_aoe | Glifo de AdE"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 75", "item create:andesite_casing 8"]
+
+[[q]]
+nome = "fundir"
+ramo = "Livros maiores"
+titulo = "Para forjar: Fundir"
+sub = "Quatro alto-fornos num dedo"
+opcional = true
+icone = "ars_nouveau:glyph_smelt"
+texto = [
+  "Pede o Livro de Mago (Era II). Custa Essência de Fogo, quatro alto-fornos e uma vara de blaze. Exagerado, mas você nunca mais espera carvão queimar.",
+  "",
+  "&bFundir&r assa blocos e itens no mundo. Com &eSensível&r, só os itens no chão, o que poupa a sua parede. São 100 de mana por vez.",
+  "",
+  "Com Atenuar depois, usa as receitas do defumador: jantar para a taverna, à distância.",
+]
+depende = ["livro_mago", "elementos"]
+tarefas = ["item ars_nouveau:glyph_smelt | Glifo de Fundir"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 75", "item minecraft:raw_iron 16"]
+
+[[q]]
+nome = "arquimago"
+ramo = "Livros maiores"
+titulo = "Livro de Arquimago"
+sub = "Nível III, e um reino inteiro por trás"
+opcional = true
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Coisa de &6Era III&r. Leva um &6Coração do Reino&r, que junta o ferreiro, o feiticeiro e um cristal de monstro de 9.000 EP, mais uma Estrela do Nether, um Totem da Imortalidade, pérolas, esmeraldas, o seu Livro de Mago e o &bTributo de Wilden&r que a Quimera deixa.",
+  "",
+  "Em troca, os glifos de &bnível III&r: Piscar, para se teletransportar; Raio, que é o que parece; Planar, para quem já foi ao End.",
+  "",
+  "Não há pressa. Este livro é o fim da estrada, não o acostamento.",
+]
+depende = ["livro_mago", "quimera"]
+tarefas = ["item ars_nouveau:archmage_spell_book"]
+premios = ["xp 125", "ep 100", "bolsa"]
+
+# ─── Ajudantes e familiares ──────────────────────────────────────────────────
+
+[[q]]
+nome = "starbuncle"
+ramo = "Ajudantes"
+titulo = "Suborno em pepitas"
+sub = "Símbolo de Starbuncle"
+icone = "ars_nouveau:starbuncle_shards"
+texto = [
+  "O &bStarbuncle&r é um bichinho dourado, raro, que tem medo de gente e nenhuma vergonha diante de ouro. Segure uma &epepita de ouro&r para ele deixar você chegar perto, e jogue-a no chão.",
+  "",
+  "Ele pega, some do mundo e deixa um &bSímbolo&r. Não se preocupe: é assim que ele assina contrato.",
+  "",
+  "&7Dica: a Vareta de Radiestesia faz criaturas mágicas brilharem a até 75 blocos. Procure em qualquer bioma da superfície, com paciência.&r",
+]
+depende = ["madeira"]
+tarefas = ["item ars_nouveau:starbuncle_shards"]
+sem_receita = "o Starbuncle deixa ao pegar uma pepita de ouro"
+premios = ["xp 50", "item minecraft:gold_nugget 16"]
+
+[[q]]
+nome = "carregador"
+ramo = "Ajudantes"
+titulo = "O carregador"
+sub = "Um funil com orelhas"
+forma = "hexagon"
+tamanho = 1.25
+icone = "ars_nouveau:starbuncle_charm"
+texto = [
+  "Símbolo no centro do Aparato, quatro lingotes de ouro nos pedestais: sai o &bAmuleto&r. Use-o no chão e o Starbuncle volta, agora com emprego.",
+  "",
+  "Com a Varinha do Domínio: clique no &ebaú de origem&r e depois &enele&r para buscar; clique &enele&r e depois no &ebaú de destino&r para entregar. Quantos baús quiser.",
+  "",
+  "Sozinho, ele também colhe Bagas de Fonte maduras e junta o que está caído por perto.",
+  "",
+  "&7Dica: um Pergaminho de Itens: Permitir na mão dele limita o que carrega. Sem lista, ele leva até o que você não queria.&r",
+]
+depende = ["starbuncle", "varinha"]
+tarefas = ["item ars_nouveau:starbuncle_charm", "marcar Meu Starbuncle leva itens de um baú a outro"]
+sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
+premios = ["xp 75", "item minecraft:chest 4"]
+
+[[q]]
+nome = "whirlisprig"
+ramo = "Ajudantes"
+titulo = "A jardineira"
+sub = "Amuleto de Whirlisprig"
+icone = "ars_nouveau:whirlisprig_charm"
+texto = [
+  "O &bWhirlisprig&r é um espírito de floresta. Faça uma &eárvore crescer&r perto de um selvagem e ele deixa um símbolo. O amuleto pede ainda flor e semente de Mago, um diamante e mudas de carvalho, abeto e bétula.",
+  "",
+  "Use o amuleto numa &eflor&r. Num raio de 10 blocos, ele observa o que existe de natureza e produz igual: madeira, sementes, plantas. Precisa de um baú ao lado da flor e de Fonte por perto.",
+  "",
+  "&7Dica: ele trabalha pelo humor. Varie as plantas em vez de repetir; clique nele de mão vazia para saber o que está achando.&r",
+]
+depende = ["starbuncle", "flor_de_mago"]
+tarefas = ["item ars_nouveau:whirlisprig_charm"]
+premios = ["xp 75", "item minecolonies:blockhutshepherd"]
+
+[[q]]
+nome = "drygmy"
+ramo = "Ajudantes"
+titulo = "O pastor que não mata"
+sub = "Amuleto de Drygmy"
+icone = "ars_nouveau:drygmy_charm"
+texto = [
+  "O &bDrygmy&r cuida de animais. Jogue um &eChifre de Wilden&r perto de um selvagem para ganhar o símbolo. O amuleto leva peixe, trigo, maçã, cenoura, sementes e três gemas.",
+  "",
+  "Use-o em &epedregulho musgoso&r, com um baú e uma jarra ao lado. Ele passa a produzir os itens que os bichos em volta dariam se morressem, só que ninguém morre. Também rende gemas de experiência.",
+  "",
+  "&7Dica: espécies diferentes deixam ele mais feliz e produtivo. Cinco vacas valem menos que uma vaca, uma ovelha e uma galinha.&r",
+]
+depende = ["starbuncle", "wilden", "aparato"]
+tarefas = ["item ars_nouveau:drygmy_charm"]
+premios = ["xp 75", "item minecolonies:blockhutchickenherder"]
+
+[[q]]
+nome = "wixie"
+ramo = "Ajudantes"
+titulo = "A artesã do caldeirão"
+sub = "Amuleto de Wixie"
+icone = "ars_nouveau:wixie_charm"
+texto = [
+  "Ache uma &ebruxa&r, tire metade da vida dela e lance &bDissipar&r. A bruxa some e sobra um Símbolo de Wixie. Ninguém pergunta muito sobre o processo.",
+  "",
+  "Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto.",
+  "",
+  "Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria.",
+]
+depende = ["starbuncle", "dissipar", "aparato"]
+tarefas = ["item ars_nouveau:wixie_charm"]
+premios = ["xp 75", "item minecraft:nether_wart 8"]
+
+[[q]]
+nome = "pulpito"
+ramo = "Ajudantes"
+titulo = "Todos os baús numa tela"
+sub = "Púlpito de Armazenamento"
+opcional = true
+icone = "ars_nouveau:storage_lectern"
+texto = [
+  "Um atril no centro do Aparato e quatro baús do End nos pedestais. O &bPúlpito de Armazenamento&r mostra o conteúdo de vários baús numa tela só, com bancada embutida.",
+  "",
+  "Varinha do Domínio no &ebaú&r, depois no &epúlpito&r, a até 30 blocos. Baús com o mesmo nome viram uma aba.",
+  "",
+  "O número de baús depende de quantos &bBookwyrms&r moram nele. O amuleto deles vem do Ritual do Despertar com Livro e Pena jogado em cima.",
+]
+depende = ["carregador"]
+tarefas = ["item ars_nouveau:storage_lectern"]
+premios = ["xp 75", "item minecraft:chest 8"]
+
+[[q]]
+nome = "familiar"
+ramo = "Ajudantes"
+titulo = "Um familiar"
+sub = "Companhia com benefícios"
+opcional = true
+icone = "ars_nouveau:ritual_binding"
+texto = [
+  "Ajudante trabalha; &bfamiliar&r anda com você. Faça a Tábua de &bVinculação&r (tronco Inquietante, pergaminho, pérola do End e três gemas) e realize o ritual perto da criatura. Ela vira um Escrito Vinculado: use-o para aprender.",
+  "",
+  "Depois, chame pela seção Familiares na tela do livro. Starbuncle dá velocidade, Drygmy ajuda no saque, Whirlisprig faz a comida render mais. Ele ocupa parte da sua mana enquanto estiver com você.",
+  "",
+  "&7Dica: a tecla de chamar e dispensar familiar vem sem atribuição. Escolha uma nos Controles.&r",
+]
+depende = ["carregador", "braseiro", "pergaminho_em_branco"]
+tarefas = ["avanco ars_nouveau:familiar"]
+premios = ["xp 100", "item minecolonies:scroll_highlight 2"]
+
+# ─── Rituais ─────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "braseiro"
+ramo = "Rituais"
+titulo = "O primeiro ritual"
+sub = "Fogo, tábua e paciência"
+forma = "hexagon"
+tamanho = 1.25
+icone = "ars_nouveau:ritual_brazier"
+texto = [
+  "Rituais agem numa área inteira. Você precisa de um &bBraseiro Ritualístico&r (pedestal, Bloco de Gema de Fonte e ouro) e de uma &bTábua&r, que é gasta no uso.",
+  "",
+  "Comece pelo &bAmanhecer&r: tronco Flamejante, três dentes-de-leão e um relógio. Use a tábua no braseiro e ele acende. Se quiser aprimorar, jogue itens em cima agora. Por fim, clique com a &emão vazia&r. A noite acaba quando você manda.",
+  "",
+  "&7Dica: rituais que gastam Fonte puxam de jarras a até 6 blocos.&r",
+]
+depende = ["pedestais", "madeira"]
+tarefas = ["item ars_nouveau:ritual_brazier", "item ars_nouveau:ritual_sunrise | Tábua de Amanhecer"]
+premios = ["xp 75", "item minecraft:clock"]
+
+[[q]]
+nome = "contencao"
+ramo = "Rituais"
+titulo = "Vaca em conserva"
+sub = "Jarra de Contenção"
+icone = "ars_nouveau:mob_jar"
+texto = [
+  "Archwood e vidro fazem a &bJarra de Contenção&r. Para enchê-la, ponha a jarra e o bicho a até 3 blocos do braseiro e realize o ritual de &bContenção&r (tronco Inquietante, Essência de Manipulação e três frascos).",
+  "",
+  "Dentro dela a criatura continua viva: galinha bota ovo, vaca dá leite, Blaze vira luminária. E um Drygmy conta a jarra como vizinho, o que resolve o problema de espaço.",
+  "",
+  "&7Dica: Dissipar na jarra solta o morador. Gente da colônia não entra: os seus cidadãos têm direitos, por incrível que pareça.&r",
+]
+depende = ["braseiro", "manipulacao"]
+tarefas = ["item ars_nouveau:mob_jar", "item ars_nouveau:ritual_containment | Tábua de Contenção"]
+premios = ["xp 75", "item minecraft:lead 2"]
+
+[[q]]
+nome = "despertar"
+ramo = "Rituais"
+titulo = "Despertar"
+sub = "A árvore levanta e pergunta quem foi"
+icone = "ars_nouveau:ritual_awakening"
+texto = [
+  "Um tronco Florescente, as mudas das quatro cores clássicas de archwood e quatro gemas. O que acorda depende de onde você faz o ritual.",
+  "",
+  "Junto ao pé de uma &earchwood&r, ela vira um &bAndarilho do Bosque&r, guarda de madeira. Perto de &eAmetista em Broto&r, nasce um &bGolem de Ametista&r, que cultiva, colhe e guarda ametista: Gema de Fonte sem picareta.",
+  "",
+  "&7Dica: com a Varinha do Domínio, clique no golem e depois num baú perto da ametista. Sem casa, ele não trabalha.&r",
+]
+depende = ["braseiro", "varinha"]
+tarefas = ["item ars_nouveau:ritual_awakening | Tábua de Despertar"]
+sem_receita = "mudas de archwood, das árvores do mundo"
+premios = ["xp 75", "item minecraft:amethyst_shard 8"]
+
+[[q]]
+nome = "voo"
+ramo = "Rituais"
+titulo = "Voo de obra"
+sub = "Sem andaime, sem asa"
+opcional = true
+icone = "ars_nouveau:ritual_flight"
+texto = [
+  "Tronco Inquietante, três Asas de Wilden, dois diamantes e uma pérola do End. Enquanto o braseiro arder e houver Fonte, quem &epular&r por perto sai voando, como construtor em modo criativo.",
+  "",
+  "O efeito se renova dentro da área e gasta Fonte a cada vez. Acenda no canteiro da próxima muralha e termine em uma tarde o que levaria uma semana.",
+  "",
+  "&7Dica: o voo é curto fora do alcance. Confira a altura antes de ir ver o vizinho.&r",
+]
+depende = ["braseiro", "wilden"]
+tarefas = ["item ars_nouveau:ritual_flight | Tábua de Voo"]
+premios = ["xp 100", "item minecraft:feather 16"]
+
+# ─── Wilden ──────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "wilden"
+ramo = "Wilden"
+titulo = "Os Wilden"
+sub = "Chifre, asa e má vontade"
+forma = "hexagon"
+tamanho = 1.25
+icone = "ars_nouveau:wilden_horn"
+texto = [
+  "&bWilden&r são o que a magia faz quando ninguém está olhando. Vivem em tocas nas florestas, longe de vilas, e saem à noite.",
+  "",
+  "O &bCaçador&r é rápido, chama lobos e larga o &eChifre&r. O &bPerseguidor&r ataca do chão e do ar e larga a &eAsa&r. Consiga um de cada: sem eles não há essência de Ar nem de Conjuração.",
+  "",
+  "&7Dica: a Bússola do Explorador acha as tocas. Vá com o livro cheio e uma armadura de verdade; eles andam em grupo.&r",
+]
+depende = ["amplificar"]
+tarefas = ["item ars_nouveau:wilden_horn", "item ars_nouveau:wilden_wing"]
+sem_receita = "caem dos Wilden"
+premios = ["xp 75", "item tensura:low_quality_magic_crystal 4"]
+
+[[q]]
+nome = "chamar_wilden"
+ramo = "Wilden"
+titulo = "Se a toca não vem a você"
+sub = "O ritual e o terceiro troféu"
+opcional = true
+icone = "ars_nouveau:ritual_wilden_summon"
+texto = [
+  "Não achou toca? A Tábua de &bInvocar Wilden&r traz um sortimento deles até o seu braseiro, por pouco tempo. A versão sem troféus leva tronco Inquietante, bloco de esmeralda, espada de ferro, arco e bloco de lápis.",
+  "",
+  "Falta ainda o &bDefensor&r, lento e pesado, dono do &eEspinho&r. As tocas dele ficam em taigas e outros lugares frios.",
+  "",
+  "&7Dica: faça isso longe da colônia. Os cidadãos não assinaram para isso.&r",
+]
+depende = ["wilden", "braseiro"]
+tarefas = ["item ars_nouveau:ritual_wilden_summon | Tábua de Invocar Wilden", "item ars_nouveau:wilden_spike"]
+sem_receita = "o Espinho cai do Defensor Wilden"
+premios = ["xp 75", "item minecraft:shield"]
+
+[[q]]
+nome = "quimera"
+ramo = "Wilden"
+titulo = "A Quimera"
+sub = "Os três, costurados"
+opcional = true
+forma = "hexagon"
+tamanho = 1.5
+icone = "ars_nouveau:wilden_tribute"
+texto = [
+  "Use a Tábua de Invocar Wilden e, antes de ativar, jogue no braseiro um &eEspinho&r, um &eChifre&r e uma &eAsa&r. O que aparece é um chefe, e o ritual destrói os blocos em volta. Escolha um campo que você não ame.",
+  "",
+  "Ela resiste a frio e ao que parecia uma boa ideia. É luta para quem já tem o Livro de Mago (Era II): fogo, cura, mobilidade e Dissipar na mão.",
+  "",
+  "Vencida, deixa o &bTributo de Wilden&r. Ele abre o Livro de Arquimago, o Foco de Invocação e a Marca da Maestria.",
+]
+depende = ["chamar_wilden"]
+tarefas = ["mata ars_nouveau:wilden_boss | Derrotar a Quimera Wilden", "item ars_nouveau:wilden_tribute"]
+sem_receita = "deixado pela Quimera Wilden"
+premios = ["xp 125", "ep 100", "bolsa"]
+
+# ─── Automação arcana ────────────────────────────────────────────────────────
+
+[[q]]
+nome = "feitico_escrito"
+ramo = "Automação arcana"
+titulo = "Feitiço por escrito"
+sub = "Pergaminho de Feitiço"
+icone = "ars_nouveau:spell_parchment"
+texto = [
+  "Máquina não lê livro, lê bilhete. Ponha um Pergaminho em Branco na Mesa do Escriba, deixe o feitiço desejado selecionado no livro e use o livro na mesa &eagachado&r.",
+  "",
+  "O papel sai com o feitiço gravado. É ele que ensina torretas e runas, e o mesmo gesto grava feitiço em espadas, arcos e varinhas de encantador.",
+  "",
+  "&7Dica: a varinha, a espada e a manopla já trazem a própria Forma. Grave nelas só o efeito: Incendiar, e não Toque + Incendiar.&r",
+]
+depende = ["pergaminho_em_branco"]
+tarefas = ["item ars_nouveau:spell_parchment"]
+sem_receita = "inscrito na Mesa do Escriba com o livro"
+premios = ["xp 50", "item minecraft:paper 8"]
+
+[[q]]
+nome = "torreta"
+ramo = "Automação arcana"
+titulo = "Torreta de Feitiços"
+sub = "Um ejetor que estudou"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "Gemas, ouro e um bloco de redstone. A &bTorreta de Feitiços Básica&r lança o que estiver no pergaminho que você usar nela, a cada sinal de redstone, gastando Fonte de uma jarra próxima em vez da sua mana.",
+  "",
+  "Ela aceita feitiços com &eToque&r ou &eProjétil&r. Com Colocar Bloco e Coleta de Itens, usa o baú encostado nela.",
+  "",
+  "Toque + Quebrar virado para um gerador de pedregulho já é uma mina que não reclama de salário.",
+]
+depende = ["feitico_escrito", "jarra"]
+tarefas = ["item ars_nouveau:basic_spell_turret"]
+premios = ["xp 75", "item create:andesite_alloy 16"]
+
+[[q]]
+nome = "temporizador"
+ramo = "Automação arcana"
+titulo = "De segundo em segundo"
+sub = "Torreta com Temporizador"
+icone = "ars_nouveau:timer_spell_turret"
+texto = [
+  "Torreta mais relógio, no Aparato: ela dispara sozinha, sem redstone. Vem marcada para um segundo.",
+  "",
+  "&eBotão direito&r aumenta o tempo, um &esoco&r diminui. &eAgachado&r, o ajuste vai de dez em dez. Quando acertar, tranque com a Varinha do Domínio, porque todo mundo adora mexer em botão. Um sinal de redstone a desliga.",
+  "",
+  "Aponte uma com Toque + Colher para a horta e volte só para buscar a safra.",
+]
+depende = ["torreta", "aparato"]
+tarefas = ["item ars_nouveau:timer_spell_turret"]
+premios = ["xp 75", "item minecraft:hopper 2"]
+
+[[q]]
+nome = "prisma"
+ramo = "Automação arcana"
+titulo = "Magia em curva"
+sub = "Prisma de Feitiço"
+icone = "ars_nouveau:spell_prism"
+texto = [
+  "Um projétil mágico que acerta o &bPrisma de Feitiço&r sai na direção para onde o prisma aponta. Dois ou três deles e a sua torreta atira da sala de máquinas para o pátio, dobrando esquina.",
+  "",
+  "Leva ouro, tábuas de archwood e um bloco de quartzo.",
+  "",
+  "&7Dica: um Observador ao lado do prisma percebe cada feitiço que passa. Serve de alarme, ou de placar.&r",
+]
+depende = ["torreta"]
+tarefas = ["item ars_nouveau:spell_prism 2"]
+premios = ["xp 50", "item minecraft:redstone 16"]
+
+[[q]]
+nome = "giz"
+ramo = "Automação arcana"
+titulo = "Cuidado onde pisa"
+sub = "Giz Rúnico"
+icone = "ars_nouveau:runic_chalk"
+texto = [
+  "Essência de Manipulação, farinha de osso e uma fibra. O &bGiz Rúnico&r desenha no chão uma runa &epermanente&r; use nela um Pergaminho de Feitiço e ela lança aquilo em quem passar por cima.",
+  "",
+  "Depois do disparo, recarrega sozinha se houver uma jarra de Fonte por perto.",
+  "",
+  "&7Dica: a runa não escolhe quem pisa. Dano na porta de casa funciona uma vez, e em você. Já Curar na entrada da vila é gentileza.&r",
+]
+depende = ["feitico_escrito", "manipulacao"]
+tarefas = ["item ars_nouveau:runic_chalk"]
+premios = ["xp 50", "item minecraft:bone 8"]
+
+[[q]]
+nome = "teletransporte"
+ramo = "Automação arcana"
+titulo = "Um lugar no bolso"
+sub = "Pergaminho de Teletransporte"
+icone = "ars_nouveau:warp_scroll"
+texto = [
+  "Pergaminho em Branco, quatro lápis e quatro gemas. &eAgache e use&r para gravar onde você está; depois, use para voltar. Vale uma viagem só, dentro da mesma dimensão.",
+  "",
+  "Grave um na praça da vila e guarde para o dia em que a caverna ganhar a discussão.",
+  "",
+  "&7Dica: o Estabilizado, feito no Aparato com pó de blaze e pérolas, não se gasta e atravessa dimensões. Mas só aceita um endereço na vida.&r",
+]
+depende = ["pergaminho_em_branco"]
+tarefas = ["item ars_nouveau:warp_scroll 2"]
+premios = ["xp 50", "item minecolonies:scroll_tp 2"]
+
+[[q]]
+nome = "portal"
+ramo = "Automação arcana"
+titulo = "Portal de Teletransporte"
+sub = "A estrada que ninguém precisa varrer"
+forma = "hexagon"
+tamanho = 1.25
+icone = "ars_nouveau:sourcestone"
+texto = [
+  "Monte uma moldura de &bPedra de Fonte&r, de 1x1 até 21x21 por dentro, em pé ou deitada. Com uma jarra &echeia&r por perto, jogue nela um Pergaminho de Teletransporte já gravado.",
+  "",
+  "Depois de aberto, o portal não gasta mais nada e serve para todo mundo. É de mão única: faça outro do lado de lá, ou volte a pé pensando na vida.",
+  "",
+  "Vila, mina e fazenda a um passo umas das outras: agora isso é um reino, não três acampamentos.",
+]
+depende = ["teletransporte", "jarra"]
+tarefas = ["avanco ars_nouveau:create_portal"]
+premios = ["xp 100", "item waystones:warp_stone"]
+
+# ─── Equipamento ─────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "vestes"
+ramo = "Equipamento"
+titulo = "Vestido para a ocasião"
+sub = "Vestes de Arcanista"
+icone = "ars_nouveau:arcanist_robes"
+texto = [
+  "Quatro fibras nos pedestais e um peitoral de ferro no centro: saem as &bVestes de Arcanista&r. Toda armadura mágica acelera a volta da mana.",
+  "",
+  "São três famílias. &bFeiticeiro&r parte do ouro: pouca defesa, os melhores espaços para fios. &bArcanista&r parte do ferro e fica no meio. &bMago de Batalha&r parte do diamante: muita defesa, espaços fracos.",
+  "",
+  "Aqui pedimos a do meio, em duas peças. Se preferir outra família para lutar, ninguém no reino vai comentar.",
+]
+depende = ["flor_de_mago"]
+tarefas = ["item ars_nouveau:arcanist_robes", "item ars_nouveau:arcanist_boots"]
+premios = ["xp 75", "item minecraft:iron_ingot 8"]
+
+[[q]]
+nome = "mesa_alteracao"
+ramo = "Equipamento"
+titulo = "Mesa de Alteração"
+sub = "Alfaiataria arcana"
+texto = [
+  "Quatro fibras em volta de uma Mesa do Escriba (faça uma segunda, você vai querer as duas). A &bMesa de Alteração&r costura &bfios&r na armadura mágica.",
+  "",
+  "Ponha a peça no suporte e o painel mostra os espaços que ela tem. Use o fio no painel para encaixar e retire a armadura para concluir. Mão vazia no painel tira o fio de volta.",
+]
+depende = ["vestes"]
+tarefas = ["item ars_nouveau:alteration_table"]
+premios = ["xp 50", "item minecraft:string 16"]
+
+[[q]]
+nome = "fio"
+ramo = "Equipamento"
+titulo = "O primeiro fio"
+sub = "Capacidade Mágica"
+icone = "ars_nouveau:thread_magic_capacity"
+texto = [
+  "Fio em Branco no centro do Aparato; três Bagas de Fonte e três Flores de Mago nos pedestais. Sai a &bCapacidade Mágica&r: 10% a mais de mana máxima por nível do espaço onde for costurada.",
+  "",
+  "Há outros: Alturas, para pular; Profundezas, para respirar na água; Reparador, que conserta seu equipamento com mana.",
+  "",
+  "&7Dica: o mesmo fio em duas peças não soma. Varie.&r",
+]
+depende = ["mesa_alteracao"]
+tarefas = ["item ars_nouveau:thread_magic_capacity | Fio: Capacidade Mágica"]
+sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
+premios = ["xp 75", "item tensura:low_quality_magic_crystal 4"]
+
+[[q]]
+nome = "vestes_melhores"
+ramo = "Equipamento"
+titulo = "Mais bolsos na mesma roupa"
+sub = "Armadura de nível 2"
+opcional = true
+icone = "minecraft:blaze_rod"
+texto = [
+  "Armadura mágica tem três níveis. Ponha a peça no centro do Aparato, com duas varas de blaze nos pedestais e 2.500 de Fonte, e ela sobe para o &bnível 2&r: mais regeneração de mana, mais espaços e espaços maiores.",
+  "",
+  "O nível 3 pede duas pérolas do End, uma fruta do coro e 5.000 de Fonte. Fica para quando você tiver ido ao End e, de preferência, voltado.",
+]
+depende = ["mesa_alteracao", "jarra"]
+tarefas = ["marcar Subi uma peça para o nível 2"]
+premios = ["xp 75", "item minecraft:quartz 16"]
+
+[[q]]
+nome = "anel"
+ramo = "Equipamento"
+titulo = "Desconto de mago"
+sub = "Anel de Desconto Menor"
+icone = "ars_nouveau:ring_of_lesser_discount"
+texto = [
+  "Pepitas de ferro e uma gema fazem o &bAnel do Potencial&r. No Aparato, com quatro diamantes, duas pérolas do End e duas gemas, ele vira o &bAnel de Desconto Menor&r: todo feitiço sai mais barato, e a mana aumenta um pouco.",
+  "",
+  "Anéis, amuletos e cintos vão nos espaços de acessório do inventário, não na mão.",
+  "",
+  "&7Dica: existe também o Amuleto de Impulso de Mana, para quem prefere barra grande a feitiço barato.&r",
+]
+depende = ["aparato"]
+tarefas = ["item ars_nouveau:ring_of_lesser_discount"]
+premios = ["xp 75", "item minecraft:iron_nugget 16"]
+
+[[q]]
+nome = "arma"
+ramo = "Equipamento"
+titulo = "Aço com opinião"
+sub = "Espada do Encantador"
+opcional = true
+icone = "ars_nouveau:enchanters_sword"
+texto = [
+  "Espada de diamante no centro; um diamante, dois blocos de ouro e dois Blocos de Gema de Fonte em volta. A &bEspada do Encantador&r lança um feitiço em quem ela acerta.",
+  "",
+  "Grave o feitiço na Mesa do Escriba, só os efeitos, sem Forma. &eIncendiar&r é um começo honesto.",
+  "",
+  "Arco, besta, escudo e vara de pesca têm versões iguais. Escolha pela distância em que você gosta de discutir.",
+]
+depende = ["anel", "bloco_gema"]
+tarefas = ["item ars_nouveau:enchanters_sword"]
+premios = ["xp 100", "item minecolonies:ancienttome 2"]
+
+# ─── Primos do Ars ───────────────────────────────────────────────────────────
+
+[[q]]
+nome = "foco_menor"
+ramo = "Primos do Ars"
+titulo = "Escolha um elemento"
+sub = "Ars Elemental"
+icone = "ars_elemental:lesser_fire_focus"
+texto = [
+  "Vários mods deste reino conversam com o Ars. O &bArs Elemental&r traz os &bfocos&r: um acessório que fortalece e barateia uma escola e, na versão menor, enfraquece as outras elementais.",
+  "",
+  "Faça o &bFoco Menor de Fogo&r: fragmento de ametista na Câmara de Impregnação, com três Essências de Fogo e três lingotes de ouro nos pedestais (sim, seis pedestais). Terra, Água e Ar seguem a mesma conta.",
+  "",
+  "&7Dica: gosta de variar? Então não use foco. Ele premia quem é teimoso.&r",
+]
+depende = ["elementos"]
+tarefas = ["item ars_elemental:lesser_fire_focus"]
+premios = ["xp 75", "item minecraft:gold_ingot 4"]
+
+[[q]]
+nome = "marca_maestria"
+ramo = "Primos do Ars"
+titulo = "Marca da Maestria"
+sub = "Tudo o que você aprendeu, numa câmara"
+opcional = true
+icone = "ars_elemental:mark_of_mastery"
+texto = [
+  "O &bTributo de Wilden&r na câmara, cercado pelas sete essências do Ars e pela de &bAnima&r (gema, com crânio de esqueleto Wither, farinha de osso e maçã dourada nos pedestais).",
+  "",
+  "A Marca transforma foco menor em &bfoco maior&r, sem a penalidade nas outras escolas, e vira armadura elemental junto com netherita.",
+  "",
+  "É um enfeite de prateleira que, por acaso, muda a sua vida.",
+]
+depende = ["foco_menor", "quimera", "ar_e_conjuracao"]
+tarefas = ["item ars_elemental:mark_of_mastery"]
+sem_receita = "Tributo de Wilden e troféus, da Quimera e dos Wilden"
+premios = ["xp 125", "item tensura:low_quality_magic_crystal 8"]
+
+[[q]]
+nome = "portal_ruinas"
+ramo = "Primos do Ars"
+titulo = "Alguém já passou por aqui"
+sub = "Ars Additions"
+opcional = true
+icone = "ars_nouveau:gilded_sourcestone_large_bricks"
+texto = [
+  "O &bArs Additions&r espalhou &bportais de teletransporte em ruínas&r pelo mundo. Ache um: é uma moldura de Pedra de Fonte cheia de buracos, com um baú ao lado.",
+  "",
+  "No baú há um Pergaminho do Explorador. Tape os buracos da moldura, jogue o pergaminho nela e o portal acende sem gastar Fonte, rumo a outra estrutura. Leve comida; o destino não manda convite.",
+  "",
+  "&7Dica: a Bússola do Explorador também conhece estas ruínas.&r",
+]
+depende = ["madeira"]
+tarefas = ["avanco ars_additions:find_ruined_portal"]
+premios = ["xp 75", "item minecraft:bread 16"]
+
+[[q]]
+nome = "roda_starbuncle"
+ramo = "Primos do Ars"
+titulo = "Energia renovável e fofa"
+sub = "Ars Creo"
+opcional = true
+icone = "ars_creo:starbuncle_wheel"
+texto = [
+  "Amuleto de Starbuncle mais Roda d'Água igual a &bRoda de Starbuncle&r. Ele corre, a roda gira, o seu eixo do Create agradece. Sem rio, sem moinho.",
+  "",
+  "Com um &ebloco de ouro&r na frente da roda, a rotação aumenta. Motivação é tudo.",
+  "",
+  "Boa para a oficina no alto da montanha, onde água corrente seria uma obra à parte.",
+]
+depende = ["carregador", "era0:roda_dagua"]
+tarefas = ["item ars_creo:starbuncle_wheel"]
+sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
+premios = ["xp 75", "item create:cogwheel 8"]
+
+[[q]]
+nome = "inserir"
+ramo = "Primos do Ars"
+titulo = "Do chão para o baú"
+sub = "Ars Technica"
+opcional = true
+icone = "ars_technica:glyph_insert"
+texto = [
+  "O &bArs Technica&r ensina o livro a trabalhar como oficina do Create. O glifo mais barato, &bInserir&r, custa dois baús: guarda os itens caídos no recipiente mais próximo.",
+  "",
+  "Uma torreta com &eToque + Quebrar + Inserir&r minera e arruma ao mesmo tempo.",
+  "",
+  "Com o Livro de Mago (Era II) entram &bPrensar&r e &bPolir&r, que fazem o papel das máquinas sobre itens no chão ou num Depósito.",
+]
+depende = ["torreta"]
+tarefas = ["item ars_technica:glyph_insert | Glifo de Inserir"]
+sem_receita = "glifo feito na Mesa do Escriba"
+premios = ["xp 50", "item create:andesite_casing 8"]
+
+[[q]]
+nome = "controle"
+ramo = "Primos do Ars"
+titulo = "Varinha à distância"
+sub = "Ars Controle"
+opcional = true
+icone = "ars_controle:remote"
+texto = [
+  "Quando a sua rede de relés e ajudantes cobrir a vila inteira, atravessar a rua para cada clique perde a graça. O &bControle Remoto&r é uma Varinha do Domínio que guarda o alvo: agache e use para escolher, depois ligue o resto em série.",
+  "",
+  "Pede a varinha, quatro pérolas e quatro frutas do coro passadas na fornalha, ou seja, uma visita ao End.",
+  "",
+  "&7Dica: clique com o botão esquerdo no ar para esquecer o alvo guardado.&r",
+]
+depende = ["carregador"]
+tarefas = ["item ars_controle:remote"]
+premios = ["xp 100", "item minecraft:ender_pearl 4"]
+
+# ─── A serviço do reino ──────────────────────────────────────────────────────
+
+[[q]]
+nome = "luz_da_vila"
+ramo = "A serviço do reino"
+titulo = "Iluminação pública"
+sub = "Tochas de Luz Mágica"
+icone = "ars_nouveau:magelight_torch"
+texto = [
+  "Hora de devolver o favor à colônia. A &bTocha de Luz Mágica&r leva pepitas de ouro e uma gema. Coloque, lance &eToque + Luz&r nela e a chama nasce na cor do seu feitiço.",
+  "",
+  "Faça oito e ilumine a rua da Taverna. Rua clara tem menos monstro, e os cidadãos voltam a pé para casa sem escrever testamento.",
+]
+depende = ["luz", "era1:armazem"]
+tarefas = ["item ars_nouveau:magelight_torch 8"]
+premios = ["xp 50", "item minecolonies:blockhutcitizen"]
+
+[[q]]
+nome = "farmacia"
+ramo = "A serviço do reino"
+titulo = "Farmácia do reino"
+sub = "Jarras de Poção"
+icone = "ars_nouveau:potion_jar"
+texto = [
+  "Jarra de Fonte e Essência de Abjuração fazem a &bJarra de Poção&r: cem doses de uma só poção no espaço de um bloco.",
+  "",
+  "Ponha uma vazia perto do caldeirão da sua Wixie, clique nele com uma &ePoção Estranha&r e deixe fungo do Nether num baú ao lado. Repita em outra jarra com a poção seguinte: ela usa a primeira como base e entrega três doses por vez.",
+  "",
+  "&7Dica: agache e use a Varinha do Domínio na jarra para trancá-la numa poção. Evita misturar cura com veneno.&r",
+]
+depende = ["wixie", "abjuracao"]
+tarefas = ["item ars_nouveau:potion_jar 2"]
+premios = ["xp 75", "item minecraft:glass_bottle 16"]
+
+[[q]]
+nome = "difusor"
+ramo = "A serviço do reino"
+titulo = "Ar de primeira"
+sub = "Difusor de Poções"
+icone = "ars_nouveau:potion_diffuser"
+texto = [
+  "Fogueira, ouro e tábuas de archwood. Com a Varinha do Domínio, ligue a &eJarra de Poção&r ao &eDifusor&r: ele gasta uma dose a cada dez minutos e aplica o efeito, de novo e de novo, em quem estiver perto.",
+  "",
+  "Regeneração na enfermaria, velocidade na oficina, força na sala dos guardas. Governar também é escolher o cheiro do lugar.",
+]
+depende = ["farmacia"]
+tarefas = ["item ars_nouveau:potion_diffuser"]
+premios = ["xp 75", "item minecolonies:blockhutcook"]
+
+[[q]]
+nome = "entrega_no_armazem"
+ramo = "A serviço do reino"
+titulo = "Entrega no Armazém"
+sub = "O estagiário de quatro patas"
+icone = "minecolonies:blockminecoloniesrack"
+texto = [
+  "Sua produção mágica parada num baú não veste ninguém. Ponha um Starbuncle para buscar nela e entregar numa &bPrateleira&r do Armazém: varinha no &ebaú&r e nele; depois &enele&r e na &ePrateleira&r.",
+  "",
+  "O que chega ali entra no estoque da colônia, e os Entregadores fazem o resto. Dê ao bichinho um Pergaminho de Itens: Permitir, para ele não mandar a sua coleção de gemas junto.",
+  "",
+  "&7Dica: ele prefere andar em grama. Um caminhinho verde até o Armazém evita passeios.&r",
+]
+depende = ["carregador", "pergaminho_em_branco", "era1:armazem"]
+tarefas = ["item ars_nouveau:allow_scroll", "marcar Meu Starbuncle abastece o Armazém"]
+premios = ["xp 75", "item minecolonies:blockhutfisherman"]
+
+[[q]]
+nome = "santuario"
+ramo = "A serviço do reino"
+titulo = "Noite sem visitas"
+sub = "Ritual do Santuário"
+forma = "hexagon"
+tamanho = 1.25
+icone = "ars_nouveau:ritual_sanctuary"
+texto = [
+  "Tronco Cascata, Essência de Água e uma lanterna do mar. O &bSantuário&r impede que monstros apareçam naturalmente num raio de 32 blocos do braseiro.",
+  "",
+  "Antes de ativar, jogue &ecarne podre&r em cima: cada uma soma um bloco ao raio, até 128. Enfim um uso para ela. Deixe uma jarra a até 6 blocos; ele só cobra quando barra alguém, uma vez por minuto.",
+  "",
+  "&7Dica: ele barra aparição, não caminhada. Quem nasce longe ainda chega a pé, e para isso você tem guardas.&r",
+]
+depende = ["braseiro", "elementos"]
+tarefas = ["item ars_nouveau:ritual_sanctuary | Tábua de Santuário"]
+premios = ["xp 75", "item minecraft:rotten_flesh 32"]
+
+[[q]]
+nome = "muralha"
+ramo = "A serviço do reino"
+titulo = "A muralha que responde"
+sub = "Torretas no parapeito"
+icone = "ars_nouveau:basic_spell_turret"
+texto = [
+  "Ponha duas torretas no alto do portão, viradas para fora, com &eProjétil + Dano + Amplificar&r. Um botão ou alavanca dispara, e uma jarra de Fonte embaixo alimenta as duas.",
+  "",
+  "Projétil não pergunta de que lado você está. Aponte para longe das ruas e das rondas dos guardas.",
+  "",
+  "&7Dica: a Torreta Encantada, com bloco de gema e varas de blaze, gasta metade da Fonte. Vale a troca quando os invasores virarem rotina.&r",
+]
+depende = ["torreta", "era1:torre"]
+tarefas = ["item ars_nouveau:basic_spell_turret 2", "marcar O portão da vila tem torretas"]
+premios = ["xp 75", "item minecolonies:blockhutguardtower"]
+
+[[q]]
+nome = "andarilho"
+ramo = "A serviço do reino"
+titulo = "Sentinela de raiz"
+sub = "Andarilho do Bosque"
+icone = "ars_nouveau:green_archwood_sapling"
+texto = [
+  "Plante uma archwood onde a vila é mais fraca, deixe crescer e realize o ritual do &bDespertar&r ao pé dela. Com a Varinha do Domínio, clique no &eAndarilho&r e depois no &ebloco&r que ele deve guardar.",
+  "",
+  "Ele ataca monstros, cura-se com o tempo e, se cair, encolhe em vez de morrer. A cor decide o estilo: Cascata congela, Florescente prende e bate, Inquietante amaldiçoa.",
+  "",
+  "&7Dica: o Flamejante ataca com fogo. Numa vila de madeira, escolha outra cor.&r",
+]
+depende = ["despertar", "era1:torre"]
+tarefas = ["marcar Um Andarilho guarda a minha vila"]
+premios = ["xp 75", "item minecraft:bone_meal 16"]
+
+[[q]]
+nome = "mago_da_corte"
+ramo = "A serviço do reino"
+titulo = "Mago da corte"
+sub = "O cargo não tem salário"
+forma = "gear"
+tamanho = 1.5
+icone = "ars_nouveau:arcanist_hood"
+texto = [
+  "Luz na rua, remédio na jarra, itens no Armazém, noites calmas, sentinelas no portão. Com três dessas obras prontas, a colônia já não te chama de sujeito do livro: chama de &6mago da corte&r.",
+  "",
+  "Volte aos ramos abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome.",
+  "",
+  "O reino agradece. Em silêncio, mas agradece.",
+]
+depende = ["luz_da_vila", "difusor", "entrega_no_armazem", "santuario", "muralha", "andarilho"]
+minimo = 3
+tarefas = ["marcar Aceito o cargo"]
+premios = ["xp 125", "ep 100", "trouxa"]

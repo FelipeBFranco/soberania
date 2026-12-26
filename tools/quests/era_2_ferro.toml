@@ -1,0 +1,595 @@
+titulo = "Era II: Ferro"
+grupo = "eras"
+icone = "soberania:peca_de_mestre"
+ordem = 2
+prefixo = "0C"
+era = 2
+
+# ── Fio principal ──
+[[q]]
+nome = "ferro"
+ramo = "Fio principal"
+titulo = "【História】 Ferro"
+sub = "O reino cresce. O que o alimenta agora é máquina."
+texto = [
+  "A vila tem muro, e muro pede pedra, aço, comida e gente. Braço não dá conta. A Era II é quando o seu reino aprende a trabalhar enquanto dorme.",
+  "",
+  "São seis metas, na ordem que você quiser: &benergia&r, &bduas famílias de máquina&r, &buma dimensão&r, o &bSigilo Arcano&r, a &bPrefeitura 4&r e &bdois chefes&r. O resto deste capítulo é caminho até elas.",
+]
+depende = ["era1:porta"]
+tarefas = ["marcar Que o ferro cante"]
+premios = ["xp 50", "item minecraft:iron_ingot 32"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "peca_de_mestre"
+ramo = "Fio principal"
+titulo = "【História】 Peça de Mestre"
+sub = "Toda fábrica começa numa bigorna"
+texto = [
+  "Quase toda família de máquina pede uma &bPeça de Mestre&r na primeira porta. Dá para fazer à mão, mas o &bFerreiro&r da colônia faz melhor e sem reclamar.",
+  "",
+  "Tenha &e2 Peças&r. Cada uma abre uma família inteira, então pense antes de gastar.",
+  "",
+  "&7Dica: ensine a receita ao Ferreiro na cabana dele e peça pela Prancheta.&r",
+]
+depende = ["ferro"]
+tarefas = ["item soberania:peca_de_mestre 2"]
+premios = ["xp 50", "item create:andesite_alloy 32"]
+
+[[q]]
+nome = "duas_familias"
+ramo = "Fio principal"
+titulo = "【Marco】 Duas famílias"
+sub = "Fábrica é teimosia com telhado"
+texto = [
+  "Existem muitas famílias de máquina neste mundo, e cada uma resolve quase tudo do seu jeito. Você não precisa de todas. Precisa de &eduas&r que se completem.",
+  "",
+  "Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé.",
+]
+depende = ["fam_mekanism", "fam_engenharia", "fam_enderio", "fam_pressao", "fam_quimica"]
+minimo = 2
+tarefas = ["marcar O reino tem fábrica"]
+premios = ["xp 100", "item soberania:peca_de_mestre", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "energia"
+ramo = "Fio principal"
+titulo = "【Marco】 Energia do reino"
+sub = "Haja luz, e que ela não caia no meio do jantar"
+texto = [
+  "Máquina parada é estátua. Ponha &eum gerador&r para trabalhar, seja de água, calor ou eixo, e leve a energia por cabo até onde ela é usada.",
+  "",
+  "&7Dica: comece pequeno e guarde sobra. Rede que vive no limite apaga na pior noite.&r",
+]
+depende = ["ger_calor", "ger_alternador", "ger_direto", "ger_dinamo"]
+minimo = 1
+tarefas = ["item pipez:energy_pipe 8 | Oito Tubos de Energia"]
+premios = ["xp 75", "item minecraft:redstone_block 8", "trouxa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "sigilo"
+ramo = "Fio principal"
+titulo = "【Marco】 Sigilo Arcano"
+sub = "O ferro abre a porta. Isto abre a outra"
+texto = [
+  "O &bSigilo Arcano&r é para a magia o que a Peça de Mestre é para a máquina. Leva Essência Arcana, lápis-lazúli, papel e um cristal médio.",
+  "",
+  "Faça um à mão, ou suba um &bFeiticeiro&r ao nível 2 e deixe que ele escreva por você.",
+  "",
+  "&7Dica: Essência Arcana cai de magos e enche os baús das torres deles.&r",
+]
+depende = ["ferro"]
+tarefas = ["item soberania:sigilo_arcano"]
+premios = ["xp 75", "item irons_spellbooks:arcane_essence 8", "trouxa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "dimensao"
+ramo = "Fio principal"
+titulo = "【Marco】 Outro céu"
+sub = "O reino tem fronteira. Você, não"
+texto = [
+  "Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história.",
+]
+depende = ["alem_aether", "alem_submundo", "alem_colmeia", "alem_estrelas"]
+minimo = 1
+tarefas = ["marcar Eu vi com meus olhos"]
+premios = ["xp 75", "item minecraft:ender_pearl 8", "trouxa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "prefeitura_4"
+ramo = "Fio principal"
+titulo = "【Marco】 Prefeitura 4"
+sub = "Agora com sala de espera"
+texto = [
+  "Suba a &bPrefeitura ao nível 4&r. O Construtor precisa estar no nível 4 antes dela, e a lista de material não é gentil.",
+  "",
+  "Em troca o reino comporta mais gente, e mais gente é tudo o que você vai precisar na próxima era.",
+  "",
+  "&7Dica: deixe o Armazém cheio de pedra, tábua e vidro antes de encomendar a obra.&r",
+]
+depende = ["vinte_cinco"]
+tarefas = ["avanco soberania:era2/prefeitura_4 | Prefeitura no nível 4"]
+premios = ["xp 150", "item minecraft:diamond 6", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "dois_chefes"
+ramo = "Fio principal"
+titulo = "【Marco】 Dois a menos"
+sub = "O bairro ficou mais calmo"
+texto = [
+  "Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver.",
+]
+depende = ["naga", "lich", "wroughtnaut", "frostmaw", "monstruosidade"]
+minimo = 2
+tarefas = ["marcar Dois troféus na parede"]
+premios = ["xp 125", "item minecraft:golden_apple 4", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "porta"
+ramo = "Fio principal"
+titulo = "【Marco】 O Portão"
+sub = "Do outro lado não tem parafuso"
+texto = [
+  "Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada.",
+  "",
+  "Feche as seis metas e a &6Era III: Mana&r se abre. Ferro move um reino. O que vem agora o transforma.",
+  "",
+  "&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r",
+]
+depende = ["duas_familias", "energia", "sigilo", "dimensao", "prefeitura_4", "dois_chefes"]
+tarefas = ["marcar Abrir o Portão"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
+forma = "gear"
+tamanho = 2.0
+
+# ── Reino ──
+[[q]]
+nome = "mineiro"
+ramo = "Reino"
+titulo = "[Reino] Mina"
+sub = "Ele desce para você não descer"
+texto = [
+  "Fábrica come minério todo dia. A &bMina&r põe um cidadão para cavar andar por andar, e o Armazém recebe tudo.",
+  "",
+  "Construa uma. Escolha o lugar com calma: o buraco fica.",
+]
+depende = ["ferro"]
+tarefas = ["avanco minecolonies:production/build_miner"]
+premios = ["xp 40", "item minecraft:iron_pickaxe"]
+
+[[q]]
+nome = "fundicao"
+ramo = "Reino"
+titulo = "[Reino] Fundição"
+sub = "O cheiro do progresso"
+texto = [
+  "O &bFundidor&r transforma o que o mineiro traz em lingote, sem ocupar o seu forno. No nível 3 ele rende mais por minério.",
+  "",
+  "Construa a Fundição.",
+]
+depende = ["mineiro"]
+tarefas = ["avanco minecolonies:production/build_smeltery"]
+premios = ["xp 50", "item minecraft:coal_block 8"]
+
+[[q]]
+nome = "vinte_cinco"
+ramo = "Reino"
+titulo = "[Reino] Vinte e cinco almas"
+sub = "Alguém abriu uma padaria sem te avisar"
+texto = [
+  "Chegue a &e25 cidadãos&r. Isso pede casa, comida variada e um motivo para ficar.",
+  "",
+  "&7Dica: criança só nasce se houver cama sobrando. Construa antes de precisar.&r",
+]
+depende = ["mineiro"]
+tarefas = ["avanco minecolonies:minecolonies/colony_population_25"]
+premios = ["xp 75", "item minecraft:white_bed 4", "trouxa"]
+forma = "diamond"
+
+[[q]]
+nome = "quartel"
+ramo = "Reino"
+titulo = "[Reino] Quartel"
+sub = "Guarda sozinho é só um homem com frio"
+texto = [
+  "O &bQuartel&r abriga guardas em quatro torres e transforma vigia em tropa. Ele pede uma Peça de Mestre, e vale cada martelada.",
+  "",
+  "Construa um.",
+]
+depende = ["vinte_cinco", "peca_de_mestre"]
+tarefas = ["avanco minecolonies:military/build_barracks"]
+premios = ["xp 75", "item minecraft:iron_chestplate 2", "item minecraft:iron_sword 2"]
+opcional = true
+
+[[q]]
+nome = "oito_guardas"
+ramo = "Reino"
+titulo = "[Reino] Oito lanças"
+sub = "Dá para fazer uma fila bonita"
+texto = [
+  "Tenha &e8 guardas&r em serviço. Misture cavaleiro com arqueiro: um segura, o outro resolve.",
+  "",
+  "A caçada deste capítulo fica mais leve quando alguém cuida da casa.",
+]
+depende = ["quartel"]
+tarefas = ["avanco minecolonies:military/army_8"]
+premios = ["xp 100", "item minecraft:shield 4", "trouxa"]
+opcional = true
+
+# ── Fábrica: cinco portas de entrada, duas bastam ──
+[[q]]
+nome = "fam_mekanism"
+ramo = "Fábrica"
+titulo = "[Ferro] Infusor Metalúrgico"
+sub = "Família Mekanism"
+texto = [
+  "O &bInfusor Metalúrgico&r é a porta do &bMekanism&r: aço, circuitos e máquinas que dobram o que cada minério rende. Lá na frente, triplicam.",
+  "",
+  "Escolha esta se o seu problema é falta de metal.",
+]
+depende = ["peca_de_mestre"]
+tarefas = ["item mekanism:metallurgic_infuser"]
+premios = ["xp 60", "item mekanism:ingot_osmium 16"]
+opcional = true
+
+[[q]]
+nome = "circuito"
+ramo = "Fábrica"
+titulo = "[Ferro] Circuito e carcaça"
+sub = "O corpo e o cérebro"
+texto = [
+  "Faça &e4 Circuitos de Controle Básicos&r e uma &bCarcaça de Aço&r no caminho que o Infusor abriu. Quase toda máquina da família começa com esses dois.",
+]
+depende = ["fam_mekanism"]
+tarefas = ["item mekanism:basic_control_circuit 4", "item mekanism:steel_casing"]
+premios = ["xp 60", "item minecraft:redstone 32"]
+opcional = true
+
+[[q]]
+nome = "enriquecer"
+ramo = "Fábrica"
+titulo = "[Ferro] Um vira dois"
+sub = "Matemática que o Ferreiro aprova"
+texto = [
+  "A &bCâmara de Enriquecimento&r tira dois pós de cada minério. O mineiro continua cavando igual, e o Armazém enche em dobro.",
+]
+depende = ["circuito"]
+tarefas = ["item mekanism:enrichment_chamber"]
+premios = ["xp 75", "item minecraft:raw_iron_block 4", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "fam_engenharia"
+ramo = "Fábrica"
+titulo = "[Ferro] Bancada do Engenheiro"
+sub = "Família Immersive Engineering"
+texto = [
+  "A &bBancada do Engenheiro&r abre o &bImmersive Engineering&r: moinho, forno de coque e estruturas de metal do tamanho de uma casa.",
+  "",
+  "Escolha esta se quer que o reino pareça uma cidade industrial de verdade.",
+]
+depende = ["peca_de_mestre"]
+tarefas = ["item immersiveengineering:workbench"]
+premios = ["xp 60", "item immersiveengineering:treated_wood_horizontal 32"]
+opcional = true
+
+[[q]]
+nome = "coque"
+ramo = "Fábrica"
+titulo = "[Ferro] Forno de coque"
+sub = "Carvão que fez faculdade"
+texto = [
+  "Faça &e27 Tijolos de Coque&r, empilhe num cubo de três por três e bata nele com o Martelo do Engenheiro. O forno troca carvão por &bcoque&r, que queima o dobro e vira aço, e ainda solta creosoto para tratar madeira.",
+]
+depende = ["fam_engenharia"]
+tarefas = ["item immersiveengineering:cokebrick 27", "item immersiveengineering:hammer"]
+premios = ["xp 60", "item minecraft:coal_block 8"]
+opcional = true
+
+[[q]]
+nome = "fam_enderio"
+ramo = "Fábrica"
+titulo = "[Ferro] Fundidora de Ligas"
+sub = "Família Ender IO"
+texto = [
+  "A &bFundidora de Ligas&r mistura metais que não queriam se misturar. É a entrada do &bEnder IO&r, a família dos cabos discretos e das máquinas compactas.",
+  "",
+  "Escolha esta se o seu problema é fio passando no meio da sala.",
+]
+depende = ["peca_de_mestre"]
+tarefas = ["item enderio:alloy_smelter"]
+premios = ["xp 60", "item minecraft:quartz 16"]
+opcional = true
+
+[[q]]
+nome = "fam_pressao"
+ramo = "Fábrica"
+titulo = "[Ferro] Válvula de pressão"
+sub = "Família PneumaticCraft"
+texto = [
+  "Aqui a força não é elétrica, é &bar comprimido&r. A &bVálvula&r fecha a Câmara de Pressão, onde nascem plástico, circuitos e drones que trabalham por você.",
+  "",
+  "Escolha esta se gosta de máquina que apita antes de explodir.",
+  "",
+  "&7Dica: respeite o manômetro. O amarelo é aviso, o vermelho é obra nova.&r",
+]
+depende = ["peca_de_mestre"]
+tarefas = ["item pneumaticcraft:pressure_chamber_valve"]
+premios = ["xp 60", "item pneumaticcraft:ingot_iron_compressed 16"]
+opcional = true
+
+[[q]]
+nome = "fam_quimica"
+ramo = "Fábrica"
+titulo = "[Ferro] Câmara de Dissolução"
+sub = "Família Industrial Foregoing"
+texto = [
+  "Látex vira plástico, plástico vira máquina, máquina cuida de &bplantação e rebanho&r. A &bCâmara de Dissolução&r é onde o &bIndustrial Foregoing&r fica sério.",
+  "",
+  "Escolha esta se o seu problema é gente demais para alimentar.",
+]
+depende = ["peca_de_mestre"]
+tarefas = ["item industrialforegoing:dissolution_chamber"]
+premios = ["xp 60", "item minecraft:bone_meal 64"]
+opcional = true
+
+# ── Energia: um basta ──
+[[q]]
+nome = "ger_direto"
+ramo = "Energia"
+titulo = "[Ferro] Gerador a carvão"
+sub = "Simples, quente e honesto"
+texto = [
+  "O gerador do &bJust Dire Things&r queima carvão e entrega energia, sem multibloco nem mistério. Ele pede lingotes de ferricore e dois cristais fracos de monstro.",
+  "",
+  "É o jeito mais direto de acender a primeira lâmpada.",
+]
+depende = ["ferro"]
+tarefas = ["item justdirethings:generatort1"]
+premios = ["xp 50", "item minecraft:coal 64"]
+opcional = true
+
+[[q]]
+nome = "ger_calor"
+ramo = "Energia"
+titulo = "[Ferro] Gerador de Calor"
+sub = "Lava também paga conta"
+texto = [
+  "O &bGerador de Calor&r tira energia de lava encostada nele, e de graça. Queimando combustível, tira mais.",
+  "",
+  "&7Dica: uma poça de lava no porão resolve a primeira fábrica inteira. Avise os cidadãos.&r",
+]
+depende = ["fam_mekanism"]
+tarefas = ["item mekanismgenerators:heat_generator"]
+premios = ["xp 50", "item minecraft:lava_bucket"]
+opcional = true
+
+[[q]]
+nome = "ger_alternador"
+ramo = "Energia"
+titulo = "[Ferro] Alternador"
+sub = "A roda d'água arranjou outro emprego"
+texto = [
+  "O &bAlternador&r transforma o giro do Create em eletricidade. Tudo o que você montou com eixo e engrenagem desde a Era 0 passa a alimentar as máquinas novas.",
+  "",
+  "Ele se monta em &bFabricadores Mecânicos&r e pede um cristal médio de monstro.",
+]
+depende = ["ferro"]
+tarefas = ["item createaddition:alternator"]
+premios = ["xp 60", "item create:shaft 32"]
+opcional = true
+
+[[q]]
+nome = "ger_dinamo"
+ramo = "Energia"
+titulo = "[Ferro] Dínamo e roda"
+sub = "O rio trabalha de noite"
+texto = [
+  "Um &bDínamo Cinético&r mais uma &bRoda d'Água&r do Immersive Engineering, e o rio paga a conta de luz.",
+  "",
+  "&7Dica: até três rodas cabem no mesmo eixo. Água caindo empurra mais que água passando.&r",
+]
+depende = ["fam_engenharia"]
+tarefas = ["item immersiveengineering:dynamo", "item immersiveengineering:watermill"]
+premios = ["xp 60", "item immersiveengineering:wirecoil_copper 8"]
+opcional = true
+
+# ── Além: uma terra basta ──
+[[q]]
+nome = "alem_aether"
+ramo = "Além"
+titulo = "[Mundo] Aether"
+sub = "Olhe para baixo só uma vez"
+texto = [
+  "Moldura de &bpedra luminosa&r, igual à do Nether, e um &ebalde de água&r no meio. Do outro lado, ilhas no céu, bichos alados e masmorras de três metais.",
+  "",
+  "&7Dica: cair de lá te devolve ao mundo de cima, com toda a altura incluída. Leve paraquedas ou reza.&r",
+]
+depende = ["ferro"]
+tarefas = ["dimensao aether:the_aether"]
+premios = ["xp 60", "item minecraft:feather 16"]
+opcional = true
+
+[[q]]
+nome = "alem_submundo"
+ramo = "Além"
+titulo = "[Mundo] Undergarden"
+sub = "O porão tem porão"
+texto = [
+  "Faça uma moldura de &btijolos de pedra&r e use nela o &bCatalisador&r, que leva cobre, pedra e uma pérola do End.",
+  "",
+  "Embaixo há uma floresta que nunca viu sol, metais próprios e moradores que acham você colorido demais.",
+]
+depende = ["ferro"]
+tarefas = ["dimensao undergarden:undergarden"]
+premios = ["xp 60", "item minecraft:glow_berries 16"]
+opcional = true
+
+[[q]]
+nome = "alem_colmeia"
+ramo = "Além"
+titulo = "[Mundo] Bumblezone"
+sub = "Tire os sapatos, o chão é mel"
+texto = [
+  "Jogue uma &bPérola do End&r numa &bcolmeia&r. É isso. Você entra numa terra inteira de abelhas, mel e boas maneiras.",
+  "",
+  "&7Dica: não roube mel na casa delas. A rainha tem memória longa e ferrão curto.&r",
+]
+depende = ["ferro"]
+tarefas = ["dimensao the_bumblezone:the_bumblezone"]
+premios = ["xp 60", "item minecraft:honey_bottle 8"]
+opcional = true
+
+[[q]]
+nome = "alem_estrelas"
+ramo = "Além"
+titulo = "[Mundo] Eternal Starlight"
+sub = "Onde a noite não pede licença"
+texto = [
+  "Uma terra de luz de estrela, com chefes próprios e caminho mais longo que os outros: a passagem usa &bPedra do Vazio Cinzelada&r e o &bOrbe da Profecia&r.",
+  "",
+  "Deixe esta para quando as outras parecerem fáceis.",
+]
+depende = ["ferro"]
+tarefas = ["dimensao eternal_starlight:starlight"]
+premios = ["xp 100", "item minecraft:amethyst_shard 16", "trouxa"]
+opcional = true
+
+# ── Caçada: dois bastam ──
+[[q]]
+nome = "naga"
+ramo = "Caçada"
+titulo = "[Caçada] Naga"
+sub = "Comprida, brava e apaixonada por jardins"
+texto = [
+  "Na &bFloresta do Crepúsculo&r, procure um pátio de pedra cercado por muro baixo. A &bNaga&r corre em círculos e quebra o que encosta.",
+  "",
+  "É a primeira porta daquela terra: sem a escama dela, o resto da floresta não te deixa entrar.",
+  "",
+  "&7Dica: ela perde o rumo quando bate num escudo. Bata nela nessa hora.&r",
+]
+depende = ["ferro", "era1:crepusculo"]
+tarefas = ["avanco twilightforest:progress_naga"]
+premios = ["xp 75", "item minecraft:golden_apple 2"]
+opcional = true
+
+[[q]]
+nome = "lich"
+ramo = "Caçada"
+titulo = "[Caçada] O Lich"
+sub = "Ele mora na cobertura"
+texto = [
+  "A &bTorre do Lich&r se vê de longe. Suba, limpe os andares e vá até o topo.",
+  "",
+  "Ele começa atrás de escudos que espada nenhuma fura: &erebata os projéteis dele de volta&r. Depois é briga comum, contra alguém que já morreu uma vez e não gostou.",
+]
+depende = ["naga"]
+tarefas = ["avanco twilightforest:progress_lich"]
+premios = ["xp 100", "item minecraft:book 16", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "wroughtnaut"
+ramo = "Caçada"
+titulo = "[Caçada] Ferrous Wroughtnaut"
+sub = "A armadura não está vazia"
+texto = [
+  "Numa câmara fechada, bem fundo, uma armadura espera ajoelhada. Ela acorda quando você chega perto, e o machado dela decide discussões.",
+  "",
+  "De frente nada entra. Espere o golpe pesado e acerte &epelas costas&r enquanto ela puxa o machado do chão.",
+  "",
+  "&7Dica: a Bússola do Explorador aponta para a câmara.&r",
+]
+depende = ["ferro"]
+tarefas = ["avanco mowziesmobs:kill_ferrous_wroughtnaut"]
+premios = ["xp 100", "item minecraft:iron_block 4", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "frostmaw"
+ramo = "Caçada"
+titulo = "[Caçada] Frostmaw"
+sub = "Não acorde quem dorme na neve"
+texto = [
+  "Nas terras geladas dorme um monte de pelo do tamanho de uma casa, abraçado num &bcristal de gelo&r. Dá para levar o cristal e correr. Muita gente tentou.",
+  "",
+  "Derrote o &bFrostmaw&r. Leve fogo e não fique parado na frente do sopro.",
+]
+depende = ["ferro"]
+tarefas = ["avanco mowziesmobs:kill_frostmaw"]
+premios = ["xp 100", "item minecraft:blue_ice 8", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "monstruosidade"
+ramo = "Caçada"
+titulo = "[Caçada] Monstruosidade de Netherita"
+sub = "Uma máquina de guerra que ninguém desligou"
+texto = [
+  "No Nether, dentro da &bForja das Almas&r, há uma coisa de metal, magma e rancor. É a luta mais dura deste capítulo.",
+  "",
+  "Quem volta traz matéria-prima para equipamento de outra era. Vá em grupo, com resistência a fogo e um Obelisco perto do portal.",
+]
+depende = ["ferro", "era1:nether"]
+tarefas = ["avanco cataclysm:kill_monstrosity"]
+premios = ["xp 200", "item minecraft:netherite_scrap 4", "bolsa"]
+opcional = true
+
+# ── Magia de entrada ──
+[[q]]
+nome = "essencia"
+ramo = "Magia"
+titulo = "[Mana] Essência Arcana"
+sub = "O pó que sobra de quem sabia demais"
+texto = [
+  "Junte &e8 Essências Arcanas&r. Magos errantes, torres e bibliotecas em ruína guardam o bastante.",
+  "",
+  "Quatro vão para o Sigilo. As outras você vai agradecer por ter.",
+]
+depende = ["ferro"]
+tarefas = ["item irons_spellbooks:arcane_essence 8"]
+sem_receita = "magos e baús de torre"
+premios = ["xp 50", "item minecraft:lapis_lazuli 16"]
+opcional = true
+
+[[q]]
+nome = "livro_de_aprendiz"
+ramo = "Magia"
+titulo = "[Mana] Livro de Aprendiz"
+sub = "O novato ficou no volume um"
+texto = [
+  "Gaste um Sigilo no &bLivro de Feitiços de Aprendiz&r. Ele aceita glifos mais fortes e aguenta frases mais longas.",
+  "",
+  "É a escola do &bArs Nouveau&r passando de curiosidade a ofício.",
+]
+depende = ["sigilo"]
+tarefas = ["item ars_nouveau:apprentice_spell_book"]
+premios = ["xp 75", "item ars_nouveau:source_gem 16", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "infusor_de_sangue"
+ramo = "Magia"
+titulo = "[Mana] Infusor de Sangue"
+sub = "Pergunte menos, limpe mais"
+texto = [
+  "O outro jeito de gastar um Sigilo. O &bInfusor de Sangue&r é a entrada do &bEvilCraft&r, onde a tinta é vermelha e o livro não tem capítulo de ética.",
+]
+depende = ["sigilo"]
+tarefas = ["item evilcraft:blood_infuser"]
+premios = ["xp 75", "item minecraft:glass_bottle 16"]
+opcional = true

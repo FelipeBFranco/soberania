@@ -1,8 +1,8 @@
 """Pega arquivo quebrado antes de entrar na main (roda em todo pull request). Uso: python -I tools/validar_pack.py
 
-Confere: índice do packwiz em dia, JSON e TOML válidos, mods sem repetição, sintaxe do KubeJS, nada de sonda de teste nem jar no repositório.
+Confere: índice do packwiz em dia, JSON e TOML válidos, mods sem repetição, sintaxe do KubeJS, quests iguais à fonte, nada de sonda de teste nem jar no repositório.
 """
-import glob, hashlib, json, os, shutil, subprocess, sys, tomllib
+import glob, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 sys.stdout.reconfigure(encoding='utf-8')
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 erros = []
@@ -38,6 +38,18 @@ if node := shutil.which('node'):
             r = subprocess.run([node, '--check', f], capture_output=True, text=True, encoding='utf-8')
             if r.returncode: erros.append(f'{f}: {r.stderr.strip().splitlines()[0]} {[l for l in r.stderr.splitlines() if "Error" in l][:1]}')
 else: print('aviso: node não encontrado, sintaxe do KubeJS não conferida')
+
+for cmd in (['tools/gerar_quests.py', '--conferir'], ['tools/ftbquests_lang.py', '--conferir']):
+    r = subprocess.run([sys.executable, '-I', *cmd], capture_output=True, text=True, encoding='utf-8')
+    if r.returncode: erros.append(f'{cmd[0]}: {(r.stdout + r.stderr).strip()}; rode python -I tools/gerar_quests.py')
+ids = {}
+for f in glob.glob('config/ftbquests/quests/chapters/*.snbt'):
+    t = open(f, encoding='utf-8').read()
+    for i in re.findall(r'\bid: "([0-9A-F]{16})"', t):
+        if i in ids: erros.append(f'{f}: id {i} repetido (também em {ids[i]})')
+        ids[i] = f
+    for a in set(re.findall(r'advancement: "soberania:([^"]+)"', t)):
+        if not os.path.exists(f'config/openloader/packs/soberania-data/data/soberania/advancement/{a}.json'): erros.append(f'{f}: avanço soberania:{a} não existe')
 
 print(*(f'ERRO  {e}' for e in erros), sep='\n')
 print(f'{len(rastreados)} arquivos, {len(indice)} no índice, {len(jars)} mods: ' + (f'{len(erros)} erro(s)' if erros else 'tudo certo'))

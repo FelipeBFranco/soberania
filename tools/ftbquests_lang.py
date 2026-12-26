@@ -8,6 +8,7 @@ ponte. Rode depois de editar qualquer capítulo:
     python -I tools/ftbquests_lang.py
 """
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "config" / "ftbquests" / "quests"
@@ -107,5 +108,10 @@ for key in sorted(out):
 lines.append("}")
 dest = ROOT / "lang" / "pt_br.snbt"
 dest.parent.mkdir(exist_ok=True)
-dest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+novo = "\n".join(lines) + "\n"
+if "--conferir" in sys.argv:
+    if not dest.exists() or dest.read_text(encoding="utf-8") != novo:
+        sys.exit("lang/pt_br.snbt desatualizado; rode python -I tools/ftbquests_lang.py")
+    sys.exit()
+dest.write_text(novo, encoding="utf-8", newline="\n")
 print(f"{len(out)} chaves -> {dest}")

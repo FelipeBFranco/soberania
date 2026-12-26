@@ -1,0 +1,37 @@
+# Quests: fonte por capítulo
+
+Um arquivo TOML por capítulo. `tools/gerar_quests.py` gera o SNBT e o lang; `tools/validar_quests.py` confere. Nunca edite o SNBT gerado nem copie quest da instância do jogo.
+As Eras 0 e I e a Grande Sábia ainda são SNBT escrito à mão; os nomes delas para `depende` estão em `externas.json`.
+
+```toml
+titulo = "Create"
+grupo = "pilares"            # eras | pilares | tensura | ajuda
+icone = "create:cogwheel"
+ordem = 10
+prefixo = "20"               # 2 dígitos hexadecimais, um por capítulo, nunca muda
+era = 1                      # era em que o capítulo abre; o validador avisa se pedir componente de era posterior
+modo = "flexible"            # opcional; capítulos de mod usam flexible, história não usa
+
+[[q]]
+nome = "liga"                # curto, sem acento, NUNCA muda depois de publicado (é a chave do id)
+ramo = "Primeiros passos"    # quests do mesmo ramo formam uma árvore; ramos ficam lado a lado
+titulo = "Liga de andesito"
+sub = "Nem tudo que brilha é ferro"
+texto = [
+  "O que fazer.",
+  "",
+  "Por que importa ao reino, ou para onde vai depois.",
+  "",
+  "&7Dica: detalhe prático.&r",
+]
+depende = ["era0:liga_andesito"]   # nome do mesmo capítulo, "capitulo:nome" ou nome de externas.json
+tarefas = ["item create:andesite_alloy 16"]
+premios = ["xp 50", "item minecolonies:blockhutsawmill"]
+# opcionais: minimo = 2 (quantas dependências bastam), forma = "gear|hexagon|diamond|pentagon", tamanho = 1.5, icone = "mod:item",
+# opcional = true, escondida = true (só aparece com as dependências completas), so_quando_abrir = true, sem_receita = "de onde vem", x = 0.0, y = 0.0
+```
+
+Tarefas: `item id [n]` (ter) · `consome id [n]` (entregar) · `avanco id` · `mata entidade [n]` · `dimensao id` · `bioma id` · `estrutura id` · `marcar Texto do botão` · `ep n` · `habilidade id [LEARNT|MASTERED]` · `raca id` · `guilda`. Com ` | Título` no fim, a tarefa ganha título próprio.
+Prêmios: `xp n` (pontos, não níveis: 50 é uma quest comum, 100 uma de marco) · `item id [n]` · `ep n` · `trouxa` · `bolsa` · `dadiva` (tabelas sorteadas, só em marco).
+
+Regras de texto: pt-BR, segunda pessoa, curto e direto, com humor seco; `&e` tecla ou ação, `&b` conceito, `&6` marco, `&7Dica: …&r` no fim; toda cor fecha com `&r`. Uma quest diz o que fazer, por que importa ao reino e para onde vai. Nada copiado de outro pack ou do guia do mod.

@@ -146,6 +146,20 @@ briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, 
 Mundo criado antes da 0.17 não ganha a cidade sozinho. Quem tem comandos liberados pode erguer uma com
 `/soberania capital fundar`; faça uma cópia do mundo antes.
 
+## O mundo em volta
+
+Outras nações vivem longe da sua: casam, brigam, enriquecem e caem, você participando ou não. As notícias chegam pelo chat, com a
+marca **[Mundo]**. Para ver todas, digite `/soberania mundo` ou pergunte ao rei, ao cambista ou ao Caio das Rotas.
+
+- **Emissário:** quando a sua colônia cresce, uma nação manda alguém até a **Prefeitura**. Ele propõe comércio, aliança, tributo
+  ou paz. Quem responde é o dono da colônia ou um oficial. Sem resposta em três dias, ele vai embora, e a corte dele não gosta.
+- **Cargas:** com tratado, o emissário fica. Ele leva 64 do que falta na terra dele e paga na **moeda de lá**, que só serve para
+  comprar dele ou para trocar no cambista da Capital. O valor muda com a sorte da nação. A viagem leva dias, e às vezes há bandidos.
+- **Palavra tem peso:** cada nação lembra do que você fez. Aliar-se a uma incomoda as inimigas dela.
+- **Guerra:** nação com rancor pode atacar, com aviso no chat e chegada ao cair da noite. Só colônia já crescida é atacada, no máximo
+  uma vez a cada duas semanas do jogo. Os invasores arrombam portas, mas não quebram a construção.
+- **O tempo da sua colônia só corre com ela acordada.** Ninguém ataca quem está fora do jogo.
+
 ## Dragões
 
 Há dois tipos, e eles não se misturam:

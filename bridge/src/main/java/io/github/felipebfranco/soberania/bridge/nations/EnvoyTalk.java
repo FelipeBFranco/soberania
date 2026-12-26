@@ -65,7 +65,7 @@ public final class EnvoyTalk {
 
     private static void start(Scene s) {
         if (!Nations.governs(s.player, s.colony)) {
-            s.say("Trago palavras de " + s.nation.ruler + " para quem governa " + s.host.name + ". Você não é essa pessoa, é?",
+            s.say("Trago palavras " + of(s.nation.ruler) + " para quem governa " + s.host.name + ". Você não é essa pessoa, é?",
                 choice("O que se passa no mundo?", EnvoyTalk::world), BYE);
             return;
         }
@@ -78,7 +78,7 @@ public final class EnvoyTalk {
     // Proposals.
 
     private static void propose(Scene s, Proposal proposal) {
-        String greeting = "Venho em nome de " + s.nation.ruler + ", da " + s.nation.house + ", que reina em " + s.nation.name + ". ";
+        String greeting = "Venho em nome " + of(s.nation.ruler) + ", da " + s.nation.house + ", que reina em " + s.nation.name + ". ";
         String coins = proposal.amount() + (proposal.amount() == 1 ? " moeda de prata" : " moedas de prata");
         String text = switch (proposal.kind()) {
             case TRADE -> greeting + "Vimos fumaça de chaminé onde antes só havia mato. Propomos um tratado de comércio: suas cargas chegam a nós, e as nossas a vocês.";
@@ -87,9 +87,13 @@ public final class EnvoyTalk {
             case PEACE -> greeting + "Isto já custou gente demais dos dois lados. Paguem " + coins + " pelos nossos mortos e teremos trinta dias de paz.";
         };
         boolean paid = proposal.amount() > 0;
-        s.say(text, choice(paid ? "Aqui estão as " + coins + "." : "Eu aceito.", now -> answer(now, proposal, true)),
-            choice(proposal.kind() == Proposal.Kind.TRIBUTE ? "Não pago nada." : "Não, obrigado.", now -> answer(now, proposal, false)),
-            Choice.close("Preciso pensar."));
+        List<Choice> choices = new ArrayList<>();
+        choices.add(choice(paid ? "Aqui estão as " + coins + "." : "Eu aceito.", now -> answer(now, proposal, true)));
+        choices.add(choice(proposal.kind() == Proposal.Kind.TRIBUTE ? "Não pago nada." : "Não, obrigado.", now -> answer(now, proposal, false)));
+        // An offer of alliance must not stand between the player and goods already on the road.
+        if (ColonyDiplomacy.hasTreaty(relation(s))) choices.add(choice("Antes, os nossos negócios.", EnvoyTalk::business));
+        choices.add(Choice.close("Preciso pensar."));
+        s.say(text, choices.toArray(Choice[]::new));
     }
 
     private static void answer(Scene s, Proposal proposal, boolean accepted) {
@@ -241,6 +245,13 @@ public final class EnvoyTalk {
         choices.add(BYE);
         NpcDialogue.showChoices(player, npc, none ? "Moeda de fora? Traga, que eu peso. O valor muda conforme a sorte de quem cunhou."
             : "Hoje pago isto. Amanhã, só o mundo sabe.", choices);
+    }
+
+    /** "da Rainha", "do Rei": a title takes its article. */
+    private static String of(String ruler) {
+        if (ruler.startsWith("Rainha ") || ruler.startsWith("Capitã ")) return "da " + ruler;
+        if (ruler.startsWith("Rei ") || ruler.startsWith("Capitão ")) return "do " + ruler;
+        return "de " + ruler;
     }
 
     // Goods and coins.

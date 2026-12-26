@@ -33,6 +33,17 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Destinos** (`destination/`): busca de estruturas em fatias de 12 ms por tick, para não travar o servidor, com mapa marcado e ponto no Xaero.
 - **Guilda** (`compat/GuildCompat`): o quadro do Tensura: Guild abre pelos nossos moradores; os contratos são os de `data/soberania/guild_tasks`.
 
+### Nações, emissários e moedas
+- **Simulação** (`nations/core/`): Java puro, um passo por dia do jogo, sem criatura nem chunk. `tools/nacoes/simular.sh` roda centenas de mundos
+  fora do jogo para conferir o equilíbrio. Fica salva em `data/soberania_nacoes.dat`.
+- **Povos e acontecimentos**: `data/<ns>/cultures/*.json` e `data/<ns>/world_events/*.json`.
+- **Colônias** entram como nações, com números lidos do MineColonies. Só as que têm gente por perto recebem visita, proposta ou ataque.
+- **Ataques** usam o próprio sistema de invasão do MineColonies (`setRaidNextNight`), que decide onde e se dá para chegar.
+- **Moeda**: um item só, `soberania:moeda_de_nacao`, com a nação guardada no componente `soberania:moeda_de`.
+- **Comando**: `/soberania mundo` abre a tela; `/soberania mundo passar <dias>` (nível 2) adianta o tempo das nações.
+- Desligar: `nacoes.ligadas` e `nacoes.noticias_no_chat` em `config/soberania_bridge-common.toml`.
+- **Terra de colônia** (`compat/ColonyLand`): quem não pode construir numa colônia também não pode reivindicar os chunks dela no FTB Chunks.
+
 ## Compilar
 Os jars dos mods não vão para o git. Antes do primeiro build, copie para `libs/` (da pasta `mods` de uma instalação do pack):
 MineColonies, Structurize, BlockUI, Domum Ornamentum, Tensura, Tensura: Guild, SmartBrainLib, GeckoLib, Architectury, FTB Chunks,

@@ -244,5 +244,6 @@
   "task.soberania.s_leviata.title": "Terror do oceano",
   "task.soberania.s_leviata.description": "As rotas do mar fecharam. Encontre o Leviatã no fundo e derrote-o.",
   "entity.soberania.npc": "Habitante da capital",
-  "item.soberania.moeda_de_nacao": "Moeda de nação"
+  "item.soberania.moeda_de_nacao": "Moeda de nação",
+  "soberania.terra_de_colonia": "Esta terra é da colônia de outra pessoa"
 }

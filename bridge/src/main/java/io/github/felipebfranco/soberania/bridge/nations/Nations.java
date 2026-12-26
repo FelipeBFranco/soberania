@@ -3,8 +3,6 @@ package io.github.felipebfranco.soberania.bridge.nations;
 import com.minecolonies.api.IMinecoloniesAPI;
 import com.minecolonies.api.colony.IColony;
 import com.minecolonies.api.colony.managers.interfaces.IRaiderManager;
-import com.minecolonies.api.eventbus.events.colony.ColonyCreatedModEvent;
-import com.minecolonies.api.eventbus.events.colony.ColonyDeletedModEvent;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalData;
@@ -26,7 +24,6 @@ import net.minecraft.world.entity.player.Player;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
-import net.neoforged.neoforge.server.ServerLifecycleHooks;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
@@ -34,32 +31,15 @@ import java.util.Comparator;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
-import java.util.function.Consumer;
 
 /** Moves the kingdoms along with the game's days and carries what they do into the world: news, envoys and raids. */
 public final class Nations {
     private static final long DAY = 24_000;
     private static final int FEWEST = 5;
     private static final int MOST_LINES = 3;
-    private static final int ENVOY_CHECK_TICKS = 100;
+    private static final int COLONY_CHECK_TICKS = 100;
 
     private Nations() {}
-
-    /** Once per game start: the colony mod's events live on its own bus. */
-    public static void listenToColonies() {
-        var bus = IMinecoloniesAPI.getInstance().getEventBus();
-        bus.subscribe(ColonyCreatedModEvent.class, event -> onServer(server -> syncColonies(server, NationData.of(server))));
-        bus.subscribe(ColonyDeletedModEvent.class, event -> onServer(server -> {
-            NationData data = NationData.of(server);
-            Nation nation = data.world.ofColony(event.getColony().getID());
-            if (nation != null) forget(data, nation);
-        }));
-    }
-
-    private static void onServer(Consumer<MinecraftServer> action) {
-        MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
-        if (server != null && BridgeConfig.NATIONS.get()) server.execute(() -> action.accept(server));
-    }
 
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {
@@ -90,7 +70,10 @@ public final class Nations {
             data.lastDay = today;
             data.setDirty();
         }
-        if (server.getTickCount() % ENVOY_CHECK_TICKS == 0) Envoys.keep(server, data);
+        if (server.getTickCount() % COLONY_CHECK_TICKS == 0) {
+            syncColonies(server, data);
+            Envoys.keep(server, data);
+        }
     }
 
     /** One day in the life of the world. */
@@ -117,7 +100,7 @@ public final class Nations {
         return IMinecoloniesAPI.getInstance().getColonyManager().getAllColonies().stream().filter(c -> c.getID() == nation.colony).findFirst().orElse(null);
     }
 
-    /** Every colony is a nation too. Its numbers are read from MineColonies, never invented. */
+    /** Every colony is a nation too. Its numbers are read from MineColonies, never invented. New and lost ones are noticed here. */
     private static void syncColonies(MinecraftServer server, NationData data) {
         Set<Integer> alive = new HashSet<>();
         for (IColony colony : IMinecoloniesAPI.getInstance().getColonyManager().getAllColonies()) {
@@ -128,6 +111,7 @@ public final class Nations {
                 data.diplomacy.founded(nation);
                 News news = new News(data.world.day, 3, "Uma bandeira nova subiu no mapa: " + nation.name + ". As casas antigas já mandaram perguntar de quem é.");
                 data.world.chronicle.add(news);
+                data.setDirty();
                 tell(server, List.of(news));
             }
             nation.name = colony.getName();
@@ -136,7 +120,6 @@ public final class Nations {
         for (Nation nation : List.copyOf(data.world.nations.values())) {
             if (nation.isPlayer() && !alive.contains(nation.colony)) forget(data, nation);
         }
-        data.setDirty();
     }
 
     private static void forget(NationData data, Nation nation) {
@@ -166,7 +149,7 @@ public final class Nations {
         if (colony == null || culture == null) return null;
         IRaiderManager raiders = colony.getRaiderManager();
         int amount = (int) Math.round(raiders.calculateRaiderAmount(raiders.getColonyRaidLevel()) * raid.strength());
-        if (!raiders.canRaid() || raiders.isRaided() || amount <= 0) return null;
+        if (!raiders.canRaid() || raiders.isRaided() || amount <= 0 || raiders.calculateSpawnLocation() == null) return null;
         raiders.setRaidNextNight(new IRaiderManager.RaidSettings(false, culture.raiders(), false, amount, null));
         Relation relation = data.world.between(attacker, target);
         String reason = relation.memories.stream().min(Comparator.comparingInt(Relation.Memory::value)).map(Relation.Memory::reason).orElse("velhas contas");

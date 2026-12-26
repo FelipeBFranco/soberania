@@ -1,2 +1,4 @@
 lang:pt_br
 darkMojangStudiosBackground:true
+renderDistance:10
+simulationDistance:8

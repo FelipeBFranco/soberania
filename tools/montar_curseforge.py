@@ -26,7 +26,7 @@ if '--sem-conferir' not in sys.argv:
 for r in [r for r in ruins if r[3] is None and links[r[0]]]: ruins.remove(r); arquivos.remove(r[:3]); fora.append((r[0], links[r[0]]))
 assert not ruins, f'arquivos que não batem no CurseForge: {ruins}'
 assert len({p for _, p, _ in arquivos}) == len(arquivos), 'projeto repetido'
-m = {'minecraft': {'version': campo(pack, 'minecraft'), 'modLoaders': [{'id': 'neoforge-' + campo(pack, 'neoforge'), 'primary': True}]}, 'manifestType': 'minecraftModpack', 'manifestVersion': 1,
+m = {'minecraft': {'version': campo(pack, 'minecraft'), 'modLoaders': [{'id': 'neoforge-' + campo(pack, 'neoforge'), 'primary': True}], 'recommendedRam': 10240}, 'manifestType': 'minecraftModpack', 'manifestVersion': 1,
      'name': campo(pack, 'name'), 'version': v, 'author': campo(pack, 'author'), 'files': [{'projectID': p, 'fileID': i, 'required': True} for _, p, i in arquivos], 'overrides': 'overrides', 'image': 'profileImage/soberania.png'}
 saida = f'soberania-{v}-curseforge.zip'
 with zipfile.ZipFile(saida, 'w', zipfile.ZIP_DEFLATED) as z:

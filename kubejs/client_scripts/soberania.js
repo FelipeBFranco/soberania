@@ -40,6 +40,16 @@ ItemEvents.modifyTooltips(event => {
     '§8Abre o que há de maior em cada pilar.'
   ])
 
+  ;[['do_reino', 'Prova de que há casa, povo e guarda.'], ['de_ferro', 'Prova de que o reino trabalha enquanto dorme.'],
+    ['de_mana', 'Prova de que a magia aqui tem escola.'], ['dos_mundos', 'Prova de que a fronteira passou do mapa.']].forEach(r => event.add('soberania:regalia_' + r[0], [
+    '§7' + r[1],
+    '§8Só o capítulo A Coroa entrega. São três de cada família.'
+  ]))
+  event.add('soberania:coroa_de_ferro_e_mana', [
+    '§7Não dá poder nenhum. Conta que você já tinha.',
+    '§8Doze Regalias, um Coração do Reino e muita gente.'
+  ])
+
   event.add('soberania:livro_da_soberania', [
     '§7Por onde começar, o que fazer e aonde chegar.',
     '§8Clique com o botão direito para abrir.'
@@ -78,4 +88,8 @@ RecipeViewerEvents.addInformation('item', event => {
     'Abre o Controlador ME, a Mineradora Digital, o reator de fusão e o livro de Arquimago.',
     'Só o primeiro Controlador ME gasta um.'
   ])
+  ;['do_reino', 'de_ferro', 'de_mana', 'dos_mundos'].forEach(r => event.add('soberania:regalia_' + r, [
+    'Prêmio de quest, no capítulo A Coroa.',
+    'São três de cada família. Doze viram a Coroa de Ferro e Mana.'
+  ]))
 })

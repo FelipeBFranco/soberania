@@ -16,6 +16,10 @@ StartupEvents.registry('item', event => {
   event.create('soberania:sigilo_arcano').maxStackSize(64).rarity('uncommon')
   event.create('soberania:coracao_do_reino').maxStackSize(16).rarity('epic').glow(true).fireResistant(true)
 
+  // Objetivo final (capítulo A Coroa): 12 Regalias, só como prêmio de quest, viram a Coroa. Receita em server_scripts/coroa.js.
+  ;['do_reino', 'de_ferro', 'de_mana', 'dos_mundos'].forEach(f => event.create('soberania:regalia_' + f).maxStackSize(16).rarity('rare').fireResistant(true))
+  event.create('soberania:coroa_de_ferro_e_mana').maxStackSize(1).rarity('epic').glow(true).fireResistant(true)
+
   // Livro do pack (conteúdo em tools/gerar_livro.py): abre a tela do Modonomicon.
   event.create('soberania:livro_da_soberania').maxStackSize(1).rarity('rare').fireResistant(true)
     .use((level, player, hand) => {
@@ -38,7 +42,8 @@ StartupEvents.registry('item', event => {
 StartupEvents.registry('creative_mode_tab', event => {
   event.create('soberania:itens').displayName(Text.of('Soberania')).icon(() => 'soberania:coracao_do_reino').content(() => [
     'soberania:livro_da_soberania', 'soberania:ampulheta_do_renascimento', 'soberania:selo_de_vassalagem',
-    'soberania:peca_de_mestre', 'soberania:sigilo_arcano', 'soberania:coracao_do_reino'
+    'soberania:peca_de_mestre', 'soberania:sigilo_arcano', 'soberania:coracao_do_reino',
+    'soberania:regalia_do_reino', 'soberania:regalia_de_ferro', 'soberania:regalia_de_mana', 'soberania:regalia_dos_mundos', 'soberania:coroa_de_ferro_e_mana'
   ])
 })
 StartupEvents.modifyCreativeTab('kubejs:tab', event => event.remove('@soberania'))

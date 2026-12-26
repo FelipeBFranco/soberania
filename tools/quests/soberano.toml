@@ -1,0 +1,169 @@
+titulo = "Soberano"
+grupo = "tensura"
+icone = "tensura:hihiirokane_long_sword"
+ordem = 110
+prefixo = "3B"
+era = 4
+modo = "flexible"
+
+# Era IV pelo texto: a Porta III é de outro capítulo, então aqui a entrada é "desperto e Rank S".
+
+# ── O último degrau ──
+[[q]]
+nome = "calamidade"
+ramo = "O último degrau"
+titulo = "&6Especial S&r"
+sub = "Acabaram as letras"
+texto = [
+  "&e800.000 EP&r. Não há rank depois deste, só silêncio e uns poucos nomes.",
+  "",
+  "Esta é a trilha da &6Era IV&r. O que falta não é mais força: é forma, aço e vizinhança.",
+]
+depende = ["semente_e_ovo:rank_s"]
+tarefas = ["avanco tensura:ss_rank"]
+premios = ["xp 400", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+forma = "gear"
+tamanho = 1.5
+
+[[q]]
+nome = "forma_final"
+ramo = "O último degrau"
+titulo = "Forma final"
+sub = "O espelho desistiu de adivinhar"
+texto = [
+  "Leve a sua raça até onde o Menu de Evolução não tenha &emais nenhuma opção&r. Quase todas pedem dois milhões de EP e uma lista de chefes no caminho.",
+  "",
+  "Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda.",
+  "",
+  "&7Dica: clique na tarefa para conferir. Se ela não marcar, ainda existe um degrau.&r",
+]
+depende = ["calamidade"]
+tarefas = ["desperta FINAL_RACE | Chegar à última forma da raça"]
+premios = ["xp 500", "item minecraft:nether_star", "dadiva"]
+icone = "tensura:labyrinth_crystal"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "metal_divino"
+ramo = "O último degrau"
+titulo = "Metal Divino"
+sub = "A espada sobreviveu a você três vezes"
+texto = [
+  "Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo.",
+  "",
+  "A partir daí ela é sua, de um jeito que ninguém rouba.",
+  "",
+  "&7Dica: o Oricalco começa a contar de mais perto. Quem começou por ele chega antes.&r",
+]
+depende = ["calamidade"]
+tarefas = ["avanco tensura:hihiirokane"]
+premios = ["xp 400", "item tensura:pure_magisteel_ingot 8", "dadiva"]
+icone = "tensura:hihiirokane_long_sword"
+forma = "hexagon"
+tamanho = 1.4
+
+# ── A última vizinhança ──
+[[q]]
+nome = "diretor"
+ramo = "A última vizinhança"
+titulo = "O diretor simpático"
+sub = "Ele nunca parou de sorrir"
+texto = [
+  "Volte à sede da &bGuilda Livre&r. Lembra do diretor simpático? Um milhão e meio de EP de simpatia, e um palhaço por perto que ajuda quando ele apanha.",
+  "",
+  "Ele não começa. Quem dá o primeiro golpe é &evocê&r, e depois não tem conversa.",
+  "",
+  "&7Dica: tire os seus súditos fracos da sala antes.&r",
+]
+depende = ["calamidade", "a_guilda:guilda_livre"]
+tarefas = ["avanco tensura_guild:false_alliance"]
+premios = ["xp 500", "item tensura:stellar_gold_coin", "dadiva"]
+forma = "gear"
+tamanho = 1.6
+icone = "tensura:gold_coin"
+
+[[q]]
+nome = "preparo_noite"
+ramo = "A última vizinhança"
+titulo = "A rosa noturna"
+sub = "Traje de gala, sangue opcional"
+texto = [
+  "Há um castelo onde nunca amanhece, e uma rainha que governa de lá há mais tempo do que a sua língua existe.",
+  "",
+  "Oito Poções Completas, dois Totens e pelo menos uma das duas coisas: a sua última forma ou o aço que não quebra.",
+]
+depende = ["forma_final", "metal_divino"]
+tarefas = ["item tensura:full_potion 8", "item minecraft:totem_of_undying 2"]
+premios = ["xp 200", "item tensura_boss_structure:night_rose_map"]
+minimo = 1
+sem_receita = "refino ou alquimista anão"
+
+[[q]]
+nome = "rainha"
+ramo = "A última vizinhança"
+titulo = "&6A Rainha dos Pesadelos&r"
+sub = "Cinco milhões, e boceja"
+texto = [
+  "&bLuminous Valentine&r. Cinco milhões de EP. É a maior luta com mapa e endereço deste mundo.",
+  "",
+  "Vá em grupo, com tudo que o reino construiu: máquina, magia, dragão, súdito desperto. É para esta noite que serviu cada muro.",
+]
+depende = ["preparo_noite"]
+tarefas = ["avanco tensura_neb:queen_of_nightmares"]
+premios = ["xp 1000", "item tensura:high_quality_magic_crystal 32", "dadiva"]
+forma = "gear"
+tamanho = 1.9
+icone = "tensura_neb:night_rose"
+
+[[q]]
+nome = "mordomo"
+ramo = "A última vizinhança"
+titulo = "O mordomo de preto"
+sub = "Já estava esperando na porta"
+texto = [
+  "De cada vinte Arquidemônios que nascem no Inferno, um é &bDiablo&r. Quatro a cinco milhões de EP e modos impecáveis.",
+  "",
+  "Não há mapa para ele. Ele é que acha você, quando você fica interessante.",
+]
+depende = ["calamidade", "inferno_e_cacadas_2:arquidemonio"]
+tarefas = ["mata tno_tensura_extras:diablo"]
+premios = ["xp 1000", "item tensura:daemon_core 4", "dadiva"]
+opcional = true
+forma = "gear"
+tamanho = 1.5
+icone = "tensura:daemon_core"
+
+# ── O trono ──
+[[q]]
+nome = "trono"
+ramo = "O trono"
+titulo = "O trono"
+sub = "Desconfortável de propósito"
+texto = [
+  "Entregue ouro, Magipedra Pura e um tapete, e erga a &bsala do trono&r no prédio mais alto da colônia.",
+  "",
+  "Cadeira macia faz rei lento. Esta não tem esse defeito.",
+]
+depende = ["calamidade"]
+tarefas = ["consome minecraft:gold_block 16", "consome tensura:pure_magisteel_block 2", "consome minecraft:red_carpet 32"]
+premios = ["xp 300", "item minecraft:red_banner 4", "bolsa"]
+era = 4
+sem_receita = "bloco de nove lingotes"
+
+[[q]]
+nome = "soberano"
+ramo = "O trono"
+titulo = "&6Soberano&r"
+sub = "De poça a país"
+texto = [
+  "Você chegou aqui sem nome, sem raça e sem teto. Agora dá nome aos outros, inventa raça nova no espelho e abriga mais gente do que consegue cumprimentar.",
+  "",
+  "O Tensura não tem mais nada a te ensinar. Falta a &6Coroa&r, e ela não pede só poder: pede ferro, mana, mundos e povo. Procure o capítulo &bA Coroa&r.",
+]
+depende = ["trono", "rainha", "diretor"]
+tarefas = ["marcar Este mundo sabe quem eu sou"]
+premios = ["xp 1000", "dadiva"]
+minimo = 2
+forma = "gear"
+tamanho = 2.0

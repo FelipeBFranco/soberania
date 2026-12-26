@@ -1,0 +1,801 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "inferno_e_cacadas_2"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:daemon_core"
+	}
+	id: "3A00000000000000"
+	order_index: 100
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001009000" "3000000001008000"]
+			description: [
+				"Ninguém constrói um portal desses: ele já existe, em ruína, em campo aberto, savana, terra vermelha ou deserto. É &emuito raro&r."
+				""
+				"O jeito são é o mapa do &bcartógrafo anão&r experiente, que aponta para o Portão, para o Labirinto ou para Charybdis conforme a sorte."
+				""
+				"&7Dica: marque o lugar no mapa. Você vai voltar mais vezes do que gostaria.&r"
+			]
+			hide_dependency_lines: true
+			id: "3A00000001001000"
+			rewards: [
+				{
+					id: "3A00000003001001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A00000003001002"
+					item: { count: 16, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			subtitle: "Bata antes de entrar. Ou não."
+			tasks: [
+				{
+					id: "3A00000002001001"
+					structure: "tensura:hell/hell_gate"
+					type: "structure"
+				}
+			]
+			title: "O Portão do Inferno"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A00000001001000"]
+			description: [
+				"Atravesse. O chão é areia ou espinho, o céu não ajuda, e tudo que anda quer negociar a sua alma, começando por um lance baixo."
+				""
+				"O mesmo tipo de portal traz de volta. Decore onde ele fica antes de dar o primeiro passo."
+			]
+			icon: {
+				id: "tensura:dead_end_rainbow"
+			}
+			id: "3A00000001002000"
+			rewards: [
+				{
+					id: "3A00000003002001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3A00000003002002"
+					item: { count: 8, id: "minecraft:fire_charge" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003002003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Faz jus ao nome"
+			tasks: [
+				{
+					advancement: "tensura:hell"
+					criterion: ""
+					id: "3A00000002002001"
+					type: "advancement"
+				}
+			]
+			title: "&6O Inferno&r"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A00000001002000"]
+			description: [
+				"O Inferno tem quatro regiões: o &bDeserto&r, os &bEspinhos&r, as &bAreias&r e as &bAreias Vermelhas do Submundo&r. Pise em todas."
+				""
+				"O reino precisa de um mapa disso. Alguém precisa fazer o mapa. Olhe em volta."
+			]
+			id: "3A00000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "3A00000003003001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3A00000003003002"
+					item: { count: 4, id: "minecraft:map" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003003003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O guia desistiu no segundo dia"
+			tasks: [
+				{
+					advancement: "tensura:unholy_tourism"
+					criterion: ""
+					id: "3A00000002003001"
+					type: "advancement"
+				}
+			]
+			title: "Turismo profano"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A00000001002000"]
+			description: [
+				"Demônio que cai deixa &bEssência&r. Os Inferiores dão pouco, os Maiores dão mais, e os &bArquidemônios&r dão o bastante para você se perguntar se valeu."
+				""
+				"Junte &e16&r. Oito em volta de uma Pedra Mágica viram um Núcleo de Demônio."
+			]
+			id: "3A00000001004000"
+			rewards: [
+				{
+					id: "3A00000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A00000003004002"
+					item: { count: 2, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Não tem cheiro. Pior: tem opinião."
+			tasks: [
+				{
+					count: 16L
+					id: "3A00000002004001"
+					item: { count: 1, id: "tensura:daemon_essence" }
+					type: "item"
+				}
+			]
+			title: "Essência de Demônio"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A00000001004000"]
+			description: [
+				"Demônio é espírito: invocado, dura pouco e some. Para ficar, precisa de &bcorpo&r."
+				""
+				"Um &bNúcleo de Demônio&r, uma armadura completa e quatro lingotes do mesmo metal dão um &bGolem de Osso&r. Quanto melhor o metal, mais forte tem de ser o demônio que vai vesti-lo."
+			]
+			id: "3A00000001005000"
+			rewards: [
+				{
+					id: "3A00000003005001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3A00000003005002"
+					item: { count: 2, id: "tensura:magic_stone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Tamanho único, serve em qualquer mal"
+			tasks: [
+				{
+					advancement: "tensura:build_body"
+					criterion: ""
+					id: "3A00000002005001"
+					type: "advancement"
+				}
+			]
+			title: "Construindo um corpo"
+			x: 0.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3A00000001005000"]
+			description: [
+				"Tenha um &bdemônio como súdito&r. Subjugue um no Inferno, ou use o &eGolem de Osso&r num demônio invocado: ele ganha corpo e fica com você de vez."
+				""
+				"Depois, dê um nome. É a parte que eles nunca esperam, e a única que lembram."
+			]
+			id: "3A00000001006000"
+			rewards: [
+				{
+					id: "3A00000003006001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3A00000003006002"
+					item: { count: 2, id: "soberania:selo_de_vassalagem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003006003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Contrato lido, assinado e fumegante"
+			tasks: [
+				{
+					advancement: "tensura:hella_cool"
+					criterion: ""
+					id: "3A00000002006001"
+					type: "advancement"
+				}
+			]
+			title: "&6Alguém do outro lado&r"
+			x: 0.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3A00000001004000"]
+			description: [
+				"Vença um &bArquidemônio&r. Eles vêm em sete linhagens, cada uma de uma cor, todas convencidas de que são a principal."
+				""
+				"&7Dica: um em cada vinte não é um Arquidemônio comum. É bem pior, e tem quest própria no capítulo Soberano.&r"
+			]
+			id: "3A00000001007000"
+			rewards: [
+				{
+					id: "3A00000003007001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3A00000003007002"
+					item: { count: 8, id: "tensura:daemon_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Educado, bem vestido e letal"
+			tasks: [
+				{
+					entity: "tensura:arch_daemon"
+					id: "3A00000002007001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Arquidemônio"
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3A00000001006000" "3A00000001007000"]
+			description: [
+				"Tenha &eum súdito Arquidemônio de cada linhagem&r. Sete. É provável que ninguém no servidor consiga, e é por isso que está escrito aqui."
+			]
+			id: "3A00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "3A00000003008001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3A00000003008002"
+					item: { count: 2, id: "tensura:daemon_core" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			subtitle: "O álbum mais caro do mundo"
+			tasks: [
+				{
+					advancement: "tensura:rainbow_in_hell"
+					criterion: ""
+					id: "3A00000002008001"
+					type: "advancement"
+				}
+			]
+			title: "Sete cores"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["3A00000001006000"]
+			description: [
+				"Demônio súdito precisa morar em algum lugar, e a Taverna já reclamou. Entregue a pedra e as lanternas e erga uma &bembaixada&r na colônia."
+				""
+				"Uma cidade onde orc, goblin e demônio pagam o mesmo imposto é mais segura que qualquer muralha. E bem mais barulhenta."
+			]
+			id: "3A00000001009000"
+			rewards: [
+				{
+					id: "3A00000003009001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3A00000003009002"
+					item: { count: 1, id: "minecraft:lodestone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Com janela, a pedido deles"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3A00000002009001"
+					item: { count: 1, id: "minecraft:polished_blackstone_bricks" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "3A00000002009002"
+					item: { count: 1, id: "minecraft:soul_lantern" }
+					type: "item"
+				}
+			]
+			title: "Embaixada de baixo"
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["0C00000001009000" "3800000001008000"]
+			description: [
+				"Num lugar que cartógrafo de vila experiente conhece há uma arena, e nela um slime em forma de gente que já foi como você: caiu aqui sem nada e fez um país."
+				""
+				"Perto de cento e sessenta mil de EP. Vença-o e ele vai achar divertido."
+				""
+				"&7Dica: qualquer cartógrafo comum no último nível vende o Mapa da Arena do Rimuru por esmeraldas, se houver uma ao alcance.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura_boss_structure:rimuru_arena_map"
+			}
+			id: "3A0000000100A000"
+			rewards: [
+				{
+					id: "3A0000000300A001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3A0000000300A002"
+					item: { count: 2, id: "tensura:slime_core" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A0000000300A003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Ele nem está bravo"
+			tasks: [
+				{
+					advancement: "tensura_neb:monster_ruler"
+					criterion: ""
+					id: "3A0000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "A arena do rei slime"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A0000000100A000" "3700000001007000"]
+			description: [
+				"No deserto ou na terra vermelha fica o reino de &bCarrion&r, e o portão está aberto porque ninguém é louco de invadir."
+				""
+				"Mostre que está equipado: Magipedra Pura para consertar o que quebrar, poções para o resto. O mapa é seu."
+			]
+			id: "3A0000000100B000"
+			rewards: [
+				{
+					id: "3A0000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A0000000300B002"
+					item: { count: 1, id: "tensura_boss_structure:beast_kingdom_of_eurazania_map" }
+					type: "item"
+				}
+			]
+			subtitle: "Convite impossível de recusar"
+			tasks: [
+				{
+					count: 8L
+					id: "3A0000000200B001"
+					item: { count: 1, id: "tensura:pure_magisteel_ingot" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A0000000200B002"
+					item: { count: 1, id: "tensura:high_potion" }
+					type: "item"
+				}
+			]
+			title: "O reino das feras"
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A0000000100B000"]
+			description: [
+				"Mais de &eseiscentos mil&r de EP e nenhuma vontade de conversar. Coma antes, beba durante, comemore só depois."
+				""
+				"Vencido, ele respeita. Rei que respeita rei é o começo de uma fronteira tranquila."
+			]
+			icon: {
+				id: "tensura_neb:white_tiger_azure_dragon_halberd"
+			}
+			id: "3A0000000100C000"
+			rewards: [
+				{
+					id: "3A0000000300C001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "3A0000000300C002"
+					item: { count: 12, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A0000000300C003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Ele sorriu. É mau sinal."
+			tasks: [
+				{
+					advancement: "tensura_neb:lion_king"
+					criterion: ""
+					id: "3A0000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "&6Carrion, Rei das Feras&r"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3A0000000100C000"]
+			description: [
+				"&bHinata&r defende gente comum de coisas como você. É a pior inimiga possível: a que tem um bom motivo."
+				""
+				"Poções Completas e um Totem. O mapa leva à igreja; ela prefere resolver do lado de dentro."
+			]
+			id: "3A0000000100D000"
+			rewards: [
+				{
+					id: "3A0000000300D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A0000000300D002"
+					item: { count: 1, id: "tensura_boss_structure:hinata_church_map" }
+					type: "item"
+				}
+			]
+			subtitle: "Ela já sabia que você vinha"
+			tasks: [
+				{
+					count: 4L
+					id: "3A0000000200D001"
+					item: { count: 1, id: "tensura:full_potion" }
+					type: "item"
+				}
+				{
+					id: "3A0000000200D002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			title: "A igreja no caminho"
+			x: 5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3A0000000100D000"]
+			description: [
+				"Rápida, precisa e sem desperdício. Não troque golpes com ela: troque distância, terreno e paciência."
+				""
+				"Quando acabar, o reino ganha algo raro, uma ex-inimiga que confere as suas leis."
+			]
+			icon: {
+				id: "minecraft:golden_sword"
+			}
+			id: "3A0000000100E000"
+			rewards: [
+				{
+					id: "3A0000000300E001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "3A0000000300E002"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A0000000300E003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Um duelo sem vilão"
+			tasks: [
+				{
+					advancement: "tensura:great_saint_of_the_west"
+					criterion: ""
+					id: "3A0000000200E001"
+					type: "advancement"
+				}
+			]
+			title: "&6A Santa do Ocidente&r"
+			x: 5.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["350000000100D000"]
+			description: [
+				"&bGazel&r, o rei dos anões, só recebe dois tipos de gente: herói da nação ou inimigo dela. Os dois acabam na mesma sala."
+				""
+				"Compre, venda e proteja aldeias anãs até a reputação bater no teto."
+				""
+				"&7Dica: ser o inimigo é mais rápido e fecha todas as lojas. Pense bem.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:gold_coin"
+			}
+			id: "3A0000000100F000"
+			rewards: [
+				{
+					id: "3A0000000300F001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3A0000000300F002"
+					item: { count: 8, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A0000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O rei quer ver a sua cara"
+			tasks: [
+				{
+					existence: "REPUTATION"
+					id: "3A0000000200F001"
+					title: "Reputação 100 com os anões"
+					type: "tensura_ftb:existence_value"
+					value: 100L
+				}
+			]
+			title: "Reputação cem"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A0000000100F000"]
+			description: [
+				"Suba a &btorre real&r de uma aldeia de anões que tenha uma, e &eagache sobre a placa de dobra&r. Ele chama de treino."
+				""
+				"Passa de um milhão de EP e luta como quem ensina. Aprenda o que der antes que ele decida que a aula acabou."
+			]
+			icon: {
+				id: "tensura:orichalcum_long_sword"
+			}
+			id: "3A00000001010000"
+			rewards: [
+				{
+					id: "3A00000003010001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3A00000003010002"
+					item: { count: 8, id: "tensura:orichalcum_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003010003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.4d
+			subtitle: "Treino de rei"
+			tasks: [
+				{
+					advancement: "tensura:hero_king"
+					criterion: ""
+					id: "3A00000002010001"
+					type: "advancement"
+				}
+			]
+			title: "&6O Rei Herói&r"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C00000001009000" "3900000001001000"]
+			description: [
+				"Debaixo de planície, gelo, deserto ou terra vermelha há uma caverna com um &bnúcleo&r no meio. Ele se alimenta: tudo que morre a até uns dezesseis blocos dele entrega o EP a ele, e não a você."
+				""
+				"Quando junta &e100.000&r, começa a pulsar, explode, e &bCharybdis&r sai voando por cima do que sobrou."
+				""
+				"&7Dica: escolha a hora. Leve os monstros até o núcleo quando o grupo estiver pronto, e corra dez segundos antes.&r"
+			]
+			hide_dependency_lines: true
+			id: "3A00000001011000"
+			rewards: [
+				{
+					id: "3A00000003011001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3A00000003011002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					id: "3A00000003011003"
+					item: { count: 4, id: "tensura:high_potion" }
+					type: "item"
+				}
+			]
+			subtitle: "Não acorde o teto"
+			tasks: [
+				{
+					id: "3A00000002011001"
+					title: "Achei a caverna e saí na ponta dos pés"
+					type: "checkmark"
+				}
+			]
+			title: "A caverna que respira"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A00000001011000"]
+			description: [
+				"Um milhão e meio de EP com asas, e ela não vem só: chama &bMegalodons&r para o banquete."
+				""
+				"Arqueiro, magia, dragão: leve tudo que alcança o alto. Espada serve para quando ela resolve descer, e aí é tarde para trocar."
+				""
+				"Ela deixa &bEssência de Dragão&r e escamas. O esquema da armadura vem junto com a vitória."
+			]
+			icon: {
+				id: "tensura:charybdis_scale"
+			}
+			id: "3A00000001012000"
+			rewards: [
+				{
+					id: "3A00000003012001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3A00000003012002"
+					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003012003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O céu tem dentes"
+			tasks: [
+				{
+					advancement: "tensura:ruler_of_the_skies"
+					criterion: ""
+					id: "3A00000002012001"
+					type: "advancement"
+				}
+			]
+			title: "&6Charybdis&r"
+			x: 8.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3A00000001012000" "340000000100C000"]
+			description: [
+				"Forje o &bPeitoral de Escama de Charybdis&r na Bancada de Ferraria."
+				""
+				"Poucos reinos têm uma armadura que já tentou comê-los. Pendure o resto das escamas na sala do trono; visita entende o recado."
+			]
+			id: "3A00000001013000"
+			rewards: [
+				{
+					id: "3A00000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3A00000003013002"
+					item: { count: 1, id: "minecraft:elytra" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A00000003013003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Vista o problema"
+			tasks: [
+				{
+					id: "3A00000002013001"
+					item: { count: 1, id: "tensura:charybdis_scalemail_chestplate" }
+					type: "item"
+				}
+			]
+			title: "Escama por escama"
+			x: 8.25d
+			y: 3.5d
+		}
+	]
+	title: "Inferno e Grandes Caçadas II"
+}

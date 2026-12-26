@@ -1,0 +1,570 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "a_guilda"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:silver_coin"
+	}
+	id: "3500000000000000"
+	order_index: 50
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2600000001004000"]
+			description: [
+				"O balcão da guilda na &bcapital&r te põe no livro de registros. Dali em diante cada contrato cumprido vira &bexperiência de aventureiro&r, que é outra escada, separada do EP."
+				""
+				"EP diz o quanto você assusta. O rank da guilda diz o quanto confiam em você."
+			]
+			hide_dependency_lines: true
+			id: "3500000001001000"
+			rewards: [
+				{
+					id: "3500000003001001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3500000003001002"
+					item: { count: 2, id: "minecraft:map" }
+					type: "item"
+				}
+			]
+			subtitle: "Profissão: resolver o problema dos outros"
+			tasks: [
+				{
+					id: "3500000002001001"
+					type: "tensura_guild:join_guild"
+				}
+			]
+			title: "Assine aqui"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3500000001001000"]
+			description: [
+				"Pegue um papel do quadro, faça o que ele manda e volte para entregar. Você tem &euma hora&r; depois disso o contrato vence e a reputação sente."
+				""
+				"&7Dica: leia o pedido antes de aceitar. O quadro tem nove papéis e repõe um a cada vinte e poucos minutos.&r"
+			]
+			id: "3500000001002000"
+			rewards: [
+				{
+					id: "3500000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3500000003002002"
+					item: { count: 2, id: "tensura:silver_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "A letra miúda dizia \"sessenta minutos\""
+			tasks: [
+				{
+					advancement: "tensura_guild:guild_rookie"
+					criterion: ""
+					id: "3500000002002001"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro contrato"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3500000001002000"]
+			description: [
+				"Todo mundo começa em F. Passe de &e100&r pontos de experiência na guilda e a letra muda."
+				""
+				"Rank maior abre contrato maior e prateleira melhor na loja."
+			]
+			id: "3500000001003000"
+			rewards: [
+				{
+					id: "3500000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3500000003003002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "Já te chamam pelo sobrenome"
+			tasks: [
+				{
+					id: "3500000002003001"
+					target_experience: 101L
+					type: "tensura_guild:adventure_experience"
+				}
+			]
+			title: "Rank E"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3500000001003000"]
+			description: [
+				"Mais de &e500&r pontos. Contrato repetido paga o mesmo, mas cansa mais; varie entre caça e entrega, e olhe o que já tem no armazém."
+				""
+				"Pão, pedra, latão, ensopado: muito papel do quadro pede o que a sua gente faz todo dia. Usar isso se chama governar."
+			]
+			id: "3500000001004000"
+			rewards: [
+				{
+					id: "3500000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3500000003004002"
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3500000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O estagiário sumiu; agora é você"
+			tasks: [
+				{
+					id: "3500000002004001"
+					target_experience: 501L
+					type: "tensura_guild:adventure_experience"
+				}
+			]
+			title: "Rank C da guilda"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3500000001004000"]
+			description: [
+				"Cumpra um contrato de &erank B&r. Aqui o alvo revida com método."
+				""
+				"&7Dica: contrato de grupo existe. Um esquadrão divide o trabalho e o susto.&r"
+			]
+			id: "3500000001005000"
+			rewards: [
+				{
+					id: "3500000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3500000003005002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem redigiu isto não voltou"
+			tasks: [
+				{
+					id: "3500000002005001"
+					rank_filter: "b"
+					type: "tensura_guild:complete_guild_task"
+				}
+			]
+			title: "Papel vermelho"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3500000001005000"]
+			description: [
+				"Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira."
+				""
+				"O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura."
+			]
+			id: "3500000001006000"
+			rewards: [
+				{
+					id: "3500000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3500000003006002"
+					item: { count: 4, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3500000003006003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O quadro inteiro olha para você"
+			tasks: [
+				{
+					id: "3500000002006001"
+					target_experience: 1001L
+					type: "tensura_guild:adventure_experience"
+				}
+			]
+			title: "&6Rank A da guilda&r"
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["3500000001006000"]
+			description: [
+				"Passe de &e2.000&r. É o topo do livro: dali para cima não há letra, só lenda e uma cadeira melhor. Dizem que o balconista passa a servir chá."
+			]
+			id: "3500000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "3500000003007001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3500000003007002"
+					item: { count: 8, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3500000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Não sobrou letra"
+			tasks: [
+				{
+					id: "3500000002007001"
+					target_experience: 2001L
+					type: "tensura_guild:adventure_experience"
+				}
+			]
+			title: "Rank S da guilda"
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3500000001002000"]
+			description: [
+				"Vários jogadores podem formar um &besquadrão&r na guilda. Alguns contratos só aparecem para quem anda em grupo."
+				""
+				"Escolham o nome antes de escolher o líder. É a briga menor."
+			]
+			id: "3500000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "3500000003008001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3500000003008002"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			subtitle: "Pagar a conta também é trabalho em grupo"
+			tasks: [
+				{
+					id: "3500000002008001"
+					title: "Temos um nome de esquadrão"
+					type: "checkmark"
+				}
+			]
+			title: "Esquadrão"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3500000001001000"]
+			description: [
+				"Procure uma &baldeia de anões&r nas encostas, nos campos altos e nos bosques de cerejeira. De vez em quando um deles tem uma marca sobre a cabeça: é um pedido."
+				""
+				"Flor de hipokute, minério mágico, carapaça, couro. Leve o que ele quer e o povo dele passa a gostar do seu."
+				""
+				"&7Dica: anão com raiva não encomenda nada. Não bata em ninguém ali, nem por acidente.&r"
+			]
+			hide_dependency_lines: true
+			id: "3500000001009000"
+			rewards: [
+				{
+					id: "3500000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3500000003009002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Baixinho, ocupado e com pressa"
+			tasks: [
+				{
+					advancement: "tensura_guild:craftsmans_request"
+					criterion: ""
+					id: "3500000002009001"
+					type: "advancement"
+				}
+			]
+			title: "O pedido do artesão"
+			x: 5.62d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3500000001009000"]
+			description: [
+				"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei."
+			]
+			id: "350000000100A000"
+			rewards: [
+				{
+					id: "350000000300A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "350000000300A002"
+					item: { count: 16, id: "tensura:magic_ore_shard" }
+					type: "item"
+				}
+			]
+			subtitle: "O quarto pedido vem com café"
+			tasks: [
+				{
+					id: "350000000200A001"
+					type: "tensura_guild:complete_dwarf_task"
+				}
+			]
+			title: "Freguês da casa"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3500000001009000"]
+			description: [
+				"Anão compra o que você tem de sobra e paga em &bmoeda&r. Venda carapaça, escama, couro, e guarde o troco: moeda de ouro compra esquema, tomo e mapa que ninguém fabrica."
+			]
+			id: "350000000100B000"
+			rewards: [
+				{
+					id: "350000000300B001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "350000000300B002"
+					item: { count: 16, id: "tensura:bronze_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "Os dois saíram achando que ganharam"
+			tasks: [
+				{
+					advancement: "tensura:delightful_trade"
+					criterion: ""
+					id: "350000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "Bom negócio"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["350000000100B000"]
+			description: [
+				"Junte prata até alguém trocar por &bouro&r. Um anão mercador faz a conta sem piscar."
+				""
+				"&7Dica: não derreta. Ela vale pela cara, não pelo peso.&r"
+			]
+			id: "350000000100C000"
+			rewards: [
+				{
+					id: "350000000300C001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "350000000300C002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Meu, meu, só meu"
+			tasks: [
+				{
+					advancement: "tensura:my_precious"
+					criterion: ""
+					id: "350000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "Moeda de Ouro"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["350000000100B000"]
+			description: [
+				"A sua &breputação&r com os anões sobe um tico a cada venda, um tanto a cada compra, e bastante quando você salva um deles de um monstro. Cai cinquenta se você virar ameaça."
+				""
+				"Chegue a &e25&r. No &e100&r, um rei muito forte aceita te receber, e ele não oferece chá."
+				""
+				"&7Dica: escolte a aldeia numa noite ruim. Rende mais que um mês de comércio.&r"
+			]
+			icon: {
+				id: "tensura:gold_coin"
+			}
+			id: "350000000100D000"
+			rewards: [
+				{
+					id: "350000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "350000000300D002"
+					item: { count: 2, id: "tensura:gold_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "Convidado para o casamento"
+			tasks: [
+				{
+					existence: "REPUTATION"
+					id: "350000000200D001"
+					title: "Reputação 25 com os anões"
+					type: "tensura_ftb:existence_value"
+					value: 25L
+				}
+			]
+			title: "Amigo do povo da montanha"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["350000000100C000"]
+			description: [
+				"O &bcartógrafo anão&r experiente vende, por moeda de ouro, mapa de um de três lugares: o &bPortão do Inferno&r, o &bLabirinto&r ou a caverna onde &bCharybdis&r dorme. Qual deles, é sorte."
+				""
+				"Compre o seu quando puder. Os três viram capítulo."
+				""
+				"&7Dica: os primeiros mapas dele são de outras aldeias. Continue comprando que ele sobe de nível.&r"
+			]
+			id: "350000000100E000"
+			rewards: [
+				{
+					id: "350000000300E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "350000000300E002"
+					item: { count: 1, id: "minecraft:compass" }
+					type: "item"
+				}
+			]
+			subtitle: "Três lugares para não ir sozinho"
+			tasks: [
+				{
+					id: "350000000200E001"
+					title: "Comprei um mapa do cartógrafo"
+					type: "checkmark"
+				}
+			]
+			title: "O cartógrafo que já viu demais"
+			x: 5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["350000000100A000"]
+			description: [
+				"Siga o mapa do artesão até a sede da &bGuilda Livre&r. É rara e fica longe, então vá com montaria e comida."
+				""
+				"O diretor é simpático. Repare que é simpático demais."
+				""
+				"&7Dica: não provoque ninguém lá dentro por enquanto.&r"
+			]
+			id: "350000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "350000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "350000000300F002"
+					item: { count: 2, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "350000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O prédio não consta no imposto"
+			tasks: [
+				{
+					advancement: "tensura_guild:free_guild"
+					criterion: ""
+					id: "350000000200F001"
+					type: "advancement"
+				}
+			]
+			title: "A Guilda Livre"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["350000000100C000"]
+			description: [
+				"A &bMoeda de Ouro Estelar&r é a maior que existe. Só o mercador mais experiente troca por uma. Ter essa moeda é ter um tesouro nacional sem precisar da nação. Você tem as duas."
+			]
+			id: "3500000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "3500000003010001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3500000003010002"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Um país cabe no bolso"
+			tasks: [
+				{
+					advancement: "tensura:million_dollar"
+					criterion: ""
+					id: "3500000002010001"
+					type: "advancement"
+				}
+			]
+			title: "Moeda Estelar"
+			x: 6.75d
+			y: 5.25d
+		}
+	]
+	title: "A Guilda"
+}

@@ -1,0 +1,240 @@
+titulo = "A Guilda"
+grupo = "tensura"
+icone = "tensura:silver_coin"
+ordem = 50
+prefixo = "35"
+era = 1
+modo = "flexible"
+
+# ── O livro da guilda ──
+[[q]]
+nome = "registro"
+ramo = "O livro da guilda"
+titulo = "Assine aqui"
+sub = "Profissão: resolver o problema dos outros"
+texto = [
+  "O balcão da guilda na &bcapital&r te põe no livro de registros. Dali em diante cada contrato cumprido vira &bexperiência de aventureiro&r, que é outra escada, separada do EP.",
+  "",
+  "EP diz o quanto você assusta. O rank da guilda diz o quanto confiam em você.",
+]
+depende = ["capital:contratos"]
+tarefas = ["guilda"]
+premios = ["xp 40", "item minecraft:map 2"]
+
+[[q]]
+nome = "novato"
+ramo = "O livro da guilda"
+titulo = "Primeiro contrato"
+sub = "A letra miúda dizia \"sessenta minutos\""
+texto = [
+  "Pegue um papel do quadro, faça o que ele manda e volte para entregar. Você tem &euma hora&r; depois disso o contrato vence e a reputação sente.",
+  "",
+  "&7Dica: leia o pedido antes de aceitar. O quadro tem nove papéis e repõe um a cada vinte e poucos minutos.&r",
+]
+depende = ["registro"]
+tarefas = ["avanco tensura_guild:guild_rookie"]
+premios = ["xp 50", "item tensura:silver_coin 2"]
+
+[[q]]
+nome = "rank_e"
+ramo = "O livro da guilda"
+titulo = "Rank E"
+sub = "Já te chamam pelo sobrenome"
+texto = [
+  "Todo mundo começa em F. Passe de &e100&r pontos de experiência na guilda e a letra muda.",
+  "",
+  "Rank maior abre contrato maior e prateleira melhor na loja.",
+]
+depende = ["novato"]
+tarefas = ["exp_guilda 101"]
+premios = ["xp 50", "item minecraft:golden_carrot 16"]
+
+[[q]]
+nome = "rank_c"
+ramo = "O livro da guilda"
+titulo = "Rank C da guilda"
+sub = "O estagiário sumiu; agora é você"
+texto = [
+  "Mais de &e500&r pontos. Contrato repetido paga o mesmo, mas cansa mais; varie entre caça e entrega, e olhe o que já tem no armazém.",
+  "",
+  "Pão, pedra, latão, ensopado: muito papel do quadro pede o que a sua gente faz todo dia. Usar isso se chama governar.",
+]
+depende = ["rank_e"]
+tarefas = ["exp_guilda 501"]
+premios = ["xp 75", "item tensura:medium_quality_magic_crystal 6", "trouxa"]
+
+[[q]]
+nome = "contrato_b"
+ramo = "O livro da guilda"
+titulo = "Papel vermelho"
+sub = "Quem redigiu isto não voltou"
+texto = [
+  "Cumpra um contrato de &erank B&r. Aqui o alvo revida com método.",
+  "",
+  "&7Dica: contrato de grupo existe. Um esquadrão divide o trabalho e o susto.&r",
+]
+depende = ["rank_c"]
+tarefas = ["contrato b"]
+premios = ["xp 75", "item minecraft:golden_apple 2"]
+
+[[q]]
+nome = "rank_a"
+ramo = "O livro da guilda"
+titulo = "&6Rank A da guilda&r"
+sub = "O quadro inteiro olha para você"
+texto = [
+  "Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira.",
+  "",
+  "O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura.",
+]
+depende = ["contrato_b"]
+tarefas = ["exp_guilda 1001"]
+premios = ["xp 125", "item tensura:gold_coin 4", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "rank_s"
+ramo = "O livro da guilda"
+titulo = "Rank S da guilda"
+sub = "Não sobrou letra"
+texto = [
+  "Passe de &e2.000&r. É o topo do livro: dali para cima não há letra, só lenda e uma cadeira melhor. Dizem que o balconista passa a servir chá.",
+]
+depende = ["rank_a"]
+tarefas = ["exp_guilda 2001"]
+premios = ["xp 200", "item tensura:gold_coin 8", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "esquadrao"
+ramo = "O livro da guilda"
+titulo = "Esquadrão"
+sub = "Pagar a conta também é trabalho em grupo"
+texto = [
+  "Vários jogadores podem formar um &besquadrão&r na guilda. Alguns contratos só aparecem para quem anda em grupo.",
+  "",
+  "Escolham o nome antes de escolher o líder. É a briga menor.",
+]
+depende = ["novato"]
+tarefas = ["marcar Temos um nome de esquadrão"]
+premios = ["xp 30", "item minecraft:cake"]
+opcional = true
+
+# ── Os anões ──
+[[q]]
+nome = "anao"
+ramo = "Os anões"
+titulo = "O pedido do artesão"
+sub = "Baixinho, ocupado e com pressa"
+texto = [
+  "Procure uma &baldeia de anões&r nas encostas, nos campos altos e nos bosques de cerejeira. De vez em quando um deles tem uma marca sobre a cabeça: é um pedido.",
+  "",
+  "Flor de hipokute, minério mágico, carapaça, couro. Leve o que ele quer e o povo dele passa a gostar do seu.",
+  "",
+  "&7Dica: anão com raiva não encomenda nada. Não bata em ninguém ali, nem por acidente.&r",
+]
+depende = ["registro"]
+tarefas = ["avanco tensura_guild:craftsmans_request"]
+premios = ["xp 60", "item minecraft:iron_ingot 16"]
+
+[[q]]
+nome = "encomendas"
+ramo = "Os anões"
+titulo = "Freguês da casa"
+sub = "O quarto pedido vem com café"
+texto = [
+  "Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei.",
+]
+depende = ["anao"]
+tarefas = ["encomenda"]
+premios = ["xp 50", "item tensura:magic_ore_shard 16"]
+
+[[q]]
+nome = "negocio"
+ramo = "Os anões"
+titulo = "Bom negócio"
+sub = "Os dois saíram achando que ganharam"
+texto = [
+  "Anão compra o que você tem de sobra e paga em &bmoeda&r. Venda carapaça, escama, couro, e guarde o troco: moeda de ouro compra esquema, tomo e mapa que ninguém fabrica.",
+]
+depende = ["anao"]
+tarefas = ["avanco tensura:delightful_trade"]
+premios = ["xp 40", "item tensura:bronze_coin 16"]
+
+[[q]]
+nome = "ouro"
+ramo = "Os anões"
+titulo = "Moeda de Ouro"
+sub = "Meu, meu, só meu"
+texto = [
+  "Junte prata até alguém trocar por &bouro&r. Um anão mercador faz a conta sem piscar.",
+  "",
+  "&7Dica: não derreta. Ela vale pela cara, não pelo peso.&r",
+]
+depende = ["negocio"]
+tarefas = ["avanco tensura:my_precious"]
+premios = ["xp 50", "item minecraft:gold_ingot 8"]
+
+[[q]]
+nome = "reputacao"
+ramo = "Os anões"
+titulo = "Amigo do povo da montanha"
+sub = "Convidado para o casamento"
+texto = [
+  "A sua &breputação&r com os anões sobe um tico a cada venda, um tanto a cada compra, e bastante quando você salva um deles de um monstro. Cai cinquenta se você virar ameaça.",
+  "",
+  "Chegue a &e25&r. No &e100&r, um rei muito forte aceita te receber, e ele não oferece chá.",
+  "",
+  "&7Dica: escolte a aldeia numa noite ruim. Rende mais que um mês de comércio.&r",
+]
+depende = ["negocio"]
+tarefas = ["existencia REPUTATION 25 | Reputação 25 com os anões"]
+premios = ["xp 75", "item tensura:gold_coin 2"]
+icone = "tensura:gold_coin"
+
+[[q]]
+nome = "cartografo"
+ramo = "Os anões"
+titulo = "O cartógrafo que já viu demais"
+sub = "Três lugares para não ir sozinho"
+texto = [
+  "O &bcartógrafo anão&r experiente vende, por moeda de ouro, mapa de um de três lugares: o &bPortão do Inferno&r, o &bLabirinto&r ou a caverna onde &bCharybdis&r dorme. Qual deles, é sorte.",
+  "",
+  "Compre o seu quando puder. Os três viram capítulo.",
+  "",
+  "&7Dica: os primeiros mapas dele são de outras aldeias. Continue comprando que ele sobe de nível.&r",
+]
+depende = ["ouro"]
+tarefas = ["marcar Comprei um mapa do cartógrafo"]
+premios = ["xp 50", "item minecraft:compass"]
+
+[[q]]
+nome = "guilda_livre"
+ramo = "Os anões"
+titulo = "A Guilda Livre"
+sub = "O prédio não consta no imposto"
+texto = [
+  "Siga o mapa do artesão até a sede da &bGuilda Livre&r. É rara e fica longe, então vá com montaria e comida.",
+  "",
+  "O diretor é simpático. Repare que é simpático demais.",
+  "",
+  "&7Dica: não provoque ninguém lá dentro por enquanto.&r",
+]
+depende = ["encomendas"]
+tarefas = ["avanco tensura_guild:free_guild"]
+premios = ["xp 100", "item tensura:gold_coin 2", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "milionario"
+ramo = "Os anões"
+titulo = "Moeda Estelar"
+sub = "Um país cabe no bolso"
+texto = [
+  "A &bMoeda de Ouro Estelar&r é a maior que existe. Só o mercador mais experiente troca por uma. Ter essa moeda é ter um tesouro nacional sem precisar da nação. Você tem as duas.",
+]
+depende = ["ouro"]
+tarefas = ["avanco tensura:million_dollar"]
+premios = ["xp 150", "bolsa"]
+opcional = true

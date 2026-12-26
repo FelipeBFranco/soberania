@@ -1,0 +1,637 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "escola_de_habilidades"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:magic_tome"
+	}
+	id: "3600000000000000"
+	order_index: 60
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3000000001007000"]
+			description: [
+				"Rank B é a hora em que força bruta para de resolver. Segure um &bTomo Mágico&r e &emantenha o uso&r até o fim: a magia entra na sua lista, ainda por aprender."
+				""
+				"Tomos ficam no baú de &btorres de mago&r em ruína, espalhadas por deserto, floresta, gelo e terra vermelha, e na bancada do instrutor de magia dos anões."
+				""
+				"&7Dica: um tomo sem nome sorteia a magia. Um com nome entrega o que promete.&r"
+			]
+			hide_dependency_lines: true
+			id: "3600000001001000"
+			rewards: [
+				{
+					id: "3600000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3600000003001002"
+					item: { count: 8, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Ler sem mexer os lábios é opcional"
+			tasks: [
+				{
+					advancement: "tensura:youre_a_wizard"
+					criterion: ""
+					id: "3600000002001001"
+					type: "advancement"
+				}
+			]
+			title: "Tomo Mágico"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3600000001001000"]
+			description: [
+				"Pedra Mágica, Magipedra Inferior e um graveto, com o esquema certo, dão um &bCajado Inferior&r. O instrutor anão também vende."
+				""
+				"O cajado &bcresce com o que você mata&r, igual às armas da Forja Mágica. Escolha um e fique com ele."
+			]
+			id: "3600000001002000"
+			rewards: [
+				{
+					id: "3600000003002001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3600000003002002"
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Pau com opinião"
+			tasks: [
+				{
+					advancement: "tensura:wanderful"
+					criterion: ""
+					id: "3600000002002001"
+					type: "advancement"
+				}
+			]
+			title: "Cajado Mágico"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001001000"]
+			description: [
+				"O primeiro &bGrimório&r é de letra D. Carregue-o enquanto caça: o EP dos abates o empurra para C, B, A e além."
+				""
+				"Aparece em baú de torre de mago. É por isso que as torres vivem reviradas."
+			]
+			id: "3600000001003000"
+			rewards: [
+				{
+					id: "3600000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3600000003003002"
+					item: { count: 16, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			subtitle: "Um livro que engorda"
+			tasks: [
+				{
+					advancement: "tensura:booked_on_magic"
+					criterion: ""
+					id: "3600000002003001"
+					type: "advancement"
+				}
+			]
+			title: "Grimório"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001003000"]
+			description: [
+				"Leve o seu Grimório até a letra &eA&r. São três trocas de capa e algumas dezenas de milhares de EP bebidos."
+				""
+				"&7Dica: ele só bebe se estiver com você na hora do golpe.&r"
+			]
+			id: "3600000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "3600000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3600000003004002"
+					item: { count: 1, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3600000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Já responde quando você abre"
+			tasks: [
+				{
+					id: "3600000002004001"
+					item: { count: 1, id: "tensura:grimoire_a" }
+					type: "item"
+				}
+			]
+			title: "Grimório (A)"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3600000001001000"]
+			description: [
+				"Quatro Lingotes de Prata, obsidiana chorosa, uma Pedra Mágica e, neste mundo, um &6Sigilo Arcano&r do Feiticeiro da colônia."
+				""
+				"Nela você prende em um objeto o que normalmente só caberia na sua cabeça."
+			]
+			id: "3600000001005000"
+			rewards: [
+				{
+					id: "3600000003005001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3600000003005002"
+					item: { count: 16, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			subtitle: "Encadernação perigosa"
+			tasks: [
+				{
+					id: "3600000002005001"
+					item: { count: 1, id: "tensura:spellbinding_table" }
+					type: "item"
+				}
+			]
+			title: "Mesa de Encantamento de Feitiços"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001002000"]
+			description: [
+				"Existe uma magia que não serve para nada além de um buraco imenso. Conjure a &bExplosão&r no nível máximo."
+				""
+				"Avise a colônia. Avise a colônia vizinha. Afaste-se do que você construiu."
+			]
+			id: "3600000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "3600000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3600000003006002"
+					item: { count: 4, id: "minecraft:tnt" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma por dia, e olhe lá"
+			tasks: [
+				{
+					advancement: "tensura:explosion"
+					criterion: ""
+					id: "3600000002006001"
+					type: "advancement"
+				}
+			]
+			title: "Explosão"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3000000001007000"]
+			description: [
+				"&bVontade de Batalha&r gasta Aura em vez de Magicules: corte à distância, passo instantâneo, corpo duro como diamante. Quem ensina é o &bManual&r, do mesmo jeito que o tomo."
+				""
+				"O dojo dos anões vende. As torres em ruína também guardam alguns."
+			]
+			hide_dependency_lines: true
+			id: "3600000001007000"
+			rewards: [
+				{
+					id: "3600000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3600000003007002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Magia para quem prefere bater"
+			tasks: [
+				{
+					advancement: "tensura:forbidden_manual"
+					criterion: ""
+					id: "3600000002007001"
+					type: "advancement"
+				}
+			]
+			title: "Vontade de Batalha"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3600000001007000"]
+			description: [
+				"&bColmo&r, uma cerca e uma laje lisa dão um &bBoneco de Treinamento&r. O telhado das aldeias goblin é feito de Colmo; peça com educação. Entregue &equatro&r e monte outros quantos quiser num pátio da colônia."
+				""
+				"Um reino que só tem um herói tem um problema. Um reino com pátio de treino tem uma geração."
+			]
+			id: "3600000001008000"
+			rewards: [
+				{
+					id: "3600000003008001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3600000003008002"
+					item: { count: 8, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3600000003008003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ele nunca reclamou"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "3600000002008001"
+					item: { count: 1, id: "tensura:training_dummy" }
+					type: "item"
+				}
+			]
+			title: "Campo de treino"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001007000"]
+			description: [
+				"Aprenda &bResistência a Veneno&r. É a mais fácil para começar: deixe o veneno te machucar de verdade, várias vezes, com cura à mão."
+				""
+				"Metade do que rasteja por aqui depende de veneno. Vai ser bonito ver a cara deles."
+				""
+				"&7Dica: o progresso conta por dano forte de cada vez. Depois de aprender, clique na tarefa.&r"
+			]
+			icon: {
+				id: "minecraft:spider_eye"
+			}
+			id: "3600000001009000"
+			rewards: [
+				{
+					id: "3600000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3600000003009002"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "3600000003009003"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma gota por dia, dizia o avô"
+			tasks: [
+				{
+					ability: "tensura:poison_resistance"
+					id: "3600000002009001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "O chá da manhã"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001009000"]
+			description: [
+				"&bResistência contra Calor&r pede golpes mais pesados que veneno, e mais deles."
+				""
+				"Há um Espírito de fogo e um lugar inteiro de areia vermelha nos próximos capítulos. Chegue com isto pronto."
+				""
+				"&7Dica: resistência aprendida ainda pode ser dominada, e a maestria leva um dia à Anulação.&r"
+			]
+			icon: {
+				id: "minecraft:magma_block"
+			}
+			id: "360000000100A000"
+			rewards: [
+				{
+					id: "360000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "360000000300A002"
+					item: { count: 16, id: "minecraft:magma_block" }
+					type: "item"
+				}
+			]
+			subtitle: "O Inferno exige roupa adequada"
+			tasks: [
+				{
+					ability: "tensura:heat_resistance"
+					id: "360000000200A001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Pés na brasa"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3600000001001000" "3600000001007000"]
+			description: [
+				"Leve qualquer habilidade, magia ou técnica até a &bmaestria&r. Usar rende um pouco; acertar e matar com ela rende o dobro."
+				""
+				"Maestria é também a chave do andar de cima: as habilidades extras, como o Sábio, nascem do que você já dominou."
+			]
+			hide_dependency_lines: true
+			id: "360000000100B000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "360000000300B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "360000000300B002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Mil vezes o mesmo golpe"
+			tasks: [
+				{
+					advancement: "tensura:master_skill"
+					criterion: ""
+					id: "360000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "Dominar"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["360000000100B000"]
+			description: [
+				"&bSentido Mágico&r te mostra o mundo pelos Magicules que ele tem. Slimes já nascem com isso, por falta de alternativa. Os outros aprendem do jeito irônico: tentando enxergar enquanto estão &ecegos ou na Escuridão&r."
+				""
+				"Serve para mina, para neblina e para aquele vizinho invisível."
+			]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "360000000100C000"
+			rewards: [
+				{
+					id: "360000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "360000000300C002"
+					item: { count: 4, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+			]
+			subtitle: "Ver com os olhos fechados"
+			tasks: [
+				{
+					ability: "tensura:magic_sense"
+					id: "360000000200C001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Sentido Mágico"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["360000000100B000"]
+			description: [
+				"&bSábio&r é uma habilidade extra que nasce de outras: domine magias e técnicas diferentes até a sua cabeça organizar tudo sozinha."
+				""
+				"Com ele, aprender e dominar qualquer coisa fica mais rápido. É o melhor investimento desta escola inteira."
+				""
+				"&7Dica: varie. Dominar cinco coisas curtas vale mais do que insistir numa só.&r"
+			]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "360000000100D000"
+			rewards: [
+				{
+					id: "360000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "360000000300D002"
+					item: { count: 24, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "360000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A cabeça vira ferramenta"
+			tasks: [
+				{
+					ability: "tensura:sage"
+					id: "360000000200D001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Sábio"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["360000000100B000"]
+			description: [
+				"A sua &bhabilidade Única&r veio junto com a sua alma. Você a usa desde o primeiro dia; agora leve-a até a &emaestria&r."
+				""
+				"É uma das coisas que separam quem tem poder de quem é poderoso. Os livros de história gostam da segunda."
+			]
+			id: "360000000100E000"
+			rewards: [
+				{
+					id: "360000000300E001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "360000000300E002"
+					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "360000000300E003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Só existe uma, e é sua"
+			tasks: [
+				{
+					advancement: "tensura:master_unique_skill"
+					criterion: ""
+					id: "360000000200E001"
+					type: "advancement"
+				}
+			]
+			title: "&6Dominar uma Única&r"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3000000001007000"]
+			description: [
+				"&bSemente de Hipokute&r se planta em terra arada como qualquer outra. A diferença é o que ela come: Magicules do ar."
+				""
+				"Em lugar fraco de magia, ela perde a coragem no meio do caminho e &evira trigo&r. Não é defeito, é aviso: mude a horta para onde o ar é denso."
+				""
+				"&7Dica: longe do Motor Mágico. Muito longe do Motor Mágico.&r"
+			]
+			hide_dependency_lines: true
+			id: "360000000100F000"
+			rewards: [
+				{
+					id: "360000000300F001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "360000000300F002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Trigo que desistiu, ou quase"
+			tasks: [
+				{
+					advancement: "tensura:magic_seedy_place"
+					criterion: ""
+					id: "360000000200F001"
+					type: "advancement"
+				}
+			]
+			title: "Horta de Hipokute"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["360000000100F000"]
+			description: [
+				"Quando o pé floresce, colha &ecom o botão direito&r: ele volta a crescer sem replantar."
+				""
+				"O alquimista anão paga por ela, artesãos fazem encomenda dela, e é dela que sai o melhor remédio deste mundo."
+			]
+			id: "3600000001010000"
+			rewards: [
+				{
+					id: "3600000003010001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3600000003010002"
+					item: { count: 4, id: "tensura:hipokute_seeds" }
+					type: "item"
+				}
+			]
+			subtitle: "Vale mais que a horta"
+			tasks: [
+				{
+					advancement: "tensura:hipokute_flower"
+					criterion: ""
+					id: "3600000002010001"
+					type: "advancement"
+				}
+			]
+			title: "Flor de Hipokute"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3600000001010000"]
+			description: [
+				"Beba uma &bPoção Completa&r. Quem tem uma habilidade que &brefina&r faz com flor e um frasco mágico de água. Quem não tem compra do alquimista anão experiente, por ouro."
+				""
+				"Guarde algumas na Prefeitura. Chefe grande não espera a sua vida voltar sozinha."
+			]
+			id: "3600000001011000"
+			rewards: [
+				{
+					id: "3600000003011001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3600000003011002"
+					item: { count: 4, id: "tensura:high_potion" }
+					type: "item"
+				}
+			]
+			subtitle: "O braço voltou. O orgulho, não."
+			tasks: [
+				{
+					advancement: "tensura:good_as_new"
+					criterion: ""
+					id: "3600000002011001"
+					type: "advancement"
+				}
+			]
+			title: "Novo em folha"
+			x: 16.5d
+			y: 3.5d
+		}
+	]
+	title: "Escola de Habilidades"
+}

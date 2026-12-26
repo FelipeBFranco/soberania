@@ -1,0 +1,1672 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "a_coroa"
+	group: "0A000000000000E1"
+	icon: {
+		id: "soberania:coroa_de_ferro_e_mana"
+	}
+	id: "3F00000000000000"
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001009000"]
+			description: [
+				"A &6Coroa de Ferro e Mana&r não cai de chefe e não se compra. Ela se monta com &edoze Regalias&r, e cada uma prova uma coisa que o seu reino sabe fazer:"
+				""
+				"- três &bdo Reino&r: casa, povo e guarda"
+				"- três &bde Ferro&r: energia, memória e braço"
+				"- três &bde Mana&r: página, rito e alma"
+				"- três &bdos Mundos&r: céu, asa e batalha"
+				""
+				"A ordem é sua. Num grupo, dividam: o marco vale para todos, e cada um recebe as suas."
+				""
+				"&7Dica: a Regalia é prêmio de quest e não tem receita. Pegue quando for usar, e guarde em cofre.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:coroa_de_ferro_e_mana"
+			}
+			id: "3F00000001001000"
+			rewards: [
+				{
+					id: "3F00000003001001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3F00000003001002"
+					item: { count: 16, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Uma coroa que ninguém pode te dar"
+			tasks: [
+				{
+					id: "3F00000002001001"
+					title: "Eu quero a Coroa"
+					type: "checkmark"
+				}
+			]
+			title: "&6Doze Regalias&r"
+			x: 14.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Leve a &bPrefeitura&r ao &enível 5&r. Daqui para a frente ela não é prédio de governo, é o miolo de um &bPalácio&r, e a obra dele é sua."
+				""
+				"&7Dica: construtor bom e armazém cheio adiantam mais que pressa.&r"
+			]
+			hide_dependency_lines: true
+			id: "3F00000001002000"
+			rewards: [
+				{
+					id: "3F00000003002001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003002002"
+					item: { count: 32, id: "minecraft:quartz_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F00000003002003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O prefeito pediu um elevador"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "3F00000002002001"
+					type: "advancement"
+				}
+			]
+			title: "A Prefeitura no topo"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3F00000001002000"]
+			description: [
+				"Entregue &e512 tijolos de pedra e 128 vidros&r. É carga de comboio, não de mochila: Pedreiro, Vidraceiro e as máquinas do reino fazem isso em uma tarde."
+				""
+				"Se você está quebrando pedra à mão a esta altura, volte dois capítulos."
+			]
+			id: "3F00000001003000"
+			rewards: [
+				{
+					id: "3F00000003003001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3F00000003003002"
+					item: { count: 32, id: "minecraft:chiseled_stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "Obra pública, prazo privado"
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "3F00000002003001"
+					item: { count: 1, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 128L
+					id: "3F00000002003002"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			title: "A pedra do Palácio"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3F00000001003000"]
+			description: [
+				"Quartzo para o chão, ouro para os olhos das visitas, livros para fingir que alguém leu. Entregue tudo e &elevante o Palácio&r no mundo, do jeito que você imaginou."
+				""
+				"Ninguém vai conferir a planta. O reino inteiro vai conferir a fachada."
+			]
+			id: "3F00000001004000"
+			rewards: [
+				{
+					id: "3F00000003004001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003004002"
+					item: { count: 16, id: "minecraft:lantern" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F00000003004003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Eco incluso"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "3F00000002004001"
+					item: { count: 1, id: "minecraft:quartz_block" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "3F00000002004002"
+					item: { count: 1, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "3F00000002004003"
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
+			title: "O grande salão"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001004000"]
+			description: [
+				"O Palácio existe. Seu povo já marca encontro na frente dele, e crianças já descobriram qual corredor escorrega."
+				""
+				"Esta Regalia não é pelo ouro. É por ter terminado uma obra."
+			]
+			icon: {
+				id: "soberania:regalia_do_reino"
+			}
+			id: "3F00000001005000"
+			rewards: [
+				{
+					id: "3F00000003005001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3F00000003005002"
+					item: { count: 1, id: "soberania:regalia_do_reino" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "A primeira pedra e a última"
+			tasks: [
+				{
+					id: "3F00000002005001"
+					title: "O Palácio está de pé"
+					type: "checkmark"
+				}
+			]
+			title: "&6Regalia da Casa&r"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Tenha &e50 cidadãos&r. Cama, comida boa e segurança trazem gente; a pesquisa da &bUniversidade&r levanta o limite."
+				""
+				"&7Dica: súdito com Selo de Vassalagem também conta como cidadão depois de contratado.&r"
+			]
+			hide_dependency_lines: true
+			id: "3F00000001006000"
+			rewards: [
+				{
+					id: "3F00000003006001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3F00000003006002"
+					item: { count: 64, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém aprendeu o nome de todos"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "3F00000002006001"
+					type: "advancement"
+				}
+			]
+			title: "Cinquenta almas"
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001006000"]
+			description: [
+				"Chegue a &e75 cidadãos&r. Goblin discute com elfo na fila do pão, e o pão acaba do mesmo jeito."
+				""
+				"Rei sem povo é só alguém bem vestido. Você já pode se vestir bem."
+			]
+			icon: {
+				id: "soberania:regalia_do_reino"
+			}
+			id: "3F00000001007000"
+			rewards: [
+				{
+					id: "3F00000003007001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3F00000003007002"
+					item: { count: 1, id: "soberania:regalia_do_reino" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Setenta e cinco opiniões sobre o imposto"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_75"
+					criterion: ""
+					id: "3F00000002007001"
+					type: "advancement"
+				}
+			]
+			title: "&6Regalia do Povo&r"
+			x: 1.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Erga o &bQuartel&r. Uma cidade deste tamanho não pode depender de você estar em casa quando o ataque vem."
+				""
+				"Ele pede uma Peça de Mestre, e o Ferreiro já nem pergunta mais para quê."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001008000"
+			rewards: [
+				{
+					id: "3F00000003008001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3F00000003008002"
+					item: { count: 4, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Guarda que treina, guarda que volta"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "3F00000002008001"
+					type: "advancement"
+				}
+			]
+			title: "Quem segura a noite"
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001008000"]
+			description: [
+				"Tenha &e30 guardas&r contratados. Torres, Quartel, arqueiro, cavaleiro: a mistura é sua."
+				""
+				"Na próxima invasão, sente na muralha e assista. É o melhor teste que existe, e o único com pipoca."
+			]
+			icon: {
+				id: "soberania:regalia_do_reino"
+			}
+			id: "3F00000001009000"
+			rewards: [
+				{
+					id: "3F00000003009001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3F00000003009002"
+					item: { count: 1, id: "soberania:regalia_do_reino" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Trinta espadas e nenhuma sua"
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_30"
+					criterion: ""
+					id: "3F00000002009001"
+					type: "advancement"
+				}
+			]
+			title: "&6Regalia da Guarda&r"
+			x: 3.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho da energia: o &bReator de Fusão&r do Mekanism. O controlador leva um &6Coração do Reino&r, e o resto é estrutura, combustível e fé."
+				""
+				"Monte a base e ligue. Depois não olhe direto."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000300A001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000300A002"
+					item: { count: 2, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+			]
+			subtitle: "O seguro não cobre"
+			tasks: [
+				{
+					id: "3F0000000200A001"
+					item: { count: 1, id: "mekanismgenerators:fusion_reactor_controller" }
+					type: "item"
+				}
+			]
+			title: "Uma estrela na garagem"
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho da energia: o &bReator de Fusão&r do Modern Industrialization, para quem veio pelo vapor e nunca olhou para trás."
+				""
+				"Longo, caro e digno de fotografia na parede do Palácio."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000300B001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000300B002"
+					item: { count: 16, id: "minecraft:copper_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Mesma ideia, outra papelada"
+			tasks: [
+				{
+					id: "3F0000000200B001"
+					item: { count: 1, id: "modern_industrialization:fusion_reactor" }
+					type: "item"
+				}
+			]
+			title: "A estrela escravizada"
+			x: 6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Terceiro caminho da energia: o &bReator Nitro&r do Powah. Mais discreto, mesma conta no fim do mês."
+				""
+				"Um reator inteiro usa dezenas de blocos. Quatro mostram que você chegou ao último degrau; o resto é paciência."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000300C001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000300C002"
+					item: { count: 8, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+			]
+			subtitle: "Para quem prefere cristal a plasma"
+			tasks: [
+				{
+					count: 4L
+					id: "3F0000000200C001"
+					item: { count: 1, id: "powah:reactor_nitro" }
+					type: "item"
+				}
+			]
+			title: "Luz sem estrela"
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F0000000100A000" "3F0000000100B000" "3F0000000100C000"]
+			description: [
+				"Basta &eum&r dos três reatores. Entregue a redstone da rede pública e ligue a cidade nele: ruas, oficinas, cozinhas."
+				""
+				"Um reino que nunca apaga é visto de longe. Prepare-se para visitas."
+			]
+			icon: {
+				id: "soberania:regalia_de_ferro"
+			}
+			id: "3F0000000100D000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F0000000300D001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F0000000300D002"
+					item: { count: 1, id: "soberania:regalia_de_ferro" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Ninguém mais acende vela"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3F0000000200D001"
+					item: { count: 1, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia da Chama&r"
+			x: 6.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho da memória: o &bControlador ME&r do Applied Energistics, com terminal de moldes para ele fabricar sozinho."
+				""
+				"O primeiro Controlador custa um Coração do Reino. Os seguintes, não."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000300E001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000300E002"
+					item: { count: 32, id: "ae2:fluix_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Prateleira nenhuma, resposta para tudo"
+			tasks: [
+				{
+					id: "3F0000000200E001"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+				{
+					id: "3F0000000200E002"
+					item: { count: 1, id: "ae2:pattern_encoding_terminal" }
+					type: "item"
+				}
+			]
+			title: "O armazém que responde"
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho da memória: a &bControladora&r do Refined Storage e um autofabricador. Pede um Coração do Reino e devolve as suas noites."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000300F001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000300F002"
+					item: { count: 32, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Menos canais, menos lágrimas"
+			tasks: [
+				{
+					id: "3F0000000200F001"
+					item: { count: 1, id: "refinedstorage:controller" }
+					type: "item"
+				}
+				{
+					id: "3F0000000200F002"
+					item: { count: 1, id: "refinedstorage:autocrafter" }
+					type: "item"
+				}
+			]
+			title: "O armazém que obedece"
+			x: 11.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F0000000100E000" "3F0000000100F000"]
+			description: [
+				"Com &eum&r dos dois armazéns no ar, aposente os baús velhos: entregue &e64&r. Cada um deles tem uma pá esquecida no fundo, e você sabe."
+				""
+				"Um governo que encontra as próprias coisas já está à frente da maioria."
+			]
+			icon: {
+				id: "soberania:regalia_de_ferro"
+			}
+			id: "3F00000001010000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F00000003010001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003010002"
+					item: { count: 1, id: "soberania:regalia_de_ferro" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O reino sabe quantos parafusos tem"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3F00000002010001"
+					item: { count: 1, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia da Memória&r"
+			x: 10.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho do braço: a &bMineradora Digital&r. Diga o que quer, e ela tira só isso, sem abrir cratera."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003011001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003011002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Ela não reclama de poeira"
+			tasks: [
+				{
+					advancement: "mekanism:digital_miner"
+					criterion: ""
+					id: "3F00000002011001"
+					type: "advancement"
+				}
+			]
+			title: "A melhor amiga do buraco"
+			x: 12.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho do braço: a &bescavadeira&r. Nada de sutileza; ela desce até a rocha e volta com o chão no colo. Longe da vila, por favor."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003012001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003012002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Com placa e tudo"
+			tasks: [
+				{
+					id: "3F00000002012001"
+					item: { count: 1, id: "quarryplus:quarry" }
+					type: "item"
+				}
+			]
+			title: "O buraco oficial"
+			x: 14.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Terceiro caminho do braço: a &bBase de Laser de Minério&r. Brocas em volta, lente no meio, e o metal aparece sem ninguém descer uma escada."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003013002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Minério sem mina"
+			tasks: [
+				{
+					id: "3F00000002013001"
+					item: { count: 1, id: "industrialforegoing:ore_laser_base" }
+					type: "item"
+				}
+			]
+			title: "Luz que cava"
+			x: 15.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001011000" "3F00000001012000" "3F00000001013000"]
+			description: [
+				"&eUma&r das três máquinas basta. Entregue &e64 blocos de ferro&r: se ela trabalhou de verdade, você nem vai sentir falta."
+				""
+				"A gente que desceria a mina agora pode aprender a ler. Foi para isso que o ferro veio."
+			]
+			icon: {
+				id: "soberania:regalia_de_ferro"
+			}
+			id: "3F00000001014000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F00000003014001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003014002"
+					item: { count: 1, id: "soberania:regalia_de_ferro" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O mineiro foi promovido"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3F00000002014001"
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia do Braço&r"
+			x: 14.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho da página: o &bLivro de Feitiços de Arquimago&r. Leva um Coração do Reino e abre todos os glifos que sobraram."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003015001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003015002"
+					item: { count: 32, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "O último da estante"
+			tasks: [
+				{
+					advancement: "ars_nouveau:archmage_spell_book"
+					criterion: ""
+					id: "3F00000002015001"
+					type: "advancement"
+				}
+			]
+			title: "O livro de Arquimago"
+			x: 17.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho da página: o &bLivro de Feitiços de Pele de Dragão&r, para quem lança magia de pergaminho. O couro vem do Fim, de alguém que ainda estava usando."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001016000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003016001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003016002"
+					item: { count: 32, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Não puxe pelo marcador"
+			tasks: [
+				{
+					id: "3F00000002016001"
+					item: { count: 1, id: "irons_spellbooks:dragonskin_spell_book" }
+					type: "item"
+				}
+			]
+			title: "O livro que rosna"
+			x: 19.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001015000" "3F00000001016000"]
+			description: [
+				"&eUm&r dos dois livros basta. Entregue &e64 livros em branco&r à biblioteca do Palácio."
+				""
+				"Magia que mora só na sua cabeça morre com você. No papel, ela vira escola."
+			]
+			icon: {
+				id: "soberania:regalia_de_mana"
+			}
+			id: "3F00000001017000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F00000003017001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003017002"
+					item: { count: 1, id: "soberania:regalia_de_mana" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O reino escreve os próprios livros"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3F00000002017001"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia da Página&r"
+			x: 18.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho do rito: chame um &bMarid desvinculado&r pelo Occultism e sobreviva à visita. A &bEssência&r é o que ele deixa quando vai embora contrariado."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001018000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003018001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003018002"
+					item: { count: 16, id: "minecraft:prismarine_crystals" }
+					type: "item"
+				}
+			]
+			subtitle: "Sirva algo gelado"
+			tasks: [
+				{
+					id: "3F00000002018001"
+					item: { count: 1, id: "occultism:marid_essence" }
+					type: "item"
+				}
+			]
+			title: "O convidado das águas"
+			x: 20.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho do rito: o &bOrbe Senhor da Vida&r, do Neo Vitae. Vem de um altar de sangue grande e de uma relação madura com agulhas."
+			]
+			hide_dependency_lines: true
+			id: "3F00000001019000"
+			optional: true
+			rewards: [
+				{
+					id: "3F00000003019001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003019002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Doação mensal, sem lanche"
+			tasks: [
+				{
+					advancement: "neovitae:neovitae/archmage_blood_orb"
+					criterion: ""
+					id: "3F00000002019001"
+					type: "advancement"
+				}
+			]
+			title: "O orbe do Senhor"
+			x: 22.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001018000" "3F00000001019000"]
+			description: [
+				"&eUm&r dos dois ritos basta. Entregue &e64 velas&r e reserve uma sala do Palácio para o assunto, com ralo."
+				""
+				"Todo reino tem um porão. O seu é organizado."
+			]
+			icon: {
+				id: "soberania:regalia_de_mana"
+			}
+			id: "3F0000000101A000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F0000000301A001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F0000000301A002"
+					item: { count: 1, id: "soberania:regalia_de_mana" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "As velas foram caras"
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3F0000000201A001"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia do Rito&r"
+			x: 21.25d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz."
+				""
+				"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:regalia_de_mana"
+			}
+			id: "3F0000000101B000"
+			rewards: [
+				{
+					id: "3F0000000301B001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3F0000000301B002"
+					item: { count: 1, id: "soberania:regalia_de_mana" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Você, só que de verdade"
+			tasks: [
+				{
+					advancement: "tensura:higher_form"
+					criterion: ""
+					id: "3F0000000201B001"
+					type: "advancement"
+				}
+			]
+			title: "&6Regalia da Alma&r"
+			x: 23.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Pise na &bLua&r. A bancada espacial pede uma Peça de Mestre; foguete é obra de reino, e o Ferreiro pediu para acenar quando você passar."
+				""
+				"&7Dica: oxigênio. Parece óbvio até não ser.&r"
+			]
+			hide_dependency_lines: true
+			id: "3F0000000101C000"
+			rewards: [
+				{
+					id: "3F0000000301C001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3F0000000301C002"
+					item: { count: 16, id: "ad_astra:steel_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "A colônia ficou do tamanho de um botão"
+			tasks: [
+				{
+					advancement: "ad_astra:moon"
+					criterion: ""
+					id: "3F0000000201C001"
+					type: "advancement"
+				}
+			]
+			title: "Um passo pequeno"
+			x: 25.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F0000000101C000"]
+			description: [
+				"Chegue a &bMarte&r. Não tem ninguém lá para impressionar, e é exatamente por isso que conta."
+				""
+				"O seu reino tem fronteira com o vazio. Os mapas vão precisar de outra folha."
+			]
+			icon: {
+				id: "soberania:regalia_dos_mundos"
+			}
+			id: "3F0000000101D000"
+			rewards: [
+				{
+					id: "3F0000000301D001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F0000000301D002"
+					item: { count: 1, id: "soberania:regalia_dos_mundos" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Bandeira em chão vermelho"
+			tasks: [
+				{
+					advancement: "ad_astra:mars"
+					criterion: ""
+					id: "3F0000000201D001"
+					type: "advancement"
+				}
+			]
+			title: "&6Regalia do Céu&r"
+			x: 25.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Primeiro caminho da asa: o &bvínculo verdadeiro&r com um dragão inteligente. Não se força; se convive. O capítulo Dragões acompanha você."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000101E000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000301E001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000301E002"
+					item: { count: 32, id: "minecraft:cooked_salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele escolheu ficar"
+			tasks: [
+				{
+					advancement: "bookofdragons:true_bond"
+					criterion: ""
+					id: "3F0000000201E001"
+					type: "advancement"
+				}
+			]
+			title: "Confiança"
+			x: 27.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F00000001001000"]
+			description: [
+				"Segundo caminho da asa: vença uma &bfera de guerra&r, daquelas que queimam aldeia por esporte, e faça &baço de dragão&r com o sangue dela."
+			]
+			hide_dependency_lines: true
+			id: "3F0000000101F000"
+			optional: true
+			rewards: [
+				{
+					id: "3F0000000301F001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000301F002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			subtitle: "Este não quis amizade"
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonsteel"
+					criterion: ""
+					id: "3F0000000201F001"
+					type: "advancement"
+				}
+			]
+			title: "O outro tipo de conversa"
+			x: 28.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F0000000101E000" "3F0000000101F000"]
+			description: [
+				"&eUm&r dos dois caminhos basta. Entregue uma sela e carne suficiente para o ninho real: amigo ou troféu, alguém vai estar com fome."
+			]
+			icon: {
+				id: "soberania:regalia_dos_mundos"
+			}
+			id: "3F00000001020000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3F00000003020001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003020002"
+					item: { count: 1, id: "soberania:regalia_dos_mundos" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "A sombra no chão agora é sua"
+			tasks: [
+				{
+					consume_items: true
+					id: "3F00000002020001"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "3F00000002020002"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			title: "&6Regalia da Asa&r"
+			x: 27.75d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F00000001005000" "3F00000001007000" "3F00000001009000" "3F0000000100D000" "3F00000001010000" "3F00000001014000" "3F00000001017000" "3F0000000101A000" "3F0000000101B000" "3F0000000101D000" "3F00000001020000"]
+			description: [
+				"Onze Regalias. Os grandes senhores deste mundo souberam, e nenhum deles gostou."
+				""
+				"Falta a última, e ela só se dá na &bbatalha&r. Seis nomes assinaram a carta. Vença &etrês&r, quaisquer três."
+				""
+				"&7Dica: se algum já caiu pela sua mão, conta. A carta dele devia estar atrasada.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "3F00000001021000"
+			rewards: [
+				{
+					id: "3F00000003021001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003021002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+				{
+					id: "3F00000003021003"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Chegou a carta. Estava queimada."
+			tasks: [
+				{
+					id: "3F00000002021001"
+					title: "Diga a eles que eu vou"
+					type: "checkmark"
+				}
+			]
+			title: "O Conselho dos Senhores"
+			x: 14.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "tensura:charybdis_scale"
+			}
+			id: "3F00000001022000"
+			rewards: [
+				{
+					id: "3F00000003022001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003022002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Assinou com os dentes"
+			tasks: [
+				{
+					advancement: "tensura:ruler_of_the_skies"
+					criterion: ""
+					id: "3F00000002022001"
+					type: "advancement"
+				}
+			]
+			title: "Charybdis"
+			x: 10.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"O Rei das Feras não tem nada contra você. Só acha que coroa se decide no braço, e nisso vocês dois estão de acordo."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "tensura_neb:white_tiger_azure_dragon_halberd"
+			}
+			id: "3F00000001023000"
+			rewards: [
+				{
+					id: "3F00000003023001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003023002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Assinou com a garra"
+			tasks: [
+				{
+					advancement: "tensura_neb:lion_king"
+					criterion: ""
+					id: "3F00000002023001"
+					type: "advancement"
+				}
+			]
+			title: "Carrion"
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"O Campeão do Nether. Escudo do seu tamanho, espada maior que o escudo e uma relação ruim com quem se aproxima devagar."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "3F00000001024000"
+			rewards: [
+				{
+					id: "3F00000003024001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003024002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Assinou, e a mesa pegou fogo"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "3F00000002024001"
+					type: "advancement"
+				}
+			]
+			title: "Ignis"
+			x: 13.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"O terror do oceano. Fora d'água ele não se machuca, então a luta é na casa dele. Respire antes, durante e, com sorte, depois."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "3F00000001025000"
+			rewards: [
+				{
+					id: "3F00000003025001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003025002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "A assinatura escorreu"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+					id: "3F00000002025001"
+					type: "advancement"
+				}
+			]
+			title: "O Leviatã"
+			x: 15.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"A Imperatriz da Tempestade não perde a calma. É a tempestade que perde por ela, e você vai estar embaixo."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "3F00000001026000"
+			rewards: [
+				{
+					id: "3F00000003026001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003026002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Letra bonita, raio no lugar do selo"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_scylla"
+					criterion: ""
+					id: "3F00000002026001"
+					type: "advancement"
+				}
+			]
+			title: "Scylla"
+			x: 16.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001021000"]
+			description: [
+				"Hidra, Ur-Ghast e Rainha da Neve valem por um nome só na carta. Derrube os três da Floresta do Crepúsculo."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "twilightforest:hydra_trophy"
+			}
+			id: "3F00000001027000"
+			rewards: [
+				{
+					id: "3F00000003027001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F00000003027002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Assinaram juntos, para economizar"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_merge"
+					criterion: ""
+					id: "3F00000002027001"
+					type: "advancement"
+				}
+			]
+			title: "Os três do Crepúsculo"
+			x: 18.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F00000001022000" "3F00000001023000" "3F00000001024000" "3F00000001025000" "3F00000001026000" "3F00000001027000"]
+			description: [
+				"Três senhores a menos, e os outros descobriram que tinham compromisso."
+				""
+				"É a &edécima segunda&r. Não há outra prova. Agora é trabalho de oficina."
+			]
+			icon: {
+				id: "soberania:regalia_dos_mundos"
+			}
+			id: "3F00000001028000"
+			min_required_dependencies: 3
+			rewards: [
+				{
+					id: "3F00000003028001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3F00000003028002"
+					item: { count: 1, id: "soberania:regalia_dos_mundos" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F00000003028003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			subtitle: "Três cadeiras vazias no Conselho"
+			tasks: [
+				{
+					id: "3F00000002028001"
+					title: "O Conselho se cala"
+					type: "checkmark"
+				}
+			]
+			title: "&6Regalia da Batalha&r"
+			x: 14.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3F00000001028000"]
+			description: [
+				"A Coroa não cabe numa bancada. Ela se monta em &b23 Fabricadores Mecânicos&r do Create, em cinco fileiras, todos girando juntos."
+				""
+				"Além das doze Regalias, separe &e8 blocos de ouro&r, &e2 Lingotes de Magipedra Pura&r e &eum Coração do Reino&r. O ferro monta, a mana segura, o povo assiste."
+				""
+				"&7Dica: veja o desenho exato na receita da Coroa, pelo EMI, antes de ligar o eixo.&r"
+			]
+			hide_dependency_lines: true
+			id: "3F00000001029000"
+			rewards: [
+				{
+					id: "3F00000003029001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F00000003029002"
+					item: { count: 8, id: "minecraft:gold_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Vinte e três mãos de latão"
+			tasks: [
+				{
+					count: 23L
+					id: "3F00000002029001"
+					item: { count: 1, id: "create:mechanical_crafter" }
+					type: "item"
+				}
+			]
+			title: "A armação"
+			x: 14.25d
+			y: 16.0d
+		}
+		{
+			dependencies: ["3F00000001029000"]
+			description: [
+				"Quando a última engrenagem parar, pegue-a com as duas mãos."
+				""
+				"Ela não te deixa mais forte. Não voa, não protege, não dá nada que você já não tenha. É só a prova de que uma pessoa sem nome chegou aqui, juntou gente, ligou máquinas, aprendeu magia, e &eficou&r."
+			]
+			icon: {
+				id: "soberania:coroa_de_ferro_e_mana"
+			}
+			id: "3F0000000102A000"
+			rewards: [
+				{
+					id: "3F0000000302A001"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F0000000302A002"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F0000000302A003"
+					table_id: 720575940379279603L
+					type: "choice"
+				}
+			]
+			shape: "gear"
+			size: 2.2d
+			subtitle: "Pesa exatamente o que custou"
+			tasks: [
+				{
+					id: "3F0000000202A001"
+					item: { count: 1, id: "soberania:coroa_de_ferro_e_mana" }
+					type: "item"
+				}
+			]
+			title: "&6A Coroa de Ferro e Mana&r"
+			x: 14.25d
+			y: 18.25d
+		}
+		{
+			dependencies: ["3F0000000102A000"]
+			description: [
+				"Chame todo mundo ao Palácio. Entregue bolo e fogos, suba os degraus, e diga em voz alta duas coisas: o &enome da sua nação&r e o &etítulo&r pelo qual vai ser lembrado."
+				""
+				"Escreva os dois num estandarte e pendure no salão. O resto do mundo aprende a soletrar."
+			]
+			icon: {
+				id: "minecraft:firework_rocket"
+			}
+			id: "3F0000000102B000"
+			rewards: [
+				{
+					id: "3F0000000302B001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3F0000000302B002"
+					item: { count: 16, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F0000000302B003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "De pé. Todos."
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "3F0000000202B001"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "3F0000000202B002"
+					item: { count: 1, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+				{
+					id: "3F0000000202B003"
+					title: "O reino tem nome, e eu tenho título"
+					type: "checkmark"
+				}
+			]
+			title: "&6A coroação&r"
+			x: 14.25d
+			y: 20.75d
+		}
+		{
+			dependencies: ["3F0000000102B000"]
+			description: [
+				"De manhã um cidadão reclama do telhado, um dragão comeu a cerca e alguém quer saber do imposto. Isso não é o fim do jogo; é o emprego."
+				""
+				"O mundo continua grande, e agora tem um rei que sabe disso. Obrigado por ter construído alguma coisa aqui."
+			]
+			id: "3F0000000102C000"
+			rewards: [
+				{
+					id: "3F0000000302C001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3F0000000302C002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "A coroa não lava a louça"
+			tasks: [
+				{
+					id: "3F0000000202C001"
+					title: "Voltar ao trabalho"
+					type: "checkmark"
+				}
+			]
+			title: "O dia seguinte"
+			x: 14.25d
+			y: 22.5d
+		}
+	]
+	title: "A Coroa"
+}

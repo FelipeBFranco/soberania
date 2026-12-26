@@ -32,7 +32,7 @@ premios = ["xp 50", "item minecolonies:blockhutsawmill"]
 # opcional = true, escondida = true (só aparece com as dependências completas), so_quando_abrir = true, sem_receita = "de onde vem", x = 0.0, y = 0.0
 ```
 
-Tarefas: `item id [n]` (ter) · `consome id [n]` (entregar) · `avanco id` · `mata entidade [n]` · `dimensao id` · `bioma id` · `estrutura id` · `marcar Texto do botão` · `ep n` · `habilidade id [LEARNT|MASTERED]` · `raca id` · `guilda`. Com ` | Título` no fim, a tarefa ganha título próprio.
+Tarefas: `item id [n]` (ter) · `consome id [n]` (entregar) · `avanco id` · `mata entidade [n]` · `dimensao id` · `bioma id` · `estrutura id` · `marcar Texto do botão` · `ep n` · `habilidade id [LEARNT|MASTERED]` · `raca id` · `guilda` · `desperta DEMON_LORD_SEED|DEMON_LORD|HERO_EGG|HERO|BLESSED|FINAL_RACE|ANY` · `espirito ELEMENTO|UNIDENTIFIED LESSER|MEDIUM|GREATER|LORD` · `existencia SOUL|REPUTATION|… n` (alma conta de dez mil em dez mil: 1.000 = 10 milhões de pontos) · `exp_guilda n` · `contrato [f|e|d|c|b|a]` · `encomenda` (de anão). Com ` | Título` no fim, a tarefa ganha título próprio.
 Prêmios: `xp n` (pontos, não níveis: 50 é uma quest comum, 100 uma de marco) · `item id [n]` · `ep n` · `trouxa` · `bolsa` · `dadiva` (tabelas sorteadas, só em marco).
 
 Regras de texto: pt-BR, segunda pessoa, curto e direto, com humor seco; `&e` tecla ou ação, `&b` conceito, `&6` marco, `&7Dica: …&r` no fim; toda cor fecha com `&r`. Uma quest diz o que fazer, por que importa ao reino e para onde vai. Nada copiado de outro pack ou do guia do mod.

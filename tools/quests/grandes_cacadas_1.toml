@@ -1,0 +1,212 @@
+titulo = "Grandes Caçadas I"
+grupo = "tensura"
+icone = "tensura:royal_blood"
+ordem = 80
+prefixo = "38"
+era = 2
+modo = "flexible"
+
+# ── Antes de sair ──
+[[q]]
+nome = "quadro"
+ramo = "Antes de sair"
+titulo = "O quadro de caça"
+sub = "Lista de quem nunca foi derrotado, por enquanto"
+texto = [
+  "Existe monstro, e existe &bnome&r. Estes têm nome: param uma aldeia inteira só de passar perto.",
+  "",
+  "Cada caçada daqui tem uma quest de preparo que entrega o mapa. O mapa procura longe, mas não procura para sempre: se ele reclamar, ande uns milhares de blocos e tente de novo.",
+  "",
+  "&7Dica: o chefe de estrutura acorda quando alguém chega perto e volta cerca de uma hora depois de cair.&r",
+]
+depende = ["caca_e_rank:rank_a"]
+tarefas = ["marcar Pendurei na parede da Prefeitura"]
+premios = ["xp 25", "item minecraft:cooked_beef 16"]
+
+[[q]]
+nome = "arsenal"
+ramo = "Antes de sair"
+titulo = "A sala de armas"
+sub = "Rei prevenido vale por dois enterros a menos"
+texto = [
+  "Oito Poções Superiores e quatro maçãs douradas são o mínimo para qualquer nome desta lista. Magipedra Superior na mão, também.",
+  "",
+  "E gente: súdito forte segura o chefe enquanto você pensa.",
+]
+depende = ["quadro"]
+tarefas = ["item tensura:high_potion 8", "item minecraft:golden_apple 4"]
+premios = ["xp 60", "item minecraft:arrow 64", "trouxa"]
+sem_receita = "refino, alquimista anão ou baú"
+
+# ── A gosma ──
+[[q]]
+nome = "preparo_slime"
+ramo = "A gosma"
+titulo = "A Coroa do Rei Slime"
+sub = "Convite com data marcada"
+texto = [
+  "O &bSlime Supermassivo&r é raríssimo em campo aberto, um entre mil. Mas existe um jeito mais direto: uma &bCoroa do Rei Slime&r, dessas que dormem em baú de masmorra velha.",
+  "",
+  "A sua primeira é por conta do reino. &eUse&r a coroa ao ar livre, na superfície, e ele cai a algumas dezenas de blocos de você.",
+  "",
+  "&7Dica: longe da vila. Ele tem o tamanho da vila.&r",
+]
+depende = ["arsenal"]
+tarefas = ["marcar Escolhi um campo bem longe da vila"]
+premios = ["xp 40", "item tensura_boss_structure:slime_king_summon"]
+
+[[q]]
+nome = "slime"
+ramo = "A gosma"
+titulo = "&6Slime Supermassivo&r"
+sub = "Gelatina com código postal"
+texto = [
+  "Entre cinquenta e cem mil de EP, todos moles. O perigo não é o golpe, é o peso: não fique embaixo.",
+  "",
+  "Ele deixa &bNúcleo de Slime&r e pedaço para dar e vender.",
+]
+depende = ["preparo_slime"]
+tarefas = ["mata tensura:supermassive_slime"]
+premios = ["xp 150", "item minecraft:slime_ball 32", "bolsa"]
+forma = "gear"
+tamanho = 1.5
+
+[[q]]
+nome = "gelatina"
+ramo = "A gosma"
+titulo = "Defesa elástica"
+sub = "Ninguém escala o que escorrega"
+texto = [
+  "Entregue &e32 Pedaços de Slime&r para a obra do fosso. Barato, renovável e profundamente ofensivo para quem cair dentro.",
+]
+depende = ["slime"]
+tarefas = ["consome tensura:slime_chunk 32"]
+premios = ["xp 75", "item minecraft:slime_block 16", "item tensura:slime_core"]
+sem_receita = "cai de slimes"
+
+# ── A fome ──
+[[q]]
+nome = "lorde"
+ramo = "A fome"
+titulo = "O Lorde Orc"
+sub = "Um banquete andando"
+texto = [
+  "De cada mil orcs, um nasce &bLorde&r. Onde ele está, os outros param de fugir. Perto de noventa mil de EP e fome de sobra.",
+  "",
+  "Procure em terra de orc e desconfie do que comanda. Às vezes ele deixa &bSangue Real&r.",
+  "",
+  "&7Dica: Lorde que come demais deixa de ser Lorde. Se você viu um, não deixe para semana que vem.&r",
+]
+depende = ["arsenal"]
+tarefas = ["mata tensura:orc_lord"]
+premios = ["xp 125", "item minecraft:cooked_porkchop 32", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "preparo_orc"
+ramo = "A fome"
+titulo = "O templo na areia"
+sub = "Mapa manchado de alguma coisa"
+texto = [
+  "Um templo no deserto guarda o que sobra quando um Lorde come todos os outros. O mapa é seu; antes, mostre que está pronto: &e4 Lingotes de Magipedra Pura&r e poções.",
+  "",
+  "Reforce as armas com ele, ou carregue como desculpa. &eUse&r o mapa para ele apontar o templo mais próximo.",
+]
+depende = ["lorde"]
+tarefas = ["item tensura:pure_magisteel_ingot 4", "item tensura:high_potion 8"]
+premios = ["xp 75", "item tensura_boss_structure:orc_disaster_temple_map"]
+era = 2
+sem_receita = "refino, alquimista anão ou baú"
+
+[[q]]
+nome = "orc_desastre"
+ramo = "A fome"
+titulo = "&6Orc do Desastre&r"
+sub = "Ou você, ou o mapa inteiro"
+texto = [
+  "Mais de &eduzentos mil&r de EP. Ele se cura do que come, e o cardápio inclui os seus súditos: deixe os fracos em casa.",
+  "",
+  "Derrube o Orc do Desastre e a fome acaba para um povo inteiro. Alguns vão bater no seu portão no dia seguinte.",
+]
+depende = ["preparo_orc"]
+tarefas = ["avanco tensura:eat_or_be_eaten"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
+forma = "gear"
+tamanho = 1.7
+
+[[q]]
+nome = "povo_orc"
+ramo = "A fome"
+titulo = "Mesa para mais cem"
+sub = "Governar é alimentar quem te mordeu"
+texto = [
+  "Os orcs ficaram sem rei e com fome. Entregue &e128 pães&r: é o que a sua padaria faz num bom dia, e é mais do que qualquer um já fez por eles.",
+  "",
+  "Os Selos de Vassalagem da recompensa têm destino certo. Nomeie, traga, dê teto.",
+]
+depende = ["orc_desastre"]
+tarefas = ["consome minecraft:bread 128"]
+premios = ["xp 125", "item soberania:selo_de_vassalagem 4", "bolsa"]
+
+# ── O fogo ──
+[[q]]
+nome = "preparo_shizu"
+ramo = "O fogo"
+titulo = "A escola vazia"
+sub = "Alguém ainda dá aula ali"
+texto = [
+  "Existe uma escola na planície, com carteiras no lugar e ninguém nelas. Quase ninguém.",
+  "",
+  "O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de Habilidades.",
+]
+depende = ["arsenal"]
+tarefas = ["habilidade tensura:heat_resistance"]
+premios = ["xp 60", "item tensura_boss_structure:shizhu_school_map", "item minecraft:water_bucket"]
+icone = "minecraft:blaze_powder"
+
+[[q]]
+nome = "shizu"
+ramo = "O fogo"
+titulo = "Shizu"
+sub = "A máscara está rachada"
+texto = [
+  "Quase duzentos mil de EP e uma espada que não treme. Ela luta como quem pede desculpas.",
+  "",
+  "Não baixe a guarda quando ela cair. A segunda metade da luta é quem estava lá dentro.",
+]
+depende = ["preparo_shizu"]
+tarefas = ["mata tensura:shizu"]
+premios = ["xp 150", "item minecraft:golden_apple 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "ifrit"
+ramo = "O fogo"
+titulo = "&6Ifrit&r"
+sub = "O inquilino"
+texto = [
+  "&bIfrit&r é o Espírito Maior do fogo, e está irritado por ter perdido a casa. Derrote-o &elivre&r, sem contrato com ninguém.",
+  "",
+  "Água não resolve; distância e resistência, sim. O Núcleo de Fogo da recompensa, posto no Forno de fusão, atiça a chama.",
+]
+depende = ["shizu"]
+tarefas = ["avanco tensura:conqueror_of_flames"]
+premios = ["xp 250", "item tensura:element_core_fire", "dadiva"]
+forma = "gear"
+tamanho = 1.7
+
+[[q]]
+nome = "memorial"
+ramo = "O fogo"
+titulo = "A escola reabre"
+sub = "Desta vez com alunos"
+texto = [
+  "Entregue &e16 estantes e 2 atris&r e dê à colônia uma escola que não pegue fogo. MineColonies tem a dela, e criança que estuda vira adulto que trabalha melhor.",
+  "",
+  "Se quiser pôr um nome na porta, ela não se importaria.",
+]
+depende = ["ifrit"]
+tarefas = ["consome minecraft:bookshelf 16", "consome minecraft:lectern 2"]
+premios = ["xp 125", "item minecraft:experience_bottle 16", "bolsa"]

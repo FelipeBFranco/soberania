@@ -1,0 +1,324 @@
+titulo = "Forja Mágica"
+grupo = "tensura"
+icone = "tensura:kiln"
+ordem = 40
+prefixo = "34"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── O fogo ──
+[[q]]
+nome = "fornalha"
+ramo = "O fogo"
+titulo = "&6O Forno de fusão&r"
+sub = "Mais quente que discussão de sucessão"
+texto = [
+  "Fornalha comum derrete ferro. Para misturar metal com magia o reino precisa do &bForno&r do Tensura.",
+  "",
+  "Neste mundo ele pede uma &6Peça de Mestre&r, um Lingote de Netherite, dois caldeirões, um alto-forno e quatro obsidianas. O Ferreiro da colônia já fez a parte difícil.",
+  "",
+  "Tudo neste capítulo sai daqui, e termina com a sua cidade mais segura do que começou.",
+  "",
+  "&7Dica: ele queima o mesmo combustível de uma fornalha.&r",
+]
+depende = ["era1:porta"]
+tarefas = ["avanco tensura:better_smelter"]
+premios = ["xp 100", "item tensura:magic_ore_shard 16", "trouxa"]
+forma = "hexagon"
+tamanho = 1.3
+icone = "tensura:kiln"
+
+[[q]]
+nome = "minerio"
+ramo = "O fogo"
+titulo = "Pedra que brilha de volta"
+sub = "O chão também sonha"
+texto = [
+  "Magicules parados por tempo demais viram pedra. O &bMinério Mágico&r fica no subsolo e solta &bFragmentos&r.",
+  "",
+  "Ele é o tempero de tudo: quanto mais fragmento entra na mistura, mais mágico sai o metal. Volte da mina com pilhas, não com punhados.",
+]
+depende = ["fornalha"]
+tarefas = ["avanco tensura:magic_ore"]
+premios = ["xp 30", "item minecraft:torch 32"]
+
+[[q]]
+nome = "magipedra_inferior"
+ramo = "O fogo"
+titulo = "Magipedra Inferior"
+sub = "Ferro com segundas intenções"
+texto = [
+  "Derreta &eferro&r e &efragmentos de minério mágico&r no mesmo Forno. A proporção decide o resultado: bastante ferro e pouco fragmento dá &bMagipedra Inferior&r.",
+  "",
+  "É o aço de entrada: serve de lâmina, de armadura e de miolo para pedra mágica.",
+  "",
+  "&7Dica: o Forno mostra as duas quantidades lado a lado. Confira antes de despejar.&r",
+]
+depende = ["minerio"]
+tarefas = ["avanco tensura:low_magisteel"]
+premios = ["xp 50", "item minecraft:raw_iron 32"]
+
+[[q]]
+nome = "magipedra_superior"
+ramo = "O fogo"
+titulo = "Magipedra Superior"
+sub = "Agora o ferro é coadjuvante"
+texto = [
+  "Inverta a conta: três vezes mais fragmento que ferro. Sai a &bMagipedra Superior&r, a liga que os bons ferreiros usam quando o cliente pretende voltar vivo.",
+  "",
+  "Quem mora perto de uma aldeia de anões pode comprar os esquemas dela com moeda de ouro.",
+]
+depende = ["magipedra_inferior"]
+tarefas = ["avanco tensura:high_magisteel"]
+premios = ["xp 75", "item tensura:magic_ore_shard 24"]
+
+[[q]]
+nome = "magipedra_pura"
+ramo = "O fogo"
+titulo = "&6Magipedra Pura&r"
+sub = "Nenhum ferro foi convidado"
+texto = [
+  "Só fragmento, muito fragmento, e nada mais. A &bMagipedra Pura&r é magia que aceitou ficar parada.",
+  "",
+  "Ela abre o motor que protege a cidade, a sela que doma fera grande e, bem mais tarde, a coroa.",
+]
+depende = ["magipedra_superior"]
+tarefas = ["avanco tensura:pure_magisteel"]
+premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "prata"
+ramo = "O fogo"
+titulo = "Talher de lobisomem"
+sub = "Serve para sopa e para sustos"
+texto = [
+  "&bPrata&r é macia, bonita e metade do caminho para o Mithril. Derreta o minério e guarde os lingotes: os próximos fornos cobram por eles.",
+]
+depende = ["fornalha"]
+tarefas = ["avanco tensura:acquire_silverware"]
+premios = ["xp 30", "item minecraft:bucket"]
+
+[[q]]
+nome = "mithril"
+ramo = "O fogo"
+titulo = "Mithril"
+sub = "Leve como promessa, duro como dívida"
+texto = [
+  "Prata e fragmentos no Forno dão &bMithril&r. Se o Forno reclamar de espaço, faça em duas levas.",
+  "",
+  "É também o metal dos dois fornos que vêm depois. Guarde quatro lingotes antes de sonhar com espada.",
+]
+depende = ["prata", "magipedra_superior"]
+tarefas = ["avanco tensura:mithril"]
+premios = ["xp 75", "item tensura:silver_ingot 8"]
+
+[[q]]
+nome = "forno_mithril"
+ramo = "O fogo"
+titulo = "Forno de Mithril"
+sub = "Cabe o dobro de ambição"
+texto = [
+  "Quatro Lingotes de Mithril, dois de Netherite e dois caldeirões em volta do Forno que você já tem. O novo carrega &eo dobro&r.",
+  "",
+  "&7Dica: o Forno velho vira ingrediente. Esvazie antes.&r",
+]
+depende = ["mithril"]
+tarefas = ["avanco tensura:even_better_smelter"]
+premios = ["xp 75", "item minecraft:coal_block 8"]
+
+[[q]]
+nome = "oricalco"
+ramo = "O fogo"
+titulo = "Oricalco"
+sub = "O ouro finalmente serve para alguma coisa"
+texto = [
+  "A mesma receita do Mithril, com &eouro&r no lugar da prata. O &bOricalco&r é pesado, cor de pôr do sol, e as armas dele crescem melhor que quase todas.",
+]
+depende = ["forno_mithril"]
+tarefas = ["avanco tensura:orichalcum"]
+premios = ["xp 75", "item minecraft:gold_ingot 16"]
+
+[[q]]
+nome = "forno_oricalco"
+ramo = "O fogo"
+titulo = "Forno de Oricalco"
+sub = "O fogo já não cabe na casa"
+texto = [
+  "Último forno da linha, com &equatro vezes&r a capacidade do primeiro. Leva quatro Lingotes de Oricalco em volta do Forno de Mithril, mais Netherite e caldeirões.",
+  "",
+  "Quem equipa um exército inteiro precisa dele. Quem equipa só a si mesmo tem pressa ou vaidade, e as duas valem.",
+]
+depende = ["oricalco"]
+tarefas = ["avanco tensura:best_smelter"]
+premios = ["xp 100", "item minecraft:lava_bucket", "trouxa"]
+
+# ── A bancada ──
+[[q]]
+nome = "bancada"
+ramo = "A bancada"
+titulo = "Bancada de Ferraria"
+sub = "Papel, martelo e uma boa desculpa"
+texto = [
+  "O metal sai do Forno; a peça sai da &bBancada de Ferraria&r. Bancada de trabalho, mesa de ferraria, duas tábuas e dois papéis.",
+  "",
+  "Ela só faz o que você sabe fazer, e saber vem de &bEsquemas&r.",
+]
+depende = ["fornalha"]
+tarefas = ["item tensura:smithing_bench"]
+premios = ["xp 30", "item minecraft:paper 16"]
+
+[[q]]
+nome = "esquema"
+ramo = "A bancada"
+titulo = "O primeiro esquema"
+sub = "Alguém já errou por você"
+texto = [
+  "Segure um &bEsquema&r e &euse&r: a receita fica na sua cabeça para sempre.",
+  "",
+  "Metal novo costuma vir com o esquema do equipamento dele: a cada metal que você obtém pela primeira vez, confira o inventário. O resto se compra de ferreiros anões ou aparece em baús.",
+]
+depende = ["bancada"]
+tarefas = ["avanco tensura:start_smithing"]
+premios = ["xp 40", "item minecraft:iron_ingot 16"]
+
+[[q]]
+nome = "pedra_magica"
+ramo = "A bancada"
+titulo = "Pedra Mágica"
+sub = "O miolo de quase tudo"
+texto = [
+  "Magipedra Inferior e Cristal Mágico de Baixa Qualidade, na Bancada de Ferraria. A &bPedra Mágica&r é o coração de cajado, núcleo e botina voadora.",
+  "",
+  "Faça duas. A segunda some mais rápido do que você imagina.",
+]
+depende = ["esquema", "magipedra_inferior"]
+tarefas = ["item tensura:magic_stone 2"]
+premios = ["xp 40", "item tensura:low_quality_magic_crystal 8"]
+
+[[q]]
+nome = "arma_que_come"
+ramo = "A bancada"
+titulo = "Aço que tem fome"
+sub = "Ela também sobe de rank"
+texto = [
+  "Arma de metal mágico &bcresce&r. A cada morte ela guarda um pouco do EP da vítima, e com o bastante muda de metal na sua mão: a Inferior vira Superior, a Superior vira Pura.",
+  "",
+  "Tenha uma &eEspada Longa de Magipedra Superior&r, forjada ou criada desde pequena.",
+  "",
+  "&7Dica: trocar de arma toda semana é começar do zero toda semana.&r",
+]
+depende = ["esquema", "magipedra_superior"]
+tarefas = ["item tensura:high_magisteel_long_sword"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 4"]
+
+[[q]]
+nome = "adamantita"
+ramo = "A bancada"
+titulo = "Adamantita"
+sub = "Não se forja. Se merece."
+texto = [
+  "Não adianta procurar a mistura de &bAdamantita&r: não achamos nenhuma. O caminho é uma arma ou armadura de Magipedra Pura ou de Mithril que já matou o suficiente para virar outra coisa.",
+  "",
+  "São centenas de milhares de EP bebidos pela mesma peça. Dê um nome a ela; vocês vão passar muito tempo juntos.",
+  "",
+  "&7Dica: o Oricalco pula este degrau e cresce direto para o Metal Divino, lá no capítulo Soberano.&r",
+]
+depende = ["arma_que_come", "magipedra_pura"]
+tarefas = ["avanco tensura:adamantite"]
+premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "bolsa"]
+opcional = true
+icone = "tensura:adamantite_long_sword"
+
+[[q]]
+nome = "todos_esquemas"
+ramo = "A bancada"
+titulo = "Mestre ferreiro"
+sub = "A estante não fecha mais"
+texto = [
+  "Aprenda &etodos&r os esquemas do Tensura. É coisa de colecionador, e o reino respeita colecionador porque um dia precisa exatamente daquilo que ele guardou.",
+  "",
+  "Alguns só caem de gente que não quer ser incomodada.",
+]
+depende = ["arma_que_come"]
+tarefas = ["avanco tensura:master_smith"]
+premios = ["xp 150", "item minecraft:anvil", "bolsa"]
+opcional = true
+
+# ── O que o metal faz pelo reino ──
+[[q]]
+nome = "motor"
+ramo = "O que o metal faz pelo reino"
+titulo = "&6O Motor Mágico&r"
+sub = "A muralha que você não vê"
+texto = [
+  "Monstro nasce onde há Magicules no ar. O &bMotor Mágico&r seca o ar: tijolos, um Cristal de Alta Qualidade e um Lingote de Magipedra Pura.",
+  "",
+  "Ponha no centro da colônia e &eligue com o botão direito&r. Num raio de uns dezesseis blocos a energia despenca, e monstro mágico deixa de achar graça em nascer na sua praça.",
+  "",
+  "&7Dica: um motor não cobre a cidade toda. Comece pela Taverna e pelas casas, onde mora gente que não luta.&r",
+]
+depende = ["magipedra_pura"]
+tarefas = ["avanco tensura:no_no_square"]
+premios = ["xp 125", "item minecraft:stone_bricks 64", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "tensura:stone_bricks_magic_engine"
+
+[[q]]
+nome = "sela"
+ramo = "O que o metal faz pelo reino"
+titulo = "Sela de Monstro"
+sub = "O estábulo ficou pequeno"
+texto = [
+  "Couro de Monstro (C), pepitas de Magipedra Pura e Fio de Aço viram uma &bSela de Monstro&r, na Bancada de Ferraria. É ela que aguenta as feras elementais, Serpente Emplumada, Gato Alado e companhia, depois que uma delas aceitar você.",
+  "",
+  "&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e Labirinto.&r",
+]
+depende = ["magipedra_pura", "bancada"]
+tarefas = ["avanco tensura:monster_rider"]
+premios = ["xp 60", "item minecraft:lead 4"]
+
+[[q]]
+nome = "nucleo"
+ramo = "O que o metal faz pelo reino"
+titulo = "Núcleo Elementar"
+sub = "O elemento, mas com alça"
+texto = [
+  "Oito Cristais Médios em volta de uma Pedra Mágica dão um &bNúcleo Elementar Vazio&r. Cercado por oito fragmentos do mesmo elemento, ele acorda: terra, fogo, espaço, água ou vento.",
+  "",
+  "Núcleo se encaixa em arma mágica. O de fogo também atiça o Forno.",
+  "",
+  "&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e Labirinto mostra onde eles moram.&r",
+]
+depende = ["pedra_magica"]
+tarefas = ["item tensura:element_core_empty"]
+premios = ["xp 50", "item tensura:medium_quality_magic_crystal 4"]
+
+[[q]]
+nome = "infinito"
+ramo = "O que o metal faz pelo reino"
+titulo = "Núcleos infinitos"
+sub = "Três cores e nenhum bom senso"
+texto = [
+  "Encaixe &etrês núcleos elementares&r na mesma arma e use-a. Cada núcleo soma o seu elemento ao golpe, e o conjunto faz um barulho que os vizinhos comentam.",
+]
+depende = ["nucleo"]
+tarefas = ["avanco tensura:infinity_cores"]
+premios = ["xp 125", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "sapatos"
+ramo = "O que o metal faz pelo reino"
+titulo = "Sapatos Alados"
+sub = "O chão virou sugestão"
+texto = [
+  "Couro de Monstro (C), penas de Pavão-Dragão e uma Pedra Mágica. Os &bSapatos Alados&r são o jeito mais elegante de descobrir a altura da sua muralha.",
+]
+depende = ["pedra_magica"]
+tarefas = ["avanco tensura:believe_to_fly"]
+premios = ["xp 60", "item minecraft:feather 16"]
+opcional = true

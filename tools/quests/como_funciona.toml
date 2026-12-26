@@ -1,0 +1,113 @@
+titulo = "Como Funciona"
+grupo = "tensura"
+icone = "tensura:magic_bottle"
+ordem = 5
+prefixo = "33"
+era = 0
+modo = "flexible"
+
+# As regras do Tensura que o jogo não explica. Nada aqui tranca nada; "Antes da caçada", em Caça e Rank, continua a conversa.
+
+# ── As regras da casa ──
+[[q]]
+nome = "livro_confere"
+ramo = "As regras da casa"
+titulo = "O livro não adivinha"
+sub = "Ele confere, mas quer ser perguntado"
+texto = [
+  "Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, feito alcançado.",
+  "",
+  "Três coisas não: &bRaça&r, &bhabilidade&r e &bdespertar&r. Nessas, abra a quest e &eclique no ícone da tarefa&r. Se você já tem o que ela pede, ela se completa na hora.",
+  "",
+  "&7Dica: quest de raça ou de habilidade que parece travada quase sempre está só esperando o clique.&r",
+]
+depende = ["era0:despertar"]
+tarefas = ["marcar Vou clicar quando for a hora"]
+premios = ["xp 15", "item minecraft:bread 8"]
+
+[[q]]
+nome = "tabela"
+ramo = "As regras da casa"
+titulo = "A tabela do medo"
+sub = "Letras que decidem quem corre de quem"
+texto = [
+  "Todo ser vivo daqui tem uma letra, e a letra sai do EP máximo:",
+  "",
+  "- &bD&r com mil, &bC&r com três mil, &bB&r com seis mil",
+  "- &bA&r com dez mil, &bEspecial A&r com cem mil",
+  "- &bS&r com quatrocentos mil, &bEspecial S&r com oitocentos mil",
+  "",
+  "Repare no buraco entre A e Especial A. É lá que mora a maior parte da sua vida.",
+]
+depende = ["livro_confere"]
+tarefas = ["marcar Decorei a escada"]
+premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+
+[[q]]
+nome = "cristais"
+ramo = "As regras da casa"
+titulo = "A bolsa de cristais"
+sub = "O monstro paga conforme o que era"
+texto = [
+  "Cristal mágico é o que sobra de um monstro, e a qualidade segue o tamanho dele: &bmédio&r a partir de &e3.000 EP&r, &balto&r a partir de &e9.000&r.",
+  "",
+  "Boa parte das travas do reino pede cristal: Peça de Mestre, Sigilo Arcano, Coração do Reino. Quando a oficina parar por falta de um, o remédio é uma caçada um degrau acima.",
+  "",
+  "Guarde um cristal médio para provar que entendeu.",
+]
+depende = ["tabela"]
+tarefas = ["item tensura:medium_quality_magic_crystal"]
+premios = ["xp 25", "item tensura:low_quality_magic_crystal 6"]
+sem_receita = "cai de monstro com 3.000 EP ou mais"
+
+[[q]]
+nome = "aprender"
+ramo = "As regras da casa"
+titulo = "Aprender não é saber"
+sub = "Entre a teoria e a prática cabe muita queimadura"
+texto = [
+  "Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra, gasta energia à toa e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar.",
+  "",
+  "Enquanto aprende, cada tentativa custa bem mais do que vai custar depois. Treine num lugar calmo.",
+  "",
+  "Aprenda uma habilidade qualquer até o fim.",
+  "",
+  "&7Dica: o menu de habilidades mostra o ponto em que cada uma está.&r",
+]
+depende = ["livro_confere"]
+tarefas = ["avanco tensura:fast_learner"]
+premios = ["xp 40", "item minecraft:experience_bottle 8"]
+
+[[q]]
+nome = "resistencias"
+ramo = "As regras da casa"
+titulo = "Apanhar com método"
+sub = "O que não te mata vira currículo"
+texto = [
+  "&bResistência&r se aprende sentindo na pele. Levar dano de um tipo ensina a aguentar aquele tipo, desde que a pancada seja boa: arranhão não conta.",
+  "",
+  "Veneno, paralisia e corrosão são as fáceis. Calor, frio e elementos pedem mais. Ataque físico e magia são teimosia de anos.",
+  "",
+  "Resistência corta o dano pela metade. &bAnulação&r, que vem muito depois, corta inteiro.",
+  "",
+  "&7Dica: tomar muitos golpes fracos ensina menos que alguns fortes. Leve comida e alguém que saiba a hora de te puxar.&r",
+]
+depende = ["aprender"]
+tarefas = ["marcar Entendi. Vai doer."]
+premios = ["xp 20", "item minecraft:golden_apple"]
+
+[[q]]
+nome = "suditos_contam"
+ramo = "As regras da casa"
+titulo = "A conta do exército"
+sub = "Quem manda também leva crédito"
+texto = [
+  "Quando um súdito seu mata, as quests de &bcaçar&r contam como se fosse você. Pode ficar atrás da linha sem culpa.",
+  "",
+  "O que ele não faz por você é o que pede a sua própria presença: entrar numa dimensão, rezar, evoluir, despertar.",
+  "",
+  "Um rei que só luta sozinho é um aventureiro com muito imposto a cobrar.",
+]
+depende = ["cristais", "era0:um_nome"]
+tarefas = ["marcar Eles lutam, eu anoto"]
+premios = ["xp 20", "item minecraft:bone 16"]

@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "como_funciona"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:magic_bottle"
+	}
+	id: "3300000000000000"
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000101"]
+			description: [
+				"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, feito alcançado."
+				""
+				"Três coisas não: &bRaça&r, &bhabilidade&r e &bdespertar&r. Nessas, abra a quest e &eclique no ícone da tarefa&r. Se você já tem o que ela pede, ela se completa na hora."
+				""
+				"&7Dica: quest de raça ou de habilidade que parece travada quase sempre está só esperando o clique.&r"
+			]
+			hide_dependency_lines: true
+			id: "3300000001001000"
+			rewards: [
+				{
+					id: "3300000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3300000003001002"
+					item: { count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele confere, mas quer ser perguntado"
+			tasks: [
+				{
+					id: "3300000002001001"
+					title: "Vou clicar quando for a hora"
+					type: "checkmark"
+				}
+			]
+			title: "O livro não adivinha"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3300000001001000"]
+			description: [
+				"Todo ser vivo daqui tem uma letra, e a letra sai do EP máximo:"
+				""
+				"- &bD&r com mil, &bC&r com três mil, &bB&r com seis mil"
+				"- &bA&r com dez mil, &bEspecial A&r com cem mil"
+				"- &bS&r com quatrocentos mil, &bEspecial S&r com oitocentos mil"
+				""
+				"Repare no buraco entre A e Especial A. É lá que mora a maior parte da sua vida."
+			]
+			id: "3300000001002000"
+			rewards: [
+				{
+					id: "3300000003002001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3300000003002002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Letras que decidem quem corre de quem"
+			tasks: [
+				{
+					id: "3300000002002001"
+					title: "Decorei a escada"
+					type: "checkmark"
+				}
+			]
+			title: "A tabela do medo"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3300000001002000"]
+			description: [
+				"Cristal mágico é o que sobra de um monstro, e a qualidade segue o tamanho dele: &bmédio&r a partir de &e3.000 EP&r, &balto&r a partir de &e9.000&r."
+				""
+				"Boa parte das travas do reino pede cristal: Peça de Mestre, Sigilo Arcano, Coração do Reino. Quando a oficina parar por falta de um, o remédio é uma caçada um degrau acima."
+				""
+				"Guarde um cristal médio para provar que entendeu."
+			]
+			id: "3300000001003000"
+			rewards: [
+				{
+					id: "3300000003003001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3300000003003002"
+					item: { count: 6, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "O monstro paga conforme o que era"
+			tasks: [
+				{
+					id: "3300000002003001"
+					item: { count: 1, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			title: "A bolsa de cristais"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3300000001001000"]
+			description: [
+				"Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra, gasta energia à toa e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar."
+				""
+				"Enquanto aprende, cada tentativa custa bem mais do que vai custar depois. Treine num lugar calmo."
+				""
+				"Aprenda uma habilidade qualquer até o fim."
+				""
+				"&7Dica: o menu de habilidades mostra o ponto em que cada uma está.&r"
+			]
+			id: "3300000001004000"
+			rewards: [
+				{
+					id: "3300000003004001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3300000003004002"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Entre a teoria e a prática cabe muita queimadura"
+			tasks: [
+				{
+					advancement: "tensura:fast_learner"
+					criterion: ""
+					id: "3300000002004001"
+					type: "advancement"
+				}
+			]
+			title: "Aprender não é saber"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3300000001004000"]
+			description: [
+				"&bResistência&r se aprende sentindo na pele. Levar dano de um tipo ensina a aguentar aquele tipo, desde que a pancada seja boa: arranhão não conta."
+				""
+				"Veneno, paralisia e corrosão são as fáceis. Calor, frio e elementos pedem mais. Ataque físico e magia são teimosia de anos."
+				""
+				"Resistência corta o dano pela metade. &bAnulação&r, que vem muito depois, corta inteiro."
+				""
+				"&7Dica: tomar muitos golpes fracos ensina menos que alguns fortes. Leve comida e alguém que saiba a hora de te puxar.&r"
+			]
+			id: "3300000001005000"
+			rewards: [
+				{
+					id: "3300000003005001"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3300000003005002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "O que não te mata vira currículo"
+			tasks: [
+				{
+					id: "3300000002005001"
+					title: "Entendi. Vai doer."
+					type: "checkmark"
+				}
+			]
+			title: "Apanhar com método"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3300000001003000" "0A00000000000106"]
+			description: [
+				"Quando um súdito seu mata, as quests de &bcaçar&r contam como se fosse você. Pode ficar atrás da linha sem culpa."
+				""
+				"O que ele não faz por você é o que pede a sua própria presença: entrar numa dimensão, rezar, evoluir, despertar."
+				""
+				"Um rei que só luta sozinho é um aventureiro com muito imposto a cobrar."
+			]
+			id: "3300000001006000"
+			rewards: [
+				{
+					id: "3300000003006001"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3300000003006002"
+					item: { count: 16, id: "minecraft:bone" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem manda também leva crédito"
+			tasks: [
+				{
+					id: "3300000002006001"
+					title: "Eles lutam, eu anoto"
+					type: "checkmark"
+				}
+			]
+			title: "A conta do exército"
+			x: 0.0d
+			y: 5.25d
+		}
+	]
+	title: "Como Funciona"
+}

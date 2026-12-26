@@ -1,0 +1,7 @@
+{
+  "soberania.skill.domador_das_sombras": "Shadow Tamer",
+  "soberania.skill.domador_das_sombras.description": "Every creature you kill leaves its shadow behind, and that shadow becomes yours. Choose who stands in the slots of the Shadow Legion and summon them one by one or all at once: they rise from your own shadow with the strength they had in life, follow you and fight at your side. Half of the damage you take is shared among them, whether they are out or not. While crouching, the skill key opens the Legion.",
+  "soberania.skill.mode.domador_das_sombras.invocar_todas": "Summon all",
+  "soberania.skill.mode.domador_das_sombras.invocar_escolhida": "Summon the chosen one",
+  "soberania.skill.mode.domador_das_sombras.recolher": "Recall"
+}

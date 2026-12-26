@@ -51,6 +51,17 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - `compat/AdaptabilityWatch` só lê os números que a habilidade guarda no jogador, e só é ligado se o mod existir. As texturas são de `arte/gerar_roda.py`.
 - Teste: `/soberania roda` e `/soberania roda forte` (nível 2) mostram o giro sem mexer na habilidade.
 
+### Domador das Sombras (habilidade única)
+- Habilidade única de verdade do Tensura, `soberania:domador_das_sombras`, no sorteio de habilidades iniciais (`config/tensura/reincarnation_config.toml`).
+- **Coleção:** toda criatura morta pelo portador entra na Legião das Sombras, de qualquer mod, com aparência, atributos, EP e habilidades. Fica de fora quem está na tag `soberania_bridge:sombra_recusada`, clones e invocados do Tensura. Da mesma criatura fica a mais forte. Cada jogador tem um arquivo próprio nos dados do mundo.
+- **Espaços:** 5, 7 com a habilidade dominada, 10 com o despertar. Um chefe por vez.
+- **Teclas:** Alt troca entre invocar todas, invocar a escolhida e recolher. Agachado, a tecla abre a tela.
+- **Em campo:** segue o dono e só luta com quem ele ataca, ou com quem ataca ele ou as sombras. Não quebra blocos, não deixa itens, XP nem EP, não é domada nem vira vassalo. Volta para a sombra quando o dono sai, morre ou troca de dimensão.
+- **Escudo:** metade do dano do portador é dividida entre as sombras dos espaços. A que morre assim fica presa por uma hora ou mais, junto com o espaço; a que cai em combate volta em 60 a 600 s. O tempo só corre com o portador no jogo.
+- **As contas** ficam em `ShadowRules`, sem nada do Minecraft, e `gradlew check` as confere.
+- **Sons:** `sombra.surgir`, `sombra.voltar` e `sombra.morta` apontam por enquanto para sons do próprio jogo. Para trocar, basta pôr os arquivos e mudar `sounds.json`.
+- **Para testar** (permissão 2, serve no console): `/soberania sombras <jogador> dar | tirar | estado | colecao | colecionar <tipo> | espaco <n> <tipo ou vazio> | escolher <n> | invocar [n] | recolher [n] | zerar | dano <valor> | matar <n> | maestria <valor> | abrir`.
+
 ### Vários jogadores
 - **Loja** (`npc/SoberaniaNpc`): cada cliente ganha um balcão próprio, sem fila.
 - **Guerra combinada** (`nations/KingdomWars`): `/soberania guerra desafiar|aceitar|recusar`. A derrota cancela a morte, então não depende de mod de túmulo.

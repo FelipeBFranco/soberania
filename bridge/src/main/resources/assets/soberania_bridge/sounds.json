@@ -1,8 +1,36 @@
 {
   "roda.gira": {
-    "sounds": ["soberania_bridge:roda/gira"]
+    "sounds": [
+      "soberania_bridge:roda/gira"
+    ]
   },
   "roda.completa": {
-    "sounds": ["soberania_bridge:roda/completa"]
+    "sounds": [
+      "soberania_bridge:roda/completa"
+    ]
+  },
+  "sombra.surgir": {
+    "subtitle": "soberania_bridge.legenda.sombra.surgir",
+    "sounds": [
+      "soberania_bridge:sombra/surgir"
+    ]
+  },
+  "sombra.voltar": {
+    "subtitle": "soberania_bridge.legenda.sombra.voltar",
+    "sounds": [
+      "soberania_bridge:sombra/voltar"
+    ]
+  },
+  "sombra.morta": {
+    "subtitle": "soberania_bridge.legenda.sombra.morta",
+    "sounds": [
+      "soberania_bridge:sombra/morta"
+    ]
+  },
+  "sombra.surgir_todas": {
+    "subtitle": "soberania_bridge.legenda.sombra.surgir_todas",
+    "sounds": [
+      "soberania_bridge:sombra/surgir_todas"
+    ]
   }
 }

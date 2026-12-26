@@ -1,12 +1,12 @@
-"""Sons da roda do dharma, feitos do zero por síntese: o estalo de cada giro e o gongo da adaptação completa.
+"""Sons de reserva da roda do dharma, feitos do zero por síntese: o giro e o gongo da adaptação completa.
+
+O mod usa os áudios escolhidos pelo Felipe (sounds/roda). Estes ficam prontos para o caso de ser preciso trocar.
 
 Só a biblioteca padrão para o som; a gravação em .ogg usa a libvorbisenc que houver no computador.
-Uso: python -I arte/gerar_sons_da_roda.py <pasta com libogg, libvorbis e libvorbisenc> [pasta para cópias .wav]
+Uso: python -I arte/gerar_sons_da_roda.py <pasta com libogg, libvorbis e libvorbisenc> <pasta de saída>
 """
-import ctypes, glob, math, os, random, struct, sys, wave
+import ctypes, glob, math, os, random, struct, sys
 
-RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-DESTINO = os.path.join(RAIZ, 'bridge/src/main/resources/assets/soberania_bridge/sounds/roda')
 TAXA = 44100
 
 
@@ -147,13 +147,9 @@ class Vorbis:
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 2: raise SystemExit(__doc__)
-    os.makedirs(DESTINO, exist_ok=True)
+    if len(sys.argv) < 3: raise SystemExit(__doc__)
+    destino = sys.argv[2]; os.makedirs(destino, exist_ok=True)
     gravador = Vorbis(sys.argv[1])
     for nome, som in (('giro1', giro(1)), ('giro2', giro(2)), ('giro3', giro(3)), ('completa', completa())):
-        gravador.gravar(os.path.join(DESTINO, nome + '.ogg'), som)
-        print(nome, round(len(som) / TAXA, 2), 's', os.path.getsize(os.path.join(DESTINO, nome + '.ogg')), 'bytes')
-        if len(sys.argv) > 2:
-            with wave.open(os.path.join(sys.argv[2], nome + '.wav'), 'wb') as w:
-                w.setnchannels(1); w.setsampwidth(2); w.setframerate(TAXA)
-                w.writeframes(b''.join(struct.pack('<h', int(x * 32767)) for x in som))
+        gravador.gravar(os.path.join(destino, nome + '.ogg'), som)
+        print(nome, round(len(som) / TAXA, 2), 's', os.path.getsize(os.path.join(destino, nome + '.ogg')), 'bytes')

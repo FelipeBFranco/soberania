@@ -1,6 +1,6 @@
 {
   "roda.gira": {
-    "sounds": ["soberania_bridge:roda/giro1", "soberania_bridge:roda/giro2", "soberania_bridge:roda/giro3"]
+    "sounds": ["soberania_bridge:roda/gira"]
   },
   "roda.completa": {
     "sounds": ["soberania_bridge:roda/completa"]

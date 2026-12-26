@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "df7578dec9524031fa500bbbd2684ce20a504590eb41953fb69cc6f332ac6c34"
+hash = "7291f8c82f6c811e07dd339d043a30c2a0d323d658d21b8af32ef08a0bff9cbb"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -30,11 +30,11 @@ hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "89e13b56a8800e0e2e88a326fd7badaccc8cbd7180bd5fba2d6e6fad49a5ce69"
+hash = "551c81015bdedb29ba5d186418038a35bc75035796876dc8d30e2cddfe238877"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "80b2442f528f699b23984338eeb233b1e78d4b4a6e4f9e703c5a6e38928ee3f3"
+hash = "bf9db6703f84c03d9447238f3797683e27a1e99f0c452fc9788b3db8e9331ab3"
 
 [[files]]
 file = "config/fancymenu/assets/botao.png"
@@ -133,6 +133,10 @@ file = "config/herbsandharvest-common.toml"
 hash = "7bf8155c6c25aa728cfcce47016d3670705f97c94ca21eef49014a80cfd70f37"
 
 [[files]]
+file = "config/iceandfire/iaf-common.json"
+hash = "af0e0dc108027b5c52c0e17c2d8e4dea6309fc3759ff9047594a5a81dc82ef0f"
+
+[[files]]
 file = "config/integrateddynamics-common.toml"
 hash = "35c2ae3b354937651a0e8c250a1c25687a0e61a0da67ad47c35b8ffef7356ee8"
 
@@ -143,6 +147,10 @@ hash = "f0a69397e23f3efc9d4037a9ec1ee9b2daec483cb76f4ecb6106706eb7eaac35"
 [[files]]
 file = "config/mffs-common.toml"
 hash = "a68331903015f9f27e04cfc19eaef7c3e7e3881032879d8fc8ff5c5c9d460251"
+
+[[files]]
+file = "config/minecolonies-server.toml"
+hash = "4b4a5de5418c108fccd1743b9058f6499cf45dc2f33f3857d94798a7c676fea2"
 
 [[files]]
 file = "config/modern_industrialization-client.toml"
@@ -1525,6 +1533,10 @@ file = "config/openloader/packs/soberania-data/data/minecolonies/entity_existenc
 hash = "fa6c5f3f937917fe9e6ee9b0eae135e929140094fe6e14d0cc50ce3032170fd7"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/minecolonies/tags/block/pathblocks.json"
+hash = "79a774b76f7345dfc3472c01642456e0e506b8bd974e57dd17a28ddaae4f016b"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/modern_industrialization/neoforge/biome_modifier/deepslate_ore_generator_lead.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -2511,6 +2523,10 @@ hash = "2b1aa72de265f4937bb571df32554c62a9f581c488fdef9457c59c7fbc177e3b"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/invasores.json"
 hash = "149f915a0ebb5b9e02788d947d54c0a29e7dab638e830741db11d97b7157de0b"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/nao_jura_vassalagem.json"
+hash = "748304172747a4f9395cb3002445ad580edbefe061b644183030d7ff226e7651"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/tensura/tags/worldgen/biome/aqua_frog_spawn.json"
@@ -3539,6 +3555,10 @@ hash = "9cc749822182cbb427536d388ee65374100a819bb7a4ba07b885573fb7fb79a3"
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/invasiveopts/lang/pt_br.json"
 hash = "b54fe2ef44bfc2c056805fc615399dd161892b3f726910703933790248db7a8e"
+
+[[files]]
+file = "config/openloader/packs/soberania-pt-br/assets/invtweaks/lang/pt_br.json"
+hash = "f7d0fc50ad5a1dd4988c4e8c4201311693fdd125e621ceb5deadd9133627eb74"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/ironfurnaces/lang/pt_br.json"
@@ -5737,6 +5757,10 @@ file = "config/securitycraft-server.toml"
 hash = "1f07328512200711f9f4ad727ba2e2cfc4d3ffd7efe7e7b6d7f31c694e1a251b"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "15a8f21f9969c268c22c70c69e2c01b1b54982189e0b5ff674b02e6f781d676a"
+
+[[files]]
 file = "config/silentgear-common.toml"
 hash = "7db55b4b235cfe1f6d00c9f117b2f520c3ec364dbc9842658ceebbd0d28164ab"
 
@@ -5766,7 +5790,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "b4835a5a141b162ad4fd875d16b009375efe504a857c2b4ccd7567fb88e835ff"
+hash = "3ac53e7d5467864c711f5da1b8a88423d1b332daedf8c8f46a49314cc645a7b8"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -6278,6 +6302,11 @@ metafile = true
 [[files]]
 file = "mods/chroma-carvings.pw.toml"
 hash = "b613fb7592db20e20b1a083d9fd30cfbdf88a370d5fcfd2cc2de6b7621cbeeb1"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
@@ -6943,6 +6972,11 @@ metafile = true
 [[files]]
 file = "mods/invasive-optimizations.pw.toml"
 hash = "9c4566d05947e2009ef38605953209141dbf9cd4dbcd7a19f9411a67cdf3f490"
+metafile = true
+
+[[files]]
+file = "mods/inventory-tweaks-refoxed.pw.toml"
+hash = "76023c986b502e3a0c0292592ee56d6d8465f9b9a5bbe4d70c6a4625e38e92f3"
 metafile = true
 
 [[files]]

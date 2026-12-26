@@ -6370,7 +6370,7 @@ hash = "ac100ae26a52460cb364361361ab91bf3cb788b2764c84e45c3f4b71bc7a5abb"
 
 [[files]]
 file = "config/tensura/reincarnation_config.toml"
-hash = "54d296a3c819584d7c70ef999d403c6e9ff81fb11795348b7cb84788977179dc"
+hash = "2e20de69981be8c30991715cb4aa07962a5e26426f25cdb477b0eadaa6791b77"
 
 [[files]]
 file = "config/tensura_skill_books/tensura_skill_books-common.toml"

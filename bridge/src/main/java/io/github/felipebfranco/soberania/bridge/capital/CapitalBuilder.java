@@ -58,11 +58,25 @@ final class CapitalBuilder {
             plan.width, plan.height, plan.length, people, (System.nanoTime() - start) / 1_000_000);
     }
 
-    /** Asks for all the land at once: chunk by chunk, seven of a server's eight cores would sit idle. */
-    private void generateLand() {
-        List<ChunkPos> chunks = ChunkPos.rangeClosed(new ChunkPos(origin.offset(-BELT, 0, -BELT)),
+    private List<ChunkPos> land() {
+        return ChunkPos.rangeClosed(new ChunkPos(origin.offset(-BELT, 0, -BELT)),
             new ChunkPos(origin.offset(plan.width + BELT, 0, plan.length + BELT))).toList();
-        for (ChunkPos chunk : chunks) level.getChunkSource().addRegionTicket(LAND, chunk, 0, chunk);
+    }
+
+    /** Asks for all the land at once: chunk by chunk, seven of a server's eight cores would sit idle. */
+    void requestLand() {
+        for (ChunkPos chunk : land()) level.getChunkSource().addRegionTicket(LAND, chunk, 0, chunk);
+    }
+
+    /** Whether everything asked for has been generated. Never waits. */
+    boolean landIsReady() {
+        for (ChunkPos chunk : land()) if (level.getChunkSource().getChunkNow(chunk.x, chunk.z) == null) return false;
+        return true;
+    }
+
+    private void generateLand() {
+        requestLand();
+        List<ChunkPos> chunks = land();
         for (ChunkPos chunk : chunks) level.getChunk(chunk.x, chunk.z);
         for (ChunkPos chunk : chunks) level.getChunkSource().removeRegionTicket(LAND, chunk, 0, chunk);
     }

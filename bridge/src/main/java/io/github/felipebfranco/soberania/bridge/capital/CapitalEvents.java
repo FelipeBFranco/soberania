@@ -17,9 +17,12 @@ import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.level.LevelEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
+
+import org.jetbrains.annotations.Nullable;
 
 import java.io.IOException;
 
@@ -29,6 +32,10 @@ public final class CapitalEvents {
 
     private static boolean toBuild;
     private static boolean toSettle;
+    /** Longest wait for the land before building anyway, in ticks. */
+    private static final int PATIENCE = 20 * 180;
+    private static @Nullable CapitalBuilder waiting;
+    private static int waited;
 
     private CapitalEvents() {}
 
@@ -58,16 +65,23 @@ public final class CapitalEvents {
 
     static void build(MinecraftServer server) throws IOException {
         CapitalData data = CapitalData.of(server);
-        new CapitalBuilder(server.overworld(), CapitalPlan.load(server.registryAccess()), data.origin()).build();
+        builder(server).build();
         data.markBuilt();
         server.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, server);
         CapitalProtection.apply(server);
+    }
+
+    private static CapitalBuilder builder(MinecraftServer server) throws IOException {
+        CapitalData data = CapitalData.of(server);
+        return new CapitalBuilder(server.overworld(), CapitalPlan.load(server.registryAccess(), data.size()), data.origin());
     }
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onServerStarted(ServerStartedEvent event) {
         toBuild = false;
         toSettle = false;
+        waiting = null;
+        waited = 0;
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
@@ -79,26 +93,54 @@ public final class CapitalEvents {
     }
 
     /**
-     * The city goes up in the server's first tick, before anyone can log in. Built while the server is still starting, its time
-     * would add up with that of every other mod, and a slow machine would be taken for frozen by the watchdog.
+     * In single player the city goes up in the first tick, before the player can enter. A dedicated server first lets its land be
+     * generated in the background, tick after tick, because its watchdog would take one very long tick for a frozen server.
      */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onFirstTick(ServerTickEvent.Pre event) {
         if (toSettle) settle(event.getServer());
         if (!toBuild) return;
+        MinecraftServer server = event.getServer();
+        if (server.isDedicatedServer()) {
+            try {
+                if (waiting == null) {
+                    waiting = builder(server);
+                    waiting.requestLand();
+                    server.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, server);
+                    SoberaniaBridge.LOG.info("Capital: generating the land");
+                }
+                if (++waited < PATIENCE && !waiting.landIsReady()) return;
+            } catch (IOException | RuntimeException e) {
+                SoberaniaBridge.LOG.error("The capital's land could not be prepared", e);
+            }
+        }
+        finish(server);
+    }
+
+    private static void finish(MinecraftServer server) {
         toBuild = false;
+        waiting = null;
         try {
-            build(event.getServer());
+            build(server);
         } catch (IOException | RuntimeException e) {
             SoberaniaBridge.LOG.error("The capital could not be built", e);
         }
+    }
+
+    /** Someone quicker than the land: the city goes up at once and they are put on the plaza. */
+    @SubscribeEvent
+    public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
+        if (!toBuild || !(event.getEntity() instanceof ServerPlayer player)) return;
+        finish(player.server);
+        BlockPos center = CapitalData.of(player.server).center();
+        if (center != null) player.teleportTo(player.server.overworld(), center.getX() + 0.5, center.getY(), center.getZ() + 0.5, player.getYRot(), 0);
     }
 
     /** A city from an older version receives the people it still lacks. Nothing else in it is touched. */
     private static void settle(MinecraftServer server) {
         toSettle = false;
         try {
-            int people = new CapitalBuilder(server.overworld(), CapitalPlan.load(server.registryAccess()), CapitalData.of(server).origin()).settle();
+            int people = builder(server).settle();
             if (people > 0) SoberaniaBridge.LOG.info("{} new people moved into the capital", people);
         } catch (IOException | RuntimeException e) {
             SoberaniaBridge.LOG.error("The capital's new people could not come", e);

@@ -62,6 +62,11 @@ public final class CapitalData extends SavedData {
         return origin;
     }
 
+    /** Width, height and length of the city this world was given. */
+    public @Nullable BlockPos size() {
+        return size;
+    }
+
     /** Middle of the plaza. */
     public @Nullable BlockPos center() {
         return center;

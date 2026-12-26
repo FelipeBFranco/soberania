@@ -1,57 +1,55 @@
 # Capital
 
-Cidade medieval murada de 160×160, montada por script. O centro é a praça, onde o jogador nasce.
+A sede da Tecnocracia Stifler: cidade murada de 257×257, montada só por este código, sem planta de terceiros. Ferro (latão, cobre, aço, engrenagens, trem suspenso) e mana (cristal, runas, torres, pontes de luz). O centro é a praça, onde o jogador nasce.
 
 ## Arquivos
-- `gerar_capital.py JAR_DO_MINECOLONIES capital.schem`: monta a cidade. Mesmo jar, mesmo arquivo, byte a byte.
-- `conferir_capital.py capital.schem`: valida sem abrir o jogo; sai com código 1 se reprovar. Precisa do despejo de registro e dos mods de uma instalação do pack: `--registro`, `--mods` e `--cliente` dizem onde estão.
-- `vistas.py capital.schem vistas`: desenha as imagens da pasta `vistas/`.
-- `skins_da_corte.py`: desenha as skins do conselheiro e do mago da corte.
-- `comum.py`: leitura e escrita de NBT, giro de blocos, luz e caminhada.
+- `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais que flutuam de propósito.
+- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `edificios.py`: os prédios.
+- `conferir_capital.py capital.schem --registro … --mods … [--cliente …]`: valida sem abrir o jogo; sai com código 1 se reprovar.
+- `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome]`. Precisa do Java 21.
+- `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
+- `luzes.txt`: luz de cada bloco. `comum.py`: NBT, giro, caminhada, luz. `skins_da_corte.py`: skins do conselheiro e do mago.
 
 Python 3 puro (testado no 3.12).
 
 ## Medidas
-- Sponge v2, DataVersion 3955, 160 × 42 × 160 (x, y, z). Norte é z = 0.
+- Sponge v2, DataVersion 3955, 257 × 120 × 257 (x, y, z). Norte é z = 0.
 - **Chão: y = 6 dentro do schem; os pés do jogador ficam em y = 7.** Há 6 camadas de fundação abaixo do chão (y 0 a 5).
-- Centro da praça: coluna (80, 80).
+- Centro da praça: coluna (128, 128). Lado ímpar, para a simetria ser exata.
+- O tamanho é 1,6 vez o lado da cidade antiga: o muro ainda cabe na distância de visão de quem está na praça, e a cidade mais os 64 blocos de proteção ficam aquém dos 300 que as missões pedem de distância.
 
 ## Como ela entra no mundo
-O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do
-ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador.
-`/soberania capital recolar` cola de novo no mesmo lugar.
+O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.
+
+**Mundos antigos:** `capital-160.schem` é a cidade anterior. O mundo guarda a largura da cidade que recebeu, e o mod usa a planta dessa largura; sem isso, `recolar` poria a cidade nova sobre os vizinhos. Não apague esse arquivo. Se a planta mudar de largura outra vez, guarde a atual como `capital-257.schem`.
 
 ## Planta
-- Muralha contínua, 4 torres de canto, torres intermediárias e 4 portões com passagem de 6 blocos (x ou z de 77 a 82). Escadas levam ao alto da muralha.
-- Norte: castelo com a sala do trono. Noroeste: templo, casa da guilda, quartel. Oeste da praça: taverna. Leste: alquimista e lago. Sudeste: ferraria, tinturaria, escola, monumento. Sul: padaria e bairro de casas (22 casas ao todo na cidade).
-- Praça: 6 barracas, fonte, poço, árvores. Avenidas ligam os 4 portões à praça, e a praça ao castelo.
+- Norte: palácio, com a sala do trono e a torre do relógio. Noroeste: academia (santuário, biblioteca, observatório, torres). Nordeste: indústria (casa de força, fábrica, gasômetros, cais).
+- Oeste: casa da guilda, casas de mago, quartel, taverna. Leste: forja, estação, alquimista, dirigível.
+- Sul: mercado coberto e padaria. Sudoeste: 16 casas. Sudeste: 8 casas e os jardins mecânicos.
+- Muralha com 4 torres de canto, 8 torres de bobina e 4 portões de 7 blocos (x ou z de 125 a 131). Trem suspenso por dentro dela.
 
 ## NPCs
-Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"}`. Posição no schem e distância ao marcador da capital:
+Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"}`. Posição no schem:
 
-| npc | schem (x, y, z) | relativo ao centro |
+| npc | x, y, z | onde |
 |---|---|---|
-| capital | 80, 7, 80 | 0, 0, 0 |
-| rei | 80, 10, 30 | 0, +3, -50 |
-| capitao | 76, 7, 50 | -4, 0, -30 |
-| guilda | 51, 7, 66 | -29, 0, -14 |
-| cambista | 64, 7, 91 | -16, 0, +11 |
-| ferreiro | 110, 8, 99 | +30, +1, +19 |
-| padeiro | 65, 7, 109 | -15, 0, +29 |
-| alquimista | 112, 8, 66 | +32, +1, -14 |
-| mercador_de_mapas | 95, 7, 68 | +15, 0, -12 |
-| sacerdote | 24, 9, 48 | -56, +2, -32 |
-| taverneiro | 41, 7, 94 | -39, 0, +14 |
-| engenheiro | 77, 9, 32 | -3, +2, -48 |
-| mago_da_corte | 83, 9, 32 | +3, +2, -48 |
+| capital | 128, 7, 128 | centro da praça |
+| rei | 128, 14, 33 | estrado do trono |
+| engenheiro | 122, 11, 40 | sala do trono, lado das máquinas |
+| mago_da_corte | 134, 11, 40 | sala do trono, lado do círculo |
+| capitao | 134, 11, 70 | pórtico do palácio |
+| guilda | 64, 7, 100 | balcão da guilda |
+| cambista | 100, 7, 141 | barraca amarela |
+| mercador_de_mapas | 155, 7, 115 | barraca roxa |
+| ferreiro | 191, 7, 110 | forja |
+| alquimista | 190, 7, 149 | laboratório |
+| taverneiro | 79, 7, 151 | taverna |
+| padeiro | 105, 7, 218 | padaria |
+| sacerdote | 51, 8, 49 | santuário |
 
 ## Decisões
-- **MineColonies e Structurize:** nenhum bloco deles fica na cidade. Cabanas viraram bancadas e estantes; os portões viraram vão aberto com grade em cima.
-- **Domum Ornamentum:** as madeiras de enxaimel foram mantidas com a textura (`textureData`), porque não há equivalente vanilla. Telhados, escadas, lajes, portas e painéis viraram vanilla, para não passar de ~3000 block entities.
-- **Blocos valiosos** (ouro, ferro, diamante etc.) viraram blocos sem valor, e lava virou luz.
-- **Luz:** postes, lanternas e tochas; nos cantos que ainda ficavam escuros há `minecraft:light`, invisível.
-
-## Limitações
-- São 2936 block entities pela contagem do conferidor, perto do teto de 3000. Baús, camas e estandartes entram na conta por nome do bloco.
-- As imagens de `vistas.py` usam a cor média de cada bloco, sem o modelo exato.
-- Os prédios são poucos modelos repetidos com madeiras diferentes. A muralha, a praça e as barracas são desenho próprio.
+- Só blocos decorativos. Nada com tela, inventário, energia ou metal nobre. As portas do Create têm block entity, por isso as portas são de cobre do jogo.
+- `honeycomb_block` faz o dourado vivo dos relógios.
+- A colagem não atualiza vizinhos: ligações de vidro, cerca e escada saem prontas daqui (`conectar`).
+- Onde lanterna e cristal não alcançam há `minecraft:light`, invisível.

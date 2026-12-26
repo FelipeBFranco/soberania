@@ -13,6 +13,7 @@ import net.minecraft.nbt.NbtIo;
 import net.minecraft.nbt.Tag;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import org.jetbrains.annotations.Nullable;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -66,9 +67,20 @@ final class CapitalPlan {
         center = plaza != null ? plaza : new BlockPos(width / 2, 1, length / 2);
     }
 
+    /** The city that new worlds get. */
     static CapitalPlan load(HolderLookup.Provider registries) throws IOException {
-        try (InputStream in = CapitalPlan.class.getResourceAsStream(FILE)) {
-            if (in == null) throw new IOException("missing " + FILE);
+        return read(registries, FILE);
+    }
+
+    /** The city this world already has: older ones keep the drawing they were built from, told apart by their width. */
+    static CapitalPlan load(HolderLookup.Provider registries, @Nullable BlockPos size) throws IOException {
+        String old = size == null ? FILE : "/capital/capital-" + size.getX() + ".schem";
+        return read(registries, CapitalPlan.class.getResource(old) == null ? FILE : old);
+    }
+
+    private static CapitalPlan read(HolderLookup.Provider registries, String file) throws IOException {
+        try (InputStream in = CapitalPlan.class.getResourceAsStream(file)) {
+            if (in == null) throw new IOException("missing " + file);
             return new CapitalPlan(NbtIo.readCompressed(in, NbtAccounter.unlimitedHeap()), registries);
         }
     }

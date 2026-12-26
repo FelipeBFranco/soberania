@@ -1,4 +1,4 @@
-"""Texturas 16×16 dos componentes das travas v2 (o Coração é animado). Uso: python gerar_itens.py"""
+"""Texturas 16×16 dos componentes das travas v2 (o Coração é animado), das Regalias e da Coroa. Uso: python gerar_itens.py"""
 import json, math, os
 from PIL import Image
 D = '../kubejs/assets/soberania/textures/item/'; os.makedirs(D, exist_ok=True)
@@ -22,3 +22,14 @@ def brilho(k, n):
 pinta(PECA).save(D + 'peca_de_mestre.png'); pinta(SIGILO).save(D + 'sigilo_arcano.png')
 n = 16; s = Image.new('RGBA', (16, 16 * n)); [s.paste(pinta(CORACAO, brilho(k, n)), (0, 16 * k)) for k in range(n)]; s.save(D + 'coracao_do_reino.png')
 json.dump({'animation': {'frametime': 3, 'interpolate': True}}, open(D + 'coracao_do_reino.png.mcmeta', 'w'))
+# Regalias: o mesmo medalhão, com a pedra e a fita da família. Coroa: ouro, uma pedra de cada família e o Coração no meio.
+REGALIA = ["......kkkk......", "....kkYYYYkk....", "...kYYOOOOOok...", "..kYOkkkkkkOok..", "..kYkGWGGgSkok..", ".kYOkWWGGgSkOok.", ".kYOkGGGGgSkOok.", ".kYOkGGGggSkOok.",
+           ".kOOkggggSSkook.", "..kOkgSSSSSkok..", "..kOOkkkkkkook..", "...kooooooook...", "...kkkooookkk...", "...kGgkkkkGgk...", "...kGgSkkSGgk...", "...kk.kk.kk.kk.."]
+COROA = ["................", ".......kk.......", "......kLLk......", ".k....kYYk....k.", "kLk..kYYOOk..kLk", "kYkk.kYOOOk.kkOk", "kYYkkYYOOOOkkOOk", "kYYYYYYOOOOOOOok",
+         "kYOOOOOkkOOOOOok", "kYO1OOkrRkOO2Ook", "kYO1OOkRqkOO2Ook", "kYOOOOOkkOOOOOok", ".kkkkkkkkkkkkkk.", ".kYY3YYOOOO4ook.", ".kooooooooooook.", "..kkkkkkkkkkkk.."]
+FAMILIA = {'do_reino': ((122, 20, 34), (196, 44, 58), (246, 120, 120), (74, 12, 26)), 'de_ferro': ((92, 102, 118), (150, 162, 180), (226, 236, 246), (58, 64, 78)),
+           'de_mana': ((84, 46, 170), (146, 84, 220), (222, 184, 255), (52, 26, 112)), 'dos_mundos': ((18, 96, 120), (40, 164, 178), (170, 244, 236), (10, 58, 80))}
+for nome, (g, G, W, S) in FAMILIA.items():
+    PAL.update({'g': g, 'G': G, 'S': S}); molde = [a.replace('W', '*') for a in REGALIA]; PAL['*'] = W
+    pinta(molde).save(D + f'regalia_{nome}.png')
+PAL.update({str(i + 1): c[1] for i, c in enumerate(FAMILIA.values())}); pinta(COROA).save(D + 'coroa_de_ferro_e_mana.png')

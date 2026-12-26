@@ -11,7 +11,7 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 
 ## 2. Teclas e conforto (10 minutos)
 - [ ] Z X C V R N G H fazem só o que devem, também agachado e correndo.
-- [ ] **[** guarda e **]** pega de um baú perto. **F12** acende o baú com aquele item.
+- [ ] **[** guarda e **]** pega de um baú perto (no teclado brasileiro, as teclas **´** e **[**). **F12** acende o baú com aquele item.
 - [ ] **=** abre a roda de atalhos já preenchida, e as ações disparam.
 - [ ] Uma ferramenta que quebra é trocada por outra igual da mochila.
 
@@ -32,7 +32,7 @@ Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz 
 
 ## 5. Missões (30 minutos)
 - [ ] Os capítulos abrem, e os ícones não ficam uns sobre os outros.
-- [ ] Missão de item e de monstro se completa sozinha. De raça, habilidade e despertar pede um clique no ícone da tarefa.
+- [ ] Missão de item, de monstro, de raça, de habilidade e de despertar se completa sozinha, sem clicar em nada.
 - [ ] O ritmo dos prêmios está bom, ou pobre, ou exagerado?
 
 ## 6. Dragões (30 minutos)

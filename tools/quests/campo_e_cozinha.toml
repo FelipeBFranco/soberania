@@ -1,0 +1,289 @@
+titulo = "Campo e cozinha"
+grupo = "pilares"
+icone = "farmersdelight:cooking_pot"
+ordem = 7
+prefixo = "4F"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# ── Horta ──
+[[q]]
+nome = "faca"
+ramo = "Horta"
+titulo = "Faca"
+sub = "Serve para capim e para porco"
+texto = [
+  "Uma &bfaca&r muda a colheita: capim e trigo dão &bpalha&r, porco dá &bpresunto&r, vaca dá mais couro. Palha vira corda, lona e composto.",
+  "",
+  "Comece pela de sílex. É o primeiro passo do &bFarmer's Delight&r e de uma mesa onde o povo quer sentar.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco farmersdelight:main/craft_knife | Fazer uma faca", "avanco farmersdelight:main/harvest_straw | Colher palha com ela"]
+premios = ["xp 50", "item minecraft:bread 16"]
+icone = "farmersdelight:flint_knife"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "selvagens"
+ramo = "Horta"
+titulo = "Plantas do mato"
+sub = "Repolho não nasce no mercado"
+texto = [
+  "Repolho, cebola, tomate e arroz crescem &bselvagens&r, cada um no seu clima. Ache o primeiro e guarde a semente.",
+  "",
+  "Os &bjardins&r do Pam's também estão por aí: arbustos que, quebrados, soltam legumes para começar uma plantação de cada coisa.",
+]
+depende = ["faca"]
+tarefas = ["avanco farmersdelight:main/get_fd_seed | Achar uma planta selvagem"]
+premios = ["xp 50", "item minecraft:bone_meal 32"]
+icone = "farmersdelight:wild_tomatoes"
+
+[[q]]
+nome = "terra_rica"
+ramo = "Horta"
+titulo = "Terra Rica"
+sub = "Paciência, sol e coisa podre"
+texto = [
+  "&bComposto orgânico&r é carne podre, palha e farinha de osso sobre terra. Deixe no sol, perto de água e cogumelo, e ele vira &bTerra Rica&r sozinho.",
+  "",
+  "Passe a enxada e o que se planta ali cresce sem pedir farinha de osso. Zumbi finalmente tem utilidade.",
+]
+depende = ["selvagens"]
+tarefas = ["avanco farmersdelight:main/place_organic_compost | Pôr composto no chão", "avanco farmersdelight:main/get_rich_soil | Pegar Terra Rica"]
+premios = ["xp 60", "item minecraft:rotten_flesh 16"]
+icone = "farmersdelight:rich_soil"
+
+[[q]]
+nome = "vasos"
+ramo = "Horta"
+titulo = "Vasos de Botânica"
+sub = "Uma horta em cima da estante"
+texto = [
+  "Terracota e um vaso de flor. Ponha terra, ponha semente, e o &bVaso de Botânica&r cresce e colhe sozinho. O modelo &bcom funil&r ainda guarda no baú de baixo.",
+  "",
+  "Vinte deles cabem numa parede e abastecem o Refeitório. O Fazendeiro prefere não comentar.",
+]
+depende = ["era1:po"]
+tarefas = ["item botanypots:terracotta_hopper_botany_pot 4"]
+premios = ["xp 60", "item minecraft:wheat_seeds 16", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "pomar"
+ramo = "Horta"
+titulo = "Cruzar árvores"
+sub = "A abelha é que faz a apresentação"
+texto = [
+  "Plante duas árvores diferentes a menos de quatro blocos de uma &bcolmeia&r, com flores por perto. As abelhas levam o &bpólen&r e, às vezes, uma folha vira espécie nova.",
+  "",
+  "São centenas, de cupuaçu a pau-brasil. O EMI diz quem cruza com quem. A &bSerraria&r tira mais tábua de cada tronco.",
+]
+depende = ["selvagens"]
+tarefas = ["item productivetrees:sawmill", "marcar Colher uma folha polinizada"]
+premios = ["xp 75", "item minecraft:beehive", "item minecraft:oak_sapling 8"]
+
+# ── Cozinha ──
+[[q]]
+nome = "panela"
+ramo = "Cozinha"
+titulo = "Panela no fogo"
+sub = "O cheiro já faz metade do serviço"
+texto = [
+  "&bPanela&r sobre fogueira ou &bFogão&r, ingredientes dentro, tigela do lado. Um ensopado sustenta muito mais que pão, e alguns dão &bNutrição&r: enquanto dura, a fome não anda.",
+  "",
+  "Boa comida deixa o colono feliz, e colono feliz trabalha.",
+]
+depende = ["faca"]
+tarefas = ["avanco farmersdelight:main/place_cooking_pot | Pôr a Panela no lugar", "avanco farmersdelight:main/eat_nourishing_food | Comer algo que dê Nutrição"]
+premios = ["xp 75", "item minecraft:bowl 8", "trouxa"]
+icone = "farmersdelight:cooking_pot"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "tabua"
+ramo = "Cozinha"
+titulo = "Tábua de corte"
+sub = "Dedos para dentro"
+texto = [
+  "Ponha o alimento na &bTábua&r e use a faca. Carne vira carne moída, um bolo vira fatias, um repolho vira folhas para enrolar.",
+  "",
+  "Machado, picareta e tesoura também funcionam nela, com outras coisas. Experimente nas suas flores.",
+]
+depende = ["faca"]
+tarefas = ["avanco farmersdelight:main/use_cutting_board | Cortar algo na Tábua"]
+premios = ["xp 50", "item minecraft:porkchop 8"]
+icone = "farmersdelight:cutting_board"
+
+[[q]]
+nome = "frigideira"
+ramo = "Cozinha"
+titulo = "Frigideira"
+sub = "Cozinha e bate. Não ao mesmo tempo."
+texto = [
+  "Perto de uma fonte de calor, com a &bFrigideira&r numa mão e a carne na outra, o jantar sai andando. No chão, sobre o fogo, ela frita uma pilha.",
+  "",
+  "Também serve de arma. O barulho compensa o dano.",
+]
+depende = ["panela"]
+tarefas = ["avanco farmersdelight:main/use_skillet | Cozinhar com a Frigideira na mão"]
+premios = ["xp 50", "item minecraft:beef 16"]
+icone = "farmersdelight:skillet"
+opcional = true
+
+[[q]]
+nome = "banquete"
+ramo = "Cozinha"
+titulo = "Banquete"
+sub = "Para o reino inteiro, ou só para você"
+texto = [
+  "Alguns pratos são tão grandes que se põem na mesa: frango recheado, presunto com mel, abóbora recheada. Cada um se serve com uma tigela.",
+  "",
+  "Todo Senhor é lembrado pela mesa que manteve. Ou pelo dragão. Comece pela mesa, que é mais seguro.",
+]
+depende = ["panela", "tabua"]
+tarefas = ["avanco farmersdelight:main/place_feast | Pôr um banquete na mesa"]
+premios = ["xp 125", "item minecraft:golden_carrot 16", "bolsa"]
+icone = "farmersdelight:roast_chicken_block"
+forma = "gear"
+tamanho = 1.5
+
+[[q]]
+nome = "utensilios"
+ramo = "Cozinha"
+titulo = "Utensílios do Pam's"
+sub = "Moedor, caçarola e muita força de vontade"
+texto = [
+  "Os pratos do &bPam's&r se fazem na bancada comum, com o utensílio certo junto dos ingredientes. Ele não gasta: volta para a grade.",
+  "",
+  "Com estes cinco você já alcança centenas de receitas. Procure um prato no EMI e siga para trás.",
+]
+depende = ["selvagens"]
+tarefas = ["item pamhc2foodcore:cuttingboarditem", "item pamhc2foodcore:mixingbowlitem", "item pamhc2foodcore:saucepanitem", "item pamhc2foodcore:bakewareitem", "item pamhc2foodcore:grinderitem"]
+premios = ["xp 60", "item minecraft:sugar 16", "item minecraft:egg 16"]
+
+[[q]]
+nome = "herbs"
+ramo = "Cozinha"
+titulo = "O manual do colono"
+sub = "Manteiga se faz com o braço"
+texto = [
+  "O &bHerbs & Harvest&r tem hortaliças, queijos maturados na prateleira e panelas de sopa que se servem do fogão. Tudo está explicado no &bmanual&r, em português.",
+  "",
+  "Dois bons começos: a &bBatedeira&r, que faz manteiga, e a &bPanela vazia&r.",
+]
+depende = ["selvagens"]
+tarefas = ["item herbsandharvest:butter_churn", "item herbsandharvest:empty_pot"]
+premios = ["xp 60", "item minecraft:milk_bucket"]
+opcional = true
+
+# ── Cozinha grande ──
+[[q]]
+nome = "livro_de_receitas"
+ramo = "Cozinha planejada"
+titulo = "Livro de receitas"
+sub = "Asse um livro. É sério."
+texto = [
+  "Ponha um livro no forno e saia com &bCulinária para Quadradões I&r. Ele mostra só o que dá para cozinhar com o que você tem.",
+  "",
+  "Com dois diamantes vem o volume II, que cozinha por você, sem bancada.",
+]
+depende = ["era1:po"]
+tarefas = ["item cookingforblockheads:recipe_book"]
+premios = ["xp 50", "item minecraft:book 3"]
+
+[[q]]
+nome = "cozinha_planejada"
+ramo = "Cozinha planejada"
+titulo = "Cozinha planejada"
+sub = "Tudo encostado, tudo conversando"
+texto = [
+  "A &bMesa de Culinária&r é o centro. Encoste nela geladeira, armário, pia, forno e suporte de ferramentas: ela enxerga o que há em todos e prepara qualquer prato com um clique.",
+  "",
+  "Fogo, água e tempero contam como ingredientes, se o móvel estiver ligado.",
+]
+depende = ["livro_de_receitas"]
+tarefas = ["item cookingforblockheads:cooking_table", "item cookingforblockheads:white_fridge", "item cookingforblockheads:white_oven", "item cookingforblockheads:sink"]
+premios = ["xp 125", "item minecraft:terracotta 32", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "vaca_na_jarra"
+ramo = "Cozinha planejada"
+titulo = "Vaca na Jarra"
+sub = "Pedimos desculpas à vaca"
+texto = [
+  "Ponha uma &bJarra de Leite&r no chão, convença uma vaca a subir nela e deixe cair uma &ebigorna&r em cima.",
+  "",
+  "Funciona. Não pergunte como. Leite na cozinha para sempre, e um silêncio esquisito no curral.",
+]
+depende = ["cozinha_planejada"]
+tarefas = ["item cookingforblockheads:cow_jar"]
+sem_receita = "bigorna caindo sobre uma vaca em cima de uma Jarra de Leite"
+premios = ["xp 75", "item minecraft:leather 8"]
+opcional = true
+
+# ── Pesca ──
+[[q]]
+nome = "tralha"
+ramo = "Pesca"
+titulo = "Tralha de pesca"
+sub = "Quem mente sobre peixe começa aqui"
+texto = [
+  "O &bAquaculture&r põe dezenas de peixes na água, cada um no seu rio, mar ou pântano. A &bCaixa de Apetrechos&r troca linha, boia, isca e anzol da vara.",
+  "",
+  "Anzóis diferentes, truques diferentes: um puxa dois peixes, outro pesca na lava.",
+]
+depende = ["era1:po"]
+tarefas = ["item aquaculture:iron_fishing_rod", "item aquaculture:tackle_box"]
+premios = ["xp 60", "item minecraft:string 16"]
+forma = "hexagon"
+
+[[q]]
+nome = "minhocario"
+ramo = "Pesca"
+titulo = "Fazenda de Minhocas"
+sub = "O menor rebanho do reino"
+texto = [
+  "Jogue restos de horta na &bFazenda de Minhocas&r e colha isca. Vara com isca pega mais rápido, e o pescador fala menos palavrão.",
+  "",
+  "É a primeira pecuária que cabe dentro de casa sem ninguém reclamar.",
+]
+depende = ["tralha"]
+tarefas = ["item aquaculture:worm_farm", "item aquaculture:worm 8"]
+sem_receita = "restos orgânicos na Fazenda de Minhocas"
+premios = ["xp 50", "item minecraft:cod 16"]
+opcional = true
+
+[[q]]
+nome = "netunio"
+ramo = "Pesca"
+titulo = "Netúnio"
+sub = "O mar também paga imposto"
+texto = [
+  "De vez em quando a linha traz mais que peixe: um baú, um cofre, a &bRecompensa de Netuno&r. Dentro, &bNetúnio&r, um metal que só o fundo d'água conhece.",
+  "",
+  "Ferramentas e armaduras dele foram feitas para quem trabalha molhado. Pesque com sorte, ou muito.",
+]
+depende = ["tralha"]
+tarefas = ["item aquaculture:neptunium_ingot"]
+sem_receita = "pesca, sobretudo na Recompensa de Netuno"
+premios = ["xp 150", "item minecraft:prismarine_crystals 16", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "sushi"
+ramo = "Pesca"
+titulo = "Itamae"
+sub = "O gesto certo, o peso certo"
+texto = [
+  "Corte o peixe com o &bCutelo&r na tábua, cozinhe o arroz na &bPanela de Arroz&r e monte no &bRolo&r. Ele pergunta quanto pôr de cada coisa, e você descobre o peso perfeito errando.",
+  "",
+  "Um sushi perfeito alimenta mais e dá efeitos bons. O imperfeito também alimenta. Ninguém precisa saber.",
+]
+depende = ["tralha"]
+tarefas = ["item sushigocrafting:rice_cooker", "item sushigocrafting:roller", "item sushigocrafting:cleaver_knife"]
+premios = ["xp 75", "item minecraft:salmon 16", "trouxa"]

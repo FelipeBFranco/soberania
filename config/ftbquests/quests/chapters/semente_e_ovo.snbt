@@ -1,0 +1,671 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "semente_e_ovo"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:royal_blood"
+	}
+	id: "3900000000000000"
+	order_index: 90
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001009000" "3000000001008000"]
+			description: [
+				"Chegue a &e100.000 EP&r. Entre dez mil e aqui não existe letra nova, só estrada, e você acabou de sair dela."
+				""
+				"Daqui para a frente os reis deste mundo sabem o seu nome. Alguns já mandaram perguntar de que lado você está."
+			]
+			hide_dependency_lines: true
+			id: "3900000001001000"
+			rewards: [
+				{
+					id: "3900000003001001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3900000003001002"
+					item: { count: 6, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003001003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Cem mil. Agora o silêncio é por sua causa."
+			tasks: [
+				{
+					advancement: "tensura:sa_rank"
+					criterion: ""
+					id: "3900000002001001"
+					type: "advancement"
+				}
+			]
+			title: "&6Especial A&r"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3900000001001000"]
+			description: [
+				"Toda alma tem um &balinhamento&r, e ele veio com a sua raça. &bMajin&r carrega a &6Semente&r de Lorde Demônio. &bPadrão&r e &bSagrado&r podem chocar o &6Ovo&r do Herói. &bCaos&r tem as duas portas abertas e um problema de identidade."
+				""
+				"Os dois caminhos triplicam o seu EP. Os dois servem ao reino. Um passa por muita gente morta, o outro por muita reza."
+				""
+				"&7Dica: veja o seu alinhamento antes de planejar o mês. O painel da tecla K é o lugar.&r"
+			]
+			id: "3900000001002000"
+			rewards: [
+				{
+					id: "3900000003002001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3900000003002002"
+					item: { count: 4, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+			]
+			subtitle: "Pergunta ruim, resposta boa"
+			tasks: [
+				{
+					id: "3900000002002001"
+					title: "Já vi o meu alinhamento no painel"
+					type: "checkmark"
+				}
+			]
+			title: "De que lado você está"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3900000001002000"]
+			description: [
+				"Quem é Majin ou do Caos e passa de &e200.000 EP&r ganha a &bSemente de Lorde Demônio&r sozinho. Ninguém entrega, ninguém carimba."
+				""
+				"O que você matou antes dela não conta. A partir de agora, conta."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:daemon_essence"
+			}
+			id: "3900000001003000"
+			rewards: [
+				{
+					id: "3900000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3900000003003002"
+					item: { count: 4, id: "tensura:daemon_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Brotou sem pedir licença"
+			tasks: [
+				{
+					id: "3900000002003001"
+					status: "DEMON_LORD_SEED"
+					title: "Ter a Semente de Lorde Demônio"
+					type: "tensura_ftb:awakening"
+				}
+			]
+			title: "A Semente"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3900000001003000"]
+			description: [
+				"Cada abate vira &balma&r, na medida do EP da vítima. Coelho não enche balde; chefe enche."
+				""
+				"Junte as primeiras mil. O caminho limpo é caçar o que ameaça o reino: Inferno, templo, ninho. O outro caminho o reino não esquece."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
+			id: "3900000001004000"
+			rewards: [
+				{
+					id: "3900000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3900000003004002"
+					item: { count: 8, id: "minecraft:soul_lantern" }
+					type: "item"
+				}
+			]
+			subtitle: "O começo de uma conta longa"
+			tasks: [
+				{
+					existence: "SOUL"
+					id: "3900000002004001"
+					title: "Mil almas recolhidas"
+					type: "tensura_ftb:existence_value"
+					value: 100L
+				}
+			]
+			title: "Mil almas"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3900000001004000"]
+			description: [
+				"Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta."
+				""
+				"O Inferno abre no capítulo seguinte e tem fila de voluntários."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:soul_campfire"
+			}
+			id: "3900000001005000"
+			rewards: [
+				{
+					id: "3900000003005001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3900000003005002"
+					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Você já não conta em voz alta"
+			tasks: [
+				{
+					existence: "SOUL"
+					id: "3900000002005001"
+					title: "Cinco mil almas recolhidas"
+					type: "tensura_ftb:existence_value"
+					value: 500L
+				}
+			]
+			title: "Cinco mil almas"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3900000001005000"]
+			description: [
+				"O despertar vem com a &bFesta da Colheita&r: três minutos em que você fica &ecego e parado&r, e em que os seus &bsúditos nomeados&r a até trinta blocos evoluem com você."
+				""
+				"Escolha o lugar. Uma sala fechada, na sua cidade, com guarda na porta e todos os que merecem subir."
+				""
+				"&7Dica: quem não tem nome não ganha nada. Última chance de resolver isso.&r"
+			]
+			hide_until_deps_complete: true
+			id: "3900000001006000"
+			rewards: [
+				{
+					id: "3900000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3900000003006002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem estiver perto muda junto"
+			tasks: [
+				{
+					id: "3900000002006001"
+					title: "Eles estão nomeados e a trinta blocos de mim"
+					type: "checkmark"
+				}
+			]
+			title: "A corte reunida"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3900000001006000"]
+			description: [
+				"Dez mil. O Menu de Evolução passa a oferecer &bDespertar&r."
+				""
+				"Não deixe acumular demais: aos vinte mil a festa começa sozinha, onde quer que você esteja. Já aconteceu com gente no banho."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "3900000001007000"
+			rewards: [
+				{
+					id: "3900000003007001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3900000003007002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "A balança tombou"
+			tasks: [
+				{
+					existence: "SOUL"
+					id: "3900000002007001"
+					title: "Dez mil almas recolhidas"
+					type: "tensura_ftb:existence_value"
+					value: 1000L
+				}
+			]
+			title: "Dez mil almas"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3900000001007000"]
+			description: [
+				"Abra o &bMenu de Evolução&r no lugar que você preparou e &edesperte&r."
+				""
+				"Três minutos no escuro. Quando a luz voltar, o seu EP terá triplicado, os seus terão mudado de forma, e o mundo terá um rei a mais do que tinha."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "3900000001008000"
+			rewards: [
+				{
+					id: "3900000003008001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3900000003008002"
+					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "A festa era sua"
+			tasks: [
+				{
+					id: "3900000002008001"
+					status: "DEMON_LORD"
+					title: "Despertar como Lorde Demônio"
+					type: "tensura_ftb:awakening"
+				}
+			]
+			title: "&6Verdadeiro Lorde Demônio&r"
+			x: 3.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["3900000001002000"]
+			description: [
+				"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
+				""
+				"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:elemental_essence"
+			}
+			id: "3900000001009000"
+			rewards: [
+				{
+					id: "3900000003009001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3900000003009002"
+					item: { count: 8, id: "tensura:elemental_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3900000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Reza que alguém escuta"
+			tasks: [
+				{
+					element: "EARTH"
+					id: "3900000002009001"
+					level: "GREATER"
+					title: "Espírito Maior da terra"
+					type: "tensura_ftb:spirit"
+				}
+				{
+					element: "FLAME"
+					id: "3900000002009002"
+					level: "GREATER"
+					title: "Espírito Maior do fogo"
+					type: "tensura_ftb:spirit"
+				}
+				{
+					element: "WATER"
+					id: "3900000002009003"
+					level: "GREATER"
+					title: "Espírito Maior da água"
+					type: "tensura_ftb:spirit"
+				}
+				{
+					element: "WIND"
+					id: "3900000002009004"
+					level: "GREATER"
+					title: "Espírito Maior do vento"
+					type: "tensura_ftb:spirit"
+				}
+				{
+					element: "SPACE"
+					id: "3900000002009005"
+					level: "GREATER"
+					title: "Espírito Maior do espaço"
+					type: "tensura_ftb:spirit"
+				}
+			]
+			title: "Cinco vozes"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3900000001009000"]
+			description: [
+				"Some aos cinco um espírito de &bluz&r ou de &btrevas&r, com alma que não seja Majin, e algo se forma dentro de você."
+				""
+				"Parece pouca coisa. É a parte difícil terminada e a parte perigosa começando."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "390000000100A000"
+			rewards: [
+				{
+					id: "390000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "390000000300A002"
+					item: { count: 16, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "390000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Não é de comer"
+			tasks: [
+				{
+					id: "390000000200A001"
+					status: "HERO_EGG"
+					title: "Carregar o Ovo do Herói"
+					type: "tensura_ftb:awakening"
+				}
+			]
+			title: "O Ovo do Herói"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["390000000100A000"]
+			description: [
+				"Um Ovo só choca &eem luta&r, contra um chefe de &e400.000 EP&r ou mais que não seja súdito de ninguém."
+				""
+				"&bCarrion&r, o rei das feras, é o menor dos que servem, e o mapa do reino dele é a sua recompensa. Hinata, Gazel e Charybdis também valem, para quem gosta de ir ao médico."
+				""
+				"Leve quatro Poções Completas e um Totem."
+			]
+			hide_until_deps_complete: true
+			id: "390000000100B000"
+			rewards: [
+				{
+					id: "390000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "390000000300B002"
+					item: { count: 1, id: "tensura_boss_structure:beast_kingdom_of_eurazania_map" }
+					type: "item"
+				}
+			]
+			subtitle: "Precisa ser alguém que assuste"
+			tasks: [
+				{
+					count: 4L
+					id: "390000000200B001"
+					item: { count: 1, id: "tensura:full_potion" }
+					type: "item"
+				}
+				{
+					id: "390000000200B002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			title: "O rival certo"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["390000000100B000"]
+			description: [
+				"Leve o rival a &emenos da metade da vida&r e use &bDespertar&r no Menu de Evolução. Se a coisa desandar primeiro para o seu lado, com você perto da morte, o Ovo às vezes decide sozinho."
+				""
+				"Seu EP triplica no meio do golpe. Termine a luta. Ele vai entender."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "390000000100C000"
+			rewards: [
+				{
+					id: "390000000300C001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "390000000300C002"
+					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "390000000300C003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Chocou no pior momento, como sempre"
+			tasks: [
+				{
+					id: "390000000200C001"
+					status: "HERO"
+					title: "Despertar como Herói"
+					type: "tensura_ftb:awakening"
+				}
+			]
+			title: "&6Verdadeiro Herói&r"
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3900000001008000" "390000000100C000"]
+			description: [
+				"Lorde Demônio ou Herói, tanto faz para quem planta a sua comida. O que importa é que o reino agora tem alguém com quem os grandes precisam &econversar&r antes de atacar."
+				""
+				"Esta quest abre com qualquer um dos dois. Num grupo misto, comemorem na mesma mesa: é mais raro que o despertar."
+			]
+			hide_dependency_lines: true
+			id: "390000000100D000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "390000000300D001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "390000000300D002"
+					item: { count: 8, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "390000000300D003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Os dois caminhos davam aqui"
+			tasks: [
+				{
+					advancement: "tensura:higher_form"
+					criterion: ""
+					id: "390000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "&6Desperto&r"
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["390000000100D000"]
+			description: [
+				"Reis novos assinam leis; reis bons começam por um &bferiado&r. Entregue &e16 bolos e 32 fogos&r e dê o dia de folga à cidade."
+				""
+				"Os bolos são trabalho do seu Padeiro. Os fogos são trabalho do seu bom senso: longe da palha."
+			]
+			id: "390000000100E000"
+			rewards: [
+				{
+					id: "390000000300E001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "390000000300E002"
+					item: { count: 1, id: "minecraft:jukebox" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "390000000300E003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Decreto número um"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "390000000200E001"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "390000000200E002"
+					item: { count: 1, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			title: "Feriado nacional"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["390000000100D000"]
+			description: [
+				"Passe de &e400.000 EP&r. Antes de despertar isto era um sonho; depois, é uma consequência."
+				""
+				"Rank S é a letra que faz país assinar tratado. Confira se o seu tem uma caneta."
+			]
+			id: "390000000100F000"
+			rewards: [
+				{
+					id: "390000000300F001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "390000000300F002"
+					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "390000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Uma catástrofe com endereço fixo"
+			tasks: [
+				{
+					advancement: "tensura:s_rank"
+					criterion: ""
+					id: "390000000200F001"
+					type: "advancement"
+				}
+			]
+			title: "Rank S"
+			x: 10.5d
+			y: 1.75d
+		}
+	]
+	title: "Semente e Ovo"
+}

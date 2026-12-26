@@ -8,6 +8,7 @@
     "ArchitecturyEventFactoryMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",
+    "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"
   ],

@@ -1,0 +1,559 @@
+titulo = "Sangue e sombra"
+grupo = "pilares"
+icone = "neovitae:ara_vitae"
+ordem = 42
+prefixo = "4B"
+era = 2
+laterais = "texto"
+modo = "flexible"
+
+# Duas escolas que usam a mesma tinta: Neo Vitae (altar, runas, rituais) e EvilCraft (gemas sombrias e máquinas a sangue).
+
+# ─── Altar da Vida ───────────────────────────────────────────────────────────
+
+[[q]]
+nome = "altar"
+ramo = "Altar da Vida"
+titulo = "Altar da Vida"
+sub = "A magia que cobra à vista"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "Outras escolas gastam mana. O &bNeo Vitae&r gasta você. O &bAltar da Vida&r é uma bacia de ardósia profunda, ouro e uma fornalha, e transforma sangue em &bEssência da Vida&r (EV).",
+  "",
+  "&eBotão direito&r com um item na mão põe o item na bacia. De mão vazia, tira. Tudo o que esta escola faz começa ou termina aqui.",
+  "",
+  "&7Dica: monte num porão com espaço. Nos níveis altos as runas ocupam uma sala inteira em volta dele.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item neovitae:ara_vitae"]
+premios = ["xp 50", "item minecraft:cooked_beef 16"]
+
+[[q]]
+nome = "orbe"
+ramo = "Altar da Vida"
+titulo = "O primeiro corte"
+sub = "Um diamante e um pouco de tontura"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "Ponha um &ediamante&r no altar vazio e fique por perto. Sem essência guardada, ele puxa o que falta de quem estiver ao lado sem um orbe. Dói, mas não mata.",
+  "",
+  "São 2.000 EV, e sai o &bOrbe Noviço da Vida&r. Use o orbe uma vez para ligá-lo a você: é ele que abre a sua &bAlma&r, a reserva de essência de onde bebem selos, bancadas e rituais.",
+  "",
+  "&7Dica: afaste os amigos e os cidadãos. O altar não pergunta de quem é o sangue.&r",
+]
+depende = ["altar"]
+tarefas = ["item neovitae:blood_orb_weak"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 50", "item minecraft:golden_carrot 8"]
+
+[[q]]
+nome = "sangrar"
+ramo = "Altar da Vida"
+titulo = "Encher a bacia"
+sub = "Um coração de cada vez"
+icone = "minecraft:cooked_beef"
+texto = [
+  "Com o orbe na mão, &ebotão direito&r sacrifica um coração. Perto de um altar, o sangue vai para a bacia; longe dele, fica no orbe.",
+  "",
+  "Para encher a &bAlma&r, faça o contrário: deixe o orbe &edentro&r do altar cheio e ele bebe sozinho. A bacia começa com 10.000 EV de espaço.",
+  "",
+  "Coma, sangre, espere, repita. Um Refeitório ao lado do porão nunca fez tanto sentido.",
+]
+depende = ["orbe"]
+tarefas = ["marcar Enchi a minha Alma com o orbe no altar"]
+premios = ["xp 40", "item minecraft:bread 32"]
+
+[[q]]
+nome = "tabula_rasa"
+ramo = "Altar da Vida"
+titulo = "Tábula Rasa"
+sub = "Pedra que presta atenção"
+texto = [
+  "Ponha &bardósia profunda&r lisa no altar. Por 1.000 EV cada, ela vira &bTábula Rasa&r, a peça que entra em runas, selos, bancada e forja.",
+  "",
+  "Faça quatro para começar, e já saiba que vai voltar por mais vinte.",
+  "",
+  "&7Dica: sem ardósia profunda? O altar converte pedregulho em ardósia arredondada por 50 EV. Depois é só assar.&r",
+]
+depende = ["orbe"]
+tarefas = ["item neovitae:tabula_rasa 4"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 50", "item minecraft:deepslate 32"]
+
+[[q]]
+nome = "runas"
+ramo = "Altar da Vida"
+titulo = "Oito runas em roda"
+sub = "Altar de nível 1"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "Oito &bRunas Vazias&r em anel em volta do altar e ele sobe para o &6nível 1&r. Cada runa leva ardósia profunda, uma Tábula Rasa e o orbe, que volta para a sua mão.",
+  "",
+  "Do nível 1 em diante, as quatro runas do meio de cada lado podem ser trocadas por runas com efeito.",
+  "",
+  "&7Dica: o guia do mod mostra o desenho em 3D. Está no Tomo dos Guias.&r",
+]
+depende = ["tabula_rasa"]
+tarefas = ["item neovitae:rune_blank 8"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:redstone_block 2", "trouxa"]
+
+[[q]]
+nome = "runas_uteis"
+ramo = "Altar da Vida"
+titulo = "Mais rápido, mais farto"
+sub = "Velocidade e autossacrifício"
+opcional = true
+icone = "neovitae:rune_speed"
+texto = [
+  "A &bRuna de Velocidade&r acelera o altar em 20% cada. A de &bAutossacrifício&r rende 10% mais essência do seu próprio sangue, e a de &bSacrifício&r faz o mesmo com o dos outros.",
+  "",
+  "Faça uma de velocidade e uma de autossacrifício e troque pelas runas do meio.",
+  "",
+  "&7Dica: runa de velocidade também acelera a perda. Altar que seca no meio do trabalho desfaz tudo mais depressa.&r",
+]
+depende = ["tabula_robusta"]
+tarefas = ["item neovitae:rune_speed", "item neovitae:rune_sacrifice_self"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:sugar 16"]
+
+[[q]]
+nome = "orbe_discipulo"
+ramo = "Altar da Vida"
+titulo = "Orbe Discípulo"
+sub = "O estágio acabou"
+texto = [
+  "Um bloco de redstone no altar de nível 1, com 5.000 EV, vira o &bOrbe Discípulo da Vida&r. Ele guarda mais e destranca receitas que o Noviço não alcança.",
+  "",
+  "Encha a bacia antes de pôr o bloco. Este altar drena devagar, mas cobra se faltar.",
+  "",
+  "&7Dica: com o orbe na outra mão, criatura que você mata também rende essência. Suas veias agradecem.&r",
+]
+depende = ["runas"]
+tarefas = ["item neovitae:blood_orb_apprentice"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:golden_apple 2"]
+
+[[q]]
+nome = "tabula_robusta"
+ramo = "Altar da Vida"
+titulo = "Tábula Robusta"
+sub = "A mesma pedra, com convicção"
+texto = [
+  "Devolva uma Tábula Rasa ao altar de nível 1. Por 2.000 EV ela vira &bTábula Robusta&r.",
+  "",
+  "São quatro por Pedra de Ritual, então ponha as Rasas em fila e vá cuidar do reino. Oito é um bom número para guardar.",
+]
+depende = ["orbe_discipulo"]
+tarefas = ["item neovitae:tabula_robur 8"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:obsidian 16"]
+
+[[q]]
+nome = "nivel_dois"
+ramo = "Altar da Vida"
+titulo = "Orbe Feiticeiro"
+sub = "O anel de fora"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "O &6nível 2&r pede um segundo anel de runas, mais largo e um bloco abaixo do primeiro, com pilares nos cantos. O guia do mod mostra o desenho e aponta o que falta.",
+  "",
+  "Com ele de pé, um &ebloco de ouro&r e 25.000 EV viram o &bOrbe Feiticeiro da Vida&r. É mais do que a bacia comporta de uma vez, então mantenha sangue entrando enquanto ele trabalha.",
+  "",
+  "Daqui para a frente existe ritual.",
+]
+depende = ["tabula_robusta"]
+tarefas = ["item neovitae:blood_orb_magician"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 125", "item minecraft:gold_block", "bolsa"]
+
+# ─── Selos e bancada ─────────────────────────────────────────────────────────
+
+[[q]]
+nome = "tabula_da_vida"
+ramo = "Selos e bancada"
+titulo = "Tábula da Vida"
+sub = "Uma bancada com plano de saúde"
+texto = [
+  "Esta bancada fabrica com a essência da sua Alma. O orbe vai no espaço da direita, e o nível dele decide o que ela aceita.",
+  "",
+  "Além de reagentes e ferramentas, ela faz pequenos milagres de cozinha: carne podre vira couro, areia vira argila, cascalho vira sílex.",
+  "",
+  "&7Dica: parou? Ou o orbe não está ligado a você, ou a Alma está vazia.&r",
+]
+depende = ["tabula_rasa"]
+tarefas = ["item neovitae:tabula_vitae"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 50", "item minecraft:redstone 16"]
+
+[[q]]
+nome = "escriba"
+ramo = "Selos e bancada"
+titulo = "Ferramenta de Escriba"
+sub = "Desenhar no chão, agora com diploma"
+texto = [
+  "Redstone, corante branco, pólvora e carvão na Tábula da Vida viram a &bFerramenta de Escriba Arcano&r. Ela dura vinte desenhos.",
+  "",
+  "Use no chão para riscar uma &bMatriz de Alquimia&r. Clique com o primeiro item, a base, e depois com o segundo, o catalisador. Os dois somem e sobra o resultado.",
+  "",
+  "&7Dica: se o desenho mudou quando você pôs a base, está no caminho certo.&r",
+]
+depende = ["tabula_da_vida"]
+tarefas = ["item neovitae:arcane_scribe_tool"]
+premios = ["xp 50", "item minecraft:bone_meal 16"]
+
+[[q]]
+nome = "selo_divinacao"
+ramo = "Selos e bancada"
+titulo = "Selo de Divinação"
+sub = "Quanto ainda me resta?"
+texto = [
+  "Risque a matriz, ponha &eredstone&r e depois uma &eTábula Rasa&r. Sai o &bSelo de Divinação&r.",
+  "",
+  "Usado no ar, mostra quanta essência há na sua Alma. Usado num altar, mostra nível, conteúdo e capacidade. Nunca mais adivinhe se o altar aguenta a próxima receita.",
+]
+depende = ["escriba"]
+tarefas = ["item neovitae:sigil_divination"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 50", "item minecraft:glowstone_dust 16"]
+
+[[q]]
+nome = "selo_agua"
+ramo = "Selos e bancada"
+titulo = "Selo de Água"
+sub = "Balde é coisa de quem tem as mãos livres"
+opcional = true
+texto = [
+  "Um açúcar e dois baldes de água na Tábula da Vida dão o &bReagente de Água&r. Na matriz, com uma Tábula Rasa por cima, ele vira um selo que põe água onde você apontar, por 100 EV.",
+  "",
+  "Dentro da Tábula da Vida o selo substitui o balde em qualquer receita, e não é gasto.",
+  "",
+  "&7Dica: se a Alma secar, o selo cobra direto da sua vida. Sede tem preço.&r",
+]
+depende = ["selo_divinacao"]
+tarefas = ["item neovitae:sigil_water"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 60", "item minecraft:sponge"]
+
+# ─── Espírito ────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "adaga"
+ramo = "Espírito"
+titulo = "Adaga de Arremesso"
+sub = "Marcar antes de matar"
+texto = [
+  "Dois lingotes de ferro e linha na Tábula da Vida viram um punhado de &bAdagas de Arremesso&r.",
+  "",
+  "Acerte um monstro com uma delas e mate-o enquanto está marcado. Ele larga &bEspírito&r, a malícia que o movia. É a segunda moeda desta escola: sangue paga o altar, espírito paga a forja.",
+]
+depende = ["tabula_da_vida"]
+tarefas = ["item neovitae:throwing_dagger", "avanco neovitae:neovitae/spiritus | Colher Espírito"]
+premios = ["xp 60", "item minecraft:iron_ingot 16"]
+
+[[q]]
+nome = "forja_do_inferno"
+ramo = "Espírito"
+titulo = "Forja do Fogo do Inferno"
+sub = "O ferreiro pediu demissão"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "A &bForja do Fogo do Inferno&r é o segundo pilar da escola. Leva ferro, ardósia profunda e uma Tábula Rasa.",
+  "",
+  "Ela não queima carvão, queima espírito: um item ou uma &bGema de Espírito&r carregada vai no espaço próprio, e a receita bebe dele.",
+]
+depende = ["adaga"]
+tarefas = ["item neovitae:hellfire_forge"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 60", "item minecraft:iron_block"]
+
+[[q]]
+nome = "gema_espirito"
+ramo = "Espírito"
+titulo = "Gema de Espírito"
+sub = "Uma garrafa para a raiva alheia"
+texto = [
+  "Redstone, ouro, vidro e lápis-lazúli na forja, mais uma gota de espírito, dão a &bGema de Espírito Insignificante&r. O nome é maldoso, a gema é útil: espírito que cai perto de você entra nela sozinho.",
+  "",
+  "Com diamante e blocos de lápis e de redstone ela sobe para &bInferior&r e guarda quatro vezes mais.",
+]
+depende = ["forja_do_inferno"]
+tarefas = ["item neovitae:spiritus_gem_petty"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 60", "item minecraft:lapis_block 2"]
+
+[[q]]
+nome = "espada_senciente"
+ramo = "Espírito"
+titulo = "Espada Senciente"
+sub = "Ela tem opinião, e fome"
+texto = [
+  "Uma espada de ferro na forja, com uma Gema de Espírito junto, vira a &bEspada Senciente&r. Todo monstro que ela mata rende espírito, sem adaga e sem marca.",
+  "",
+  "Quanto mais espírito você carrega na gema, mais forte ela bate. &eBotão direito&r faz a lâmina se ajustar depois de uma boa colheita.",
+  "",
+  "&7Dica: conserte com Espírito Cristalizado na bigorna.&r",
+]
+depende = ["gema_espirito"]
+tarefas = ["item neovitae:sentient_sword"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 100", "item minecraft:experience_bottle 8", "trouxa"]
+
+# ─── Rituais ─────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "pedras_de_ritual"
+ramo = "Rituais"
+titulo = "Pedras de Ritual"
+sub = "Obsidiana com função social"
+texto = [
+  "Quatro Tábulas Robustas, quatro obsidianas e um orbe na bancada dão &bPedras de Ritual&r. O orbe volta.",
+  "",
+  "A &bPedra de Ritual Mestra&r vai no centro de todo círculo. Ela leva mais quatro pedras, quatro obsidianas e o Orbe Feiticeiro.",
+]
+depende = ["nivel_dois"]
+tarefas = ["item neovitae:ritual_stone 8", "item neovitae:master_ritual_stone"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 100", "item minecraft:obsidian 32"]
+
+[[q]]
+nome = "cristal_ativacao"
+ramo = "Rituais"
+titulo = "A faísca"
+sub = "Todo círculo dorme até alguém bater"
+texto = [
+  "Lava, vidro, obsidiana e um diamante dão o &bCristal de Lava&r, que acende qualquer fornalha com essência no lugar de carvão. No altar de nível 2, com 10.000 EV, ele vira o &bCristal de Ativação Fraco&r.",
+  "",
+  "É com ele que se acorda um ritual. Ligue o cristal a você antes de usar.",
+]
+depende = ["nivel_dois"]
+tarefas = ["item neovitae:activation_crystal_weak"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 100", "item minecraft:lava_bucket"]
+
+[[q]]
+nome = "adivinhador"
+ramo = "Rituais"
+titulo = "Adivinhador de Ritual"
+sub = "O mestre de obras do círculo"
+texto = [
+  "Decorar o desenho de um ritual é castigo. O &bAdivinhador de Ritual&r sabe todos: use no ar para escolher, depois segure o uso mirando na Pedra Mestra, e ele coloca as pedras do seu inventário uma por uma.",
+  "",
+  "Ele leva quatro diamantes e as quatro &bFerramentas de Inscrição&r, feitas no altar de nível 2.",
+  "",
+  "&7Dica: a do ar nasce de uma lágrima de ghast. As outras três, veja no EMI.&r",
+]
+depende = ["pedras_de_ritual"]
+tarefas = ["item neovitae:ritual_diviner"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 100", "item minecraft:diamond 2"]
+
+[[q]]
+nome = "primeiro_ritual"
+ramo = "Rituais"
+titulo = "O círculo acorda"
+sub = "Primeiro ritual"
+forma = "gear"
+tamanho = 1.5
+icone = "neovitae:master_ritual_stone"
+texto = [
+  "Escolha um ritual no Adivinhador, monte em volta da Pedra Mestra e bata nela com o &bCristal de Ativação&r. Se a Alma tiver essência para pagar a partida, o círculo acorda e fica trabalhando.",
+  "",
+  "Comece por um simples, como o que faz brotar água, e observe o consumo antes de pensar em algo maior.",
+  "",
+  "Um reino com ritual aceso tem coisas acontecendo sem ninguém segurando a alavanca. É essa a ideia.",
+  "",
+  "&7Dica: náusea que não passa é ritual cobrando o que você não tem. Encha a Alma ou apague o círculo.&r",
+]
+depende = ["cristal_ativacao", "adivinhador"]
+tarefas = ["avanco neovitae:neovitae/first_ritual | Acordar um ritual"]
+premios = ["xp 150", "item tensura:medium_quality_magic_crystal 2", "dadiva"]
+
+# ─── Gemas sombrias (EvilCraft) ──────────────────────────────────────────────
+
+[[q]]
+nome = "gema_sombria"
+ramo = "Gemas sombrias"
+titulo = "Gema Sombria"
+sub = "Brilha pouco e observa muito"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "O &bEvilCraft&r começa numa pedra. O &bMinério Sombrio&r aparece mais ou menos onde aparece redstone, e pede picareta de ferro ou melhor.",
+  "",
+  "Junte 16 gemas. Com Fortuna, ele às vezes solta também &bGema Sombria Esmagada&r, que entra em anéis e caixas.",
+  "",
+  "&7Dica: o Espremedor do Integrated Dynamics e o triturador do Occultism tiram o pó da gema, sem depender da sorte.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item evilcraft:dark_gem 16"]
+premios = ["xp 50", "item minecraft:iron_pickaxe"]
+
+[[q]]
+nome = "livro_das_trevas"
+ramo = "Gemas sombrias"
+titulo = "Origens da Escuridão"
+sub = "O bibliotecário não recomenda"
+opcional = true
+texto = [
+  "Maçã com Gema Sombria dá uma &bMaçã Escurecida&r. Dê a um animal, espere o pior, e jogue um &elivro&r na anomalia que ficou no lugar dele. Volta o manual da escola.",
+  "",
+  "Ele descreve cada máquina, criatura e templo, na voz de alguém que claramente precisava sair mais.",
+  "",
+  "&7Dica: não coma a maçã. Está escrito no livro, mas aí já é tarde.&r",
+]
+depende = ["gema_sombria"]
+tarefas = ["avanco evilcraft:evil_source | Conseguir as Origens da Escuridão"]
+premios = ["xp 60", "item minecraft:book 4"]
+
+[[q]]
+nome = "extrator"
+ramo = "Gemas sombrias"
+titulo = "Extrator de Sangue"
+sub = "Ele anda com você e não derrama"
+texto = [
+  "Três &bEspinhos&r (gema e ferro), vidro e uma gema fazem o &bExtrator de Sangue&r. Deixe no inventário e lute: o que você mata enche o frasco.",
+  "",
+  "Manchas no chão também servem. &eAgache e use&r nelas. Elas aparecem onde algum bicho morreu de queda.",
+  "",
+  "&7Dica: dois extratores juntos na bancada viram um só, com o dobro do espaço.&r",
+]
+depende = ["gema_sombria"]
+tarefas = ["item evilcraft:blood_extractor"]
+premios = ["xp 60", "item minecraft:iron_ingot 16"]
+
+[[q]]
+nome = "tanque"
+ramo = "Gemas sombrias"
+titulo = "Tanque Sombrio"
+sub = "Dezesseis baldes debaixo do braço"
+texto = [
+  "Ferro, vidro e duas gemas fazem um tanque de 16 baldes que não perde o conteúdo ao ser quebrado. Vários juntos na bancada somam a capacidade.",
+  "",
+  "É onde o sangue do reino espera a próxima máquina, e serve para qualquer outro líquido.",
+]
+depende = ["extrator"]
+tarefas = ["item evilcraft:dark_tank 2"]
+premios = ["xp 50", "item minecraft:glass 16"]
+
+[[q]]
+nome = "gema_de_poder"
+ramo = "Gemas sombrias"
+titulo = "Banho de sangue, no bom sentido"
+sub = "Gema de Poder Sombrio"
+texto = [
+  "Despeje &ecinco baldes&r de sangue lado a lado, com o botão direito do extrator, e jogue uma Gema Sombria na poça, mirando num bloco de fonte. Ela sai como &bGema de Poder Sombrio&r.",
+  "",
+  "Só é preciso passar por isso uma vez. A próxima máquina faz o mesmo por um quarto de balde.",
+  "",
+  "&7Dica: em lugar seco o sangue endurece. Guarde a ideia, ela é a próxima missão.&r",
+]
+depende = ["extrator"]
+tarefas = ["item evilcraft:dark_power_gem"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item evilcraft:dark_gem 4"]
+
+[[q]]
+nome = "fragmentos"
+ramo = "Gemas sombrias"
+titulo = "Sangue Endurecido"
+sub = "Deixe secar"
+texto = [
+  "Sangue parado em lugar seco vira pedra. Quebre essa pedra com um &eisqueiro&r e ela solta &bFragmentos de Sangue Endurecido&r. Com picareta ela só volta a ser sangue.",
+  "",
+  "Você precisa de oito para o núcleo da próxima máquina.",
+  "",
+  "&7Dica: quem tem uma Bacia de Secagem do Integrated Dynamics faz o bloco lá e assa no forno.&r",
+]
+depende = ["gema_de_poder"]
+tarefas = ["item evilcraft:hardened_blood_shard 8"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:flint_and_steel"]
+
+[[q]]
+nome = "infusor"
+ramo = "Gemas sombrias"
+titulo = "Infusor de Sangue"
+sub = "Mergulhe e espere"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Oito fragmentos em volta de uma Gema de Poder fazem o &bNúcleo de Infusão&r. Com pedregulho e um &bSigilo Arcano&r, ele vira o &bInfusor de Sangue&r.",
+  "",
+  "Encha de sangue e ponha um item dentro: Gema Sombria vira Gema de Poder, arbusto morto vira muda de morto-vivo, tanque vazio sai cheio.",
+  "",
+  "&7Dica: sinal de redstone pausa a máquina.&r",
+]
+depende = ["fragmentos"]
+tarefas = ["item evilcraft:blood_infuser"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 125", "item evilcraft:dark_gem 8", "bolsa"]
+
+[[q]]
+nome = "arvore_morta"
+ramo = "Gemas sombrias"
+titulo = "Jardinagem póstuma"
+sub = "Muda de Morto-Vivo"
+opcional = true
+texto = [
+  "Um arbusto morto e 800 de sangue no Infusor voltam como &bMuda de Morto-Vivo&r. A árvore que cresce dela tem veias, e às vezes solta sangue.",
+  "",
+  "As tábuas com uma Gema Sombria dão &bGravetos Sombrios&r, cabo das ferramentas desta escola. Dizem que, jogados no chão, eles sempre apontam para algum lugar.",
+]
+depende = ["infusor"]
+tarefas = ["item evilcraft:undead_sapling", "item evilcraft:dark_stick 2"]
+sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
+premios = ["xp 75", "item minecraft:bone_meal 32"]
+
+[[q]]
+nome = "pedestal"
+ramo = "Gemas sombrias"
+titulo = "Pedestal Sanguinário"
+sub = "O ralo mais útil do reino"
+opcional = true
+texto = [
+  "O &bPedestal Sanguinário&r recolhe as manchas de sangue à volta e manda para o tanque mais próximo. Embaixo de uma torre de queda de monstros, ele trabalha sozinho.",
+  "",
+  "Uma &bPlaca com Espinhos&r em cima dele resolve as duas coisas no mesmo bloco: mata e recolhe.",
+  "",
+  "&7Dica: monstro que morre sem a sua mão não dá EP. Isto é para sangue, não para poder.&r",
+]
+depende = ["infusor", "tanque"]
+tarefas = ["item evilcraft:sanguinary_pedestal_0", "item evilcraft:spiked_plate"]
+premios = ["xp 75", "item minecraft:hopper 2"]
+
+[[q]]
+nome = "vinganca"
+ramo = "Gemas sombrias"
+titulo = "Anel da Vingança"
+sub = "Eles também estão vendo você"
+opcional = true
+texto = [
+  "Quem morre deixa raiva no ar. O &bAnel da Vingança&r, de ferro e gema esmagada, mostra esses espíritos e, ligado, dá força a quem o usa. O preço é que eles também passam a enxergar você.",
+  "",
+  "Com mais ferro e gema o anel vira o &bFoco da Vingança&r, que congela um espírito para guardá-lo numa &bCaixa de Confinamento Eterno&r.",
+]
+depende = ["gema_sombria"]
+tarefas = ["item evilcraft:vengeance_ring"]
+premios = ["xp 60", "item evilcraft:dark_gem_crushed 4"]
+
+[[q]]
+nome = "caixa_eterna"
+ramo = "Gemas sombrias"
+titulo = "Confinamento Eterno"
+sub = "Despejo ao contrário"
+opcional = true
+forma = "diamond"
+texto = [
+  "Mire um espírito com o &bFoco da Vingança&r até ele congelar e deixe uma &bCaixa de Confinamento Eterno&r aberta por perto. Ela puxa e fecha.",
+  "",
+  "Espírito preso serve de molde para a &bFornalha Espiritual&r, uma máquina grande que revive a criatura só pelo espólio, e que bebe sangue como se fosse água.",
+]
+depende = ["vinganca", "infusor"]
+tarefas = ["avanco evilcraft:closure | Prender um espírito"]
+premios = ["xp 125", "item minecraft:ender_pearl 4", "trouxa"]

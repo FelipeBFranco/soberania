@@ -1,0 +1,332 @@
+titulo = "Industrial Foregoing"
+grupo = "pilares"
+icone = "industrialforegoing:machine_frame_advanced"
+ordem = 29
+prefixo = "46"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Látex ──
+[[q]]
+nome = "extrator"
+ramo = "Látex"
+titulo = "Extrator de Fluido"
+sub = "A árvore chora, a fábrica agradece"
+texto = [
+  "Uma &bEstrutura Rústica&r é madeira, ferro e um bloco de redstone. Dela sai o &bExtrator de Fluido&r: encoste a frente num &etronco&r e ele tira &blátex&r até o tronco acabar.",
+  "",
+  "Vários extratores no mesmo tronco tiram mais e gastam mais. Plante algumas árvores antes de se empolgar.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item industrialforegoing:fluid_extractor", "item industrialforegoing:machine_frame_pity"]
+premios = ["xp 50", "item minecraft:dark_oak_log 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "borracha"
+ramo = "Látex"
+titulo = "Borracha"
+sub = "Quica, mas é séria"
+texto = [
+  "A &bUnidade de Processamento de Látex&r recebe látex, &eágua&r e energia e solta pedacinhos de &bborracha seca&r. Nove deles fazem uma peça inteira.",
+  "",
+  "O &bGerador Medíocre&r queima qualquer combustível e segura essa fase. O nome é honesto.",
+]
+depende = ["extrator"]
+tarefas = ["item industrialforegoing:latex_processing_unit", "item industrialforegoing:dryrubber 8"]
+sem_receita = "Unidade de Processamento de Látex"
+premios = ["xp 60", "item minecraft:coal 32"]
+
+[[q]]
+nome = "plastico"
+ramo = "Látex"
+titulo = "Plástico"
+sub = "Dura mais que o reino"
+texto = [
+  "Asse a borracha e ela vira &bPlástico&r. É a moeda deste mod: toda máquina leva pelo menos duas folhas.",
+  "",
+  "Deixe a linha látex, borracha, forno rodando num canto e nunca mais pense nela.",
+]
+depende = ["borracha"]
+tarefas = ["item industrialforegoing:plastic 32"]
+premios = ["xp 60", "item minecraft:iron_ingot 32"]
+
+[[q]]
+nome = "dissolucao"
+ramo = "Látex"
+titulo = "Câmara de Dissolução"
+sub = "Mergulhe tudo e espere"
+texto = [
+  "Pede uma &6Peça de Mestre&r. Oito ingredientes em volta, um fluido no tanque e, no fim do banho, uma peça que a bancada não sabe fazer.",
+  "",
+  "Comece pela &bEstrutura Simples&r: uma rústica, plástico, tijolos do Nether e ferro, tudo no &elátex&r.",
+]
+depende = ["plastico", "era_2_ferro:peca_de_mestre"]
+tarefas = ["item industrialforegoing:dissolution_chamber", "item industrialforegoing:machine_frame_simple"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item industrialforegoing:plastic 16", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+# ── Lavoura ──
+[[q]]
+nome = "plantar"
+ramo = "Lavoura"
+titulo = "Semear e colher"
+sub = "Dois vizinhos que nunca brigam"
+texto = [
+  "O &bSemeador&r planta nove canteiros acima dele. O &bColetor&r, ao lado, colhe o que amadurece e derruba árvore inteira. Cada quadradinho colorido na janela é um pedaço do canteiro.",
+  "",
+  "Coloque o par debaixo da horta da colônia. De longe, parece milagre.",
+]
+depende = ["plastico"]
+tarefas = ["item industrialforegoing:plant_sower", "item industrialforegoing:plant_gatherer"]
+premios = ["xp 75", "item minecraft:wheat_seeds 32", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "biocombustivel"
+ramo = "Lavoura"
+titulo = "Biorreator"
+sub = "Quanto mais variada a sopa, mais forte"
+texto = [
+  "Sementes, mudas, cenouras: o &bBiorreator&r faz &bbiocombustível&r de quase tudo o que cresce. Use &enove itens diferentes&r ao mesmo tempo e ele rende o máximo.",
+  "",
+  "O &bGerador de Biocombustível&r queima o resultado. A fazenda passa a pagar a própria luz.",
+]
+depende = ["plantar"]
+tarefas = ["item industrialforegoing:bioreactor", "item industrialforegoing:biofuel_generator"]
+premios = ["xp 100", "item minecraft:sugar_cane 16"]
+
+[[q]]
+nome = "esgoto"
+ramo = "Lavoura"
+titulo = "O ciclo do estrume"
+sub = "Alguém tinha que falar disso"
+texto = [
+  "O &bcoletor de esgoto&r fica debaixo dos animais e recolhe o inevitável. O &bCompostor&r seca aquilo e devolve &bfertilizante&r.",
+  "",
+  "Leve ao &bFertilizador de Plantas&r e feche a roda: bicho aduba campo, campo alimenta bicho.",
+]
+depende = ["plantar", "dissolucao"]
+tarefas = ["item industrialforegoing:sewer", "item industrialforegoing:sewage_composter", "item industrialforegoing:plant_fertilizer"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:bone_meal 64"]
+opcional = true
+
+[[q]]
+nome = "hidroponia"
+ramo = "Lavoura"
+titulo = "Cama Hidropônica"
+sub = "Uma planta mimada"
+texto = [
+  "Uma planta só, em cima de uma &bCama Hidropônica&r com água, ou lava para as do Nether. Ela cresce mais depressa, e com um tiquinho de &bgás éter&r se replanta sozinha.",
+  "",
+  "Ocupa um bloco. Boa para o que é raro e não para o que é pão.",
+]
+depende = ["dissolucao"]
+tarefas = ["item industrialforegoing:hydroponic_bed"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:water_bucket"]
+opcional = true
+
+# ── Rebanho ──
+[[q]]
+nome = "rancho"
+ramo = "Rebanho"
+titulo = "O rancho sozinho"
+sub = "Ele ordenha, você descansa"
+texto = [
+  "O &bCriadouro&r tira leite, lã e o que mais o bicho der sem machucar. O &bAlimentador&r põe os pares para namorar, e o &bSeparador de Filhotes&r tira as crianças da sala.",
+  "",
+  "Três máquinas em volta de um cercado e o Refeitório nunca mais serve só pão.",
+]
+depende = ["plastico"]
+tarefas = [
+  "item industrialforegoing:animal_rancher",
+  "item industrialforegoing:animal_feeder",
+  "item industrialforegoing:animal_baby_separator",
+]
+premios = ["xp 75", "item minecraft:wheat 64"]
+
+[[q]]
+nome = "abate"
+ramo = "Rebanho"
+titulo = "Fábrica de Abate"
+sub = "Não leia o rótulo"
+texto = [
+  "Ela transforma o que estiver na frente em &bcarne líquida&r e num pouco de &bslime rosa&r. Não deixa item, nem experiência, nem testemunha.",
+  "",
+  "O slime rosa é o que interessa: é nele que a Câmara mergulha as peças seguintes.",
+]
+depende = ["rancho"]
+tarefas = ["item industrialforegoing:mob_slaughter_factory"]
+premios = ["xp 75", "item minecraft:slime_ball 16"]
+
+[[q]]
+nome = "slime_rosa"
+ramo = "Rebanho"
+titulo = "Slime rosa"
+sub = "É fofo e não deveria ser"
+texto = [
+  "Ferro e ouro num banho de slime rosa dão o &bLingote de Slime Rosa&r. Com sucata de netherita e uma engrenagem de diamante sai a &bEstrutura Avançada&r.",
+  "",
+  "Ela é o corpo das máquinas que fazem diferença: esmagador, laser, encantamentos.",
+]
+depende = ["abate", "dissolucao"]
+tarefas = ["item industrialforegoing:pink_slime_ingot 4", "item industrialforegoing:machine_frame_advanced"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:netherite_scrap 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "esmagador"
+ramo = "Rebanho"
+titulo = "Esmagador de Criaturas"
+sub = "Ele bate como se fosse você"
+texto = [
+  "O &bEsmagador&r mata o que estiver na frente como um jogador mataria. Recolhe os itens e guarda a experiência em forma de &bessência&r líquida.",
+  "",
+  "Na saída de um gerador de monstros, é uma linha de montagem. Durma longe do barulho.",
+]
+depende = ["slime_rosa"]
+tarefas = ["item industrialforegoing:mob_crusher"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:bone 32", "trouxa"]
+
+[[q]]
+nome = "aprisionar"
+ramo = "Rebanho"
+titulo = "Ferramenta de Aprisionamento"
+sub = "Uma sacola para vizinhos difíceis"
+texto = [
+  "Plástico e uma lágrima de ghast. Clique num monstro para guardar e no chão para soltar.",
+  "",
+  "É a chave de várias máquinas do mod, e o jeito mais barato de mudar um rebanho de ilha.",
+]
+depende = ["plastico"]
+tarefas = ["item industrialforegoing:mob_imprisonment_tool"]
+premios = ["xp 60", "item minecraft:lead 4"]
+opcional = true
+
+# ── Indústria ──
+[[q]]
+nome = "encantos"
+ramo = "Indústria"
+titulo = "Tirar e pôr encantamento"
+sub = "Reciclagem de botas mágicas"
+texto = [
+  "O &bExtrator&r tira um encantamento do item e passa para um livro, sem estragar o item. O &bAplicador&r faz o caminho de volta e soma níveis.",
+  "",
+  "Toda espada velha do quartel vira biblioteca. O Feiticeiro aprova, com inveja.",
+]
+depende = ["slime_rosa"]
+tarefas = ["item industrialforegoing:enchantment_extractor", "item industrialforegoing:enchantment_applicator"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:book 16", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "pedra"
+ramo = "Indústria"
+titulo = "Fábrica de Pedra"
+sub = "Pedregulho é um estado de espírito"
+texto = [
+  "Com água e lava dentro, ela gera pedra e segue a receita que você montar: pedregulho, cascalho, areia, tijolo, um passo depois do outro.",
+  "",
+  "A muralha da capital come pedra aos milhares. Isto aqui não reclama.",
+]
+depende = ["slime_rosa"]
+tarefas = ["item industrialforegoing:material_stonework_factory"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:stone_bricks 64"]
+opcional = true
+
+[[q]]
+nome = "brocas"
+ramo = "Indústria"
+titulo = "Brocas a Laser"
+sub = "Quatro apontadas para o mesmo lugar"
+texto = [
+  "Uma &bBroca a Laser&r carrega uma &bBase de Laser&r que esteja a &eum bloco de distância&r. Quanto mais brocas em volta, mais depressa.",
+  "",
+  "A &bBase de Laser de Fluido&r já dá para fazer aqui. A de minério pede um Coração do Reino e fica para a Era IV.",
+]
+depende = ["slime_rosa"]
+tarefas = ["item industrialforegoing:laser_drill 4", "item industrialforegoing:fluid_laser_base"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:diamond 4", "trouxa"]
+
+[[q]]
+nome = "eter"
+ramo = "Indústria"
+titulo = "Gás éter"
+sub = "Ordenhar um Wither. É isso mesmo."
+era = 3
+texto = [
+  "Prenda um &6Wither&r debaixo da Base de Laser de Fluido, com uma &blente roxa&r nela, e as brocas tiram dele o &bgás éter&r. A &bCâmara de Estase&r impede que ele se mexa.",
+  "",
+  "Com éter e netherita sai a &bEstrutura Suprema&r, a última. Faça isto longe de tudo o que você ama.",
+]
+depende = ["brocas"]
+tarefas = ["item industrialforegoing:stasis_chamber", "item industrialforegoing:machine_frame_supreme"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 250", "item minecraft:nether_star", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "infinito"
+ramo = "Indústria"
+titulo = "Broca do Infinito"
+sub = "O nome é exagero. Por pouco."
+era = 3
+texto = [
+  "A &bBroca do Infinito&r não gasta: ela junta energia. Quanto mais você carrega, maior a área que ela cava de uma vez, e isso continua crescendo por muito, muito tempo.",
+  "",
+  "&eAgache e clique&r para escolher o tamanho do buraco. Existe martelo, serra e tridente da mesma família.",
+]
+depende = ["slime_rosa"]
+tarefas = ["item industrialforegoing:infinity_drill"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:diamond 8", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "almas"
+ramo = "Indústria"
+titulo = "Conduto de Alma"
+sub = "Um Defensor preso e uma fábrica apressada"
+era = 3
+texto = [
+  "A &bBase do Laser de Alma&r, com uma &blente azul&r, tira alma de um &6Warden&r preso junto dela. O &bTubo de Alma&r leva, e o &bConduto&r gasta para acelerar o bloco em que estiver encostado.",
+  "",
+  "Fornalha, plantação, máquina: tudo anda mais depressa. O Warden não foi consultado.",
+]
+depende = ["brocas"]
+tarefas = ["item industrialforegoingsouls:soul_laser_base", "item industrialforegoingsouls:soul_surge"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:echo_shard 4", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "reator_micelial"
+ramo = "Indústria"
+titulo = "Reator Micelial"
+sub = "Todos os cogumelos votaram sim"
+era = 3
+texto = [
+  "Cada &bGerador Micelial&r come uma coisa diferente: carvão, comida, poções, explosivos. O &bReator&r só acorda com &etodos os tipos&r funcionando ao mesmo tempo.",
+  "",
+  "Quando acorda, dá mais energia do que o reino sabe gastar. É uma coleção que se paga.",
+]
+depende = ["eter"]
+tarefas = ["item industrialforegoing:mycelial_reactor"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 400", "item minecraft:nether_star", "dadiva"]
+forma = "gear"
+tamanho = 1.6
+opcional = true

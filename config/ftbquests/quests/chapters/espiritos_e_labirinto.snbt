@@ -1,0 +1,514 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "espiritos_e_labirinto"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:element_core_empty"
+	}
+	id: "3700000000000000"
+	order_index: 70
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3000000001008000"]
+			description: [
+				"Quatro terras deste mundo têm a marca do Tensura: a &bFloresta Anciã&r, as &bTerras Áridas&r, o &bDeserto da Morte&r e as &bPlanícies Miásmicas&r."
+				""
+				"Pise nas quatro. Só a primeira deseja o seu bem, e mesmo ela tem dúvidas."
+			]
+			hide_dependency_lines: true
+			id: "3700000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "3700000003001001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3700000003001002"
+					item: { count: 4, id: "minecraft:map" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3700000003001003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O cartógrafo pediu demissão"
+			tasks: [
+				{
+					advancement: "tensura:otherworldly_biomes"
+					criterion: ""
+					id: "3700000002001001"
+					type: "advancement"
+				}
+			]
+			title: "Terras de outro mapa"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000001008000"]
+			description: [
+				"Rank A na mão, você já pode bater na porta dos espíritos. Ela fica na &bFloresta Anciã&r: troncos do tamanho de torre e hipokute brotando entre as raízes."
+				""
+				"&7Dica: bússola de biomas ajuda. O mapa do cartógrafo anão, se a sorte for boa, leva direto à árvore certa.&r"
+			]
+			hide_dependency_lines: true
+			id: "3700000001002000"
+			rewards: [
+				{
+					id: "3700000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3700000003002002"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "As árvores te ouviram chegar"
+			tasks: [
+				{
+					biome: "tensura:ancient_forest"
+					id: "3700000002002001"
+					type: "biome"
+				}
+			]
+			title: "A Floresta Anciã"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3700000001002000"]
+			description: [
+				"Rã Aquática, Gnomo Bestial, Serpente Alada, Gato Alado e Salamandra são &bespíritos médios&r. Cada um derrama &bessência&r e &bfragmentos&r do seu elemento."
+				""
+				"O Gato Alado é o do espaço, e é o fragmento mais disputado: sem ele não há núcleo de dobra."
+				""
+				"&7Dica: um espírito médio selvagem às vezes aceita contrato em vez de briga. É raro, mas educação ajuda.&r"
+			]
+			id: "3700000001003000"
+			rewards: [
+				{
+					id: "3700000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3700000003003002"
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Cinco elementos com dentes"
+			tasks: [
+				{
+					count: 2L
+					id: "3700000002003001"
+					item: { count: 1, id: "tensura:elemental_essence" }
+					type: "item"
+				}
+			]
+			title: "O que mora na copa"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3700000001003000"]
+			description: [
+				"Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço."
+				""
+				"Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
+			]
+			id: "3700000001004000"
+			rewards: [
+				{
+					id: "3700000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3700000003004002"
+					item: { count: 1, id: "tensura:element_core_empty" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3700000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Coleção de meteorologia"
+			tasks: [
+				{
+					count: 4L
+					id: "3700000002004001"
+					item: { count: 1, id: "tensura:earth_elemental_shard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3700000002004002"
+					item: { count: 1, id: "tensura:fire_elemental_shard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3700000002004003"
+					item: { count: 1, id: "tensura:water_elemental_shard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3700000002004004"
+					item: { count: 1, id: "tensura:wind_elemental_shard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3700000002004005"
+					item: { count: 1, id: "tensura:space_elemental_shard" }
+					type: "item"
+				}
+			]
+			title: "Um de cada"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3700000001002000"]
+			description: [
+				"Uma das árvores da floresta é maior do que devia e tem uma porta na base. Dentro dela há um portal; do outro lado, o &bLabirinto&r."
+				""
+				"Lá você não quebra nem constrói. Leve comida, poções e paciência; o resto fica na porta."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:labyrinth_stone"
+			}
+			id: "3700000001005000"
+			rewards: [
+				{
+					id: "3700000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3700000003005002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Entre pela raiz"
+			tasks: [
+				{
+					advancement: "tensura:labyrinth"
+					criterion: ""
+					id: "3700000002005001"
+					type: "advancement"
+				}
+			]
+			title: "&6O Labirinto&r"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3700000001005000"]
+			description: [
+				"Ache o &bCaminho de Oração&r, suba nele e &efique agachado por dez segundos&r. A visão some; não se levante."
+				""
+				"Um espírito pode responder, de elemento e tamanho sorteados. Se vier, você ganha a magia dele. Se não vier, espere &evinte minutos&r e tente de novo."
+				""
+				"&7Dica: espírito igual ou menor que o que você já tem não soma nada. Acontece, e dói.&r"
+			]
+			id: "3700000001006000"
+			rewards: [
+				{
+					id: "3700000003006001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3700000003006002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3700000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Joelho no chão, coroa na mão"
+			tasks: [
+				{
+					advancement: "tensura:elementalist"
+					criterion: ""
+					id: "3700000002006001"
+					type: "advancement"
+				}
+			]
+			title: "O caminho de oração"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3700000001006000"]
+			description: [
+				"Continue rezando até ter um contrato &bMédio&r, de qualquer elemento. As chances são razoáveis: três em dez, mais ou menos."
+				""
+				"Entre uma reza e outra, a floresta tem fragmento e o reino tem obra. Vinte minutos passam."
+			]
+			icon: {
+				id: "tensura:elemental_essence"
+			}
+			id: "3700000001007000"
+			rewards: [
+				{
+					id: "3700000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3700000003007002"
+					item: { count: 1, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora ele tem nome próprio"
+			tasks: [
+				{
+					element: "UNIDENTIFIED"
+					id: "3700000002007001"
+					level: "MEDIUM"
+					title: "Contrato com um espírito médio ou maior"
+					type: "tensura_ftb:spirit"
+				}
+			]
+			title: "Um espírito que se preze"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3700000001005000"]
+			description: [
+				"No fundo do Labirinto mora o &bColosso Elemental&r. Quase todo mundo o conhece do mesmo jeito: de baixo."
+				""
+				"Se já aconteceu com você, aqui está a sua recompensa por sinceridade."
+			]
+			hide_until_deps_complete: true
+			id: "3700000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "3700000003008001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3700000003008002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			subtitle: "Você não foi reprovado. Foi esmagado."
+			tasks: [
+				{
+					advancement: "tensura:just_a_test"
+					criterion: ""
+					id: "3700000002008001"
+					type: "advancement"
+				}
+			]
+			title: "Só um teste"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3700000001007000" "3600000001011000" "3400000001004000"]
+			description: [
+				"O Colosso tem mais de &etrezentos mil&r de EP. É mais do que quase tudo que você já viu respirar, e ele nem respira."
+				""
+				"Leve &eduas Poções Completas&r, pérolas para sair do alcance do punho e alguém que grite \"para trás\"."
+				""
+				"&7Dica: ele acorda quando você entra no salão. Coma antes da porta.&r"
+			]
+			id: "3700000001009000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3700000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3700000003009002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "A mala do otimista"
+			tasks: [
+				{
+					count: 2L
+					id: "3700000002009001"
+					item: { count: 1, id: "tensura:full_potion" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3700000002009002"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			title: "Antes do Colosso"
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3700000001009000"]
+			description: [
+				"Derrube o guardião do Labirinto. Ele larga Magipedra Pura em blocos, mas não foi por isso que você veio."
+				""
+				"Quem o vence de verdade recebe a &bbênção&r: na próxima oração, os espíritos param de sortear e simplesmente vêm."
+				""
+				"&7Dica: a vitória vale por jogador. Num grupo, combinem de quem é a vez.&r"
+			]
+			id: "370000000100A000"
+			rewards: [
+				{
+					id: "370000000300A001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "370000000300A002"
+					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "370000000300A003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "Cinco elementos e um único mau humor"
+			tasks: [
+				{
+					advancement: "tensura:spirit_protector"
+					criterion: ""
+					id: "370000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "&6O Colosso Elemental&r"
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["370000000100A000"]
+			description: [
+				"Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto."
+				""
+				"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto."
+			]
+			id: "370000000100B000"
+			rewards: [
+				{
+					id: "370000000300B001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "370000000300B002"
+					item: { count: 8, id: "tensura:elemental_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "370000000300B003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Vieram todos, e ficou apertado"
+			tasks: [
+				{
+					advancement: "tensura:blessed_one"
+					criterion: ""
+					id: "370000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "&6Abençoado&r"
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["3700000001004000"]
+			description: [
+				"Traga um pedaço da floresta para dentro dos muros. Entregue &e4 essências elementais&r e musgo, e reserve um canto da colônia para árvore grande, água e silêncio."
+				""
+				"Cidadão feliz trabalha melhor, e uma cidade que só tem muro parece uma prisão com boa administração."
+			]
+			hide_dependency_lines: true
+			id: "370000000100C000"
+			rewards: [
+				{
+					id: "370000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "370000000300C002"
+					item: { count: 8, id: "minecraft:flowering_azalea" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "370000000300C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Agora o parque tem história"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "370000000200C001"
+					item: { count: 1, id: "tensura:elemental_essence" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "370000000200C002"
+					item: { count: 1, id: "minecraft:moss_block" }
+					type: "item"
+				}
+			]
+			title: "Jardim elemental"
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+	title: "Espíritos e Labirinto"
+}

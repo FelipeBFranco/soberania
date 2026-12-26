@@ -154,7 +154,7 @@ texto = [
   "",
   "Ferro move um reino. O que vem agora o transforma.",
   "",
-  "&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r",
+  "&7Dica: o capítulo da Era III já está no livro. Leia as metas antes de sair correndo.&r",
 ]
 depende = ["duas_familias", "energia", "sigilo", "dimensao", "prefeitura_4", "dois_chefes"]
 tarefas = ["marcar Abrir o Portão"]

@@ -341,7 +341,7 @@
 				""
 				"Ferro move um reino. O que vem agora o transforma."
 				""
-				"&7A Era III ainda está sendo escrita. Até lá, o mundo é seu: aumente a colônia e volte com fome.&r"
+				"&7Dica: o capítulo da Era III já está no livro. Leia as metas antes de sair correndo.&r"
 			]
 			hide_dependency_lines: true
 			id: "0C00000001009000"

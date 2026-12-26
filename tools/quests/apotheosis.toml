@@ -1,0 +1,296 @@
+titulo = "Apotheosis"
+grupo = "pilares"
+icone = "apothic_enchanting:hellshelf"
+ordem = 45
+prefixo = "51"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Saque com nome ──
+[[q]]
+nome = "afixo"
+ramo = "Saque com nome"
+titulo = "Item com afixo"
+sub = "Uma espada com nome e sobrenome"
+texto = [
+  "De vez em quando um baú ou um monstro larga um item colorido, com nome comprido e bônus próprios: um &bafixo&r. A cor diz a raridade.",
+  "",
+  "Com o primeiro na mão, você entra no &bRefúgio&r, o degrau inicial dos &bNíveis de Mundo&r. Abra a tela com &eCTRL+T&r.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco apotheosis:progression/haven | Achar o primeiro item com afixo"]
+premios = ["xp 50", "item minecraft:iron_ingot 16"]
+icone = "minecraft:iron_sword"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "po_de_gema"
+ramo = "Saque com nome"
+titulo = "Pó de Gema"
+sub = "A bigorna cai. É de propósito."
+texto = [
+  "&bGemas&r vêm de baús e, raramente, de monstros. Jogue uma que não preste no chão e deixe uma &ebigorna&r cair em cima: vira pó.",
+  "",
+  "Com o pó você faz a &bBancada de Reciclagem&r, que mói gema e desmonta item com afixo sem barulho nem superstição.",
+]
+depende = ["afixo"]
+tarefas = ["item apotheosis:gem_dust 4", "item apotheosis:salvaging_table"]
+sem_receita = "gema esmagada por bigorna ou reciclada"
+premios = ["xp 60", "item minecraft:anvil"]
+
+[[q]]
+nome = "encaixe"
+ramo = "Saque com nome"
+titulo = "Gemas no encaixe"
+sub = "Engaste à moda antiga"
+texto = [
+  "Item com &bencaixe&r aceita uma gema: ponha os dois na bancada de &eferraria&r. Uma mesma gema faz coisas diferentes numa espada, num elmo ou numa picareta.",
+  "",
+  "A &bBancada de Lapidação&r junta duas iguais numa mais pura. Escolha bem: tirar uma gema encaixada custa caro.",
+]
+depende = ["po_de_gema"]
+tarefas = ["item apotheosis:gem_cutting_table", "marcar Encaixei uma gema"]
+premios = ["xp 75", "item minecraft:amethyst_shard 16", "trouxa"]
+
+[[q]]
+nome = "reforja"
+ramo = "Saque com nome"
+titulo = "Bancada de Reforja"
+sub = "Role os dados na sua própria espada"
+texto = [
+  "Desmonte o que não usa e guarde os &bMateriais de Raridade&r. Na &bBancada de Reforja Simples&r, um deles mais pó de gema e experiência dá afixos novos ao item do meio.",
+  "",
+  "Serve também em item comum. A espada que você já ama pode ganhar talento.",
+]
+depende = ["po_de_gema"]
+tarefas = ["item apotheosis:simple_reforging_table"]
+premios = ["xp 100", "item minecraft:diamond 2", "trouxa"]
+forma = "hexagon"
+
+# ── Níveis de Mundo ──
+[[q]]
+nome = "fronteira"
+ramo = "Níveis de Mundo"
+titulo = "Nível: Fronteira"
+sub = "O mundo pergunta se você tem certeza"
+texto = [
+  "Vista um conjunto inteiro com afixo, da cabeça aos pés e na mão, e a &bFronteira&r se abre. Ela só vale depois que você &eativa&r na tela do CTRL+T.",
+  "",
+  "Os monstros ficam mais fortes, o saque melhora e os &bInvasores Apóticos&r começam a aparecer. É por jogador, e dá para voltar atrás.",
+]
+depende = ["afixo", "era_2_ferro:ferro"]
+tarefas = ["avanco apotheosis:progression/frontier | Liberar a Fronteira"]
+premios = ["xp 125", "item minecraft:golden_apple 4", "bolsa"]
+icone = "minecraft:iron_chestplate"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "ascensao"
+ramo = "Níveis de Mundo"
+titulo = "Nível: Ascensão"
+sub = "Um feixe de luz e um péssimo dia"
+texto = [
+  "Um estrondo, uma mensagem e um raio até o céu: chegou um &bInvasor Apótico&r. Derrube um deles, vista tudo de raridade &eIncomum&r ou melhor, e a &bAscensão&r se abre.",
+  "",
+  "Ele sempre larga o item que carrega, com o nome dele escrito. Troféu melhor não há.",
+]
+depende = ["fronteira"]
+tarefas = ["avanco apotheosis:progression/ascent | Liberar a Ascensão"]
+premios = ["xp 200", "item minecraft:diamond 6", "bolsa"]
+icone = "minecraft:diamond_chestplate"
+
+[[q]]
+nome = "cume"
+ramo = "Níveis de Mundo"
+titulo = "Nível: Cume"
+sub = "O Wither é só o porteiro"
+texto = [
+  "Derrote o &bWither&r e vista um conjunto &eRaro&r. No &bCume&r, até o pedreiro do lado de lá bate como chefe.",
+  "",
+  "Os colonos não usam Nível de Mundo, mas o que aparece perto de você, sim. Suba quando os guardas puderem acompanhar.",
+]
+depende = ["ascensao"]
+tarefas = ["avanco apotheosis:progression/summit | Liberar o Cume"]
+premios = ["xp 350", "item minecraft:diamond_block 2", "dadiva"]
+icone = "minecraft:netherite_chestplate"
+era = 3
+opcional = true
+forma = "gear"
+tamanho = 1.6
+
+# ── Estantes ──
+[[q]]
+nome = "tres_numeros"
+ramo = "Estantes"
+titulo = "Eterna, Quanta e Arcana"
+sub = "Encantar agora tem painel"
+texto = [
+  "A mesa mostra três números. &bEterna&r é o nível que ela alcança. &bQuanta&r é o tamanho do acaso, para bem e para mal. &bArcana&r traz encantamentos mais raros.",
+  "",
+  "Cada estante mexe em um deles. As comuns param cedo; o resto do ramo é sobre as que não param.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco apothic_enchanting:30ench | Encantar um item no nível 30"]
+premios = ["xp 60", "item minecraft:lapis_lazuli 32"]
+icone = "minecraft:enchanting_table"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "estantes_vivas"
+ramo = "Estantes"
+titulo = "Estante Infernal e Marinha"
+sub = "Uma arde, a outra é úmida"
+texto = [
+  "A &bInfernal&r leva tijolo do Nether, vara de Blaze e poção. A &bMarinha&r, prismarinho e baiacu. A primeira empurra o acaso, a segunda a arcana.",
+  "",
+  "Com um pouco das duas em volta da mesa, você passa do nível em que o Minecraft normal desiste.",
+]
+depende = ["tres_numeros", "era1:nether"]
+tarefas = ["avanco apothic_enchanting:hellshelf | Fazer a Estante Infernal", "avanco apothic_enchanting:seashelf | Fazer a Estante Marinha"]
+premios = ["xp 100", "item minecraft:book 16", "trouxa"]
+icone = "apothic_enchanting:seashelf"
+
+[[q]]
+nome = "infusao"
+ramo = "Estantes"
+titulo = "Infusão"
+sub = "Encante a própria estante"
+texto = [
+  "Quando os três números batem com o que o item pede, a mesa oferece uma &bInfusão&r no lugar do encantamento: ela &etransforma&r o item. O EMI mostra os números de cada um.",
+  "",
+  "Comece infundindo a Estante Infernal: Eterna 45 e Quanta 30.",
+]
+depende = ["estantes_vivas"]
+tarefas = ["item apothic_enchanting:infused_hellshelf 2"]
+sem_receita = "infusão na mesa de encantamentos"
+premios = ["xp 125", "item minecraft:blaze_rod 8", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "biblioteca"
+ramo = "Estantes"
+titulo = "Biblioteca de Encantamentos"
+sub = "Nenhum livro volta para o baú"
+texto = [
+  "A &bBiblioteca&r engole livros encantados e soma os pontos de cada encantamento. Depois você tira dela &esó o que quer&r, no nível que os pontos pagarem.",
+  "",
+  "Acabou o baú com quarenta livros de Afinidade Aquática. Pode chorar, é normal.",
+]
+depende = ["infusao"]
+tarefas = ["item apothic_enchanting:library"]
+sem_receita = "bancada, com estantes infundidas"
+premios = ["xp 150", "item minecraft:experience_bottle 16", "bolsa"]
+
+[[q]]
+nome = "tomos"
+ramo = "Estantes"
+titulo = "Tomo da Desmontagem"
+sub = "O livro que come a sua espada"
+texto = [
+  "Junte o &bTomo&r a um item encantado na bigorna: o item se perde e metade dos encantamentos sai num livro. A versão infundida salva todos, e o &bTomo de Extração&r ainda devolve o item.",
+  "",
+  "Com a Biblioteca ao lado, todo saque encantado vira ponto.",
+]
+depende = ["tres_numeros"]
+tarefas = ["item apothic_enchanting:scrap_tome"]
+premios = ["xp 60", "item minecraft:book 8"]
+opcional = true
+
+[[q]]
+nome = "profundezas"
+ramo = "Estantes"
+titulo = "Estante das Profundezas"
+sub = "Ela estava dormindo. Estava."
+texto = [
+  "Faça a versão &badormecida&r com ardósia e livros e acorde-a por infusão: Eterna 60, com 40 de Quanta e de Arcana. Só então a mesa olha para baixo da terra.",
+  "",
+  "Daqui em diante os encantamentos têm nível que o jogo comum nunca imprimiu.",
+]
+depende = ["infusao"]
+tarefas = ["avanco apothic_enchanting:deepshelf | Acordar a Estante das Profundezas"]
+premios = ["xp 200", "item minecraft:echo_shard 4", "bolsa"]
+icone = "apothic_enchanting:deepshelf"
+
+[[q]]
+nome = "nivel_cem"
+ramo = "Estantes"
+titulo = "Encantamento nível 100"
+sub = "O dragão emprestou a biblioteca"
+texto = [
+  "Infunda &bBafo do Dragão&r, faça a &bEstante do End&r e, por fim, a &6Dracônica&r. Aí a Eterna chega ao teto.",
+  "",
+  "Um item encantado no &6nível 100&r é presente de rei. Guarde o melhor livro para a arma que vai com você até a Coroa.",
+]
+depende = ["profundezas"]
+tarefas = ["avanco apothic_enchanting:100ench | Encantar um item no nível 100"]
+premios = ["xp 400", "item minecraft:enchanted_golden_apple", "dadiva"]
+icone = "apothic_enchanting:draconic_endshelf"
+era = 3
+forma = "gear"
+tamanho = 1.7
+
+# ── Geradores ──
+[[q]]
+nome = "gerador"
+ramo = "Geradores"
+titulo = "Gerador na mochila"
+sub = "Leve a masmorra para casa"
+texto = [
+  "Com &eToque de Seda&r, um gerador de monstros sai inteiro. Ponha onde quiser, com guardas em volta.",
+  "",
+  "É a fazenda de osso, de pólvora e de linha mais honesta que existe. O Ferreiro ainda acha estranho.",
+]
+depende = ["tres_numeros"]
+tarefas = ["avanco apothic_spawners:root | Recolher um gerador com Toque de Seda"]
+premios = ["xp 75", "item minecraft:bone 32"]
+icone = "minecraft:spawner"
+forma = "hexagon"
+
+[[q]]
+nome = "runas"
+ramo = "Geradores"
+titulo = "Runas de Gerador"
+sub = "Mais rápido, mais longe, mais calado"
+texto = [
+  "Clique no gerador com uma &bRuna&r ou outro modificador e ele muda: demora menos, junta mais, ignora a luz, obedece a redstone. O EMI lista todos.",
+  "",
+  "A base é a &bRuna de Gerador&r, feita com &bcorrentes&r que sobram de um gerador &eexplodido&r. As melhores pedem a versão infundida, na mesa de encantamentos.",
+]
+depende = ["gerador", "po_de_gema"]
+tarefas = ["avanco apothic_spawners:modifier | Modificar um gerador"]
+premios = ["xp 100", "item minecraft:redstone_block 4", "trouxa"]
+icone = "apotheosis:spawner_rune"
+
+[[q]]
+nome = "captura"
+ramo = "Geradores"
+titulo = "Captura"
+sub = "Bata com carinho e leve o ovo"
+texto = [
+  "O encantamento &bCaptura&r dá, a cada morte, uma chance pequena de cair o &bovo&r da criatura. Clique com ele no gerador e troque o que nasce ali.",
+  "",
+  "Chefes e a gente do Tensura não entram nisso. Eles não são gado, e quem tentou não voltou para reclamar.",
+]
+depende = ["gerador"]
+tarefas = ["avanco apothic_spawners:capturing | Conseguir um ovo com Captura"]
+premios = ["xp 150", "item minecraft:egg 16", "bolsa"]
+icone = "minecraft:zombie_spawn_egg"
+
+[[q]]
+nome = "portal"
+ramo = "Geradores"
+titulo = "Pérola de Portal"
+sub = "Chame a encrenca pelo nome"
+texto = [
+  "Pérolas do End com o ingrediente certo viram &bPérola de Portal&r. Abra num campo limpo: ondas de monstros, com tempo contado, e prêmio no fim de cada uma.",
+  "",
+  "É a melhor forma de treinar uma companhia sem esperar a próxima invasão. Afaste-se demais e o portal se fecha.",
+]
+depende = ["gerador"]
+tarefas = ["item gateways:gate_pearl"]
+premios = ["xp 100", "item minecraft:ender_pearl 4", "trouxa"]
+opcional = true

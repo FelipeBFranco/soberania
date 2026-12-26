@@ -1,0 +1,797 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ferramentas_e_forja"
+	group: "0A000000000000E2"
+	icon: {
+		id: "silentgear:blueprint_paper"
+	}
+	id: "4E00000000000000"
+	order_index: 17
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"No &bSilent Gear&r cada ferramenta é montada por partes, com o material que você quiser. A oficina começa com uma &bBigorna de Pedra&r e uma &bFaca Bruta&r."
+				""
+				"Ponha um tronco na bigorna e clique nele com a faca. Saem &bPlacas de Molde&r, das quais nasce o resto."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "silentgear:stone_anvil"
+			}
+			id: "4E00000001001000"
+			rewards: [
+				{
+					id: "4E00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E00000003001002"
+					item: { count: 16, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Barata, feia e suficiente"
+			tasks: [
+				{
+					advancement: "silentgear:stone_anvil"
+					criterion: ""
+					id: "4E00000002001001"
+					title: "Fazer a Bigorna de Pedra"
+					type: "advancement"
+				}
+				{
+					advancement: "silentgear:template_board"
+					criterion: ""
+					id: "4E00000002001002"
+					title: "Cortar Placas de Molde"
+					type: "advancement"
+				}
+			]
+			title: "Bigorna de Pedra"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000001001000"]
+			description: [
+				"Um &bmolde&r de madeira serve uma vez e acaba. Um &bprojeto&r de papel azul não gasta nunca. Faça o papel e, com gravetos, o projeto da peça que quiser."
+				""
+				"O &bLivro de Projetos&r guarda todos e funciona como se fosse cada um deles na bancada."
+			]
+			icon: {
+				id: "silentgear:blueprint_book"
+			}
+			id: "4E00000001002000"
+			rewards: [
+				{
+					id: "4E00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E00000003002002"
+					item: { count: 32, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			subtitle: "Desenhe uma vez, forje para sempre"
+			tasks: [
+				{
+					advancement: "silentgear:blueprint_paper"
+					criterion: ""
+					id: "4E00000002002001"
+					title: "Fazer Papel de Projeto"
+					type: "advancement"
+				}
+				{
+					id: "4E00000002002002"
+					item: { count: 1, id: "silentgear:blueprint_book" }
+					type: "item"
+				}
+			]
+			title: "Papel de Projeto"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4E00000001002000"]
+			description: [
+				"Projeto mais material vira &bcabeça&r. Projeto de vara mais material vira &bvara&r. Junte as duas na bancada: picareta, pá e machado, com nome e números próprios."
+				""
+				"Misture materiais na mesma cabeça e as qualidades se misturam. &bPonta&r, ligadura, empunhadura e revestimento entram depois."
+			]
+			icon: {
+				id: "silentgear:pickaxe_blueprint"
+			}
+			id: "4E00000001003000"
+			rewards: [
+				{
+					id: "4E00000003003001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4E00000003003002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Cabeça, vara e um pouco de vaidade"
+			tasks: [
+				{
+					advancement: "silentgear:standard_tools"
+					criterion: ""
+					id: "4E00000002003001"
+					title: "Picareta, pá e machado do Silent Gear"
+					type: "advancement"
+				}
+			]
+			title: "Ferramentas do seu jeito"
+			x: 0.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4E00000001003000"]
+			description: [
+				"O &bMartelo&r abre 3x3 na pedra. A &bEscavadeira&r faz o mesmo na terra. A &bSerra&r põe a árvore toda no chão de uma vez."
+				""
+				"Nenhuma das três distingue morro de obra pronta. Lembre disso antes de consertar a parede da Prefeitura."
+			]
+			icon: {
+				id: "silentgear:hammer_blueprint"
+			}
+			id: "4E00000001004000"
+			rewards: [
+				{
+					id: "4E00000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4E00000003004002"
+					item: { count: 2, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Martelo, escavadeira e serra"
+			tasks: [
+				{
+					advancement: "silentgear:big_job_tools"
+					criterion: ""
+					id: "4E00000002004001"
+					title: "Martelo, escavadeira e serra"
+					type: "advancement"
+				}
+			]
+			title: "Trabalho pesado"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4E00000001003000"]
+			description: [
+				"Ferramenta do Silent Gear não some quando a durabilidade acaba: fica &equebrada&r na mão, à espera."
+				""
+				"Encha um &bKit de Reparo&r com o material dela e junte os dois na bancada. A mesma picareta pode acompanhar você da Era I até a Coroa."
+			]
+			icon: {
+				id: "silentgear:crude_repair_kit"
+			}
+			id: "4E00000001005000"
+			rewards: [
+				{
+					id: "4E00000003005001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E00000003005002"
+					item: { count: 8, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Quebrou, mas ainda gosta de você"
+			tasks: [
+				{
+					advancement: "silentgear:repair_kit"
+					criterion: ""
+					id: "4E00000002005001"
+					title: "Fazer um Kit de Reparo"
+					type: "advancement"
+				}
+			]
+			title: "Kit de Reparo"
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4E00000001003000" "0B00000000000116"]
+			description: [
+				"Procure minério de &bFerro Carmesim&r no Nether. Com vara de Blaze e creme de magma ele vira &bAço Carmesim&r, que é ferramenta para muito tempo."
+				""
+				"Aproveite a viagem: ouro com pó de Blaze dá &bOuro de Blaze&r, e a oficina vai pedir."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "silentgear:crimson_steel_ingot"
+			}
+			id: "4E00000001006000"
+			rewards: [
+				{
+					id: "4E00000003006001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4E00000003006002"
+					item: { count: 8, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O Nether também tem ferreiro"
+			tasks: [
+				{
+					advancement: "silentgear:crimson_iron"
+					criterion: ""
+					id: "4E00000002006001"
+					title: "Fundir Ferro Carmesim"
+					type: "advancement"
+				}
+				{
+					advancement: "silentgear:blaze_gold"
+					criterion: ""
+					id: "4E00000002006002"
+					title: "Fazer Ouro de Blaze"
+					type: "advancement"
+				}
+				{
+					advancement: "silentgear:crimson_steel"
+					criterion: ""
+					id: "4E00000002006003"
+					title: "Fazer Aço Carmesim"
+					type: "advancement"
+				}
+			]
+			title: "Ferro Carmesim"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E00000001006000"]
+			description: [
+				"Dois lingotes iguais não são iguais. O &bClassificador&r, com um &bcatalisador&r de pó brilhante, dá uma nota a cada material, e nota alta melhora a ferramenta feita com ele."
+				""
+				"&7Dica: classifique antes de forjar. Depois de pronta, a nota não muda.&r"
+			]
+			icon: {
+				id: "silentgear:material_grader"
+			}
+			id: "4E00000001007000"
+			rewards: [
+				{
+					id: "4E00000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4E00000003007002"
+					item: { count: 32, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "Este lingote tirou nota máxima"
+			tasks: [
+				{
+					advancement: "silentgear:material_grader"
+					criterion: ""
+					id: "4E00000002007001"
+					title: "Fazer o Classificador e o primeiro catalisador"
+					type: "advancement"
+				}
+			]
+			title: "Classificador de Materiais"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4E00000001006000"]
+			description: [
+				"Jogue no &bReciclador&r o equipamento velho e receba de volta parte do que foi gasto nele. Quanto mais inteiro, mais volta."
+				""
+				"Um baú de masmorra cheio de armadura feia é, na verdade, um baú de lingotes."
+			]
+			icon: {
+				id: "silentgear:salvager"
+			}
+			id: "4E00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4E00000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4E00000003008002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Onde as espadas de esqueleto se aposentam"
+			tasks: [
+				{
+					advancement: "silentgear:salvager"
+					criterion: ""
+					id: "4E00000002008001"
+					title: "Fazer o Reciclador"
+					type: "advancement"
+				}
+			]
+			title: "Reciclador"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4E00000001006000"]
+			description: [
+				"No &bEnd&r há minério de &bPrata Azure&r. Com ouro e uma pérola, vira &bEletro Azure&r: das ligas mais velozes que uma picareta pode ter."
+				""
+				"Segure firme. Ela não espera por você."
+			]
+			icon: {
+				id: "silentgear:azure_electrum_ingot"
+			}
+			id: "4E00000001009000"
+			rewards: [
+				{
+					id: "4E00000003009001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4E00000003009002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Mineração com vista para o nada"
+			tasks: [
+				{
+					advancement: "silentgear:azure_silver"
+					criterion: ""
+					id: "4E00000002009001"
+					title: "Fundir Prata Azure"
+					type: "advancement"
+				}
+				{
+					advancement: "silentgear:azure_electrum"
+					criterion: ""
+					id: "4E00000002009002"
+					title: "Fazer Eletro Azure"
+					type: "advancement"
+				}
+			]
+			title: "Prata Azure"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4E00000001003000"]
+			description: [
+				"O &bSilent Gems&r espalha dezenas de gemas pelo mundo, e cada uma serve de material para as suas ferramentas."
+				""
+				"Na mesma terra há &bminério do caos&r. A &bEssência do Caos&r que ele solta, com prata e ouro, faz os teletransportadores de gema: dois da mesma cor, ligados, e o reino encolhe."
+			]
+			hide_dependency_lines: true
+			id: "4E0000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "4E0000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4E0000000300A002"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			subtitle: "Rubi, safira e o resto da joalheria"
+			tasks: [
+				{
+					count: 4L
+					id: "4E0000000200A001"
+					item: { count: 1, id: "silentgems:chaos_essence" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200A002"
+					item: { count: 1, id: "silentgems:ruby" }
+					type: "item"
+				}
+			]
+			title: "Gemas"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Argila e areia viram &bArgila Refratária&r; o forno faz o tijolo. É a única matéria-prima da &bFundição&r do Productive Metalworks."
+				""
+				"Separe umas duas pilhas. Controlador, dreno, tanque e mesa saem todos dele."
+			]
+			hide_dependency_lines: true
+			id: "4E0000000100B000"
+			rewards: [
+				{
+					id: "4E0000000300B001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E0000000300B002"
+					item: { count: 16, id: "minecraft:clay" }
+					type: "item"
+				}
+			]
+			subtitle: "Barro com ambição"
+			tasks: [
+				{
+					count: 64L
+					id: "4E0000000200B001"
+					item: { count: 1, id: "productivemetalworks:fire_brick" }
+					type: "item"
+				}
+			]
+			title: "Tijolo Refratário"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0000000100B000"]
+			description: [
+				"Chão de &bBobinas de Aquecimento&r, paredes de tijolo com um &bControlador&r, um &bTanque&r e um &bDreno&r. O menor tamanho é 3x3 com dois de altura e ar no meio."
+				""
+				"Encha o tanque de lava, jogue o metal pela boca e veja derreter. As quinas são opcionais. Olhar para dentro também."
+				""
+				"&7Dica: segure a tecla do Ponder sobre o controlador e o próprio mod mostra a montagem.&r"
+			]
+			id: "4E0000000100C000"
+			rewards: [
+				{
+					id: "4E0000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4E0000000300C002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E0000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Três por três de péssimas ideias quentes"
+			tasks: [
+				{
+					id: "4E0000000200C001"
+					item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200C002"
+					item: { count: 1, id: "productivemetalworks:black_foundry_tank" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200C003"
+					item: { count: 1, id: "productivemetalworks:black_foundry_drain" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200C004"
+					item: { count: 1, id: "productivemetalworks:liquid_heating_coil" }
+					type: "item"
+				}
+			]
+			title: "Fundição"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4E0000000100C000"]
+			description: [
+				"Uma &bTorneira&r no dreno, uma &bMesa&r embaixo. Ponha um lingote qualquer na mesa e derrame ouro por cima: o lingote some e fica o &bMolde&r."
+				""
+				"A &bBacia&r faz blocos. Há molde de placa, vara, engrenagem e gema, e há moldes de peça do Silent Gear também."
+			]
+			icon: {
+				id: "productivemetalworks:casting_table"
+			}
+			id: "4E0000000100D000"
+			rewards: [
+				{
+					id: "4E0000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4E0000000300D002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Derrame com carinho"
+			tasks: [
+				{
+					id: "4E0000000200D001"
+					item: { count: 1, id: "productivemetalworks:foundry_tap" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200D002"
+					item: { count: 1, id: "productivemetalworks:casting_table" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200D003"
+					item: { count: 1, id: "productivemetalworks:casting_basin" }
+					type: "item"
+				}
+				{
+					id: "4E0000000200D004"
+					item: { count: 1, id: "productivemetalworks:ingot_cast" }
+					type: "item"
+				}
+			]
+			title: "Moldes"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4E0000000100D000"]
+			description: [
+				"Derreta carne na Fundição. Moldou? Parabéns, agora existe um &bLingote de Carne&r no reino."
+				""
+				"O Curtidor pediu para não ser incluído nisto. O Cozinheiro pediu mais dois."
+			]
+			id: "4E0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "4E0000000300E001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E0000000300E002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém tinha que tentar"
+			tasks: [
+				{
+					count: 4L
+					id: "4E0000000200E001"
+					item: { count: 1, id: "productivemetalworks:meat_ingot" }
+					type: "item"
+				}
+			]
+			title: "Lingote de Carne"
+			x: 12.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Aponte a &bVara&r para uma face, clique, e os blocos iguais do inventário completam a parede. Ferro põe mais que madeira, diamante mais que ferro."
+				""
+				"Na mesa de ferraria ela aceita &bmodelos&r: colocar no ar, trocar blocos, demolir."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "constructionstick:iron_stick"
+			}
+			id: "4E0000000100F000"
+			rewards: [
+				{
+					id: "4E0000000300F001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E0000000300F002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A parede cresce sozinha, quase"
+			tasks: [
+				{
+					advancement: "constructionstick:iron_stick"
+					criterion: ""
+					id: "4E0000000200F001"
+					title: "Fazer uma Vara de Construção"
+					type: "advancement"
+				}
+			]
+			title: "Vara de Construção"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E0000000100F000" "0C00000001004000"]
+			description: [
+				"O &bAcessório de Construção&r ergue linhas e planos. O de &bCopiar e Colar&r guarda uma casa inteira e a repete, desde que você tenha os blocos."
+				""
+				"Todos usam energia: ponha na &bEstação de Carregamento&r com um carvão. Uma vila simétrica está a três cliques daqui."
+			]
+			id: "4E00000001010000"
+			rewards: [
+				{
+					id: "4E00000003010001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4E00000003010002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003010003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Arquitetura por plágio de si mesmo"
+			tasks: [
+				{
+					id: "4E00000002010001"
+					item: { count: 1, id: "buildinggadgets2:gadget_building" }
+					type: "item"
+				}
+				{
+					id: "4E00000002010002"
+					item: { count: 1, id: "buildinggadgets2:gadget_copy_paste" }
+					type: "item"
+				}
+				{
+					id: "4E00000002010003"
+					item: { count: 1, id: "charginggadgets:charging_station" }
+					type: "item"
+				}
+			]
+			title: "Copiar e colar"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"Aponte e segure: a pedra some. Na &bBancada de Modificação&r ele recebe tamanho, fortuna, toque de seda, ímã e a &bLixeira&r, que joga fora o pedregulho antes de você ver."
+				""
+				"O MK1 já basta para começar. A diferença entre os modelos é quantas melhorias cabem."
+			]
+			hide_dependency_lines: true
+			id: "4E00000001011000"
+			rewards: [
+				{
+					id: "4E00000003011001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4E00000003011002"
+					item: { count: 3, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003011003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Um laser. Na mão. Que alegria."
+			tasks: [
+				{
+					id: "4E00000002011001"
+					item: { count: 1, id: "mininggadgets:mininggadget_simple" }
+					type: "item"
+				}
+				{
+					id: "4E00000002011002"
+					item: { count: 1, id: "mininggadgets:modificationtable" }
+					type: "item"
+				}
+			]
+			title: "Dispositivo de Mineração"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"Tira de couro, bobinas, dois &bPropulsores&r e um &bCapacitor&r. O primeiro modelo é de &emadeira&r e o seguinte se faz com ele: pedra, cobre, ferro, até os que cruzam o reino sem descer."
+				""
+				"Carregue como qualquer bateria. Material melhor sobe mais rápido e dura mais no ar."
+				""
+				"&7Dica: aprenda onde fica a tecla de pairar antes de aprender onde fica o chão.&r"
+			]
+			hide_dependency_lines: true
+			id: "4E00000001012000"
+			rewards: [
+				{
+					id: "4E00000003012001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4E00000003012002"
+					item: { count: 8, id: "minecraft:feather" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E00000003012003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Comece pelo de madeira. Sim, madeira."
+			tasks: [
+				{
+					id: "4E00000002012001"
+					item: { count: 1, id: "ironjetpacks:jetpack" }
+					type: "item"
+				}
+			]
+			title: "Jetpack"
+			x: 18.0d
+			y: 0.0d
+		}
+	]
+	title: "Ferramentas e forja"
+}

@@ -1,4 +1,1194 @@
 {
+ "a_coroa": {
+  "amanha": {
+   "n": 44,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Voltar ao trabalho": 1
+   }
+  },
+  "amigo_alado": {
+   "n": 30,
+   "p": {
+    "item minecraft:cooked_salmon": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:true_bond": 1
+   }
+  },
+  "armacao": {
+   "n": 41,
+   "p": {
+    "item minecraft:gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item create:mechanical_crafter": 1
+   }
+  },
+  "arquimago": {
+   "n": 21,
+   "p": {
+    "item ars_nouveau:source_gem": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ars_nouveau:archmage_spell_book": 1
+   }
+  },
+  "cinquenta": {
+   "n": 6,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:minecolonies/colony_population_50": 1
+   }
+  },
+  "conselho": {
+   "n": 33,
+   "p": {
+    "item minecraft:enchanted_golden_apple": 3,
+    "item minecraft:totem_of_undying": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Diga a eles que eu vou": 1
+   }
+  },
+  "coroa": {
+   "n": 42,
+   "p": {
+    "dadiva": 2,
+    "escolha": 3,
+    "xp": 1
+   },
+   "t": {
+    "item soberania:coroa_de_ferro_e_mana": 1
+   }
+  },
+  "coroacao": {
+   "n": 43,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:cake": 1,
+    "consome minecraft:firework_rocket": 2,
+    "marcar O reino tem nome, e eu tenho título": 3
+   }
+  },
+  "doze": {
+   "n": 1,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Eu quero a Coroa": 1
+   }
+  },
+  "fusao": {
+   "n": 10,
+   "p": {
+    "item mekanism:ultimate_control_circuit": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanismgenerators:fusion_reactor_controller": 1
+   }
+  },
+  "fusao_mi": {
+   "n": 11,
+   "p": {
+    "item minecraft:copper_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item modern_industrialization:fusion_reactor": 1
+   }
+  },
+  "laser": {
+   "n": 19,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:ore_laser_base": 1
+   }
+  },
+  "lua": {
+   "n": 28,
+   "p": {
+    "item ad_astra:steel_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:moon": 1
+   }
+  },
+  "marid": {
+   "n": 24,
+   "p": {
+    "item minecraft:prismarine_crystals": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:marid_essence": 1
+   }
+  },
+  "matador": {
+   "n": 31,
+   "p": {
+    "item minecraft:arrow": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco iceandfire:iceandfire/dragonsteel": 1
+   }
+  },
+  "memoria_me": {
+   "n": 14,
+   "p": {
+    "item ae2:fluix_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item ae2:controller": 1,
+    "item ae2:pattern_encoding_terminal": 2
+   }
+  },
+  "memoria_rs": {
+   "n": 15,
+   "p": {
+    "item minecraft:quartz": 2,
+    "xp": 1
+   },
+   "t": {
+    "item refinedstorage:autocrafter": 2,
+    "item refinedstorage:controller": 1
+   }
+  },
+  "minerador": {
+   "n": 17,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mekanism:digital_miner": 1
+   }
+  },
+  "nitro": {
+   "n": 12,
+   "p": {
+    "item minecraft:blue_ice": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:reactor_nitro": 1
+   }
+  },
+  "pedra": {
+   "n": 3,
+   "p": {
+    "item minecraft:chiseled_stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:glass": 2,
+    "consome minecraft:stone_bricks": 1
+   }
+  },
+  "pedreira": {
+   "n": 18,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item quarryplus:quarry": 1
+   }
+  },
+  "pele_de_dragao": {
+   "n": 22,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:dragonskin_spell_book": 1
+   }
+  },
+  "prefeitura": {
+   "n": 2,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:quartz_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:minecolonies/build_town_hall_5": 1
+   }
+  },
+  "quartel": {
+   "n": 8,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/build_barracks": 1
+   }
+  },
+  "regalia_alma": {
+   "n": 27,
+   "p": {
+    "item soberania:regalia_de_mana": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:higher_form": 1
+   }
+  },
+  "regalia_asa": {
+   "n": 32,
+   "p": {
+    "item soberania:regalia_dos_mundos": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:cooked_beef": 2,
+    "consome minecraft:saddle": 1
+   }
+  },
+  "regalia_batalha": {
+   "n": 40,
+   "p": {
+    "dadiva": 3,
+    "item soberania:regalia_dos_mundos": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O Conselho se cala": 1
+   }
+  },
+  "regalia_braco": {
+   "n": 20,
+   "p": {
+    "item soberania:regalia_de_ferro": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:iron_block": 1
+   }
+  },
+  "regalia_casa": {
+   "n": 5,
+   "p": {
+    "item soberania:regalia_do_reino": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O Palácio está de pé": 1
+   }
+  },
+  "regalia_ceu": {
+   "n": 29,
+   "p": {
+    "item soberania:regalia_dos_mundos": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:mars": 1
+   }
+  },
+  "regalia_chama": {
+   "n": 13,
+   "p": {
+    "item soberania:regalia_de_ferro": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:redstone_block": 1
+   }
+  },
+  "regalia_guarda": {
+   "n": 9,
+   "p": {
+    "item soberania:regalia_do_reino": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/army_30": 1
+   }
+  },
+  "regalia_memoria": {
+   "n": 16,
+   "p": {
+    "item soberania:regalia_de_ferro": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:chest": 1
+   }
+  },
+  "regalia_pagina": {
+   "n": 23,
+   "p": {
+    "item soberania:regalia_de_mana": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:book": 1
+   }
+  },
+  "regalia_povo": {
+   "n": 7,
+   "p": {
+    "item soberania:regalia_do_reino": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:minecolonies/colony_population_75": 1
+   }
+  },
+  "regalia_rito": {
+   "n": 26,
+   "p": {
+    "item soberania:regalia_de_mana": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:candle": 1
+   }
+  },
+  "salao": {
+   "n": 4,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:lantern": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:bookshelf": 3,
+    "consome minecraft:gold_block": 2,
+    "consome minecraft:quartz_block": 1
+   }
+  },
+  "sangue": {
+   "n": 25,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco neovitae:neovitae/archmage_blood_orb": 1
+   }
+  },
+  "senhor_ceu": {
+   "n": 34,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:ruler_of_the_skies": 1
+   }
+  },
+  "senhor_crepusculo": {
+   "n": 39,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_merge": 1
+   }
+  },
+  "senhor_feras": {
+   "n": 35,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_neb:lion_king": 1
+   }
+  },
+  "senhor_fogo": {
+   "n": 36,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_ignis": 1
+   }
+  },
+  "senhor_mar": {
+   "n": 37,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_leviathan": 1
+   }
+  },
+  "senhor_tempestade": {
+   "n": 38,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_scylla": 1
+   }
+  }
+ },
+ "a_guilda": {
+  "anao": {
+   "n": 9,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_guild:craftsmans_request": 1
+   }
+  },
+  "cartografo": {
+   "n": 14,
+   "p": {
+    "item minecraft:compass": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Comprei um mapa do cartógrafo": 1
+   }
+  },
+  "contrato_b": {
+   "n": 5,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "contrato b": 1
+   }
+  },
+  "encomendas": {
+   "n": 10,
+   "p": {
+    "item tensura:magic_ore_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "encomenda": 1
+   }
+  },
+  "esquadrao": {
+   "n": 8,
+   "p": {
+    "item minecraft:cake": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Temos um nome de esquadrão": 1
+   }
+  },
+  "guilda_livre": {
+   "n": 15,
+   "p": {
+    "item tensura:gold_coin": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_guild:free_guild": 1
+   }
+  },
+  "milionario": {
+   "n": 16,
+   "p": {
+    "bolsa": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:million_dollar": 1
+   }
+  },
+  "negocio": {
+   "n": 11,
+   "p": {
+    "item tensura:bronze_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:delightful_trade": 1
+   }
+  },
+  "novato": {
+   "n": 2,
+   "p": {
+    "item tensura:silver_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_guild:guild_rookie": 1
+   }
+  },
+  "ouro": {
+   "n": 12,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:my_precious": 1
+   }
+  },
+  "rank_a": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item tensura:gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "exp_guilda": 1
+   }
+  },
+  "rank_c": {
+   "n": 4,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "exp_guilda": 1
+   }
+  },
+  "rank_e": {
+   "n": 3,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "exp_guilda": 1
+   }
+  },
+  "rank_s": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item tensura:gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "exp_guilda": 1
+   }
+  },
+  "registro": {
+   "n": 1,
+   "p": {
+    "item minecraft:map": 2,
+    "xp": 1
+   },
+   "t": {
+    "guilda": 1
+   }
+  },
+  "reputacao": {
+   "n": 13,
+   "p": {
+    "item tensura:gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "existencia REPUTATION": 1
+   }
+  }
+ },
+ "aether": {
+  "altar": {
+   "n": 3,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:craft_altar": 2,
+    "avanco aether:zanite": 1
+   }
+  },
+  "bronze": {
+   "n": 10,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:bronze_dungeon": 1
+   }
+  },
+  "congelador": {
+   "n": 4,
+   "p": {
+    "item minecraft:ice": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:ice_accessory": 2,
+    "avanco aether:icestone": 1
+   }
+  },
+  "gravitita": {
+   "n": 5,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:enchanted_gravitite": 1,
+    "avanco aether:gravitite_armor": 2
+   }
+  },
+  "ilhas": {
+   "n": 1,
+   "p": {
+    "item minecraft:feather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item aether:holystone": 2,
+    "item aether:skyroot_pickaxe": 1
+   }
+  },
+  "lore": {
+   "n": 9,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:read_lore": 1
+   }
+  },
+  "medalhas": {
+   "n": 11,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item aether:victory_medal": 1
+   }
+  },
+  "moa": {
+   "n": 7,
+   "p": {
+    "item minecraft:hay_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:incubate_moa": 2,
+    "avanco aether:obtain_petal": 1
+   }
+  },
+  "moa_negro": {
+   "n": 8,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:black_moa": 1
+   }
+  },
+  "ouro": {
+   "n": 13,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:gold_dungeon": 1
+   }
+  },
+  "paraquedas": {
+   "n": 2,
+   "p": {
+    "item minecraft:string": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:blue_aercloud": 2,
+    "item aether:cold_parachute": 1
+   }
+  },
+  "phyg": {
+   "n": 6,
+   "p": {
+    "item minecraft:saddle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:mount_phyg": 1
+   }
+  },
+  "prata": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:silver_dungeon": 1
+   }
+  },
+  "sono": {
+   "n": 14,
+   "p": {
+    "item minecraft:white_wool": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:aether_sleep": 1
+   }
+  }
+ },
+ "alquimia_e_arcanos": {
+  "braseiro": {
+   "n": 2,
+   "p": {
+    "item minecraft:charcoal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:pyromantic_brazier": 1
+   }
+  },
+  "caliburn": {
+   "n": 19,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mahoutsukai:sword_in_the_lake": 1
+   }
+  },
+  "catalisadores": {
+   "n": 17,
+   "p": {
+    "item minecraft:white_wool": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mahoutsukai:hammer": 1,
+    "item mahoutsukai:powdered_iron": 2,
+    "item mahoutsukai:spell_cloth": 3
+   }
+  },
+  "circulo_de_sangue": {
+   "n": 15,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mahoutsukai:root": 1
+   }
+  },
+  "clibano": {
+   "n": 12,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:clibano_core": 1,
+    "marcar Acordei o Clibano": 2
+   }
+  },
+  "compendio": {
+   "n": 16,
+   "p": {
+    "item minecraft:quartz": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mahoutsukai:guidebook": 1
+   }
+  },
+  "cristal_arcano": {
+   "n": 9,
+   "p": {
+    "item minecraft:coal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:arcane_crystal": 1,
+    "item forbidden_arcanus:darkstone": 2
+   }
+  },
+  "deorum": {
+   "n": 11,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:deorum_ingot": 1
+   }
+  },
+  "enxofre": {
+   "n": 6,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:alchemical_sulfur_iron": 2,
+    "item theurgy:liquefaction_cauldron": 1
+   }
+  },
+  "forja_de_hefesto": {
+   "n": 13,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:chiseled_arcane_polished_darkstone": 2,
+    "item forbidden_arcanus:gilded_chiseled_polished_darkstone": 1,
+    "marcar Acordei a Forja de Hefesto": 3
+   }
+  },
+  "incubadora": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:incubator": 1,
+    "item theurgy:incubator_mercury_vessel": 3,
+    "item theurgy:incubator_salt_vessel": 2,
+    "item theurgy:incubator_sulfur_vessel": 4
+   }
+  },
+  "martelo_e_pedestais": {
+   "n": 14,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:darkstone_pedestal": 1,
+    "item forbidden_arcanus:iron_blacksmith_gavel": 2
+   }
+  },
+  "mercurio": {
+   "n": 4,
+   "p": {
+    "item minecraft:cobblestone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:distiller": 1,
+    "item theurgy:mercury_shard": 2
+   }
+  },
+  "mundabitur": {
+   "n": 10,
+   "p": {
+    "item minecraft:phantom_membrane": 2,
+    "xp": 1
+   },
+   "t": {
+    "item forbidden_arcanus:mundabitur_dust": 1
+   }
+  },
+  "projecao": {
+   "n": 18,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mahoutsukai:scroll_projection": 1
+   }
+  },
+  "reformacao": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:lapis_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:reformation_result_pedestal": 4,
+    "item theurgy:reformation_source_pedestal": 2,
+    "item theurgy:reformation_target_pedestal": 3,
+    "item theurgy:sulfuric_flux_emitter": 1
+   }
+  },
+  "sal": {
+   "n": 3,
+   "p": {
+    "item minecraft:charcoal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:alchemical_salt_mineral": 2,
+    "item theurgy:calcination_oven": 1
+   }
+  },
+  "solvente": {
+   "n": 5,
+   "p": {
+    "item minecraft:bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:sal_ammoniac_accumulator": 1,
+    "item theurgy:sal_ammoniac_tank": 2
+   }
+  },
+  "varinha": {
+   "n": 1,
+   "p": {
+    "item minecraft:amethyst_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:divination_rod_t1": 1
+   }
+  }
+ },
+ "apotheosis": {
+  "afixo": {
+   "n": 1,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apotheosis:progression/haven": 1
+   }
+  },
+  "ascensao": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apotheosis:progression/ascent": 1
+   }
+  },
+  "biblioteca": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item apothic_enchanting:library": 1
+   }
+  },
+  "captura": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:egg": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_spawners:capturing": 1
+   }
+  },
+  "cume": {
+   "n": 7,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apotheosis:progression/summit": 1
+   }
+  },
+  "encaixe": {
+   "n": 3,
+   "p": {
+    "item minecraft:amethyst_shard": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item apotheosis:gem_cutting_table": 1,
+    "marcar Encaixei uma gema": 2
+   }
+  },
+  "estantes_vivas": {
+   "n": 9,
+   "p": {
+    "item minecraft:book": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_enchanting:hellshelf": 1,
+    "avanco apothic_enchanting:seashelf": 2
+   }
+  },
+  "fronteira": {
+   "n": 5,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apotheosis:progression/frontier": 1
+   }
+  },
+  "gerador": {
+   "n": 15,
+   "p": {
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_spawners:root": 1
+   }
+  },
+  "infusao": {
+   "n": 10,
+   "p": {
+    "item minecraft:blaze_rod": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item apothic_enchanting:infused_hellshelf": 1
+   }
+  },
+  "nivel_cem": {
+   "n": 14,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:enchanted_golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_enchanting:100ench": 1
+   }
+  },
+  "po_de_gema": {
+   "n": 2,
+   "p": {
+    "item minecraft:anvil": 2,
+    "xp": 1
+   },
+   "t": {
+    "item apotheosis:gem_dust": 1,
+    "item apotheosis:salvaging_table": 2
+   }
+  },
+  "portal": {
+   "n": 18,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item gateways:gate_pearl": 1
+   }
+  },
+  "profundezas": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:echo_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_enchanting:deepshelf": 1
+   }
+  },
+  "reforja": {
+   "n": 4,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item apotheosis:simple_reforging_table": 1
+   }
+  },
+  "runas": {
+   "n": 16,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_spawners:modifier": 1
+   }
+  },
+  "tomos": {
+   "n": 12,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "item apothic_enchanting:scrap_tome": 1
+   }
+  },
+  "tres_numeros": {
+   "n": 8,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco apothic_enchanting:30ench": 1
+   }
+  }
+ },
  "armazem": {
   "bau_do_fim": {
    "n": 30,
@@ -1724,6 +2914,212 @@
    }
   }
  },
+ "campo_e_cozinha": {
+  "banquete": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/place_feast": 1
+   }
+  },
+  "cozinha_planejada": {
+   "n": 13,
+   "p": {
+    "item minecraft:terracotta": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item cookingforblockheads:cooking_table": 1,
+    "item cookingforblockheads:sink": 4,
+    "item cookingforblockheads:white_fridge": 2,
+    "item cookingforblockheads:white_oven": 3
+   }
+  },
+  "faca": {
+   "n": 1,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/craft_knife": 1,
+    "avanco farmersdelight:main/harvest_straw": 2
+   }
+  },
+  "frigideira": {
+   "n": 8,
+   "p": {
+    "item minecraft:beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/use_skillet": 1
+   }
+  },
+  "herbs": {
+   "n": 11,
+   "p": {
+    "item minecraft:milk_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item herbsandharvest:butter_churn": 1,
+    "item herbsandharvest:empty_pot": 2
+   }
+  },
+  "livro_de_receitas": {
+   "n": 12,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "item cookingforblockheads:recipe_book": 1
+   }
+  },
+  "minhocario": {
+   "n": 16,
+   "p": {
+    "item minecraft:cod": 2,
+    "xp": 1
+   },
+   "t": {
+    "item aquaculture:worm": 2,
+    "item aquaculture:worm_farm": 1
+   }
+  },
+  "netunio": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:prismarine_crystals": 2,
+    "xp": 1
+   },
+   "t": {
+    "item aquaculture:neptunium_ingot": 1
+   }
+  },
+  "panela": {
+   "n": 6,
+   "p": {
+    "item minecraft:bowl": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/eat_nourishing_food": 2,
+    "avanco farmersdelight:main/place_cooking_pot": 1
+   }
+  },
+  "pomar": {
+   "n": 5,
+   "p": {
+    "item minecraft:beehive": 2,
+    "item minecraft:oak_sapling": 3,
+    "xp": 1
+   },
+   "t": {
+    "item productivetrees:sawmill": 1,
+    "marcar Colher uma folha polinizada": 2
+   }
+  },
+  "selvagens": {
+   "n": 2,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/get_fd_seed": 1
+   }
+  },
+  "sushi": {
+   "n": 18,
+   "p": {
+    "item minecraft:salmon": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item sushigocrafting:cleaver_knife": 3,
+    "item sushigocrafting:rice_cooker": 1,
+    "item sushigocrafting:roller": 2
+   }
+  },
+  "tabua": {
+   "n": 7,
+   "p": {
+    "item minecraft:porkchop": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/use_cutting_board": 1
+   }
+  },
+  "terra_rica": {
+   "n": 3,
+   "p": {
+    "item minecraft:rotten_flesh": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco farmersdelight:main/get_rich_soil": 2,
+    "avanco farmersdelight:main/place_organic_compost": 1
+   }
+  },
+  "tralha": {
+   "n": 15,
+   "p": {
+    "item minecraft:string": 2,
+    "xp": 1
+   },
+   "t": {
+    "item aquaculture:iron_fishing_rod": 1,
+    "item aquaculture:tackle_box": 2
+   }
+  },
+  "utensilios": {
+   "n": 10,
+   "p": {
+    "item minecraft:egg": 3,
+    "item minecraft:sugar": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pamhc2foodcore:bakewareitem": 4,
+    "item pamhc2foodcore:cuttingboarditem": 1,
+    "item pamhc2foodcore:grinderitem": 5,
+    "item pamhc2foodcore:mixingbowlitem": 2,
+    "item pamhc2foodcore:saucepanitem": 3
+   }
+  },
+  "vaca_na_jarra": {
+   "n": 14,
+   "p": {
+    "item minecraft:leather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item cookingforblockheads:cow_jar": 1
+   }
+  },
+  "vasos": {
+   "n": 4,
+   "p": {
+    "item minecraft:wheat_seeds": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item botanypots:terracotta_hopper_botany_pot": 1
+   }
+  }
+ },
  "capital": {
   "cambio": {
    "n": 3,
@@ -1817,6 +3213,69 @@
    },
    "t": {
     "avanco soberania:rei/3_vizinhos": 1
+   }
+  }
+ },
+ "como_funciona": {
+  "aprender": {
+   "n": 4,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:fast_learner": 1
+   }
+  },
+  "cristais": {
+   "n": 3,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:medium_quality_magic_crystal": 1
+   }
+  },
+  "livro_confere": {
+   "n": 1,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Entendi as regras da casa": 2,
+    "marcar Vou clicar quando for a hora": 1
+   }
+  },
+  "resistencias": {
+   "n": 5,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Entendi. Vai doer.": 1
+   }
+  },
+  "suditos_contam": {
+   "n": 6,
+   "p": {
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Eles lutam, eu anoto": 1
+   }
+  },
+  "tabela": {
+   "n": 2,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Decorei a escada": 1
    }
   }
  },
@@ -2809,6 +4268,793 @@
    }
   }
  },
+ "ender_io": {
+  "aco_sombrio": {
+   "n": 4,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:dark_steel_ingot": 1
+   }
+  },
+  "aglomerante": {
+   "n": 8,
+   "p": {
+    "item minecraft:gravel": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:conduit_binder": 1
+   }
+  },
+  "almario": {
+   "n": 13,
+   "p": {
+    "item minecraft:soul_sand": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:ensouled_chassis": 2,
+    "item enderio:soularium_ingot": 1
+   }
+  },
+  "ancora": {
+   "n": 11,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:travel_anchor": 1
+   }
+  },
+  "banco": {
+   "n": 10,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco enderio:place_capacitor_bank": 1
+   }
+  },
+  "cajado": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:staff_of_travelling": 1
+   }
+  },
+  "capacitor": {
+   "n": 6,
+   "p": {
+    "item minecraft:glowstone": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:double_layer_capacitor": 1,
+    "item enderio:octadic_capacitor": 2
+   }
+  },
+  "chassi": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:stirling_generator": 2,
+    "item enderio:void_chassis": 1
+   }
+  },
+  "eletroima": {
+   "n": 22,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:electromagnet": 1
+   }
+  },
+  "encantador": {
+   "n": 21,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:enchanter": 1
+   }
+  },
+  "estacao_agricola": {
+   "n": 19,
+   "p": {
+    "item minecraft:bone_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:farming_station": 1
+   }
+  },
+  "experiencia": {
+   "n": 20,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:xp_obelisk": 1
+   }
+  },
+  "fachada": {
+   "n": 9,
+   "p": {
+    "item minecraft:stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:conduit_facade": 1,
+    "item enderio:painting_machine": 2
+   }
+  },
+  "fatiar": {
+   "n": 15,
+   "p": {
+    "item minecraft:rotten_flesh": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:slice_and_splice": 1,
+    "item enderio:z_logic_controller": 2
+   }
+  },
+  "frasco": {
+   "n": 14,
+   "p": {
+    "item minecraft:glass_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:soul_vial": 1
+   }
+  },
+  "fundicao": {
+   "n": 3,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:alloy_smelter": 1
+   }
+  },
+  "gerador_energizado": {
+   "n": 18,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:powered_spawner": 1
+   }
+  },
+  "gerador_quebrado": {
+   "n": 17,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:broken_spawner": 1
+   }
+  },
+  "graos": {
+   "n": 1,
+   "p": {
+    "item minecraft:flint_and_steel": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:grains_of_infinity": 1
+   }
+  },
+  "ligas": {
+   "n": 5,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:energetic_alloy_ingot": 1,
+    "item enderio:vibrant_alloy_ingot": 2
+   }
+  },
+  "sag": {
+   "n": 7,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:sag_mill": 1
+   }
+  },
+  "vinculador": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item enderio:ender_crystal": 2,
+    "item enderio:soul_binder": 1
+   }
+  }
+ },
+ "energia_do_reino": {
+  "aco_energizado": {
+   "n": 12,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:steel_energized": 1
+   }
+  },
+  "celula": {
+   "n": 10,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:energy_cell_starter": 1
+   }
+  },
+  "cobre": {
+   "n": 1,
+   "p": {
+    "item minecraft:coal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:copper_generator": 1
+   }
+  },
+  "controlador_flux": {
+   "n": 20,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item fluxnetworks:flux_controller": 1
+   }
+  },
+  "cozinha_eletrica": {
+   "n": 3,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:culinary_generator": 1
+   }
+  },
+  "cristais": {
+   "n": 13,
+   "p": {
+    "item minecraft:blaze_rod": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item powah:crystal_blazing": 1,
+    "item powah:crystal_niotic": 2,
+    "item powah:crystal_spirited": 3
+   }
+  },
+  "deposito_flux": {
+   "n": 21,
+   "p": {
+    "item minecraft:glass_pane": 2,
+    "xp": 1
+   },
+   "t": {
+    "item fluxnetworks:basic_flux_storage": 1
+   }
+  },
+  "estrela_acesa": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:soul_sand": 2,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:netherstar_generator": 1
+   }
+  },
+  "ferro_e_ouro": {
+   "n": 2,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:gold_generator": 1
+   }
+  },
+  "flux": {
+   "n": 18,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "item fluxnetworks:flux_dust": 1
+   }
+  },
+  "grafite": {
+   "n": 22,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item bigreactors:graphite_ingot": 1,
+    "item mekanism:ingot_uranium": 2
+   }
+  },
+  "magmatico": {
+   "n": 5,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:magmatic_generator": 1
+   }
+  },
+  "medidor": {
+   "n": 17,
+   "p": {
+    "item minecraft:comparator": 2,
+    "xp": 1
+   },
+   "t": {
+    "item energymeter:meter": 1
+   }
+  },
+  "nitro": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:crystal_nitro": 1
+   }
+  },
+  "obsidiana": {
+   "n": 4,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item generatorgalore:obsidian_generator": 1
+   }
+  },
+  "orbe": {
+   "n": 11,
+   "p": {
+    "item minecraft:quartz": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item powah:energizing_orb": 1,
+    "item powah:energizing_rod_starter": 2
+   }
+  },
+  "pasta": {
+   "n": 7,
+   "p": {
+    "item minecraft:clay_ball": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:dielectric_casing": 2,
+    "item powah:dielectric_paste": 1
+   }
+  },
+  "plugue_e_ponto": {
+   "n": 19,
+   "p": {
+    "item minecraft:ender_eye": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item fluxnetworks:flux_plug": 1,
+    "item fluxnetworks:flux_point": 2
+   }
+  },
+  "reator_basico": {
+   "n": 23,
+   "p": {
+    "bolsa": 3,
+    "item mekanism:ingot_uranium": 2,
+    "xp": 1
+   },
+   "t": {
+    "item bigreactors:basic_reactorcasing": 2,
+    "item bigreactors:basic_reactorcontroller": 1,
+    "item bigreactors:basic_reactorcontrolrod": 4,
+    "item bigreactors:basic_reactorfuelrod": 3,
+    "item bigreactors:basic_reactorpowertapfe_active": 6,
+    "item bigreactors:basic_reactorsolidaccessport": 5
+   }
+  },
+  "reator_powah": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:blue_ice": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:reactor_starter": 1
+   }
+  },
+  "sol": {
+   "n": 9,
+   "p": {
+    "item minecraft:glass": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:solar_panel_starter": 1
+   }
+  },
+  "termo": {
+   "n": 8,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:thermo_generator_starter": 1
+   }
+  },
+  "uraninita": {
+   "n": 14,
+   "p": {
+    "item minecraft:iron_pickaxe": 2,
+    "xp": 1
+   },
+   "t": {
+    "item powah:uraninite": 1
+   }
+  }
+ },
+ "engenharia_pesada": {
+  "alta_velocidade": {
+   "n": 24,
+   "p": {
+    "item minecraft:powered_rail": 2,
+    "xp": 1
+   },
+   "t": {
+    "item railcraft:high_speed_track": 1
+   }
+  },
+  "alto_forno": {
+   "n": 4,
+   "p": {
+    "item minecraft:nether_brick": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:main/mb_blastfurnace": 1,
+    "item mekanism:ingot_steel": 2
+   }
+  },
+  "arco": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item mekanism:block_steel": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:multiblocks/mb_arcfurnace": 1
+   }
+  },
+  "bancada": {
+   "n": 5,
+   "p": {
+    "item minecraft:paper": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:component_iron": 2,
+    "item immersiveengineering:workbench": 1
+   }
+  },
+  "broca": {
+   "n": 15,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:drill": 1,
+    "item immersiveengineering:drillhead_iron": 2
+   }
+  },
+  "canhao": {
+   "n": 18,
+   "p": {
+    "item mekanism:ingot_steel": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:railgun": 1
+   }
+  },
+  "carro_fazenda": {
+   "n": 27,
+   "p": {
+    "item minecraft:wheat_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "item stevescarts:module_basic_farmer": 1
+   }
+  },
+  "carro_mineiro": {
+   "n": 26,
+   "p": {
+    "item minecraft:rail": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item stevescarts:module_basic_drill": 2,
+    "item stevescarts:module_railer": 3,
+    "item stevescarts:module_standard_hull": 1
+   }
+  },
+  "coque": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:main/mb_cokeoven": 1
+   }
+  },
+  "diesel": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:wheat_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:multiblocks/mb_dieselgen": 2,
+    "avanco immersiveengineering:multiblocks/mb_refinery": 1
+   }
+  },
+  "escavadora": {
+   "n": 14,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:multiblocks/mb_excavator": 2,
+    "item immersiveengineering:survey_tools": 1
+   }
+  },
+  "estacao": {
+   "n": 22,
+   "p": {
+    "item minecraft:hopper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item railcraft:item_loader": 1,
+    "item railcraft:item_unloader": 2
+   }
+  },
+  "estufa": {
+   "n": 12,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:cloche": 1
+   }
+  },
+  "fios": {
+   "n": 7,
+   "p": {
+    "item immersiveengineering:connector_lv": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:main/connect_wire": 1
+   }
+  },
+  "gancho": {
+   "n": 8,
+   "p": {
+    "item minecraft:string": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:skyhook": 1
+   }
+  },
+  "locomotiva": {
+   "n": 21,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item railcraft:steam_locomotive": 1
+   }
+  },
+  "madeira_tratada": {
+   "n": 3,
+   "p": {
+    "item minecraft:oak_planks": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:treated_wood_horizontal": 1
+   }
+  },
+  "martelo": {
+   "n": 1,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:hammer": 1,
+    "item immersiveengineering:manual": 2
+   }
+  },
+  "moinho": {
+   "n": 6,
+   "p": {
+    "item minecraft:white_wool": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:main/place_dynamo": 1,
+    "avanco immersiveengineering:main/place_windmill": 2
+   }
+  },
+  "montador": {
+   "n": 25,
+   "p": {
+    "item minecraft:rail": 2,
+    "xp": 1
+   },
+   "t": {
+    "item stevescarts:blockcartassembler": 1,
+    "item stevescarts:module_tiny_coal_engine": 3,
+    "item stevescarts:module_wooden_hull": 2
+   }
+  },
+  "pe_de_cabra": {
+   "n": 20,
+   "p": {
+    "item railcraft:cargo_minecart": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco railcraft:carts/link_carts": 1,
+    "item railcraft:iron_spike_maul": 2
+   }
+  },
+  "prensa": {
+   "n": 10,
+   "p": {
+    "item immersiveengineering:conveyor_basic": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:multiblocks/mb_metalpress": 1,
+    "item immersiveengineering:mold_plate": 2
+   }
+  },
+  "revolver": {
+   "n": 16,
+   "p": {
+    "item minecraft:gunpowder": 2,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:revolver": 1
+   }
+  },
+  "torreta": {
+   "n": 17,
+   "p": {
+    "item minecraft:gunpowder": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item immersiveengineering:turret_gun": 1
+   }
+  },
+  "trilho": {
+   "n": 19,
+   "p": {
+    "item minecraft:rail": 2,
+    "xp": 1
+   },
+   "t": {
+    "item railcraft:manual_rolling_machine": 1,
+    "item railcraft:standard_rail": 2
+   }
+  },
+  "trituradora": {
+   "n": 11,
+   "p": {
+    "item minecraft:raw_iron_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco immersiveengineering:multiblocks/mb_crusher": 1
+   }
+  },
+  "tuneladora": {
+   "n": 23,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:tnt": 2,
+    "xp": 1
+   },
+   "t": {
+    "item railcraft:iron_tunnel_bore_head": 2,
+    "item railcraft:tunnel_bore": 1
+   }
+  }
+ },
  "era_2_ferro": {
   "alem_aether": {
    "n": 27,
@@ -3211,6 +5457,2365 @@
    }
   }
  },
+ "era_3_mana": {
+  "aldeia": {
+   "n": 24,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar A universidade terminou a Aldeia": 1
+   }
+  },
+  "armazem_que_pensa": {
+   "n": 4,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O armazém responde quando eu chamo": 1
+   }
+  },
+  "calamidade": {
+   "n": 34,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:sa_rank": 1
+   }
+  },
+  "cidade": {
+   "n": 25,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:minecolonies/colony_population_75": 1
+   }
+  },
+  "companhia": {
+   "n": 27,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/army_30": 1
+   }
+  },
+  "coracao": {
+   "n": 2,
+   "p": {
+    "bolsa": 3,
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item soberania:coracao_do_reino": 1
+   }
+  },
+  "despertar": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:higher_form": 1
+   }
+  },
+  "dois_gigantes": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:enchanted_golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Dois gigantes no chão": 1
+   }
+  },
+  "dragao": {
+   "n": 19,
+   "p": {
+    "item minecraft:shulker_box": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecraft:end/kill_dragon": 1
+   }
+  },
+  "duas_escolas": {
+   "n": 3,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Duas escolas de pé": 1
+   }
+  },
+  "duas_fronteiras": {
+   "n": 5,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Duas bandeiras fincadas longe de casa": 1
+   }
+  },
+  "encantador": {
+   "n": 26,
+   "p": {
+    "item minecraft:lapis_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:production/build_enchanter": 1
+   }
+  },
+  "esc_alquimia": {
+   "n": 15,
+   "p": {
+    "item minecraft:lapis_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item theurgy:reformation_target_pedestal": 2,
+    "item theurgy:sulfuric_flux_emitter": 1
+   }
+  },
+  "esc_ars": {
+   "n": 10,
+   "p": {
+    "item ars_nouveau:source_gem": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item ars_nouveau:wilden_tribute": 1
+   }
+  },
+  "esc_bruxaria": {
+   "n": 14,
+   "p": {
+    "item minecraft:hay_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:willow_broom": 1
+   }
+  },
+  "esc_espiritos": {
+   "n": 12,
+   "p": {
+    "item minecraft:quartz_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:storage_controller": 1
+   }
+  },
+  "esc_pergaminho": {
+   "n": 11,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "mata irons_spellbooks:dead_king": 1
+   }
+  },
+  "esc_sangue": {
+   "n": 13,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco neovitae:neovitae/first_ritual": 1
+   }
+  },
+  "fim_do_crepusculo": {
+   "n": 22,
+   "p": {
+    "item minecraft:blue_ice": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_glacier": 1
+   }
+  },
+  "fossil": {
+   "n": 31,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_remnant": 1
+   }
+  },
+  "guardiao_ender": {
+   "n": 28,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_ender_guardian": 1
+   }
+  },
+  "ignis": {
+   "n": 29,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:blaze_rod": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_ignis": 1
+   }
+  },
+  "leviata": {
+   "n": 32,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:heart_of_the_sea": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_leviathan": 1
+   }
+  },
+  "luz_estelar": {
+   "n": 21,
+   "p": {
+    "item minecraft:amethyst_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco eternal_starlight:kill_golem": 1
+   }
+  },
+  "mana": {
+   "n": 1,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Que a mana cante": 1
+   }
+  },
+  "maquina_das_cavernas": {
+   "n": 30,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:netherite_scrap": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_harbinger": 1
+   }
+  },
+  "meteorito": {
+   "n": 16,
+   "p": {
+    "item minecraft:quartz": 2,
+    "xp": 1
+   },
+   "t": {
+    "item ae2:inscriber": 2,
+    "item ae2:smooth_sky_stone_block": 1
+   }
+  },
+  "monstro_a": {
+   "n": 33,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:a_rank": 1
+   }
+  },
+  "outro_lado": {
+   "n": 20,
+   "p": {
+    "item minecraft:echo_shard": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco deeperdarker:main/enter_otherside": 1
+   }
+  },
+  "porta": {
+   "n": 9,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Abrir a última porta": 1
+   }
+  },
+  "prefeitura_5": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:minecolonies/build_town_hall_5": 1
+   }
+  },
+  "rede_me": {
+   "n": 17,
+   "p": {
+    "item ae2:fluix_crystal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item ae2:controller": 1
+   }
+  },
+  "rede_refinada": {
+   "n": 18,
+   "p": {
+    "item refinedstorage:quartz_enriched_iron": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item refinedstorage:controller": 1
+   }
+  },
+  "sol_do_aether": {
+   "n": 23,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco aether:gold_dungeon": 1
+   }
+  }
+ },
+ "era_4_soberania": {
+  "alicerce": {
+   "n": 5,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O reino está de pé": 1
+   }
+  },
+  "ar_de_casa": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:oak_sapling": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:oxygen_distributor": 1
+   }
+  },
+  "arquimago": {
+   "n": 20,
+   "p": {
+    "bolsa": 3,
+    "item ars_nouveau:source_gem": 2,
+    "xp": 1
+   },
+   "t": {
+    "item ars_nouveau:archmage_spell_book": 1
+   }
+  },
+  "catastrofe": {
+   "n": 24,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:s_rank": 1
+   }
+  },
+  "cem_almas": {
+   "n": 4,
+   "p": {
+    "dadiva": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar A Prefeitura conta 100 moradores": 1
+   }
+  },
+  "despertado": {
+   "n": 22,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:dragon_breath": 2,
+    "xp": 1
+   },
+   "t": {
+    "item draconicevolution:awakened_draconium_block": 1
+   }
+  },
+  "draconico": {
+   "n": 21,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item draconicevolution:basic_crafting_injector": 2,
+    "item draconicevolution:crafting_core": 1
+   }
+  },
+  "escavadeira": {
+   "n": 8,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "item quarryplus:quarry": 1
+   }
+  },
+  "foguete": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:astronaut": 2,
+    "avanco ad_astra:tier_1_rocket": 1
+   }
+  },
+  "fonte_sem_fim": {
+   "n": 2,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Os baús enchem sem mim": 1
+   }
+  },
+  "fusao": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanismgenerators:fusion_reactor_controller": 1
+   }
+  },
+  "laser": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:glass": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:laser_drill": 2,
+    "item industrialforegoing:ore_laser_base": 1
+   }
+  },
+  "lua": {
+   "n": 14,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:end_rod": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:moon": 1
+   }
+  },
+  "marte": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:magma_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco ad_astra:mars": 1
+   }
+  },
+  "mineradora": {
+   "n": 10,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:digital_miner": 1
+   }
+  },
+  "oitenta_guardas": {
+   "n": 18,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:netherite_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/army_80": 1
+   }
+  },
+  "pesquisa_cidade": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar A universidade terminou a Cidade": 1
+   }
+  },
+  "plantar_minerio": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:wheat_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mysticalagriculture:infusion_altar": 1,
+    "item mysticalagriculture:infusion_pedestal": 2
+   }
+  },
+  "reator_reforcado": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item bigreactors:reinforced_reactorcontroller": 1
+   }
+  },
+  "simular": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hostilenetworks:deep_learner": 1,
+    "item hostilenetworks:sim_chamber": 2
+   }
+  },
+  "soberania": {
+   "n": 1,
+   "p": {
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Que o reino dure": 1
+   }
+  },
+  "sol_no_porao": {
+   "n": 3,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O reator está ligado e a cidade também": 1
+   }
+  },
+  "todos_os_gigantes": {
+   "n": 23,
+   "p": {
+    "dadiva": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_all_bosses": 1
+   }
+  },
+  "vila": {
+   "n": 17,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar A universidade terminou a Vila": 1
+   }
+  }
+ },
+ "escola_de_habilidades": {
+  "boneco": {
+   "n": 8,
+   "p": {
+    "item minecraft:hay_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "consome tensura:training_dummy": 1
+   }
+  },
+  "cajado": {
+   "n": 2,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:wanderful": 1
+   }
+  },
+  "calor": {
+   "n": 10,
+   "p": {
+    "item minecraft:magma_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensura:heat_resistance": 1
+   }
+  },
+  "dominar": {
+   "n": 11,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:master_skill": 1
+   }
+  },
+  "explosao": {
+   "n": 6,
+   "p": {
+    "item minecraft:tnt": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:explosion": 1
+   }
+  },
+  "flor": {
+   "n": 16,
+   "p": {
+    "item tensura:hipokute_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:hipokute_flower": 1
+   }
+  },
+  "grimorio": {
+   "n": 3,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:booked_on_magic": 1
+   }
+  },
+  "grimorio_a": {
+   "n": 4,
+   "p": {
+    "item tensura:high_quality_magic_crystal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:grimoire_a": 1
+   }
+  },
+  "hipokute": {
+   "n": 15,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:magic_seedy_place": 1
+   }
+  },
+  "manual": {
+   "n": 7,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:forbidden_manual": 1
+   }
+  },
+  "mesa": {
+   "n": 5,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:spellbinding_table": 1
+   }
+  },
+  "pocao": {
+   "n": 17,
+   "p": {
+    "item tensura:high_potion": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:good_as_new": 1
+   }
+  },
+  "sabio": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensura:sage": 1
+   }
+  },
+  "sentido": {
+   "n": 12,
+   "p": {
+    "item minecraft:ender_eye": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensura:magic_sense": 1
+   }
+  },
+  "tomo": {
+   "n": 1,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:youre_a_wizard": 1
+   }
+  },
+  "unica": {
+   "n": 14,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:master_unique_skill": 1
+   }
+  },
+  "veneno": {
+   "n": 9,
+   "p": {
+    "item minecraft:golden_apple": 3,
+    "item minecraft:milk_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensura:poison_resistance": 1
+   }
+  }
+ },
+ "espiritos_e_labirinto": {
+  "bencao": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item tensura:elemental_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:blessed_one": 1
+   }
+  },
+  "biomas": {
+   "n": 1,
+   "p": {
+    "item minecraft:map": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:otherworldly_biomes": 1
+   }
+  },
+  "colosso": {
+   "n": 10,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:spirit_protector": 1
+   }
+  },
+  "espirito_medio": {
+   "n": 7,
+   "p": {
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "espirito UNIDENTIFIED": 1
+   }
+  },
+  "feras": {
+   "n": 3,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:elemental_essence": 1
+   }
+  },
+  "floresta": {
+   "n": 2,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "bioma tensura:ancient_forest": 1
+   }
+  },
+  "fragmentos": {
+   "n": 4,
+   "p": {
+    "item tensura:element_core_empty": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:earth_elemental_shard": 1,
+    "item tensura:fire_elemental_shard": 2,
+    "item tensura:space_elemental_shard": 5,
+    "item tensura:water_elemental_shard": 3,
+    "item tensura:wind_elemental_shard": 4
+   }
+  },
+  "jardim": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:flowering_azalea": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:moss_block": 2,
+    "consome tensura:elemental_essence": 1
+   }
+  },
+  "labirinto": {
+   "n": 5,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:labyrinth": 1
+   }
+  },
+  "oracao": {
+   "n": 6,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:elementalist": 1
+   }
+  },
+  "preparo": {
+   "n": 9,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:ender_pearl": 2,
+    "item tensura:full_potion": 1
+   }
+  },
+  "teste": {
+   "n": 8,
+   "p": {
+    "item minecraft:totem_of_undying": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:just_a_test": 1
+   }
+  }
+ },
+ "ferramentas_e_forja": {
+  "acessorios": {
+   "n": 16,
+   "p": {
+    "item minecraft:redstone": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item buildinggadgets2:gadget_building": 1,
+    "item buildinggadgets2:gadget_copy_paste": 2,
+    "item charginggadgets:charging_station": 3
+   }
+  },
+  "azure": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:azure_electrum": 2,
+    "avanco silentgear:azure_silver": 1
+   }
+  },
+  "bigorna_de_pedra": {
+   "n": 1,
+   "p": {
+    "item minecraft:oak_log": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:stone_anvil": 1,
+    "avanco silentgear:template_board": 2
+   }
+  },
+  "carmesim": {
+   "n": 6,
+   "p": {
+    "item minecraft:blaze_powder": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:blaze_gold": 2,
+    "avanco silentgear:crimson_iron": 1,
+    "avanco silentgear:crimson_steel": 3
+   }
+  },
+  "carne": {
+   "n": 14,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "item productivemetalworks:meat_ingot": 1
+   }
+  },
+  "classificador": {
+   "n": 7,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:material_grader": 1
+   }
+  },
+  "fundicao": {
+   "n": 12,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item productivemetalworks:black_foundry_controller": 1,
+    "item productivemetalworks:black_foundry_drain": 3,
+    "item productivemetalworks:black_foundry_tank": 2,
+    "item productivemetalworks:liquid_heating_coil": 4
+   }
+  },
+  "gemas": {
+   "n": 10,
+   "p": {
+    "item minecraft:emerald": 2,
+    "xp": 1
+   },
+   "t": {
+    "item silentgems:chaos_essence": 1,
+    "item silentgems:ruby": 2
+   }
+  },
+  "grandes": {
+   "n": 4,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:big_job_tools": 1
+   }
+  },
+  "jetpack": {
+   "n": 18,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:feather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item ironjetpacks:jetpack": 1
+   }
+  },
+  "minerador_portatil": {
+   "n": 17,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item mininggadgets:mininggadget_simple": 1,
+    "item mininggadgets:modificationtable": 2
+   }
+  },
+  "moldes": {
+   "n": 13,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item productivemetalworks:casting_basin": 3,
+    "item productivemetalworks:casting_table": 2,
+    "item productivemetalworks:foundry_tap": 1,
+    "item productivemetalworks:ingot_cast": 4
+   }
+  },
+  "primeira_ferramenta": {
+   "n": 3,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:standard_tools": 1
+   }
+  },
+  "projeto": {
+   "n": 2,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:blueprint_paper": 1,
+    "item silentgear:blueprint_book": 2
+   }
+  },
+  "reciclador": {
+   "n": 8,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:salvager": 1
+   }
+  },
+  "refratario": {
+   "n": 11,
+   "p": {
+    "item minecraft:clay": 2,
+    "xp": 1
+   },
+   "t": {
+    "item productivemetalworks:fire_brick": 1
+   }
+  },
+  "reparo": {
+   "n": 5,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco silentgear:repair_kit": 1
+   }
+  },
+  "vara": {
+   "n": 15,
+   "p": {
+    "item minecraft:stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco constructionstick:iron_stick": 1
+   }
+  }
+ },
+ "forja_magica": {
+  "adamantita": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:adamantite": 1
+   }
+  },
+  "arma_que_come": {
+   "n": 14,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:high_magisteel_long_sword": 1
+   }
+  },
+  "bancada": {
+   "n": 11,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:smithing_bench": 1
+   }
+  },
+  "esquema": {
+   "n": 12,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:start_smithing": 1
+   }
+  },
+  "fornalha": {
+   "n": 1,
+   "p": {
+    "item tensura:magic_ore_shard": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:better_smelter": 1
+   }
+  },
+  "forno_mithril": {
+   "n": 8,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:even_better_smelter": 1
+   }
+  },
+  "forno_oricalco": {
+   "n": 10,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:best_smelter": 1
+   }
+  },
+  "infinito": {
+   "n": 20,
+   "p": {
+    "bolsa": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:infinity_cores": 1
+   }
+  },
+  "magipedra_inferior": {
+   "n": 3,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:low_magisteel": 1
+   }
+  },
+  "magipedra_pura": {
+   "n": 5,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:pure_magisteel": 1
+   }
+  },
+  "magipedra_superior": {
+   "n": 4,
+   "p": {
+    "item tensura:magic_ore_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:high_magisteel": 1
+   }
+  },
+  "minerio": {
+   "n": 2,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:magic_ore": 1
+   }
+  },
+  "mithril": {
+   "n": 7,
+   "p": {
+    "item tensura:silver_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:mithril": 1
+   }
+  },
+  "motor": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:no_no_square": 1
+   }
+  },
+  "nucleo": {
+   "n": 19,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:element_core_empty": 1
+   }
+  },
+  "oricalco": {
+   "n": 9,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:orichalcum": 1
+   }
+  },
+  "pedra_magica": {
+   "n": 13,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:magic_stone": 1
+   }
+  },
+  "prata": {
+   "n": 6,
+   "p": {
+    "item minecraft:bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:acquire_silverware": 1
+   }
+  },
+  "sapatos": {
+   "n": 21,
+   "p": {
+    "item minecraft:feather": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:believe_to_fly": 1
+   }
+  },
+  "sela": {
+   "n": 18,
+   "p": {
+    "item minecraft:lead": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:monster_rider": 1
+   }
+  },
+  "todos_esquemas": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:anvil": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:master_smith": 1
+   }
+  }
+ },
+ "grandes_cacadas_1": {
+  "arsenal": {
+   "n": 2,
+   "p": {
+    "item minecraft:arrow": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:golden_apple": 2,
+    "item tensura:high_potion": 1
+   }
+  },
+  "gelatina": {
+   "n": 5,
+   "p": {
+    "item minecraft:slime_block": 2,
+    "item tensura:slime_core": 3,
+    "xp": 1
+   },
+   "t": {
+    "consome tensura:slime_chunk": 1
+   }
+  },
+  "ifrit": {
+   "n": 12,
+   "p": {
+    "dadiva": 3,
+    "item tensura:element_core_fire": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:conqueror_of_flames": 1
+   }
+  },
+  "lorde": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:cooked_porkchop": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata tensura:orc_lord": 1
+   }
+  },
+  "memorial": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:bookshelf": 1,
+    "consome minecraft:lectern": 2
+   }
+  },
+  "orc_desastre": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:eat_or_be_eaten": 1
+   }
+  },
+  "povo_orc": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item soberania:selo_de_vassalagem": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:bread": 1
+   }
+  },
+  "preparo_orc": {
+   "n": 7,
+   "p": {
+    "item tensura_boss_structure:orc_disaster_temple_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:high_potion": 2,
+    "item tensura:pure_magisteel_ingot": 1
+   }
+  },
+  "preparo_shizu": {
+   "n": 10,
+   "p": {
+    "item minecraft:water_bucket": 3,
+    "item tensura_boss_structure:shizhu_school_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensura:heat_resistance": 1
+   }
+  },
+  "preparo_slime": {
+   "n": 3,
+   "p": {
+    "item tensura_boss_structure:slime_king_summon": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Escolhi um campo bem longe da vila": 1
+   }
+  },
+  "quadro": {
+   "n": 1,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Pendurei na parede da Prefeitura": 1
+   }
+  },
+  "shizu": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata tensura:shizu": 1
+   }
+  },
+  "slime": {
+   "n": 4,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:slime_ball": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata tensura:supermassive_slime": 1
+   }
+  }
+ },
+ "guerra_e_muralhas": {
+  "academia": {
+   "n": 4,
+   "p": {
+    "item minecraft:shield": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/build_combat_academy": 1
+   }
+  },
+  "arquearia": {
+   "n": 5,
+   "p": {
+    "item minecraft:arrow": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/build_archery": 1
+   }
+  },
+  "bandeira": {
+   "n": 1,
+   "p": {
+    "item minecraft:arrow": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item minecolonies:banner_rally_guards": 1
+   }
+  },
+  "cameras": {
+   "n": 9,
+   "p": {
+    "item minecraft:glass": 2,
+    "xp": 1
+   },
+   "t": {
+    "item securitycraft:camera_monitor": 2,
+    "item securitycraft:security_camera": 1
+   }
+  },
+  "campo": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mffs:projector": 1,
+    "item mffs:scale_module": 3,
+    "item mffs:sphere_mode": 2
+   }
+  },
+  "cracha": {
+   "n": 13,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mffs:biometric_identifier": 1,
+    "item mffs:id_card": 2
+   }
+  },
+  "espolio": {
+   "n": 2,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecolonies:ancienttome": 1
+   }
+  },
+  "forja_das_almas": {
+   "n": 14,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:find_soul_black_smith": 1
+   }
+  },
+  "fortron": {
+   "n": 11,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mffs:coercion_deriver": 1,
+    "item mffs:fortron_capacitor": 2
+   }
+  },
+  "golem": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:kill_ender_golem": 1
+   }
+  },
+  "guarnicao": {
+   "n": 6,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/build_all_barracks_towers": 1
+   }
+  },
+  "prisao": {
+   "n": 15,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco cataclysm:find_frosted_prison": 1
+   }
+  },
+  "reforcar": {
+   "n": 7,
+   "p": {
+    "item minecraft:stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "item securitycraft:universal_block_reinforcer_lvl1": 1
+   }
+  },
+  "senha": {
+   "n": 8,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item securitycraft:keypad_door_item": 1
+   }
+  },
+  "sentinelas": {
+   "n": 10,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item securitycraft:sentry": 1
+   }
+  },
+  "torres_do_quartel": {
+   "n": 3,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco minecolonies:military/build_barracks_tower": 1
+   }
+  }
+ },
+ "industrial_foregoing": {
+  "abate": {
+   "n": 10,
+   "p": {
+    "item minecraft:slime_ball": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:mob_slaughter_factory": 1
+   }
+  },
+  "almas": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:echo_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoingsouls:soul_laser_base": 1,
+    "item industrialforegoingsouls:soul_surge": 2
+   }
+  },
+  "aprisionar": {
+   "n": 13,
+   "p": {
+    "item minecraft:lead": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:mob_imprisonment_tool": 1
+   }
+  },
+  "biocombustivel": {
+   "n": 6,
+   "p": {
+    "item minecraft:sugar_cane": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:biofuel_generator": 2,
+    "item industrialforegoing:bioreactor": 1
+   }
+  },
+  "borracha": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:dryrubber": 2,
+    "item industrialforegoing:latex_processing_unit": 1
+   }
+  },
+  "brocas": {
+   "n": 16,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:fluid_laser_base": 2,
+    "item industrialforegoing:laser_drill": 1
+   }
+  },
+  "dissolucao": {
+   "n": 4,
+   "p": {
+    "item industrialforegoing:plastic": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:dissolution_chamber": 1,
+    "item industrialforegoing:machine_frame_simple": 2
+   }
+  },
+  "encantos": {
+   "n": 14,
+   "p": {
+    "item minecraft:book": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:enchantment_applicator": 2,
+    "item industrialforegoing:enchantment_extractor": 1
+   }
+  },
+  "esgoto": {
+   "n": 7,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:plant_fertilizer": 3,
+    "item industrialforegoing:sewage_composter": 2,
+    "item industrialforegoing:sewer": 1
+   }
+  },
+  "esmagador": {
+   "n": 12,
+   "p": {
+    "item minecraft:bone": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:mob_crusher": 1
+   }
+  },
+  "eter": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:machine_frame_supreme": 2,
+    "item industrialforegoing:stasis_chamber": 1
+   }
+  },
+  "extrator": {
+   "n": 1,
+   "p": {
+    "item minecraft:dark_oak_log": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:fluid_extractor": 1,
+    "item industrialforegoing:machine_frame_pity": 2
+   }
+  },
+  "hidroponia": {
+   "n": 8,
+   "p": {
+    "item minecraft:water_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:hydroponic_bed": 1
+   }
+  },
+  "infinito": {
+   "n": 18,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:infinity_drill": 1
+   }
+  },
+  "pedra": {
+   "n": 15,
+   "p": {
+    "item minecraft:stone_bricks": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:material_stonework_factory": 1
+   }
+  },
+  "plantar": {
+   "n": 5,
+   "p": {
+    "item minecraft:wheat_seeds": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:plant_gatherer": 2,
+    "item industrialforegoing:plant_sower": 1
+   }
+  },
+  "plastico": {
+   "n": 3,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:plastic": 1
+   }
+  },
+  "rancho": {
+   "n": 9,
+   "p": {
+    "item minecraft:wheat": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:animal_baby_separator": 3,
+    "item industrialforegoing:animal_feeder": 2,
+    "item industrialforegoing:animal_rancher": 1
+   }
+  },
+  "reator_micelial": {
+   "n": 20,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:mycelial_reactor": 1
+   }
+  },
+  "slime_rosa": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:netherite_scrap": 2,
+    "xp": 1
+   },
+   "t": {
+    "item industrialforegoing:machine_frame_advanced": 2,
+    "item industrialforegoing:pink_slime_ingot": 1
+   }
+  }
+ },
+ "inferno_e_cacadas_2": {
+  "amigo_do_rei": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item tensura:gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "existencia REPUTATION": 1
+   }
+  },
+  "arco_iris": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "item tensura:daemon_core": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:rainbow_in_hell": 1
+   }
+  },
+  "arena": {
+   "n": 10,
+   "p": {
+    "bolsa": 3,
+    "item tensura:slime_core": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_neb:monster_ruler": 1
+   }
+  },
+  "arquidemonio": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item tensura:daemon_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata tensura:arch_daemon": 1
+   }
+  },
+  "carrion": {
+   "n": 12,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_neb:lion_king": 1
+   }
+  },
+  "charybdis": {
+   "n": 18,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:ruler_of_the_skies": 1
+   }
+  },
+  "corpo": {
+   "n": 5,
+   "p": {
+    "item tensura:magic_stone": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:build_body": 1
+   }
+  },
+  "couraca": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:elytra": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:charybdis_scalemail_chestplate": 1
+   }
+  },
+  "embaixada": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:lodestone": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:polished_blackstone_bricks": 1,
+    "consome minecraft:soul_lantern": 2
+   }
+  },
+  "essencia": {
+   "n": 4,
+   "p": {
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:daemon_essence": 1
+   }
+  },
+  "gazel": {
+   "n": 16,
+   "p": {
+    "dadiva": 3,
+    "item tensura:orichalcum_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:hero_king": 1
+   }
+  },
+  "hinata": {
+   "n": 14,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:enchanted_golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:great_saint_of_the_west": 1
+   }
+  },
+  "inferno": {
+   "n": 2,
+   "p": {
+    "item minecraft:fire_charge": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:hell": 1
+   }
+  },
+  "portao": {
+   "n": 1,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "estrutura tensura:hell/hell_gate": 1
+   }
+  },
+  "preparo_charybdis": {
+   "n": 17,
+   "p": {
+    "item minecraft:arrow": 2,
+    "item tensura:high_potion": 3,
+    "xp": 1
+   },
+   "t": {
+    "marcar Achei a caverna e saí na ponta dos pés": 1
+   }
+  },
+  "preparo_feras": {
+   "n": 11,
+   "p": {
+    "item tensura_boss_structure:beast_kingdom_of_eurazania_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "item tensura:high_potion": 2,
+    "item tensura:pure_magisteel_ingot": 1
+   }
+  },
+  "preparo_hinata": {
+   "n": 13,
+   "p": {
+    "item tensura_boss_structure:hinata_church_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:totem_of_undying": 2,
+    "item tensura:full_potion": 1
+   }
+  },
+  "subdito": {
+   "n": 6,
+   "p": {
+    "bolsa": 3,
+    "item soberania:selo_de_vassalagem": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:hella_cool": 1
+   }
+  },
+  "turismo": {
+   "n": 3,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:map": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:unholy_tourism": 1
+   }
+  }
+ },
+ "irons_spells": {
+  "bigorna": {
+   "n": 14,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:arcane_anvil": 1
+   }
+  },
+  "bussola": {
+   "n": 19,
+   "p": {
+    "item minecraft:lantern": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco irons_spellbooks:irons_spellbooks/enter_catacombs": 2,
+    "item irons_spellbooks:wayward_compass": 1
+   }
+  },
+  "cajado": {
+   "n": 4,
+   "p": {
+    "item minecraft:amethyst_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:graybeard_staff": 1
+   }
+  },
+  "caldeirao": {
+   "n": 12,
+   "p": {
+    "item minecraft:glass_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco irons_spellbooks:irons_spellbooks/ink_root": 2,
+    "item irons_spellbooks:alchemist_cauldron": 1
+   }
+  },
+  "convocador": {
+   "n": 21,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:netherite_scrap": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:cinderous_soulcaller": 1,
+    "mata irons_spellbooks:fire_boss": 2
+   }
+  },
+  "diario": {
+   "n": 3,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco irons_spellbooks:irons_spellbooks/spell_book_equip": 2,
+    "item irons_spellbooks:copper_spell_book": 1
+   }
+  },
+  "escola": {
+   "n": 15,
+   "p": {
+    "item irons_spellbooks:shriving_stone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:wizard_chestplate": 1
+   }
+  },
+  "essencia_de_cinzas": {
+   "n": 11,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:cinder_essence": 1
+   }
+  },
+  "forja": {
+   "n": 10,
+   "p": {
+    "item irons_spellbooks:divine_pearl": 2,
+    "item minecraft:paper": 3,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:scroll_forge": 1
+   }
+  },
+  "joalheria": {
+   "n": 18,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_jewelry:jewelcrafting_guide": 2,
+    "item irons_jewelry:jewelcrafting_station": 1
+   }
+  },
+  "livro_de_aprendiz": {
+   "n": 9,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:gold_spell_book": 1
+   }
+  },
+  "livro_encantado": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:diamond_spell_book": 1
+   }
+  },
+  "mago_errante": {
+   "n": 5,
+   "p": {
+    "item minecraft:leather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:wandering_magician_boots": 4,
+    "item irons_spellbooks:wandering_magician_chestplate": 2,
+    "item irons_spellbooks:wandering_magician_helmet": 1,
+    "item irons_spellbooks:wandering_magician_leggings": 3
+   }
+  },
+  "mesa_de_inscricao": {
+   "n": 2,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:inscription_table": 1
+   }
+  },
+  "mithril": {
+   "n": 16,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:mithril_ingot": 1
+   }
+  },
+  "orbe_de_melhoria": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:upgrade_orb": 1
+   }
+  },
+  "pergaminho": {
+   "n": 1,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:scroll": 1
+   }
+  },
+  "rei_morto": {
+   "n": 20,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata irons_spellbooks:dead_king": 1
+   }
+  },
+  "tecido": {
+   "n": 8,
+   "p": {
+    "item irons_spellbooks:arcane_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:magic_cloth": 1
+   }
+  },
+  "tomo_de_ferro": {
+   "n": 6,
+   "p": {
+    "item minecraft:chain": 2,
+    "xp": 1
+   },
+   "t": {
+    "item irons_spellbooks:iron_spell_book": 1
+   }
+  },
+  "torres": {
+   "n": 7,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "mata irons_spellbooks:pyromancer": 1
+   }
+  }
+ },
  "manual": {
   "arrumacao": {
    "n": 16,
@@ -3479,6 +8084,528 @@
    }
   }
  },
+ "mekanism": {
+  "aco": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:alloy_infused": 2,
+    "item mekanism:ingot_steel": 1
+   }
+  },
+  "antimateria": {
+   "n": 26,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mekanism:antimatter": 1
+   }
+  },
+  "caixa": {
+   "n": 7,
+   "p": {
+    "item minecraft:chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:cardboard_box": 1
+   }
+  },
+  "carcaca": {
+   "n": 3,
+   "p": {
+    "item minecraft:redstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:basic_control_circuit": 1,
+    "item mekanism:steel_casing": 2
+   }
+  },
+  "configurador": {
+   "n": 4,
+   "p": {
+    "item mekanism:basic_universal_cable": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:configurator": 1
+   }
+  },
+  "desintegrador": {
+   "n": 17,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:atomic_disassembler": 1
+   }
+  },
+  "dobrar": {
+   "n": 9,
+   "p": {
+    "item minecraft:raw_iron_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:crusher": 3,
+    "item mekanism:energized_smelter": 2,
+    "item mekanism:enrichment_chamber": 1
+   }
+  },
+  "fabrica": {
+   "n": 5,
+   "p": {
+    "item mekanism:alloy_infused": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco mekanism:factory": 1
+   }
+  },
+  "fissao": {
+   "n": 21,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:water_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanismgenerators:control_rod_assembly": 3,
+    "item mekanismgenerators:fission_fuel_assembly": 2,
+    "item mekanismgenerators:fission_reactor_casing": 1
+   }
+  },
+  "infusor": {
+   "n": 1,
+   "p": {
+    "item mekanism:ingot_osmium": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:metallurgic_infuser": 1
+   }
+  },
+  "jetpack": {
+   "n": 19,
+   "p": {
+    "item minecraft:firework_rocket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:jetpack": 1
+   }
+  },
+  "liga_atomica": {
+   "n": 16,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:alloy_atomic": 1,
+    "item mekanism:ultimate_control_circuit": 2
+   }
+  },
+  "liga_reforcada": {
+   "n": 14,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:alloy_reinforced": 1,
+    "item mekanism:elite_control_circuit": 2
+   }
+  },
+  "mekasuit": {
+   "n": 25,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:netherite_scrap": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:mekasuit_bodyarmor": 2,
+    "item mekanism:modification_station": 1
+   }
+  },
+  "melhorias": {
+   "n": 6,
+   "p": {
+    "item minecraft:glass": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:upgrade_energy": 2,
+    "item mekanism:upgrade_speed": 1
+   }
+  },
+  "obsidiana_refinada": {
+   "n": 15,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:ingot_refined_obsidian": 1,
+    "item mekanism:osmium_compressor": 2
+   }
+  },
+  "oiq": {
+   "n": 20,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:qio_dashboard": 2,
+    "item mekanism:qio_drive_array": 1,
+    "item mekanism:qio_drive_base": 3
+   }
+  },
+  "polonio": {
+   "n": 24,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:glowstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mekanism:polonium": 1
+   }
+  },
+  "quadruplicar": {
+   "n": 12,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:raw_gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:chemical_infuser": 2,
+    "item mekanism:chemical_injection_chamber": 1
+   }
+  },
+  "quintuplicar": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:raw_iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:chemical_crystallizer": 3,
+    "item mekanism:chemical_dissolution_chamber": 1,
+    "item mekanism:chemical_washer": 2
+   }
+  },
+  "separador": {
+   "n": 10,
+   "p": {
+    "item mekanism:basic_pressurized_tube": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:electrolytic_separator": 1
+   }
+  },
+  "serraria": {
+   "n": 8,
+   "p": {
+    "item minecraft:oak_log": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:precision_sawmill": 1
+   }
+  },
+  "teleportador": {
+   "n": 18,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:teleporter": 1,
+    "item mekanism:teleporter_frame": 2
+   }
+  },
+  "traje_amarelo": {
+   "n": 22,
+   "p": {
+    "item mekanism:radioactive_waste_barrel": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco mekanism:radiation_prevention": 1,
+    "item mekanism:geiger_counter": 2
+   }
+  },
+  "triplicar": {
+   "n": 11,
+   "p": {
+    "item minecraft:raw_gold_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item mekanism:purification_chamber": 1
+   }
+  },
+  "turbina": {
+   "n": 23,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:copper_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item mekanismgenerators:rotational_complex": 3,
+    "item mekanismgenerators:turbine_blade": 2,
+    "item mekanismgenerators:turbine_rotor": 1
+   }
+  }
+ },
+ "natureza_e_bruxaria": {
+  "alegria": {
+   "n": 12,
+   "p": {
+    "item minecraft:apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:token_joy": 1
+   }
+  },
+  "almofariz": {
+   "n": 18,
+   "p": {
+    "item minecraft:sunflower": 2,
+    "xp": 1
+   },
+   "t": {
+    "item rootsclassic:mortar": 1,
+    "item rootsclassic:pestle": 2,
+    "item rootsclassic:spell_powder": 3
+   }
+  },
+  "altar_de_conjuracao": {
+   "n": 20,
+   "p": {
+    "item minecraft:lapis_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item rootsclassic:altar": 1,
+    "item rootsclassic:brazier": 2,
+    "item rootsclassic:mundane_standing_stone": 3
+   }
+  },
+  "altar_natural": {
+   "n": 13,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:infused_iron": 2,
+    "item naturesaura:nature_altar": 1
+   }
+  },
+  "bagageiro": {
+   "n": 8,
+   "p": {
+    "item minecraft:leather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:small_satchel": 1
+   }
+  },
+  "cache": {
+   "n": 15,
+   "p": {
+    "item minecraft:stone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:aura_cache": 1
+   }
+  },
+  "cajado": {
+   "n": 19,
+   "p": {
+    "item minecraft:glowstone_dust": 3,
+    "item minecraft:redstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item rootsclassic:imbuer": 1,
+    "item rootsclassic:staff": 2
+   }
+  },
+  "caldeirao": {
+   "n": 3,
+   "p": {
+    "item minecraft:magma_block": 3,
+    "item minecraft:water_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:mixing_cauldron": 1
+   }
+  },
+  "casa_limpa": {
+   "n": 4,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:dried_sage_bundle": 2,
+    "item hexerei:sage_burning_plate": 1
+   }
+  },
+  "corvo": {
+   "n": 5,
+   "p": {
+    "item minecraft:melon_seeds": 2,
+    "item minecraft:pumpkin_seeds": 3,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:seed_mixture": 1,
+    "marcar Domestiquei um corvo": 2
+   }
+  },
+  "folha_de_ouro": {
+   "n": 9,
+   "p": {
+    "item minecraft:gold_nugget": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:gold_leaf": 1
+   }
+  },
+  "muda_antiga": {
+   "n": 14,
+   "p": {
+    "item minecraft:dandelion": 2,
+    "item minecraft:poppy": 3,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:ancient_sapling": 1
+   }
+  },
+  "oferenda": {
+   "n": 16,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:offering_table": 1,
+    "item naturesaura:sky_ingot": 2
+   }
+  },
+  "olho": {
+   "n": 11,
+   "p": {
+    "item minecraft:oak_sapling": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:eye": 1
+   }
+  },
+  "pantano": {
+   "n": 2,
+   "p": {
+    "item minecraft:lily_pad": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:mandrake_root": 2,
+    "item hexerei:willow_log": 1
+   }
+  },
+  "raiz_antiga": {
+   "n": 17,
+   "p": {
+    "item minecraft:wheat_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "item rootsclassic:old_root": 1,
+    "item rootsclassic:runic_tablet": 2
+   }
+  },
+  "ritual_da_floresta": {
+   "n": 10,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturesaura:gold_powder": 2,
+    "item naturesaura:wood_stand": 1
+   }
+  },
+  "salvia": {
+   "n": 1,
+   "p": {
+    "item minecraft:candle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:book_of_shadows": 2,
+    "item hexerei:sage": 1
+   }
+  },
+  "sangue_de_bruxa": {
+   "n": 6,
+   "p": {
+    "item minecraft:glass_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:blood_bottle": 2,
+    "item hexerei:blood_sigil": 1
+   }
+  },
+  "vassoura": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:hay_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item hexerei:broom_brush": 2,
+    "item hexerei:willow_broom": 1
+   }
+  }
+ },
  "nomes_e_suditos": {
   "domador": {
    "n": 3,
@@ -3602,6 +8729,235 @@
    },
    "t": {
     "marcar Vou escolher com calma": 1
+   }
+  }
+ },
+ "occultism": {
+  "arvore": {
+   "n": 5,
+   "p": {
+    "item minecraft:oak_sapling": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:otherworld_ashes": 1
+   }
+  },
+  "atuador": {
+   "n": 21,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:storage_controller": 1
+   }
+  },
+  "dicionario": {
+   "n": 3,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:dictionary_of_spirits": 1
+   }
+  },
+  "djinni": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:skeleton_skull": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:chalk_light_gray": 1,
+    "item occultism:chalk_lime": 2
+   }
+  },
+  "familiar": {
+   "n": 14,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco occultism:occultism/familiar_greedy": 1
+   }
+  },
+  "fogo_espiritual": {
+   "n": 2,
+   "p": {
+    "item minecraft:andesite": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:otherstone": 1
+   }
+  },
+  "gema": {
+   "n": 4,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:spirit_attuned_gem": 1
+   }
+  },
+  "giz_amarelo": {
+   "n": 13,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:chalk_gold": 1
+   }
+  },
+  "giz_branco": {
+   "n": 6,
+   "p": {
+    "item minecraft:candle": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:chalk_white": 1
+   }
+  },
+  "giz_roxo": {
+   "n": 15,
+   "p": {
+    "item minecraft:end_stone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:chalk_purple": 1
+   }
+  },
+  "iesnio": {
+   "n": 19,
+   "p": {
+    "item minecraft:quartz": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:iesnium_ingot": 1,
+    "item occultism:iesnium_pickaxe": 2
+   }
+  },
+  "livro_foliot": {
+   "n": 9,
+   "p": {
+    "item minecraft:blue_dye": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:book_of_binding_bound_foliot": 1
+   }
+  },
+  "matriz": {
+   "n": 20,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:dimensional_matrix": 1
+   }
+  },
+  "oculos": {
+   "n": 16,
+   "p": {
+    "item minecraft:leather": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:otherworld_goggles": 1
+   }
+  },
+  "picareta": {
+   "n": 18,
+   "p": {
+    "item minecraft:stick": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:infused_pickaxe": 1
+   }
+  },
+  "poco": {
+   "n": 22,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:hopper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:dimensional_mineshaft": 1,
+    "item occultism:miner_foliot_unspecialized": 2
+   }
+  },
+  "primeiro_ritual": {
+   "n": 10,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco occultism:occultism/summon_foliot_crusher": 1
+   }
+  },
+  "sonho": {
+   "n": 1,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:datura": 1
+   }
+  },
+  "tigela_dourada": {
+   "n": 8,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:golden_sacrificial_bowl": 1
+   }
+  },
+  "tigelas": {
+   "n": 7,
+   "p": {
+    "item minecraft:copper_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item occultism:sacrificial_bowl": 1
+   }
+  },
+  "transportador": {
+   "n": 11,
+   "p": {
+    "item minecraft:chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco occultism:occultism/summon_foliot_transport_items": 1
+   }
+  },
+  "zelador": {
+   "n": 12,
+   "p": {
+    "item minecraft:hopper": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco occultism:occultism/summon_foliot_cleaner": 1
    }
   }
  },
@@ -4205,6 +9561,2351 @@
    },
    "t": {
     "avanco minecolonies:minecolonies/colony_population_25": 1
+   }
+  }
+ },
+ "oritech": {
+  "acelerador": {
+   "n": 20,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:accelerator_controller": 1,
+    "item oritech:accelerator_motor": 3,
+    "item oritech:accelerator_ring": 2
+   }
+  },
+  "aumentacao": {
+   "n": 17,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:augment_application_block": 1,
+    "item oritech:simple_augment_station": 2
+   }
+  },
+  "centrifuga": {
+   "n": 7,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:carbon_fibre_strands": 2,
+    "item oritech:centrifuge_block": 1
+   }
+  },
+  "complementos": {
+   "n": 9,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:machine_efficiency_addon": 2,
+    "item oritech:machine_speed_addon": 1
+   }
+  },
+  "cortador": {
+   "n": 12,
+   "p": {
+    "item minecraft:oak_sapling": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:treefeller_block": 1
+   }
+  },
+  "destruidor": {
+   "n": 13,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:destroyer_block": 1,
+    "item oritech:machine_frame_block": 2
+   }
+  },
+  "exotraje": {
+   "n": 11,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:exo_boots": 4,
+    "item oritech:exo_chestplate": 2,
+    "item oritech:exo_helmet": 1,
+    "item oritech:exo_leggings": 3
+   }
+  },
+  "extrator": {
+   "n": 16,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:raw_iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:deep_drill_block": 1
+   }
+  },
+  "forja_atomica": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:atomic_forge_block": 1,
+    "item oritech:processing_unit": 2
+   }
+  },
+  "fragmentos": {
+   "n": 8,
+   "p": {
+    "item minecraft:raw_gold": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:fragment_forge_block": 1
+   }
+  },
+  "fundicao": {
+   "n": 6,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:adamant_ingot": 2,
+    "item oritech:foundry_block": 1
+   }
+  },
+  "gerador": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:basic_generator_block": 1
+   }
+  },
+  "laser": {
+   "n": 14,
+   "p": {
+    "item minecraft:amethyst_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:laser_arm_block": 1,
+    "item oritech:target_designator": 2
+   }
+  },
+  "montadora": {
+   "n": 5,
+   "p": {
+    "item minecraft:redstone": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:assembler_block": 1
+   }
+  },
+  "motor": {
+   "n": 1,
+   "p": {
+    "item minecraft:copper_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:magnetic_coil": 2,
+    "item oritech:motor": 1
+   }
+  },
+  "motosserra": {
+   "n": 10,
+   "p": {
+    "item minecraft:oak_log": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:chainsaw": 2,
+    "item oritech:hand_drill": 1
+   }
+  },
+  "nucleo": {
+   "n": 4,
+   "p": {
+    "item minecraft:oak_planks": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:machine_core_1": 1
+   }
+  },
+  "porto": {
+   "n": 18,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:drone_port_block": 1
+   }
+  },
+  "pulverizador": {
+   "n": 3,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:pulverizer_block": 1
+   }
+  },
+  "reator": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:water_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item oritech:reactor_controller": 1,
+    "item oritech:reactor_rod": 2,
+    "item oritech:reactor_vent": 3
+   }
+  }
+ },
+ "outras_vidas": {
+  "alto_pixie": {
+   "n": 55,
+   "p": {
+    "item minecraft:spore_blossom": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:high_pixie": 1
+   }
+  },
+  "anao_ferreiro": {
+   "n": 40,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:dwarf": 1
+   }
+  },
+  "anjo": {
+   "n": 18,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:lesser_angel": 1
+   }
+  },
+  "anjo_maior": {
+   "n": 19,
+   "p": {
+    "item minecraft:glowstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:greater_angel": 1
+   }
+  },
+  "besouro": {
+   "n": 56,
+   "p": {
+    "item minecraft:honey_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:insect": 1
+   }
+  },
+  "dragonia": {
+   "n": 38,
+   "p": {
+    "item minecraft:cooked_porkchop": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:lesser_dragonia": 1
+   }
+  },
+  "dragonia_media": {
+   "n": 39,
+   "p": {
+    "item minecraft:fire_charge": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:middle_dragonia": 1
+   }
+  },
+  "dragonoide": {
+   "n": 28,
+   "p": {
+    "item minecraft:cooked_mutton": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:dragonoid": 1
+   }
+  },
+  "dragonoide_verdadeiro": {
+   "n": 29,
+   "p": {
+    "item minecraft:dragon_head": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:true_dragonoid": 1
+   }
+  },
+  "elemental": {
+   "n": 16,
+   "p": {
+    "item minecraft:magma_cream": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:lesser_elemental": 1
+   }
+  },
+  "elemental_medio": {
+   "n": 17,
+   "p": {
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:medium_elemental": 1
+   }
+  },
+  "errante": {
+   "n": 30,
+   "p": {
+    "item minecraft:bamboo": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mortal_cultivation:wastelander_race": 1
+   }
+  },
+  "espectro": {
+   "n": 4,
+   "p": {
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:wight": 1
+   }
+  },
+  "esquecido": {
+   "n": 22,
+   "p": {
+    "item minecraft:writable_book": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:forgotten": 1
+   }
+  },
+  "fada": {
+   "n": 42,
+   "p": {
+    "item minecraft:honey_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca trarcane:lesser_fairy": 1
+   }
+  },
+  "fada_cresce": {
+   "n": 43,
+   "p": {
+    "item minecraft:glow_berries": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca trarcane:fairy": 1
+   }
+  },
+  "fantasma": {
+   "n": 20,
+   "p": {
+    "item minecraft:phantom_membrane": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:phantom": 1
+   }
+  },
+  "fatuo": {
+   "n": 50,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:wispfolk": 1
+   }
+  },
+  "fatuo_vendaval": {
+   "n": 51,
+   "p": {
+    "item minecraft:wind_charge": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:gale_wisp": 1
+   }
+  },
+  "fera_de_alma": {
+   "n": 53,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:soul_beast": 1
+   }
+  },
+  "flugel": {
+   "n": 34,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:flugel": 1
+   }
+  },
+  "flugel_superior": {
+   "n": 35,
+   "p": {
+    "item minecraft:bookshelf": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:higher_flugel": 1
+   }
+  },
+  "fundacao": {
+   "n": 31,
+   "p": {
+    "item minecraft:ghast_tear": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mortal_cultivation:foundation_establishment_race": 1
+   }
+  },
+  "genasi": {
+   "n": 44,
+   "p": {
+    "item minecraft:prismarine_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca trarcane:genasi": 1
+   }
+  },
+  "genasi_elemento": {
+   "n": 45,
+   "p": {
+    "item minecraft:heart_of_the_sea": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "gigante": {
+   "n": 6,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:giant": 1
+   }
+  },
+  "gigante_antigo": {
+   "n": 7,
+   "p": {
+    "item minecraft:ancient_debris": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:ancient_giant": 1
+   }
+  },
+  "guinchador": {
+   "n": 11,
+   "p": {
+    "item minecraft:echo_shard": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "harpia": {
+   "n": 2,
+   "p": {
+    "item minecraft:feather": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:harpy": 1
+   }
+  },
+  "insectar": {
+   "n": 57,
+   "p": {
+    "item minecraft:honey_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:insectar": 1
+   }
+  },
+  "inseto": {
+   "n": 12,
+   "p": {
+    "item minecraft:honey_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:insect": 1
+   }
+  },
+  "inseto_escolhe": {
+   "n": 13,
+   "p": {
+    "item minecraft:honeycomb": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "kobold": {
+   "n": 48,
+   "p": {
+    "item minecraft:raw_gold": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:kobold": 1
+   }
+  },
+  "kobold_comerciante": {
+   "n": 49,
+   "p": {
+    "item tensura:silver_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:kobold_trader": 1
+   }
+  },
+  "lobo": {
+   "n": 14,
+   "p": {
+    "item minecraft:beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:direwolf": 1
+   }
+  },
+  "lobo_presa": {
+   "n": 15,
+   "p": {
+    "item minecraft:cooked_mutton": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "macaco": {
+   "n": 32,
+   "p": {
+    "item minecraft:melon_slice": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mortal_cultivation:monkey_race": 1
+   }
+  },
+  "macaco_espiritual": {
+   "n": 33,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mortal_cultivation:spirit_monkey_race": 1
+   }
+  },
+  "maquina": {
+   "n": 36,
+   "p": {
+    "item minecraft:redstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:machine": 1
+   }
+  },
+  "maquina_funcao": {
+   "n": 37,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "nii": {
+   "n": 41,
+   "p": {
+    "item minecraft:anvil": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tennogamenolife:nii_tiruvirugu": 1
+   }
+  },
+  "oficial": {
+   "n": 21,
+   "p": {
+    "item minecraft:iron_sword": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:field_officer": 1
+   }
+  },
+  "pixie": {
+   "n": 54,
+   "p": {
+    "item minecraft:flowering_azalea": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:pixie": 1
+   }
+  },
+  "rainha_harpia": {
+   "n": 3,
+   "p": {
+    "item minecraft:phantom_membrane": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:harpy_queen": 1
+   }
+  },
+  "raposa": {
+   "n": 52,
+   "p": {
+    "item minecraft:sweet_berries": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca stextras:mystic_fox": 1
+   }
+  },
+  "rei_espectro": {
+   "n": 5,
+   "p": {
+    "item minecraft:wither_skeleton_skull": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura:wight_king": 1
+   }
+  },
+  "remanescente": {
+   "n": 23,
+   "p": {
+    "item minecraft:name_tag": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:remnant": 1
+   }
+  },
+  "restrito": {
+   "n": 24,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:restricted_human": 1
+   }
+  },
+  "santo_restrito": {
+   "n": 25,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:restricted_saint": 1
+   }
+  },
+  "taratect": {
+   "n": 8,
+   "p": {
+    "item minecraft:string": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca tensura_kumodesu:small_lesser_taratect": 1
+   }
+  },
+  "taratect_cresce": {
+   "n": 9,
+   "p": {
+    "item minecraft:fermented_spider_eye": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "tiefling": {
+   "n": 46,
+   "p": {
+    "item minecraft:nether_wart": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca trarcane:tiefling": 1
+   }
+  },
+  "tiefling_linhagem": {
+   "n": 47,
+   "p": {
+    "item minecraft:magma_cream": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  },
+  "verme": {
+   "n": 10,
+   "p": {
+    "item minecraft:sculk": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:sculk_worm": 1
+   }
+  },
+  "vitrine": {
+   "n": 1,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Olhei todas as placas": 1
+   }
+  },
+  "wyrm": {
+   "n": 26,
+   "p": {
+    "item minecraft:salmon": 2,
+    "xp": 1
+   },
+   "t": {
+    "raca mysticism:attuned_wyrm": 1
+   }
+  },
+  "wyrm_escolhe": {
+   "n": 27,
+   "p": {
+    "item minecraft:blue_ice": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:grow_spurt": 1
+   }
+  }
+ },
+ "pneumaticcraft": {
+  "amadron": {
+   "n": 10,
+   "p": {
+    "item minecraft:emerald": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:amadron_tablet": 1,
+    "item pneumaticcraft:pcb_blueprint": 2
+   }
+  },
+  "armadura": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:pneumatic_armor": 1
+   }
+  },
+  "britadeira": {
+   "n": 17,
+   "p": {
+    "item pneumaticcraft:drill_bit_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:jackhammer": 1
+   }
+  },
+  "camara": {
+   "n": 3,
+   "p": {
+    "item pneumaticcraft:pressure_chamber_glass": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:pressure_chamber": 1
+   }
+  },
+  "carga": {
+   "n": 4,
+   "p": {
+    "item minecraft:redstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:pneumatic_wrench_charged": 2,
+    "item pneumaticcraft:charging_station": 1
+   }
+  },
+  "circuito": {
+   "n": 12,
+   "p": {
+    "item pneumaticcraft:plastic": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:printed_circuit_board": 1
+   }
+  },
+  "compressor": {
+   "n": 2,
+   "p": {
+    "item minecraft:coal_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:air_compressor": 1,
+    "item pneumaticcraft:pressure_tube": 2,
+    "item pneumaticcraft:safety_tube_module": 3
+   }
+  },
+  "drones_prontos": {
+   "n": 14,
+   "p": {
+    "item minecraft:wheat_seeds": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:harvesting_drone": 1
+   }
+  },
+  "elevador": {
+   "n": 18,
+   "p": {
+    "item minecraft:smooth_stone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:elevator_base": 1,
+    "item pneumaticcraft:elevator_caller": 2
+   }
+  },
+  "explosao": {
+   "n": 1,
+   "p": {
+    "item minecraft:tnt": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:ingot_iron_compressed": 1
+   }
+  },
+  "fluxo": {
+   "n": 5,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:flux_compressor": 1
+   }
+  },
+  "logistica": {
+   "n": 15,
+   "p": {
+    "item minecraft:chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:logistics_drone": 1,
+    "item pneumaticcraft:logistics_frame_requester": 2
+   }
+  },
+  "lubrificante": {
+   "n": 9,
+   "p": {
+    "item minecraft:sugar": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:speed_upgrade": 1
+   }
+  },
+  "luz_uv": {
+   "n": 11,
+   "p": {
+    "item minecraft:redstone_lamp": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:etching_tank": 2,
+    "item pneumaticcraft:unassembled_pcb": 3,
+    "item pneumaticcraft:uv_light_box": 1
+   }
+  },
+  "montagem": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:assembly_controller": 1,
+    "item pneumaticcraft:advanced_pressure_tube": 2
+   }
+  },
+  "petroleo": {
+   "n": 6,
+   "p": {
+    "item minecraft:bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:oil_bucket": 1
+   }
+  },
+  "plastico": {
+   "n": 8,
+   "p": {
+    "item minecraft:coal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:plastic": 2,
+    "item pneumaticcraft:thermopneumatic_processing_plant": 1
+   }
+  },
+  "programar": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item pneumaticcraft:programming_puzzle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:program_drone": 2,
+    "item pneumaticcraft:programmer": 1
+   }
+  },
+  "refinaria": {
+   "n": 7,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco pneumaticcraft:refinery": 1
+   }
+  },
+  "sentinela": {
+   "n": 20,
+   "p": {
+    "item pneumaticcraft:gun_ammo": 2,
+    "xp": 1
+   },
+   "t": {
+    "item pneumaticcraft:sentry_turret": 1
+   }
+  }
+ },
+ "reliquias": {
+  "anjo": {
+   "n": 14,
+   "p": {
+    "item minecraft:glass_pane": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:angelheart_vial": 1
+   }
+  },
+  "artefato": {
+   "n": 1,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco artifacts:amateur_archaeologist": 1
+   }
+  },
+  "artefato_na_mesa": {
+   "n": 3,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco artifacts:adventurous_eater": 1
+   }
+  },
+  "cajados": {
+   "n": 12,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:ender_staff": 1,
+    "item reliquary:wraith_node": 2
+   }
+  },
+  "constelacao": {
+   "n": 4,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "marcar Pesquisei uma habilidade de relíquia": 1
+   }
+  },
+  "coracao_amarelo": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item bhc:yellow_heart_canister": 1
+   }
+  },
+  "coracao_azul": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:enchanted_golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item bhc:blue_heart_canister": 2,
+    "item bhc:green_heart_canister": 1
+   }
+  },
+  "lagrima": {
+   "n": 11,
+   "p": {
+    "item minecraft:lapis_lazuli": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:void_tear": 1
+   }
+  },
+  "midas": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:glowstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:midas_touchstone": 1
+   }
+  },
+  "mimico": {
+   "n": 2,
+   "p": {
+    "item minecraft:chest": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco artifacts:chest_slayer": 1
+   }
+  },
+  "moeda": {
+   "n": 10,
+   "p": {
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:fortune_coin": 1
+   }
+  },
+  "partes": {
+   "n": 9,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:bat_wing": 2,
+    "item reliquary:nebulous_heart": 1,
+    "item reliquary:slime_pearl": 3
+   }
+  },
+  "pistola": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:gunpowder": 2,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:handgun": 1
+   }
+  },
+  "recipiente": {
+   "n": 6,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item bhc:heart_amulet": 2,
+    "item bhc:red_heart_canister": 1
+   }
+  },
+  "subir_reliquia": {
+   "n": 5,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "marcar Melhorei uma habilidade com pontos": 1
+   }
+  },
+  "tocha": {
+   "n": 13,
+   "p": {
+    "item minecraft:blaze_rod": 2,
+    "xp": 1
+   },
+   "t": {
+    "item reliquary:interdiction_torch": 1
+   }
+  }
+ },
+ "ruinas_da_superficie": {
+  "aviario": {
+   "n": 19,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ender_pearl": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_aviary": 1
+   }
+  },
+  "bandidos": {
+   "n": 12,
+   "p": {
+    "item minecraft:emerald": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_bandit_towers": 1
+   }
+  },
+  "bussola": {
+   "n": 1,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "item explorerscompass:explorerscompass": 1
+   }
+  },
+  "bussola_da_natureza": {
+   "n": 2,
+   "p": {
+    "item minecraft:oak_sapling": 2,
+    "xp": 1
+   },
+   "t": {
+    "item naturescompass:naturescompass": 1
+   }
+  },
+  "calabouco": {
+   "n": 8,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "estrutura dungeoncrawl:dungeon": 1
+   }
+  },
+  "catacumba": {
+   "n": 5,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdungeons:zombie_dungeon": 1
+   }
+  },
+  "caverna_de_aranhas": {
+   "n": 6,
+   "p": {
+    "item minecraft:cobweb": 3,
+    "item minecraft:milk_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdungeons:spider_dungeon": 1
+   }
+  },
+  "cavernas_vivas": {
+   "n": 9,
+   "p": {
+    "item minecraft:packed_ice": 2,
+    "item minecraft:sandstone": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco yungscavebiomes:frosted_caves": 1,
+    "avanco yungscavebiomes:lost_caves": 2
+   }
+  },
+  "cidade_ardente": {
+   "n": 18,
+   "p": {
+    "item minecraft:magma_cream": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco repurposed_structures:city_nether": 1
+   }
+  },
+  "coliseu": {
+   "n": 13,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_coliseum": 1
+   }
+  },
+  "farao": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:gold_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdeserttemples:temple_clear": 1
+   }
+  },
+  "fortaleza_morta": {
+   "n": 7,
+   "p": {
+    "item minecraft:arrow": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdungeons:skeleton_dungeon": 1
+   }
+  },
+  "forte": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:totem_of_undying": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_illager_fort": 1
+   }
+  },
+  "kayra": {
+   "n": 17,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_keep_kayra": 1
+   }
+  },
+  "navio": {
+   "n": 14,
+   "p": {
+    "item minecraft:heart_of_the_sea": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_undead_pirate_ship": 1
+   }
+  },
+  "obelisco": {
+   "n": 3,
+   "p": {
+    "item waystones:warp_scroll": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item waystones:return_scroll": 2,
+    "item waystones:waystone": 1
+   }
+  },
+  "sala_de_monstros": {
+   "n": 4,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdungeons:small_dungeon": 1
+   }
+  },
+  "shiraz": {
+   "n": 16,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco dungeons_arise:find_shiraz_palace": 1
+   }
+  },
+  "tumba": {
+   "n": 10,
+   "p": {
+    "item minecraft:sandstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco betterdeserttemples:temple_entry": 1
+   }
+  }
+ },
+ "sangue_e_sombra": {
+  "adaga": {
+   "n": 14,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco neovitae:neovitae/spiritus": 2,
+    "item neovitae:throwing_dagger": 1
+   }
+  },
+  "adivinhador": {
+   "n": 20,
+   "p": {
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:ritual_diviner": 1
+   }
+  },
+  "altar": {
+   "n": 1,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:ara_vitae": 1
+   }
+  },
+  "arvore_morta": {
+   "n": 29,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:dark_stick": 2,
+    "item evilcraft:undead_sapling": 1
+   }
+  },
+  "caixa_eterna": {
+   "n": 32,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco evilcraft:closure": 1
+   }
+  },
+  "cristal_ativacao": {
+   "n": 19,
+   "p": {
+    "item minecraft:lava_bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:activation_crystal_weak": 1
+   }
+  },
+  "escriba": {
+   "n": 11,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:arcane_scribe_tool": 1
+   }
+  },
+  "espada_senciente": {
+   "n": 17,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:sentient_sword": 1
+   }
+  },
+  "extrator": {
+   "n": 24,
+   "p": {
+    "item minecraft:iron_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:blood_extractor": 1
+   }
+  },
+  "forja_do_inferno": {
+   "n": 15,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:hellfire_forge": 1
+   }
+  },
+  "fragmentos": {
+   "n": 27,
+   "p": {
+    "item minecraft:flint_and_steel": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:hardened_blood_shard": 1
+   }
+  },
+  "gema_de_poder": {
+   "n": 26,
+   "p": {
+    "item evilcraft:dark_gem": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:dark_power_gem": 1
+   }
+  },
+  "gema_espirito": {
+   "n": 16,
+   "p": {
+    "item minecraft:lapis_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:spiritus_gem_petty": 1
+   }
+  },
+  "gema_sombria": {
+   "n": 22,
+   "p": {
+    "item minecraft:iron_pickaxe": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:dark_gem": 1
+   }
+  },
+  "infusor": {
+   "n": 28,
+   "p": {
+    "bolsa": 3,
+    "item evilcraft:dark_gem": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:blood_infuser": 1
+   }
+  },
+  "livro_das_trevas": {
+   "n": 23,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco evilcraft:evil_source": 1
+   }
+  },
+  "nivel_dois": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:gold_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:blood_orb_magician": 1
+   }
+  },
+  "orbe": {
+   "n": 2,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:blood_orb_weak": 1
+   }
+  },
+  "orbe_discipulo": {
+   "n": 7,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:blood_orb_apprentice": 1
+   }
+  },
+  "pedestal": {
+   "n": 30,
+   "p": {
+    "item minecraft:hopper": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:sanguinary_pedestal_0": 1,
+    "item evilcraft:spiked_plate": 2
+   }
+  },
+  "pedras_de_ritual": {
+   "n": 18,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:master_ritual_stone": 2,
+    "item neovitae:ritual_stone": 1
+   }
+  },
+  "primeiro_ritual": {
+   "n": 21,
+   "p": {
+    "dadiva": 3,
+    "item tensura:medium_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco neovitae:neovitae/first_ritual": 1
+   }
+  },
+  "runas": {
+   "n": 5,
+   "p": {
+    "item minecraft:redstone_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:rune_blank": 1
+   }
+  },
+  "runas_uteis": {
+   "n": 6,
+   "p": {
+    "item minecraft:sugar": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:rune_sacrifice_self": 2,
+    "item neovitae:rune_speed": 1
+   }
+  },
+  "sangrar": {
+   "n": 3,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Enchi a minha Alma com o orbe no altar": 1
+   }
+  },
+  "selo_agua": {
+   "n": 13,
+   "p": {
+    "item minecraft:sponge": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:sigil_water": 1
+   }
+  },
+  "selo_divinacao": {
+   "n": 12,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:sigil_divination": 1
+   }
+  },
+  "tabula_da_vida": {
+   "n": 10,
+   "p": {
+    "item minecraft:redstone": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:tabula_vitae": 1
+   }
+  },
+  "tabula_rasa": {
+   "n": 4,
+   "p": {
+    "item minecraft:deepslate": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:tabula_rasa": 1
+   }
+  },
+  "tabula_robusta": {
+   "n": 8,
+   "p": {
+    "item minecraft:obsidian": 2,
+    "xp": 1
+   },
+   "t": {
+    "item neovitae:tabula_robur": 1
+   }
+  },
+  "tanque": {
+   "n": 25,
+   "p": {
+    "item minecraft:glass": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:dark_tank": 1
+   }
+  },
+  "vinganca": {
+   "n": 31,
+   "p": {
+    "item evilcraft:dark_gem_crushed": 2,
+    "xp": 1
+   },
+   "t": {
+    "item evilcraft:vengeance_ring": 1
+   }
+  }
+ },
+ "semente_e_ovo": {
+  "almas_metade": {
+   "n": 5,
+   "p": {
+    "item tensura:high_quality_magic_crystal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "existencia SOUL": 1
+   }
+  },
+  "almas_mil": {
+   "n": 4,
+   "p": {
+    "item minecraft:soul_lantern": 2,
+    "xp": 1
+   },
+   "t": {
+    "existencia SOUL": 1
+   }
+  },
+  "almas_todas": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:totem_of_undying": 2,
+    "xp": 1
+   },
+   "t": {
+    "existencia SOUL": 1
+   }
+  },
+  "cem_mil": {
+   "n": 1,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:sa_rank": 1
+   }
+  },
+  "cinco_maiores": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item tensura:elemental_essence": 2,
+    "xp": 1
+   },
+   "t": {
+    "espirito EARTH": 1,
+    "espirito FLAME": 2,
+    "espirito SPACE": 5,
+    "espirito WATER": 3,
+    "espirito WIND": 4
+   }
+  },
+  "corte": {
+   "n": 6,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Eles estão nomeados e a trinta blocos de mim": 1
+   }
+  },
+  "desperto": {
+   "n": 13,
+   "p": {
+    "dadiva": 3,
+    "item tensura:gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:higher_form": 1
+   }
+  },
+  "encruzilhada": {
+   "n": 2,
+   "p": {
+    "item minecraft:ender_eye": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Já vi o meu alinhamento no painel": 1
+   }
+  },
+  "feriado": {
+   "n": 14,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:jukebox": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:cake": 1,
+    "consome minecraft:firework_rocket": 2
+   }
+  },
+  "heroi": {
+   "n": 12,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "desperta HERO": 1
+   }
+  },
+  "lorde_demonio": {
+   "n": 8,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "desperta DEMON_LORD": 1
+   }
+  },
+  "ovo": {
+   "n": 10,
+   "p": {
+    "item minecraft:egg": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "desperta HERO_EGG": 1
+   }
+  },
+  "rank_s": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:s_rank": 1
+   }
+  },
+  "rival": {
+   "n": 11,
+   "p": {
+    "item tensura_boss_structure:beast_kingdom_of_eurazania_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:totem_of_undying": 2,
+    "item tensura:full_potion": 1
+   }
+  },
+  "semente": {
+   "n": 3,
+   "p": {
+    "item tensura:daemon_essence": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "desperta DEMON_LORD_SEED": 1
+   }
+  }
+ },
+ "soberano": {
+  "calamidade": {
+   "n": 1,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:ss_rank": 1
+   }
+  },
+  "diretor": {
+   "n": 4,
+   "p": {
+    "dadiva": 3,
+    "item tensura:stellar_gold_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_guild:false_alliance": 1
+   }
+  },
+  "forma_final": {
+   "n": 2,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:nether_star": 2,
+    "xp": 1
+   },
+   "t": {
+    "desperta FINAL_RACE": 1
+   }
+  },
+  "metal_divino": {
+   "n": 3,
+   "p": {
+    "dadiva": 3,
+    "item tensura:pure_magisteel_ingot": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura:hihiirokane": 1
+   }
+  },
+  "mordomo": {
+   "n": 7,
+   "p": {
+    "dadiva": 3,
+    "item tensura:daemon_core": 2,
+    "xp": 1
+   },
+   "t": {
+    "mata tno_tensura_extras:diablo": 1
+   }
+  },
+  "preparo_noite": {
+   "n": 5,
+   "p": {
+    "item tensura_boss_structure:night_rose_map": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:totem_of_undying": 2,
+    "item tensura:full_potion": 1
+   }
+  },
+  "rainha": {
+   "n": 6,
+   "p": {
+    "dadiva": 3,
+    "item tensura:high_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco tensura_neb:queen_of_nightmares": 1
+   }
+  },
+  "soberano": {
+   "n": 9,
+   "p": {
+    "dadiva": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Este mundo sabe quem eu sou": 1
+   }
+  },
+  "trono": {
+   "n": 8,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:red_banner": 2,
+    "xp": 1
+   },
+   "t": {
+    "consome minecraft:gold_block": 1,
+    "consome minecraft:red_carpet": 3,
+    "consome tensura:pure_magisteel_block": 2
+   }
+  }
+ },
+ "twilight_forest": {
+  "carneiro": {
+   "n": 4,
+   "p": {
+    "item minecraft:white_wool": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:quest_ram": 1
+   }
+  },
+  "cavaleiros": {
+   "n": 10,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:iron_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_knights": 2,
+    "avanco twilightforest:progress_trophy_pedestal": 1
+   }
+  },
+  "cetro": {
+   "n": 6,
+   "p": {
+    "item minecraft:ender_pearl": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_lich": 1
+   }
+  },
+  "cinzas": {
+   "n": 16,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_troll": 1,
+    "avanco twilightforest:progression_end": 2
+   }
+  },
+  "colinas": {
+   "n": 3,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:hill1": 1,
+    "avanco twilightforest:hill3": 2
+   }
+  },
+  "feijao": {
+   "n": 15,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:beanstalk": 1,
+    "avanco twilightforest:giants": 2
+   }
+  },
+  "hidra": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:fire_charge": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_hydra": 1
+   }
+  },
+  "ieti": {
+   "n": 12,
+   "p": {
+    "item minecraft:packed_ice": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_yeti": 1
+   }
+  },
+  "labirinto": {
+   "n": 7,
+   "p": {
+    "item minecraft:mushroom_stew": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_labyrinth": 1
+   }
+  },
+  "madeira_ferro": {
+   "n": 2,
+   "p": {
+    "item minecraft:raw_iron": 2,
+    "xp": 1
+   },
+   "t": {
+    "item twilightforest:ironwood_ingot": 1
+   }
+  },
+  "mapa": {
+   "n": 1,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:magic_map": 1
+   }
+  },
+  "naga": {
+   "n": 5,
+   "p": {
+    "item minecraft:leather": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:naga_armors": 1
+   }
+  },
+  "planalto": {
+   "n": 14,
+   "p": {
+    "dadiva": 3,
+    "item minecraft:diamond_block": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_merge": 1
+   }
+  },
+  "quebra_labirinto": {
+   "n": 8,
+   "p": {
+    "item minecraft:diamond": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:mazebreaker": 1
+   }
+  },
+  "rainha": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:blue_ice": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_glacier": 1
+   }
+  },
+  "ur_ghast": {
+   "n": 11,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:ghast_tear": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco twilightforest:progress_ur_ghast": 1
+   }
+  }
+ },
+ "undergarden": {
+  "arsenal": {
+   "n": 9,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/forgotten_ingot": 1,
+    "item undergarden:forgotten_pickaxe": 2
+   }
+  },
+  "boixinho": {
+   "n": 3,
+   "p": {
+    "item minecraft:bucket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/catch_gwibling": 1
+   }
+  },
+  "catacumbas": {
+   "n": 7,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/catacombs": 1,
+    "avanco undergarden:undergarden/cloggrum_battleaxe": 2
+   }
+  },
+  "chegada": {
+   "n": 1,
+   "p": {
+    "item minecraft:torch": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/shoot_slingshot": 2,
+    "avanco undergarden:undergarden/slingshot": 1
+   }
+  },
+  "cidadaos": {
+   "n": 14,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:campfire": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/enter_denizen_camp": 1
+   }
+  },
+  "cura": {
+   "n": 12,
+   "p": {
+    "item minecraft:honey_bottle": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/cure_utheric_infection": 1
+   }
+  },
+  "guardiao": {
+   "n": 8,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/kill_forgotten_guardian": 1
+   }
+  },
+  "infusor": {
+   "n": 13,
+   "p": {
+    "bolsa": 3,
+    "item minecraft:diamond": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/craft_infuser": 1
+   }
+  },
+  "jerimum": {
+   "n": 2,
+   "p": {
+    "item minecraft:bone_meal": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/plant_gloomgourd": 1
+   }
+  },
+  "maquina": {
+   "n": 10,
+   "p": {
+    "item minecraft:iron_block": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/summon_minion": 1
+   }
+  },
+  "obstrumio": {
+   "n": 4,
+   "p": {
+    "item minecraft:coal": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/cloggrum_armor": 2,
+    "avanco undergarden:undergarden/mine_ore": 1
+   }
+  },
+  "pedrudo": {
+   "n": 5,
+   "p": {
+    "item minecraft:emerald": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/stoneborn_trade": 1
+   }
+  },
+  "profundezas": {
+   "n": 11,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "trouxa": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/enter_depths": 1
+   }
+  },
+  "tocha": {
+   "n": 6,
+   "p": {
+    "item minecraft:stick": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco undergarden:undergarden/kill_rotling": 1,
+    "avanco undergarden:undergarden/shard_torch": 2
    }
   }
  }

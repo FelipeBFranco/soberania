@@ -1,0 +1,554 @@
+titulo = "Era III — Mana"
+grupo = "eras"
+icone = "soberania:coracao_do_reino"
+ordem = 3
+prefixo = "40"
+era = 3
+laterais = "texto"
+
+# ── Fio principal ──
+[[q]]
+nome = "mana"
+ramo = "Fio principal"
+titulo = "【História】 Mana"
+sub = "O que o ferro empurra, a mana convence"
+texto = [
+  "As máquinas ficaram para trás do portão, trabalhando. Aqui dentro o ar pesa. Pedra responde, livro reclama, e a noite passou a ter opinião sobre você.",
+  "",
+  "São sete metas, na ordem que você quiser: o &bCoração do Reino&r, &bduas escolas de magia&r, &bum armazém que pensa&r, &bduas fronteiras&r, a &bPrefeitura 5&r, &bdois gigantes&r e o seu próprio &bdespertar&r.",
+]
+depende = ["era_2_ferro:porta"]
+tarefas = ["marcar Que a mana cante"]
+premios = ["xp 100", "item irons_spellbooks:arcane_essence 16"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "coracao"
+ramo = "Fio principal"
+titulo = "【História】 Coração do Reino"
+sub = "Agora ele bate sozinho"
+texto = [
+  "Duas &bPeças de Mestre&r, dois &bSigilos Arcanos&r, ouro nos cantos e, no meio, um &bCristal Mágico de Alta Qualidade&r, que só cai de monstros com 9.000 EP ou mais.",
+  "",
+  "É o ferreiro e o feiticeiro do reino trabalhando na mesma bancada pela primeira vez. Toda obra grande daqui para a frente começa com um destes.",
+  "",
+  "&7Dica: guarde os cristais altos. Você vai querer mais de um Coração, e o reino só tem um caçador: você.&r",
+]
+depende = ["mana"]
+tarefas = ["item soberania:coracao_do_reino"]
+premios = ["xp 200", "item tensura:medium_quality_magic_crystal 8", "bolsa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "duas_escolas"
+ramo = "Fio principal"
+titulo = "【Marco】 Duas escolas"
+sub = "Quem lê um livro só vira fanático"
+texto = [
+  "Leve &eduas escolas de magia&r até a meta delas, no ramo Escolas. Uma dá poder, duas dão escolha.",
+  "",
+  "Chame alguém do grupo para cuidar de cada uma. Reino em que só o rei faz magia para quando o rei dorme.",
+]
+depende = ["esc_ars", "esc_pergaminho", "esc_espiritos", "esc_sangue", "esc_bruxaria", "esc_alquimia"]
+minimo = 2
+tarefas = ["marcar Duas escolas de pé"]
+premios = ["xp 200", "item tensura:high_quality_magic_crystal 2", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "armazem_que_pensa"
+ramo = "Fio principal"
+titulo = "【Marco】 O armazém que pensa"
+sub = "Peça, e ele fabrica"
+texto = [
+  "Ponha de pé &euma rede digital&r, do Applied Energistics 2 ou do Refined Storage. As duas fazem o mesmo: guardam tudo num lugar só e &bfabricam sob encomenda&r.",
+  "",
+  "Ligue a rede ao Armazém da colônia e o Mensageiro para de pedir tijolo a você às três da manhã.",
+]
+depende = ["rede_me", "rede_refinada"]
+minimo = 1
+tarefas = ["marcar O armazém responde quando eu chamo"]
+premios = ["xp 200", "item minecraft:diamond 4", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "duas_fronteiras"
+ramo = "Fio principal"
+titulo = "【Marco】 Duas fronteiras"
+sub = "O mapa acabou. Você não."
+texto = [
+  "Complete &eduas fronteiras&r do ramo Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa.",
+  "",
+  "Leve um &bAtlas&r e uma Pedra de Warp. Voltar também é uma habilidade.",
+]
+depende = ["dragao", "outro_lado", "luz_estelar", "fim_do_crepusculo", "sol_do_aether"]
+minimo = 2
+tarefas = ["marcar Duas bandeiras fincadas longe de casa"]
+premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "prefeitura_5"
+ramo = "Fio principal"
+titulo = "【Marco】 Prefeitura 5"
+sub = "O último andar"
+texto = [
+  "Leve a &6Prefeitura&r ao nível 5, o último. A fronteira da colônia cresce, e a pesquisa &bCidade&r, a última de população, passa a depender só da universidade.",
+  "",
+  "É a maior obra do reino. Comece cedo e deixe o Construtor trabalhar enquanto você apanha de gigante.",
+]
+depende = ["cidade"]
+tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
+premios = ["xp 250", "ep 200", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "dois_gigantes"
+ramo = "Fio principal"
+titulo = "【Marco】 Dois gigantes"
+sub = "Eles tinham nome antes de você nascer"
+texto = [
+  "Derrote &edois gigantes&r do ramo Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali.",
+  "",
+  "&7Dica: nenhum deles pode ser duplicado nem chamado por máquina. Cada vitória é uma viagem.&r",
+]
+depende = ["guardiao_ender", "ignis", "maquina_das_cavernas", "fossil", "leviata"]
+minimo = 2
+tarefas = ["marcar Dois gigantes no chão"]
+premios = ["xp 250", "item minecraft:enchanted_golden_apple", "bolsa"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "despertar"
+ramo = "Fio principal"
+titulo = "【Marco】 Despertar"
+sub = "Todo mundo percebeu antes de você"
+texto = [
+  "Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão nos capítulos de Tensura.",
+  "",
+  "Quando acontecer, o reino sente junto. Quem estiver ao seu lado, e sob o seu nome, cresce com você.",
+  "",
+  "&7Dica: não faça isso sozinho num buraco. Desperte em casa, com os súditos por perto.&r",
+]
+depende = ["calamidade"]
+tarefas = ["avanco tensura:higher_form | Despertar como Lorde Demônio ou Herói"]
+premios = ["xp 300", "ep 500", "dadiva"]
+icone = "tensura:high_quality_magic_crystal"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "porta"
+ramo = "Fio principal"
+titulo = "【Marco】 Ninguém acima"
+sub = "Do outro lado só tem céu"
+texto = [
+  "Duas escolas, um armazém que responde, a cidade cheia, gigantes no chão e um nome que os espíritos repetem baixo.",
+  "",
+  "Feche as sete metas, cada uma no pé do seu ramo, e a &6Era IV: Soberania&r se abre:",
+  "- o &bCoração do Reino&r e &bduas escolas&r",
+  "- o &barmazém digital&r e &bduas fronteiras&r",
+  "- a &bPrefeitura 5&r, &bdois gigantes&r e o &bdespertar&r",
+  "",
+  "Daqui para a frente ninguém manda em você. Aproveite, e lembre que alguém vai precisar mandar.",
+]
+depende = ["coracao", "duas_escolas", "armazem_que_pensa", "duas_fronteiras", "prefeitura_5", "dois_gigantes", "despertar"]
+tarefas = ["marcar Abrir a última porta"]
+premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+forma = "gear"
+tamanho = 2.0
+
+# ── Escolas: duas bastam ──
+[[q]]
+nome = "esc_ars"
+ramo = "Escolas"
+titulo = "[Mana] Ars Nouveau: a Quimera"
+sub = "Três bichos, um rancor"
+texto = [
+  "A meta desta escola é o &bTributo de Wilden&r, que a &6Quimera&r deixa quando perde. Ela só vem se você chamar.",
+  "",
+  "Com o Tributo e um Coração do Reino, o &bLivro de Arquimago&r fica a uma bancada de distância.",
+]
+depende = ["mana", "ars_nouveau:quimera"]
+tarefas = ["item ars_nouveau:wilden_tribute"]
+sem_receita = "deixado pela Quimera Wilden"
+premios = ["xp 150", "item ars_nouveau:source_gem 16", "trouxa"]
+
+[[q]]
+nome = "esc_pergaminho"
+ramo = "Escolas"
+titulo = "[Mana] Iron's Spells: o Rei Morto"
+sub = "Ele ainda usa a coroa"
+texto = [
+  "Bússola Desviada na mão, luz na outra. Desça às &bCatacumbas&r e tire o &6Rei Morto&r do trono.",
+  "",
+  "É a prova de que os seus feitiços servem para alguma coisa além de assustar ovelha.",
+]
+depende = ["mana", "irons_spells:bussola"]
+tarefas = ["mata irons_spellbooks:dead_king"]
+premios = ["xp 150", "item irons_spellbooks:arcane_essence 16", "trouxa"]
+icone = "irons_spellbooks:necronomicon_spell_book"
+
+[[q]]
+nome = "esc_espiritos"
+ramo = "Escolas"
+titulo = "[Mana] Occultism: um Djinni no armazém"
+sub = "Empregado de outro mundo, ponto em dia"
+texto = [
+  "Vincule um Djinni a uma matriz e monte o &bAtuador de Armazenamento Dimensional&r. É o maior serviço que um espírito presta a um reino sem pedir a alma em troca.",
+]
+depende = ["mana", "occultism:djinni"]
+tarefas = ["item occultism:storage_controller"]
+premios = ["xp 150", "item minecraft:quartz_block 8", "trouxa"]
+
+[[q]]
+nome = "esc_sangue"
+ramo = "Escolas"
+titulo = "[Mana] Neo Vitae: o círculo aceso"
+sub = "Doeu, mas está funcionando"
+texto = [
+  "Suba o altar ao segundo anel, monte uma &bPedra de Ritual Mestra&r e acorde um ritual qualquer. A partir daí a sua essência trabalha enquanto você almoça.",
+]
+depende = ["mana", "sangue_e_sombra:nivel_dois"]
+tarefas = ["avanco neovitae:neovitae/first_ritual | Acordar um ritual"]
+premios = ["xp 150", "item minecraft:golden_apple 4", "trouxa"]
+icone = "neovitae:master_ritual_stone"
+
+[[q]]
+nome = "esc_bruxaria"
+ramo = "Escolas"
+titulo = "[Mana] Bruxaria: voo próprio"
+sub = "Sem asa, sem foguete, sem vergonha"
+texto = [
+  "Caldeirão, corvo e, no fim, uma &bVassoura de Salgueiro&r. A bruxa do reino é a primeira a chegar em qualquer incêndio, e não só porque às vezes foi ela.",
+]
+depende = ["mana", "natureza_e_bruxaria:caldeirao"]
+tarefas = ["item hexerei:willow_broom"]
+sem_receita = "Caldeirão de Mistura"
+premios = ["xp 150", "item minecraft:hay_block 8", "trouxa"]
+
+[[q]]
+nome = "esc_alquimia"
+ramo = "Escolas"
+titulo = "[Mana] Alquimia: o que sobra vira o que falta"
+sub = "Chumbo em ouro é conversa. Lápis em quartzo, não."
+texto = [
+  "Domine a espagíria até montar o &bArranjo de Reformação&r, que troca um material por outro do mesmo valor.",
+  "",
+  "O mercador do reino vai chorar. Ofereça a ele um emprego no laboratório.",
+]
+depende = ["mana", "alquimia_e_arcanos:incubadora"]
+tarefas = ["item theurgy:sulfuric_flux_emitter", "item theurgy:reformation_target_pedestal"]
+premios = ["xp 150", "item minecraft:lapis_block 4", "trouxa"]
+
+# ── Armazém digital: um basta ──
+[[q]]
+nome = "meteorito"
+ramo = "Armazém digital"
+titulo = "[Ferro] O que caiu do céu"
+sub = "Pedra do céu e moldes de graça"
+texto = [
+  "Ponha uma &ebússola&r no Carregador e ela vira a &bBússola de Meteoritos&r. Siga, cave e leve a &bPedra do Céu&r.",
+  "",
+  "No centro do meteorito há um bloco estranho. Quebre: dentro dele estão os &bmoldes&r que o Inscritor usa para fazer processadores.",
+  "",
+  "&7Dica: asse a Pedra do Céu para alisar. É a versão lisa que entra no Controlador.&r",
+]
+depende = ["mana", "armazem:rumo_ae2"]
+tarefas = ["item ae2:smooth_sky_stone_block 8", "item ae2:inscriber"]
+premios = ["xp 100", "item minecraft:quartz 32"]
+
+[[q]]
+nome = "rede_me"
+ramo = "Armazém digital"
+titulo = "[Ferro] Controlador ME"
+sub = "O cérebro cabe num bloco"
+texto = [
+  "Pedra do Céu lisa, cristais de &bFluix&r, um Processador de Engenharia e um &6Coração do Reino&r. Fluix se faz jogando quartzo, redstone e &bquartzo certus carregado&r na água.",
+  "",
+  "Ligue a energia, um &bGabinete ME&r com células e um &bTerminal&r. Cada aparelho gasta um canal, e o Controlador é quem os distribui.",
+  "",
+  "&7Dica: só o primeiro Controlador pede Coração. Os outros saem dele por uma receita barata.&r",
+]
+depende = ["meteorito", "coracao"]
+tarefas = ["item ae2:controller"]
+premios = ["xp 200", "item ae2:fluix_crystal 8", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "rede_refinada"
+ramo = "Armazém digital"
+titulo = "[Ferro] Controladora do Refined Storage"
+sub = "A mesma ideia, sem canais"
+texto = [
+  "Ferro enriquecido em quartzo, silício, um Processador Avançado, uma carcaça de máquina e um &6Coração do Reino&r.",
+  "",
+  "A rede é mais simples que a do AE2: cabo, unidade de disco, grade. Se ninguém do grupo quer fazer conta de canal, comece por aqui.",
+]
+depende = ["mana", "armazem:rumo_refined", "coracao"]
+tarefas = ["item refinedstorage:controller"]
+premios = ["xp 200", "item refinedstorage:quartz_enriched_iron 16", "trouxa"]
+forma = "hexagon"
+
+# ── Fronteiras: duas bastam ──
+[[q]]
+nome = "dragao"
+ramo = "Fronteiras"
+titulo = "[Mundo] O Fim"
+sub = "Doze olhos e uma dona de casa irritada"
+texto = [
+  "Ache a fortaleza, complete o portal com &eOlhos do End&r e derrube o &6Dragão do End&r.",
+  "",
+  "Além do ovo, ele deixa o que outros ofícios cobram: o &bCoração de Dragão&r das fusões dracônicas e a pele dos livros de feitiço mais caros.",
+]
+depende = ["mana"]
+tarefas = ["avanco minecraft:end/kill_dragon"]
+premios = ["xp 200", "item minecraft:shulker_box", "trouxa"]
+icone = "minecraft:dragon_head"
+opcional = true
+
+[[q]]
+nome = "outro_lado"
+ramo = "Fronteiras"
+titulo = "[Mundo] O Outro Lado"
+sub = "Abaixo da rocha-mãe tem gente"
+texto = [
+  "Nas &bCidades Ancestrais&r há uma moldura enorme que ninguém sabia para que servia. O &bCoração das profundezas&r, que o Defensor deixa ao morrer, acende.",
+  "",
+  "Do outro lado é tudo sculk e silêncio. Ande agachado, leve lã e não discuta com nada que não tenha olhos.",
+]
+depende = ["mana"]
+tarefas = ["avanco deeperdarker:main/enter_otherside | Entrar no Outro Lado"]
+premios = ["xp 200", "item minecraft:echo_shard 4", "trouxa"]
+icone = "deeperdarker:heart_of_the_deep"
+opcional = true
+
+[[q]]
+nome = "luz_estelar"
+ramo = "Fronteiras"
+titulo = "[Mundo] O Golem da Luz Estelar"
+sub = "Bata onde brilha"
+texto = [
+  "Passe pelo Guardião do Portal, entre em &bEternal Starlight&r e faça um &bOlho do Buscador&r com flores de luz estelar e uma pérola. Ele aponta para a forja onde dorme o &6Golem&r.",
+  "",
+  "Ele é duro enquanto os blocos de energia em volta estiverem ligados. Desligue antes de bater.",
+]
+depende = ["mana", "era_2_ferro:alem_estrelas"]
+tarefas = ["avanco eternal_starlight:kill_golem | Derrotar o Golem da Luz Estelar"]
+premios = ["xp 200", "item minecraft:amethyst_block 8", "trouxa"]
+icone = "eternal_starlight:seeking_eye"
+opcional = true
+
+[[q]]
+nome = "fim_do_crepusculo"
+ramo = "Fronteiras"
+titulo = "[Mundo] A Rainha da Neve"
+sub = "O palácio é lindo. A anfitriã, nem tanto."
+texto = [
+  "Na &bGeleira&r da Floresta do Crepúsculo há um palácio de gelo com cor de aurora. No topo dele, a &6Rainha da Neve&r.",
+  "",
+  "A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo da Floresta do Crepúsculo conta a ordem.",
+]
+depende = ["mana", "era_2_ferro:lich"]
+tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]
+premios = ["xp 250", "item minecraft:blue_ice 16", "trouxa"]
+icone = "minecraft:blue_ice"
+opcional = true
+
+[[q]]
+nome = "sol_do_aether"
+ramo = "Fronteiras"
+titulo = "[Mundo] O Espírito do Sol"
+sub = "Quem manda no dia de lá"
+texto = [
+  "Bronze, prata e ouro: as masmorras do &bAether&r se abrem nessa ordem, e a de ouro é a casa do &6Espírito do Sol&r.",
+  "",
+  "Vença e o céu do Aether, que vive num dia eterno, passa a ter noite. É raro um chefe entregar a chave do horário.",
+]
+depende = ["mana", "era_2_ferro:alem_aether"]
+tarefas = ["avanco aether:gold_dungeon | Vencer a masmorra de ouro"]
+premios = ["xp 250", "item minecraft:golden_apple 4", "trouxa"]
+icone = "aether:gold_dungeon_key"
+opcional = true
+
+# ── Colônia ──
+[[q]]
+nome = "aldeia"
+ramo = "Colônia"
+titulo = "[Reino] A pesquisa que abre a porta"
+sub = "Cem camas, no papel"
+texto = [
+  "A colônia trava em 50 moradores até a universidade terminar a pesquisa &bAldeia&r, que leva o limite a 100. Ela cobra 128 bifes assados e casas que somem nível.",
+  "",
+  "Suba as residências, encha o Refeitório e deixe o pesquisador trabalhar. Ele demora, mas não esquece.",
+]
+depende = ["mana", "oficios_da_colonia:cinquenta"]
+tarefas = ["marcar A universidade terminou a Aldeia"]
+premios = ["xp 100", "item minecraft:cooked_beef 64"]
+icone = "minecolonies:blockhutuniversity"
+
+[[q]]
+nome = "cidade"
+ramo = "Colônia"
+titulo = "[Reino] Setenta e cinco moradores"
+sub = "Já não dá para saber o nome de todos"
+texto = [
+  "Chegue a &675 cidadãos&r. Nesta altura cada ofício tem gente, e cada gente tem reclamação.",
+  "",
+  "Quase tudo aqui é conforto: comida variada, guarda por perto, casa boa. Cidadão feliz tem filho, e filho cresce e trabalha.",
+]
+depende = ["aldeia"]
+tarefas = ["avanco minecolonies:minecolonies/colony_population_75"]
+premios = ["xp 200", "item minecraft:golden_carrot 32", "trouxa"]
+icone = "minecolonies:blockhutcitizen"
+
+[[q]]
+nome = "encantador"
+ramo = "Colônia"
+titulo = "[Reino] A Torre do Feiticeiro"
+sub = "Mago com salário"
+texto = [
+  "Construa a &bTorre do Feiticeiro&r. Ele junta experiência das outras cabanas e devolve em livros encantados.",
+  "",
+  "É como se equipa um exército inteiro sem passar a semana numa Mesa de Encantamentos.",
+]
+depende = ["mana"]
+tarefas = ["avanco minecolonies:production/build_enchanter"]
+premios = ["xp 125", "item minecraft:lapis_block 4"]
+icone = "minecolonies:blockhutenchanter"
+opcional = true
+
+[[q]]
+nome = "companhia"
+ramo = "Colônia"
+titulo = "[Reino] Trinta espadas"
+sub = "Agora é um exército, sem aspas"
+texto = [
+  "Tenha &630 guardas&r empregados, entre torres, guaritas e quartel. As invasões crescem com a cidade, e trinta espadas é o mínimo para dormir tranquilo.",
+  "",
+  "&7Dica: o reino também precisa enterrar quem cai. Um Cemitério bem cuidado às vezes devolve um soldado.&r",
+]
+depende = ["cidade", "oficios_da_colonia:exercito"]
+tarefas = ["avanco minecolonies:military/army_30"]
+premios = ["xp 200", "item minecraft:iron_block 8", "trouxa"]
+icone = "minecolonies:banner_rally_guards"
+opcional = true
+
+# ── Gigantes: dois bastam ──
+[[q]]
+nome = "guardiao_ender"
+ramo = "Gigantes"
+titulo = "[Caçada] Guardião Ender"
+sub = "O Encerrador de Jornadas, no cartão de visita"
+texto = [
+  "Jogue um &bOlho do Vazio&r nas terras altas do End e siga até a &bCidadela Arruinada&r. Ele está na câmara do fundo, e não precisa ser chamado.",
+  "",
+  "Os golens do caminho são o aperitivo. Se já doeu, volte outro dia.",
+]
+depende = ["mana"]
+tarefas = ["avanco cataclysm:kill_ender_guardian"]
+premios = ["xp 250", "item minecraft:ender_pearl 16", "bolsa"]
+icone = "cataclysm:void_eye"
+opcional = true
+
+[[q]]
+nome = "ignis"
+ramo = "Gigantes"
+titulo = "[Caçada] Ignis"
+sub = "Campeão do Nether, invicto até ontem"
+texto = [
+  "Um &bOlho Flamejante&r leva à &bArena Ardente&r, nos ermos do Nether. Os revenants de lá soltam brasas: quatro viram &bCinzas Flamejantes&r.",
+  "",
+  "Ponha as cinzas no &bAltar de Fogo&r e saia da frente. O escudo dele quebra, o seu também.",
+]
+depende = ["mana"]
+tarefas = ["avanco cataclysm:kill_ignis"]
+premios = ["xp 250", "item minecraft:blaze_rod 16", "bolsa"]
+icone = "cataclysm:flame_eye"
+opcional = true
+
+[[q]]
+nome = "maquina_das_cavernas"
+ramo = "Gigantes"
+titulo = "[Caçada] A Máquina das Cavernas"
+sub = "Alguém deixou ligado"
+texto = [
+  "Com um &bOlho Mecânico&r, ache a &bFábrica Antiga&r debaixo da Superfície. A máquina no centro está dormindo, e só uma &eEstrela do Nether&r a acorda.",
+  "",
+  "Sim, você vai gastar um Wither para brigar com outro. Este tem mísseis.",
+]
+depende = ["mana"]
+tarefas = ["avanco cataclysm:kill_harbinger"]
+premios = ["xp 250", "item minecraft:netherite_scrap 4", "bolsa"]
+icone = "cataclysm:mech_eye"
+opcional = true
+
+[[q]]
+nome = "fossil"
+ramo = "Gigantes"
+titulo = "[Caçada] O Fóssil Ancestral"
+sub = "Arqueologia de contato"
+texto = [
+  "O &bOlho do Deserto&r aponta para a &bPirâmide Amaldiçoada&r. Escove a areia suspeita até achar o &bColar do Deserto&r e devolva ao dono, que está deitado ali perto.",
+  "",
+  "Ele é grande, é velho e acorda de mau humor.",
+]
+depende = ["mana"]
+tarefas = ["avanco cataclysm:kill_remnant"]
+premios = ["xp 250", "item minecraft:gold_block 4", "bolsa"]
+icone = "cataclysm:desert_eye"
+opcional = true
+
+[[q]]
+nome = "leviata"
+ramo = "Gigantes"
+titulo = "[Caçada] Leviatã"
+sub = "O oceano tem dono"
+texto = [
+  "Um &bOlho do Abismo&r leva à &bCidade Submersa&r, no fundo do mar. Deixe um &bSacrifício Abissal&r no altar mais fundo e respire enquanto dá.",
+  "",
+  "&7Dica: respiração e velocidade na água valem mais que armadura aqui. Quem luta parado vira petisco.&r",
+]
+depende = ["mana"]
+tarefas = ["avanco cataclysm:kill_leviathan"]
+premios = ["xp 300", "item minecraft:heart_of_the_sea", "bolsa"]
+icone = "cataclysm:abyss_eye"
+opcional = true
+
+# ── Você ──
+[[q]]
+nome = "monstro_a"
+ramo = "Você"
+titulo = "[Mana] Classe A"
+sub = "A guilda mudou de tom com você"
+texto = [
+  "Passe de &e10.000 EP&r. Neste patamar, aventureiros param de convidar você para missões e começam a escrever relatórios sobre você.",
+  "",
+  "É também quando os monstros que soltam &bCristal de Alta Qualidade&r viram caça, e não o contrário.",
+]
+depende = ["mana"]
+tarefas = ["avanco tensura:a_rank | Alcançar 10.000 EP"]
+premios = ["xp 150", "item tensura:medium_quality_magic_crystal 8", "trouxa"]
+icone = "minecraft:diamond_sword"
+
+[[q]]
+nome = "calamidade"
+ramo = "Você"
+titulo = "[Mana] Classe Calamidade"
+sub = "Agora é você que evacuam"
+texto = [
+  "Passe de &e100.000 EP&r. O mundo chama isso de &6Calamidade&r, e manda avisar as cidades vizinhas.",
+  "",
+  "Chefes, súditos nomeados e gigantes aceleram a conta. Caçar coelho, não.",
+]
+depende = ["monstro_a"]
+tarefas = ["avanco tensura:sa_rank | Alcançar 100.000 EP"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 4", "bolsa"]
+icone = "minecraft:netherite_sword"

@@ -1,0 +1,732 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight_forest"
+	group: "0A000000000000E2"
+	icon: {
+		id: "twilightforest:twilight_portal_miniature_structure"
+	}
+	id: "5400000000000000"
+	order_index: 51
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000118"]
+			description: [
+				"Pena de corvo, &bbagas-tocha&r e pó de pedra luminosa fazem o &bFoco&r. Com papel em volta, vira o &bMapa Mágico&r, que mostra &6onde está cada chefe&r."
+				""
+				"A floresta abre aos poucos: cada terra tem uma barreira, e quem a derruba é o chefe da terra anterior. O mapa mostra o caminho, não a permissão."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:magic_map"
+			}
+			id: "5400000001001000"
+			rewards: [
+				{
+					id: "5400000003001001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5400000003001002"
+					item: { count: 16, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Um corvo pagou por ele. Com a pena."
+			tasks: [
+				{
+					advancement: "twilightforest:magic_map"
+					criterion: ""
+					id: "5400000002001001"
+					title: "Fazer o Mapa Mágico"
+					type: "advancement"
+				}
+			]
+			title: "Mapa Mágico"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5400000001001000"]
+			description: [
+				"&bRaiz viva&r, ferro bruto e uma pepita de ouro, no forno: &bmadeira-ferro&r. A armadura e as ferramentas dela já saem &eencantadas&r da bancada."
+				""
+				"Também vale abrir baús atrás de &bFolha de Aço&r. É o melhor uniforme para as primeiras terras."
+			]
+			id: "5400000001002000"
+			rewards: [
+				{
+					id: "5400000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5400000003002002"
+					item: { count: 16, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Não pergunte qual das duas ganhou"
+			tasks: [
+				{
+					count: 8L
+					id: "5400000002002001"
+					item: { count: 1, id: "twilightforest:ironwood_ingot" }
+					type: "item"
+				}
+			]
+			title: "Madeira-ferro"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001001000"]
+			description: [
+				"Colinas perfeitas demais são &bocas&r: três tamanhos, três níveis de encrenca, minério pendurado no teto como estalactite."
+				""
+				"Vá do menor ao maior. Na &bgrande&r moram espectros que você só percebe quando já estão batendo."
+			]
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "5400000001003000"
+			rewards: [
+				{
+					id: "5400000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5400000003003002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Montanha com porta costuma ter dono"
+			tasks: [
+				{
+					advancement: "twilightforest:hill1"
+					criterion: ""
+					id: "5400000002003001"
+					title: "Vencer numa Colina Oca Pequena"
+					type: "advancement"
+				}
+				{
+					advancement: "twilightforest:hill3"
+					criterion: ""
+					id: "5400000002003002"
+					title: "Vencer numa Colina Oca Grande"
+					type: "advancement"
+				}
+			]
+			title: "Colinas Ocas"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001001000"]
+			description: [
+				"Numa clareira encantada mora um carneiro sem cor. Dê a ele &elã das dezesseis cores&r, uma de cada, e receba blocos preciosos e um &bChifre de Desmoronamento&r."
+				""
+				"O Pastor do reino tem tinta de sobra. Leve tudo numa viagem só."
+			]
+			icon: {
+				id: "twilightforest:quest_ram_trophy"
+			}
+			id: "5400000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5400000003004001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5400000003004002"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Dezesseis lãs e um olhar pidão"
+			tasks: [
+				{
+					advancement: "twilightforest:quest_ram"
+					criterion: ""
+					id: "5400000002004001"
+					title: "Completar a missão do carneiro"
+					type: "advancement"
+				}
+			]
+			title: "Carneiro de Missão"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001001000" "0C0000000101F000"]
+			description: [
+				"A &bNaga&r é a primeira fechadura da floresta. Com as escamas dela faça a túnica e as calças: protegem bem e já vêm encantadas."
+				""
+				"Sem uma escama no bolso, a barreira em volta da &bTorre do Lich&r não cede."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:naga_scale"
+			}
+			id: "5400000001005000"
+			rewards: [
+				{
+					id: "5400000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5400000003005002"
+					item: { count: 16, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O couro que abriu a porta"
+			tasks: [
+				{
+					advancement: "twilightforest:naga_armors"
+					criterion: ""
+					id: "5400000002005001"
+					title: "Fazer a túnica e as calças de Naga"
+					type: "advancement"
+				}
+			]
+			title: "Escama de Naga"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5400000001005000" "0C00000001020000"]
+			description: [
+				"O &bLich&r larga sempre um dos quatro &bcetros&r: atirar, drenar vida, chamar zumbis ou erguer escudos. Só um por vez."
+				""
+				"Com ele derrotado, três terras se abrem ao mesmo tempo: o &bPântano&r, a &bFloresta Sombria&r e a &bFloresta Nevada&r. Escolha a ordem que quiser."
+			]
+			icon: {
+				id: "twilightforest:lifedrain_scepter"
+			}
+			id: "5400000001006000"
+			rewards: [
+				{
+					id: "5400000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5400000003006002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Herança de quem não morreu direito"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_lich"
+					criterion: ""
+					id: "5400000002006001"
+					title: "Derrotar o Lich"
+					type: "advancement"
+				}
+			]
+			title: "Quatro cetros"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001006000"]
+			description: [
+				"No &bPântano do Crepúsculo&r, uma colina pequena esconde um labirinto de dois andares. No fundo espera o &6Minogumelo&r, que divide a receita com quem vence: &bEstrogonofe de Carne&r."
+				""
+				"Coma. É o prato que deixa o seu corpo aguentar o &bPântano de Fogo&r."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:meef_stroganoff"
+			}
+			id: "5400000001007000"
+			rewards: [
+				{
+					id: "5400000003007001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5400000003007002"
+					item: { count: 2, id: "minecraft:mushroom_stew" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003007003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O dono é meio boi, meio cogumelo"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_labyrinth"
+					criterion: ""
+					id: "5400000002007001"
+					title: "Comer o Estrogonofe do Minogumelo"
+					type: "advancement"
+				}
+			]
+			title: "Labirinto do Pântano"
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5400000001007000"]
+			description: [
+				"Um cofre secreto do labirinto guarda a picareta &bQuebra-Labirinto&r, a única que não se cansa com aquelas paredes. Outro baú tem o &bFoco do Mapa de Labirinto&r."
+				""
+				"Guarde o foco: com uma &6Peça de Mestre&r, ele vira a &bBancada de desfabricação&r, que devolve os ingredientes de um item."
+			]
+			icon: {
+				id: "twilightforest:mazebreaker_pickaxe"
+			}
+			id: "5400000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5400000003008001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5400000003008002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003008003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Trapacear também é cartografia"
+			tasks: [
+				{
+					advancement: "twilightforest:mazebreaker"
+					criterion: ""
+					id: "5400000002008001"
+					title: "Achar a Quebra-Labirinto"
+					type: "advancement"
+				}
+			]
+			title: "Quebra-Labirinto"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001007000"]
+			description: [
+				"No &bPântano de Fogo&r a &6Hidra&r dorme na boca de uma caverna. Ela só se machuca de verdade quando está com a &eboca aberta&r. Cabeça derrubada volta, às vezes em dobro."
+				""
+				"O sangue dela vira &bmetal ardente&r: espada que queima e armadura que devolve o fogo."
+			]
+			icon: {
+				id: "twilightforest:hydra_trophy"
+			}
+			id: "5400000001009000"
+			rewards: [
+				{
+					id: "5400000003009001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5400000003009002"
+					item: { count: 16, id: "minecraft:fire_charge" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Corte uma. Não, não corte."
+			tasks: [
+				{
+					advancement: "twilightforest:progress_hydra"
+					criterion: ""
+					id: "5400000002009001"
+					title: "Derrotar a Hidra"
+					type: "advancement"
+				}
+			]
+			title: "Hidra"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001006000"]
+			description: [
+				"Na &bFloresta Sombria&r não se enxerga um palmo. A fortaleza fica embaixo, e a porta só abre quando você põe um &etroféu de chefe&r no pedestal das ruínas."
+				""
+				"Lá dentro, seis &6Cavaleiros Espectrais&r. Vença e a torre vizinha para de ignorar você."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:knight_phantom_trophy"
+			}
+			id: "540000000100A000"
+			rewards: [
+				{
+					id: "540000000300A001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "540000000300A002"
+					item: { count: 4, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300A003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Entrada só com troféu na mão"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_trophy_pedestal"
+					criterion: ""
+					id: "540000000200A001"
+					title: "Pôr um troféu no pedestal"
+					type: "advancement"
+				}
+				{
+					advancement: "twilightforest:progress_knights"
+					criterion: ""
+					id: "540000000200A002"
+					title: "Derrotar os Cavaleiros Espectrais"
+					type: "advancement"
+				}
+			]
+			title: "Fortaleza dos Cavaleiros"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["540000000100A000"]
+			description: [
+				"Suba a &bTorre Sombria&r mexendo nos dispositivos de carminita. No topo, a céu aberto, a &6Ur-Ghast&r."
+				""
+				"Mate os &bGhastlings de Carminite&r perto de uma &bArmadilha de Ghast&r até ela carregar e acione: o bicho desce até a altura da sua espada."
+			]
+			icon: {
+				id: "twilightforest:ur_ghast_trophy"
+			}
+			id: "540000000100B000"
+			rewards: [
+				{
+					id: "540000000300B001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "540000000300B002"
+					item: { count: 4, id: "minecraft:ghast_tear" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300B003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Chora. Desvie das lágrimas."
+			tasks: [
+				{
+					advancement: "twilightforest:progress_ur_ghast"
+					criterion: ""
+					id: "540000000200B001"
+					title: "Derrotar a Ur-Ghast"
+					type: "advancement"
+				}
+			]
+			title: "Ur-Ghast"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001006000"]
+			description: [
+				"A caverna do &6Iéti Alfa&r fica na &bFloresta Nevada&r. Ele pega, joga e derruba gelo do teto quando perde a paciência."
+				""
+				"O pelo dele faz a roupa que segura o frio da &bGeleira&r. Sem isso, a aurora é só bonita."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:alpha_yeti_trophy"
+			}
+			id: "540000000100C000"
+			rewards: [
+				{
+					id: "540000000300C001"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "540000000300C002"
+					item: { count: 16, id: "minecraft:packed_ice" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Fofo. De longe."
+			tasks: [
+				{
+					advancement: "twilightforest:progress_yeti"
+					criterion: ""
+					id: "540000000200C001"
+					title: "Conseguir o pelo do Iéti Alfa"
+					type: "advancement"
+				}
+			]
+			title: "Iéti Alfa"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["540000000100C000"]
+			description: [
+				"O palácio da &6Rainha da Neve&r brilha no meio da Geleira. Suba salas e mais salas de gelo e, no alto, enfrente-a na nuvem de gelo em que ela se senta."
+				""
+				"Ela larga um arco. O &btriplo&r solta três flechas, o &bperseguidor&r corrige a sua pontaria."
+			]
+			icon: {
+				id: "twilightforest:snow_queen_trophy"
+			}
+			id: "540000000100D000"
+			rewards: [
+				{
+					id: "540000000300D001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "540000000300D002"
+					item: { count: 16, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Todos os andares são o errado"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_glacier"
+					criterion: ""
+					id: "540000000200D001"
+					title: "Derrotar a Rainha da Neve"
+					type: "advancement"
+				}
+			]
+			title: "Palácio Aurora"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5400000001009000" "540000000100B000" "540000000100D000"]
+			description: [
+				"Com &bHidra&r, &bUr-Ghast&r e &bRainha da Neve&r fora do caminho, a chuva que protegia o &bPlanalto&r para de cair. É a parte alta da floresta, e a menos visitada."
+				""
+				"Três chefes, três ramos. Pouca gente do reino vai acreditar."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "twilightforest:uberous_soil"
+			}
+			id: "540000000100E000"
+			rewards: [
+				{
+					id: "540000000300E001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "540000000300E002"
+					item: { count: 1, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300E003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "A chuva ácida pediu demissão"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_merge"
+					criterion: ""
+					id: "540000000200E001"
+					title: "Derrotar os três grandes"
+					type: "advancement"
+				}
+			]
+			title: "Céu limpo"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["540000000100E000"]
+			description: [
+				"Nas &bCavernas dos Trolls&r ache &bfeijões mágicos&r e plante no solo que brilha debaixo das nuvens. Suba."
+				""
+				"Lá em cima há &bgigantes&r. A picareta deles quebra pedra do tamanho de casa, e é ela que abre o cofre das cavernas, lá embaixo."
+			]
+			icon: {
+				id: "twilightforest:magic_beans"
+			}
+			id: "540000000100F000"
+			rewards: [
+				{
+					id: "540000000300F001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "540000000300F002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "540000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Não troque a vaca. Já basta o feijão."
+			tasks: [
+				{
+					advancement: "twilightforest:beanstalk"
+					criterion: ""
+					id: "540000000200F001"
+					title: "Plantar o pé de feijão"
+					type: "advancement"
+				}
+				{
+					advancement: "twilightforest:giants"
+					criterion: ""
+					id: "540000000200F002"
+					title: "Vencer um gigante nas nuvens"
+					type: "advancement"
+				}
+			]
+			title: "Pé de feijão"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["540000000100F000"]
+			description: [
+				"O cofre dos trolls guarda a &bLâmpada de Cinzas&r. Com ela você queima os espinhos das &bTerras de Espinhos&r e chega ao &6Platô Final&r."
+				""
+				"O castelo lá em cima ainda está em obras: o próprio mod termina ali. Aproveite a vista, você é dos poucos que a viram."
+			]
+			icon: {
+				id: "twilightforest:lamp_of_cinders"
+			}
+			id: "5400000001010000"
+			rewards: [
+				{
+					id: "5400000003010001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5400000003010002"
+					item: { count: 2, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5400000003010003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Jardinagem definitiva"
+			tasks: [
+				{
+					advancement: "twilightforest:progress_troll"
+					criterion: ""
+					id: "5400000002010001"
+					title: "Achar a Lâmpada de Cinzas"
+					type: "advancement"
+				}
+				{
+					advancement: "twilightforest:progression_end"
+					criterion: ""
+					id: "5400000002010002"
+					title: "Chegar ao Platô Final"
+					type: "advancement"
+				}
+			]
+			title: "Lâmpada de Cinzas"
+			x: 19.5d
+			y: 3.5d
+		}
+	]
+	title: "Floresta do Crepúsculo"
+}

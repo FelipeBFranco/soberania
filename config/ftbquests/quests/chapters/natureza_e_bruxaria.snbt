@@ -1,0 +1,843 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "natureza_e_bruxaria"
+	group: "0A000000000000E2"
+	icon: {
+		id: "hexerei:mixing_cauldron"
+	}
+	id: "4C00000000000000"
+	order_index: 43
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Quebre mato até aparecer a &bSemente de Sálvia&r e plante. É a erva de limpeza das bruxas, e também o ingrediente do livro delas."
+				""
+				"Com um livro, couro e uma vela, a semente vira o &bLivro das Sombras&r. Abra sobre um altar para virar as páginas: ele explica cada planta, bicho e ferramenta do &bHexerei&r."
+			]
+			hide_dependency_lines: true
+			id: "4C00000001001000"
+			rewards: [
+				{
+					id: "4C00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C00000003001002"
+					item: { count: 4, id: "minecraft:candle" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Toda bruxa começa capinando"
+			tasks: [
+				{
+					count: 8L
+					id: "4C00000002001001"
+					item: { count: 1, id: "hexerei:sage" }
+					type: "item"
+				}
+				{
+					id: "4C00000002001002"
+					item: { count: 1, id: "hexerei:book_of_shadows" }
+					type: "item"
+				}
+			]
+			title: "Sálvia no mato"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C00000001001000"]
+			description: [
+				"Salgueiros crescem em pântanos, e mandrágora, beladona e artemísia crescem perto deles. Cinco gravetos e folhas fazem uma &bVara de Rabdomante&r, que aponta o caminho."
+				""
+				"&eAgache e use&r para escolher entre pântano e selva; use de novo para procurar. Colha as flores maduras com o botão direito, como bagas."
+				""
+				"&7Dica: leve mudas de salgueiro para casa. E cabanas de bruxa têm bruxa dentro, por coerência.&r"
+			]
+			id: "4C00000001002000"
+			rewards: [
+				{
+					id: "4C00000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4C00000003002002"
+					item: { count: 8, id: "minecraft:lily_pad" }
+					type: "item"
+				}
+			]
+			subtitle: "Pântano com salgueiro"
+			tasks: [
+				{
+					count: 16L
+					id: "4C00000002002001"
+					item: { count: 1, id: "hexerei:willow_log" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4C00000002002002"
+					item: { count: 1, id: "hexerei:mandrake_root" }
+					type: "item"
+				}
+			]
+			title: "Vizinhança suspeita"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4C00000001001000"]
+			description: [
+				"Um caldeirão comum, ferro, duas tochas e um &bCristal Mágico de Baixa Qualidade&r, tirado de monstro. É a bancada, o fogão e a adega da bruxa."
+				""
+				"Encha com até dois baldes de líquido e jogue os itens por cima, ou use a tela. Algumas receitas querem &efogo, lava ou magma&r embaixo."
+				""
+				"&7Dica: aquecido, ele também faz poções em lote. Com água e duas verrugas do Nether já sai a base.&r"
+			]
+			id: "4C00000001003000"
+			rewards: [
+				{
+					id: "4C00000003003001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C00000003003002"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+				{
+					id: "4C00000003003003"
+					item: { count: 4, id: "minecraft:magma_block" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Mexa, não sacuda"
+			tasks: [
+				{
+					id: "4C00000002003001"
+					item: { count: 1, id: "hexerei:mixing_cauldron" }
+					type: "item"
+				}
+			]
+			title: "Caldeirão de Mistura"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4C00000001003000"]
+			description: [
+				"Amarre oito folhas de sálvia com linha, seque o maço no &bVaral de Secagem&r e ponha no &bPrato de Queima de Sálvia&r, feito de ouro no caldeirão."
+				""
+				"Aceso, ele impede monstros de surgir num raio de &e48 blocos&r. Para uma vila com aldeões distraídos, vale mais que dez tochas por esquina."
+				""
+				"&7Dica: botão direito de mão vazia muda a fumaça. Um dos modos mostra o alcance no chão.&r"
+			]
+			id: "4C00000001004000"
+			rewards: [
+				{
+					id: "4C00000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4C00000003004002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C00000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Quarenta e oito blocos de sossego"
+			tasks: [
+				{
+					id: "4C00000002004001"
+					item: { count: 1, id: "hexerei:sage_burning_plate" }
+					type: "item"
+				}
+				{
+					id: "4C00000002004002"
+					item: { count: 1, id: "hexerei:dried_sage_bundle" }
+					type: "item"
+				}
+			]
+			title: "Casa sem visitas"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C00000001003000"]
+			description: [
+				"Moa sementes de trigo, abóbora, melancia, beterraba e sálvia no &bPilão e Almofariz&r. A mistura domestica corvos, principalmente se for jogada no chão perto deles."
+				""
+				"Um corvo segue você, colhe a plantação, junta o que caiu ou &bbate a carteira de aldeões&r. A &bFlauta de Corvo&r dá ordem a vários de uma vez."
+				""
+				"&7Dica: deixe um corvo colhendo e outro coletando para uma Arca. É uma fazenda com penas.&r"
+			]
+			id: "4C00000001005000"
+			rewards: [
+				{
+					id: "4C00000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C00000003005002"
+					item: { count: 4, id: "minecraft:melon_seeds" }
+					type: "item"
+				}
+				{
+					id: "4C00000003005003"
+					item: { count: 4, id: "minecraft:pumpkin_seeds" }
+					type: "item"
+				}
+			]
+			subtitle: "Eles roubam. Legalmente, são seus."
+			tasks: [
+				{
+					id: "4C00000002005001"
+					item: { count: 1, id: "hexerei:seed_mixture" }
+					type: "item"
+				}
+				{
+					id: "4C00000002005002"
+					title: "Domestiquei um corvo"
+					type: "checkmark"
+				}
+			]
+			title: "Exército de corvos"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C00000001003000"]
+			description: [
+				"O &bSigilo de Sangue&r vai no espaço do canto do caldeirão. Depois é só &epular lá dentro&r três vezes: cada pulo tira um pouco do seu sangue, e três enchem uma garrafa."
+				""
+				"Recolha com uma garrafa vazia. Bruxas voam a sangue, e a próxima missão explica com o quê."
+			]
+			icon: {
+				id: "hexerei:blood_sigil"
+			}
+			id: "4C00000001006000"
+			rewards: [
+				{
+					id: "4C00000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4C00000003006002"
+					item: { count: 4, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Não é superstição, é receita"
+			tasks: [
+				{
+					id: "4C00000002006001"
+					item: { count: 1, id: "hexerei:blood_sigil" }
+					type: "item"
+				}
+				{
+					id: "4C00000002006002"
+					item: { count: 1, id: "hexerei:blood_bottle" }
+					type: "item"
+				}
+			]
+			title: "Três pulinhos"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C00000001002000" "4C00000001006000" "0C00000001005000"]
+			description: [
+				"Troncos de salgueiro, ouro, mandrágora, trigo, uma garrafa de sangue e um &bSigilo Arcano&r, tudo num balde de água no caldeirão."
+				""
+				"Falta a &bEscova&r, que é o motor: trigo, mandrágora, artemísia e labaça-amarela no caldeirão, depois secar no varal. Ponha a vassoura no chão, &eagache e use&r para abrir os espaços e encaixar a escova."
+				""
+				"&7Dica: a escova gasta no voo e, quando acaba, a vassoura cai. Leve outra. Sério.&r"
+			]
+			id: "4C00000001007000"
+			rewards: [
+				{
+					id: "4C00000003007001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4C00000003007002"
+					item: { count: 4, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C00000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Habilitação categoria V"
+			tasks: [
+				{
+					id: "4C00000002007001"
+					item: { count: 1, id: "hexerei:willow_broom" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4C00000002007002"
+					item: { count: 1, id: "hexerei:broom_brush" }
+					type: "item"
+				}
+			]
+			title: "Vassoura de Salgueiro"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4C00000001007000"]
+			description: [
+				"Uma &bBolsa Pequena&r, feita no caldeirão com couro, linha e uma pepita de ouro, dá nove espaços à vassoura. É onde moram as escovas extras."
+				""
+				"Há bolsas maiores, ponteira que atravessa lava e outra que voa debaixo d'água. Escolha conforme o tipo de besteira que você pretende fazer."
+			]
+			id: "4C00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4C00000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C00000003008002"
+					item: { count: 16, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			subtitle: "Nove espaços e um apito"
+			tasks: [
+				{
+					id: "4C00000002008001"
+					item: { count: 1, id: "hexerei:small_satchel" }
+					type: "item"
+				}
+			]
+			title: "Vassoura com bagageiro"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bNature's Aura&r trabalha com a força que já está no lugar. Comece com uma &bFibra Brilhante&r, de folhas, pepitas de ouro e mato, e use nas folhas de uma árvore."
+				""
+				"Espere. A copa inteira vai ficando dourada, e quebrar as folhas maduras dá &bFolhas de ouro&r."
+				""
+				"&7Dica: não corte a árvore no meio do caminho. O ouro se espalha de folha em folha, com calma.&r"
+			]
+			hide_dependency_lines: true
+			id: "4C00000001009000"
+			rewards: [
+				{
+					id: "4C00000003009001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C00000003009002"
+					item: { count: 32, id: "minecraft:gold_nugget" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Dinheiro dá em árvore, sim"
+			tasks: [
+				{
+					count: 16L
+					id: "4C00000002009001"
+					item: { count: 1, id: "naturesaura:gold_leaf" }
+					type: "item"
+				}
+			]
+			title: "Árvore brilhante"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C00000001009000"]
+			description: [
+				"Moa folhas em &bPó de ouro&r e desenhe com ele no chão, com &bSuportes de madeira&r em volta segurando os ingredientes. O livro do mod mostra o desenho."
+				""
+				"Plante a muda certa no meio. Quando ela crescer, sozinha ou com farinha de osso, a árvore é consumida e deixa o item no lugar."
+				""
+				"&7Dica: não precisa usar todos os suportes, só um para cada ingrediente.&r"
+			]
+			id: "4C0000000100A000"
+			rewards: [
+				{
+					id: "4C0000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4C0000000300A002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma árvore por item. Peça desculpas."
+			tasks: [
+				{
+					count: 6L
+					id: "4C0000000200A001"
+					item: { count: 1, id: "naturesaura:wood_stand" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4C0000000200A002"
+					item: { count: 1, id: "naturesaura:gold_powder" }
+					type: "item"
+				}
+			]
+			title: "Ritual da Floresta"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4C0000000100A000"]
+			description: [
+				"Um olho de aranha, ouro e duas folhas douradas no ritual, com muda de carvalho. Guardado na barra rápida, o &bOlho ambiental&r mostra quanta aura há em volta."
+				""
+				"Barra pela metade é o normal. Abaixo disso, a terra começa a sofrer com o que você tira dela; acima, as plantações agradecem."
+			]
+			id: "4C0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "4C0000000300B001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4C0000000300B002"
+					item: { count: 8, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora dá para ver o estrago"
+			tasks: [
+				{
+					id: "4C0000000200B001"
+					item: { count: 1, id: "naturesaura:eye" }
+					type: "item"
+				}
+			]
+			title: "Olho ambiental"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C0000000100A000"]
+			description: [
+				"Faça uma &bGarrafa e rolha&r e use no ar, ao sol, para guardar aura da Superfície. No ritual, com folha dourada, uma flor pequena, uma maçã, uma tocha e ferro, ela vira o &bToken da alegria&r."
+				""
+				"Também existem os do medo, da raiva e da tristeza. Cada máquina deste ofício pede o seu humor."
+			]
+			id: "4C0000000100C000"
+			rewards: [
+				{
+					id: "4C0000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C0000000300C002"
+					item: { count: 8, id: "minecraft:apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Felicidade em madeira entalhada"
+			tasks: [
+				{
+					id: "4C0000000200C001"
+					item: { count: 1, id: "naturesaura:token_joy" }
+					type: "item"
+				}
+			]
+			title: "Token da alegria"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C0000000100C000"]
+			description: [
+				"Pedra, ouro, folha dourada e o Token da alegria no ritual dão o &bAltar natural&r. Ele fica no meio de uma base de madeira e tijolos de pedra, com colunas coroadas por &bTijolos de pedra dourada&r. O livro mostra em 3D."
+				""
+				"Montado, puxa aura do lugar sozinho. Ponha ferro em cima e espere: sai &bferro infuso&r, que as ferramentas e máquinas do ofício usam."
+				""
+				"&7Dica: o altar para antes de esgotar o terreno. As outras máquinas não têm a mesma educação.&r"
+			]
+			id: "4C0000000100D000"
+			rewards: [
+				{
+					id: "4C0000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4C0000000300D002"
+					item: { count: 32, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C0000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Uma bacia para o que não se vê"
+			tasks: [
+				{
+					id: "4C0000000200D001"
+					item: { count: 1, id: "naturesaura:nature_altar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4C0000000200D002"
+					item: { count: 1, id: "naturesaura:infused_iron" }
+					type: "item"
+				}
+			]
+			title: "Altar natural"
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4C0000000100D000"]
+			description: [
+				"A &bMuda antiga&r nasce do ritual com muda de carvalho, dente-de-leão, papoula, sementes, cana e folha dourada. As folhas dela soltam aura no lugar até secarem."
+				""
+				"Plante algumas perto do altar. Outra saída é o &bAbsorvedor herbívoro&r, que come flores e funciona melhor com espécies variadas."
+				""
+				"&7Dica: as duas só funcionam na Superfície.&r"
+			]
+			id: "4C0000000100E000"
+			rewards: [
+				{
+					id: "4C0000000300E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C0000000300E002"
+					item: { count: 8, id: "minecraft:dandelion" }
+					type: "item"
+				}
+				{
+					id: "4C0000000300E003"
+					item: { count: 8, id: "minecraft:poppy" }
+					type: "item"
+				}
+			]
+			subtitle: "Reflorestamento obrigatório"
+			tasks: [
+				{
+					count: 2L
+					id: "4C0000000200E001"
+					item: { count: 1, id: "naturesaura:ancient_sapling" }
+					type: "item"
+				}
+			]
+			title: "Devolver o que tirou"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4C0000000100D000"]
+			description: [
+				"Rocha e ferro infusos em volta de um balde dão o &bCache de aura&r. Encha no altar e leve com você."
+				""
+				"Com ele no inventário, &efique parado e agachado&r com uma ferramenta do botânico na mão e ela se conserta aos poucos."
+			]
+			id: "4C0000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "4C0000000300F001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4C0000000300F002"
+					item: { count: 32, id: "minecraft:stone" }
+					type: "item"
+				}
+			]
+			subtitle: "Bateria de clorofila"
+			tasks: [
+				{
+					id: "4C0000000200F001"
+					item: { count: 1, id: "naturesaura:aura_cache" }
+					type: "item"
+				}
+			]
+			title: "Cache de aura"
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4C0000000100D000"]
+			description: [
+				"Cerque a &bMesa de oferendas&r com flores, como no livro. Deixe ferro infuso na tigela e jogue por perto um &bEspírito do chamado&r, feito de aura engarrafada, diamante, ferro infuso e ouro contaminado."
+				""
+				"Se os deuses estiverem de bom humor, chove &bbarra dos céus&r. Com ouro contaminado na tigela, chove o dobro."
+				""
+				"Dela saem o Catalisador de transmutação e o &bAltar do nascimento&r, que cria animais a partir de aura."
+			]
+			id: "4C00000001010000"
+			rewards: [
+				{
+					id: "4C00000003010001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4C00000003010002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C00000003010003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Eles aceitam pagamento em ferro"
+			tasks: [
+				{
+					id: "4C00000002010001"
+					item: { count: 1, id: "naturesaura:offering_table" }
+					type: "item"
+				}
+				{
+					id: "4C00000002010002"
+					item: { count: 1, id: "naturesaura:sky_ingot" }
+					type: "item"
+				}
+			]
+			title: "Oferenda aos deuses"
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"De vez em quando, mato alto solta uma &bRaiz Antiga&r. Com pedra e sementes de trigo ela vira a &bTabuleta Rúnica&r, o guia do &bRoots Classic&r."
+				""
+				"Aqui não há máquina nem sigilo. É pilão, flor e um graveto que sabe demais. Boa escola para quem quer magia sem montar fábrica."
+			]
+			hide_dependency_lines: true
+			id: "4C00000001011000"
+			rewards: [
+				{
+					id: "4C00000003011001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C00000003011002"
+					item: { count: 16, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Uma em quarenta, e paciência"
+			tasks: [
+				{
+					count: 4L
+					id: "4C00000002011001"
+					item: { count: 1, id: "rootsclassic:old_root" }
+					type: "item"
+				}
+				{
+					id: "4C00000002011002"
+					item: { count: 1, id: "rootsclassic:runic_tablet" }
+					type: "item"
+				}
+			]
+			title: "Raiz Antiga"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C00000001011000"]
+			description: [
+				"Faça o &bAlmofariz&r de pedra e o &bPilão&r de diorito. Ponha uma Raiz Antiga, depois os ingredientes do feitiço que a Tabuleta ensina, e amasse."
+				""
+				"Sai &bPó de Feitiço&r. Girassol queima mortos-vivos, lilás faz a lavoura crescer, margarida acelera fornalhas. O botânico do reino vai olhar para você com outros olhos."
+			]
+			id: "4C00000001012000"
+			rewards: [
+				{
+					id: "4C00000003012001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4C00000003012002"
+					item: { count: 4, id: "minecraft:sunflower" }
+					type: "item"
+				}
+			]
+			subtitle: "Rende uma porção"
+			tasks: [
+				{
+					id: "4C00000002012001"
+					item: { count: 1, id: "rootsclassic:mortar" }
+					type: "item"
+				}
+				{
+					id: "4C00000002012002"
+					item: { count: 1, id: "rootsclassic:pestle" }
+					type: "item"
+				}
+				{
+					id: "4C00000002012003"
+					item: { count: 1, id: "rootsclassic:spell_powder" }
+					type: "item"
+				}
+			]
+			title: "Moer feitiço"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4C00000001012000"]
+			description: [
+				"O &bImbuidor&r passa o pó para um graveto e devolve um &bCajado&r. &eSegure o botão direito&r por um segundo e solte para lançar."
+				""
+				"O cajado tem cargas contadas e some no fim. Redstone na mistura dá mais usos, pedra luminosa dá mais força e pólvora aumenta a área."
+				""
+				"&7Dica: raiz não aceita modificador. Use um Ramo Verdejante, que cai de plantação madura, para um; Bulbo Infernal, para dois.&r"
+			]
+			id: "4C00000001013000"
+			rewards: [
+				{
+					id: "4C00000003013001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4C00000003013002"
+					item: { count: 16, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "4C00000003013003"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Um graveto com carreira"
+			tasks: [
+				{
+					id: "4C00000002013001"
+					item: { count: 1, id: "rootsclassic:imbuer" }
+					type: "item"
+				}
+				{
+					id: "4C00000002013002"
+					item: { count: 1, id: "rootsclassic:staff" }
+					type: "item"
+				}
+			]
+			title: "Imbuidor"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C00000001013000"]
+			description: [
+				"Pedra, um bloco de ouro, uma papoula e dois &bRamos Verdejantes&r fazem o altar. Em volta vão as &bPedras Verticais&r e os &bBraseiros&r com incenso."
+				""
+				"Com ele se fazem as ferramentas vivas, que se consertam sozinhas, a armadura silvestre e pedras que empurram, puxam ou aceleram o que passar perto."
+				""
+				"&7Dica: cada ritual tem seu desenho de pedras na Tabuleta.&r"
+			]
+			id: "4C00000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4C00000003014001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4C00000003014002"
+					item: { count: 2, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C00000003014003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Pedras em pé, incenso aceso"
+			tasks: [
+				{
+					id: "4C00000002014001"
+					item: { count: 1, id: "rootsclassic:altar" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4C00000002014002"
+					item: { count: 1, id: "rootsclassic:brazier" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4C00000002014003"
+					item: { count: 1, id: "rootsclassic:mundane_standing_stone" }
+					type: "item"
+				}
+			]
+			title: "Altar de Conjuração"
+			x: 12.0d
+			y: 5.25d
+		}
+	]
+	title: "Natureza e bruxaria"
+}

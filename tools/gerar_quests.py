@@ -39,6 +39,12 @@ def tarefa(txt, tid, onde):
     elif t == 'habilidade': c |= {'ability': s(a[0]), 'status': s(a[1] if len(a) > 1 else 'LEARNT'), 'type': s('tensura_ftb:ability')}
     elif t == 'raca': c |= {'race': s(a[0]), 'type': s('tensura_ftb:race')}
     elif t == 'guilda': c['type'] = s('tensura_guild:join_guild')
+    elif t == 'desperta': c |= {'status': s(a[0]), 'type': s('tensura_ftb:awakening')}
+    elif t == 'espirito': c |= {'element': s(a[0]), 'level': s(a[1]), 'type': s('tensura_ftb:spirit')}
+    elif t == 'existencia': c |= {'existence': s(a[0]), 'value': f'{int(a[1])}L', 'type': s('tensura_ftb:existence_value')}
+    elif t == 'exp_guilda': c |= {'target_experience': f'{int(a[0])}L', 'type': s('tensura_guild:adventure_experience')}
+    elif t == 'contrato': c |= {'rank_filter': s(a[0] if a else 'any'), 'type': s('tensura_guild:complete_guild_task')}
+    elif t == 'encomenda': c['type'] = s('tensura_guild:complete_dwarf_task')
     else: raise SystemExit(f'{onde}: tarefa desconhecida "{txt}"')
     if titulo: c['title'] = s(titulo)
     return c

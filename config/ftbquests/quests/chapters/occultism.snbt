@@ -1,0 +1,830 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultism"
+	group: "0A000000000000E2"
+	icon: {
+		id: "occultism:golden_sacrificial_bowl"
+	}
+	id: "4A00000000000000"
+	order_index: 41
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Quebre &emato&r pelo campo até cair a semente do &bSonho do Demônio&r, e plante como trigo. Ela é a porta do &bOccultism&r, a escola que trabalha com espíritos."
+				""
+				"Comer a fruta às vezes abre o &bTerceiro Olho&r por um tempo, e com ele dá para ver e colher pedras e árvores do Outro Mundo. O enjoo vem de brinde."
+				""
+				"&7Dica: guarde frutas. Elas também acendem o fogo da próxima missão e curam os espíritos que trabalharem para você.&r"
+			]
+			hide_dependency_lines: true
+			id: "4A00000001001000"
+			rewards: [
+				{
+					id: "4A00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4A00000003001002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Não vai no refeitório"
+			tasks: [
+				{
+					count: 4L
+					id: "4A00000002001001"
+					item: { count: 1, id: "occultism:datura" }
+					type: "item"
+				}
+			]
+			title: "Sonho do Demônio"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A00000001001000"]
+			description: [
+				"Jogue uma fruta do Sonho do Demônio no chão e acenda com um &eisqueiro&r. O &bFogo Espiritual&r não machuca ninguém, só transforma o que cai nele."
+				""
+				"Jogue &eandesito&r e colha &bOutraPedra&r. É a base das tigelas, dos pedestais e do giz."
+				""
+				"&7Dica: uma Tigela de Sacrifício em cima deste fogo converte na hora o que você puser nela.&r"
+			]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "4A00000001002000"
+			rewards: [
+				{
+					id: "4A00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4A00000003002002"
+					item: { count: 32, id: "minecraft:andesite" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele prefere converter"
+			tasks: [
+				{
+					count: 32L
+					id: "4A00000002002001"
+					item: { count: 1, id: "occultism:otherstone" }
+					type: "item"
+				}
+			]
+			title: "Fogo que não queima"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A00000001001000"]
+			description: [
+				"Um livro e uma semente do Sonho do Demônio na bancada dão o &bDicionário de Espíritos&r. Ele mostra cada ritual e projeta o desenho no chão, com as cores certas."
+				""
+				"Ele também batiza espíritos: vai ser usado, e devolvido, em toda receita de livro vinculado."
+			]
+			id: "4A00000001003000"
+			rewards: [
+				{
+					id: "4A00000003003001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4A00000003003002"
+					item: { count: 4, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Em português, por milagre"
+			tasks: [
+				{
+					id: "4A00000002003001"
+					item: { count: 1, id: "occultism:dictionary_of_spirits" }
+					type: "item"
+				}
+			]
+			title: "Dicionário de Espíritos"
+			x: 2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A00000001002000"]
+			description: [
+				"Jogue diamantes no Fogo Espiritual e eles viram &bGemas Sintonizadas com Espírito&r. Elas entram na Vara de Adivinhação, nas lentes e nas lâmpadas mágicas."
+				""
+				"Faça duas agora. Diamante parece caro até você ver o que um espírito minera de graça."
+			]
+			id: "4A00000001004000"
+			rewards: [
+				{
+					id: "4A00000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4A00000003004002"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Um diamante que ouve vozes"
+			tasks: [
+				{
+					count: 2L
+					id: "4A00000002004001"
+					item: { count: 1, id: "occultism:spirit_attuned_gem" }
+					type: "item"
+				}
+			]
+			title: "Gema sintonizada"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A00000001002000"]
+			description: [
+				"Uma muda de carvalho no Fogo Espiritual vira uma &bMuda do Outro Mundo&r. Plantada, ela parece um carvalho qualquer, até você olhar com o Terceiro Olho."
+				""
+				"Coma a fruta até o efeito pegar e só então corte: os troncos caem como &bTroncos do Outro Mundo&r. Queimados no Fogo Espiritual, viram &bCinzas do Outro Mundo&r."
+				""
+				"&7Dica: sem o efeito, você ganha carvalho. Bonito, comum e inútil para isto.&r"
+			]
+			id: "4A00000001005000"
+			rewards: [
+				{
+					id: "4A00000003005001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A00000003005002"
+					item: { count: 4, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "Parece carvalho. Não é."
+			tasks: [
+				{
+					count: 6L
+					id: "4A00000002005001"
+					item: { count: 1, id: "occultism:otherworld_ashes" }
+					type: "item"
+				}
+			]
+			title: "A árvore disfarçada"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A00000001005000"]
+			description: [
+				"Asse OutraPedra polida até queimar, junte com as cinzas e sai o &bGiz Branco Impuro&r. Jogue no Fogo Espiritual e ele fica puro."
+				""
+				"&eBotão direito&r no chão desenha um sinal. Só a cor e o lugar contam; o formato do rabisco é por conta do artista."
+				""
+				"&7Dica: errou o traço? O Pincel de Giz apaga sem quebrar nada.&r"
+			]
+			hide_dependency_lines: true
+			id: "4A00000001006000"
+			rewards: [
+				{
+					id: "4A00000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A00000003006002"
+					item: { count: 8, id: "minecraft:candle" }
+					type: "item"
+				}
+			]
+			subtitle: "O contrato é riscado no chão"
+			tasks: [
+				{
+					id: "4A00000002006001"
+					item: { count: 1, id: "occultism:chalk_white" }
+					type: "item"
+				}
+			]
+			title: "Giz Branco"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A00000001002000"]
+			description: [
+				"Cinco OutraPedras fazem uma &bTigela de Sacrifício&r. Um ritual pede pelo menos quatro delas, cada uma com um ingrediente."
+				""
+				"O lugar exato não importa. Basta ficarem a até &e8 blocos&r do centro."
+			]
+			hide_dependency_lines: true
+			id: "4A00000001007000"
+			rewards: [
+				{
+					id: "4A00000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4A00000003007002"
+					item: { count: 8, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "A mesa está posta"
+			tasks: [
+				{
+					count: 4L
+					id: "4A00000002007001"
+					item: { count: 1, id: "occultism:sacrificial_bowl" }
+					type: "item"
+				}
+			]
+			title: "Quatro tigelas"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A00000001007000" "0C00000001005000"]
+			description: [
+				"Sete lingotes de ouro, uma Tigela de Sacrifício e um &bSigilo Arcano&r. Neste reino, chamar espírito exige carimbo."
+				""
+				"Ela fica no centro do desenho. É nela que você usa o livro para começar o ritual, e é em volta dela que o espírito vai aparecer."
+			]
+			id: "4A00000001008000"
+			rewards: [
+				{
+					id: "4A00000003008001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A00000003008002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "O centro de tudo"
+			tasks: [
+				{
+					id: "4A00000002008001"
+					item: { count: 1, id: "occultism:golden_sacrificial_bowl" }
+					type: "item"
+				}
+			]
+			title: "Tigela Ritualística Dourada"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A00000001003000" "4A00000001002000"]
+			description: [
+				"Queime no Fogo Espiritual um livro, uma pena e um corante preto. Eles voltam como livro tabu, pena despertada e tinta purificada. Com quatro corantes azuis, viram o &bLivro de Vínculo: Foliot&r."
+				""
+				"Junte esse livro com o Dicionário na bancada para escrever o nome do espírito. O Dicionário volta, e o nome é só enfeite."
+				""
+				"&7Dica: Foliot é o menor escalão do Outro Mundo. Estagiário, mas não falta.&r"
+			]
+			hide_dependency_lines: true
+			id: "4A00000001009000"
+			rewards: [
+				{
+					id: "4A00000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4A00000003009002"
+					item: { count: 8, id: "minecraft:blue_dye" }
+					type: "item"
+				}
+			]
+			subtitle: "Nome, por favor"
+			tasks: [
+				{
+					id: "4A00000002009001"
+					item: { count: 1, id: "occultism:book_of_binding_bound_foliot" }
+					type: "item"
+				}
+			]
+			title: "Livro de Vínculo"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A00000001006000" "4A00000001008000" "4A00000001009000"]
+			description: [
+				"Desenhe o &bCírculo de Aviar&r em volta da tigela dourada: 24 sinais de giz e 4 velas. O Dicionário projeta o molde no chão."
+				""
+				"Nas tigelas comuns ponha um lingote de &eferro, ouro, cobre e prata&r. Use o livro vinculado na tigela dourada e espere."
+				""
+				"Aparece um &bTriturador Foliot&r, que pega minério e devolve &6dois pós por um&r. Sem eixo, sem cabo e sem café."
+			]
+			icon: {
+				id: "occultism:book_of_binding_bound_foliot"
+			}
+			id: "4A0000000100A000"
+			rewards: [
+				{
+					id: "4A0000000300A001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4A0000000300A002"
+					item: { count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A0000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Contrata-se triturador"
+			tasks: [
+				{
+					advancement: "occultism:occultism/summon_foliot_crusher"
+					criterion: ""
+					id: "4A0000000200A001"
+					title: "Invocar um Triturador Foliot"
+					type: "advancement"
+				}
+			]
+			title: "O primeiro ritual"
+			x: 6.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A0000000100A000"]
+			description: [
+				"Mesmo círculo, outros ingredientes: vagonete, baú, ejetor e funil. O &bTransportador&r leva itens de um inventário para outro, inclusive máquinas e outros espíritos."
+				""
+				"Ele vem com um &bLivro de Chamado&r. &eAgache e use&r o livro no baú de origem, depois no de destino. Agachar e usar no próprio espírito o guarda no livro."
+				""
+				"Um transportador, um triturador e um baú de minério já são uma fábrica."
+			]
+			hide_dependency_lines: true
+			id: "4A0000000100B000"
+			rewards: [
+				{
+					id: "4A0000000300B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4A0000000300B002"
+					item: { count: 4, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "O funil que anda"
+			tasks: [
+				{
+					advancement: "occultism:occultism/summon_foliot_transport_items"
+					criterion: ""
+					id: "4A0000000200B001"
+					title: "Invocar um Transportador Foliot"
+					type: "advancement"
+				}
+			]
+			title: "Transportador Foliot"
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A0000000100B000"]
+			description: [
+				"O triturador joga o pó no chão. O &bZelador&r recolhe tudo o que estiver caído na área dele e guarda no baú que você indicar."
+				""
+				"Ingredientes: um Pincel de Giz, baú, ejetor e funil. Com isso o ciclo fecha sozinho."
+			]
+			id: "4A0000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "4A0000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4A0000000300C002"
+					item: { count: 2, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			subtitle: "O único que varre"
+			tasks: [
+				{
+					advancement: "occultism:occultism/summon_foliot_cleaner"
+					criterion: ""
+					id: "4A0000000200C001"
+					title: "Invocar um Zelador Foliot"
+					type: "advancement"
+				}
+			]
+			title: "Zelador Foliot"
+			x: 11.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A0000000100A000"]
+			description: [
+				"Giz branco impuro, pó de pedra luminosa e pó de ouro. Passe no Fogo Espiritual e sai o &bGiz Amarelo&r, que põe espíritos em corpos emprestados."
+				""
+				"É com ele que se fazem &bfamiliares&r e se invocam criaturas possuídas, que largam coisas que as comuns não largam."
+				""
+				"&7Dica: seu triturador novo já faz o pó de ouro.&r"
+			]
+			hide_dependency_lines: true
+			id: "4A0000000100D000"
+			rewards: [
+				{
+					id: "4A0000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4A0000000300D002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "O giz da possessão"
+			tasks: [
+				{
+					id: "4A0000000200D001"
+					item: { count: 1, id: "occultism:chalk_gold" }
+					type: "item"
+				}
+			]
+			title: "Giz Amarelo"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A0000000100D000"]
+			description: [
+				"Um baú, um bloco de ferro, um ejetor e um funil, mais um zumbi abatido dentro do círculo de possessão. Vem um Foliot de mochila que &bcata os itens&r à sua volta."
+				""
+				"Cada familiar tem uma serventia: há morcego que dá visão noturna, veado, papagaio e até dragão. O Dicionário lista todos."
+				""
+				"&7Dica: o baú do ritual é o que ele carrega nas costas. Escolha um que você não vá querer de volta.&r"
+			]
+			id: "4A0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "4A0000000300E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A0000000300E002"
+					item: { count: 8, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "Finalmente alguém como você"
+			tasks: [
+				{
+					advancement: "occultism:occultism/familiar_greedy"
+					criterion: ""
+					id: "4A0000000200E001"
+					title: "Invocar o Familiar Ganancioso"
+					type: "advancement"
+				}
+			]
+			title: "Familiar Ganancioso"
+			x: 12.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A0000000100D000"]
+			description: [
+				"O &bGiz Roxo&r desenha os círculos que prendem um espírito dentro de um objeto. Leva pó de obsidiana e &bPedra do End Triturada&r."
+				""
+				"Ainda não foi ao End? Invoque um &bEndermite possuído&r com terra, pedra e um ovo jogado no círculo. Ao morrer, ele costuma largar Pedra do End, e o triturador cuida do resto."
+			]
+			hide_dependency_lines: true
+			id: "4A0000000100F000"
+			rewards: [
+				{
+					id: "4A0000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A0000000300F002"
+					item: { count: 4, id: "minecraft:end_stone" }
+					type: "item"
+				}
+			]
+			subtitle: "Prender espírito em coisa"
+			tasks: [
+				{
+					id: "4A0000000200F001"
+					item: { count: 1, id: "occultism:chalk_purple" }
+					type: "item"
+				}
+			]
+			title: "Giz Roxo"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A0000000100F000"]
+			description: [
+				"Vincule um Foliot a um par de lentes e monte os &bÓculos do Outro Mundo&r com couro e OutraPedra. Eles dão o Terceiro Olho o tempo todo, sem enjoo."
+				""
+				"Com eles você enxerga até o &bMinério de Iésnio&r, que para os outros é só Netherrack. Ver não é colher: para isso falta a picareta certa."
+				""
+				"&7Veja antes: Gema sintonizada.&r"
+			]
+			id: "4A00000001010000"
+			rewards: [
+				{
+					id: "4A00000003010001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A00000003010002"
+					item: { count: 8, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			subtitle: "O fim das frutas"
+			tasks: [
+				{
+					id: "4A00000002010001"
+					item: { count: 1, id: "occultism:otherworld_goggles" }
+					type: "item"
+				}
+			]
+			title: "Óculos do Outro Mundo"
+			x: 15.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A0000000100F000"]
+			description: [
+				"Os &bDjinni&r são maiores, mais úteis e mais exigentes. O círculo deles pede dois gizes novos."
+				""
+				"O &bCinza-Claro&r firma a base: pó de prata, pó de ferro e calcita triturada. O &bVerde-Limão&r chama o espírito: esmeralda, slime e um &ePó de Fragmento de Pesquisa&r, feito num ritual com frascos de experiência."
+				""
+				"&7Dica: junte crânios de esqueleto. Os círculos maiores gostam de decoração.&r"
+			]
+			id: "4A00000001011000"
+			rewards: [
+				{
+					id: "4A00000003011001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4A00000003011002"
+					item: { count: 2, id: "minecraft:skeleton_skull" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A00000003011003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Djinni não aceita giz branco"
+			tasks: [
+				{
+					id: "4A00000002011001"
+					item: { count: 1, id: "occultism:chalk_light_gray" }
+					type: "item"
+				}
+				{
+					id: "4A00000002011002"
+					item: { count: 1, id: "occultism:chalk_lime" }
+					type: "item"
+				}
+			]
+			title: "O andar de cima"
+			x: 17.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A00000001011000" "4A00000001010000"]
+			description: [
+				"Prata, gravetos e uma cabeça de gemas sintonizadas, com um Djinni dentro. A &bPicareta Infundida&r colhe o que as outras nem percebem."
+				""
+				"Ela quebra logo. Leve ao Nether, colha &bIésnio&r com os óculos na cara, e faça depressa a versão de metal."
+				""
+				"&7Dica: sintonize a Vara de Adivinhação e ela aponta o bloco mais próximo.&r"
+			]
+			id: "4A00000001012000"
+			rewards: [
+				{
+					id: "4A00000003012001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A00000003012002"
+					item: { count: 16, id: "minecraft:stick" }
+					type: "item"
+				}
+			]
+			subtitle: "Frágil, mas enxerga"
+			tasks: [
+				{
+					id: "4A00000002012001"
+					item: { count: 1, id: "occultism:infused_pickaxe" }
+					type: "item"
+				}
+			]
+			title: "Picareta Infundida"
+			x: 17.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4A00000001012000"]
+			description: [
+				"O &bIésnio&r brilha no meio do Netherrack, e só quem tem óculos sabe disso. Cai bruto e derrete como qualquer minério. Fortuna funciona."
+				""
+				"Três lingotes já dão a &bPicareta de Iésnio&r, que dura muito mais que a infundida."
+			]
+			id: "4A00000001013000"
+			rewards: [
+				{
+					id: "4A00000003013001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4A00000003013002"
+					item: { count: 32, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "O metal que se esconde de vergonha"
+			tasks: [
+				{
+					count: 12L
+					id: "4A00000002013001"
+					item: { count: 1, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+				{
+					id: "4A00000002013002"
+					item: { count: 1, id: "occultism:iesnium_pickaxe" }
+					type: "item"
+				}
+			]
+			title: "Iésnio"
+			x: 17.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4A00000001011000"]
+			description: [
+				"Três blocos de quartzo e uma pérola do End, com um Djinni vinculado. A &bMatriz de Cristal Dimensional&r é a cabeça do armazém: cria uma dimensão só para as suas coisas."
+				""
+				"Falta o braço, que é a próxima missão."
+			]
+			hide_dependency_lines: true
+			id: "4A00000001014000"
+			rewards: [
+				{
+					id: "4A00000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4A00000003014002"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			subtitle: "Um Djinni que sabe onde está tudo"
+			tasks: [
+				{
+					id: "4A00000002014001"
+					item: { count: 1, id: "occultism:dimensional_matrix" }
+					type: "item"
+				}
+			]
+			title: "Matriz Dimensional"
+			x: 20.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A00000001014000"]
+			description: [
+				"A &bBase do Atuador&r leva um pedestal de OutraPedra, cobre, ouro e um &bSigilo Arcano&r. Com a Matriz em cima, você tem um armazém enorme em um bloco."
+				""
+				"Abra de mão vazia. Se quebrar o bloco, os itens ficam guardados nele, então dá para mudar de sala sem esvaziar nada."
+				""
+				"&7Dica: os Estabilizadores aumentam o espaço, e a versão de cima substitui a de baixo sem perder nada.&r"
+			]
+			id: "4A00000001015000"
+			rewards: [
+				{
+					id: "4A00000003015001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4A00000003015002"
+					item: { count: 8, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A00000003015003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Um baú com endereço em outra dimensão"
+			tasks: [
+				{
+					id: "4A00000002015001"
+					item: { count: 1, id: "occultism:storage_controller" }
+					type: "item"
+				}
+			]
+			title: "Armazém entre mundos"
+			x: 20.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4A00000001013000"]
+			description: [
+				"Um bloco de iésnio, um cristal sintonizado, OutraPedra e ouro abrem um &bpoço&r por onde só passam espíritos."
+				""
+				"Ponha nele um &bMinerador Foliot&r, feito com uma &eLâmpada Mágica&r e uma picareta de iésnio, e recolha o que ele trouxer do outro lado. A lâmpada se gasta com o tempo, e aí o espírito volta para casa."
+				""
+				"O reino minera sem abrir buraco nenhum. Os aldeões agradecem."
+			]
+			hide_dependency_lines: true
+			id: "4A00000001016000"
+			rewards: [
+				{
+					id: "4A00000003016001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4A00000003016002"
+					item: { count: 2, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A00000003016003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Mineração por procuração"
+			tasks: [
+				{
+					id: "4A00000002016001"
+					item: { count: 1, id: "occultism:dimensional_mineshaft" }
+					type: "item"
+				}
+				{
+					id: "4A00000002016002"
+					item: { count: 1, id: "occultism:miner_foliot_unspecialized" }
+					type: "item"
+				}
+			]
+			title: "Poço de Mina Dimensional"
+			x: 21.75d
+			y: 0.0d
+		}
+	]
+	title: "Occultism"
+}

@@ -1,0 +1,784 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "campo_e_cozinha"
+	group: "0A000000000000E2"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "4F00000000000000"
+	order_index: 7
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Uma &bfaca&r muda a colheita: capim e trigo dão &bpalha&r, porco dá &bpresunto&r, vaca dá mais couro. Palha vira corda, lona e composto."
+				""
+				"Comece pela de sílex. É o primeiro passo do &bFarmer's Delight&r e de uma mesa onde o povo quer sentar."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "4F00000001001000"
+			rewards: [
+				{
+					id: "4F00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F00000003001002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Serve para capim e para porco"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/craft_knife"
+					criterion: ""
+					id: "4F00000002001001"
+					title: "Fazer uma faca"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/harvest_straw"
+					criterion: ""
+					id: "4F00000002001002"
+					title: "Colher palha com ela"
+					type: "advancement"
+				}
+			]
+			title: "Faca"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F00000001001000"]
+			description: [
+				"Repolho, cebola, tomate e arroz crescem &bselvagens&r, cada um no seu clima. Ache o primeiro e guarde a semente."
+				""
+				"Os &bjardins&r do Pam's também estão por aí: arbustos que, quebrados, soltam legumes para começar uma plantação de cada coisa."
+			]
+			icon: {
+				id: "farmersdelight:wild_tomatoes"
+			}
+			id: "4F00000001002000"
+			rewards: [
+				{
+					id: "4F00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F00000003002002"
+					item: { count: 32, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Repolho não nasce no mercado"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/get_fd_seed"
+					criterion: ""
+					id: "4F00000002002001"
+					title: "Achar uma planta selvagem"
+					type: "advancement"
+				}
+			]
+			title: "Plantas do mato"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F00000001002000"]
+			description: [
+				"&bComposto orgânico&r é carne podre, palha e farinha de osso sobre terra. Deixe no sol, perto de água e cogumelo, e ele vira &bTerra Rica&r sozinho."
+				""
+				"Passe a enxada e o que se planta ali cresce sem pedir farinha de osso. Zumbi finalmente tem utilidade."
+			]
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
+			id: "4F00000001003000"
+			rewards: [
+				{
+					id: "4F00000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4F00000003003002"
+					item: { count: 16, id: "minecraft:rotten_flesh" }
+					type: "item"
+				}
+			]
+			subtitle: "Paciência, sol e coisa podre"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_organic_compost"
+					criterion: ""
+					id: "4F00000002003001"
+					title: "Pôr composto no chão"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/get_rich_soil"
+					criterion: ""
+					id: "4F00000002003002"
+					title: "Pegar Terra Rica"
+					type: "advancement"
+				}
+			]
+			title: "Terra Rica"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Terracota e um vaso de flor. Ponha terra, ponha semente, e o &bVaso de Botânica&r cresce e colhe sozinho. O modelo &bcom funil&r ainda guarda no baú de baixo."
+				""
+				"Vinte deles cabem numa parede e abastecem o Refeitório. O Fazendeiro prefere não comentar."
+			]
+			hide_dependency_lines: true
+			id: "4F00000001004000"
+			rewards: [
+				{
+					id: "4F00000003004001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4F00000003004002"
+					item: { count: 16, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F00000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Uma horta em cima da estante"
+			tasks: [
+				{
+					count: 4L
+					id: "4F00000002004001"
+					item: { count: 1, id: "botanypots:terracotta_hopper_botany_pot" }
+					type: "item"
+				}
+			]
+			title: "Vasos de Botânica"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F00000001002000"]
+			description: [
+				"Plante duas árvores diferentes a menos de quatro blocos de uma &bcolmeia&r, com flores por perto. As abelhas levam o &bpólen&r e, às vezes, uma folha vira espécie nova."
+				""
+				"São centenas, de cupuaçu a pau-brasil. O EMI diz quem cruza com quem. A &bSerraria&r tira mais tábua de cada tronco."
+			]
+			id: "4F00000001005000"
+			rewards: [
+				{
+					id: "4F00000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4F00000003005002"
+					item: { count: 1, id: "minecraft:beehive" }
+					type: "item"
+				}
+				{
+					id: "4F00000003005003"
+					item: { count: 8, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "A abelha é que faz a apresentação"
+			tasks: [
+				{
+					id: "4F00000002005001"
+					item: { count: 1, id: "productivetrees:sawmill" }
+					type: "item"
+				}
+				{
+					id: "4F00000002005002"
+					title: "Colher uma folha polinizada"
+					type: "checkmark"
+				}
+			]
+			title: "Cruzar árvores"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4F00000001001000"]
+			description: [
+				"&bPanela&r sobre fogueira ou &bFogão&r, ingredientes dentro, tigela do lado. Um ensopado sustenta muito mais que pão, e alguns dão &bNutrição&r: enquanto dura, a fome não anda."
+				""
+				"Boa comida deixa o colono feliz, e colono feliz trabalha."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "4F00000001006000"
+			rewards: [
+				{
+					id: "4F00000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4F00000003006002"
+					item: { count: 8, id: "minecraft:bowl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F00000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O cheiro já faz metade do serviço"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+					id: "4F00000002006001"
+					title: "Pôr a Panela no lugar"
+					type: "advancement"
+				}
+				{
+					advancement: "farmersdelight:main/eat_nourishing_food"
+					criterion: ""
+					id: "4F00000002006002"
+					title: "Comer algo que dê Nutrição"
+					type: "advancement"
+				}
+			]
+			title: "Panela no fogo"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F00000001001000"]
+			description: [
+				"Ponha o alimento na &bTábua&r e use a faca. Carne vira carne moída, um bolo vira fatias, um repolho vira folhas para enrolar."
+				""
+				"Machado, picareta e tesoura também funcionam nela, com outras coisas. Experimente nas suas flores."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "4F00000001007000"
+			rewards: [
+				{
+					id: "4F00000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F00000003007002"
+					item: { count: 8, id: "minecraft:porkchop" }
+					type: "item"
+				}
+			]
+			subtitle: "Dedos para dentro"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/use_cutting_board"
+					criterion: ""
+					id: "4F00000002007001"
+					title: "Cortar algo na Tábua"
+					type: "advancement"
+				}
+			]
+			title: "Tábua de corte"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F00000001006000"]
+			description: [
+				"Perto de uma fonte de calor, com a &bFrigideira&r numa mão e a carne na outra, o jantar sai andando. No chão, sobre o fogo, ela frita uma pilha."
+				""
+				"Também serve de arma. O barulho compensa o dano."
+			]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "4F00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4F00000003008001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F00000003008002"
+					item: { count: 16, id: "minecraft:beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Cozinha e bate. Não ao mesmo tempo."
+			tasks: [
+				{
+					advancement: "farmersdelight:main/use_skillet"
+					criterion: ""
+					id: "4F00000002008001"
+					title: "Cozinhar com a Frigideira na mão"
+					type: "advancement"
+				}
+			]
+			title: "Frigideira"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F00000001006000" "4F00000001007000"]
+			description: [
+				"Alguns pratos são tão grandes que se põem na mesa: frango recheado, presunto com mel, abóbora recheada. Cada um se serve com uma tigela."
+				""
+				"Todo Senhor é lembrado pela mesa que manteve. Ou pelo dragão. Comece pela mesa, que é mais seguro."
+			]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "4F00000001009000"
+			rewards: [
+				{
+					id: "4F00000003009001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4F00000003009002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F00000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Para o reino inteiro, ou só para você"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_feast"
+					criterion: ""
+					id: "4F00000002009001"
+					title: "Pôr um banquete na mesa"
+					type: "advancement"
+				}
+			]
+			title: "Banquete"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F00000001002000"]
+			description: [
+				"Os pratos do &bPam's&r se fazem na bancada comum, com o utensílio certo junto dos ingredientes. Ele não gasta: volta para a grade."
+				""
+				"Com estes cinco você já alcança centenas de receitas. Procure um prato no EMI e siga para trás."
+			]
+			hide_dependency_lines: true
+			id: "4F0000000100A000"
+			rewards: [
+				{
+					id: "4F0000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4F0000000300A002"
+					item: { count: 16, id: "minecraft:sugar" }
+					type: "item"
+				}
+				{
+					id: "4F0000000300A003"
+					item: { count: 16, id: "minecraft:egg" }
+					type: "item"
+				}
+			]
+			subtitle: "Moedor, caçarola e muita força de vontade"
+			tasks: [
+				{
+					id: "4F0000000200A001"
+					item: { count: 1, id: "pamhc2foodcore:cuttingboarditem" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200A002"
+					item: { count: 1, id: "pamhc2foodcore:mixingbowlitem" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200A003"
+					item: { count: 1, id: "pamhc2foodcore:saucepanitem" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200A004"
+					item: { count: 1, id: "pamhc2foodcore:bakewareitem" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200A005"
+					item: { count: 1, id: "pamhc2foodcore:grinderitem" }
+					type: "item"
+				}
+			]
+			title: "Utensílios do Pam's"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F00000001002000"]
+			description: [
+				"O &bHerbs & Harvest&r tem hortaliças, queijos maturados na prateleira e panelas de sopa que se servem do fogão. Tudo está explicado no &bmanual&r, em português."
+				""
+				"Dois bons começos: a &bBatedeira&r, que faz manteiga, e a &bPanela vazia&r."
+			]
+			hide_dependency_lines: true
+			id: "4F0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "4F0000000300B001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4F0000000300B002"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Manteiga se faz com o braço"
+			tasks: [
+				{
+					id: "4F0000000200B001"
+					item: { count: 1, id: "herbsandharvest:butter_churn" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200B002"
+					item: { count: 1, id: "herbsandharvest:empty_pot" }
+					type: "item"
+				}
+			]
+			title: "O manual do colono"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Ponha um livro no forno e saia com &bCulinária para Quadradões I&r. Ele mostra só o que dá para cozinhar com o que você tem."
+				""
+				"Com dois diamantes vem o volume II, que cozinha por você, sem bancada."
+			]
+			hide_dependency_lines: true
+			id: "4F0000000100C000"
+			rewards: [
+				{
+					id: "4F0000000300C001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F0000000300C002"
+					item: { count: 3, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Asse um livro. É sério."
+			tasks: [
+				{
+					id: "4F0000000200C001"
+					item: { count: 1, id: "cookingforblockheads:recipe_book" }
+					type: "item"
+				}
+			]
+			title: "Livro de receitas"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F0000000100C000"]
+			description: [
+				"A &bMesa de Culinária&r é o centro. Encoste nela geladeira, armário, pia, forno e suporte de ferramentas: ela enxerga o que há em todos e prepara qualquer prato com um clique."
+				""
+				"Fogo, água e tempero contam como ingredientes, se o móvel estiver ligado."
+			]
+			id: "4F0000000100D000"
+			rewards: [
+				{
+					id: "4F0000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4F0000000300D002"
+					item: { count: 32, id: "minecraft:terracotta" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F0000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Tudo encostado, tudo conversando"
+			tasks: [
+				{
+					id: "4F0000000200D001"
+					item: { count: 1, id: "cookingforblockheads:cooking_table" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200D002"
+					item: { count: 1, id: "cookingforblockheads:white_fridge" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200D003"
+					item: { count: 1, id: "cookingforblockheads:white_oven" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200D004"
+					item: { count: 1, id: "cookingforblockheads:sink" }
+					type: "item"
+				}
+			]
+			title: "Cozinha planejada"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F0000000100D000"]
+			description: [
+				"Ponha uma &bJarra de Leite&r no chão, convença uma vaca a subir nela e deixe cair uma &ebigorna&r em cima."
+				""
+				"Funciona. Não pergunte como. Leite na cozinha para sempre, e um silêncio esquisito no curral."
+			]
+			id: "4F0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "4F0000000300E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4F0000000300E002"
+					item: { count: 8, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedimos desculpas à vaca"
+			tasks: [
+				{
+					id: "4F0000000200E001"
+					item: { count: 1, id: "cookingforblockheads:cow_jar" }
+					type: "item"
+				}
+			]
+			title: "Vaca na Jarra"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"O &bAquaculture&r põe dezenas de peixes na água, cada um no seu rio, mar ou pântano. A &bCaixa de Apetrechos&r troca linha, boia, isca e anzol da vara."
+				""
+				"Anzóis diferentes, truques diferentes: um puxa dois peixes, outro pesca na lava."
+			]
+			hide_dependency_lines: true
+			id: "4F0000000100F000"
+			rewards: [
+				{
+					id: "4F0000000300F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4F0000000300F002"
+					item: { count: 16, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Quem mente sobre peixe começa aqui"
+			tasks: [
+				{
+					id: "4F0000000200F001"
+					item: { count: 1, id: "aquaculture:iron_fishing_rod" }
+					type: "item"
+				}
+				{
+					id: "4F0000000200F002"
+					item: { count: 1, id: "aquaculture:tackle_box" }
+					type: "item"
+				}
+			]
+			title: "Tralha de pesca"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F0000000100F000"]
+			description: [
+				"Jogue restos de horta na &bFazenda de Minhocas&r e colha isca. Vara com isca pega mais rápido, e o pescador fala menos palavrão."
+				""
+				"É a primeira pecuária que cabe dentro de casa sem ninguém reclamar."
+			]
+			id: "4F00000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "4F00000003010001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4F00000003010002"
+					item: { count: 16, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			subtitle: "O menor rebanho do reino"
+			tasks: [
+				{
+					id: "4F00000002010001"
+					item: { count: 1, id: "aquaculture:worm_farm" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4F00000002010002"
+					item: { count: 1, id: "aquaculture:worm" }
+					type: "item"
+				}
+			]
+			title: "Fazenda de Minhocas"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F0000000100F000"]
+			description: [
+				"De vez em quando a linha traz mais que peixe: um baú, um cofre, a &bRecompensa de Netuno&r. Dentro, &bNetúnio&r, um metal que só o fundo d'água conhece."
+				""
+				"Ferramentas e armaduras dele foram feitas para quem trabalha molhado. Pesque com sorte, ou muito."
+			]
+			id: "4F00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "4F00000003011001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4F00000003011002"
+					item: { count: 16, id: "minecraft:prismarine_crystals" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F00000003011003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O mar também paga imposto"
+			tasks: [
+				{
+					id: "4F00000002011001"
+					item: { count: 1, id: "aquaculture:neptunium_ingot" }
+					type: "item"
+				}
+			]
+			title: "Netúnio"
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4F0000000100F000"]
+			description: [
+				"Corte o peixe com o &bCutelo&r na tábua, cozinhe o arroz na &bPanela de Arroz&r e monte no &bRolo&r. Ele pergunta quanto pôr de cada coisa, e você descobre o peso perfeito errando."
+				""
+				"Um sushi perfeito alimenta mais e dá efeitos bons. O imperfeito também alimenta. Ninguém precisa saber."
+			]
+			id: "4F00000001012000"
+			rewards: [
+				{
+					id: "4F00000003012001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4F00000003012002"
+					item: { count: 16, id: "minecraft:salmon" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F00000003012003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O gesto certo, o peso certo"
+			tasks: [
+				{
+					id: "4F00000002012001"
+					item: { count: 1, id: "sushigocrafting:rice_cooker" }
+					type: "item"
+				}
+				{
+					id: "4F00000002012002"
+					item: { count: 1, id: "sushigocrafting:roller" }
+					type: "item"
+				}
+				{
+					id: "4F00000002012003"
+					item: { count: 1, id: "sushigocrafting:cleaver_knife" }
+					type: "item"
+				}
+			]
+			title: "Itamae"
+			x: 21.0d
+			y: 1.75d
+		}
+	]
+	title: "Campo e cozinha"
+}

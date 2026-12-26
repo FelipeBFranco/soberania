@@ -1,0 +1,627 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aether"
+	group: "0A000000000000E2"
+	icon: {
+		id: "aether:aether_grass_block"
+	}
+	id: "5500000000000000"
+	order_index: 52
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C0000000101B000"]
+			description: [
+				"Aqui tudo se faz de novo, com material daqui: madeira de &bSkyroot&r, pedra &bHolystone&r, luz de &bambrosium&r. Suas ferramentas de fora rendem pouco nestes blocos."
+				""
+				"A picareta de Skyroot solta holystone e ambrosium em &edobro&r. Comece por ela."
+			]
+			hide_dependency_lines: true
+			id: "5500000001001000"
+			rewards: [
+				{
+					id: "5500000003001001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5500000003001002"
+					item: { count: 8, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Cuidado com o degrau de mil metros"
+			tasks: [
+				{
+					id: "5500000002001001"
+					item: { count: 1, id: "aether:skyroot_pickaxe" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "5500000002001002"
+					item: { count: 1, id: "aether:holystone" }
+					type: "item"
+				}
+			]
+			title: "Terra no céu"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000001001000"]
+			description: [
+				"Quatro &bAernuvens frias&r viram um &bParaquedas&r. Leve no bolso: ele se abre sozinho quando você despenca."
+				""
+				"As nuvens azuis fazem pular alto. As douradas fazem um paraquedas que dura muito mais. Cair da borda devolve você ao mundo de cima, no ar."
+			]
+			id: "5500000001002000"
+			rewards: [
+				{
+					id: "5500000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5500000003002002"
+					item: { count: 16, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			subtitle: "A nuvem perdoa"
+			tasks: [
+				{
+					id: "5500000002002001"
+					item: { count: 1, id: "aether:cold_parachute" }
+					type: "item"
+				}
+				{
+					advancement: "aether:blue_aercloud"
+					criterion: ""
+					id: "5500000002002002"
+					title: "Quicar numa Aernuvem azul"
+					type: "advancement"
+				}
+			]
+			title: "Paraquedas"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5500000001001000"]
+			description: [
+				"&bZanita&r no centro, holystone em volta. O &bAltar&r queima ambrosium e &eencanta&r: conserta ferramentas, melhora dardos e transforma o minério de gravitita."
+				""
+				"A ferramenta de zanita, aliás, fica mais rápida quanto mais gasta. É a única que melhora com maus-tratos."
+			]
+			icon: {
+				id: "aether:altar"
+			}
+			id: "5500000001003000"
+			rewards: [
+				{
+					id: "5500000003003001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5500000003003002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5500000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Reza com combustível"
+			tasks: [
+				{
+					advancement: "aether:zanite"
+					criterion: ""
+					id: "5500000002003001"
+					title: "Achar zanita"
+					type: "advancement"
+				}
+				{
+					advancement: "aether:craft_altar"
+					criterion: ""
+					id: "5500000002003002"
+					title: "Fazer o Altar"
+					type: "advancement"
+				}
+			]
+			title: "Altar"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5500000001003000"]
+			description: [
+				"A &bPedra de gelo&r alimenta o &bCongelador&r. Ponha um anel ou pingente de ferro e tire um de &bgelo&r, que solidifica a água debaixo dos seus pés."
+				""
+				"Serve também para fabricar aernuvens. Meia fábrica de paraquedas, portanto."
+			]
+			icon: {
+				id: "aether:ice_ring"
+			}
+			id: "5500000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5500000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5500000003004002"
+					item: { count: 16, id: "minecraft:ice" }
+					type: "item"
+				}
+			]
+			subtitle: "Joia gelada, dedo dormente"
+			tasks: [
+				{
+					advancement: "aether:icestone"
+					criterion: ""
+					id: "5500000002004001"
+					title: "Conseguir Pedra de gelo"
+					type: "advancement"
+				}
+				{
+					advancement: "aether:ice_accessory"
+					criterion: ""
+					id: "5500000002004002"
+					title: "Congelar um acessório"
+					type: "advancement"
+				}
+			]
+			title: "Congelador"
+			x: 0.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5500000001003000"]
+			description: [
+				"É o metal mais raro daqui. O bloco &esobe&r quando você cava por cima, então cave por baixo. Encantada no Altar, vira armadura."
+				""
+				"O conjunto completo dá um salto enorme, e a picareta faz blocos flutuarem. O Construtor pede para não brincar perto da obra."
+			]
+			icon: {
+				id: "aether:enchanted_gravitite"
+			}
+			id: "5500000001005000"
+			rewards: [
+				{
+					id: "5500000003005001"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "5500000003005002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5500000003005003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O minério que cai para cima"
+			tasks: [
+				{
+					advancement: "aether:enchanted_gravitite"
+					criterion: ""
+					id: "5500000002005001"
+					title: "Encantar gravitita"
+					type: "advancement"
+				}
+				{
+					advancement: "aether:gravitite_armor"
+					criterion: ""
+					id: "5500000002005002"
+					title: "Juntar a armadura completa"
+					type: "advancement"
+				}
+			]
+			title: "Gravitita"
+			x: 2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5500000001001000"]
+			description: [
+				"Porco com asas. Ponha uma &esela&r e ele leva você de ilha em ilha, aos saltos, com uma dignidade discutível."
+				""
+				"Guarde a frase do ferreiro que jurou pagar a dívida quando isso acontecesse."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "5500000001006000"
+			rewards: [
+				{
+					id: "5500000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5500000003006002"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			subtitle: "Quando os porcos voarem é hoje"
+			tasks: [
+				{
+					advancement: "aether:mount_phyg"
+					criterion: ""
+					id: "5500000002006001"
+					title: "Voar num Phyg"
+					type: "advancement"
+				}
+			]
+			title: "Phyg"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000001006000"]
+			description: [
+				"O &bMoa&r é a montaria do Aether. Ache um ovo, choque na &bIncubadora&r com tochas de ambrosium e alimente o filhote com &bPétalas de Aechor&r."
+				""
+				"A planta que dá a pétala cospe veneno. A maternidade tem dessas."
+			]
+			icon: {
+				id: "aether:blue_moa_egg"
+			}
+			id: "5500000001007000"
+			rewards: [
+				{
+					id: "5500000003007001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5500000003007002"
+					item: { count: 4, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5500000003007003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Paciência em casca"
+			tasks: [
+				{
+					advancement: "aether:obtain_petal"
+					criterion: ""
+					id: "5500000002007001"
+					title: "Colher uma Pétala de Aechor"
+					type: "advancement"
+				}
+				{
+					advancement: "aether:incubate_moa"
+					criterion: ""
+					id: "5500000002007002"
+					title: "Chocar um Moa"
+					type: "advancement"
+				}
+			]
+			title: "Ovo de Moa"
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5500000001007000"]
+			description: [
+				"O azul dá três pulos no ar, o branco quatro. O &bnegro&r dá &6oito&r, e é o mais raro."
+				""
+				"Quem chega à masmorra de prata montado num desses não precisa explicar nada a ninguém."
+			]
+			icon: {
+				id: "aether:black_moa_egg"
+			}
+			id: "5500000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5500000003008001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5500000003008002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5500000003008003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Oito pulos sem tocar no chão"
+			tasks: [
+				{
+					advancement: "aether:black_moa"
+					criterion: ""
+					id: "5500000002008001"
+					title: "Montar num Moa negro"
+					type: "advancement"
+				}
+			]
+			title: "Moa Negro"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5500000001001000"]
+			description: [
+				"Abra o &bLivro de lore&r e ponha dentro qualquer item do Aether: ele conta o que é, de onde vem e para que serve, em português."
+				""
+				"É o manual desta dimensão. A Bibliotecária já pediu uma cópia."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "aether:book_of_lore"
+			}
+			id: "5500000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5500000003009001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5500000003009002"
+					item: { count: 4, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Põe um item, lê a fofoca"
+			tasks: [
+				{
+					advancement: "aether:read_lore"
+					criterion: ""
+					id: "5500000002009001"
+					title: "Ler o Livro de lore"
+					type: "advancement"
+				}
+			]
+			title: "Livro de lore"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000001003000"]
+			description: [
+				"Corredores de pedra dentro das ilhas e, no fim, um bloco enorme que não gosta de visita: o &6Slider&r. Só &epicareta&r o machuca."
+				""
+				"Ele desliza em linha reta e para um instante. Bata nessa hora e saia da frente. A chave que ele deixa abre o baú, onde pode estar a &blança&r boa contra Valquírias."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			id: "550000000100A000"
+			rewards: [
+				{
+					id: "550000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "550000000300A002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "550000000300A003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Bata na parede. Ela bate de volta."
+			tasks: [
+				{
+					advancement: "aether:bronze_dungeon"
+					criterion: ""
+					id: "550000000200A001"
+					title: "Derrotar o Slider"
+					type: "advancement"
+				}
+			]
+			title: "Masmorra de Bronze"
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["550000000100A000"]
+			description: [
+				"O templo flutuante de &bprata&r é casa das &bValquírias&r. Elas não atacam primeiro: fale, provoque e vença uma por vez. Cada uma entrega uma &bMedalha da vitória&r."
+				""
+				"Com &edez&r, a Rainha aceita conversar. Antes disso ela chama você de fracote, com educação."
+			]
+			id: "550000000100B000"
+			rewards: [
+				{
+					id: "550000000300B001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "550000000300B002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "550000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Marque hora com a Rainha"
+			tasks: [
+				{
+					count: 10L
+					id: "550000000200B001"
+					item: { count: 1, id: "aether:victory_medal" }
+					type: "item"
+				}
+			]
+			title: "Dez medalhas"
+			x: 9.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["550000000100B000"]
+			description: [
+				"Entregue as medalhas e lute. A &6Rainha Valquíria&r teleporta, corta rápido e chama raio sobre quem fica parado."
+				""
+				"No tesouro dela há armadura que dá &evoo temporário&r, com o conjunto completo, e ferramentas de alcance comprido. Às vezes, uma enxada. Acontece."
+			]
+			icon: {
+				id: "aether:silver_dungeon_key"
+			}
+			id: "550000000100C000"
+			rewards: [
+				{
+					id: "550000000300C001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "550000000300C002"
+					item: { count: 6, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "550000000300C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "Ela avisou que não pegaria leve"
+			tasks: [
+				{
+					advancement: "aether:silver_dungeon"
+					criterion: ""
+					id: "550000000200C001"
+					title: "Derrotar a Rainha Valquíria"
+					type: "advancement"
+				}
+			]
+			title: "Rainha Valquíria"
+			x: 9.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["550000000100C000"]
+			description: [
+				"Na ilha de &bouro&r, dentro do salão em brasa, espera o &6Espírito do Sol&r. Espada comum não o fere: &erebata os cristais de gelo&r contra ele e bata enquanto estiver congelado."
+				""
+				"No baú, um &bFragmento de vida&r dá um coração extra para sempre. E o Aether, enfim, ganha noite."
+			]
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			id: "550000000100D000"
+			rewards: [
+				{
+					id: "550000000300D001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "550000000300D002"
+					item: { count: 2, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "550000000300D003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "O problema de brigar com o meio-dia"
+			tasks: [
+				{
+					advancement: "aether:gold_dungeon"
+					criterion: ""
+					id: "550000000200D001"
+					title: "Derrotar o Espírito do Sol"
+					type: "advancement"
+				}
+			]
+			title: "Espírito do Sol"
+			x: 9.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["550000000100D000"]
+			description: [
+				"Com o sol obediente, dá para &edormir&r no Aether. Ponha uma cama na ilha mais alta e faça dela a sua."
+				""
+				"Um rei que tem casa em dois mundos começa a desconfiar que existem mais."
+			]
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "550000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "550000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "550000000300E002"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			subtitle: "Primeira noite em muito tempo"
+			tasks: [
+				{
+					advancement: "aether:aether_sleep"
+					criterion: ""
+					id: "550000000200E001"
+					title: "Dormir no Aether"
+					type: "advancement"
+				}
+			]
+			title: "Descanso merecido"
+			x: 9.75d
+			y: 7.0d
+		}
+	]
+	title: "Aether"
+}

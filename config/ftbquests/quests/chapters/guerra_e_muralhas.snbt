@@ -1,0 +1,655 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guerra_e_muralhas"
+	group: "0A000000000000E2"
+	icon: {
+		id: "minecolonies:banner_rally_guards"
+	}
+	id: "5000000000000000"
+	order_index: 8
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["240000000102D000" "240000000102E000"]
+			description: [
+				"Agachado, clique com a &bBandeira de Reunião&r nas suas Torres de Guarda para marcar cada uma. Agachado de novo, no ar, e os guardas delas largam a ronda e &evêm até você&r."
+				""
+				"Longe demais de casa eles recusam. A pesquisa &bEstandarte&r, com o Quartel no nível 4, ensina a fincar a bandeira num ponto e mandar todos para lá."
+			]
+			hide_dependency_lines: true
+			id: "5000000001001000"
+			rewards: [
+				{
+					id: "5000000003001001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5000000003001002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5000000003001003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Assobie e venham todos"
+			tasks: [
+				{
+					id: "5000000002001001"
+					item: { count: 1, id: "minecolonies:banner_rally_guards" }
+					type: "item"
+				}
+			]
+			title: "Bandeira de Reunião"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["240000000102E000"]
+			description: [
+				"Bárbaros, piratas, nórdicos, amazonas e egípcios: o tipo muda com o lugar da sua colônia. Todos podem largar um &bLivro arcaico&r, que a Torre do Feiticeiro transforma em livro encantado."
+				""
+				"Os chefes levam coisa melhor. Invasor quebra porta, não parede, então deixe só uma entrada e espere nela."
+			]
+			hide_dependency_lines: true
+			id: "5000000001002000"
+			rewards: [
+				{
+					id: "5000000003002001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5000000003002002"
+					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			subtitle: "Eles trouxeram presentes"
+			tasks: [
+				{
+					count: 3L
+					id: "5000000002002001"
+					item: { count: 1, id: "minecolonies:ancienttome" }
+					type: "item"
+				}
+			]
+			title: "Espólio de invasor"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["240000000102F000"]
+			description: [
+				"Com o &bQuartel&r de pé, cada nível dele libera mais uma &bTorre do Quartel&r dentro do terreno, até quatro. Cada torre abriga um guarda por nível."
+				""
+				"Feche as quatro no nível máximo e são vinte soldados no espaço de uma praça."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutbarrackstower"
+			}
+			id: "5000000001003000"
+			rewards: [
+				{
+					id: "5000000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5000000003003002"
+					item: { count: 4, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro cantos, quatro sustos"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks_tower"
+					criterion: ""
+					id: "5000000002003001"
+					title: "Construir uma Torre do Quartel"
+					type: "advancement"
+				}
+			]
+			title: "Torres do Quartel"
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5000000001003000"]
+			description: [
+				"Com o Quartel no nível 3, pesquise &bEspadas Aprimoradas&r por seis blocos de ferro. A cabana pede uma &6Peça de Mestre&r."
+				""
+				"Ali os cavaleiros treinam sem morrer. No nível 3, a pesquisa &bTreinamento de Escudeiro&r faz o escudo bloquear mais."
+			]
+			icon: {
+				id: "minecolonies:blockhutcombatacademy"
+			}
+			id: "5000000001004000"
+			rewards: [
+				{
+					id: "5000000003004001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5000000003004002"
+					item: { count: 4, id: "minecraft:shield" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5000000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Apanhar de um boneco, com método"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_combat_academy"
+					criterion: ""
+					id: "5000000002004001"
+					title: "Construir a Academia de Combate"
+					type: "advancement"
+				}
+			]
+			title: "Academia de Combate"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5000000001003000"]
+			description: [
+				"&bArcos Aprimorados&r também pede Quartel 3 e seis blocos de ferro. A &bArquearia&r é a escola de quem luta de longe."
+				""
+				"Pesquise depois &bConsumir Flechas&r: com munição de verdade, cada tiro dói mais. Ponha arqueiros no alto e cavaleiros no portão."
+			]
+			icon: {
+				id: "minecolonies:blockhutarchery"
+			}
+			id: "5000000001005000"
+			rewards: [
+				{
+					id: "5000000003005001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5000000003005002"
+					item: { count: 128, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5000000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Fique atrás do alvo. Atrás. DO ALVO."
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_archery"
+					criterion: ""
+					id: "5000000002005001"
+					title: "Construir a Arquearia"
+					type: "advancement"
+				}
+			]
+			title: "Arquearia"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5000000001004000" "5000000001005000"]
+			description: [
+				"Leve o Quartel ao &bnível 5&r com as quatro torres. É a maior obra militar da colônia e a que mais come tijolo."
+				""
+				"Depois dela, uma invasão deixa de ser susto e vira treino. A Coroa olha para isso."
+			]
+			icon: {
+				id: "minecolonies:blockhutbarracks"
+			}
+			id: "5000000001006000"
+			rewards: [
+				{
+					id: "5000000003006001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5000000003006002"
+					item: { count: 1, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5000000003006003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "Os vizinhos passaram a dar bom-dia"
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_all_barracks_towers"
+					criterion: ""
+					id: "5000000002006001"
+					title: "Quartel e quatro torres no máximo"
+					type: "advancement"
+				}
+			]
+			title: "Guarnição completa"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bReforçador&r do SecurityCraft troca blocos comuns por versões que &esó o dono quebra&r. Com ele na mão, bata na parede e ela muda no lugar."
+				""
+				"Vale para o Tesouro, para o Armazém e para aquela sala que ninguém precisa saber que existe."
+			]
+			hide_dependency_lines: true
+			id: "5000000001007000"
+			rewards: [
+				{
+					id: "5000000003007001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5000000003007002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Picareta nenhuma discute"
+			tasks: [
+				{
+					id: "5000000002007001"
+					item: { count: 1, id: "securitycraft:universal_block_reinforcer_lvl1" }
+					type: "item"
+				}
+			]
+			title: "Bloco reforçado"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5000000001007000"]
+			description: [
+				"&bTeclado&r mais porta de ferro reforçada: uma porta que pede código. O mesmo vale para baú, barril e fornalha."
+				""
+				"Se o reino tem mais de um jogador, o &bLeitor de Cartão&r e o &bEscâner de Retina&r fazem menos gente decorar números."
+			]
+			id: "5000000001008000"
+			rewards: [
+				{
+					id: "5000000003008001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5000000003008002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Não use 1234. Nem 4321."
+			tasks: [
+				{
+					id: "5000000002008001"
+					item: { count: 1, id: "securitycraft:keypad_door_item" }
+					type: "item"
+				}
+			]
+			title: "Porta com senha"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5000000001007000"]
+			description: [
+				"Prenda uma &bCâmera&r na muralha e vincule ao &bMonitor&r: até trinta delas, ao vivo, de qualquer cadeira."
+				""
+				"Uma no portão, uma no campo, uma no Ferreiro. Esta última por motivos pessoais."
+			]
+			id: "5000000001009000"
+			rewards: [
+				{
+					id: "5000000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5000000003009002"
+					item: { count: 32, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			subtitle: "O Guarda da noite agora vê novela"
+			tasks: [
+				{
+					count: 2L
+					id: "5000000002009001"
+					item: { count: 1, id: "securitycraft:security_camera" }
+					type: "item"
+				}
+				{
+					id: "5000000002009002"
+					item: { count: 1, id: "securitycraft:camera_monitor" }
+					type: "item"
+				}
+			]
+			title: "Câmeras"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5000000001009000"]
+			description: [
+				"A &bSentinela&r atira sem gastar munição. Clique nela para escolher o &emodo&r e o &ealvo&r: monstros, jogadores ou os dois."
+				""
+				"&7Dica: teste fora da vila primeiro. É melhor descobrir longe de casa o que ela considera um alvo.&r"
+			]
+			id: "500000000100A000"
+			rewards: [
+				{
+					id: "500000000300A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "500000000300A002"
+					item: { count: 4, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "500000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Não dorme, não almoça, não perdoa"
+			tasks: [
+				{
+					id: "500000000200A001"
+					item: { count: 1, id: "securitycraft:sentry" }
+					type: "item"
+				}
+			]
+			title: "Sentinela"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"O &bDerivador de Coerção&r transforma a energia do reino em &bFortron&r. O &bCapacitor&r guarda e reparte com as máquinas da mesma frequência."
+				""
+				"Tudo é aço e &bMatriz de Foco&r. Junte uma pilha de cada antes de começar a sonhar com cúpulas."
+			]
+			hide_dependency_lines: true
+			id: "500000000100B000"
+			rewards: [
+				{
+					id: "500000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "500000000300B002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Muralha que se liga na tomada"
+			tasks: [
+				{
+					id: "500000000200B001"
+					item: { count: 1, id: "mffs:coercion_deriver" }
+					type: "item"
+				}
+				{
+					id: "500000000200B002"
+					item: { count: 1, id: "mffs:fortron_capacitor" }
+					type: "item"
+				}
+			]
+			title: "Fortron"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["500000000100B000"]
+			description: [
+				"Ponha um &bmodo&r no &bProjetor&r (esfera, cubo, tubo) e ligue. &bMódulos de Escala&r aumentam o tamanho, o &bMódulo Cúpula&r corta o que ficaria debaixo da terra."
+				""
+				"O de &bCamuflagem&r faz a barreira parecer pedra. O de &bChoque&r explica com clareza que não é."
+			]
+			id: "500000000100C000"
+			rewards: [
+				{
+					id: "500000000300C001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "500000000300C002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "500000000300C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Uma bolha com opiniões fortes"
+			tasks: [
+				{
+					id: "500000000200C001"
+					item: { count: 1, id: "mffs:projector" }
+					type: "item"
+				}
+				{
+					id: "500000000200C002"
+					item: { count: 1, id: "mffs:sphere_mode" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "500000000200C003"
+					item: { count: 1, id: "mffs:scale_module" }
+					type: "item"
+				}
+			]
+			title: "Projetor de Campo de Força"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["500000000100C000"]
+			description: [
+				"Um campo ligado barra todo mundo, inclusive o Senhor do reino. O &bIdentificador Biométrico&r lê os &bCartões&r e deixa passar quem tem permissão."
+				""
+				"Faça o seu cartão &eantes&r de ligar a cúpula. Dizem que há um rei do lado de fora até hoje."
+			]
+			id: "500000000100D000"
+			rewards: [
+				{
+					id: "500000000300D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "500000000300D002"
+					item: { count: 32, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			subtitle: "Seu próprio escudo não conhece você"
+			tasks: [
+				{
+					id: "500000000200D001"
+					item: { count: 1, id: "mffs:biometric_identifier" }
+					type: "item"
+				}
+				{
+					id: "500000000200D002"
+					item: { count: 1, id: "mffs:id_card" }
+					type: "item"
+				}
+			]
+			title: "Identificador Biométrico"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000116" "240000000102E000"]
+			description: [
+				"Os gigantes do &bCataclysm&r têm endereço fixo. Aprenda o caminho antes da briga: no Nether, a &bForja das Almas&r é onde a Monstruosidade foi feita."
+				""
+				"Leve pérolas, comida e uma saída. Observar também é vencer."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:soul_campfire"
+			}
+			id: "500000000100E000"
+			rewards: [
+				{
+					id: "500000000300E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "500000000300E002"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Reconhecimento, não turismo"
+			tasks: [
+				{
+					advancement: "cataclysm:find_soul_black_smith"
+					criterion: ""
+					id: "500000000200E001"
+					title: "Encontrar a Forja das Almas"
+					type: "advancement"
+				}
+			]
+			title: "Forja das Almas"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["500000000100E000"]
+			description: [
+				"Nas &bplanícies nevadas&r há uma prisão soterrada, cheia de guerreiros mortos que não largaram o posto. Entre, saqueie, saia."
+				""
+				"O que dorme mais fundo é assunto para quem já tem armadura de Era III. Hoje basta achar a porta."
+			]
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "500000000100F000"
+			rewards: [
+				{
+					id: "500000000300F001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "500000000300F002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "500000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Os guardas nunca foram dispensados"
+			tasks: [
+				{
+					advancement: "cataclysm:find_frosted_prison"
+					criterion: ""
+					id: "500000000200F001"
+					title: "Encontrar a Prisão do Gelo"
+					type: "advancement"
+				}
+			]
+			title: "Prisão do Gelo"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["500000000100F000"]
+			description: [
+				"Na &bCidadela&r em ruínas do End, os corredores são de &bGolens do End&r. Lentos, pesados e muito dispostos a mostrar o chão para você."
+				""
+				"Fique atrás, recue quando ele erguer os braços, repita. É o ensaio para o Guardião que mora no fundo."
+			]
+			icon: {
+				id: "minecraft:end_stone_bricks"
+			}
+			id: "5000000001010000"
+			rewards: [
+				{
+					id: "5000000003010001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5000000003010002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5000000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Bate como quem fecha porta"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ender_golem"
+					criterion: ""
+					id: "5000000002010001"
+					title: "Destruir um Golem do End"
+					type: "advancement"
+				}
+			]
+			title: "Golem do End"
+			x: 15.0d
+			y: 3.5d
+		}
+	]
+	title: "Guerra e muralhas"
+}

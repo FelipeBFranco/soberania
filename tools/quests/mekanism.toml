@@ -1,0 +1,447 @@
+titulo = "Mekanism"
+grupo = "pilares"
+icone = "mekanism:elite_control_circuit"
+ordem = 26
+prefixo = "44"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Oficina ──
+[[q]]
+nome = "infusor"
+ramo = "Oficina"
+titulo = "Infusor Metalúrgico"
+sub = "Ferro com recheio"
+texto = [
+  "A porta do &bMekanism&r pede uma &6Peça de Mestre&r, um lingote de &bósmio&r e uma fornalha. O &bInfusor&r mistura metal com carvão, redstone ou diamante, e quase toda peça do mod passa por ele.",
+  "",
+  "Alimente com energia de qualquer gerador. O resto do capítulo é consequência.",
+]
+depende = ["era_2_ferro:peca_de_mestre"]
+tarefas = ["item mekanism:metallurgic_infuser"]
+premios = ["xp 75", "item mekanism:ingot_osmium 16"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "aco"
+ramo = "Oficina"
+titulo = "Aço e liga"
+sub = "Carvão no ferro, redstone no cobre"
+texto = [
+  "Infunda &ecarvão&r no ferro duas vezes e asse o pó: sai &bAço&r. Infunda &eredstone&r no cobre e sai &bLiga Fundida&r.",
+  "",
+  "São as duas matérias que o Ferreiro do reino vai pedir pelo resto da vida.",
+  "",
+  "&7Dica: passe carvão e redstone pela Câmara de Enriquecimento antes. Enriquecidos, rendem muito mais no Infusor.&r",
+]
+depende = ["infusor"]
+tarefas = ["item mekanism:ingot_steel 16", "item mekanism:alloy_infused 8"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:coal_block 8"]
+
+[[q]]
+nome = "carcaca"
+ramo = "Oficina"
+titulo = "Circuito e carcaça"
+sub = "Um pensa, o outro apanha"
+texto = [
+  "Lingote de ósmio com redstone dá o &bCircuito de Controle Básico&r. Aço, vidro e ósmio dão o &bRevestimento de aço&r.",
+  "",
+  "Faça vários. Todas as máquinas daqui para a frente são estes dois com alguma coisa no meio.",
+]
+depende = ["aco"]
+tarefas = ["item mekanism:basic_control_circuit 8", "item mekanism:steel_casing 4"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:redstone 64"]
+
+[[q]]
+nome = "configurador"
+ramo = "Oficina"
+titulo = "Configurador"
+sub = "Toda máquina tem um lado certo"
+texto = [
+  "Cada face de uma máquina pode ser entrada, saída, energia ou nada. O &bConfigurador&r muda isso direto no bloco, e também ajusta os canos.",
+  "",
+  "Na janela da máquina, a aba de configuração faz o mesmo e ainda tem a &bejeção automática&r. É o que separa uma fábrica de uma sala cheia de caixas.",
+]
+depende = ["carcaca"]
+tarefas = ["item mekanism:configurator"]
+premios = ["xp 50", "item mekanism:basic_universal_cable 16"]
+
+[[q]]
+nome = "fabrica"
+ramo = "Oficina"
+titulo = "Fábricas"
+sub = "Três de uma vez, sem reclamar"
+texto = [
+  "Um &bInstalador de Nível&r transforma a máquina que já está no chão numa &bFábrica&r, que processa vários itens lado a lado. Cada nível abre mais linhas.",
+  "",
+  "&7Dica: use o instalador agachado, na máquina ligada. Ela guarda tudo o que tinha dentro.&r",
+]
+depende = ["carcaca"]
+tarefas = ["avanco mekanism:factory | Montar uma fábrica ou usar um instalador"]
+premios = ["xp 75", "item mekanism:alloy_infused 16", "trouxa"]
+icone = "mekanism:basic_smelting_factory"
+
+[[q]]
+nome = "melhorias"
+ramo = "Oficina"
+titulo = "Velocidade e energia"
+sub = "Mais rápido custa mais. Surpresa."
+texto = [
+  "Oito &bMelhorias de Velocidade&r deixam a máquina dez vezes mais rápida e bem mais gulosa. As de &bEnergia&r seguram a conta.",
+  "",
+  "Ponha as duas juntas, em pares, e o gerador agradece.",
+]
+depende = ["fabrica"]
+tarefas = ["item mekanism:upgrade_speed 4", "item mekanism:upgrade_energy 4"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:glass 32"]
+opcional = true
+
+[[q]]
+nome = "caixa"
+ramo = "Oficina"
+titulo = "Caixa de papelão"
+sub = "O caminhão de mudança cabe no bolso"
+texto = [
+  "Serragem vira a &bCaixa de papelão&r. Vazia, ela embrulha um bloco com tudo dentro: baú cheio, máquina configurada, o que for.",
+  "",
+  "Ponha no lugar novo e desembrulhe. O armazém do reino já mudou de endereço assim, numa tarde.",
+]
+depende = ["serraria"]
+tarefas = ["item mekanism:cardboard_box 2"]
+premios = ["xp 50", "item minecraft:chest 8"]
+opcional = true
+
+[[q]]
+nome = "serraria"
+ramo = "Oficina"
+titulo = "Serraria de Precisão"
+sub = "Seis tábuas de cada tronco"
+texto = [
+  "A &bSerraria&r tira mais tábuas de cada tronco do que a bancada e ainda sobra &bserragem&r.",
+  "",
+  "O Construtor consome madeira como quem respira. Esta máquina é um lenhador a mais, que não almoça.",
+]
+depende = ["carcaca"]
+tarefas = ["item mekanism:precision_sawmill"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:oak_log 64"]
+opcional = true
+
+# ── Minério ──
+[[q]]
+nome = "dobrar"
+ramo = "Minério"
+titulo = "Dois de um"
+sub = "O mineiro não precisa saber"
+texto = [
+  "A &bCâmara de Enriquecimento&r tira dois pós de cada minério, e a &bFundição Energizada&r assa. O &bTriturador&r cuida de desfazer lingote em pó quando precisar.",
+  "",
+  "Ligue uma na outra com a ejeção automática e a fila anda sem você.",
+]
+depende = ["carcaca"]
+tarefas = ["item mekanism:enrichment_chamber", "item mekanism:energized_smelter", "item mekanism:crusher"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:raw_iron_block 4", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "separador"
+ramo = "Minério"
+titulo = "Separador Eletrolítico"
+sub = "Água tem duas histórias para contar"
+texto = [
+  "Dê &eágua&r e energia ao &bSeparador&r e ele devolve &bhidrogênio&r de um lado e &boxigênio&r do outro.",
+  "",
+  "O oxigênio alimenta a próxima máquina do minério. O hidrogênio guarde, queime ou solte, mas não acumule: tanque cheio para o serviço.",
+]
+depende = ["dobrar"]
+tarefas = ["item mekanism:electrolytic_separator"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item mekanism:basic_pressurized_tube 16"]
+
+[[q]]
+nome = "triplicar"
+ramo = "Minério"
+titulo = "Três de um"
+sub = "Purificar é cobrar imposto da pedra"
+texto = [
+  "A &bCâmara de Purificação&r lava o minério com oxigênio e tira três &bamontoados&r. Depois é Triturador, Enriquecimento e forno.",
+  "",
+  "São mais máquinas em fila e um terço a mais de metal. Com a cidade crescendo, a conta fecha.",
+]
+depende = ["separador", "liga_reforcada"]
+tarefas = ["item mekanism:purification_chamber"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:raw_gold_block 2", "trouxa"]
+
+[[q]]
+nome = "quadruplicar"
+ramo = "Minério"
+titulo = "Quatro de um"
+sub = "Agora com cheiro de piscina"
+era = 3
+texto = [
+  "A &bCâmara de Injeção Química&r usa &bcloreto de hidrogênio&r: hidrogênio do Separador e cloro da &bsalmoura&r, juntos num &bInfusor Químico&r.",
+  "",
+  "A salmoura sai da &bPlanta de Evaporação Térmica&r, uma torre que cozinha água até sobrar sal. Quando a linha inteira roda, cada minério vira quatro.",
+]
+depende = ["triplicar"]
+tarefas = ["item mekanism:chemical_injection_chamber", "item mekanism:chemical_infuser"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 150", "item minecraft:raw_gold_block 4", "bolsa"]
+
+[[q]]
+nome = "quintuplicar"
+ramo = "Minério"
+titulo = "Cinco de um"
+sub = "O máximo que a pedra confessa"
+era = 3
+texto = [
+  "A &bCâmara de Dissolução&r ataca o minério com ácido sulfúrico, a &bLavadora&r limpa a lama com água e o &bCristalizador&r devolve cristais.",
+  "",
+  "É a linha mais comprida do Mekanism e a mais bonita de ver funcionando. Monte com calma e leve um caderno.",
+]
+depende = ["quadruplicar"]
+tarefas = [
+  "item mekanism:chemical_dissolution_chamber",
+  "item mekanism:chemical_washer",
+  "item mekanism:chemical_crystallizer",
+]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:raw_iron_block 16", "bolsa"]
+forma = "pentagon"
+tamanho = 1.4
+opcional = true
+
+# ── Ligas ──
+[[q]]
+nome = "liga_reforcada"
+ramo = "Ligas"
+titulo = "Liga Reforçada"
+sub = "Diamante por dentro"
+texto = [
+  "Infunda &ediamante&r na Liga Fundida e ela vira &bReforçada&r. Com ligas e um circuito de cada nível, os &bcircuitos avançado e elite&r saem na bancada.",
+  "",
+  "Pó de diamante rende igual e a Câmara de Enriquecimento estica cada um.",
+]
+depende = ["aco"]
+tarefas = ["item mekanism:alloy_reinforced 8", "item mekanism:elite_control_circuit"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:diamond 4"]
+
+[[q]]
+nome = "obsidiana_refinada"
+ramo = "Ligas"
+titulo = "Obsidiana Refinada"
+sub = "Mais dura que o imposto"
+texto = [
+  "Triture obsidiana, infunda o pó com &ediamante&r e leve ao &bCompressor de Ósmio&r. Sai um lingote roxo que não quebra por nada.",
+  "",
+  "Vira armadura melhor que netherita, moldura de teletransportador e, infundida na liga, a &bLiga Atômica&r.",
+]
+depende = ["liga_reforcada"]
+tarefas = ["item mekanism:ingot_refined_obsidian 8", "item mekanism:osmium_compressor"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:obsidian 32", "trouxa"]
+
+[[q]]
+nome = "liga_atomica"
+ramo = "Ligas"
+titulo = "Liga Atômica"
+sub = "Não pergunte o que tem dentro"
+texto = [
+  "Obsidiana Refinada infundida na Liga Reforçada dá a &bLiga Atômica&r, e dela sai o &bCircuito Ultimate&r.",
+  "",
+  "É a ponta da linha comum. Os projetos grandes da Era IV, como a Mineradora Digital e a fusão, começam com um baú disto.",
+]
+depende = ["obsidiana_refinada"]
+tarefas = ["item mekanism:alloy_atomic 4", "item mekanism:ultimate_control_circuit"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:diamond 8", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "desintegrador"
+ramo = "Ligas"
+titulo = "Desintegrador Atômico"
+sub = "Picareta, machado, pá e argumento"
+texto = [
+  "Uma ferramenta só, movida a energia, que quebra tudo. Troque o modo com a tecla de modo e agachar: devagar, normal, rápido, veio inteiro.",
+  "",
+  "Carregue no &bCarregador&r, no chão da oficina, ou num Cubo de Energia.",
+]
+depende = ["liga_atomica"]
+tarefas = ["item mekanism:atomic_disassembler"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:golden_apple 2"]
+opcional = true
+
+# ── Longe ──
+[[q]]
+nome = "teleportador"
+ramo = "Longe"
+titulo = "Teletransportador"
+sub = "A estrada mais curta é nenhuma"
+texto = [
+  "O bloco pede um &6Sigilo Arcano&r e um núcleo. Em volta dele vai uma moldura de &bEstruturas&r, três de largura por quatro de altura, com o &bTeletransportador&r embaixo, no meio.",
+  "",
+  "Dois portais com a &emesma frequência&r se enxergam, mesmo entre dimensões. Capital de um lado, fronteira do outro, guarda nos dois.",
+]
+depende = ["obsidiana_refinada", "era_2_ferro:sigilo"]
+tarefas = ["item mekanism:teleporter 2", "item mekanism:teleporter_frame 18"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
+forma = "hexagon"
+
+[[q]]
+nome = "jetpack"
+ramo = "Longe"
+titulo = "Jetpack"
+sub = "Movido a hidrogênio e coragem"
+texto = [
+  "Encha o tanque com o &bhidrogênio&r do Separador e suba. O modo flutuar mantém você no lugar enquanto constrói.",
+  "",
+  "&7Dica: os Corredores, nos pés, seguram a queda quando o tanque acaba. Ele sempre acaba.&r",
+]
+depende = ["separador", "liga_reforcada"]
+tarefas = ["item mekanism:jetpack"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:firework_rocket 32"]
+opcional = true
+
+[[q]]
+nome = "oiq"
+ramo = "Longe"
+titulo = "Organizador Quântico"
+sub = "Onde ficam os itens? Sim."
+texto = [
+  "Uma &bMatriz de Disco&r, um &bDisco do OIQ&r e um &bPainel&r com a mesma frequência formam um armazém sem um cabo sequer.",
+  "",
+  "Importadores e Exportadores ligam baús distantes à mesma rede. É a resposta do Mekanism ao AE2, e a janela do painel já vem com bancada.",
+  "",
+  "&7Dica: só o disco leva quatro circuitos Ultimate. Deixe uma fábrica de circuitos rodando antes.&r",
+]
+depende = ["liga_atomica"]
+tarefas = ["item mekanism:qio_drive_array", "item mekanism:qio_dashboard", "item mekanism:qio_drive_base"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:ender_chest", "bolsa"]
+opcional = true
+
+# ── Átomo ──
+[[q]]
+nome = "fissao"
+ramo = "Átomo"
+titulo = "Reator de Fissão"
+sub = "Leia o manual. Desta vez é sério."
+era = 3
+texto = [
+  "Uma caixa de &bRevestimentos&r com colunas de &bCombustível de Fissão&r dentro, cada uma com uma &bHaste de Controle&r no topo. Combustível físsil entra, água resfria, e saem vapor e &cresíduo radioativo&r.",
+  "",
+  "Faltou água ou encheu o resíduo, ele derrete. E quando derrete, leva o bairro junto.",
+  "",
+  "&7Dica: comece queimando pouco, longe da vila, e com um tanque de água sobrando.&r",
+]
+depende = ["liga_atomica"]
+tarefas = [
+  "item mekanismgenerators:fission_reactor_casing 32",
+  "item mekanismgenerators:fission_fuel_assembly 2",
+  "item mekanismgenerators:control_rod_assembly",
+]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:water_bucket", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "traje_amarelo"
+ramo = "Átomo"
+titulo = "Roupa de domingo atômico"
+sub = "Amarelo combina com sobreviver"
+era = 3
+texto = [
+  "Vista o traje &bAnti-Radiação&r inteiro antes de chegar perto de resíduo. O &bContador Geiger&r diz como está o ambiente, e o &bDosímetro&r diz como está você.",
+  "",
+  "Guarde a sobra em &bBarris de resíduos&r e nunca os quebre. A colônia não tem Hospital para isso.",
+]
+depende = ["fissao"]
+tarefas = ["avanco mekanism:radiation_prevention | Vestir o traje Anti-Radiação", "item mekanism:geiger_counter"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item mekanism:radioactive_waste_barrel 4"]
+icone = "mekanism:hazmat_mask"
+
+[[q]]
+nome = "turbina"
+ramo = "Átomo"
+titulo = "Turbina Industrial"
+sub = "Chaleira de rei"
+era = 3
+texto = [
+  "O vapor do reator gira a &bTurbina&r, uma torre com rotor no centro, pás em volta dele e &bVentiladores&r no alto. É ela que transforma o calor em luz para a cidade.",
+  "",
+  "O condensador devolve a água para o reator. Feche o ciclo e a dupla roda quase sozinha.",
+]
+depende = ["fissao"]
+tarefas = [
+  "item mekanismgenerators:turbine_rotor 5",
+  "item mekanismgenerators:turbine_blade 10",
+  "item mekanismgenerators:rotational_complex",
+]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:copper_block 16", "bolsa"]
+
+[[q]]
+nome = "polonio"
+ramo = "Átomo"
+titulo = "Polônio"
+sub = "O lixo mais caro do reino"
+era = 3
+texto = [
+  "Passe o resíduo do reator por um &bAtivador Neutrônico Solar&r, a céu aberto, e ele vira &bpolônio&r. A Câmara de Reação Pressurizada o prensa em pastilhas.",
+  "",
+  "Elas são a chave da MekaSuit e da antimatéria. Tudo o que o mod tem de mais exagerado passa por aqui.",
+]
+depende = ["traje_amarelo"]
+tarefas = ["avanco mekanism:polonium | Refinar uma Pastilha de Polônio"]
+premios = ["xp 200", "item minecraft:glowstone 32", "bolsa"]
+icone = "mekanism:pellet_polonium"
+forma = "hexagon"
+
+[[q]]
+nome = "mekasuit"
+ramo = "Átomo"
+titulo = "MekaSuit"
+sub = "O rei veste a fábrica"
+era = 3
+texto = [
+  "Netherita, circuitos Ultimate, folhas de PEAD e polônio. A &bMekaSuit&r nasce vazia: os poderes entram como &bmódulos&r, um por um, na &bEstação de Modificação&r.",
+  "",
+  "Voo, visão, respiração, proteção contra radiação. Enquanto houver carga, quase nada atravessa.",
+]
+depende = ["polonio"]
+tarefas = ["item mekanism:modification_station", "item mekanism:mekasuit_bodyarmor"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 300", "item minecraft:netherite_scrap 4", "dadiva"]
+forma = "gear"
+tamanho = 1.6
+
+[[q]]
+nome = "antimateria"
+ramo = "Átomo"
+titulo = "Antimatéria"
+sub = "Não derrube"
+era = 4
+texto = [
+  "O &bAlternador de Fases Supercrítico&r é uma casca enorme de revestimentos com bobinas nas portas. Recebe polônio e uma quantidade absurda de energia, e devolve &bantimatéria&r, gota por gota.",
+  "",
+  "Fica além da fusão. Quem chega aqui não está mais construindo uma fábrica, e sim um argumento.",
+]
+depende = ["polonio", "era_4_soberania:fusao"]
+tarefas = ["avanco mekanism:antimatter | Criar uma Pastilha de Antimatéria"]
+premios = ["xp 500", "item minecraft:nether_star", "dadiva"]
+icone = "mekanism:pellet_antimatter"
+opcional = true

@@ -1,0 +1,784 @@
+titulo = "A Coroa"
+grupo = "eras"
+icone = "soberania:coroa_de_ferro_e_mana"
+ordem = 9
+prefixo = "3F"
+era = 4
+modo = "flexible"
+
+# Objetivo final: 12 Regalias, três de cada família, viram a Coroa de Ferro e Mana (receita em kubejs/server_scripts/coroa.js).
+# Para trocar o que uma prova pede, mude só as tarefas e o texto aqui: a receita conhece as Regalias, não os marcos.
+# Cada família tem três Regalias. Nenhuma prova exige terminar um mod, e quase todas aceitam mais de um caminho.
+# Para trocar a meta final inteira, tire este arquivo, kubejs/server_scripts/coroa.js e as linhas da Coroa nos outros scripts; nenhum outro capítulo depende dele por id.
+
+# ── O chamado ──
+[[q]]
+nome = "doze"
+ramo = "O chamado"
+titulo = "&6Doze Regalias&r"
+sub = "Uma coroa que ninguém pode te dar"
+texto = [
+  "A &6Coroa de Ferro e Mana&r não cai de chefe e não se compra. Ela se monta com &edoze Regalias&r, e cada uma prova uma coisa que o seu reino sabe fazer:",
+  "",
+  "- três &bdo Reino&r: casa, povo e guarda",
+  "- três &bde Ferro&r: energia, memória e braço",
+  "- três &bde Mana&r: página, rito e alma",
+  "- três &bdos Mundos&r: céu, asa e batalha",
+  "",
+  "A ordem é sua. Num grupo, dividam: o marco vale para todos, e cada um recebe as suas.",
+  "",
+  "&7Dica: a Regalia é prêmio de quest e não tem receita. Pegue quando for usar, e guarde em cofre.&r",
+]
+depende = ["era_2_ferro:porta"]
+tarefas = ["marcar Eu quero a Coroa"]
+premios = ["xp 100", "item minecraft:gold_ingot 16"]
+forma = "gear"
+tamanho = 1.8
+icone = "soberania:coroa_de_ferro_e_mana"
+x = 14.25
+y = 2.0
+
+# ── Regalias do Reino ──
+[[q]]
+nome = "prefeitura"
+ramo = "Regalias do Reino"
+titulo = "A Prefeitura no topo"
+sub = "O prefeito pediu um elevador"
+texto = [
+  "Leve a &bPrefeitura&r ao &enível 5&r. Daqui para a frente ela não é prédio de governo, é o miolo de um &bPalácio&r, e a obra dele é sua.",
+  "",
+  "&7Dica: construtor bom e armazém cheio adiantam mais que pressa.&r",
+]
+depende = ["doze"]
+tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
+premios = ["xp 200", "item minecraft:quartz_block 32", "bolsa"]
+x = 0.0
+y = 2.5
+
+[[q]]
+nome = "pedra"
+ramo = "Regalias do Reino"
+titulo = "A pedra do Palácio"
+sub = "Obra pública, prazo privado"
+texto = [
+  "Entregue &e512 tijolos de pedra e 128 vidros&r. É carga de comboio, não de mochila: Pedreiro, Vidraceiro e as máquinas do reino fazem isso em uma tarde.",
+  "",
+  "Se você está quebrando pedra à mão a esta altura, volte dois capítulos.",
+]
+depende = ["prefeitura"]
+tarefas = ["consome minecraft:stone_bricks 512", "consome minecraft:glass 128"]
+premios = ["xp 150", "item minecraft:chiseled_stone_bricks 32"]
+x = 0.0
+y = 4.0
+
+[[q]]
+nome = "salao"
+ramo = "Regalias do Reino"
+titulo = "O grande salão"
+sub = "Eco incluso"
+texto = [
+  "Quartzo para o chão, ouro para os olhos das visitas, livros para fingir que alguém leu. Entregue tudo e &elevante o Palácio&r no mundo, do jeito que você imaginou.",
+  "",
+  "Ninguém vai conferir a planta. O reino inteiro vai conferir a fachada.",
+]
+depende = ["pedra"]
+tarefas = ["consome minecraft:quartz_block 128", "consome minecraft:gold_block 8", "consome minecraft:bookshelf 32"]
+premios = ["xp 200", "item minecraft:lantern 16", "bolsa"]
+x = 0.0
+y = 5.5
+
+[[q]]
+nome = "regalia_casa"
+ramo = "Regalias do Reino"
+titulo = "&6Regalia da Casa&r"
+sub = "A primeira pedra e a última"
+texto = [
+  "O Palácio existe. Seu povo já marca encontro na frente dele, e crianças já descobriram qual corredor escorrega.",
+  "",
+  "Esta Regalia não é pelo ouro. É por ter terminado uma obra.",
+]
+depende = ["salao"]
+tarefas = ["marcar O Palácio está de pé"]
+premios = ["xp 250", "item soberania:regalia_do_reino"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_do_reino"
+x = 0.0
+y = 7.25
+
+[[q]]
+nome = "cinquenta"
+ramo = "Regalias do Reino"
+titulo = "Cinquenta almas"
+sub = "Alguém aprendeu o nome de todos"
+texto = [
+  "Tenha &e50 cidadãos&r. Cama, comida boa e segurança trazem gente; a pesquisa da &bUniversidade&r levanta o limite.",
+  "",
+  "&7Dica: súdito com Selo de Vassalagem também conta como cidadão depois de contratado.&r",
+]
+depende = ["doze"]
+tarefas = ["avanco minecolonies:minecolonies/colony_population_50"]
+premios = ["xp 150", "item minecraft:bread 64"]
+x = 1.5
+y = 5.5
+
+[[q]]
+nome = "regalia_povo"
+ramo = "Regalias do Reino"
+titulo = "&6Regalia do Povo&r"
+sub = "Setenta e cinco opiniões sobre o imposto"
+texto = [
+  "Chegue a &e75 cidadãos&r. Goblin discute com elfo na fila do pão, e o pão acaba do mesmo jeito.",
+  "",
+  "Rei sem povo é só alguém bem vestido. Você já pode se vestir bem.",
+]
+depende = ["cinquenta"]
+tarefas = ["avanco minecolonies:minecolonies/colony_population_75"]
+premios = ["xp 250", "item soberania:regalia_do_reino"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_do_reino"
+x = 1.5
+y = 7.25
+
+[[q]]
+nome = "quartel"
+ramo = "Regalias do Reino"
+titulo = "Quem segura a noite"
+sub = "Guarda que treina, guarda que volta"
+texto = [
+  "Erga o &bQuartel&r. Uma cidade deste tamanho não pode depender de você estar em casa quando o ataque vem.",
+  "",
+  "Ele pede uma Peça de Mestre, e o Ferreiro já nem pergunta mais para quê.",
+]
+depende = ["doze"]
+tarefas = ["avanco minecolonies:military/build_barracks"]
+premios = ["xp 150", "item minecraft:iron_block 4"]
+x = 3.0
+y = 5.5
+
+[[q]]
+nome = "regalia_guarda"
+ramo = "Regalias do Reino"
+titulo = "&6Regalia da Guarda&r"
+sub = "Trinta espadas e nenhuma sua"
+texto = [
+  "Tenha &e30 guardas&r contratados. Torres, Quartel, arqueiro, cavaleiro: a mistura é sua.",
+  "",
+  "Na próxima invasão, sente na muralha e assista. É o melhor teste que existe, e o único com pipoca.",
+]
+depende = ["quartel"]
+tarefas = ["avanco minecolonies:military/army_30"]
+premios = ["xp 250", "item soberania:regalia_do_reino"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_do_reino"
+x = 3.0
+y = 7.25
+
+# ── Regalias de Ferro ──
+[[q]]
+nome = "fusao"
+ramo = "Regalias de Ferro"
+titulo = "Uma estrela na garagem"
+sub = "O seguro não cobre"
+texto = [
+  "Primeiro caminho da energia: o &bReator de Fusão&r do Mekanism. O controlador leva um &6Coração do Reino&r, e o resto é estrutura, combustível e fé.",
+  "",
+  "Monte a base e ligue. Depois não olhe direto.",
+]
+depende = ["doze"]
+tarefas = ["item mekanismgenerators:fusion_reactor_controller"]
+premios = ["xp 200", "item mekanism:ultimate_control_circuit 2"]
+opcional = true
+sem_receita = "receita soberania:trava/controlador_de_fusao, a etapa química não entra no despejo"
+x = 5.0
+y = 5.5
+
+[[q]]
+nome = "fusao_mi"
+ramo = "Regalias de Ferro"
+titulo = "A estrela escravizada"
+sub = "Mesma ideia, outra papelada"
+texto = [
+  "Segundo caminho da energia: o &bReator de Fusão&r do Modern Industrialization, para quem veio pelo vapor e nunca olhou para trás.",
+  "",
+  "Longo, caro e digno de fotografia na parede do Palácio.",
+]
+depende = ["doze"]
+tarefas = ["item modern_industrialization:fusion_reactor"]
+premios = ["xp 200", "item minecraft:copper_block 16"]
+opcional = true
+x = 6.5
+y = 5.5
+
+[[q]]
+nome = "nitro"
+ramo = "Regalias de Ferro"
+titulo = "Luz sem estrela"
+sub = "Para quem prefere cristal a plasma"
+texto = [
+  "Terceiro caminho da energia: o &bReator Nitro&r do Powah. Mais discreto, mesma conta no fim do mês.",
+  "",
+  "Um reator inteiro usa dezenas de blocos. Quatro mostram que você chegou ao último degrau; o resto é paciência.",
+]
+depende = ["doze"]
+tarefas = ["item powah:reactor_nitro 4"]
+premios = ["xp 200", "item minecraft:blue_ice 8"]
+opcional = true
+x = 8.0
+y = 5.5
+
+[[q]]
+nome = "regalia_chama"
+ramo = "Regalias de Ferro"
+titulo = "&6Regalia da Chama&r"
+sub = "Ninguém mais acende vela"
+texto = [
+  "Basta &eum&r dos três reatores. Entregue a redstone da rede pública e ligue a cidade nele: ruas, oficinas, cozinhas.",
+  "",
+  "Um reino que nunca apaga é visto de longe. Prepare-se para visitas.",
+]
+depende = ["fusao", "fusao_mi", "nitro"]
+tarefas = ["consome minecraft:redstone_block 64"]
+premios = ["xp 300", "item soberania:regalia_de_ferro"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_de_ferro"
+x = 6.5
+y = 7.25
+
+[[q]]
+nome = "memoria_me"
+ramo = "Regalias de Ferro"
+titulo = "O armazém que responde"
+sub = "Prateleira nenhuma, resposta para tudo"
+texto = [
+  "Primeiro caminho da memória: o &bControlador ME&r do Applied Energistics, com terminal de moldes para ele fabricar sozinho.",
+  "",
+  "O primeiro Controlador custa um Coração do Reino. Os seguintes, não.",
+]
+depende = ["doze"]
+tarefas = ["item ae2:controller", "item ae2:pattern_encoding_terminal"]
+premios = ["xp 200", "item ae2:fluix_crystal 32"]
+opcional = true
+x = 9.5
+y = 5.5
+
+[[q]]
+nome = "memoria_rs"
+ramo = "Regalias de Ferro"
+titulo = "O armazém que obedece"
+sub = "Menos canais, menos lágrimas"
+texto = [
+  "Segundo caminho da memória: a &bControladora&r do Refined Storage e um autofabricador. Pede um Coração do Reino e devolve as suas noites.",
+]
+depende = ["doze"]
+tarefas = ["item refinedstorage:controller", "item refinedstorage:autocrafter"]
+premios = ["xp 200", "item minecraft:quartz 32"]
+opcional = true
+x = 11.0
+y = 5.5
+
+[[q]]
+nome = "regalia_memoria"
+ramo = "Regalias de Ferro"
+titulo = "&6Regalia da Memória&r"
+sub = "O reino sabe quantos parafusos tem"
+texto = [
+  "Com &eum&r dos dois armazéns no ar, aposente os baús velhos: entregue &e64&r. Cada um deles tem uma pá esquecida no fundo, e você sabe.",
+  "",
+  "Um governo que encontra as próprias coisas já está à frente da maioria.",
+]
+depende = ["memoria_me", "memoria_rs"]
+tarefas = ["consome minecraft:chest 64"]
+premios = ["xp 300", "item soberania:regalia_de_ferro"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_de_ferro"
+x = 10.25
+y = 7.25
+
+[[q]]
+nome = "minerador"
+ramo = "Regalias de Ferro"
+titulo = "A melhor amiga do buraco"
+sub = "Ela não reclama de poeira"
+texto = [
+  "Primeiro caminho do braço: a &bMineradora Digital&r. Diga o que quer, e ela tira só isso, sem abrir cratera.",
+]
+depende = ["doze"]
+tarefas = ["avanco mekanism:digital_miner"]
+premios = ["xp 200", "item minecraft:diamond 8"]
+opcional = true
+x = 12.5
+y = 5.5
+
+[[q]]
+nome = "pedreira"
+ramo = "Regalias de Ferro"
+titulo = "O buraco oficial"
+sub = "Com placa e tudo"
+texto = [
+  "Segundo caminho do braço: a &bescavadeira&r. Nada de sutileza; ela desce até a rocha e volta com o chão no colo. Longe da vila, por favor.",
+]
+depende = ["doze"]
+tarefas = ["item quarryplus:quarry"]
+premios = ["xp 200", "item minecraft:diamond 8"]
+opcional = true
+x = 14.0
+y = 5.5
+
+[[q]]
+nome = "laser"
+ramo = "Regalias de Ferro"
+titulo = "Luz que cava"
+sub = "Minério sem mina"
+texto = [
+  "Terceiro caminho do braço: a &bBase de Laser de Minério&r. Brocas em volta, lente no meio, e o metal aparece sem ninguém descer uma escada.",
+]
+depende = ["doze"]
+tarefas = ["item industrialforegoing:ore_laser_base"]
+premios = ["xp 200", "item minecraft:diamond 8"]
+opcional = true
+sem_receita = "receita soberania:trava/base_do_laser_de_minerio; a etapa com fluido não entra no despejo"
+x = 15.5
+y = 5.5
+
+[[q]]
+nome = "regalia_braco"
+ramo = "Regalias de Ferro"
+titulo = "&6Regalia do Braço&r"
+sub = "O mineiro foi promovido"
+texto = [
+  "&eUma&r das três máquinas basta. Entregue &e64 blocos de ferro&r: se ela trabalhou de verdade, você nem vai sentir falta.",
+  "",
+  "A gente que desceria a mina agora pode aprender a ler. Foi para isso que o ferro veio.",
+]
+depende = ["minerador", "pedreira", "laser"]
+tarefas = ["consome minecraft:iron_block 64"]
+premios = ["xp 300", "item soberania:regalia_de_ferro"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_de_ferro"
+x = 14.0
+y = 7.25
+
+# ── Regalias de Mana ──
+[[q]]
+nome = "arquimago"
+ramo = "Regalias de Mana"
+titulo = "O livro de Arquimago"
+sub = "O último da estante"
+texto = [
+  "Primeiro caminho da página: o &bLivro de Feitiços de Arquimago&r. Leva um Coração do Reino e abre todos os glifos que sobraram.",
+]
+depende = ["doze"]
+tarefas = ["avanco ars_nouveau:archmage_spell_book"]
+premios = ["xp 200", "item ars_nouveau:source_gem 32"]
+opcional = true
+x = 17.5
+y = 5.5
+
+[[q]]
+nome = "pele_de_dragao"
+ramo = "Regalias de Mana"
+titulo = "O livro que rosna"
+sub = "Não puxe pelo marcador"
+texto = [
+  "Segundo caminho da página: o &bLivro de Feitiços de Pele de Dragão&r, para quem lança magia de pergaminho. O couro vem do Fim, de alguém que ainda estava usando.",
+]
+depende = ["doze"]
+tarefas = ["item irons_spellbooks:dragonskin_spell_book"]
+premios = ["xp 200", "item irons_spellbooks:arcane_essence 32"]
+opcional = true
+x = 19.0
+y = 5.5
+
+[[q]]
+nome = "regalia_pagina"
+ramo = "Regalias de Mana"
+titulo = "&6Regalia da Página&r"
+sub = "O reino escreve os próprios livros"
+texto = [
+  "&eUm&r dos dois livros basta. Entregue &e64 livros em branco&r à biblioteca do Palácio.",
+  "",
+  "Magia que mora só na sua cabeça morre com você. No papel, ela vira escola.",
+]
+depende = ["arquimago", "pele_de_dragao"]
+tarefas = ["consome minecraft:book 64"]
+premios = ["xp 300", "item soberania:regalia_de_mana"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_de_mana"
+x = 18.25
+y = 7.25
+
+[[q]]
+nome = "marid"
+ramo = "Regalias de Mana"
+titulo = "O convidado das águas"
+sub = "Sirva algo gelado"
+texto = [
+  "Primeiro caminho do rito: chame um &bMarid desvinculado&r pelo Occultism e sobreviva à visita. A &bEssência&r é o que ele deixa quando vai embora contrariado.",
+]
+depende = ["doze"]
+tarefas = ["item occultism:marid_essence"]
+premios = ["xp 200", "item minecraft:prismarine_crystals 16"]
+opcional = true
+sem_receita = "cai do Marid desvinculado"
+x = 20.5
+y = 5.5
+
+[[q]]
+nome = "sangue"
+ramo = "Regalias de Mana"
+titulo = "O orbe do Senhor"
+sub = "Doação mensal, sem lanche"
+texto = [
+  "Segundo caminho do rito: o &bOrbe Senhor da Vida&r, do Neo Vitae. Vem de um altar de sangue grande e de uma relação madura com agulhas.",
+]
+depende = ["doze"]
+tarefas = ["avanco neovitae:neovitae/archmage_blood_orb"]
+premios = ["xp 200", "item minecraft:golden_apple 4"]
+opcional = true
+x = 22.0
+y = 5.5
+
+[[q]]
+nome = "regalia_rito"
+ramo = "Regalias de Mana"
+titulo = "&6Regalia do Rito&r"
+sub = "As velas foram caras"
+texto = [
+  "&eUm&r dos dois ritos basta. Entregue &e64 velas&r e reserve uma sala do Palácio para o assunto, com ralo.",
+  "",
+  "Todo reino tem um porão. O seu é organizado.",
+]
+depende = ["marid", "sangue"]
+tarefas = ["consome minecraft:candle 64"]
+premios = ["xp 300", "item soberania:regalia_de_mana"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_de_mana"
+x = 21.25
+y = 7.25
+
+[[q]]
+nome = "regalia_alma"
+ramo = "Regalias de Mana"
+titulo = "&6Regalia da Alma&r"
+sub = "Você, só que de verdade"
+texto = [
+  "&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz.",
+  "",
+  "É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos.",
+]
+depende = ["doze"]
+tarefas = ["avanco tensura:higher_form"]
+premios = ["xp 400", "item soberania:regalia_de_mana"]
+forma = "hexagon"
+tamanho = 1.5
+icone = "soberania:regalia_de_mana"
+x = 23.5
+y = 7.25
+
+# ── Regalias dos Mundos ──
+[[q]]
+nome = "lua"
+ramo = "Regalias dos Mundos"
+titulo = "Um passo pequeno"
+sub = "A colônia ficou do tamanho de um botão"
+texto = [
+  "Pise na &bLua&r. A bancada espacial pede uma Peça de Mestre; foguete é obra de reino, e o Ferreiro pediu para acenar quando você passar.",
+  "",
+  "&7Dica: oxigênio. Parece óbvio até não ser.&r",
+]
+depende = ["doze"]
+tarefas = ["avanco ad_astra:moon"]
+premios = ["xp 150", "item ad_astra:steel_ingot 16"]
+x = 25.5
+y = 5.5
+
+[[q]]
+nome = "regalia_ceu"
+ramo = "Regalias dos Mundos"
+titulo = "&6Regalia do Céu&r"
+sub = "Bandeira em chão vermelho"
+texto = [
+  "Chegue a &bMarte&r. Não tem ninguém lá para impressionar, e é exatamente por isso que conta.",
+  "",
+  "O seu reino tem fronteira com o vazio. Os mapas vão precisar de outra folha.",
+]
+depende = ["lua"]
+tarefas = ["avanco ad_astra:mars"]
+premios = ["xp 300", "item soberania:regalia_dos_mundos"]
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_dos_mundos"
+x = 25.5
+y = 7.25
+
+[[q]]
+nome = "amigo_alado"
+ramo = "Regalias dos Mundos"
+titulo = "Confiança"
+sub = "Ele escolheu ficar"
+texto = [
+  "Primeiro caminho da asa: o &bvínculo verdadeiro&r com um dragão inteligente. Não se força; se convive. O capítulo Dragões acompanha você.",
+]
+depende = ["doze"]
+tarefas = ["avanco bookofdragons:true_bond"]
+premios = ["xp 200", "item minecraft:cooked_salmon 32"]
+opcional = true
+x = 27.0
+y = 5.5
+
+[[q]]
+nome = "matador"
+ramo = "Regalias dos Mundos"
+titulo = "O outro tipo de conversa"
+sub = "Este não quis amizade"
+texto = [
+  "Segundo caminho da asa: vença uma &bfera de guerra&r, daquelas que queimam aldeia por esporte, e faça &baço de dragão&r com o sangue dela.",
+]
+depende = ["doze"]
+tarefas = ["avanco iceandfire:iceandfire/dragonsteel"]
+premios = ["xp 200", "item minecraft:arrow 64"]
+opcional = true
+x = 28.5
+y = 5.5
+
+[[q]]
+nome = "regalia_asa"
+ramo = "Regalias dos Mundos"
+titulo = "&6Regalia da Asa&r"
+sub = "A sombra no chão agora é sua"
+texto = [
+  "&eUm&r dos dois caminhos basta. Entregue uma sela e carne suficiente para o ninho real: amigo ou troféu, alguém vai estar com fome.",
+]
+depende = ["amigo_alado", "matador"]
+tarefas = ["consome minecraft:saddle", "consome minecraft:cooked_beef 64"]
+premios = ["xp 300", "item soberania:regalia_dos_mundos"]
+minimo = 1
+forma = "hexagon"
+tamanho = 1.4
+icone = "soberania:regalia_dos_mundos"
+x = 27.75
+y = 7.25
+
+# ── A última prova ──
+[[q]]
+nome = "conselho"
+ramo = "A última prova"
+titulo = "O Conselho dos Senhores"
+sub = "Chegou a carta. Estava queimada."
+texto = [
+  "Onze Regalias. Os grandes senhores deste mundo souberam, e nenhum deles gostou.",
+  "",
+  "Falta a última, e ela só se dá na &bbatalha&r. Seis nomes assinaram a carta. Vença &etrês&r, quaisquer três.",
+  "",
+  "&7Dica: se algum já caiu pela sua mão, conta. A carta dele devia estar atrasada.&r",
+]
+depende = ["regalia_casa", "regalia_povo", "regalia_guarda", "regalia_chama", "regalia_memoria", "regalia_braco", "regalia_pagina", "regalia_rito", "regalia_alma", "regalia_ceu", "regalia_asa"]
+tarefas = ["marcar Diga a eles que eu vou"]
+premios = ["xp 300", "item minecraft:totem_of_undying", "item minecraft:enchanted_golden_apple"]
+forma = "gear"
+tamanho = 1.6
+icone = "minecraft:goat_horn"
+x = 14.25
+y = 10.0
+
+[[q]]
+nome = "senhor_ceu"
+ramo = "A última prova"
+titulo = "Charybdis"
+sub = "Assinou com os dentes"
+texto = [
+  "A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa.",
+]
+depende = ["conselho"]
+tarefas = ["avanco tensura:ruler_of_the_skies"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "tensura:charybdis_scale"
+escondida = true
+x = 10.5
+y = 12.0
+
+[[q]]
+nome = "senhor_feras"
+ramo = "A última prova"
+titulo = "Carrion"
+sub = "Assinou com a garra"
+texto = [
+  "O Rei das Feras não tem nada contra você. Só acha que coroa se decide no braço, e nisso vocês dois estão de acordo.",
+]
+depende = ["conselho"]
+tarefas = ["avanco tensura_neb:lion_king"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "tensura_neb:white_tiger_azure_dragon_halberd"
+escondida = true
+x = 12.0
+y = 12.0
+
+[[q]]
+nome = "senhor_fogo"
+ramo = "A última prova"
+titulo = "Ignis"
+sub = "Assinou, e a mesa pegou fogo"
+texto = [
+  "O Campeão do Nether. Escudo do seu tamanho, espada maior que o escudo e uma relação ruim com quem se aproxima devagar.",
+]
+depende = ["conselho"]
+tarefas = ["avanco cataclysm:kill_ignis"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "minecraft:blaze_rod"
+escondida = true
+x = 13.5
+y = 12.0
+
+[[q]]
+nome = "senhor_mar"
+ramo = "A última prova"
+titulo = "O Leviatã"
+sub = "A assinatura escorreu"
+texto = [
+  "O terror do oceano. Fora d'água ele não se machuca, então a luta é na casa dele. Respire antes, durante e, com sorte, depois.",
+]
+depende = ["conselho"]
+tarefas = ["avanco cataclysm:kill_leviathan"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "minecraft:nautilus_shell"
+escondida = true
+x = 15.0
+y = 12.0
+
+[[q]]
+nome = "senhor_tempestade"
+ramo = "A última prova"
+titulo = "Scylla"
+sub = "Letra bonita, raio no lugar do selo"
+texto = [
+  "A Imperatriz da Tempestade não perde a calma. É a tempestade que perde por ela, e você vai estar embaixo.",
+]
+depende = ["conselho"]
+tarefas = ["avanco cataclysm:kill_scylla"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "minecraft:lightning_rod"
+escondida = true
+x = 16.5
+y = 12.0
+
+[[q]]
+nome = "senhor_crepusculo"
+ramo = "A última prova"
+titulo = "Os três do Crepúsculo"
+sub = "Assinaram juntos, para economizar"
+texto = [
+  "Hidra, Ur-Ghast e Rainha da Neve valem por um nome só na carta. Derrube os três da Floresta do Crepúsculo.",
+]
+depende = ["conselho"]
+tarefas = ["avanco twilightforest:progress_merge"]
+premios = ["xp 300", "item minecraft:golden_apple 8"]
+icone = "twilightforest:hydra_trophy"
+escondida = true
+x = 18.0
+y = 12.0
+
+[[q]]
+nome = "regalia_batalha"
+ramo = "A última prova"
+titulo = "&6Regalia da Batalha&r"
+sub = "Três cadeiras vazias no Conselho"
+texto = [
+  "Três senhores a menos, e os outros descobriram que tinham compromisso.",
+  "",
+  "É a &edécima segunda&r. Não há outra prova. Agora é trabalho de oficina.",
+]
+depende = ["senhor_ceu", "senhor_feras", "senhor_fogo", "senhor_mar", "senhor_tempestade", "senhor_crepusculo"]
+tarefas = ["marcar O Conselho se cala"]
+premios = ["xp 500", "item soberania:regalia_dos_mundos", "dadiva"]
+minimo = 3
+forma = "hexagon"
+tamanho = 1.6
+icone = "soberania:regalia_dos_mundos"
+x = 14.25
+y = 14.0
+
+# ── A coroação ──
+[[q]]
+nome = "armacao"
+ramo = "A coroação"
+titulo = "A armação"
+sub = "Vinte e três mãos de latão"
+texto = [
+  "A Coroa não cabe numa bancada. Ela se monta em &b23 Fabricadores Mecânicos&r do Create, em cinco fileiras, todos girando juntos.",
+  "",
+  "Além das doze Regalias, separe &e8 blocos de ouro&r, &e2 Lingotes de Magipedra Pura&r e &eum Coração do Reino&r. O ferro monta, a mana segura, o povo assiste.",
+  "",
+  "&7Dica: veja o desenho exato na receita da Coroa, pelo EMI, antes de ligar o eixo.&r",
+]
+depende = ["regalia_batalha"]
+tarefas = ["item create:mechanical_crafter 23"]
+premios = ["xp 200", "item minecraft:gold_block 8"]
+x = 14.25
+y = 16.0
+
+[[q]]
+nome = "coroa"
+ramo = "A coroação"
+titulo = "&6A Coroa de Ferro e Mana&r"
+sub = "Pesa exatamente o que custou"
+texto = [
+  "Quando a última engrenagem parar, pegue-a com as duas mãos.",
+  "",
+  "Ela não te deixa mais forte. Não voa, não protege, não dá nada que você já não tenha. É só a prova de que uma pessoa sem nome chegou aqui, juntou gente, ligou máquinas, aprendeu magia, e &eficou&r.",
+]
+depende = ["armacao"]
+tarefas = ["item soberania:coroa_de_ferro_e_mana"]
+premios = ["xp 2000", "dadiva", "escolha"]
+forma = "gear"
+tamanho = 2.2
+icone = "soberania:coroa_de_ferro_e_mana"
+x = 14.25
+y = 18.25
+
+[[q]]
+nome = "coroacao"
+ramo = "A coroação"
+titulo = "&6A coroação&r"
+sub = "De pé. Todos."
+texto = [
+  "Chame todo mundo ao Palácio. Entregue bolo e fogos, suba os degraus, e diga em voz alta duas coisas: o &enome da sua nação&r e o &etítulo&r pelo qual vai ser lembrado.",
+  "",
+  "Escreva os dois num estandarte e pendure no salão. O resto do mundo aprende a soletrar.",
+]
+depende = ["coroa"]
+tarefas = ["consome minecraft:cake 32", "consome minecraft:firework_rocket 64", "marcar O reino tem nome, e eu tenho título"]
+premios = ["xp 1000", "item minecraft:gold_block 16", "dadiva"]
+forma = "hexagon"
+tamanho = 1.8
+icone = "minecraft:firework_rocket"
+x = 14.25
+y = 20.75
+
+[[q]]
+nome = "amanha"
+ramo = "A coroação"
+titulo = "O dia seguinte"
+sub = "A coroa não lava a louça"
+texto = [
+  "De manhã um cidadão reclama do telhado, um dragão comeu a cerca e alguém quer saber do imposto. Isso não é o fim do jogo; é o emprego.",
+  "",
+  "O mundo continua grande, e agora tem um rei que sabe disso. Obrigado por ter construído alguma coisa aqui.",
+]
+depende = ["coroacao"]
+tarefas = ["marcar Voltar ao trabalho"]
+premios = ["xp 200", "item minecraft:bread 16"]
+x = 14.25
+y = 22.5

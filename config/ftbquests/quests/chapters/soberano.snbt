@@ -1,0 +1,419 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "soberano"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:hihiirokane_long_sword"
+	}
+	id: "3B00000000000000"
+	order_index: 110
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["390000000100F000"]
+			description: [
+				"&e800.000 EP&r. Não há rank depois deste, só silêncio e uns poucos nomes."
+				""
+				"Esta é a trilha da &6Era IV&r. O que falta não é mais força: é forma, aço e vizinhança."
+			]
+			hide_dependency_lines: true
+			id: "3B00000001001000"
+			rewards: [
+				{
+					id: "3B00000003001001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3B00000003001002"
+					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003001003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Acabaram as letras"
+			tasks: [
+				{
+					advancement: "tensura:ss_rank"
+					criterion: ""
+					id: "3B00000002001001"
+					type: "advancement"
+				}
+			]
+			title: "&6Especial S&r"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B00000001001000"]
+			description: [
+				"Leve a sua raça até onde o Menu de Evolução não tenha &emais nenhuma opção&r. Quase todas pedem dois milhões de EP e uma lista de chefes no caminho."
+				""
+				"Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda."
+				""
+				"&7Dica: enquanto a tarefa não se marcar, ainda existe um degrau.&r"
+			]
+			icon: {
+				id: "tensura:labyrinth_crystal"
+			}
+			id: "3B00000001002000"
+			rewards: [
+				{
+					id: "3B00000003002001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3B00000003002002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003002003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O espelho desistiu de adivinhar"
+			tasks: [
+				{
+					id: "3B00000002002001"
+					status: "FINAL_RACE"
+					title: "Chegar à última forma da raça"
+					type: "tensura_ftb:awakening"
+				}
+			]
+			title: "Forma final"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3B00000001001000"]
+			description: [
+				"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo."
+				""
+				"A partir daí ela é sua, de um jeito que ninguém rouba."
+				""
+				"&7Dica: o Oricalco começa a contar de mais perto. Quem começou por ele chega antes.&r"
+			]
+			icon: {
+				id: "tensura:hihiirokane_long_sword"
+			}
+			id: "3B00000001003000"
+			rewards: [
+				{
+					id: "3B00000003003001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "3B00000003003002"
+					item: { count: 8, id: "tensura:pure_magisteel_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003003003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "A espada sobreviveu a você três vezes"
+			tasks: [
+				{
+					advancement: "tensura:hihiirokane"
+					criterion: ""
+					id: "3B00000002003001"
+					type: "advancement"
+				}
+			]
+			title: "Metal Divino"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3B00000001001000" "350000000100F000"]
+			description: [
+				"Volte à sede da &bGuilda Livre&r. Lembra do diretor simpático? Um milhão e meio de EP de simpatia, e um palhaço por perto que ajuda quando ele apanha."
+				""
+				"Ele não começa. Quem dá o primeiro golpe é &evocê&r, e depois não tem conversa."
+				""
+				"&7Dica: tire os seus súditos fracos da sala antes.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:gold_coin"
+			}
+			id: "3B00000001004000"
+			rewards: [
+				{
+					id: "3B00000003004001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3B00000003004002"
+					item: { count: 1, id: "tensura:stellar_gold_coin" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003004003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Ele nunca parou de sorrir"
+			tasks: [
+				{
+					advancement: "tensura_guild:false_alliance"
+					criterion: ""
+					id: "3B00000002004001"
+					type: "advancement"
+				}
+			]
+			title: "O diretor simpático"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B00000001002000" "3B00000001003000"]
+			description: [
+				"Há um castelo onde nunca amanhece, e uma rainha que governa de lá há mais tempo do que a sua língua existe."
+				""
+				"Oito Poções Completas, dois Totens e pelo menos uma das duas coisas: a sua última forma ou o aço que não quebra."
+			]
+			hide_dependency_lines: true
+			id: "3B00000001005000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "3B00000003005001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3B00000003005002"
+					item: { count: 1, id: "tensura_boss_structure:night_rose_map" }
+					type: "item"
+				}
+			]
+			subtitle: "Traje de gala, sangue opcional"
+			tasks: [
+				{
+					count: 8L
+					id: "3B00000002005001"
+					item: { count: 1, id: "tensura:full_potion" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3B00000002005002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+			]
+			title: "A rosa noturna"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B00000001005000"]
+			description: [
+				"&bLuminous Valentine&r. Cinco milhões de EP. É a maior luta com mapa e endereço deste mundo."
+				""
+				"Vá em grupo, com tudo que o reino construiu: máquina, magia, dragão, súdito desperto. É para esta noite que serviu cada muro."
+			]
+			icon: {
+				id: "tensura_neb:night_rose"
+			}
+			id: "3B00000001006000"
+			rewards: [
+				{
+					id: "3B00000003006001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3B00000003006002"
+					item: { count: 32, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003006003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.9d
+			subtitle: "Cinco milhões, e boceja"
+			tasks: [
+				{
+					advancement: "tensura_neb:queen_of_nightmares"
+					criterion: ""
+					id: "3B00000002006001"
+					type: "advancement"
+				}
+			]
+			title: "&6A Rainha dos Pesadelos&r"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3B00000001001000" "3A00000001007000"]
+			description: [
+				"De cada vinte Arquidemônios que nascem no Inferno, um é &bDiablo&r. Quatro a cinco milhões de EP e modos impecáveis."
+				""
+				"Não há mapa para ele. Ele é que acha você, quando você fica interessante."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:daemon_core"
+			}
+			id: "3B00000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "3B00000003007001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3B00000003007002"
+					item: { count: 4, id: "tensura:daemon_core" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003007003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Já estava esperando na porta"
+			tasks: [
+				{
+					entity: "tno_tensura_extras:diablo"
+					id: "3B00000002007001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "O mordomo de preto"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B00000001001000"]
+			description: [
+				"Entregue ouro, Magipedra Pura e um tapete, e erga a &bsala do trono&r no prédio mais alto da colônia."
+				""
+				"Cadeira macia faz rei lento. Esta não tem esse defeito."
+			]
+			hide_dependency_lines: true
+			id: "3B00000001008000"
+			rewards: [
+				{
+					id: "3B00000003008001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3B00000003008002"
+					item: { count: 4, id: "minecraft:red_banner" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003008003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Desconfortável de propósito"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "3B00000002008001"
+					item: { count: 1, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "3B00000002008002"
+					item: { count: 1, id: "tensura:pure_magisteel_block" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "3B00000002008003"
+					item: { count: 1, id: "minecraft:red_carpet" }
+					type: "item"
+				}
+			]
+			title: "O trono"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B00000001008000" "3B00000001006000" "3B00000001004000"]
+			description: [
+				"Você chegou aqui sem nome, sem raça e sem teto. Agora dá nome aos outros, inventa raça nova no espelho e abriga mais gente do que consegue cumprimentar."
+				""
+				"O Tensura não tem mais nada a te ensinar. Falta a &6Coroa&r, e ela não pede só poder: pede ferro, mana, mundos e povo. Procure o capítulo &bA Coroa&r."
+			]
+			id: "3B00000001009000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "3B00000003009001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B00000003009002"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "De poça a país"
+			tasks: [
+				{
+					id: "3B00000002009001"
+					title: "Este mundo sabe quem eu sou"
+					type: "checkmark"
+				}
+			]
+			title: "&6Soberano&r"
+			x: 10.5d
+			y: 1.75d
+		}
+	]
+	title: "Soberano"
+}

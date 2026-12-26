@@ -1,0 +1,839 @@
+titulo = "Outras Vidas"
+grupo = "tensura"
+icone = "tensura:race_reset_scroll"
+ordem = 35
+prefixo = "3C"
+era = 0
+modo = "flexible"
+
+# Continuação de "O Caminho da Raça" para as raças que vieram com os outros mods, e para as três do Tensura que faltavam lá.
+# Tudo opcional: nada fora daqui depende deste capítulo. Cada raça mostra uma placa; o passo seguinte só aparece para quem é dela.
+
+# ── A vitrine ──
+[[q]]
+nome = "vitrine"
+ramo = "A vitrine"
+titulo = "A vitrine das almas"
+sub = "Tem de tudo, inclusive macaco"
+texto = [
+  "O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa.",
+  "",
+  "Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho.",
+  "",
+  "&7Dica: quer trocar? A Ampulheta do Renascimento resolve, duas vezes por pessoa.&r",
+]
+depende = ["era0:despertar"]
+tarefas = ["marcar Olhei todas as placas"]
+premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+
+# ── Harpia ──
+[[q]]
+nome = "harpia"
+ramo = "Harpia"
+titulo = "Harpia"
+sub = "Aluguel nas alturas"
+texto = [
+  "Asa, garra e uma opinião forte sobre quem anda a pé. Você vê a colônia de cima, que é de onde ela fica bonita.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tensura:harpy"]
+premios = ["xp 15", "item minecraft:feather 16"]
+icone = "minecraft:feather"
+opcional = true
+
+[[q]]
+nome = "rainha_harpia"
+ramo = "Harpia"
+titulo = "Rainha Harpia"
+sub = "O ninho virou corte"
+texto = [
+  "Com &e200.000 EP&r as outras param de voar na sua frente. Dali em diante o caminho é de espírito: Pássaro Espiritual, e um dia algo que os templos vão ter de reformar o teto para receber.",
+]
+depende = ["harpia"]
+tarefas = ["raca tensura:harpy_queen"]
+premios = ["xp 100", "item minecraft:phantom_membrane 8"]
+escondida = true
+opcional = true
+
+# ── Espectro ──
+[[q]]
+nome = "espectro"
+ramo = "Espectro"
+titulo = "Espectro"
+sub = "Emagreceu além da conta"
+texto = [
+  "Osso e teimosia. Você não come, não dorme e não entende por que os outros reclamam tanto da noite.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tensura:wight"]
+premios = ["xp 15", "item minecraft:bone 16"]
+icone = "minecraft:bone"
+opcional = true
+
+[[q]]
+nome = "rei_espectro"
+ramo = "Espectro"
+titulo = "Rei Espectro"
+sub = "A coroa assentou direto no osso"
+texto = [
+  "Chegue a &e200.000 EP&r. Existe outra saída no Menu de Evolução, a de voltar a ser gente, para quem sentiu saudade de pele.",
+]
+depende = ["espectro"]
+tarefas = ["raca tensura:wight_king"]
+premios = ["xp 100", "item minecraft:wither_skeleton_skull"]
+escondida = true
+opcional = true
+
+# ── Gigante ──
+[[q]]
+nome = "gigante"
+ramo = "Gigante"
+titulo = "Gigante"
+sub = "Cuidado com a porta"
+texto = [
+  "Você cabe na colônia, desde que ninguém tenha terminado o telhado. Em compensação, muralha para você é banco.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tensura:giant"]
+premios = ["xp 15", "item minecraft:cooked_beef 32"]
+icone = "minecraft:cobblestone_wall"
+opcional = true
+
+[[q]]
+nome = "gigante_antigo"
+ramo = "Gigante"
+titulo = "Gigante Antigo"
+sub = "O chão pediu trégua"
+texto = [
+  "São &e300.000 EP&r e &e20 Detritos Ancestrais&r, porque um corpo desses precisa de alicerce. Reserve uma temporada no Nether.",
+]
+depende = ["gigante"]
+tarefas = ["raca tensura:ancient_giant"]
+premios = ["xp 100", "item minecraft:ancient_debris 2"]
+escondida = true
+opcional = true
+
+# ── Pequena Taratect ──
+[[q]]
+nome = "taratect"
+ramo = "Pequena Taratect"
+titulo = "Pequena Taratect"
+sub = "Oito patas, zero amigos"
+texto = [
+  "Nasceu pequena, com fome e cercada de irmãs que também estão com fome. Tudo que você virar daqui em diante é mérito seu.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tensura_kumodesu:small_lesser_taratect"]
+premios = ["xp 15", "item minecraft:string 32"]
+icone = "minecraft:cobweb"
+opcional = true
+
+[[q]]
+nome = "taratect_cresce"
+ramo = "Pequena Taratect"
+titulo = "Primeira muda"
+sub = "A casca antiga ficou no canto"
+texto = [
+  "Com &e20.000 EP&r você escolhe: seguir &bpequena&r, ágil e cheia de truque, ou engrossar o corpo pelo ramo &binferior&r, o do veneno pesado. A escolha define a família inteira.",
+]
+depende = ["taratect"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 60", "item minecraft:fermented_spider_eye 8"]
+escondida = true
+opcional = true
+
+# ── Verme de sculk ──
+[[q]]
+nome = "verme"
+ramo = "Verme de sculk"
+titulo = "Verme de sculk"
+sub = "O silêncio te fez"
+texto = [
+  "Você nasceu do que escuta debaixo da terra. Não tem rosto, mas já tem fama, e os mineiros da colônia andam pisando mais leve.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:sculk_worm"]
+premios = ["xp 15", "item minecraft:sculk 16"]
+icone = "minecraft:sculk"
+opcional = true
+
+[[q]]
+nome = "guinchador"
+ramo = "Verme de sculk"
+titulo = "A segunda pele"
+sub = "Agora o chão grita por você"
+texto = [
+  "O caminho mais curto é o do &bGuinchador da alma&r, com &e4.000 EP&r. Essência de fogo ou de raio leva a outros vermes, bem menos discretos.",
+]
+depende = ["verme"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 60", "item minecraft:echo_shard 2"]
+escondida = true
+opcional = true
+
+# ── Inseto místico ──
+[[q]]
+nome = "inseto"
+ramo = "Inseto místico"
+titulo = "Inseto místico"
+sub = "Pequeno, por enquanto"
+texto = [
+  "Uma casca em branco. Formiga, vespa, louva-a-deus, besouro, centopeia, escorpião: ainda não está decidido, e a decisão é sua.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:insect"]
+premios = ["xp 15", "item minecraft:honey_bottle 4"]
+icone = "minecraft:honeycomb"
+opcional = true
+
+[[q]]
+nome = "inseto_escolhe"
+ramo = "Inseto místico"
+titulo = "A casta"
+sub = "Cada um com seu ferrão"
+texto = [
+  "Escolha a sua casta no Menu de Evolução. Todas crescem em degraus de EP até virar &bInsectar&r, com corpo de gente e temperamento de colmeia.",
+]
+depende = ["inseto"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 60", "item minecraft:honeycomb 16"]
+escondida = true
+opcional = true
+
+# ── Lobo-terrível ──
+[[q]]
+nome = "lobo"
+ramo = "Lobo-terrível"
+titulo = "Lobo-terrível"
+sub = "A matilha é você"
+texto = [
+  "Quatro patas e faro para confusão. O Tensura tem lobos selvagens lá fora; você é o que pensa.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:direwolf"]
+premios = ["xp 15", "item minecraft:beef 16"]
+icone = "minecraft:bone_meal"
+opcional = true
+
+[[q]]
+nome = "lobo_presa"
+ramo = "Lobo-terrível"
+titulo = "A cor da presa"
+sub = "O lugar te tinge"
+texto = [
+  "A próxima forma depende do seu EP e de &bonde você está&r: cada bioma puxa uma presa diferente. Leia as opções no Menu de Evolução antes de viajar.",
+]
+depende = ["lobo"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 60", "item minecraft:cooked_mutton 16"]
+escondida = true
+opcional = true
+
+# ── Elemental menor ──
+[[q]]
+nome = "elemental"
+ramo = "Elemental menor"
+titulo = "Elemental menor"
+sub = "Um susto com temperatura"
+texto = [
+  "Você é um pedaço de elemento que resolveu ter vontade própria. Espíritos do Labirinto te tratam como parente distante.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:lesser_elemental"]
+premios = ["xp 15", "item minecraft:magma_cream 8"]
+icone = "minecraft:blaze_powder"
+opcional = true
+
+[[q]]
+nome = "elemental_medio"
+ramo = "Elemental menor"
+titulo = "Elemental médio"
+sub = "O clima já comenta"
+texto = [
+  "Chegue a &e20.000 EP&r. Depois vem o maior, com duzentos mil, e um dia o &bSenhor elemental&r, com oitocentos mil e nenhum patrão.",
+]
+depende = ["elemental"]
+tarefas = ["raca mysticism:medium_elemental"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6"]
+escondida = true
+opcional = true
+
+# ── Anjo menor ──
+[[q]]
+nome = "anjo"
+ramo = "Anjo menor"
+titulo = "Anjo menor"
+sub = "Estagiário do alto"
+texto = [
+  "Asas limpas, currículo vazio. Mandaram você ajudar. Ninguém disse a quem, então comece por quem está construindo a sua casa.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:lesser_angel"]
+premios = ["xp 15", "item minecraft:golden_carrot 8"]
+icone = "minecraft:white_wool"
+opcional = true
+
+[[q]]
+nome = "anjo_maior"
+ramo = "Anjo menor"
+titulo = "Anjo maior"
+sub = "Promovido por insistência"
+texto = [
+  "São &e20.000 EP&r. O degrau seguinte é o Arcanjo, com cento e quarenta mil. Há quem desça em vez de subir; a porta também abre para aquele lado.",
+]
+depende = ["anjo"]
+tarefas = ["raca mysticism:greater_angel"]
+premios = ["xp 60", "item minecraft:glowstone 8"]
+escondida = true
+opcional = true
+
+# ── Fantasma ──
+[[q]]
+nome = "fantasma"
+ramo = "Fantasma"
+titulo = "Fantasma"
+sub = "Alistado depois de morto"
+texto = [
+  "Você já perdeu o que tinha para perder. Isso te faz um soldado excelente e um convidado estranho.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:phantom"]
+premios = ["xp 15", "item minecraft:phantom_membrane 4"]
+icone = "minecraft:phantom_membrane"
+opcional = true
+
+[[q]]
+nome = "oficial"
+ramo = "Fantasma"
+titulo = "Oficial de campo"
+sub = "A farda atravessa, mas é sua"
+texto = [
+  "Com &e20.000 EP&r você ganha patente. General pede cento e sessenta mil, e o estado-maior, oitocentos mil. É a única raça com plano de carreira.",
+]
+depende = ["fantasma"]
+tarefas = ["raca mysticism:field_officer"]
+premios = ["xp 60", "item minecraft:iron_sword"]
+escondida = true
+opcional = true
+
+# ── Esquecido ──
+[[q]]
+nome = "esquecido"
+ramo = "Esquecido"
+titulo = "Esquecido"
+sub = "Quem?"
+texto = [
+  "O mundo perdeu a sua ficha. Você começa sem lugar na história, o que é ruim para herança e ótimo para surpresa.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:forgotten"]
+premios = ["xp 15", "item minecraft:writable_book"]
+icone = "minecraft:paper"
+opcional = true
+
+[[q]]
+nome = "remanescente"
+ramo = "Esquecido"
+titulo = "Remanescente"
+sub = "Alguém lembrou de você"
+texto = [
+  "Junte &e100.000 EP&r e a sua sombra volta a encostar no chão. Mais adiante existe uma escolha: ficar completo ou ficar vazio.",
+]
+depende = ["esquecido"]
+tarefas = ["raca mysticism:remnant"]
+premios = ["xp 100", "item minecraft:name_tag"]
+escondida = true
+opcional = true
+
+# ── Humano restrito ──
+[[q]]
+nome = "restrito"
+ramo = "Humano restrito"
+titulo = "Humano restrito"
+sub = "Sem magia. Com raiva."
+texto = [
+  "Nasceu com a porta da magia trancada. Sobrou o corpo, e você tratou de fazer dele um argumento.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:restricted_human"]
+premios = ["xp 15", "item minecraft:cooked_beef 24"]
+icone = "minecraft:chain"
+opcional = true
+
+[[q]]
+nome = "santo_restrito"
+ramo = "Humano restrito"
+titulo = "Santo restrito"
+sub = "Fez na mão o que os outros fazem rezando"
+texto = [
+  "Chegue a &e200.000 EP&r. Todo mundo que já te chamou de limitado vai querer foto. Cobre, e ponha o dinheiro no fundo da guarda.",
+]
+depende = ["restrito"]
+tarefas = ["raca mysticism:restricted_saint"]
+premios = ["xp 100", "item minecraft:golden_apple 2"]
+escondida = true
+opcional = true
+
+# ── Wyrm sintonizado ──
+[[q]]
+nome = "wyrm"
+ramo = "Wyrm sintonizado"
+titulo = "Wyrm sintonizado"
+sub = "Dragão em rascunho"
+texto = [
+  "Comprido, frio e ainda sem lado. Fogo ou gelo: a sua barriga decide, e ela ainda não provou nenhum dos dois.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:attuned_wyrm"]
+premios = ["xp 15", "item minecraft:salmon 16"]
+icone = "minecraft:turtle_scute"
+opcional = true
+
+[[q]]
+nome = "wyrm_escolhe"
+ramo = "Wyrm sintonizado"
+titulo = "Pira ou geleira"
+sub = "Você é o que come"
+texto = [
+  "Consuma &bessência de chama&r para virar wyrm de pira, ou &bessência de gelo&r para virar wyrm glacial. Não há terceira via, e o morno não evolui.",
+]
+depende = ["wyrm"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 60", "item minecraft:blue_ice 4"]
+escondida = true
+opcional = true
+
+# ── Dragonoide ──
+[[q]]
+nome = "dragonoide"
+ramo = "Dragonoide"
+titulo = "Dragonoide"
+sub = "Metade dragão, metade paciência"
+texto = [
+  "Chifre, cauda e uma postura que ninguém ensinou. O preço vem depois: a próxima mudança é a mais longa deste capítulo.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mysticism:dragonoid"]
+premios = ["xp 15", "item minecraft:cooked_mutton 16"]
+icone = "minecraft:dragon_breath"
+opcional = true
+
+[[q]]
+nome = "dragonoide_verdadeiro"
+ramo = "Dragonoide"
+titulo = "Dragonoide verdadeiro"
+sub = "Dois milhões depois"
+texto = [
+  "São &e2.000.000 de EP&r. Isso é despertar, Rank S e mais um tanto. Quando chegar, os dragões do reino abaixam a cabeça antes de você pedir.",
+]
+depende = ["dragonoide"]
+tarefas = ["raca mysticism:true_dragonoid"]
+premios = ["xp 100", "item minecraft:dragon_head"]
+escondida = true
+opcional = true
+
+# ── Errante ──
+[[q]]
+nome = "errante"
+ramo = "Errante"
+titulo = "Errante"
+sub = "Imortal em treinamento"
+texto = [
+  "Você não acredita em raça, acredita em &bcultivo&r: respirar certo, engolir pílula e subir de estágio até o céu reclamar.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mortal_cultivation:wastelander_race"]
+premios = ["xp 15", "item minecraft:bamboo 32"]
+icone = "minecraft:bamboo"
+opcional = true
+
+[[q]]
+nome = "fundacao"
+ramo = "Errante"
+titulo = "Estabelecimento da Fundação"
+sub = "Primeiro andar de um prédio sem teto"
+texto = [
+  "Junte &e2.000 EP&r e tome uma &bPílula de Estabelecimento de Fundação&r: Couro de Monstro (B), Cristal de Alta Qualidade e lágrima de ghast na fornalha de alquimia. Depois vem o Núcleo Dourado, com trinta mil.",
+]
+depende = ["errante"]
+tarefas = ["raca mortal_cultivation:foundation_establishment_race"]
+premios = ["xp 60", "item minecraft:ghast_tear 2"]
+escondida = true
+opcional = true
+
+# ── Macaco ──
+[[q]]
+nome = "macaco"
+ramo = "Macaco"
+titulo = "Macaco"
+sub = "Ri primeiro, pergunta depois"
+texto = [
+  "Rápido, esperto e incapaz de respeitar uma cerca. Há uma lenda sobre um macaco que brigou com o céu. Você leu como manual.",
+]
+depende = ["vitrine"]
+tarefas = ["raca mortal_cultivation:monkey_race"]
+premios = ["xp 15", "item minecraft:melon_slice 32"]
+icone = "minecraft:melon_slice"
+opcional = true
+
+[[q]]
+nome = "macaco_espiritual"
+ramo = "Macaco"
+titulo = "Macaco espiritual"
+sub = "Dieta de dez frutos"
+texto = [
+  "Coma &e10 Frutos espirituais&r. Eles crescem em folhas espirituais, e os outros macacos também sabem disso.",
+]
+depende = ["macaco"]
+tarefas = ["raca mortal_cultivation:spirit_monkey_race"]
+premios = ["xp 60", "item minecraft:golden_apple 2"]
+escondida = true
+opcional = true
+
+# ── Flügel ──
+[[q]]
+nome = "flugel"
+ramo = "Flügel"
+titulo = "Flügel"
+sub = "Coleciona livros e capitais inimigas"
+texto = [
+  "Alada, curiosa e perigosa nessa ordem. O reino precisa de biblioteca; você precisa de uma desculpa para ficar.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tennogamenolife:flugel"]
+premios = ["xp 15", "item minecraft:book 16"]
+icone = "minecraft:book"
+opcional = true
+
+[[q]]
+nome = "flugel_superior"
+ramo = "Flügel"
+titulo = "Flügel superior"
+sub = "A estante cresceu, você também"
+texto = [
+  "Pede &e150.000 EP&r e uma lista de chefes derrubados. O Menu de Evolução mostra quantos faltam.",
+]
+depende = ["flugel"]
+tarefas = ["raca tennogamenolife:higher_flugel"]
+premios = ["xp 100", "item minecraft:bookshelf 8"]
+escondida = true
+opcional = true
+
+# ── Máquina ──
+[[q]]
+nome = "maquina"
+ramo = "Máquina"
+titulo = "Máquina"
+sub = "Sentimento: em atualização"
+texto = [
+  "Você foi montado, não nascido. O Ferreiro te olha com carinho e com uma chave de fenda. Você ainda está avaliando a proposta.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tennogamenolife:machine"]
+premios = ["xp 15", "item minecraft:redstone 32"]
+icone = "minecraft:redstone"
+opcional = true
+
+[[q]]
+nome = "maquina_funcao"
+ramo = "Máquina"
+titulo = "Função definida"
+sub = "Parâmetros aceitos"
+texto = [
+  "Aos &e150.000 EP&r você escolhe um modelo: comando, combate, projeto, análise ou observação. É definitivo como toda boa especificação, ou seja, até a próxima.",
+]
+depende = ["maquina"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 100", "item minecraft:redstone_block 8"]
+escondida = true
+opcional = true
+
+# ── Dragônia menor ──
+[[q]]
+nome = "dragonia"
+ramo = "Dragônia menor"
+titulo = "Dragônia menor"
+sub = "Orgulho em tamanho econômico"
+texto = [
+  "Sangue de dragão, corpo de quem ainda vai crescer. Trate bem os dragões da colônia: vocês podem ter um tio em comum.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tennogamenolife:lesser_dragonia"]
+premios = ["xp 15", "item minecraft:cooked_porkchop 16"]
+icone = "minecraft:fire_charge"
+opcional = true
+
+[[q]]
+nome = "dragonia_media"
+ramo = "Dragônia menor"
+titulo = "Dragônia média"
+sub = "Voz mais grossa"
+texto = [
+  "&e55.000 EP&r e &e5 chefes&r derrubados. A superior pede cem mil, e a partir dali cada nome é um mito.",
+]
+depende = ["dragonia"]
+tarefas = ["raca tennogamenolife:middle_dragonia"]
+premios = ["xp 60", "item minecraft:fire_charge 16"]
+escondida = true
+opcional = true
+
+# ── Anão da forja antiga ──
+[[q]]
+nome = "anao_ferreiro"
+ramo = "Anão da forja antiga"
+titulo = "Anão da forja antiga"
+sub = "Baixinho com bigorna própria"
+texto = [
+  "Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita.",
+]
+depende = ["vitrine"]
+tarefas = ["raca tennogamenolife:dwarf"]
+premios = ["xp 15", "item minecraft:raw_iron 32"]
+icone = "minecraft:anvil"
+opcional = true
+
+[[q]]
+nome = "nii"
+ramo = "Anão da forja antiga"
+titulo = "Nii Tiruvirugu"
+sub = "Cinquenta pedras no almoço"
+texto = [
+  "Consuma &e50 Fragmentos de Minério Mágico&r. É menos do que um slime come para virar metal, e com muito mais tempero.",
+]
+depende = ["anao_ferreiro"]
+tarefas = ["raca tennogamenolife:nii_tiruvirugu"]
+premios = ["xp 60", "item minecraft:anvil"]
+escondida = true
+opcional = true
+
+# ── Fada menor ──
+[[q]]
+nome = "fada"
+ramo = "Fada menor"
+titulo = "Fada menor"
+sub = "Cabe no bolso, não na conversa"
+texto = [
+  "Pequena, brilhante e com memória para ofensas. As flores da colônia nunca mais vão murchar sem explicação.",
+]
+depende = ["vitrine"]
+tarefas = ["raca trarcane:lesser_fairy"]
+premios = ["xp 15", "item minecraft:honey_bottle 8"]
+icone = "minecraft:pink_petals"
+opcional = true
+
+[[q]]
+nome = "fada_cresce"
+ramo = "Fada menor"
+titulo = "Fada"
+sub = "A purpurina não sai mais"
+texto = [
+  "Chegue a &e100.000 EP&r. Senhor das fadas pede oitocentos mil. Rainha pede dois milhões e uma corte, que por sorte você já está montando.",
+]
+depende = ["fada"]
+tarefas = ["raca trarcane:fairy"]
+premios = ["xp 100", "item minecraft:glow_berries 32"]
+escondida = true
+opcional = true
+
+# ── Genasi ──
+[[q]]
+nome = "genasi"
+ramo = "Genasi"
+titulo = "Genasi"
+sub = "Filho do tempo, no sentido do clima"
+texto = [
+  "Em algum lugar da sua família alguém se casou com um elemento. Ninguém fala disso nas festas.",
+]
+depende = ["vitrine"]
+tarefas = ["raca trarcane:genasi"]
+premios = ["xp 15", "item minecraft:prismarine_shard 8"]
+icone = "minecraft:prismarine_shard"
+opcional = true
+
+[[q]]
+nome = "genasi_elemento"
+ramo = "Genasi"
+titulo = "O elemento da família"
+sub = "A avó tinha razão"
+texto = [
+  "Com &e200.000 EP&r a herança se decide: &bar, terra, fogo ou água&r. Os quatro se reencontram na forma ancestral, com um milhão.",
+]
+depende = ["genasi"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 100", "item minecraft:heart_of_the_sea"]
+escondida = true
+opcional = true
+
+# ── Tiefling ──
+[[q]]
+nome = "tiefling"
+ramo = "Tiefling"
+titulo = "Tiefling"
+sub = "Os chifres são de família"
+texto = [
+  "Todo mundo muda de calçada até precisar de você. Aí é \"nobre amigo\". Anote quem fez o quê.",
+]
+depende = ["vitrine"]
+tarefas = ["raca trarcane:tiefling"]
+premios = ["xp 15", "item minecraft:nether_wart 16"]
+icone = "minecraft:nether_wart"
+opcional = true
+
+[[q]]
+nome = "tiefling_linhagem"
+ramo = "Tiefling"
+titulo = "A linhagem"
+sub = "Escolha o avô menos pior"
+texto = [
+  "Aos &e200.000 EP&r você assume uma linhagem: &babissal, ctônica ou infernal&r. As três levam ao Tiefling maior, com oitocentos mil.",
+]
+depende = ["tiefling"]
+tarefas = ["avanco tensura:grow_spurt"]
+premios = ["xp 100", "item minecraft:magma_cream 16"]
+escondida = true
+opcional = true
+
+# ── Kobold ──
+[[q]]
+nome = "kobold"
+ramo = "Kobold"
+titulo = "Kobold"
+sub = "Achado não é roubado"
+texto = [
+  "Pequeno, organizado e apaixonado por qualquer coisa que brilhe. O Armazém da colônia tem medo de você.",
+]
+depende = ["vitrine"]
+tarefas = ["raca stextras:kobold"]
+premios = ["xp 15", "item minecraft:raw_gold 8"]
+icone = "minecraft:raw_gold"
+opcional = true
+
+[[q]]
+nome = "kobold_comerciante"
+ramo = "Kobold"
+titulo = "Comerciante Kobold"
+sub = "Tudo tem preço, até o troco"
+texto = [
+  "Aos &e20.000 EP&r você abre banca. Guerreiro vem com cem mil, e Chefe com quatrocentos mil e um chapéu melhor.",
+]
+depende = ["kobold"]
+tarefas = ["raca stextras:kobold_trader"]
+premios = ["xp 60", "item tensura:silver_coin 4"]
+escondida = true
+opcional = true
+
+# ── Povo-fátuo ──
+[[q]]
+nome = "fatuo"
+ramo = "Povo-fátuo"
+titulo = "Povo-fátuo"
+sub = "A luz no pântano era você"
+texto = [
+  "Leve como boato. Viajantes te seguem achando que é uma lanterna; tente levá-los para a Taverna em vez do brejo.",
+]
+depende = ["vitrine"]
+tarefas = ["raca stextras:wispfolk"]
+premios = ["xp 15", "item minecraft:glowstone_dust 16"]
+icone = "minecraft:glowstone_dust"
+opcional = true
+
+[[q]]
+nome = "fatuo_vendaval"
+ramo = "Povo-fátuo"
+titulo = "Fátuo de vendaval"
+sub = "O boato virou notícia"
+texto = [
+  "Chegue a &e100.000 EP&r. O vento passa a ser seu, e o Zéfiro, com quatrocentos mil, passa a ser meta.",
+]
+depende = ["fatuo"]
+tarefas = ["raca stextras:gale_wisp"]
+premios = ["xp 100", "item minecraft:wind_charge 16"]
+escondida = true
+opcional = true
+
+# ── Raposa mística ──
+[[q]]
+nome = "raposa"
+ramo = "Raposa mística"
+titulo = "Raposa mística"
+sub = "Uma cauda. Por ora."
+texto = [
+  "Educada, elegante e envolvida em três confusões ao mesmo tempo. A colônia te adora e conta os talheres.",
+]
+depende = ["vitrine"]
+tarefas = ["raca stextras:mystic_fox"]
+premios = ["xp 15", "item minecraft:sweet_berries 32"]
+icone = "minecraft:sweet_berries"
+opcional = true
+
+[[q]]
+nome = "fera_de_alma"
+ramo = "Raposa mística"
+titulo = "Fera de alma"
+sub = "As caudas estão a caminho"
+texto = [
+  "&e100.000 EP&r. As &bNove caudas&r pedem quatrocentos mil e quatro chefes derrubados, e valem cada pelo.",
+]
+depende = ["raposa"]
+tarefas = ["raca stextras:soul_beast"]
+premios = ["xp 100", "item minecraft:golden_apple 2"]
+escondida = true
+opcional = true
+
+# ── Pixie ──
+[[q]]
+nome = "pixie"
+ramo = "Pixie"
+titulo = "Pixie"
+sub = "Prima da fada, menos paciente"
+texto = [
+  "Mora em flor, trabalha em segredo e cobra em mel. Cuide de um jardim na colônia e ele cuidará de você.",
+]
+depende = ["vitrine"]
+tarefas = ["raca stextras:pixie"]
+premios = ["xp 15", "item minecraft:flowering_azalea 4"]
+icone = "minecraft:azalea"
+opcional = true
+
+[[q]]
+nome = "alto_pixie"
+ramo = "Pixie"
+titulo = "Alto Pixie"
+sub = "A flor não aguenta mais o peso"
+texto = [
+  "Chegue a &e100.000 EP&r. Mais tarde vem a &bDríade&r, com quatrocentos mil e quatro chefes, e a floresta inteira passa a ser parente.",
+]
+depende = ["pixie"]
+tarefas = ["raca stextras:high_pixie"]
+premios = ["xp 100", "item minecraft:spore_blossom"]
+escondida = true
+opcional = true
+
+# ── Inseto do trono ──
+[[q]]
+nome = "besouro"
+ramo = "Inseto do trono"
+titulo = "Inseto do trono"
+sub = "Casca grossa, coração também"
+texto = [
+  "Parecido com o inseto místico só para quem olha de longe. Este tem um caminho só, reto e blindado.",
+]
+depende = ["vitrine"]
+tarefas = ["raca stextras:insect"]
+premios = ["xp 15", "item minecraft:honey_bottle 4"]
+icone = "minecraft:brown_dye"
+opcional = true
+
+[[q]]
+nome = "insectar"
+ramo = "Inseto do trono"
+titulo = "Insectar"
+sub = "De pé, enfim"
+texto = [
+  "Com &e100.000 EP&r você se levanta em duas pernas. O passo seguinte pede quatrocentos mil e o &bExoesqueleto&r dominado, então use a sua casca desde já.",
+]
+depende = ["besouro"]
+tarefas = ["raca stextras:insectar"]
+premios = ["xp 100", "item minecraft:honey_block 8"]
+escondida = true
+opcional = true

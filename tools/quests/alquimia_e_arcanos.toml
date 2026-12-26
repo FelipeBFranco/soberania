@@ -1,0 +1,320 @@
+titulo = "Alquimia e arcanos"
+grupo = "pilares"
+icone = "theurgy:incubator"
+ordem = 44
+prefixo = "4D"
+era = 2
+laterais = "texto"
+modo = "flexible"
+
+# Theurgy (separar e juntar a matéria), Forbidden & Arcanus (cristal, deorum e a forja) e Mahou Tsukai (círculos de sangue).
+
+# ─── Espagíria (Theurgy) ─────────────────────────────────────────────────────
+
+[[q]]
+nome = "varinha"
+ramo = "Espagíria"
+titulo = "A varinha que aponta"
+sub = "Mineração com boa educação"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "Vidro e gravetos fazem a &bVarinha de Adivinhação de Vidro&r, do &bTheurgy&r. &eAgache e clique&r num minério para sintonizar; depois &esegure o botão direito&r e ela procura o bloco mais próximo daquele tipo.",
+  "",
+  "Serve para carvão, cobre, ferro e madeira. Ouro e diamante pedem varinhas melhores.",
+  "",
+  "&7Dica: clique sem segurar para rever o último achado sem gastar a varinha.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item theurgy:divination_rod_t1"]
+premios = ["xp 50", "item minecraft:amethyst_shard 4"]
+
+[[q]]
+nome = "braseiro"
+ramo = "Espagíria"
+titulo = "Quatro braseiros"
+sub = "Todo laboratório cheira a carvão"
+texto = [
+  "A &bespagíria&r separa a matéria em três partes, &bSal, Enxofre e Mercúrio&r, e junta de novo com lucro. No fim desta fila, um ferro bruto vira &6três lingotes&r.",
+  "",
+  "Cada aparelho trabalha em cima de um &bBraseiro Piromântico&r com carvão dentro. São quatro aparelhos quentes, então faça logo quatro.",
+]
+depende = ["varinha"]
+tarefas = ["item theurgy:pyromantic_brazier 4"]
+premios = ["xp 50", "item minecraft:charcoal 32"]
+
+[[q]]
+nome = "sal"
+ramo = "Espagíria"
+titulo = "Sal, o corpo"
+sub = "Não é para a sopa"
+texto = [
+  "Ponha o &bForno de Calcinação&r sobre um braseiro e jogue minério, lingote ou &ecarvão vegetal&r nele. De mão vazia, recolha o &bSal Mineral&r.",
+  "",
+  "Carvão vegetal é a melhor escolha, porque floresta cresce de novo e minério não.",
+]
+depende = ["braseiro"]
+tarefas = ["item theurgy:calcination_oven", "item theurgy:alchemical_salt_mineral 3"]
+premios = ["xp 60", "item minecraft:charcoal 32"]
+
+[[q]]
+nome = "mercurio"
+ramo = "Espagíria"
+titulo = "Mercúrio, o espírito"
+sub = "Pedra também tem alma, só que pouca"
+texto = [
+  "O &bDestilador de Mercúrio&r, sobre outro braseiro, tira &bfragmentos de mercúrio&r de quase tudo: colheita, comida, pedra, areia, vidro.",
+  "",
+  "Coisa barata rende pouco, então ponha várias de uma vez. É o destino digno do pedregulho que entope os seus baús.",
+]
+depende = ["braseiro"]
+tarefas = ["item theurgy:distiller", "item theurgy:mercury_shard 3"]
+premios = ["xp 60", "item minecraft:cobblestone 64"]
+
+[[q]]
+nome = "solvente"
+ramo = "Espagíria"
+titulo = "Sal amoníaco"
+sub = "Água com paciência"
+icone = "theurgy:sal_ammoniac_accumulator"
+texto = [
+  "Empilhe o &bAcumulador de Sal Amoníaco&r em cima do &bTanque&r e encha o acumulador de água, até dez baldes. Ele vai pingando solvente no tanque.",
+  "",
+  "Com pressa? Um &bCristal de Sal Amoníaco&r, achado minerando, acelera muito o processo.",
+]
+depende = ["braseiro"]
+tarefas = ["item theurgy:sal_ammoniac_accumulator", "item theurgy:sal_ammoniac_tank"]
+premios = ["xp 60", "item minecraft:bucket 2"]
+
+[[q]]
+nome = "enxofre"
+ramo = "Espagíria"
+titulo = "Enxofre, a alma"
+sub = "Aqui um vira vários"
+texto = [
+  "Encha o &bCaldeirão de Liquefação&r com um balde de sal amoníaco, ponha &eferro bruto&r e aqueça. Sai &bEnxofre Alquímico de Ferro&r, e sai mais de um por peça.",
+  "",
+  "É nesta etapa que o minério se multiplica. O resto do processo é só embalar.",
+]
+depende = ["solvente"]
+tarefas = ["item theurgy:liquefaction_cauldron", "item theurgy:alchemical_sulfur_iron 3"]
+premios = ["xp 75", "item minecraft:raw_iron 8"]
+
+[[q]]
+nome = "incubadora"
+ramo = "Espagíria"
+titulo = "Incubadora"
+sub = "Junte tudo e finja surpresa"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "A &bIncubadora&r fica sobre o quarto braseiro, com três &brecipientes&r em volta: um de Sal, um de Enxofre e um de Mercúrio. Encha cada um com a sua parte.",
+  "",
+  "Um tempo depois, saem os lingotes. &6Um ferro bruto, três lingotes de ferro.&r O mesmo vale para os outros metais e gemas do Theurgy.",
+  "",
+  "&7Dica: funil não é proibido. Uma linha dessas anda sozinha.&r",
+]
+depende = ["sal", "mercurio", "enxofre"]
+tarefas = ["item theurgy:incubator", "item theurgy:incubator_salt_vessel", "item theurgy:incubator_mercury_vessel", "item theurgy:incubator_sulfur_vessel"]
+premios = ["xp 125", "item minecraft:raw_iron 32", "bolsa"]
+
+[[q]]
+nome = "reformacao"
+ramo = "Espagíria"
+titulo = "Arranjo de Reformação"
+sub = "Lápis entra, quartzo sai"
+forma = "hexagon"
+tamanho = 1.5
+icone = "theurgy:reformation_target_pedestal"
+texto = [
+  "O &bArranjo de Reformação&r troca um enxofre por outro do mesmo tipo e valor. Ele tem um &bPedestal de Fonte&r, com o que você tem de sobra, um &bde Alvo&r, com uma amostra do que falta, e um &bde Resultado&r.",
+  "",
+  "Quem empurra tudo é o &bEmissor de Fluxo Sulfúrico&r, alimentado com mercúrio. A Hermética, no Tomo dos Guias, mostra a posição de cada peça.",
+  "",
+  "A amostra não se gasta. Um reino com alquimista troca o que sobra pelo que falta sem ligar para mercado.",
+]
+depende = ["incubadora"]
+tarefas = ["item theurgy:sulfuric_flux_emitter", "item theurgy:reformation_source_pedestal", "item theurgy:reformation_target_pedestal", "item theurgy:reformation_result_pedestal"]
+premios = ["xp 150", "item minecraft:lapis_block 2", "dadiva"]
+
+# ─── Forbidden & Arcanus ─────────────────────────────────────────────────────
+
+[[q]]
+nome = "cristal_arcano"
+ramo = "Arcano proibido"
+titulo = "Cristal Arcano"
+sub = "Proibido por quem, ninguém lembra"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "O &bForbidden & Arcanus&r começa cavando. O minério de &bCristal Arcano&r aparece entre as camadas &e-40 e 14&r, e a &bPedra Sombria&r fica bem no fundo, colada na rocha matriz.",
+  "",
+  "Asse o minério para tirar o cristal, e asse o cristal num alto-forno para tirar o &bpó&r.",
+  "",
+  "&7Dica: traga pedra sombria aos montes. A forja lá na frente come mais de uma pilha.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item forbidden_arcanus:arcane_crystal 8", "item forbidden_arcanus:darkstone 64"]
+sem_receita = "minere no fundo do mundo"
+premios = ["xp 60", "item minecraft:coal 16"]
+
+[[q]]
+nome = "mundabitur"
+ramo = "Arcano proibido"
+titulo = "Pó de Mundabitur"
+sub = "Diga três vezes sem errar"
+texto = [
+  "Pó de cristal arcano, redstone, pó de blaze, farinha de osso, membrana de phantom e pólvora. Esse pó acorda estruturas: é com ele que construções comuns viram máquinas arcanas.",
+  "",
+  "Use em cima do bloco certo, com o desenho completo em volta. Desenho errado, nada acontece.",
+  "",
+  "&7Dica: um creeper também aceita o pó. Ele fica carregado. Você foi avisado.&r",
+]
+depende = ["cristal_arcano"]
+tarefas = ["item forbidden_arcanus:mundabitur_dust 2"]
+premios = ["xp 60", "item minecraft:phantom_membrane 2"]
+
+[[q]]
+nome = "deorum"
+ramo = "Arcano proibido"
+titulo = "Barra de Deorum"
+sub = "Ouro com pretensões"
+texto = [
+  "Um lingote de ouro cercado de carvão vegetal, pó de cristal arcano e Mundabitur vira &bDeorum&r. É o metal do ofício: entra nos martelos, nos jarros e nos blocos da forja.",
+]
+depende = ["mundabitur"]
+tarefas = ["item forbidden_arcanus:deorum_ingot 2"]
+premios = ["xp 75", "item minecraft:gold_ingot 4"]
+
+[[q]]
+nome = "clibano"
+ramo = "Arcano proibido"
+titulo = "Clibano"
+sub = "Um forno do tamanho de um quarto"
+opcional = true
+texto = [
+  "Um cubo de 3 por 3 por 3, &eoco no meio&r: cantos de &bPedra Sombria Polida&r, o resto de &btijolos&r dela, e o &bNúcleo de Clibano&r no centro de uma das faces.",
+  "",
+  "Use Mundabitur no núcleo e o cubo vira um forno só. Ele assa mais rápido e dá resíduos que viram material extra.",
+]
+depende = ["mundabitur"]
+tarefas = ["item forbidden_arcanus:clibano_core", "marcar Acordei o Clibano"]
+premios = ["xp 100", "item minecraft:coal_block 2"]
+
+[[q]]
+nome = "forja_de_hefesto"
+ramo = "Arcano proibido"
+titulo = "Forja de Hefesto"
+sub = "Sessenta e um blocos de compromisso"
+forma = "hexagon"
+tamanho = 1.5
+icone = "minecraft:smithing_table"
+texto = [
+  "Um piso redondo de 9 blocos de Pedra Sombria Polida. No centro, um bloco &bTalhado Dourado&r, com quatro &bArcanos Cinzelados&r encostados nos lados.",
+  "",
+  "Outros oito Dourados formam a roda onde vão os pedestais: a &e3 blocos&r do centro nas quatro direções, e a &e2 e 2&r nas diagonais. Ponha uma &eMesa de Ferraria&r no meio e use &bMundabitur&r nela.",
+  "",
+  "Se um raio vermelho cair, deu certo. Se não cair, conte de novo.",
+]
+depende = ["deorum"]
+tarefas = ["item forbidden_arcanus:gilded_chiseled_polished_darkstone 9", "item forbidden_arcanus:chiseled_arcane_polished_darkstone 4", "marcar Acordei a Forja de Hefesto"]
+premios = ["xp 150", "item minecraft:diamond 2", "trouxa"]
+
+[[q]]
+nome = "martelo_e_pedestais"
+ramo = "Arcano proibido"
+titulo = "Pedestais e martelo"
+sub = "Bata para começar"
+texto = [
+  "Oito &bPedestais de Pedra Sombria&r sobre os blocos dourados seguram os ingredientes. O item principal fica na própria forja, e quem dá a partida é um &bMartelo de Ferreiro&r batido nela.",
+  "",
+  "Cada ritual gasta quatro essências: &baureal, almas, sangue e experiência&r. A tela da forja mostra quanto há de cada uma, e o EMI mostra quanto cada receita quer.",
+  "",
+  "Aqui saem prismas de ferramenta, armaduras de dragão e a forja do nível seguinte.",
+]
+depende = ["forja_de_hefesto"]
+tarefas = ["item forbidden_arcanus:darkstone_pedestal 4", "item forbidden_arcanus:iron_blacksmith_gavel"]
+premios = ["xp 125", "item minecraft:experience_bottle 16", "bolsa"]
+
+# ─── Mahou Tsukai ────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "circulo_de_sangue"
+ramo = "Círculos de sangue"
+titulo = "Você está qualificado"
+sub = "O currículo é um círculo no chão"
+forma = "gear"
+tamanho = 1.5
+icone = "mahoutsukai:dagger"
+texto = [
+  "O &bMahou Tsukai&r tem uma exigência só: sangrar um pouco. Machuque-se com a &bAdaga&r e, logo em seguida, aperte a tecla de desenhar círculo, em &eControles, Mahou Tsukai&r.",
+  "",
+  "Se deu certo, há um círculo vermelho no chão e uma barra de mana na tela. Quanto mais você usa, maior ela fica. Barriga cheia e uma noite de sono a recuperam.",
+  "",
+  "&7Dica: esta mana é só deste ofício. Não é a do Ars, nem os seus magículos.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["avanco mahoutsukai:root | Desenhar um círculo de sangue"]
+premios = ["xp 50", "item minecraft:cooked_beef 16"]
+
+[[q]]
+nome = "compendio"
+ramo = "Círculos de sangue"
+titulo = "Compêndio de Conhecimento"
+sub = "Papel, couro e muito corante vermelho"
+texto = [
+  "O livro lista cada feitiço e os &etrês catalisadores&r que ele pede. São sete tipos: ferro para barreiras, pérola para deslocamento, diamante para projeção, esmeralda para troca, ouro para o místico, quartzo para inteligência e olho do End para os olhos místicos.",
+  "",
+  "Um feitiço por página, e nenhuma receita de bolo.",
+]
+depende = ["circulo_de_sangue"]
+tarefas = ["item mahoutsukai:guidebook"]
+premios = ["xp 40", "item minecraft:quartz 8"]
+
+[[q]]
+nome = "catalisadores"
+ramo = "Círculos de sangue"
+titulo = "Catalisadores em pó"
+sub = "Tudo é mais mágico moído"
+texto = [
+  "Com o &bMartelo&r ou o &bPilão e Socador&r, amasse ferro, ouro ou o que o feitiço pedir. Faça também um &bTecido de Feitiços&r, de lã e adaga.",
+  "",
+  "Se a receita dá um pergaminho, o tecido vai no chão primeiro e o círculo por cima. Depois use os três pós no círculo, um a um.",
+]
+depende = ["compendio"]
+tarefas = ["item mahoutsukai:hammer", "item mahoutsukai:powdered_iron 3", "item mahoutsukai:spell_cloth"]
+premios = ["xp 60", "item minecraft:white_wool 8"]
+
+[[q]]
+nome = "projecao"
+ramo = "Círculos de sangue"
+titulo = "Cópia não autorizada"
+sub = "Pergaminho de Projeção"
+texto = [
+  "O &bPergaminho de Projeção&r memoriza, no primeiro uso, a arma ou ferramenta que você estiver olhando. No segundo, entrega uma &bcópia&r com pouca durabilidade.",
+  "",
+  "Encoste a melhor espada do reino na parede e distribua réplicas à guarda antes da invasão. O ferreiro não precisa saber.",
+]
+depende = ["catalisadores"]
+tarefas = ["item mahoutsukai:scroll_projection"]
+sem_receita = "tecido, círculo e três catalisadores"
+premios = ["xp 100", "item minecraft:diamond 2"]
+
+[[q]]
+nome = "caliburn"
+ramo = "Círculos de sangue"
+titulo = "A espada no lago"
+sub = "A dona do lago saiu de férias"
+forma = "hexagon"
+tamanho = 1.5
+icone = "mahoutsukai:caliburn"
+texto = [
+  "O círculo de &bConsolidação de Poder&r vira um lago, que cresce gastando a sua mana. Quando chegar ao tamanho máximo, jogue nele uma &eespada encantada&r.",
+  "",
+  "Volta a &6Caliburn&r, com o dano da espada que você jogou mais o dos encantamentos. Mortos-vivos têm medo dela, e com razão.",
+  "",
+  "&7Dica: encantamentos contra mortos-vivos contam mais. E dá para encantar a Caliburn e jogá-la de novo.&r",
+]
+depende = ["projecao"]
+tarefas = ["avanco mahoutsukai:sword_in_the_lake | Tirar a Caliburn do lago"]
+premios = ["xp 200", "item minecraft:experience_bottle 16", "dadiva"]

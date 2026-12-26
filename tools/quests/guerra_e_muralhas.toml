@@ -1,0 +1,254 @@
+titulo = "Guerra e muralhas"
+grupo = "pilares"
+icone = "minecolonies:banner_rally_guards"
+ordem = 8
+prefixo = "50"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Tropa ──
+[[q]]
+nome = "bandeira"
+ramo = "Tropa"
+titulo = "Bandeira de Reunião"
+sub = "Assobie e venham todos"
+texto = [
+  "Agachado, clique com a &bBandeira de Reunião&r nas suas Torres de Guarda para marcar cada uma. Agachado de novo, no ar, e os guardas delas largam a ronda e &evêm até você&r.",
+  "",
+  "Longe demais de casa eles recusam. A pesquisa &bEstandarte&r, com o Quartel no nível 4, ensina a fincar a bandeira num ponto e mandar todos para lá.",
+]
+depende = ["oficios_da_colonia:patrulha", "oficios_da_colonia:invasao"]
+tarefas = ["item minecolonies:banner_rally_guards"]
+premios = ["xp 75", "item minecraft:arrow 64", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "espolio"
+ramo = "Tropa"
+titulo = "Espólio de invasor"
+sub = "Eles trouxeram presentes"
+texto = [
+  "Bárbaros, piratas, nórdicos, amazonas e egípcios: o tipo muda com o lugar da sua colônia. Todos podem largar um &bLivro arcaico&r, que a Torre do Feiticeiro transforma em livro encantado.",
+  "",
+  "Os chefes levam coisa melhor. Invasor quebra porta, não parede, então deixe só uma entrada e espere nela.",
+]
+depende = ["oficios_da_colonia:invasao"]
+tarefas = ["item minecolonies:ancienttome 3"]
+sem_receita = "invasores derrotados"
+premios = ["xp 75", "item minecraft:lapis_lazuli 32"]
+
+[[q]]
+nome = "torres_do_quartel"
+ramo = "Tropa"
+titulo = "Torres do Quartel"
+sub = "Quatro cantos, quatro sustos"
+texto = [
+  "Com o &bQuartel&r de pé, cada nível dele libera mais uma &bTorre do Quartel&r dentro do terreno, até quatro. Cada torre abriga um guarda por nível.",
+  "",
+  "Feche as quatro no nível máximo e são vinte soldados no espaço de uma praça.",
+]
+depende = ["oficios_da_colonia:quartel"]
+tarefas = ["avanco minecolonies:military/build_barracks_tower | Construir uma Torre do Quartel"]
+premios = ["xp 100", "item minecraft:iron_block 4"]
+icone = "minecolonies:blockhutbarrackstower"
+
+[[q]]
+nome = "academia"
+ramo = "Tropa"
+titulo = "Academia de Combate"
+sub = "Apanhar de um boneco, com método"
+texto = [
+  "Com o Quartel no nível 3, pesquise &bEspadas Aprimoradas&r por seis blocos de ferro. A cabana pede uma &6Peça de Mestre&r.",
+  "",
+  "Ali os cavaleiros treinam sem morrer. No nível 3, a pesquisa &bTreinamento de Escudeiro&r faz o escudo bloquear mais.",
+]
+depende = ["torres_do_quartel"]
+tarefas = ["avanco minecolonies:military/build_combat_academy | Construir a Academia de Combate"]
+premios = ["xp 150", "item minecraft:shield 4", "trouxa"]
+icone = "minecolonies:blockhutcombatacademy"
+
+[[q]]
+nome = "arquearia"
+ramo = "Tropa"
+titulo = "Arquearia"
+sub = "Fique atrás do alvo. Atrás. DO ALVO."
+texto = [
+  "&bArcos Aprimorados&r também pede Quartel 3 e seis blocos de ferro. A &bArquearia&r é a escola de quem luta de longe.",
+  "",
+  "Pesquise depois &bConsumir Flechas&r: com munição de verdade, cada tiro dói mais. Ponha arqueiros no alto e cavaleiros no portão.",
+]
+depende = ["torres_do_quartel"]
+tarefas = ["avanco minecolonies:military/build_archery | Construir a Arquearia"]
+premios = ["xp 150", "item minecraft:arrow 128", "trouxa"]
+icone = "minecolonies:blockhutarchery"
+
+[[q]]
+nome = "guarnicao"
+ramo = "Tropa"
+titulo = "Guarnição completa"
+sub = "Os vizinhos passaram a dar bom-dia"
+texto = [
+  "Leve o Quartel ao &bnível 5&r com as quatro torres. É a maior obra militar da colônia e a que mais come tijolo.",
+  "",
+  "Depois dela, uma invasão deixa de ser susto e vira treino. A Coroa olha para isso.",
+]
+depende = ["academia", "arquearia"]
+tarefas = ["avanco minecolonies:military/build_all_barracks_towers | Quartel e quatro torres no máximo"]
+premios = ["xp 300", "item minecraft:diamond_block", "dadiva"]
+icone = "minecolonies:blockhutbarracks"
+forma = "gear"
+tamanho = 1.7
+
+# ── Tranca ──
+[[q]]
+nome = "reforcar"
+ramo = "Trancas"
+titulo = "Bloco reforçado"
+sub = "Picareta nenhuma discute"
+texto = [
+  "O &bReforçador&r do SecurityCraft troca blocos comuns por versões que &esó o dono quebra&r. Com ele na mão, bata na parede e ela muda no lugar.",
+  "",
+  "Vale para o Tesouro, para o Armazém e para aquela sala que ninguém precisa saber que existe.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item securitycraft:universal_block_reinforcer_lvl1"]
+premios = ["xp 60", "item minecraft:stone_bricks 64"]
+forma = "hexagon"
+
+[[q]]
+nome = "senha"
+ramo = "Trancas"
+titulo = "Porta com senha"
+sub = "Não use 1234. Nem 4321."
+texto = [
+  "&bTeclado&r mais porta de ferro reforçada: uma porta que pede código. O mesmo vale para baú, barril e fornalha.",
+  "",
+  "Se o reino tem mais de um jogador, o &bLeitor de Cartão&r e o &bEscâner de Retina&r fazem menos gente decorar números.",
+]
+depende = ["reforcar"]
+tarefas = ["item securitycraft:keypad_door_item"]
+premios = ["xp 60", "item minecraft:iron_ingot 16"]
+
+[[q]]
+nome = "cameras"
+ramo = "Trancas"
+titulo = "Câmeras"
+sub = "O Guarda da noite agora vê novela"
+texto = [
+  "Prenda uma &bCâmera&r na muralha e vincule ao &bMonitor&r: até trinta delas, ao vivo, de qualquer cadeira.",
+  "",
+  "Uma no portão, uma no campo, uma no Ferreiro. Esta última por motivos pessoais.",
+]
+depende = ["reforcar"]
+tarefas = ["item securitycraft:security_camera 2", "item securitycraft:camera_monitor"]
+premios = ["xp 75", "item minecraft:glass 32"]
+
+[[q]]
+nome = "sentinelas"
+ramo = "Trancas"
+titulo = "Sentinela"
+sub = "Não dorme, não almoça, não perdoa"
+texto = [
+  "A &bSentinela&r atira sem gastar munição. Clique nela para escolher o &emodo&r e o &ealvo&r: monstros, jogadores ou os dois.",
+  "",
+  "&7Dica: teste fora da vila primeiro. É melhor descobrir longe de casa o que ela considera um alvo.&r",
+]
+depende = ["cameras"]
+tarefas = ["item securitycraft:sentry"]
+premios = ["xp 100", "item minecraft:redstone_block 4", "trouxa"]
+
+# ── Campo de força ──
+[[q]]
+nome = "fortron"
+ramo = "Campo de força"
+titulo = "Fortron"
+sub = "Muralha que se liga na tomada"
+texto = [
+  "O &bDerivador de Coerção&r transforma a energia do reino em &bFortron&r. O &bCapacitor&r guarda e reparte com as máquinas da mesma frequência.",
+  "",
+  "Tudo é aço e &bMatriz de Foco&r. Junte uma pilha de cada antes de começar a sonhar com cúpulas.",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item mffs:coercion_deriver", "item mffs:fortron_capacitor"]
+premios = ["xp 100", "item minecraft:diamond 2"]
+forma = "hexagon"
+
+[[q]]
+nome = "campo"
+ramo = "Campo de força"
+titulo = "Projetor de Campo de Força"
+sub = "Uma bolha com opiniões fortes"
+texto = [
+  "Ponha um &bmodo&r no &bProjetor&r (esfera, cubo, tubo) e ligue. &bMódulos de Escala&r aumentam o tamanho, o &bMódulo Cúpula&r corta o que ficaria debaixo da terra.",
+  "",
+  "O de &bCamuflagem&r faz a barreira parecer pedra. O de &bChoque&r explica com clareza que não é.",
+]
+depende = ["fortron"]
+tarefas = ["item mffs:projector", "item mffs:sphere_mode", "item mffs:scale_module 4"]
+premios = ["xp 150", "item minecraft:diamond 4", "bolsa"]
+forma = "gear"
+tamanho = 1.6
+
+[[q]]
+nome = "cracha"
+ramo = "Campo de força"
+titulo = "Identificador Biométrico"
+sub = "Seu próprio escudo não conhece você"
+texto = [
+  "Um campo ligado barra todo mundo, inclusive o Senhor do reino. O &bIdentificador Biométrico&r lê os &bCartões&r e deixa passar quem tem permissão.",
+  "",
+  "Faça o seu cartão &eantes&r de ligar a cúpula. Dizem que há um rei do lado de fora até hoje.",
+]
+depende = ["campo"]
+tarefas = ["item mffs:biometric_identifier", "item mffs:id_card"]
+premios = ["xp 100", "item minecraft:paper 32"]
+
+# ── Campanha ──
+[[q]]
+nome = "forja_das_almas"
+ramo = "Campanha"
+titulo = "Forja das Almas"
+sub = "Reconhecimento, não turismo"
+texto = [
+  "Os gigantes do &bCataclysm&r têm endereço fixo. Aprenda o caminho antes da briga: no Nether, a &bForja das Almas&r é onde a Monstruosidade foi feita.",
+  "",
+  "Leve pérolas, comida e uma saída. Observar também é vencer.",
+]
+depende = ["era1:nether", "oficios_da_colonia:invasao"]
+tarefas = ["avanco cataclysm:find_soul_black_smith | Encontrar a Forja das Almas"]
+premios = ["xp 100", "item minecraft:ender_pearl 4"]
+icone = "minecraft:soul_campfire"
+forma = "hexagon"
+
+[[q]]
+nome = "prisao"
+ramo = "Campanha"
+titulo = "Prisão do Gelo"
+sub = "Os guardas nunca foram dispensados"
+texto = [
+  "Nas &bplanícies nevadas&r há uma prisão soterrada, cheia de guerreiros mortos que não largaram o posto. Entre, saqueie, saia.",
+  "",
+  "O que dorme mais fundo é assunto para quem já tem armadura de Era III. Hoje basta achar a porta.",
+]
+depende = ["forja_das_almas"]
+tarefas = ["avanco cataclysm:find_frosted_prison | Encontrar a Prisão do Gelo"]
+premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
+icone = "minecraft:blue_ice"
+
+[[q]]
+nome = "golem"
+ramo = "Campanha"
+titulo = "Golem do End"
+sub = "Bate como quem fecha porta"
+texto = [
+  "Na &bCidadela&r em ruínas do End, os corredores são de &bGolens do End&r. Lentos, pesados e muito dispostos a mostrar o chão para você.",
+  "",
+  "Fique atrás, recue quando ele erguer os braços, repita. É o ensaio para o Guardião que mora no fundo.",
+]
+depende = ["prisao"]
+tarefas = ["avanco cataclysm:kill_ender_golem | Destruir um Golem do End"]
+premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
+icone = "minecraft:end_stone_bricks"
+forma = "diamond"

@@ -1,0 +1,1103 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "0A000000000000E2"
+	icon: {
+		id: "mekanism:elite_control_circuit"
+	}
+	id: "4400000000000000"
+	order_index: 26
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001002000"]
+			description: [
+				"A porta do &bMekanism&r pede uma &6Peça de Mestre&r, um lingote de &bósmio&r e uma fornalha. O &bInfusor&r mistura metal com carvão, redstone ou diamante, e quase toda peça do mod passa por ele."
+				""
+				"Alimente com energia de qualquer gerador. O resto do capítulo é consequência."
+			]
+			hide_dependency_lines: true
+			id: "4400000001001000"
+			rewards: [
+				{
+					id: "4400000003001001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4400000003001002"
+					item: { count: 16, id: "mekanism:ingot_osmium" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Ferro com recheio"
+			tasks: [
+				{
+					id: "4400000002001001"
+					item: { count: 1, id: "mekanism:metallurgic_infuser" }
+					type: "item"
+				}
+			]
+			title: "Infusor Metalúrgico"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4400000001001000"]
+			description: [
+				"Infunda &ecarvão&r no ferro duas vezes e asse o pó: sai &bAço&r. Infunda &eredstone&r no cobre e sai &bLiga Fundida&r."
+				""
+				"São as duas matérias que o Ferreiro do reino vai pedir pelo resto da vida."
+				""
+				"&7Dica: passe carvão e redstone pela Câmara de Enriquecimento antes. Enriquecidos, rendem muito mais no Infusor.&r"
+			]
+			id: "4400000001002000"
+			rewards: [
+				{
+					id: "4400000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4400000003002002"
+					item: { count: 8, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Carvão no ferro, redstone no cobre"
+			tasks: [
+				{
+					count: 16L
+					id: "4400000002002001"
+					item: { count: 1, id: "mekanism:ingot_steel" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4400000002002002"
+					item: { count: 1, id: "mekanism:alloy_infused" }
+					type: "item"
+				}
+			]
+			title: "Aço e liga"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4400000001002000"]
+			description: [
+				"Lingote de ósmio com redstone dá o &bCircuito de Controle Básico&r. Aço, vidro e ósmio dão o &bRevestimento de aço&r."
+				""
+				"Faça vários. Todas as máquinas daqui para a frente são estes dois com alguma coisa no meio."
+			]
+			id: "4400000001003000"
+			rewards: [
+				{
+					id: "4400000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4400000003003002"
+					item: { count: 64, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Um pensa, o outro apanha"
+			tasks: [
+				{
+					count: 8L
+					id: "4400000002003001"
+					item: { count: 1, id: "mekanism:basic_control_circuit" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4400000002003002"
+					item: { count: 1, id: "mekanism:steel_casing" }
+					type: "item"
+				}
+			]
+			title: "Circuito e carcaça"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4400000001003000"]
+			description: [
+				"Cada face de uma máquina pode ser entrada, saída, energia ou nada. O &bConfigurador&r muda isso direto no bloco, e também ajusta os canos."
+				""
+				"Na janela da máquina, a aba de configuração faz o mesmo e ainda tem a &bejeção automática&r. É o que separa uma fábrica de uma sala cheia de caixas."
+			]
+			id: "4400000001004000"
+			rewards: [
+				{
+					id: "4400000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4400000003004002"
+					item: { count: 16, id: "mekanism:basic_universal_cable" }
+					type: "item"
+				}
+			]
+			subtitle: "Toda máquina tem um lado certo"
+			tasks: [
+				{
+					id: "4400000002004001"
+					item: { count: 1, id: "mekanism:configurator" }
+					type: "item"
+				}
+			]
+			title: "Configurador"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4400000001003000"]
+			description: [
+				"Um &bInstalador de Nível&r transforma a máquina que já está no chão numa &bFábrica&r, que processa vários itens lado a lado. Cada nível abre mais linhas."
+				""
+				"&7Dica: use o instalador agachado, na máquina ligada. Ela guarda tudo o que tinha dentro.&r"
+			]
+			icon: {
+				id: "mekanism:basic_smelting_factory"
+			}
+			id: "4400000001005000"
+			rewards: [
+				{
+					id: "4400000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4400000003005002"
+					item: { count: 16, id: "mekanism:alloy_infused" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Três de uma vez, sem reclamar"
+			tasks: [
+				{
+					advancement: "mekanism:factory"
+					criterion: ""
+					id: "4400000002005001"
+					title: "Montar uma fábrica ou usar um instalador"
+					type: "advancement"
+				}
+			]
+			title: "Fábricas"
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4400000001005000"]
+			description: [
+				"Oito &bMelhorias de Velocidade&r deixam a máquina dez vezes mais rápida e bem mais gulosa. As de &bEnergia&r seguram a conta."
+				""
+				"Ponha as duas juntas, em pares, e o gerador agradece."
+			]
+			id: "4400000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4400000003006002"
+					item: { count: 32, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			subtitle: "Mais rápido custa mais. Surpresa."
+			tasks: [
+				{
+					count: 4L
+					id: "4400000002006001"
+					item: { count: 1, id: "mekanism:upgrade_speed" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4400000002006002"
+					item: { count: 1, id: "mekanism:upgrade_energy" }
+					type: "item"
+				}
+			]
+			title: "Velocidade e energia"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4400000001008000"]
+			description: [
+				"Serragem vira a &bCaixa de papelão&r. Vazia, ela embrulha um bloco com tudo dentro: baú cheio, máquina configurada, o que for."
+				""
+				"Ponha no lugar novo e desembrulhe. O armazém do reino já mudou de endereço assim, numa tarde."
+			]
+			id: "4400000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4400000003007002"
+					item: { count: 8, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "O caminhão de mudança cabe no bolso"
+			tasks: [
+				{
+					count: 2L
+					id: "4400000002007001"
+					item: { count: 1, id: "mekanism:cardboard_box" }
+					type: "item"
+				}
+			]
+			title: "Caixa de papelão"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4400000001003000"]
+			description: [
+				"A &bSerraria&r tira mais tábuas de cada tronco do que a bancada e ainda sobra &bserragem&r."
+				""
+				"O Construtor consome madeira como quem respira. Esta máquina é um lenhador a mais, que não almoça."
+			]
+			id: "4400000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003008001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4400000003008002"
+					item: { count: 64, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Seis tábuas de cada tronco"
+			tasks: [
+				{
+					id: "4400000002008001"
+					item: { count: 1, id: "mekanism:precision_sawmill" }
+					type: "item"
+				}
+			]
+			title: "Serraria de Precisão"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4400000001003000"]
+			description: [
+				"A &bCâmara de Enriquecimento&r tira dois pós de cada minério, e a &bFundição Energizada&r assa. O &bTriturador&r cuida de desfazer lingote em pó quando precisar."
+				""
+				"Ligue uma na outra com a ejeção automática e a fila anda sem você."
+			]
+			hide_dependency_lines: true
+			id: "4400000001009000"
+			rewards: [
+				{
+					id: "4400000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4400000003009002"
+					item: { count: 4, id: "minecraft:raw_iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003009003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O mineiro não precisa saber"
+			tasks: [
+				{
+					id: "4400000002009001"
+					item: { count: 1, id: "mekanism:enrichment_chamber" }
+					type: "item"
+				}
+				{
+					id: "4400000002009002"
+					item: { count: 1, id: "mekanism:energized_smelter" }
+					type: "item"
+				}
+				{
+					id: "4400000002009003"
+					item: { count: 1, id: "mekanism:crusher" }
+					type: "item"
+				}
+			]
+			title: "Dois de um"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4400000001009000"]
+			description: [
+				"Dê &eágua&r e energia ao &bSeparador&r e ele devolve &bhidrogênio&r de um lado e &boxigênio&r do outro."
+				""
+				"O oxigênio alimenta a próxima máquina do minério. O hidrogênio guarde, queime ou solte, mas não acumule: tanque cheio para o serviço."
+			]
+			id: "440000000100A000"
+			rewards: [
+				{
+					id: "440000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "440000000300A002"
+					item: { count: 16, id: "mekanism:basic_pressurized_tube" }
+					type: "item"
+				}
+			]
+			subtitle: "Água tem duas histórias para contar"
+			tasks: [
+				{
+					id: "440000000200A001"
+					item: { count: 1, id: "mekanism:electrolytic_separator" }
+					type: "item"
+				}
+			]
+			title: "Separador Eletrolítico"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["440000000100A000"]
+			description: [
+				"A &bCâmara de Purificação&r lava o minério com oxigênio e tira três &bamontoados&r. Depois é Triturador, Enriquecimento e forno."
+				""
+				"São mais máquinas em fila e um terço a mais de metal. Com a cidade crescendo, a conta fecha."
+				""
+				"&7Veja antes: Liga Reforçada.&r"
+			]
+			id: "440000000100B000"
+			rewards: [
+				{
+					id: "440000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "440000000300B002"
+					item: { count: 2, id: "minecraft:raw_gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "440000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Purificar é cobrar imposto da pedra"
+			tasks: [
+				{
+					id: "440000000200B001"
+					item: { count: 1, id: "mekanism:purification_chamber" }
+					type: "item"
+				}
+			]
+			title: "Três de um"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["440000000100B000"]
+			description: [
+				"A &bCâmara de Injeção Química&r usa &bcloreto de hidrogênio&r: hidrogênio do Separador e cloro da &bsalmoura&r, juntos num &bInfusor Químico&r."
+				""
+				"A salmoura sai da &bPlanta de Evaporação Térmica&r, uma torre que cozinha água até sobrar sal. Quando a linha inteira roda, cada minério vira quatro."
+			]
+			id: "440000000100C000"
+			rewards: [
+				{
+					id: "440000000300C001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "440000000300C002"
+					item: { count: 4, id: "minecraft:raw_gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "440000000300C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Agora com cheiro de piscina"
+			tasks: [
+				{
+					id: "440000000200C001"
+					item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+					type: "item"
+				}
+				{
+					id: "440000000200C002"
+					item: { count: 1, id: "mekanism:chemical_infuser" }
+					type: "item"
+				}
+			]
+			title: "Quatro de um"
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["440000000100C000"]
+			description: [
+				"A &bCâmara de Dissolução&r ataca o minério com ácido sulfúrico, a &bLavadora&r limpa a lama com água e o &bCristalizador&r devolve cristais."
+				""
+				"É a linha mais comprida do Mekanism e a mais bonita de ver funcionando. Monte com calma e leve um caderno."
+			]
+			id: "440000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "440000000300D001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "440000000300D002"
+					item: { count: 16, id: "minecraft:raw_iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "440000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "O máximo que a pedra confessa"
+			tasks: [
+				{
+					id: "440000000200D001"
+					item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+					type: "item"
+				}
+				{
+					id: "440000000200D002"
+					item: { count: 1, id: "mekanism:chemical_washer" }
+					type: "item"
+				}
+				{
+					id: "440000000200D003"
+					item: { count: 1, id: "mekanism:chemical_crystallizer" }
+					type: "item"
+				}
+			]
+			title: "Cinco de um"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4400000001002000"]
+			description: [
+				"Infunda &ediamante&r na Liga Fundida e ela vira &bReforçada&r. Com ligas e um circuito de cada nível, os &bcircuitos avançado e elite&r saem na bancada."
+				""
+				"Pó de diamante rende igual e a Câmara de Enriquecimento estica cada um."
+			]
+			hide_dependency_lines: true
+			id: "440000000100E000"
+			rewards: [
+				{
+					id: "440000000300E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "440000000300E002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Diamante por dentro"
+			tasks: [
+				{
+					count: 8L
+					id: "440000000200E001"
+					item: { count: 1, id: "mekanism:alloy_reinforced" }
+					type: "item"
+				}
+				{
+					id: "440000000200E002"
+					item: { count: 1, id: "mekanism:elite_control_circuit" }
+					type: "item"
+				}
+			]
+			title: "Liga Reforçada"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["440000000100E000"]
+			description: [
+				"Triture obsidiana, infunda o pó com &ediamante&r e leve ao &bCompressor de Ósmio&r. Sai um lingote roxo que não quebra por nada."
+				""
+				"Vira armadura melhor que netherita, moldura de teletransportador e, infundida na liga, a &bLiga Atômica&r."
+			]
+			id: "440000000100F000"
+			rewards: [
+				{
+					id: "440000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "440000000300F002"
+					item: { count: 32, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "440000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Mais dura que o imposto"
+			tasks: [
+				{
+					count: 8L
+					id: "440000000200F001"
+					item: { count: 1, id: "mekanism:ingot_refined_obsidian" }
+					type: "item"
+				}
+				{
+					id: "440000000200F002"
+					item: { count: 1, id: "mekanism:osmium_compressor" }
+					type: "item"
+				}
+			]
+			title: "Obsidiana Refinada"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["440000000100F000"]
+			description: [
+				"Obsidiana Refinada infundida na Liga Reforçada dá a &bLiga Atômica&r, e dela sai o &bCircuito Ultimate&r."
+				""
+				"É a ponta da linha comum. Os projetos grandes da Era IV, como a Mineradora Digital e a fusão, começam com um baú disto."
+			]
+			id: "4400000001010000"
+			rewards: [
+				{
+					id: "4400000003010001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4400000003010002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003010003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Não pergunte o que tem dentro"
+			tasks: [
+				{
+					count: 4L
+					id: "4400000002010001"
+					item: { count: 1, id: "mekanism:alloy_atomic" }
+					type: "item"
+				}
+				{
+					id: "4400000002010002"
+					item: { count: 1, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+			]
+			title: "Liga Atômica"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4400000001010000"]
+			description: [
+				"Uma ferramenta só, movida a energia, que quebra tudo. Troque o modo com a tecla de modo e agachar: devagar, normal, rápido, veio inteiro."
+				""
+				"Carregue no &bCarregador&r, no chão da oficina, ou num Cubo de Energia."
+			]
+			id: "4400000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003011001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4400000003011002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Picareta, machado, pá e argumento"
+			tasks: [
+				{
+					id: "4400000002011001"
+					item: { count: 1, id: "mekanism:atomic_disassembler" }
+					type: "item"
+				}
+			]
+			title: "Desintegrador Atômico"
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["440000000100F000" "0C00000001005000"]
+			description: [
+				"O bloco pede um &6Sigilo Arcano&r e um núcleo. Em volta dele vai uma moldura de &bEstruturas&r, três de largura por quatro de altura, com o &bTeletransportador&r embaixo, no meio."
+				""
+				"Dois portais com a &emesma frequência&r se enxergam, mesmo entre dimensões. Capital de um lado, fronteira do outro, guarda nos dois."
+			]
+			hide_dependency_lines: true
+			id: "4400000001012000"
+			rewards: [
+				{
+					id: "4400000003012001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4400000003012002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003012003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A estrada mais curta é nenhuma"
+			tasks: [
+				{
+					count: 2L
+					id: "4400000002012001"
+					item: { count: 1, id: "mekanism:teleporter" }
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "4400000002012002"
+					item: { count: 1, id: "mekanism:teleporter_frame" }
+					type: "item"
+				}
+			]
+			title: "Teletransportador"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["440000000100A000" "440000000100E000"]
+			description: [
+				"Encha o tanque com o &bhidrogênio&r do Separador e suba. O modo flutuar mantém você no lugar enquanto constrói."
+				""
+				"&7Dica: os Corredores, nos pés, seguram a queda quando o tanque acaba. Ele sempre acaba.&r"
+			]
+			hide_dependency_lines: true
+			id: "4400000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003013001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4400000003013002"
+					item: { count: 32, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			subtitle: "Movido a hidrogênio e coragem"
+			tasks: [
+				{
+					id: "4400000002013001"
+					item: { count: 1, id: "mekanism:jetpack" }
+					type: "item"
+				}
+			]
+			title: "Jetpack"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4400000001010000"]
+			description: [
+				"Uma &bMatriz de Disco&r, um &bDisco do OIQ&r e um &bPainel&r com a mesma frequência formam um armazém sem um cabo sequer."
+				""
+				"Importadores e Exportadores ligam baús distantes à mesma rede. É a resposta do Mekanism ao AE2, e a janela do painel já vem com bancada."
+				""
+				"&7Dica: só o disco leva quatro circuitos Ultimate. Deixe uma fábrica de circuitos rodando antes.&r"
+			]
+			hide_dependency_lines: true
+			id: "4400000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4400000003014001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4400000003014002"
+					item: { count: 1, id: "minecraft:ender_chest" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003014003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Onde ficam os itens? Sim."
+			tasks: [
+				{
+					id: "4400000002014001"
+					item: { count: 1, id: "mekanism:qio_drive_array" }
+					type: "item"
+				}
+				{
+					id: "4400000002014002"
+					item: { count: 1, id: "mekanism:qio_dashboard" }
+					type: "item"
+				}
+				{
+					id: "4400000002014003"
+					item: { count: 1, id: "mekanism:qio_drive_base" }
+					type: "item"
+				}
+			]
+			title: "Organizador Quântico"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4400000001010000"]
+			description: [
+				"Uma caixa de &bRevestimentos&r com colunas de &bCombustível de Fissão&r dentro, cada uma com uma &bHaste de Controle&r no topo. Combustível físsil entra, água resfria, e saem vapor e &cresíduo radioativo&r."
+				""
+				"Faltou água ou encheu o resíduo, ele derrete. E quando derrete, leva o bairro junto."
+				""
+				"&7Dica: comece queimando pouco, longe da vila, e com um tanque de água sobrando.&r"
+			]
+			hide_dependency_lines: true
+			id: "4400000001015000"
+			rewards: [
+				{
+					id: "4400000003015001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4400000003015002"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003015003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Leia o manual. Desta vez é sério."
+			tasks: [
+				{
+					count: 32L
+					id: "4400000002015001"
+					item: { count: 1, id: "mekanismgenerators:fission_reactor_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4400000002015002"
+					item: { count: 1, id: "mekanismgenerators:fission_fuel_assembly" }
+					type: "item"
+				}
+				{
+					id: "4400000002015003"
+					item: { count: 1, id: "mekanismgenerators:control_rod_assembly" }
+					type: "item"
+				}
+			]
+			title: "Reator de Fissão"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4400000001015000"]
+			description: [
+				"Vista o traje &bAnti-Radiação&r inteiro antes de chegar perto de resíduo. O &bContador Geiger&r diz como está o ambiente, e o &bDosímetro&r diz como está você."
+				""
+				"Guarde a sobra em &bBarris de resíduos&r e nunca os quebre. A colônia não tem Hospital para isso."
+			]
+			icon: {
+				id: "mekanism:hazmat_mask"
+			}
+			id: "4400000001016000"
+			rewards: [
+				{
+					id: "4400000003016001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4400000003016002"
+					item: { count: 4, id: "mekanism:radioactive_waste_barrel" }
+					type: "item"
+				}
+			]
+			subtitle: "Amarelo combina com sobreviver"
+			tasks: [
+				{
+					advancement: "mekanism:radiation_prevention"
+					criterion: ""
+					id: "4400000002016001"
+					title: "Vestir o traje Anti-Radiação"
+					type: "advancement"
+				}
+				{
+					id: "4400000002016002"
+					item: { count: 1, id: "mekanism:geiger_counter" }
+					type: "item"
+				}
+			]
+			title: "Roupa de domingo atômico"
+			x: 18.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4400000001015000"]
+			description: [
+				"O vapor do reator gira a &bTurbina&r, uma torre com rotor no centro, pás em volta dele e &bVentiladores&r no alto. É ela que transforma o calor em luz para a cidade."
+				""
+				"O condensador devolve a água para o reator. Feche o ciclo e a dupla roda quase sozinha."
+			]
+			id: "4400000001017000"
+			rewards: [
+				{
+					id: "4400000003017001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4400000003017002"
+					item: { count: 16, id: "minecraft:copper_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003017003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Chaleira de rei"
+			tasks: [
+				{
+					count: 5L
+					id: "4400000002017001"
+					item: { count: 1, id: "mekanismgenerators:turbine_rotor" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "4400000002017002"
+					item: { count: 1, id: "mekanismgenerators:turbine_blade" }
+					type: "item"
+				}
+				{
+					id: "4400000002017003"
+					item: { count: 1, id: "mekanismgenerators:rotational_complex" }
+					type: "item"
+				}
+			]
+			title: "Turbina Industrial"
+			x: 20.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4400000001016000"]
+			description: [
+				"Passe o resíduo do reator por um &bAtivador Neutrônico Solar&r, a céu aberto, e ele vira &bpolônio&r. A Câmara de Reação Pressurizada o prensa em pastilhas."
+				""
+				"Elas são a chave da MekaSuit e da antimatéria. Tudo o que o mod tem de mais exagerado passa por aqui."
+			]
+			icon: {
+				id: "mekanism:pellet_polonium"
+			}
+			id: "4400000001018000"
+			rewards: [
+				{
+					id: "4400000003018001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4400000003018002"
+					item: { count: 32, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003018003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O lixo mais caro do reino"
+			tasks: [
+				{
+					advancement: "mekanism:polonium"
+					criterion: ""
+					id: "4400000002018001"
+					title: "Refinar uma Pastilha de Polônio"
+					type: "advancement"
+				}
+			]
+			title: "Polônio"
+			x: 18.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4400000001018000"]
+			description: [
+				"Netherita, circuitos Ultimate, folhas de PEAD e polônio. A &bMekaSuit&r nasce vazia: os poderes entram como &bmódulos&r, um por um, na &bEstação de Modificação&r."
+				""
+				"Voo, visão, respiração, proteção contra radiação. Enquanto houver carga, quase nada atravessa."
+			]
+			id: "4400000001019000"
+			rewards: [
+				{
+					id: "4400000003019001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4400000003019002"
+					item: { count: 4, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4400000003019003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "O rei veste a fábrica"
+			tasks: [
+				{
+					id: "4400000002019001"
+					item: { count: 1, id: "mekanism:modification_station" }
+					type: "item"
+				}
+				{
+					id: "4400000002019002"
+					item: { count: 1, id: "mekanism:mekasuit_bodyarmor" }
+					type: "item"
+				}
+			]
+			title: "MekaSuit"
+			x: 18.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4400000001018000" "410000000100B000"]
+			description: [
+				"O &bAlternador de Fases Supercrítico&r é uma casca enorme de revestimentos com bobinas nas portas. Recebe polônio e uma quantidade absurda de energia, e devolve &bantimatéria&r, gota por gota."
+				""
+				"Fica além da fusão. Quem chega aqui não está mais construindo uma fábrica, e sim um argumento."
+			]
+			icon: {
+				id: "mekanism:pellet_antimatter"
+			}
+			id: "440000000101A000"
+			optional: true
+			rewards: [
+				{
+					id: "440000000301A001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "440000000301A002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "440000000301A003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			subtitle: "Não derrube"
+			tasks: [
+				{
+					advancement: "mekanism:antimatter"
+					criterion: ""
+					id: "440000000201A001"
+					title: "Criar uma Pastilha de Antimatéria"
+					type: "advancement"
+				}
+			]
+			title: "Antimatéria"
+			x: 19.5d
+			y: 5.25d
+		}
+	]
+	title: "Mekanism"
+}

@@ -1,0 +1,255 @@
+titulo = "Semente e Ovo"
+grupo = "tensura"
+icone = "tensura:royal_blood"
+ordem = 90
+prefixo = "39"
+era = 3
+modo = "flexible"
+
+# Dois caminhos para o mesmo lugar. O que o reino pede depois é "desperto", nunca um dos dois.
+
+# ── A encruzilhada ──
+[[q]]
+nome = "cem_mil"
+ramo = "A encruzilhada"
+titulo = "&6Especial A&r"
+sub = "Cem mil. Agora o silêncio é por sua causa."
+texto = [
+  "Chegue a &e100.000 EP&r. Entre dez mil e aqui não existe letra nova, só estrada, e você acabou de sair dela.",
+  "",
+  "Daqui para a frente os reis deste mundo sabem o seu nome. Alguns já mandaram perguntar de que lado você está.",
+]
+depende = ["era_2_ferro:porta", "caca_e_rank:rank_a"]
+tarefas = ["avanco tensura:sa_rank"]
+premios = ["xp 200", "item tensura:high_quality_magic_crystal 6", "bolsa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "encruzilhada"
+ramo = "A encruzilhada"
+titulo = "De que lado você está"
+sub = "Pergunta ruim, resposta boa"
+texto = [
+  "Toda alma tem um &balinhamento&r, e ele veio com a sua raça. &bMajin&r carrega a &6Semente&r de Lorde Demônio. &bPadrão&r e &bSagrado&r podem chocar o &6Ovo&r do Herói. &bCaos&r tem as duas portas abertas e um problema de identidade.",
+  "",
+  "Os dois caminhos triplicam o seu EP. Os dois servem ao reino. Um passa por muita gente morta, o outro por muita reza.",
+  "",
+  "&7Dica: veja o seu alinhamento antes de planejar o mês. O painel da tecla K é o lugar.&r",
+]
+depende = ["cem_mil"]
+tarefas = ["marcar Já vi o meu alinhamento no painel"]
+premios = ["xp 40", "item minecraft:ender_eye 4"]
+
+# ── A Semente ──
+[[q]]
+nome = "semente"
+ramo = "A Semente"
+titulo = "A Semente"
+sub = "Brotou sem pedir licença"
+texto = [
+  "Quem é Majin ou do Caos e passa de &e200.000 EP&r ganha a &bSemente de Lorde Demônio&r sozinho. Ninguém entrega, ninguém carimba.",
+  "",
+  "O que você matou antes dela não conta. A partir de agora, conta.",
+]
+depende = ["encruzilhada"]
+tarefas = ["desperta DEMON_LORD_SEED | Ter a Semente de Lorde Demônio"]
+premios = ["xp 100", "item tensura:daemon_essence 4", "trouxa"]
+icone = "tensura:daemon_essence"
+
+[[q]]
+nome = "almas_mil"
+ramo = "A Semente"
+titulo = "Mil almas"
+sub = "O começo de uma conta longa"
+texto = [
+  "Cada abate vira &balma&r, na medida do EP da vítima. Coelho não enche balde; chefe enche.",
+  "",
+  "Junte as primeiras mil. O caminho limpo é caçar o que ameaça o reino: Inferno, templo, ninho. O outro caminho o reino não esquece.",
+]
+depende = ["semente"]
+tarefas = ["existencia SOUL 100 | Mil almas recolhidas"]
+premios = ["xp 100", "item minecraft:soul_lantern 8"]
+icone = "minecraft:soul_lantern"
+escondida = true
+
+[[q]]
+nome = "almas_metade"
+ramo = "A Semente"
+titulo = "Cinco mil almas"
+sub = "Você já não conta em voz alta"
+texto = [
+  "Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta.",
+  "",
+  "O Inferno abre no capítulo seguinte e tem fila de voluntários.",
+]
+depende = ["almas_mil"]
+tarefas = ["existencia SOUL 500 | Cinco mil almas recolhidas"]
+premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "trouxa"]
+icone = "minecraft:soul_campfire"
+escondida = true
+
+[[q]]
+nome = "corte"
+ramo = "A Semente"
+titulo = "A corte reunida"
+sub = "Quem estiver perto muda junto"
+texto = [
+  "O despertar vem com a &bFesta da Colheita&r: três minutos em que você fica &ecego e parado&r, e em que os seus &bsúditos nomeados&r a até trinta blocos evoluem com você.",
+  "",
+  "Escolha o lugar. Uma sala fechada, na sua cidade, com guarda na porta e todos os que merecem subir.",
+  "",
+  "&7Dica: quem não tem nome não ganha nada. Última chance de resolver isso.&r",
+]
+depende = ["almas_metade"]
+tarefas = ["marcar Eles estão nomeados e a trinta blocos de mim"]
+premios = ["xp 75", "item minecraft:golden_apple 4"]
+escondida = true
+
+[[q]]
+nome = "almas_todas"
+ramo = "A Semente"
+titulo = "Dez mil almas"
+sub = "A balança tombou"
+texto = [
+  "Dez mil. O Menu de Evolução passa a oferecer &bDespertar&r.",
+  "",
+  "Não deixe acumular demais: aos vinte mil a festa começa sozinha, onde quer que você esteja. Já aconteceu com gente no banho.",
+]
+depende = ["corte"]
+tarefas = ["existencia SOUL 1000 | Dez mil almas recolhidas"]
+premios = ["xp 200", "item minecraft:totem_of_undying", "bolsa"]
+icone = "minecraft:wither_skeleton_skull"
+escondida = true
+
+[[q]]
+nome = "lorde_demonio"
+ramo = "A Semente"
+titulo = "&6Verdadeiro Lorde Demônio&r"
+sub = "A festa era sua"
+texto = [
+  "Abra o &bMenu de Evolução&r no lugar que você preparou e &edesperte&r.",
+  "",
+  "Três minutos no escuro. Quando a luz voltar, o seu EP terá triplicado, os seus terão mudado de forma, e o mundo terá um rei a mais do que tinha.",
+]
+depende = ["almas_todas"]
+tarefas = ["desperta DEMON_LORD | Despertar como Lorde Demônio"]
+premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+icone = "minecraft:nether_star"
+forma = "gear"
+tamanho = 1.8
+escondida = true
+
+# ── O Ovo ──
+[[q]]
+nome = "cinco_maiores"
+ramo = "O Ovo"
+titulo = "Cinco vozes"
+sub = "Reza que alguém escuta"
+texto = [
+  "O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns.",
+  "",
+  "Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro.",
+]
+depende = ["encruzilhada"]
+tarefas = ["espirito EARTH GREATER | Espírito Maior da terra", "espirito FLAME GREATER | Espírito Maior do fogo", "espirito WATER GREATER | Espírito Maior da água", "espirito WIND GREATER | Espírito Maior do vento", "espirito SPACE GREATER | Espírito Maior do espaço"]
+premios = ["xp 200", "item tensura:elemental_essence 8", "bolsa"]
+icone = "tensura:elemental_essence"
+
+[[q]]
+nome = "ovo"
+ramo = "O Ovo"
+titulo = "O Ovo do Herói"
+sub = "Não é de comer"
+texto = [
+  "Some aos cinco um espírito de &bluz&r ou de &btrevas&r, com alma que não seja Majin, e algo se forma dentro de você.",
+  "",
+  "Parece pouca coisa. É a parte difícil terminada e a parte perigosa começando.",
+]
+depende = ["cinco_maiores"]
+tarefas = ["desperta HERO_EGG | Carregar o Ovo do Herói"]
+premios = ["xp 150", "item minecraft:egg 16", "trouxa"]
+icone = "minecraft:egg"
+escondida = true
+
+[[q]]
+nome = "rival"
+ramo = "O Ovo"
+titulo = "O rival certo"
+sub = "Precisa ser alguém que assuste"
+texto = [
+  "Um Ovo só choca &eem luta&r, contra um chefe de &e400.000 EP&r ou mais que não seja súdito de ninguém.",
+  "",
+  "&bCarrion&r, o rei das feras, é o menor dos que servem, e o mapa do reino dele é a sua recompensa. Hinata, Gazel e Charybdis também valem, para quem gosta de ir ao médico.",
+  "",
+  "Leve quatro Poções Completas e um Totem.",
+]
+depende = ["ovo"]
+tarefas = ["item tensura:full_potion 4", "item minecraft:totem_of_undying"]
+premios = ["xp 100", "item tensura_boss_structure:beast_kingdom_of_eurazania_map"]
+escondida = true
+sem_receita = "refino ou alquimista anão"
+
+[[q]]
+nome = "heroi"
+ramo = "O Ovo"
+titulo = "&6Verdadeiro Herói&r"
+sub = "Chocou no pior momento, como sempre"
+texto = [
+  "Leve o rival a &emenos da metade da vida&r e use &bDespertar&r no Menu de Evolução. Se a coisa desandar primeiro para o seu lado, com você perto da morte, o Ovo às vezes decide sozinho.",
+  "",
+  "Seu EP triplica no meio do golpe. Termine a luta. Ele vai entender.",
+]
+depende = ["rival"]
+tarefas = ["desperta HERO | Despertar como Herói"]
+premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+icone = "minecraft:nether_star"
+forma = "gear"
+tamanho = 1.8
+escondida = true
+
+# ── O reino acorda ──
+[[q]]
+nome = "desperto"
+ramo = "O reino acorda"
+titulo = "&6Desperto&r"
+sub = "Os dois caminhos davam aqui"
+texto = [
+  "Lorde Demônio ou Herói, tanto faz para quem planta a sua comida. O que importa é que o reino agora tem alguém com quem os grandes precisam &econversar&r antes de atacar.",
+  "",
+  "Esta quest abre com qualquer um dos dois. Num grupo misto, comemorem na mesma mesa: é mais raro que o despertar.",
+]
+depende = ["lorde_demonio", "heroi"]
+tarefas = ["avanco tensura:higher_form"]
+premios = ["xp 250", "item tensura:gold_coin 8", "dadiva"]
+minimo = 1
+forma = "gear"
+tamanho = 1.6
+
+[[q]]
+nome = "feriado"
+ramo = "O reino acorda"
+titulo = "Feriado nacional"
+sub = "Decreto número um"
+texto = [
+  "Reis novos assinam leis; reis bons começam por um &bferiado&r. Entregue &e16 bolos e 32 fogos&r e dê o dia de folga à cidade.",
+  "",
+  "Os bolos são trabalho do seu Padeiro. Os fogos são trabalho do seu bom senso: longe da palha.",
+]
+depende = ["desperto"]
+tarefas = ["consome minecraft:cake 16", "consome minecraft:firework_rocket 32"]
+premios = ["xp 150", "item minecraft:jukebox", "bolsa"]
+
+[[q]]
+nome = "rank_s"
+ramo = "O reino acorda"
+titulo = "Rank S"
+sub = "Uma catástrofe com endereço fixo"
+texto = [
+  "Passe de &e400.000 EP&r. Antes de despertar isto era um sonho; depois, é uma consequência.",
+  "",
+  "Rank S é a letra que faz país assinar tratado. Confira se o seu tem uma caneta.",
+]
+depende = ["desperto"]
+tarefas = ["avanco tensura:s_rank"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "bolsa"]

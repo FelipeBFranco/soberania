@@ -1,0 +1,822 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "industrial_foregoing"
+	group: "0A000000000000E2"
+	icon: {
+		id: "industrialforegoing:machine_frame_advanced"
+	}
+	id: "4600000000000000"
+	order_index: 29
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Uma &bEstrutura Rústica&r é madeira, ferro e um bloco de redstone. Dela sai o &bExtrator de Fluido&r: encoste a frente num &etronco&r e ele tira &blátex&r até o tronco acabar."
+				""
+				"Vários extratores no mesmo tronco tiram mais e gastam mais. Plante algumas árvores antes de se empolgar."
+			]
+			hide_dependency_lines: true
+			id: "4600000001001000"
+			rewards: [
+				{
+					id: "4600000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4600000003001002"
+					item: { count: 32, id: "minecraft:dark_oak_log" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "A árvore chora, a fábrica agradece"
+			tasks: [
+				{
+					id: "4600000002001001"
+					item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+					type: "item"
+				}
+				{
+					id: "4600000002001002"
+					item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+					type: "item"
+				}
+			]
+			title: "Extrator de Fluido"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001001000"]
+			description: [
+				"A &bUnidade de Processamento de Látex&r recebe látex, &eágua&r e energia e solta pedacinhos de &bborracha seca&r. Nove deles fazem uma peça inteira."
+				""
+				"O &bGerador Medíocre&r queima qualquer combustível e segura essa fase. O nome é honesto."
+			]
+			id: "4600000001002000"
+			rewards: [
+				{
+					id: "4600000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4600000003002002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Quica, mas é séria"
+			tasks: [
+				{
+					id: "4600000002002001"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4600000002002002"
+					item: { count: 1, id: "industrialforegoing:dryrubber" }
+					type: "item"
+				}
+			]
+			title: "Borracha"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4600000001002000"]
+			description: [
+				"Asse a borracha e ela vira &bPlástico&r. É a moeda deste mod: toda máquina leva pelo menos duas folhas."
+				""
+				"Deixe a linha látex, borracha, forno rodando num canto e nunca mais pense nela."
+			]
+			id: "4600000001003000"
+			rewards: [
+				{
+					id: "4600000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4600000003003002"
+					item: { count: 32, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Dura mais que o reino"
+			tasks: [
+				{
+					count: 32L
+					id: "4600000002003001"
+					item: { count: 1, id: "industrialforegoing:plastic" }
+					type: "item"
+				}
+			]
+			title: "Plástico"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4600000001003000" "0C00000001002000"]
+			description: [
+				"Pede uma &6Peça de Mestre&r. Oito ingredientes em volta, um fluido no tanque e, no fim do banho, uma peça que a bancada não sabe fazer."
+				""
+				"Comece pela &bEstrutura Simples&r: uma rústica, plástico, tijolos do Nether e ferro, tudo no &elátex&r."
+			]
+			id: "4600000001004000"
+			rewards: [
+				{
+					id: "4600000003004001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4600000003004002"
+					item: { count: 16, id: "industrialforegoing:plastic" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Mergulhe tudo e espere"
+			tasks: [
+				{
+					id: "4600000002004001"
+					item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+					type: "item"
+				}
+				{
+					id: "4600000002004002"
+					item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+					type: "item"
+				}
+			]
+			title: "Câmara de Dissolução"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4600000001003000"]
+			description: [
+				"O &bSemeador&r planta nove canteiros acima dele. O &bColetor&r, ao lado, colhe o que amadurece e derruba árvore inteira. Cada quadradinho colorido na janela é um pedaço do canteiro."
+				""
+				"Coloque o par debaixo da horta da colônia. De longe, parece milagre."
+			]
+			hide_dependency_lines: true
+			id: "4600000001005000"
+			rewards: [
+				{
+					id: "4600000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4600000003005002"
+					item: { count: 32, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Dois vizinhos que nunca brigam"
+			tasks: [
+				{
+					id: "4600000002005001"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
+					type: "item"
+				}
+				{
+					id: "4600000002005002"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+					type: "item"
+				}
+			]
+			title: "Semear e colher"
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001005000"]
+			description: [
+				"Sementes, mudas, cenouras: o &bBiorreator&r faz &bbiocombustível&r de quase tudo o que cresce. Use &enove itens diferentes&r ao mesmo tempo e ele rende o máximo."
+				""
+				"O &bGerador de Biocombustível&r queima o resultado. A fazenda passa a pagar a própria luz."
+			]
+			id: "4600000001006000"
+			rewards: [
+				{
+					id: "4600000003006001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4600000003006002"
+					item: { count: 16, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+			]
+			subtitle: "Quanto mais variada a sopa, mais forte"
+			tasks: [
+				{
+					id: "4600000002006001"
+					item: { count: 1, id: "industrialforegoing:bioreactor" }
+					type: "item"
+				}
+				{
+					id: "4600000002006002"
+					item: { count: 1, id: "industrialforegoing:biofuel_generator" }
+					type: "item"
+				}
+			]
+			title: "Biorreator"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4600000001005000"]
+			description: [
+				"O &bcoletor de esgoto&r fica debaixo dos animais e recolhe o inevitável. O &bCompostor&r seca aquilo e devolve &bfertilizante&r."
+				""
+				"Leve ao &bFertilizador de Plantas&r e feche a roda: bicho aduba campo, campo alimenta bicho."
+				""
+				"&7Veja antes: Câmara de Dissolução.&r"
+			]
+			id: "4600000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "4600000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4600000003007002"
+					item: { count: 64, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém tinha que falar disso"
+			tasks: [
+				{
+					id: "4600000002007001"
+					item: { count: 1, id: "industrialforegoing:sewer" }
+					type: "item"
+				}
+				{
+					id: "4600000002007002"
+					item: { count: 1, id: "industrialforegoing:sewage_composter" }
+					type: "item"
+				}
+				{
+					id: "4600000002007003"
+					item: { count: 1, id: "industrialforegoing:plant_fertilizer" }
+					type: "item"
+				}
+			]
+			title: "O ciclo do estrume"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4600000001004000"]
+			description: [
+				"Uma planta só, em cima de uma &bCama Hidropônica&r com água, ou lava para as do Nether. Ela cresce mais depressa, e com um tiquinho de &bgás éter&r se replanta sozinha."
+				""
+				"Ocupa um bloco. Boa para o que é raro e não para o que é pão."
+			]
+			hide_dependency_lines: true
+			id: "4600000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4600000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4600000003008002"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma planta mimada"
+			tasks: [
+				{
+					id: "4600000002008001"
+					item: { count: 1, id: "industrialforegoing:hydroponic_bed" }
+					type: "item"
+				}
+			]
+			title: "Cama Hidropônica"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001003000"]
+			description: [
+				"O &bCriadouro&r tira leite, lã e o que mais o bicho der sem machucar. O &bAlimentador&r põe os pares para namorar, e o &bSeparador de Filhotes&r tira as crianças da sala."
+				""
+				"Três máquinas em volta de um cercado e o Refeitório nunca mais serve só pão."
+			]
+			hide_dependency_lines: true
+			id: "4600000001009000"
+			rewards: [
+				{
+					id: "4600000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4600000003009002"
+					item: { count: 64, id: "minecraft:wheat" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele ordenha, você descansa"
+			tasks: [
+				{
+					id: "4600000002009001"
+					item: { count: 1, id: "industrialforegoing:animal_rancher" }
+					type: "item"
+				}
+				{
+					id: "4600000002009002"
+					item: { count: 1, id: "industrialforegoing:animal_feeder" }
+					type: "item"
+				}
+				{
+					id: "4600000002009003"
+					item: { count: 1, id: "industrialforegoing:animal_baby_separator" }
+					type: "item"
+				}
+			]
+			title: "O rancho sozinho"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001009000"]
+			description: [
+				"Ela transforma o que estiver na frente em &bcarne líquida&r e num pouco de &bslime rosa&r. Não deixa item, nem experiência, nem testemunha."
+				""
+				"O slime rosa é o que interessa: é nele que a Câmara mergulha as peças seguintes."
+			]
+			id: "460000000100A000"
+			rewards: [
+				{
+					id: "460000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "460000000300A002"
+					item: { count: 16, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+			]
+			subtitle: "Não leia o rótulo"
+			tasks: [
+				{
+					id: "460000000200A001"
+					item: { count: 1, id: "industrialforegoing:mob_slaughter_factory" }
+					type: "item"
+				}
+			]
+			title: "Fábrica de Abate"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["460000000100A000"]
+			description: [
+				"Ferro e ouro num banho de slime rosa dão o &bLingote de Slime Rosa&r. Com sucata de netherita e uma engrenagem de diamante sai a &bEstrutura Avançada&r."
+				""
+				"Ela é o corpo das máquinas que fazem diferença: esmagador, laser, encantamentos."
+				""
+				"&7Veja antes: Câmara de Dissolução.&r"
+			]
+			id: "460000000100B000"
+			rewards: [
+				{
+					id: "460000000300B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "460000000300B002"
+					item: { count: 2, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "460000000300B003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "É fofo e não deveria ser"
+			tasks: [
+				{
+					count: 4L
+					id: "460000000200B001"
+					item: { count: 1, id: "industrialforegoing:pink_slime_ingot" }
+					type: "item"
+				}
+				{
+					id: "460000000200B002"
+					item: { count: 1, id: "industrialforegoing:machine_frame_advanced" }
+					type: "item"
+				}
+			]
+			title: "Slime rosa"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["460000000100B000"]
+			description: [
+				"O &bEsmagador&r mata o que estiver na frente como um jogador mataria. Recolhe os itens e guarda a experiência em forma de &bessência&r líquida."
+				""
+				"Na saída de um gerador de monstros, é uma linha de montagem. Durma longe do barulho."
+			]
+			id: "460000000100C000"
+			rewards: [
+				{
+					id: "460000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "460000000300C002"
+					item: { count: 32, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "460000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ele bate como se fosse você"
+			tasks: [
+				{
+					id: "460000000200C001"
+					item: { count: 1, id: "industrialforegoing:mob_crusher" }
+					type: "item"
+				}
+			]
+			title: "Esmagador de Criaturas"
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4600000001003000"]
+			description: [
+				"Plástico e uma lágrima de ghast. Clique num monstro para guardar e no chão para soltar."
+				""
+				"É a chave de várias máquinas do mod, e o jeito mais barato de mudar um rebanho de ilha."
+			]
+			hide_dependency_lines: true
+			id: "460000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "460000000300D001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "460000000300D002"
+					item: { count: 4, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma sacola para vizinhos difíceis"
+			tasks: [
+				{
+					id: "460000000200D001"
+					item: { count: 1, id: "industrialforegoing:mob_imprisonment_tool" }
+					type: "item"
+				}
+			]
+			title: "Ferramenta de Aprisionamento"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["460000000100B000"]
+			description: [
+				"O &bExtrator&r tira um encantamento do item e passa para um livro, sem estragar o item. O &bAplicador&r faz o caminho de volta e soma níveis."
+				""
+				"Toda espada velha do quartel vira biblioteca. O Feiticeiro aprova, com inveja."
+			]
+			hide_dependency_lines: true
+			id: "460000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "460000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "460000000300E002"
+					item: { count: 16, id: "minecraft:book" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "460000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Reciclagem de botas mágicas"
+			tasks: [
+				{
+					id: "460000000200E001"
+					item: { count: 1, id: "industrialforegoing:enchantment_extractor" }
+					type: "item"
+				}
+				{
+					id: "460000000200E002"
+					item: { count: 1, id: "industrialforegoing:enchantment_applicator" }
+					type: "item"
+				}
+			]
+			title: "Tirar e pôr encantamento"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["460000000100B000"]
+			description: [
+				"Com água e lava dentro, ela gera pedra e segue a receita que você montar: pedregulho, cascalho, areia, tijolo, um passo depois do outro."
+				""
+				"A muralha da capital come pedra aos milhares. Isto aqui não reclama."
+			]
+			hide_dependency_lines: true
+			id: "460000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "460000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "460000000300F002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedregulho é um estado de espírito"
+			tasks: [
+				{
+					id: "460000000200F001"
+					item: { count: 1, id: "industrialforegoing:material_stonework_factory" }
+					type: "item"
+				}
+			]
+			title: "Fábrica de Pedra"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["460000000100B000"]
+			description: [
+				"Uma &bBroca a Laser&r carrega uma &bBase de Laser&r que esteja a &eum bloco de distância&r. Quanto mais brocas em volta, mais depressa."
+				""
+				"A &bBase de Laser de Fluido&r já dá para fazer aqui. A de minério pede um Coração do Reino e fica para a Era IV."
+			]
+			hide_dependency_lines: true
+			id: "4600000001010000"
+			rewards: [
+				{
+					id: "4600000003010001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4600000003010002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003010003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Quatro apontadas para o mesmo lugar"
+			tasks: [
+				{
+					count: 4L
+					id: "4600000002010001"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
+					type: "item"
+				}
+				{
+					id: "4600000002010002"
+					item: { count: 1, id: "industrialforegoing:fluid_laser_base" }
+					type: "item"
+				}
+			]
+			title: "Brocas a Laser"
+			x: 17.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001010000"]
+			description: [
+				"Prenda um &6Wither&r debaixo da Base de Laser de Fluido, com uma &blente roxa&r nela, e as brocas tiram dele o &bgás éter&r. A &bCâmara de Estase&r impede que ele se mexa."
+				""
+				"Com éter e netherita sai a &bEstrutura Suprema&r, a última. Faça isto longe de tudo o que você ama."
+			]
+			id: "4600000001011000"
+			rewards: [
+				{
+					id: "4600000003011001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4600000003011002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003011003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Ordenhar um Wither. É isso mesmo."
+			tasks: [
+				{
+					id: "4600000002011001"
+					item: { count: 1, id: "industrialforegoing:stasis_chamber" }
+					type: "item"
+				}
+				{
+					id: "4600000002011002"
+					item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }
+					type: "item"
+				}
+			]
+			title: "Gás éter"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["460000000100B000"]
+			description: [
+				"A &bBroca do Infinito&r não gasta: ela junta energia. Quanto mais você carrega, maior a área que ela cava de uma vez, e isso continua crescendo por muito, muito tempo."
+				""
+				"&eAgache e clique&r para escolher o tamanho do buraco. Existe martelo, serra e tridente da mesma família."
+			]
+			hide_dependency_lines: true
+			id: "4600000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "4600000003012001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4600000003012002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003012003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O nome é exagero. Por pouco."
+			tasks: [
+				{
+					id: "4600000002012001"
+					item: { count: 1, id: "industrialforegoing:infinity_drill" }
+					type: "item"
+				}
+			]
+			title: "Broca do Infinito"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4600000001010000"]
+			description: [
+				"A &bBase do Laser de Alma&r, com uma &blente azul&r, tira alma de um &6Warden&r preso junto dela. O &bTubo de Alma&r leva, e o &bConduto&r gasta para acelerar o bloco em que estiver encostado."
+				""
+				"Fornalha, plantação, máquina: tudo anda mais depressa. O Warden não foi consultado."
+			]
+			id: "4600000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "4600000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4600000003013002"
+					item: { count: 4, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003013003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Um Defensor preso e uma fábrica apressada"
+			tasks: [
+				{
+					id: "4600000002013001"
+					item: { count: 1, id: "industrialforegoingsouls:soul_laser_base" }
+					type: "item"
+				}
+				{
+					id: "4600000002013002"
+					item: { count: 1, id: "industrialforegoingsouls:soul_surge" }
+					type: "item"
+				}
+			]
+			title: "Conduto de Alma"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4600000001011000"]
+			description: [
+				"Cada &bGerador Micelial&r come uma coisa diferente: carvão, comida, poções, explosivos. O &bReator&r só acorda com &etodos os tipos&r funcionando ao mesmo tempo."
+				""
+				"Quando acorda, dá mais energia do que o reino sabe gastar. É uma coleção que se paga."
+			]
+			id: "4600000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4600000003014001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "4600000003014002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4600000003014003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Todos os cogumelos votaram sim"
+			tasks: [
+				{
+					id: "4600000002014001"
+					item: { count: 1, id: "industrialforegoing:mycelial_reactor" }
+					type: "item"
+				}
+			]
+			title: "Reator Micelial"
+			x: 16.5d
+			y: 3.5d
+		}
+	]
+	title: "Industrial Foregoing"
+}

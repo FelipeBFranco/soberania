@@ -6,7 +6,9 @@
   "mixins": [
     "AbstractEntityAIGuardMixin",
     "CitizenDataMixin",
-    "WalkAnimationStateAccessor"
+    "DivinationRodItemMixin",
+    "WalkAnimationStateAccessor",
+    "WoodcutterRecipesMixin"
   ],
   "injectors": {
     "defaultRequire": 1

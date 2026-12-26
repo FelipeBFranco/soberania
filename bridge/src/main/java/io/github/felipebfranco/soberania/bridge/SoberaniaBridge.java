@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
 import io.github.felipebfranco.soberania.bridge.colony.ColonyWatch;
+import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.ColonyLand;
 import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
@@ -18,6 +19,7 @@ import io.github.felipebfranco.soberania.bridge.nations.NationCommand;
 import io.github.felipebfranco.soberania.bridge.nations.NationRules;
 import io.github.felipebfranco.soberania.bridge.nations.Nations;
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
+import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
@@ -68,18 +70,20 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
+        if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) AdaptabilityWatch.register();
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);
         NeoForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedOutEvent event) -> NpcDialogue.forget(event.getEntity().getUUID()));
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("3");
+        PayloadRegistrar registrar = event.registrar("4");
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
         registrar.playToClient(GuildTasksPayload.TYPE, GuildTasksPayload.STREAM_CODEC, GuildTasksPayload::handleOnClient);
         registrar.playToClient(WorldView.TYPE, WorldView.STREAM_CODEC, WorldView::handleOnClient);
+        registrar.playToClient(AdaptationPayload.TYPE, AdaptationPayload.STREAM_CODEC, AdaptationPayload::handleOnClient);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }
 

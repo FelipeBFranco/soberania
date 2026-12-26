@@ -152,6 +152,11 @@ ServerEvents.loaded(event => {
   sonda('guarda (mixin): ataca meu súdito?', () => S_Guard.isAttackableTarget(corpo, meu))
   sonda('guarda (mixin): ataca súdito alheio?', () => S_Guard.isAttackableTarget(corpo, alheio))
   sonda('guarda (mixin): ataca goblin selvagem?', () => S_Guard.isAttackableTarget(corpo, selvagem))
+  sonda('dragão nomeado: o Selo recusa e o dragão continua no mundo', () => {
+    let d = monstro(level, 'iceandfire:fire_dragon', alvo, 'Banguela', dono, 100)
+    let r = texto(S_Oath.swear(fake, d, selo)); let ficou = !d.isRemoved(); d.discard()
+    return `${r} ficou=${ficou}`
+  })
   S_guarda = { corpo: corpo, meu: monstro(level, 'minecraft:zombie', alvo, 'Zé', dono, 100), selvagem: monstro(level, 'minecraft:zombie', alvo, null, null, 0),
     gob: monstro(level, 'tensura:goblin', alvo, null, null, 0) }
   console.info('[sonda] fim')

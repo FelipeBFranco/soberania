@@ -1,0 +1,329 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "capital"
+	group: "0A000000000000E1"
+	icon: {
+		id: "tensura:gold_coin"
+	}
+	id: "2600000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
+				""
+				"Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância."
+				""
+				"&7Dica: perdeu o caminho? Digite &e/soberania capital onde&7 no chat.&r"
+			]
+			id: "2600000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003001001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2600000003001002"
+					item: { count: 10, id: "tensura:bronze_coin" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Você acordou no lugar certo"
+			tasks: [
+				{
+					advancement: "soberania:capital/chegada"
+					criterion: ""
+					id: "2600000002001001"
+					title: "Entrar na capital"
+					type: "advancement"
+				}
+			]
+			title: "Portão aberto"
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
+				""
+				"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
+			]
+			id: "2600000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003002001"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2600000003002002"
+					item: { count: 8, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Bom dia não custa moeda"
+			tasks: [
+				{
+					id: "2600000002002001"
+					title: "Conversei com os moradores"
+					type: "checkmark"
+				}
+			]
+			title: "Dez rostos"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar."
+				""
+				"O &bcambista&r junta moedas cobrando uma a mais, e desfaz de graça."
+			]
+			id: "2600000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003003001"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "A conta que o cambista faz"
+			tasks: [
+				{
+					id: "2600000002003001"
+					item: { count: 1, id: "tensura:silver_coin" }
+					type: "item"
+				}
+			]
+			title: "Dez, vinte e cinco, dez"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda."
+				""
+				"Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer."
+			]
+			id: "2600000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003004001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2600000003004002"
+					item: { count: 6, id: "tensura:bronze_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "Rank F, com orgulho"
+			tasks: [
+				{
+					id: "2600000002004001"
+					title: "Peguei um contrato"
+					type: "checkmark"
+				}
+			]
+			title: "Papel no quadro"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"O &bmercador de mapas&r acha o lugar mais próximo do tipo que você pedir. Você sai com um mapa marcado com um X e um ponto no &eminimapa&r."
+				""
+				"Vila sai barato. Cidade antiga, nem tanto. Se ele não achar nada por perto, não cobra."
+			]
+			id: "2600000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003005001"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "Quase sempre voltou"
+			tasks: [
+				{
+					id: "2600000002005001"
+					item: { count: 1, id: "minecraft:filled_map" }
+					type: "item"
+				}
+			]
+			title: "O homem que foi e voltou"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho."
+				""
+				"O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem."
+			]
+			hide_dependency_lines: true
+			id: "2600000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003006001"
+					type: "xp"
+					xp: 60
+				}
+			]
+			subtitle: "Dez a menos na noite"
+			tasks: [
+				{
+					advancement: "soberania:rei/1_estrada"
+					criterion: ""
+					id: "2600000002006001"
+					title: "Cumprir a missão do rei"
+					type: "advancement"
+				}
+			]
+			title: "A estrada é de todos"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2600000001006000"]
+			description: [
+				"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."
+			]
+			id: "2600000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003007001"
+					type: "xp"
+					xp: 60
+				}
+			]
+			subtitle: "Pão agora, telhado depois"
+			tasks: [
+				{
+					advancement: "soberania:rei/2_celeiro"
+					criterion: ""
+					id: "2600000002007001"
+					title: "Cumprir a missão do rei"
+					type: "advancement"
+				}
+			]
+			title: "Celeiro vazio"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001007000"]
+			description: [
+				"O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
+				""
+				"&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r"
+			]
+			id: "2600000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003008001"
+					type: "xp"
+					xp: 80
+				}
+			]
+			subtitle: "Siga o X"
+			tasks: [
+				{
+					advancement: "soberania:rei/3_vizinhos"
+					criterion: ""
+					id: "2600000002008001"
+					title: "Cumprir a missão do rei"
+					type: "advancement"
+				}
+			]
+			title: "Os vizinhos"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2600000001008000"]
+			description: [
+				"Funde a sua colônia fora dos muros. É a mesma Prefeitura que a Era 0 pede: quem já fundou só precisa voltar e contar."
+			]
+			id: "2600000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003009001"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Um vizinho, não um criado"
+			tasks: [
+				{
+					advancement: "soberania:rei/4_terra"
+					criterion: ""
+					id: "2600000002009001"
+					title: "Cumprir a missão do rei"
+					type: "advancement"
+				}
+			]
+			title: "Terra própria"
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["2600000001009000"]
+			description: [
+				"Um posto de saqueadores perto demais. Chegue até ele e derrube oito."
+				""
+				"&7Dica: escudo levantado para flecha de besta. E não mate o capitão deles perto da sua vila sem estar pronto para uma invasão.&r"
+			]
+			id: "260000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "260000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "260000000300A002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			subtitle: "Dois reinos nesta estrada"
+			tasks: [
+				{
+					advancement: "soberania:rei/5_estandarte"
+					criterion: ""
+					id: "260000000200A001"
+					title: "Cumprir a missão do rei"
+					type: "advancement"
+				}
+			]
+			title: "O estandarte cinza"
+			x: 7.5d
+			y: 7.0d
+		}
+	]
+	title: "A Capital"
+}

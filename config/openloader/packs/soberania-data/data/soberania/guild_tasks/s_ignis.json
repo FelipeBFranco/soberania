@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.s_ignis.title",
+  "description": "task.soberania.s_ignis.description",
+  "rank": "S",
+  "required_mod": "cataclysm",
+  "target": "cataclysm:ignis",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 15,
+  "experience": 50
+}

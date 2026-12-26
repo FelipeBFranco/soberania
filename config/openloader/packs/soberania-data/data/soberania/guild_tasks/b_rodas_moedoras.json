@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.b_rodas_moedoras.title",
+  "description": "task.soberania.b_rodas_moedoras.description",
+  "rank": "B",
+  "required_mod": "create",
+  "required_item": "create:crushing_wheel",
+  "amount": 4,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 1,
+  "experience": 30,
+  "time_limit_ticks": 288000
+}

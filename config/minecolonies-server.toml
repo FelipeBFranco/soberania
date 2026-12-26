@@ -108,7 +108,7 @@
 	#Mínima distância (em blocos) do ponto de geração do mundo e uma colônia. [Default: 0, min: 0, max: 1000]
 	# Default: 0
 	# Range: 0 ~ 1000
-	mindistancefromworldspawn = 0
+	mindistancefromworldspawn = 250
 
 #Todas as configurações relacionadas aos elementos de combate do MineColonies
 [combat]

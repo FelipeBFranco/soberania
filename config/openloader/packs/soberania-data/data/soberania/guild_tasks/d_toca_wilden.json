@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.d_toca_wilden.title",
+  "description": "task.soberania.d_toca_wilden.description",
+  "rank": "D",
+  "required_mod": "ars_nouveau",
+  "amount": 1,
+  "visit_structure_tag": "ars_nouveau:wilden_den",
+  "visit_radius": 16,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 10,
+  "experience": 20
+}

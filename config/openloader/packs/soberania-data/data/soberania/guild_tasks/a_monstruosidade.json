@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.a_monstruosidade.title",
+  "description": "task.soberania.a_monstruosidade.description",
+  "rank": "A",
+  "required_mod": "cataclysm",
+  "target": "cataclysm:netherite_monstrosity",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 6,
+  "experience": 30
+}

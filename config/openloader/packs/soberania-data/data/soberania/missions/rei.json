@@ -1,0 +1,140 @@
+{
+  "missions": [
+    {
+      "title": "A estrada é de todos",
+      "offer": "Tem coisa ruim rondando a estrada à noite, e meus guardas não podem largar o portão. Dê um jeito em dez delas. Você escolhe quais.",
+      "waiting": "A estrada ainda está perigosa. Ouvi um grunhido daqui, e olha que o castelo tem parede grossa.",
+      "done": "Esta noite alguém vai dormir por sua causa. Tome, comida e umas pratas. Mereceu.",
+      "objectives": [
+        {
+          "text": "Criaturas da noite derrotadas",
+          "amount": 10,
+          "kill": "#soberania:ameacas_da_estrada"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "tensura:silver_coin",
+          "count": 3
+        },
+        {
+          "id": "minecraft:bread",
+          "count": 16
+        }
+      ],
+      "advancement": "soberania:rei/1_estrada"
+    },
+    {
+      "title": "Celeiro vazio",
+      "offer": "O inverno passou, mas levou o celeiro junto. Traga pão e madeira: pão para agora, madeira para consertar o telhado que caiu em cima do pão.",
+      "waiting": "Falta mantimento. O padeiro já está vendendo farelo como iguaria.",
+      "done": "Pão e telhado, nessa ordem. O povo agradece, e eu também.",
+      "objectives": [
+        {
+          "text": "Entregar 16 pães",
+          "deliver": {
+            "id": "minecraft:bread",
+            "count": 16
+          }
+        },
+        {
+          "text": "Entregar 32 troncos de carvalho",
+          "deliver": {
+            "id": "minecraft:oak_log",
+            "count": 32
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "tensura:silver_coin",
+          "count": 5
+        },
+        {
+          "id": "minecraft:iron_ingot",
+          "count": 12
+        }
+      ],
+      "advancement": "soberania:rei/2_celeiro"
+    },
+    {
+      "title": "Os vizinhos",
+      "offer": "Há tempos não tenho notícia da vila mais próxima. Vá até lá, veja se está de pé e volte para me contar. Marquei o caminho no seu mapa.",
+      "waiting": "A vila fica onde o mapa mostra. Siga o X e não aceite sopa de estranhos.",
+      "done": "De pé e reclamando do preço do trigo? Então está tudo bem. Fique com isto pela caminhada.",
+      "objectives": [
+        {
+          "text": "Visitar a vila marcada no mapa",
+          "visit": "#minecraft:village"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "tensura:silver_coin",
+          "count": 8
+        },
+        {
+          "id": "waystones:return_scroll",
+          "count": 2
+        }
+      ],
+      "advancement": "soberania:rei/3_vizinhos"
+    },
+    {
+      "title": "Terra própria",
+      "offer": "Você já conhece a estrada. Agora escolha um pedaço de chão fora dos meus muros e funde a sua colônia. Eu não mando nela: quero um vizinho, não um criado.",
+      "waiting": "Um povo começa com uma Prefeitura. Deixe uns trezentos blocos entre a sua terra e a minha.",
+      "done": "Então temos um novo reino no mapa. Pequeno, mas todos começam assim. Leve o meu presente de boa vizinhança.",
+      "objectives": [
+        {
+          "text": "Fundar a sua colônia",
+          "advancement": "minecolonies:minecolonies/place_townhall"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "tensura:gold_coin",
+          "count": 1
+        },
+        {
+          "id": "minecraft:oak_log",
+          "count": 64
+        },
+        {
+          "id": "minecraft:cobblestone",
+          "count": 64
+        }
+      ],
+      "advancement": "soberania:rei/4_terra"
+    },
+    {
+      "title": "O estandarte cinza",
+      "offer": "Saqueadores ergueram um posto perto demais. Eles testam os fracos primeiro, e a sua terra é nova. Vá até lá e mostre que há dois reinos nesta estrada, não um.",
+      "waiting": "O estandarte deles ainda está de pé. Leve escudo: besta não pergunta quem é.",
+      "done": "Hoje a estrada tem dois nomes: o meu e o seu. Tome este ouro. E guarde a espada perto: nem todo vizinho nosso vai gostar da notícia.",
+      "objectives": [
+        {
+          "text": "Chegar ao posto marcado no mapa",
+          "visit": "minecraft:pillager_outpost"
+        },
+        {
+          "text": "Saqueadores derrotados",
+          "amount": 8,
+          "kill": "minecraft:pillager"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "tensura:gold_coin",
+          "count": 3
+        },
+        {
+          "id": "tensura:high_potion",
+          "count": 3
+        }
+      ],
+      "advancement": "soberania:rei/5_estandarte"
+    }
+  ],
+  "finished": "Você já fez por esta cidade mais do que muito nobre com brasão. Cuide do seu povo. Quando os outros reinos se mexerem, vamos conversar de novo."
+}

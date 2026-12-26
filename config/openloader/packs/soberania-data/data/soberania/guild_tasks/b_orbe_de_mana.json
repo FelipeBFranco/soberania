@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.b_orbe_de_mana.title",
+  "description": "task.soberania.b_orbe_de_mana.description",
+  "rank": "B",
+  "required_mod": "irons_spellbooks",
+  "required_item": "irons_spellbooks:mana_upgrade_orb",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 2,
+  "experience": 30,
+  "time_limit_ticks": 288000
+}

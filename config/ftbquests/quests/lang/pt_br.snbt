@@ -10,6 +10,7 @@
 	chapter.2300000000000000.title: "Manual do reencarnado"
 	chapter.2400000000000000.title: "Ofícios da colônia"
 	chapter.2500000000000000.title: "Dragões"
+	chapter.2600000000000000.title: "A Capital"
 	chapter.3000000000000000.title: "Caça e Rank"
 	chapter.3100000000000000.title: "Nomes e Súditos"
 	chapter.3200000000000000.title: "O Caminho da Raça"
@@ -3679,6 +3680,74 @@
 	]
 	quest.250000000100D000.quest_subtitle: "Quando você ouve, já passou"
 	quest.250000000100D000.title: "A sombra sem barulho"
+	quest.2600000001001000.quest_desc: [
+		"Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
+		""
+		"Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância."
+		""
+		"&7Dica: perdeu o caminho? Digite &e/soberania capital onde&7 no chat.&r"
+	]
+	quest.2600000001001000.quest_subtitle: "Você acordou no lugar certo"
+	quest.2600000001001000.title: "Portão aberto"
+	quest.2600000001002000.quest_desc: [
+		"Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
+		""
+		"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
+	]
+	quest.2600000001002000.quest_subtitle: "Bom dia não custa moeda"
+	quest.2600000001002000.title: "Dez rostos"
+	quest.2600000001003000.quest_desc: [
+		"Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar."
+		""
+		"O &bcambista&r junta moedas cobrando uma a mais, e desfaz de graça."
+	]
+	quest.2600000001003000.quest_subtitle: "A conta que o cambista faz"
+	quest.2600000001003000.title: "Dez, vinte e cinco, dez"
+	quest.2600000001004000.quest_desc: [
+		"No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda."
+		""
+		"Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer."
+	]
+	quest.2600000001004000.quest_subtitle: "Rank F, com orgulho"
+	quest.2600000001004000.title: "Papel no quadro"
+	quest.2600000001005000.quest_desc: [
+		"O &bmercador de mapas&r acha o lugar mais próximo do tipo que você pedir. Você sai com um mapa marcado com um X e um ponto no &eminimapa&r."
+		""
+		"Vila sai barato. Cidade antiga, nem tanto. Se ele não achar nada por perto, não cobra."
+	]
+	quest.2600000001005000.quest_subtitle: "Quase sempre voltou"
+	quest.2600000001005000.title: "O homem que foi e voltou"
+	quest.2600000001006000.quest_desc: [
+		"O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho."
+		""
+		"O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem."
+	]
+	quest.2600000001006000.quest_subtitle: "Dez a menos na noite"
+	quest.2600000001006000.title: "A estrada é de todos"
+	quest.2600000001007000.quest_desc: [
+		"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."
+	]
+	quest.2600000001007000.quest_subtitle: "Pão agora, telhado depois"
+	quest.2600000001007000.title: "Celeiro vazio"
+	quest.2600000001008000.quest_desc: [
+		"O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
+		""
+		"&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r"
+	]
+	quest.2600000001008000.quest_subtitle: "Siga o X"
+	quest.2600000001008000.title: "Os vizinhos"
+	quest.2600000001009000.quest_desc: [
+		"Funde a sua colônia fora dos muros. É a mesma Prefeitura que a Era 0 pede: quem já fundou só precisa voltar e contar."
+	]
+	quest.2600000001009000.quest_subtitle: "Um vizinho, não um criado"
+	quest.2600000001009000.title: "Terra própria"
+	quest.260000000100A000.quest_desc: [
+		"Um posto de saqueadores perto demais. Chegue até ele e derrube oito."
+		""
+		"&7Dica: escudo levantado para flecha de besta. E não mate o capitão deles perto da sua vila sem estar pronto para uma invasão.&r"
+	]
+	quest.260000000100A000.quest_subtitle: "Dois reinos nesta estrada"
+	quest.260000000100A000.title: "O estandarte cinza"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""
@@ -4298,6 +4367,14 @@
 	reward.240000000202D001.title: "Meus guardas têm ordens"
 	reward.2400000002034001.title: "Dei um ofício ao meu vassalo"
 	reward.2400000002037001.title: "A pesquisa terminou"
+	reward.2600000002001001.title: "Entrar na capital"
+	reward.2600000002002001.title: "Conversei com os moradores"
+	reward.2600000002004001.title: "Peguei um contrato"
+	reward.2600000002006001.title: "Cumprir a missão do rei"
+	reward.2600000002007001.title: "Cumprir a missão do rei"
+	reward.2600000002008001.title: "Cumprir a missão do rei"
+	reward.2600000002009001.title: "Cumprir a missão do rei"
+	reward.260000000200A001.title: "Cumprir a missão do rei"
 	reward.3000000002001001.title: "Vou olhar as barras"
 	reward.3000000002002001.title: "Entendi o preço"
 	reward.3000000002003001.title: "Certo, lá fora então"
@@ -4431,6 +4508,14 @@
 	task.240000000202D001.title: "Meus guardas têm ordens"
 	task.2400000002034001.title: "Dei um ofício ao meu vassalo"
 	task.2400000002037001.title: "A pesquisa terminou"
+	task.2600000002001001.title: "Entrar na capital"
+	task.2600000002002001.title: "Conversei com os moradores"
+	task.2600000002004001.title: "Peguei um contrato"
+	task.2600000002006001.title: "Cumprir a missão do rei"
+	task.2600000002007001.title: "Cumprir a missão do rei"
+	task.2600000002008001.title: "Cumprir a missão do rei"
+	task.2600000002009001.title: "Cumprir a missão do rei"
+	task.260000000200A001.title: "Cumprir a missão do rei"
 	task.3000000002001001.title: "Vou olhar as barras"
 	task.3000000002002001.title: "Entendi o preço"
 	task.3000000002003001.title: "Certo, lá fora então"

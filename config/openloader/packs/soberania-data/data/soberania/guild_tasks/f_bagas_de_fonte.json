@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.f_bagas_de_fonte.title",
+  "description": "task.soberania.f_bagas_de_fonte.description",
+  "rank": "F",
+  "required_mod": "ars_nouveau",
+  "required_item": "ars_nouveau:sourceberry_bush",
+  "amount": 16,
+  "reward_item": "tensura:bronze_coin",
+  "reward_count": 4,
+  "experience": 5
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Bruna do Malho",
+  "skin": "ferreiro",
+  "hand": {
+    "id": "minecraft:iron_axe",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Fala alto, que a bigorna me deixou meio surda. O que vai ser?",
+      "options": [
+        {
+          "text": "Mostre a loja.",
+          "action": "shop"
+        },
+        {
+          "text": "Uma dica para quem começa?",
+          "next": "dica"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "dica": {
+      "text": "Ferro se acha até tropeçando. O que falta é paciência: faça primeiro a picareta, depois a armadura. Quem faz ao contrário volta aqui pedindo desconto.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 6
+      },
+      "result": {
+        "id": "minecraft:iron_ingot",
+        "count": 2
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "minecraft:iron_axe",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 8
+      },
+      "result": {
+        "id": "minecraft:iron_shovel",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 5
+      },
+      "result": {
+        "id": "minecraft:coal",
+        "count": 8
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:anvil",
+        "count": 1
+      },
+      "stock": 4
+    },
+    {
+      "cost": {
+        "id": "tensura:silver_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "tensura:magic_ore",
+        "count": 2
+      },
+      "stock": 16
+    }
+  ]
+}

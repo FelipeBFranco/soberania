@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.e_creepers_da_mina.title",
+  "description": "task.soberania.e_creepers_da_mina.description",
+  "rank": "E",
+  "required_mod": "creeperoverhaul",
+  "target": "creeperoverhaul:cave_creeper",
+  "amount": 6,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 3,
+  "experience": 10
+}

@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:undead",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:creeper",
+    "minecraft:witch",
+    "#minecraft:raiders",
+    {
+      "id": "#minecraft:illager",
+      "required": false
+    }
+  ]
+}

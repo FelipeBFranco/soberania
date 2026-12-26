@@ -1,0 +1,10 @@
+{
+  "title": "task.soberania.f_pedra_da_muralha.title",
+  "description": "task.soberania.f_pedra_da_muralha.description",
+  "rank": "F",
+  "required_item": "minecraft:stone_bricks",
+  "amount": 64,
+  "reward_item": "tensura:bronze_coin",
+  "reward_count": 4,
+  "experience": 5
+}

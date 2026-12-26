@@ -1,0 +1,154 @@
+titulo = "A Capital"
+grupo = "eras"
+icone = "tensura:gold_coin"
+ordem = 0
+prefixo = "26"
+era = 0
+modo = "flexible"
+
+# Só existe em mundo novo. Quem joga num mundo antigo não tem capital; por isso tudo aqui é opcional.
+
+[[q]]
+nome = "chegada"
+ramo = "A cidade"
+titulo = "Portão aberto"
+sub = "Você acordou no lugar certo"
+texto = [
+  "Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro.",
+  "",
+  "Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância.",
+  "",
+  "&7Dica: perdeu o caminho? Digite &e/soberania capital onde&7 no chat.&r",
+]
+tarefas = ["avanco soberania:capital/chegada | Entrar na capital"]
+premios = ["xp 30", "item tensura:bronze_coin 10"]
+opcional = true
+forma = "gear"
+
+[[q]]
+nome = "gente"
+ramo = "A cidade"
+titulo = "Dez rostos"
+sub = "Bom dia não custa moeda"
+texto = [
+  "Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado.",
+  "",
+  "O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo.",
+]
+depende = ["chegada"]
+tarefas = ["marcar Conversei com os moradores"]
+premios = ["xp 20", "item minecraft:bread 8"]
+opcional = true
+
+[[q]]
+nome = "cambio"
+ramo = "A cidade"
+titulo = "Dez, vinte e cinco, dez"
+sub = "A conta que o cambista faz"
+texto = [
+  "Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar.",
+  "",
+  "O &bcambista&r junta moedas cobrando uma a mais, e desfaz de graça.",
+]
+depende = ["chegada"]
+tarefas = ["item tensura:silver_coin"]
+premios = ["xp 20"]
+opcional = true
+
+[[q]]
+nome = "contratos"
+ramo = "A cidade"
+titulo = "Papel no quadro"
+sub = "Rank F, com orgulho"
+texto = [
+  "No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda.",
+  "",
+  "Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer.",
+]
+depende = ["chegada"]
+tarefas = ["marcar Peguei um contrato"]
+premios = ["xp 30", "item tensura:bronze_coin 6"]
+opcional = true
+
+[[q]]
+nome = "mapas"
+ramo = "A cidade"
+titulo = "O homem que foi e voltou"
+sub = "Quase sempre voltou"
+texto = [
+  "O &bmercador de mapas&r acha o lugar mais próximo do tipo que você pedir. Você sai com um mapa marcado com um X e um ponto no &eminimapa&r.",
+  "",
+  "Vila sai barato. Cidade antiga, nem tanto. Se ele não achar nada por perto, não cobra.",
+]
+depende = ["chegada"]
+tarefas = ["item minecraft:filled_map"]
+premios = ["xp 30"]
+opcional = true
+
+[[q]]
+nome = "estrada"
+ramo = "A serviço do rei"
+titulo = "A estrada é de todos"
+sub = "Dez a menos na noite"
+texto = [
+  "O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho.",
+  "",
+  "O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem.",
+]
+depende = ["chegada"]
+tarefas = ["avanco soberania:rei/1_estrada | Cumprir a missão do rei"]
+premios = ["xp 60"]
+opcional = true
+
+[[q]]
+nome = "celeiro"
+ramo = "A serviço do rei"
+titulo = "Celeiro vazio"
+sub = "Pão agora, telhado depois"
+texto = ["Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."]
+depende = ["estrada"]
+tarefas = ["avanco soberania:rei/2_celeiro | Cumprir a missão do rei"]
+premios = ["xp 60"]
+opcional = true
+
+[[q]]
+nome = "vizinhos"
+ramo = "A serviço do rei"
+titulo = "Os vizinhos"
+sub = "Siga o X"
+texto = [
+  "O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar.",
+  "",
+  "&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r",
+]
+depende = ["celeiro"]
+tarefas = ["avanco soberania:rei/3_vizinhos | Cumprir a missão do rei"]
+premios = ["xp 80"]
+opcional = true
+
+[[q]]
+nome = "terra"
+ramo = "A serviço do rei"
+titulo = "Terra própria"
+sub = "Um vizinho, não um criado"
+texto = ["Funde a sua colônia fora dos muros. É a mesma Prefeitura que a Era 0 pede: quem já fundou só precisa voltar e contar."]
+depende = ["vizinhos"]
+tarefas = ["avanco soberania:rei/4_terra | Cumprir a missão do rei"]
+premios = ["xp 100"]
+opcional = true
+
+[[q]]
+nome = "estandarte"
+ramo = "A serviço do rei"
+titulo = "O estandarte cinza"
+sub = "Dois reinos nesta estrada"
+texto = [
+  "Um posto de saqueadores perto demais. Chegue até ele e derrube oito.",
+  "",
+  "&7Dica: escudo levantado para flecha de besta. E não mate o capitão deles perto da sua vila sem estar pronto para uma invasão.&r",
+]
+depende = ["terra"]
+tarefas = ["avanco soberania:rei/5_estandarte | Cumprir a missão do rei"]
+premios = ["xp 150", "trouxa"]
+opcional = true
+forma = "gear"

@@ -1,0 +1,12 @@
+{
+  "title": "task.soberania.e_aldeia_goblin.title",
+  "description": "task.soberania.e_aldeia_goblin.description",
+  "rank": "E",
+  "required_mod": "tensura",
+  "amount": 1,
+  "visit_structure_tag": "soberania:contratos/aldeia_goblin",
+  "visit_radius": 16,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 3,
+  "experience": 10
+}

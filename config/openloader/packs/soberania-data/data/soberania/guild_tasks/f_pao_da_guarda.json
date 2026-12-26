@@ -1,0 +1,10 @@
+{
+  "title": "task.soberania.f_pao_da_guarda.title",
+  "description": "task.soberania.f_pao_da_guarda.description",
+  "rank": "F",
+  "required_item": "minecraft:bread",
+  "amount": 32,
+  "reward_item": "tensura:bronze_coin",
+  "reward_count": 4,
+  "experience": 5
+}

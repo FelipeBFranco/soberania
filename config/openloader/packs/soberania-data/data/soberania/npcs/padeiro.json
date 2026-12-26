@@ -1,0 +1,94 @@
+{
+  "name": "Seu Anselmo",
+  "skin": "padeiro",
+  "hand": {
+    "id": "minecraft:bread",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Pão quentinho! Quer dizer, morno. Saiu do forno agora há pouco. Ontem.",
+      "options": [
+        {
+          "text": "Quero comprar comida.",
+          "action": "shop"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    }
+  },
+  "trades": [
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 1
+      },
+      "result": {
+        "id": "minecraft:bread",
+        "count": 2
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:cooked_beef",
+        "count": 2
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "farmersdelight:beef_stew",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 4
+      },
+      "result": {
+        "id": "farmersdelight:apple_pie",
+        "count": 1
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 2
+      },
+      "result": {
+        "id": "minecraft:wheat_seeds",
+        "count": 8
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:carrot",
+        "count": 4
+      }
+    },
+    {
+      "cost": {
+        "id": "tensura:bronze_coin",
+        "count": 3
+      },
+      "result": {
+        "id": "minecraft:potato",
+        "count": 4
+      }
+    }
+  ]
+}

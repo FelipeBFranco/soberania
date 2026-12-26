@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.e_ensopado.title",
+  "description": "task.soberania.e_ensopado.description",
+  "rank": "E",
+  "required_mod": "farmersdelight",
+  "required_item": "farmersdelight:beef_stew",
+  "amount": 16,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 2,
+  "experience": 10
+}

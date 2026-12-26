@@ -1,0 +1,44 @@
+{
+  "name": "Irmão Lauro",
+  "skin": "sacerdote",
+  "hand": {
+    "id": "minecraft:book",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "A porta do templo não tem tranca. Já o vinho da missa tem duas.",
+      "options": [
+        {
+          "text": "Acordei num corpo estranho.",
+          "next": "renascer"
+        },
+        {
+          "text": "O que é dar nome?",
+          "next": "nome"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "renascer": {
+      "text": "Dizem que muita gente aqui chegou de outro mundo e acordou em outro corpo. Se foi o seu caso: respire. O corpo novo muda o caminho, não a pessoa.\n\nA tecla K mostra quem você é agora.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "nome": {
+      "text": "Dar um nome a uma criatura é coisa séria: um pedaço da sua força vai com ele, e ela fica ligada a você. Não saia batizando qualquer gosma que cruzar a estrada.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

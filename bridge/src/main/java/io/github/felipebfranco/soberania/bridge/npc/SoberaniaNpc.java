@@ -1,0 +1,213 @@
+package io.github.felipebfranco.soberania.bridge.npc;
+
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.syncher.EntityDataAccessor;
+import net.minecraft.network.syncher.EntityDataSerializers;
+import net.minecraft.network.syncher.SynchedEntityData;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
+import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.MerchantMenu;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.trading.Merchant;
+import net.minecraft.world.item.trading.MerchantOffer;
+import net.minecraft.world.item.trading.MerchantOffers;
+import net.minecraft.world.level.Level;
+import org.jetbrains.annotations.Nullable;
+
+/** A person of the capital: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
+public final class SoberaniaNpc extends PathfinderMob implements Merchant {
+    private static final EntityDataAccessor<String> SKIN = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
+    private static final String TAG_NPC = "SoberaniaNpc";
+
+    private ResourceLocation npcId = ResourceLocation.fromNamespaceAndPath("soberania", "desconhecido");
+    private @Nullable Player customer;
+    private MerchantOffers offers = new MerchantOffers();
+
+    public SoberaniaNpc(EntityType<? extends SoberaniaNpc> type, Level level) {
+        super(type, level);
+        setPersistenceRequired();
+        setInvulnerable(true);
+    }
+
+    public static AttributeSupplier.Builder attributes() {
+        return Mob.createMobAttributes()
+            .add(Attributes.MAX_HEALTH, 100)
+            .add(Attributes.MOVEMENT_SPEED, 0)
+            .add(Attributes.KNOCKBACK_RESISTANCE, 1);
+    }
+
+    public ResourceLocation npcId() {
+        return npcId;
+    }
+
+    public String skin() {
+        return entityData.get(SKIN);
+    }
+
+    public @Nullable NpcDefinition definition() {
+        return NpcDefinitions.get(npcId);
+    }
+
+    public void become(ResourceLocation id) {
+        npcId = id;
+        refresh();
+    }
+
+    /** Applies name, skin and held item again, so that edited files reach NPCs that already exist. */
+    private void refresh() {
+        NpcDefinition definition = definition();
+        if (definition == null) return;
+        setCustomName(Component.literal(definition.name()));
+        setCustomNameVisible(true);
+        entityData.set(SKIN, definition.skin());
+        setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
+        setDropChance(EquipmentSlot.MAINHAND, 0);
+    }
+
+    @Override
+    protected void defineSynchedData(SynchedEntityData.Builder builder) {
+        super.defineSynchedData(builder);
+        builder.define(SKIN, "aldeao");
+    }
+
+    @Override
+    protected void registerGoals() {
+        goalSelector.addGoal(1, new LookAtPlayerGoal(this, Player.class, 8));
+        goalSelector.addGoal(2, new RandomLookAroundGoal(this));
+    }
+
+    @Override
+    public void addAdditionalSaveData(CompoundTag tag) {
+        super.addAdditionalSaveData(tag);
+        tag.putString(TAG_NPC, npcId.toString());
+    }
+
+    @Override
+    public void readAdditionalSaveData(CompoundTag tag) {
+        super.readAdditionalSaveData(tag);
+        ResourceLocation id = ResourceLocation.tryParse(tag.getString(TAG_NPC));
+        if (id != null) npcId = id;
+        refresh();
+    }
+
+    @Override
+    protected InteractionResult mobInteract(Player player, InteractionHand hand) {
+        if (hand != InteractionHand.MAIN_HAND) return InteractionResult.PASS;
+        if (player instanceof ServerPlayer serverPlayer) NpcDialogue.open(serverPlayer, this);
+        return InteractionResult.sidedSuccess(level().isClientSide);
+    }
+
+    // Nothing moves or hurts it; /kill and falling out of the world still work.
+
+    @Override
+    public boolean isInvulnerableTo(DamageSource source) {
+        return !source.is(DamageTypeTags.BYPASSES_INVULNERABILITY);
+    }
+
+    @Override
+    public boolean isPushable() {
+        return false;
+    }
+
+    @Override
+    protected void doPush(Entity entity) {}
+
+    @Override
+    public boolean canBeLeashed() {
+        return false;
+    }
+
+    @Override
+    public boolean removeWhenFarAway(double distance) {
+        return false;
+    }
+
+    @Override
+    public boolean canBeSeenAsEnemy() {
+        return false;
+    }
+
+    // Shop. The vanilla menu needs the merchant to be an entity, so it serves one player at a time, like a villager.
+
+    public boolean openShop(ServerPlayer player) {
+        NpcDefinition definition = definition();
+        if (definition == null || definition.trades().isEmpty()) return false;
+        if (customer != null && customer != player && isTradingWith(customer)) return false;
+        customer = player;
+        offers = definition.offers();
+        openTradingScreen(player, getDisplayName(), 0);
+        return true;
+    }
+
+    private boolean isTradingWith(Player player) {
+        return !player.isRemoved() && player.isAlive() && player.containerMenu instanceof MerchantMenu && player.distanceToSqr(this) < 100;
+    }
+
+    @Override
+    public void setTradingPlayer(@Nullable Player player) {
+        customer = player;
+    }
+
+    @Override
+    public @Nullable Player getTradingPlayer() {
+        return customer;
+    }
+
+    @Override
+    public MerchantOffers getOffers() {
+        return offers;
+    }
+
+    @Override
+    public void overrideOffers(MerchantOffers offers) {
+        this.offers = offers;
+    }
+
+    @Override
+    public void notifyTrade(MerchantOffer offer) {
+        offer.increaseUses();
+    }
+
+    @Override
+    public void notifyTradeUpdated(ItemStack stack) {}
+
+    @Override
+    public int getVillagerXp() {
+        return 0;
+    }
+
+    @Override
+    public void overrideXp(int xp) {}
+
+    @Override
+    public boolean showProgressBar() {
+        return false;
+    }
+
+    @Override
+    public SoundEvent getNotifyTradeSound() {
+        return SoundEvents.VILLAGER_YES;
+    }
+
+    @Override
+    public boolean isClientSide() {
+        return level().isClientSide;
+    }
+}

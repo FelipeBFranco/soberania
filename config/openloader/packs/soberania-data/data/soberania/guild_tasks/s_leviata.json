@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.s_leviata.title",
+  "description": "task.soberania.s_leviata.description",
+  "rank": "S",
+  "required_mod": "cataclysm",
+  "target": "cataclysm:the_leviathan",
+  "amount": 1,
+  "reward_item": "tensura:gold_coin",
+  "reward_count": 15,
+  "experience": 50
+}

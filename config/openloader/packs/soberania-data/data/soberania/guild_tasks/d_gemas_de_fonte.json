@@ -1,0 +1,11 @@
+{
+  "title": "task.soberania.d_gemas_de_fonte.title",
+  "description": "task.soberania.d_gemas_de_fonte.description",
+  "rank": "D",
+  "required_mod": "ars_nouveau",
+  "required_item": "ars_nouveau:source_gem_block",
+  "amount": 12,
+  "reward_item": "tensura:silver_coin",
+  "reward_count": 7,
+  "experience": 20
+}

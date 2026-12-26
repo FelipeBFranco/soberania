@@ -9,7 +9,8 @@ em reino. O reino cresce em três frentes ao mesmo tempo: o seu poder pessoal (T
 1. Instale o [CurseForge App](https://www.curseforge.com/download/app) e abra a aba **Minecraft**.
 2. Baixe o `.zip` da versão mais recente na aba [Releases](https://github.com/FelipeBFranco/soberania/releases).
 3. No app: **Create Custom Profile → Import** e escolha o `.zip`. Espere baixar tudo.
-4. Nos três pontinhos do perfil → **Profile Options**: memória de **12 GB** (10 se o PC tiver 16 GB).
+4. O app já reserva **10 GB** de memória para o pack. Vai hospedar para os amigos e o PC tem 32 GB? Suba para 12 em
+   três pontinhos do perfil → **Profile Options**.
 5. **Play**.
 
 Na primeira vez:
@@ -76,6 +77,8 @@ O **Tomo dos Guias** que vem junto reúne os manuais de mais de quarenta mods. C
 ## Teclas que valem decorar
 
 O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. Dá para mudar tudo em Opções → Controles.
+As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum mod usa **Ctrl** (correr) ou **Shift**
+(agachar) junto delas.
 
 | Tecla | O quê |
 |---|---|
@@ -95,7 +98,51 @@ O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. D�
 | **R** / **U** sobre um item | EMI: receita / usos |
 | **Y** | Console da Grande Sábia (só com a habilidade) |
 | **Shift + Y** | Grande Sábia lê as criaturas ao redor |
+| **;** (no teclado brasileiro, **Ç**) | Liga ou desliga o ímã |
+| **Ctrl + ,** | Liga ou desliga a ponte rápida |
+| **F10** | Óculos do construtor da colônia |
 | **'** (no teclado brasileiro, a tecla do **~**) | Segure para falar com a Grande Sábia |
+
+Jatos, coletes, varinhas e outros aparelhos raros vêm **sem tecla**. Quando for usar um, abra Opções → Controles,
+procure pelo nome do mod na busca e escolha a sua.
+
+**Já jogava antes da 0.15.1?** O jogo guarda as teclas que você já tinha. Para receber o mapa novo, vá em Opções →
+Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você fez à mão.
+
+## O que o pack já faz por você
+
+- **Organizar:** com um baú ou o inventário aberto, clique com o **botão do meio** do mouse. Mochilas e baús
+  melhoráveis têm o botão de organizar deles.
+- **Guardar rápido:** os dois botões no canto do baú guardam nele o que ele já tem, ou trazem para você o que você já tem.
+- **Ferramenta quebrou:** outra igual sai do inventário e vai para a sua mão. Sem igual, vem uma do mesmo tipo.
+- **Veio e árvore inteiros:** segure a **crase** e quebre um bloco.
+- **Colheita:** clique com o botão direito na planta madura para colher sem arrancar.
+- **Morreu:** os itens ficam num túmulo, no lugar da morte.
+- **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
+- **Dragão domado** não quebra blocos. O selvagem quebra.
+
+## Jogar com amigos
+
+Quem tem o computador mais forte abre o mundo e escolhe **Abrir para LAN**. Todos precisam da mesma versão do pack.
+
+- Quem hospeda: em Opções → Vídeo, **distância de simulação 8** e **de renderização 10**, e shaders desligados.
+- O mapa novo é o que mais pesa. Antes da primeira sessão, quem hospeda pode gerar o terreno em volta: entre
+  sozinho no mundo e digite `/chunky radius 2000` e `/chunky start`. Leva perto de 40 minutos; `/chunky progress`
+  mostra o andamento. Nunca use `/chunky trim`: ele apaga terreno.
+- Alguém "voltando no tempo"? Quem hospeda digita `/spark tps`. Abaixo de 18, o computador não está dando conta:
+  diminua a distância de simulação. Se estiver em 20, o problema é a rede (prefira cabo ao Wi-Fi).
+
+## Colono parado? Confira em 10 minutos
+
+1. Olhe o ícone sobre a cabeça dele, a hora e o tempo. Com chuva, de noite ou em invasão, ele não trabalha.
+2. Abra a **Prancheta** perto da colônia. Pedido em aberto quer dizer que falta item, e não que ele se perdeu.
+3. `/mc citizens info <colônia> <cidadão>` mostra o que ele está fazendo.
+4. `/mc citizens trackPath <colônia> <cidadão>` desenha o caminho. Se a linha acaba antes do destino, o bloqueio é ali.
+5. Trava sempre no mesmo lugar? Troque o bloco daquele ponto e repita o passo 4.
+
+Para evitar: ligue as cabanas com **estrada** (caminho de terra, cascalho, tijolos de pedra, tábuas ou os caminhos
+do Macaw's; pedregulho não conta), faça **pontes com 3 blocos de largura** e sem corrimão no meio, e use portas
+comuns na rota deles. Porta de garagem, porta deslizante e portão duplo são parede para um colono.
 
 ## Tantas máquinas: por onde ir
 
@@ -118,9 +165,11 @@ tecla de falar (**'**; no teclado brasileiro, a tecla do **~**) e diga uma frase
 
 ## Problemas comuns
 
-- **Demora para abrir ou trava**: reserve **12 GB** de memória para o jogo (PC com 24 GB ou mais; com 16 GB, use 10 e feche o navegador).
+- **Demora para abrir ou trava**: confira a memória do perfil: **10 GB** (12 para quem hospeda e tem 32 GB; com 16 GB no PC, feche o navegador).
   A primeira abertura leva alguns minutos. Ao entrar no mundo, a tela para por uns 20 segundos: é a lista de receitas carregando.
 - **O jogo fechou**: mande a pasta `crash-reports` e o arquivo `logs/latest.log` da instância para o Felipe.
+- **"O servidor enviou registros com chaves desconhecidas"** ao entrar no mundo de um amigo: um dos dois está numa
+  versão antiga do pack. Os dois atualizam para a mesma versão e abrem o jogo de novo.
 - **Recompensa não resgata**: feche o jogo, abra de novo. Se continuar, avise com o nome da missão.
 - **Texto em inglês**: confira o idioma em Português (Brasil). Nomes de pastas na Ferramenta de Construção
   (*Fundamentals*, *Craftsmanship*…) ficam em inglês mesmo; o nome dos edifícios, não.

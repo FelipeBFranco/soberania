@@ -1,0 +1,334 @@
+titulo = "PneumaticCraft"
+grupo = "pilares"
+icone = "pneumaticcraft:pressure_gauge"
+ordem = 30
+prefixo = "47"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Ar ──
+[[q]]
+nome = "explosao"
+ramo = "Ar"
+titulo = "Ferro Comprimido"
+sub = "Pela primeira vez, exploda de propósito"
+texto = [
+  "Jogue uma pilha de &elingotes de ferro&r no chão, ponha &eTNT&r do lado e corra. O que sobrar é &bFerro Comprimido&r. Um pouco se perde. É o preço.",
+  "",
+  "Todo o &bPneumaticCraft&r é feito dele. Nada aqui usa eletricidade: tudo anda a &bar comprimido&r, medido em bar.",
+  "",
+  "&7Dica: longe do Armazém. Sério. Faça num buraco e o ferro nem voa para longe.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item pneumaticcraft:ingot_iron_compressed 32"]
+sem_receita = "ferro no chão perto de uma explosão"
+premios = ["xp 50", "item minecraft:tnt 4"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "compressor"
+ramo = "Ar"
+titulo = "Compressor de Ar"
+sub = "Uma fornalha que aprendeu a soprar"
+texto = [
+  "Pedra reforçada, uma fornalha e um tubo. O &bCompressor de Ar&r queima carvão e enche os &bTubos de Pressão&r ligados a ele.",
+  "",
+  "Cada tubo e cada máquina aguenta até certo limite. Passou da faixa vermelha, estoura, e estoura &cde verdade&r.",
+  "",
+  "&7Dica: um Módulo de Segurança no tubo solta a sobra antes do desastre.&r",
+]
+depende = ["explosao"]
+tarefas = ["item pneumaticcraft:air_compressor", "item pneumaticcraft:pressure_tube 8", "item pneumaticcraft:safety_tube_module"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:coal_block 4"]
+
+[[q]]
+nome = "camara"
+ramo = "Ar"
+titulo = "Câmara de Pressão"
+sub = "Um cubo oco com muita paciência"
+texto = [
+  "A &bVálvula&r leva uma &6Peça de Mestre&r e rende dezesseis. Monte um cubo &eoco&r de três, quatro ou cinco de lado, com paredes nas quinas e a válvula no meio de uma face.",
+  "",
+  "Jogue os ingredientes lá dentro e encha de ar. As &bInterfaces&r põem e tiram itens por funil, sem você abrir a parede.",
+]
+depende = ["compressor", "era_2_ferro:peca_de_mestre"]
+tarefas = ["avanco pneumaticcraft:pressure_chamber | Montar uma Câmara de Pressão"]
+premios = ["xp 125", "item pneumaticcraft:pressure_chamber_glass 8", "trouxa"]
+icone = "pneumaticcraft:pressure_chamber_valve"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "carga"
+ramo = "Ar"
+titulo = "Estação de Carga"
+sub = "Encha o tanque, calibre os pneus"
+texto = [
+  "Ferramentas e armaduras do mod guardam ar. Ponha na &bEstação de Carga&r ligada ao tubo e espere o ponteiro subir. É ali também que se instalam &bmelhorias&r.",
+  "",
+  "Comece pela &bChave Inglesa Pneumática&r: gira, desmonta e guarda qualquer máquina daqui sem quebrar.",
+]
+depende = ["compressor"]
+tarefas = ["item pneumaticcraft:charging_station", "avanco pneumaticcraft:pneumatic_wrench_charged | Carregar a Chave Inglesa Pneumática"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 60", "item minecraft:redstone 32"]
+icone = "pneumaticcraft:pneumatic_wrench"
+
+[[q]]
+nome = "fluxo"
+ramo = "Ar"
+titulo = "Compressor de Fluxo"
+sub = "Tomada de um lado, vento do outro"
+texto = [
+  "Este transforma a &benergia&r da rede do reino em ar. Quem já tem reator para de carregar carvão.",
+  "",
+  "O &bDínamo Pneumático&r faz a conta ao contrário. Ligar um no outro não dá lucro. O Ferreiro já tentou.",
+]
+depende = ["circuito"]
+tarefas = ["item pneumaticcraft:flux_compressor"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:redstone_block 8"]
+
+# ── Petróleo ──
+[[q]]
+nome = "petroleo"
+ramo = "Petróleo"
+titulo = "Petróleo"
+sub = "Fedido, preto e muito bem-vindo"
+texto = [
+  "Há lagos de &bpetróleo&r espalhados pelo mundo, muito mais comuns lá no fundo do que na superfície. Pegue um balde para provar que achou.",
+  "",
+  "O &bElevador a Gás&r desce um cano e puxa o lago inteiro. Dele saem combustível, plástico e lubrificante.",
+]
+depende = ["compressor"]
+tarefas = ["avanco pneumaticcraft:oil_bucket | Encher um balde de petróleo"]
+premios = ["xp 60", "item minecraft:bucket 4"]
+icone = "pneumaticcraft:gas_lift"
+
+[[q]]
+nome = "refinaria"
+ramo = "Petróleo"
+titulo = "Refinaria"
+sub = "Quatro torneiras, quatro humores"
+texto = [
+  "Um &bControlador&r e de duas a quatro &bSaídas&r empilhadas. Precisa de &ecalor&r acima de 100 graus: ponha lava ou fogo encostado e, em volta, algo que segure o quente.",
+  "",
+  "Em cima sai o mais leve, o &bGLP&r. Embaixo, diesel. Com quatro saídas você ganha gasolina e querosene no caminho.",
+]
+depende = ["petroleo"]
+tarefas = ["avanco pneumaticcraft:refinery | Montar uma Refinaria"]
+premios = ["xp 75", "item minecraft:lava_bucket"]
+icone = "pneumaticcraft:refinery"
+
+[[q]]
+nome = "plastico"
+ramo = "Petróleo"
+titulo = "Plástico"
+sub = "Dez séculos de futuro numa folha"
+texto = [
+  "Na &bPlanta Termopneumática&r, GLP e um carvão, com calor, viram &bplástico derretido&r. Despeje no chão, espere endurecer e recolha as folhas.",
+  "",
+  "É o esqueleto dos circuitos, dos drones e de tudo o que o mod tem de bonito.",
+]
+depende = ["refinaria"]
+tarefas = ["item pneumaticcraft:thermopneumatic_processing_plant", "avanco pneumaticcraft:plastic | Fazer plástico"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:coal 32", "trouxa"]
+icone = "pneumaticcraft:plastic"
+
+[[q]]
+nome = "lubrificante"
+ramo = "Petróleo"
+titulo = "Melhorias de Velocidade"
+sub = "Óleo nas juntas e ninguém range"
+texto = [
+  "Diesel e redstone na mesma Planta dão &blubrificante&r. Com ele, açúcar e lápis-lazúli se fazem as &bMelhorias de Velocidade&r.",
+  "",
+  "Entram em quase toda máquina do mod. Mais rápido e mais ar gasto, claro.",
+]
+depende = ["plastico"]
+tarefas = ["item pneumaticcraft:speed_upgrade 4"]
+premios = ["xp 75", "item minecraft:sugar 32"]
+opcional = true
+
+# ── Circuito ──
+[[q]]
+nome = "amadron"
+ramo = "Circuito"
+titulo = "Tablet Amadron"
+sub = "Entrega em domicílio, por drone"
+texto = [
+  "Marque um baú e um tanque seus com o &bTablet&r, escolha uma oferta e um drone vem buscar o pagamento e deixar a encomenda.",
+  "",
+  "A compra que interessa é o &bProjeto de PCI&r: sem ele não há circuito. Quem não gosta de tela pode procurar o mecânico de pressão numa vila.",
+]
+depende = ["plastico", "carga"]
+tarefas = ["item pneumaticcraft:amadron_tablet", "item pneumaticcraft:pcb_blueprint"]
+sem_receita = "comprado pelo Tablet Amadron"
+premios = ["xp 100", "item minecraft:emerald 16", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "luz_uv"
+ramo = "Circuito"
+titulo = "Luz e ácido"
+sub = "Óculos escuros são obrigatórios"
+texto = [
+  "Faça &bPCIs Vazias&r na Câmara de Pressão. Exponha na &bCaixa de Luz UV&r até perto dos 100% e mergulhe no &bTanque de Corrosão&r cheio de ácido.",
+  "",
+  "A porcentagem da luz é a chance de dar certo. As que falham voltam a ser vazias num alto-forno, sem drama.",
+]
+depende = ["amadron", "camara"]
+tarefas = ["item pneumaticcraft:uv_light_box", "item pneumaticcraft:etching_tank", "item pneumaticcraft:unassembled_pcb 4"]
+sem_receita = "PCI exposta à luz UV e corroída no ácido"
+premios = ["xp 100", "item minecraft:redstone_lamp 4"]
+
+[[q]]
+nome = "circuito"
+ramo = "Circuito"
+titulo = "PCI Finalizada"
+sub = "O cérebro de lata do reino"
+texto = [
+  "&bTransistores&r e &bcapacitores&r nascem na Câmara de Pressão. Solde dois de cada numa placa corroída e está pronto: a &bPCI Finalizada&r.",
+  "",
+  "Drone, armadura, linha de montagem: tudo o que pensa neste mod pensa com uma destas.",
+]
+depende = ["luz_uv"]
+tarefas = ["item pneumaticcraft:printed_circuit_board 4"]
+premios = ["xp 125", "item pneumaticcraft:plastic 16", "trouxa"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "montagem"
+ramo = "Circuito"
+titulo = "Linha de montagem"
+sub = "Braços sem corpo, muito educados"
+texto = [
+  "Lado a lado: &bControlador&r, plataforma, broca, laser e duas unidades de entrada e saída. Dê um &bprograma&r ao controlador e só ele precisa de ar.",
+  "",
+  "É ela que faz os &bTubos Avançados&r, que aguentam quatro vezes a pressão dos comuns. Cada oito custam vinte Válvulas, então junte Peças de Mestre antes.",
+]
+depende = ["circuito"]
+tarefas = ["avanco pneumaticcraft:assembly_controller", "item pneumaticcraft:advanced_pressure_tube 8"]
+sem_receita = "feito na linha de montagem"
+premios = ["xp 150", "item minecraft:diamond 4", "bolsa"]
+icone = "pneumaticcraft:assembly_controller"
+
+# ── Drones ──
+[[q]]
+nome = "drones_prontos"
+ramo = "Drones"
+titulo = "Drones de serviço"
+sub = "Quatro hélices e uma vocação"
+texto = [
+  "Quatro &brotores&r e uma ideia no meio. O &bDrone Colheitadeiro&r colhe a horta em volta de um baú. O &bDrone Guarda&r ataca o que chegar perto.",
+  "",
+  "Não precisam de programação nem de salário. Ponha no chão ao lado do trabalho e saia de perto.",
+]
+depende = ["camara"]
+tarefas = ["item pneumaticcraft:harvesting_drone"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:wheat_seeds 32"]
+forma = "hexagon"
+
+[[q]]
+nome = "logistica"
+ramo = "Drones"
+titulo = "Logística"
+sub = "Você põe a etiqueta, ele carrega"
+texto = [
+  "Prenda uma &bMoldura&r no baú: uma diz &eofereço&r, outra diz &epreciso&r. O &bDrone de Logística&r lê as etiquetas e faz as viagens.",
+  "",
+  "Um Armazém inteiro se arruma sozinho com meia dúzia de molduras. O Mensageiro passou a cuidar da poesia.",
+]
+depende = ["drones_prontos"]
+tarefas = ["item pneumaticcraft:logistics_drone", "item pneumaticcraft:logistics_frame_requester"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item minecraft:chest 8"]
+
+[[q]]
+nome = "programar"
+ramo = "Drones"
+titulo = "Programar um drone"
+sub = "Peças de encaixe com consequências"
+texto = [
+  "No &bProgramador&r, encaixe &bPeças de Quebra-Cabeça&r como quem monta uma frase: comece, pegue dali, cave esta área, entregue acolá. Grave no drone e solte.",
+  "",
+  "Ele cava, constrói, planta, briga e carrega. Só faz exatamente o que você escreveu, inclusive os erros.",
+]
+depende = ["circuito", "drones_prontos"]
+tarefas = ["item pneumaticcraft:programmer", "avanco pneumaticcraft:program_drone | Programar o primeiro drone"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item pneumaticcraft:programming_puzzle 32", "bolsa"]
+icone = "pneumaticcraft:programmer"
+forma = "gear"
+tamanho = 1.6
+
+# ── Em campo ──
+[[q]]
+nome = "britadeira"
+ramo = "Em campo"
+titulo = "Britadeira"
+sub = "Os vizinhos vão adorar"
+texto = [
+  "A &bBritadeira&r cava depressa enquanto tiver ar. Troque a broca, de ferro até netherita, e ela aprende modos novos: túnel, veio, plataforma.",
+  "",
+  "Barulhenta, pesada e absolutamente necessária.",
+]
+depende = ["plastico", "carga"]
+tarefas = ["item pneumaticcraft:jackhammer"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item pneumaticcraft:drill_bit_iron"]
+opcional = true
+
+[[q]]
+nome = "elevador"
+ramo = "Em campo"
+titulo = "Elevador"
+sub = "Térreo: masmorra. Primeiro: trono."
+texto = [
+  "A &bBase do Elevador&r empurra uma plataforma para cima com ar. Ponha um &bChamador&r em cada andar e o castelo ganha botão.",
+  "",
+  "Se faltar pressão no meio do caminho, aproveite a vista.",
+]
+depende = ["plastico"]
+tarefas = ["item pneumaticcraft:elevator_base 2", "item pneumaticcraft:elevator_caller"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:smooth_stone 32"]
+opcional = true
+
+[[q]]
+nome = "armadura"
+ramo = "Em campo"
+titulo = "Armadura Pneumática"
+sub = "A cabine abre pela frente"
+texto = [
+  "Ferro Comprimido por fora, uma PCI por dentro. A armadura protege pouco sozinha: quem faz o serviço são as &bmelhorias&r postas na Estação de Carga.",
+  "",
+  "Rastreador de monstros no visor, correr e pular mais, e &bBotas a Jato&r que voam. Encha de ar antes de pular do telhado.",
+]
+depende = ["circuito"]
+tarefas = ["avanco pneumaticcraft:pneumatic_armor | Vestir a Armadura Pneumática completa"]
+premios = ["xp 200", "item minecraft:diamond 8", "bolsa"]
+icone = "pneumaticcraft:pneumatic_chestplate"
+forma = "hexagon"
+
+[[q]]
+nome = "sentinela"
+ramo = "Em campo"
+titulo = "Torreta Sentinela"
+sub = "Uma minigun com emprego fixo"
+texto = [
+  "A &bTorreta&r é uma minigun num pé de plástico. Dê munição, escreva na janela o que ela deve odiar e volte a dormir.",
+  "",
+  "&7Dica: o filtro de alvos importa. Escreva só monstros, a menos que o vizinho mereça.&r",
+]
+depende = ["plastico"]
+tarefas = ["item pneumaticcraft:sentry_turret"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 100", "item pneumaticcraft:gun_ammo 2"]
+opcional = true

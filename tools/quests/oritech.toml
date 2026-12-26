@@ -1,0 +1,323 @@
+titulo = "Oritech"
+grupo = "pilares"
+icone = "oritech:machine_core_4"
+ordem = 31
+prefixo = "48"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Primeira sala ──
+[[q]]
+nome = "motor"
+ramo = "Primeira sala"
+titulo = "Motor e bobina"
+sub = "Gira. Já é um começo."
+texto = [
+  "O &bOritech&r gosta de peças: &bBobina Magnética&r e &bMotor&r entram em quase toda máquina dele. O metal da casa é o &bníquel&r, que você acha no meio do fundo do mundo.",
+  "",
+  "O mod traz um manual completo dentro do jogo, em inglês. Quando uma quest daqui parecer curta, é porque ele explica melhor.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item oritech:motor 2", "item oritech:magnetic_coil 2"]
+premios = ["xp 50", "item minecraft:copper_ingot 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "gerador"
+ramo = "Primeira sala"
+titulo = "Gerador Básico"
+sub = "Come tudo o que a fornalha come"
+texto = [
+  "Barato, sem estrutura, queima carvão e madeira. Um segura a primeira máquina; dois ou três seguram a primeira sala.",
+  "",
+  "Ligue com o &bTubo de Energia&r do próprio mod ou com o que o reino já usa. A corrente é a mesma.",
+]
+depende = ["motor"]
+tarefas = ["item oritech:basic_generator_block"]
+premios = ["xp 50", "item minecraft:coal 64"]
+
+[[q]]
+nome = "pulverizador"
+ramo = "Primeira sala"
+titulo = "Pulverizador"
+sub = "Devagar e sempre, mais ou menos"
+texto = [
+  "Mói minério em pó e rende mais que o forno. É lento e simples, e por isso é a primeira máquina que vale a pena deixar ligada.",
+  "",
+  "Também faz &bbiomassa&r de planta e pó de carvão, que daqui a pouco você vai querer.",
+]
+depende = ["gerador"]
+tarefas = ["item oritech:pulverizer_block"]
+premios = ["xp 60", "item minecraft:raw_iron 32"]
+
+[[q]]
+nome = "nucleo"
+ramo = "Primeira sala"
+titulo = "Núcleo de Máquina"
+sub = "O recheio das máquinas grandes"
+texto = [
+  "As máquinas maiores são ocas: clique nelas com o botão direito e elas mostram onde vão os &bNúcleos&r. Com um núcleo na mão, o clique já põe no lugar.",
+  "",
+  "O primeiro é uma bancada cercada de tábuas. Núcleo melhor não deixa mais rápido, deixa a máquina aceitar &bmais complementos&r.",
+]
+depende = ["motor"]
+tarefas = ["item oritech:machine_core_1 4"]
+premios = ["xp 50", "item minecraft:oak_planks 64"]
+
+[[q]]
+nome = "montadora"
+ramo = "Primeira sala"
+titulo = "Montadora"
+sub = "Quatro espaços e nenhuma opinião"
+texto = [
+  "Quatro ingredientes em qualquer ordem, energia e pronto. Quase toda peça do Oritech sai mais barata na &bMontadora&r do que na bancada, e algumas só saem nela.",
+  "",
+  "Pede três núcleos. É a máquina em que você vai passar mais tempo clicando, então ponha num lugar bonito.",
+]
+depende = ["nucleo", "gerador"]
+tarefas = ["item oritech:assembler_block"]
+premios = ["xp 100", "item minecraft:redstone 32", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+# ── Metal ──
+[[q]]
+nome = "fundicao"
+ramo = "Metal"
+titulo = "Fundição"
+sub = "Menos ingrediente, mais lingote"
+texto = [
+  "Dá para juntar níquel e diamante na bancada e chamar de &bAdamante&r. A &bFundição&r faz o mesmo com menos dos dois.",
+  "",
+  "Aço, electro, adamante, energita: se é liga e é do Oritech, é aqui.",
+]
+depende = ["montadora"]
+tarefas = ["item oritech:foundry_block", "item oritech:adamant_ingot 4"]
+premios = ["xp 75", "item minecraft:diamond 2"]
+
+[[q]]
+nome = "centrifuga"
+ramo = "Metal"
+titulo = "Centrífuga"
+sub = "Rode até confessar"
+texto = [
+  "Pó de carvão girado vira &bFios de Fibra de Carbono&r. Amontoado de minério girado vira pó limpo. Com um &bComplemento de Fluido&r, ela também separa líquidos.",
+  "",
+  "Fibra de carbono e redstone fazem o núcleo do &bnível 3&r.",
+]
+depende = ["montadora", "pulverizador"]
+tarefas = ["item oritech:centrifuge_block", "item oritech:carbon_fibre_strands 8"]
+sem_receita = "pó de carvão na Centrífuga"
+premios = ["xp 75", "item minecraft:coal_block 8"]
+
+[[q]]
+nome = "fragmentos"
+ramo = "Metal"
+titulo = "Forja de Fragmentos"
+sub = "Quebrar com educação"
+texto = [
+  "Sete núcleos e um martelo do tamanho de um boi. Minério bruto entra, sai &bamontoado&r e ainda sobra um pouco de &eoutro metal&r. De níquel, por exemplo, sai platina.",
+  "",
+  "Passe o amontoado na Centrífuga e o minério do reino rende o que nunca rendeu.",
+]
+depende = ["centrifuga", "fundicao"]
+tarefas = ["item oritech:fragment_forge_block"]
+premios = ["xp 125", "item minecraft:raw_gold 32", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "complementos"
+ramo = "Metal"
+titulo = "Complementos"
+sub = "Pendure mais uma caixa. E mais uma."
+texto = [
+  "Encoste &bComplementos&r nos pontos marcados de uma máquina: velocidade, eficiência, processamento, rendimento. O efeito soma, e o consumo também.",
+  "",
+  "Quando faltar lugar, o &bExtensor&r abre novos encaixes, até onde os núcleos aguentarem.",
+]
+depende = ["montadora"]
+tarefas = ["item oritech:machine_speed_addon 2", "item oritech:machine_efficiency_addon"]
+premios = ["xp 75", "item minecraft:gold_ingot 8"]
+
+# ── Campo ──
+[[q]]
+nome = "motosserra"
+ramo = "Campo"
+titulo = "Broca e motosserra"
+sub = "Sente-se um cavaleiro. Um cavaleiro lenhador."
+texto = [
+  "Uma cava, a outra derruba a árvore inteira. As duas usam energia no lugar de durabilidade: carregue no &bCarregador de Equipamentos&r.",
+  "",
+  "Com o &bExo-Peitoral&r vestido, a carga das ferramentas se repõe sozinha.",
+]
+depende = ["fundicao"]
+tarefas = ["item oritech:hand_drill", "item oritech:chainsaw"]
+premios = ["xp 75", "item minecraft:oak_log 64"]
+opcional = true
+
+[[q]]
+nome = "exotraje"
+ramo = "Campo"
+titulo = "Exotraje"
+sub = "Quatro peças, quatro manias"
+texto = [
+  "O capacete enxerga no escuro. O peitoral carrega suas ferramentas. A calça corre. As botas não acreditam em queda.",
+  "",
+  "Aceita encantamento como qualquer armadura. É o uniforme ideal para fiscal de obra.",
+]
+depende = ["motosserra"]
+tarefas = ["item oritech:exo_helmet", "item oritech:exo_chestplate", "item oritech:exo_leggings", "item oritech:exo_boots"]
+premios = ["xp 125", "item minecraft:golden_carrot 16", "trouxa"]
+icone = "oritech:exo_helmet"
+opcional = true
+
+[[q]]
+nome = "cortador"
+ramo = "Campo"
+titulo = "Cortador de Árvores"
+sub = "Oito mil blocos de tronco? Pode vir."
+texto = [
+  "O &bCortador&r olha para a frente, acha uma árvore e a derruba bloco por bloco, folha por folha. Guarda madeira, muda e fruta.",
+  "",
+  "Ponha um &bBloco Colocador&r replantando e a serraria da colônia nunca mais fica sem fila.",
+]
+depende = ["montadora"]
+tarefas = ["item oritech:treefeller_block"]
+premios = ["xp 75", "item minecraft:oak_sapling 16"]
+opcional = true
+
+[[q]]
+nome = "destruidor"
+ramo = "Campo"
+titulo = "Destruidor"
+sub = "O nome não deixa dúvida"
+texto = [
+  "Uma ponte de &bEstruturas de Máquina&r em volta de uma área e o &bDestruidor&r correndo por cima dela. Com o &bfiltro de plantação&r, ele só colhe o que está maduro.",
+  "",
+  "Com complementos de &bpedreira&r, desce. Cada um multiplica a profundidade por oito.",
+]
+depende = ["laser"]
+tarefas = ["item oritech:destroyer_block", "item oritech:machine_frame_block 16"]
+premios = ["xp 125", "item minecraft:iron_block 4"]
+opcional = true
+
+# ── Laser ──
+[[q]]
+nome = "laser"
+ramo = "Laser"
+titulo = "Laser Endérico"
+sub = "Aponte para longe da creche"
+texto = [
+  "Use o &bDesignador de Alvo&r para dizer a direção. O laser atravessa até &e128 blocos&r, quebrando o que encontrar e guardando o que cair.",
+  "",
+  "Mirado numa máquina, ele não quebra: &benergiza&r. Mirado em ametista, acelera o crescimento e colhe &bfluxite&r.",
+  "",
+  "&7Dica: um sinal de redstone desliga. Tenha a alavanca pronta antes da primeira prova.&r",
+]
+depende = ["fundicao"]
+tarefas = ["item oritech:laser_arm_block", "item oritech:target_designator"]
+premios = ["xp 125", "item minecraft:amethyst_block 8", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "forja_atomica"
+ramo = "Laser"
+titulo = "Forja Atômica"
+sub = "Alimentada a raio, de colher"
+texto = [
+  "A &bForja Atômica&r não aceita cabo. A energia chega por um &eLaser Endérico&r apontado para ela, e mais lasers fazem o serviço andar.",
+  "",
+  "Dela saem as &bUnidades de Processamento&r e, um dia, os materiais que nenhuma outra máquina sabe fazer.",
+]
+depende = ["laser", "fragmentos"]
+tarefas = ["item oritech:atomic_forge_block", "item oritech:processing_unit"]
+sem_receita = "Forja Atômica"
+premios = ["xp 150", "item minecraft:gold_block 2", "bolsa"]
+forma = "hexagon"
+
+[[q]]
+nome = "extrator"
+ramo = "Laser"
+titulo = "Extrator de Rocha Matriz"
+sub = "Encoste no fundo e insista"
+era = 3
+texto = [
+  "Pedregulhos de minério na superfície marcam um &bnódulo&r exatamente embaixo, na rocha-mãe. O &bExtrator&r, com seus 26 núcleos, senta em cima dele e tira &eminério sem fim&r.",
+  "",
+  "Só se alimenta por laser. É uma mina que não acaba e não pede capacete.",
+]
+depende = ["forja_atomica"]
+tarefas = ["item oritech:deep_drill_block"]
+premios = ["xp 250", "item minecraft:raw_iron_block 16", "dadiva"]
+forma = "gear"
+tamanho = 1.6
+
+# ── Longe demais ──
+[[q]]
+nome = "aumentacao"
+ramo = "Longe demais"
+titulo = "Centro de Aumentação"
+sub = "A carne é fraca. Assine aqui."
+era = 3
+texto = [
+  "Entre na máquina e pesquise melhorias para o &eseu corpo&r: mais vida, mais braço, respirar na água, crescer, encolher. As &bEstações de Pesquisa&r em volta fazem a conta.",
+  "",
+  "Slime, demônio ou gente, ela não pergunta a raça. Só avisa que é para sempre.",
+]
+depende = ["forja_atomica"]
+tarefas = ["item oritech:augment_application_block", "item oritech:simple_augment_station"]
+premios = ["xp 200", "item minecraft:golden_apple 4", "bolsa"]
+
+[[q]]
+nome = "porto"
+ramo = "Longe demais"
+titulo = "Porto de Drones"
+sub = "Correio aéreo do reino"
+era = 3
+texto = [
+  "Dois portos, a pelo menos &e50 blocos&r um do outro, ligados pelo Designador de Alvo. O drone leva a carga e volta sem pedir gorjeta.",
+  "",
+  "O chunk da chegada precisa estar carregado. Carta para terra adormecida não chega.",
+]
+depende = ["forja_atomica"]
+tarefas = ["item oritech:drone_port_block 2"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:ender_pearl 8", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "reator"
+ramo = "Longe demais"
+titulo = "Reator Nuclear"
+sub = "Oritech Inc. não se responsabiliza"
+era = 3
+texto = [
+  "Paredes, varetas, respiros e absorvedores, no formato que você desenhar, até 64 blocos. O &bControlador&r numa parede confere e liga.",
+  "",
+  "Vareta junta de vareta rende mais e esquenta mais. Deixe o calor passar do ponto e o mapa ganha um lago redondo.",
+]
+depende = ["forja_atomica"]
+tarefas = ["item oritech:reactor_controller", "item oritech:reactor_rod 4", "item oritech:reactor_vent 8"]
+premios = ["xp 250", "item minecraft:water_bucket", "bolsa"]
+
+[[q]]
+nome = "acelerador"
+ramo = "Longe demais"
+titulo = "Acelerador de Partículas"
+sub = "Bater duas coisas, com ciência"
+era = 4
+texto = [
+  "Um anel de &bGuias&r e &bMotores&r do tamanho que o terreno deixar. Ponha um item no controlador, deixe a partícula ganhar velocidade e faça duas se encontrarem.",
+  "",
+  "O que sai da batida não existia antes. No fim dessa estrada está o &bpromécio&r, e com ele uma picareta que não quebra nunca.",
+]
+depende = ["reator", "extrator"]
+tarefas = ["item oritech:accelerator_controller", "item oritech:accelerator_ring 16", "item oritech:accelerator_motor 4"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 400", "item minecraft:nether_star", "dadiva"]
+forma = "pentagon"
+tamanho = 1.5
+opcional = true

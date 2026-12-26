@@ -161,6 +161,8 @@ T = {
  'key.ftbchunks.minimap.zoomOut': ('unknown', '', 'minus'),
  'key.nextDestination': ('unknown', '', 'right.bracket'),
  'key.prevDestination': ('unknown', '', 'left.bracket'),
+ 'key.invtweaks_sort_player.desc': ('unknown', '', 'backslash'),
+ 'key.invtweaks_sort_inventory.desc': ('unknown', '', 'grave.accent'),
  'key.unmountVehicle': ('unknown', '', 'backslash'),}
 # o que o pack usava até a 0.15.0 nas ações que mudaram de lugar: quem joga desde então tem estes valores, e eles também contam como "nunca mudou"
 ANTES = {
@@ -183,7 +185,7 @@ if not MOCHILA_EM_B:
 cod = lambda t: t if t.startswith('key.') else 'key.keyboard.' + t
 with open(f'{R}/keybindings.txt', 'w', encoding='utf-8', newline='\n') as f:
     for k, (t, m, _) in T.items(): f.write(f'key_{k}:{cod(t)}:{m}\n')
-with open(f'{R}/options.txt', 'w', encoding='utf-8', newline='\n') as f: f.write('lang:pt_br\ndarkMojangStudiosBackground:true\n')
+with open(f'{R}/options.txt', 'w', encoding='utf-8', newline='\n') as f: f.write('lang:pt_br\ndarkMojangStudiosBackground:true\nrenderDistance:10\nsimulationDistance:8\n')
 if len(sys.argv) > 1:      # só troca o que o jogador nunca mudou (padrão do mod ou padrão antigo do pack)
     p = sys.argv[1]; t = open(p, encoding='utf-8').read(); n = 0; fora = []
     for k, (nova, m, velha) in T.items():

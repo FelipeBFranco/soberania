@@ -197,6 +197,10 @@ Cada jogador pode ter o seu reino. Quem prefere jogar junto entra como **oficial
 
 ## Colono parado? Confira em 10 minutos
 
+**Comece por `/soberania colonos`.** Ele lista, na sua colônia, o que cada um espera de você (e de quem é o pedido), por que
+cada parado está parado, e os lugares onde alguém fica preso no caminho, com as coordenadas. Toda manhã, se houver algo a
+resolver, o dono e os oficiais recebem uma linha de aviso. Se ainda restar dúvida:
+
 1. Olhe o ícone sobre a cabeça dele, a hora e o tempo. De noite ou em invasão, ele não trabalha. Chuva não para ninguém: neste pack os colonos trabalham na chuva.
 2. Abra a **Prancheta** perto da colônia. Pedido em aberto quer dizer que falta item, e não que ele se perdeu.
 3. `/mc citizens info <colônia> <cidadão>` mostra o que ele está fazendo.

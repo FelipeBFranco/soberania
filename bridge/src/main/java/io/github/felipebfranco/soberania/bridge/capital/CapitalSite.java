@@ -13,6 +13,8 @@ public final class CapitalSite {
     private static final int STEP = 192;
     private static final int RINGS = 6;
     private static final int SAMPLES = 5;
+    /** The capital is big enough for a hill to hide between five samples. */
+    private static final int CITY_SAMPLES = 7;
     /** Good enough to stop looking: average distance from the middle height, in blocks. */
     private static final double FLAT = 2.5;
     private static final double WATER_PENALTY = 6;
@@ -27,7 +29,7 @@ public final class CapitalSite {
             for (int x = -ring; x <= ring; x++) {
                 for (int z = -ring; z <= ring; z++) {
                     if (Math.max(Math.abs(x), Math.abs(z)) != ring) continue;
-                    int[] heights = new int[SAMPLES * SAMPLES];
+                    int[] heights = new int[CITY_SAMPLES * CITY_SAMPLES];
                     double score = rate(level, x * STEP, z * STEP, size, heights);
                     if (score < bestScore) {
                         bestScore = score;
@@ -66,9 +68,10 @@ public final class CapitalSite {
         RandomState random = level.getChunkSource().randomState();
         int sea = generator.getSeaLevel();
         int wet = 0;
+        int side = (int) Math.round(Math.sqrt(heights.length));
         for (int i = 0; i < heights.length; i++) {
-            int x = centerX - size / 2 + (i % SAMPLES) * size / (SAMPLES - 1);
-            int z = centerZ - size / 2 + (i / SAMPLES) * size / (SAMPLES - 1);
+            int x = centerX - size / 2 + (i % side) * size / (side - 1);
+            int z = centerZ - size / 2 + (i / side) * size / (side - 1);
             heights[i] = generator.getBaseHeight(x, z, Heightmap.Types.OCEAN_FLOOR_WG, level, random);
             if (heights[i] < sea) wet++;
         }

@@ -9,6 +9,8 @@ import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
+import io.github.felipebfranco.soberania.bridge.nations.Caravans;
+import io.github.felipebfranco.soberania.bridge.nations.Contracts;
 import io.github.felipebfranco.soberania.bridge.nations.KingdomWars;
 import io.github.felipebfranco.soberania.bridge.nations.NationCommand;
 import io.github.felipebfranco.soberania.bridge.nations.NationRules;
@@ -58,6 +60,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Nations.class);
         NeoForge.EVENT_BUS.register(NationCommand.class);
         NeoForge.EVENT_BUS.register(KingdomWars.class);
+        NeoForge.EVENT_BUS.register(Caravans.class);
+        NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);

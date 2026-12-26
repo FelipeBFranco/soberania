@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.nations;
 
 import io.github.felipebfranco.soberania.bridge.nations.core.ColonyDiplomacy;
+import io.github.felipebfranco.soberania.bridge.nations.core.Contract;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.NationWorld;
 import io.github.felipebfranco.soberania.bridge.nations.core.News;
@@ -8,6 +9,7 @@ import io.github.felipebfranco.soberania.bridge.nations.core.Proposal;
 import io.github.felipebfranco.soberania.bridge.nations.core.Raid;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Route;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -33,6 +35,10 @@ public final class NationData extends SavedData {
     public final NationWorld world = new NationWorld();
     public final ColonyDiplomacy diplomacy = new ColonyDiplomacy(world);
     final List<KingdomWar> wars = new ArrayList<>();
+    /** The job each player is doing for a nation. */
+    final Map<UUID, Contract> contracts = new HashMap<>();
+    /** Where each nation's border post stands. */
+    final Map<Integer, BlockPos> posts = new HashMap<>();
     /** Silver kept for players who were away when their war ended. */
     final Map<UUID, Integer> owed = new HashMap<>();
     /** The game day of the last step. */
@@ -96,6 +102,23 @@ public final class NationData extends SavedData {
         }));
         tag.put("routes", list(diplomacy.routes, NationData::saveRoute));
         tag.putInt("next_route", diplomacy.nextRoute);
+        tag.put("contracts", list(contracts.entrySet(), entry -> {
+            CompoundTag out = new CompoundTag();
+            Contract c = entry.getValue();
+            out.putUUID("who", entry.getKey());
+            out.putInt("nation", c.nation);
+            out.putInt("prey", c.prey);
+            out.putInt("coins", c.coins);
+            out.putInt("until", c.until);
+            out.putInt("done", c.done);
+            return out;
+        }));
+        tag.put("posts", list(posts.entrySet(), entry -> {
+            CompoundTag out = new CompoundTag();
+            out.putInt("nation", entry.getKey());
+            out.putLong("pos", entry.getValue().asLong());
+            return out;
+        }));
         tag.put("wars", list(wars, NationData::saveWar));
         tag.put("owed", list(owed.entrySet(), entry -> {
             CompoundTag out = new CompoundTag();
@@ -231,6 +254,12 @@ public final class NationData extends SavedData {
             war.seen[0] = war.seen[1] = KingdomWar.NOT_YET;
             data.wars.add(war);
         });
+        each(tag, "contracts", t -> {
+            Contract contract = new Contract(t.getInt("nation"), t.getInt("prey"), t.getInt("coins"), t.getInt("until"));
+            contract.done = t.getInt("done");
+            data.contracts.put(t.getUUID("who"), contract);
+        });
+        each(tag, "posts", t -> data.posts.put(t.getInt("nation"), BlockPos.of(t.getLong("pos"))));
         each(tag, "owed", t -> data.owed.put(t.getUUID("who"), t.getInt("silver")));
         return data;
     }

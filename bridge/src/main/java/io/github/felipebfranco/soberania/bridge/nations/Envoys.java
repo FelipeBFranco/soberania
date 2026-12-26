@@ -36,7 +36,9 @@ final class Envoys {
             IColony colony = Nations.colony(nation);
             if (colony == null || !(colony.getWorld() instanceof ServerLevel level)) continue;
             BlockPos hall = home(colony);
-            if (level.isPositionEntityTicking(hall)) keep(level, data, nation, colony, hall);
+            if (!level.isPositionEntityTicking(hall)) continue;
+            keep(level, data, nation, colony, hall);
+            Caravans.keep(level, data, nation, hall);
         }
     }
 
@@ -50,7 +52,7 @@ final class Envoys {
         Set<Integer> expected = new HashSet<>();
         for (Nation partner : data.diplomacy.partners(nation)) expected.add(partner.id);
         if (proposal != null) expected.add(proposal.nation());
-        for (SoberaniaNpc npc : level.getEntitiesOfClass(SoberaniaNpc.class, new AABB(hall).inflate(SEARCH), n -> n.host() == nation.id)) {
+        for (SoberaniaNpc npc : level.getEntitiesOfClass(SoberaniaNpc.class, new AABB(hall).inflate(SEARCH), n -> n.host() == nation.id && n.npcId().equals(ENVOY))) {
             // Also catches a second one, should it ever happen.
             if (!expected.remove(npc.nation())) npc.discard();
         }
@@ -71,7 +73,7 @@ final class Envoys {
     }
 
     /** Somewhere to stand in the open, as close to the hall as possible. */
-    private static @Nullable BlockPos spot(ServerLevel level, BlockPos hall) {
+    static @Nullable BlockPos spot(ServerLevel level, BlockPos hall) {
         for (int radius = NEAREST_SPOT; radius <= FARTHEST_SPOT; radius++) {
             for (int step = 0; step < 16; step++) {
                 double angle = Math.PI * 2 * step / 16;

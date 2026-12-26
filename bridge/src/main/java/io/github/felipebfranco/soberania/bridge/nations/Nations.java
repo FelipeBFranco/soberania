@@ -72,6 +72,7 @@ public final class Nations {
         if (server.getTickCount() % COLONY_CHECK_TICKS == 0) {
             syncColonies(server, data);
             Envoys.keep(server, data);
+            Posts.keep(server, data);
         }
     }
 

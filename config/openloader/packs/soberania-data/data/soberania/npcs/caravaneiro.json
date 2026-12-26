@@ -1,0 +1,18 @@
+{
+  "name": "Caravaneiro",
+  "skin": "mercador_de_mapas",
+  "hand": {
+    "id": "minecraft:lead",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Estou só de passagem.",
+      "options": [
+        {
+          "text": "Até logo."
+        }
+      ]
+    }
+  }
+}

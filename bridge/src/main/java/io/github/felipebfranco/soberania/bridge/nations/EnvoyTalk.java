@@ -2,6 +2,7 @@ package io.github.felipebfranco.soberania.bridge.nations;
 
 import com.minecolonies.api.colony.IColony;
 import io.github.felipebfranco.soberania.bridge.nations.core.ColonyDiplomacy;
+import io.github.felipebfranco.soberania.bridge.nations.core.Contract;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Proposal;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
@@ -53,7 +54,8 @@ public final class EnvoyTalk {
         Nation nation = data.world.nations.get(npc.nation());
         Nation host = data.world.nations.get(npc.host());
         IColony colony = host == null ? null : Nations.colony(host);
-        if (nation == null || colony == null) NpcDialogue.showChoices(player, npc, "Estou só de passagem.", List.of());
+        if (nation != null && npc.npcId().equals(Posts.KEEPER)) atPost(player, npc, data, nation);
+        else if (nation == null || colony == null) NpcDialogue.showChoices(player, npc, "Estou só de passagem.", List.of());
         else line.run(new Scene(player, npc, data, nation, host, colony));
     }
 
@@ -153,6 +155,7 @@ public final class EnvoyTalk {
         if (!ready.isEmpty()) choices.add(choice("Receber o que chegou (" + ready.size() + ")", EnvoyTalk::collect));
         choices.add(choice("Mandar uma carga", EnvoyTalk::offerSale));
         choices.add(choice("Encomendar mercadoria", EnvoyTalk::offerPurchase));
+        choices.add(choice("Há trabalho para mim?", EnvoyTalk::work));
         choices.add(choice("Como estamos, " + s.nation.name + " e nós?", EnvoyTalk::standing));
         choices.add(choice("O que se passa no mundo?", EnvoyTalk::world));
         choices.add(choice("Quero encerrar o tratado.", now -> now.say("Assim, sem mais? " + now.nation.ruler + " vai perguntar o motivo.",
@@ -235,6 +238,109 @@ public final class EnvoyTalk {
         s.data.setDirty();
         s.say(robbed ? "Bandidos pegaram a caravana no caminho. Salvamos metade. Sinto muito." : "Conferido e entregue. É bom fazer negócio com quem cumpre.",
             choice("Certo.", EnvoyTalk::start));
+    }
+
+    // Jobs.
+
+    private static void work(Scene s) {
+        work(s.player, s.npc, s.data, s.nation, s.host, new Choice("Voltar.", (player, npc) -> with(player, npc, EnvoyTalk::start)));
+    }
+
+    private static void work(ServerPlayer player, SoberaniaNpc npc, NationData data, Nation nation, @Nullable Nation home, Choice back) {
+        Contract running = Contracts.of(data, player);
+        if (running != null && running.nation == nation.id && running.isDone()) {
+            Contracts.settle(data, player, nation, home);
+            NpcDialogue.showChoices(player, npc, "Já me contaram. As estradas estão mais quietas. " + coins(nation, running.coins) + ", como combinado.", List.of(back));
+        } else if (running != null) {
+            Nation other = data.world.nations.get(running.nation);
+            NpcDialogue.showChoices(player, npc, "Você já tem trabalho" + (other == nation ? " conosco" : " com " + other.name) + ": " + Contracts.describe(running)
+                + ". Fez " + running.done + ", e o prazo é de " + days(Math.max(1, running.until - data.world.day)) + ".", List.of(back));
+        } else {
+            Contract offer = Contract.today(data.world, nation);
+            NpcDialogue.showChoices(player, npc, "As estradas de " + nation.name + " andam perigosas. Pagamos " + coins(nation, offer.coins) + " por " + Contracts.describe(offer)
+                    + ", em qualquer lugar do mundo. O prazo é de " + days(Contract.DAYS) + ". Quem caçar perto de você ajuda.",
+                List.of(new Choice("Aceito.", (p, n) -> {
+                    if (Contracts.of(data, p) == null) Contracts.accept(data, p, offer);
+                    NpcDialogue.showChoices(p, n, "Boa caçada. Volte aqui, ou fale com qualquer pessoa nossa.", List.of(BYE));
+                }), back));
+        }
+    }
+
+    // The border post.
+
+    /** The keeper deals with anyone, but buys loads only from who governs a colony with a treaty: carried in person, they pay better. */
+    private static void atPost(ServerPlayer player, SoberaniaNpc npc, NationData data, Nation nation) {
+        Nation home = homeOf(player, data);
+        Relation relation = home == null ? null : data.world.between(home, nation);
+        if (relation != null && (relation.opinion() <= -30 || relation.state == Relation.State.WAR)) {
+            NpcDialogue.showChoices(player, npc, "Você tem coragem de aparecer aqui, sendo de " + home.name + ". Dê meia-volta.", List.of());
+            return;
+        }
+        Choice back = new Choice("Voltar.", EnvoyTalk::open);
+        List<Choice> choices = new ArrayList<>();
+        if (relation != null && ColonyDiplomacy.hasTreaty(relation)) {
+            int price = carriedPrice(data, nation);
+            choices.add(new Choice("Trouxe uma carga: " + ColonyDiplomacy.LOAD + " de " + name(nation.needs) + ", por " + coins(nation, price), (p, n) -> carry(p, n, nation.id, nation.needs, price)));
+            int cost = data.diplomacy.price(nation, nation.makes, false);
+            choices.add(new Choice("Levar " + ColonyDiplomacy.LOAD + " de " + name(nation.makes) + ", por " + coins(nation, cost), (p, n) -> pickUp(p, n, nation.id, nation.makes, cost)));
+        }
+        choices.add(new Choice("Há trabalho para mim?", (p, n) -> work(p, n, data, nation, home, back)));
+        choices.add(new Choice("Que terra é esta?", (p, n) -> NpcDialogue.showChoices(p, n, "É " + nation.name + ", do " + NationRules.culture(nation.culture).people() + ". Quem reina é "
+            + nation.ruler + ", da " + nation.house + ". Aqui se faz " + name(nation.makes) + ", e falta " + name(nation.needs) + ".", List.of(back))));
+        choices.add(BYE);
+        NpcDialogue.showChoices(player, npc, home == null ? "Viajante? O fogo é de todos. Negócio de carga é só com quem governa uma terra com tratado."
+            : relation != null && ColonyDiplomacy.hasTreaty(relation) ? "Gente de " + home.name + "! Sente. A estrada cansa." : "De " + home.name + ", não é? Ainda não temos tratado, mas o fogo é de todos.", choices);
+    }
+
+    private static @Nullable Nation homeOf(ServerPlayer player, NationData data) {
+        for (Nation nation : data.world.nations.values()) {
+            IColony colony = nation.isPlayer() ? Nations.colony(nation) : null;
+            if (colony != null && Nations.governs(player, colony)) return nation;
+        }
+        return null;
+    }
+
+    /** No caravan to pay and no bandits: a quarter more. */
+    private static int carriedPrice(NationData data, Nation nation) {
+        return (int) Math.ceil(data.diplomacy.price(nation, nation.needs, true) * 1.25);
+    }
+
+    private static void carry(ServerPlayer player, SoberaniaNpc npc, int nationId, String item, int price) {
+        NationData data = NationData.of(player.server);
+        Nation nation = data.world.nations.get(nationId);
+        Nation home = homeOf(player, data);
+        if (nation == null || home == null || !item.equals(nation.needs) || price != carriedPrice(data, nation)) {
+            open(player, npc);
+            return;
+        }
+        Item goods = item(item);
+        if (!take(player, stack -> stack.is(goods), ColonyDiplomacy.LOAD)) {
+            NpcDialogue.showChoices(player, npc, "Conte de novo. Preciso de " + ColonyDiplomacy.LOAD + " de " + name(item) + ".", List.of(BYE));
+            return;
+        }
+        for (int left = price; left > 0; left -= 64) ItemHandlerHelper.giveItemToPlayer(player, NationCoin.of(nation, Math.min(left, 64)));
+        data.world.between(home, nation).remember("trouxe a carga em pessoa", 8, data.world.day + 20);
+        data.world.changeNeeds(nation, new java.util.Random());
+        data.setDirty();
+        NpcDialogue.showChoices(player, npc, "Veio até aqui com isso nas costas? Vou contar a " + nation.ruler + ".", List.of(BYE));
+    }
+
+    private static void pickUp(ServerPlayer player, SoberaniaNpc npc, int nationId, String item, int cost) {
+        NationData data = NationData.of(player.server);
+        Nation nation = data.world.nations.get(nationId);
+        if (nation == null || !item.equals(nation.makes) || cost != data.diplomacy.price(nation, item, false)) {
+            open(player, npc);
+            return;
+        }
+        if (!take(player, stack -> NationCoin.is(stack, nationId), cost)) {
+            NpcDialogue.showChoices(player, npc, "Só aceito " + nation.coins + ", a nossa moeda.", List.of(BYE));
+            return;
+        }
+        ItemStack goods = new ItemStack(item(item));
+        for (int left = ColonyDiplomacy.LOAD; left > 0; left -= goods.getMaxStackSize()) {
+            ItemHandlerHelper.giveItemToPlayer(player, goods.copyWithCount(Math.min(left, goods.getMaxStackSize())));
+        }
+        NpcDialogue.showChoices(player, npc, "Bem embalado. Cuidado com a ponte.", List.of(BYE));
     }
 
     private static void standing(Scene s) {

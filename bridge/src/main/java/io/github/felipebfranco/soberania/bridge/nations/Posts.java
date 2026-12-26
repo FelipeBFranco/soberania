@@ -20,7 +20,6 @@ import net.minecraft.world.level.block.FenceGateBlock;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.Heightmap;
-import net.minecraft.world.phys.AABB;
 
 import java.util.Map;
 
@@ -121,6 +120,10 @@ final class Posts {
             BlockState state = level.getBlockState(pos);
             if (!state.isAir()) level.setBlock(pos, Block.updateFromNeighbourShapes(state, level, pos), FLAGS);
         }
+        greet(level, nation, site);
+    }
+
+    private static void greet(ServerLevel level, Nation nation, BlockPos site) {
         SoberaniaNpc keeper = SoberaniaContent.NPC.get().create(level);
         if (keeper == null) return;
         keeper.represent(KEEPER, nation.id, 0, "Posto de " + nation.name);
@@ -196,16 +199,5 @@ final class Posts {
             case BLACK -> Blocks.BLACK_WOOL;
             default -> Blocks.WHITE_WOOL;
         };
-    }
-
-    /** The keeper comes back if something took them away, as long as the post is loaded. */
-    static void tend(ServerLevel level, NationData data) {
-        data.posts.forEach((id, site) -> {
-            Nation nation = data.world.nations.get(id);
-            if (!level.isPositionEntityTicking(site)) return;
-            var keepers = level.getEntitiesOfClass(SoberaniaNpc.class, new AABB(site).inflate(24), n -> n.npcId().equals(KEEPER) && n.nation() == id);
-            // A fallen house leaves an empty camp behind.
-            if (nation == null) keepers.forEach(SoberaniaNpc::discard);
-        });
     }
 }

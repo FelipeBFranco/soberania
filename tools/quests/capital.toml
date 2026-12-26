@@ -14,7 +14,7 @@ ramo = "A cidade"
 titulo = "Portão aberto"
 sub = "Você acordou no lugar certo"
 texto = [
-  "Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro.",
+  "Este mundo tem uma &bcapital&r, a da &bTecnocracia Stifler&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro.",
   "",
   "Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância.",
   "",
@@ -28,7 +28,7 @@ forma = "gear"
 [[q]]
 nome = "gente"
 ramo = "A cidade"
-titulo = "Dez rostos"
+titulo = "Doze rostos"
 sub = "Bom dia não custa moeda"
 texto = [
   "Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado.",
@@ -86,69 +86,105 @@ premios = ["xp 30"]
 opcional = true
 
 [[q]]
+nome = "corte"
+ramo = "A corte"
+titulo = "A corte de Nero"
+sub = "O trono não gira mais"
+texto = [
+  "Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo.",
+  "",
+  "A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente.",
+  "",
+  "Pergunte ao Imperador pelas outras três bandeiras: o &bConcílio de Velaris&r, os &bClãs de Drakmor&r e a &bLiga de Ouro de Sarvessa&r. Um dia elas batem na sua porta, e é bom saber quem é.",
+]
+depende = ["chegada"]
+tarefas = ["marcar Fui apresentado à corte"]
+premios = ["xp 20"]
+opcional = true
+icone = "create:wrench"
+
+[[q]]
+nome = "governo"
+ramo = "A corte"
+titulo = "O nome na porta"
+sub = "O carimbo é por sua conta"
+texto = [
+  "Fundou a colônia? Escolha o que ela é: &breino&r, &bimpério&r, &bteocracia&r ou &btecnocracia&r. O seu título vem junto, de Rainha a Grão-Engenheiro.",
+  "",
+  "É só o nome: nenhum governo é mais forte que o outro. Se você não escolher, fica reino.",
+  "",
+  "&7Dica: a lista aparece no chat quando você funda a colônia.&r Fechou sem ler? Digite &e/soberania governo&r ou fale com o Imperador.",
+]
+depende = ["corte"]
+tarefas = ["marcar Escolhi o meu governo"]
+premios = ["xp 30"]
+opcional = true
+icone = "minecraft:white_banner"
+
+[[q]]
 nome = "estrada"
-ramo = "A serviço do rei"
+ramo = "A serviço do Imperador"
 titulo = "A estrada é de todos"
 sub = "Dez a menos na noite"
 texto = [
-  "O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho.",
+  "O &bImperador Nero&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho. Não precisa se ajoelhar: atrasa a produção.",
   "",
   "O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem.",
 ]
 depende = ["chegada"]
-tarefas = ["avanco soberania:rei/1_estrada | Cumprir a missão do rei"]
+tarefas = ["avanco soberania:rei/1_estrada | Cumprir a missão do Imperador"]
 premios = ["xp 60"]
 opcional = true
 
 [[q]]
 nome = "celeiro"
-ramo = "A serviço do rei"
+ramo = "A serviço do Imperador"
 titulo = "Celeiro vazio"
 sub = "Pão agora, telhado depois"
-texto = ["Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."]
+texto = ["Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O Imperador recebe bem quem chega com comida."]
 depende = ["estrada"]
-tarefas = ["avanco soberania:rei/2_celeiro | Cumprir a missão do rei"]
+tarefas = ["avanco soberania:rei/2_celeiro | Cumprir a missão do Imperador"]
 premios = ["xp 60"]
 opcional = true
 
 [[q]]
 nome = "vizinhos"
-ramo = "A serviço do rei"
+ramo = "A serviço do Imperador"
 titulo = "Os vizinhos"
 sub = "Siga o X"
 texto = [
-  "O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar.",
+  "O Imperador marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar.",
   "",
   "&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r",
 ]
 depende = ["celeiro"]
-tarefas = ["avanco soberania:rei/3_vizinhos | Cumprir a missão do rei"]
+tarefas = ["avanco soberania:rei/3_vizinhos | Cumprir a missão do Imperador"]
 premios = ["xp 80"]
 opcional = true
 
 [[q]]
 nome = "terra"
-ramo = "A serviço do rei"
+ramo = "A serviço do Imperador"
 titulo = "Terra própria"
 sub = "Um vizinho, não um criado"
 texto = ["Funde a sua colônia fora dos muros. É a mesma Prefeitura que a Era 0 pede: quem já fundou só precisa voltar e contar."]
 depende = ["vizinhos"]
-tarefas = ["avanco soberania:rei/4_terra | Cumprir a missão do rei"]
+tarefas = ["avanco soberania:rei/4_terra | Cumprir a missão do Imperador"]
 premios = ["xp 100"]
 opcional = true
 
 [[q]]
 nome = "estandarte"
-ramo = "A serviço do rei"
+ramo = "A serviço do Imperador"
 titulo = "O estandarte cinza"
-sub = "Dois reinos nesta estrada"
+sub = "Dois governos nesta estrada"
 texto = [
   "Um posto de saqueadores perto demais. Chegue até ele e derrube oito.",
   "",
   "&7Dica: escudo levantado para flecha de besta. E não mate o capitão deles perto da sua vila sem estar pronto para uma invasão.&r",
 ]
 depende = ["terra"]
-tarefas = ["avanco soberania:rei/5_estandarte | Cumprir a missão do rei"]
+tarefas = ["avanco soberania:rei/5_estandarte | Cumprir a missão do Imperador"]
 premios = ["xp 150", "trouxa"]
 opcional = true
 forma = "gear"

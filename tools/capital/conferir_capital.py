@@ -5,7 +5,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI); sys
 from comum import *
 
 G, L = 6, 160
-NPCS = ['rei', 'capitao', 'guilda', 'cambista', 'ferreiro', 'padeiro', 'alquimista', 'mercador_de_mapas', 'sacerdote', 'taverneiro']
+NPCS = ['rei', 'capitao', 'guilda', 'cambista', 'ferreiro', 'padeiro', 'alquimista', 'mercador_de_mapas', 'sacerdote', 'taverneiro', 'engenheiro', 'mago_da_corte']
 MARCA = 'soberania:marcador'
 PROIBIDO = ('structurize:', 'minecolonies:', 'byzantine', 'stylecolonies', 'tensura', 'minecraft:tnt', 'minecraft:spawner', 'minecraft:trial_spawner', 'command_block', 'structure_block', 'structure_void', 'jigsaw',
             'barrier', 'portal', 'minecraft:lava', 'minecraft:fire', 'minecraft:bedrock', 'beacon', 'gold_block', 'diamond_block', 'emerald_block', 'netherite_block', 'iron_block', 'lapis_block', 'minecraft:vault', 'dragon_egg')
@@ -70,7 +70,7 @@ def main():
     impl = [c for c, s in grade.items() if s.startswith('minecraft:') and any(k in partir(s)[0] for k in TEM_BE) and 'potted' not in s and not partir(s)[0].endswith('barrel_deco')]
     total = len(set(impl) | set(pos)); linha(total < 3000, 'block entities no mundo: %d (%d com dados no arquivo; %d criados pelo próprio bloco, como baú e cama)' % (total, len(bes), len(set(impl) - set(pos))))
     # marcadores
-    m = {t['npc']: c for c, t in pos.items() if t['Id'] == MARCA}; linha(sorted(m) == sorted(NPCS + ['capital']) and cont[MARCA] == 11, '10 NPCs + capital: %d marcadores' % len(m))
+    m = {t['npc']: c for c, t in pos.items() if t['Id'] == MARCA}; linha(sorted(m) == sorted(NPCS + ['capital']) and cont[MARCA] == len(NPCS) + 1, '%d NPCs + capital: %d marcadores' % (len(NPCS), len(m)))
     linha(m.get('capital') == (80, G + 1, 80), 'marcador da capital no centro da praça', m.get('capital'))
     v = caminhar(est, [(80, G + 1, 80)], dentro)
     for n in NPCS:

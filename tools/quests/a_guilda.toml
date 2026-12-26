@@ -85,7 +85,7 @@ sub = "O quadro inteiro olha para você"
 texto = [
   "Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira.",
   "",
-  "O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura.",
+  "O reino ganha com isso: agora, quando a Tecnocracia tem um problema grande, é na sua porta que ela bate.",
 ]
 depende = ["contrato_b"]
 tarefas = ["exp_guilda 1001"]
@@ -144,7 +144,7 @@ ramo = "Os anões"
 titulo = "Freguês da casa"
 sub = "O quarto pedido vem com café"
 texto = [
-  "Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei.",
+  "Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do Imperador.",
 ]
 depende = ["anao"]
 tarefas = ["encomenda"]

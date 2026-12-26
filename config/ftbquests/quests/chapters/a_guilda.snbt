@@ -183,7 +183,7 @@
 			description: [
 				"Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira."
 				""
-				"O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura."
+				"O reino ganha com isso: agora, quando a Tecnocracia tem um problema grande, é na sua porta que ela bate."
 			]
 			id: "3500000001006000"
 			rewards: [
@@ -327,7 +327,7 @@
 		{
 			dependencies: ["3500000001009000"]
 			description: [
-				"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei."
+				"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do Imperador."
 			]
 			id: "350000000100A000"
 			rewards: [

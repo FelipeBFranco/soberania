@@ -155,30 +155,57 @@ item no corpo ou no inventário.
 
 ## A Capital
 
-Em mundo novo, você nasce na praça da **Capital**, a cidade do Rei Aldemar. Lá dentro não nasce monstro, ninguém se fere em
-briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir nem quebrar.
+Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero. Lá dentro não
+nasce monstro, ninguém se fere em briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir
+nem quebrar.
 
 - **Falar com alguém:** botão direito. Escolha a resposta com o mouse ou com os números do teclado.
-- **Rei Aldemar**, no castelo ao norte da praça: cinco missões que levam da primeira espada até a sua própria colônia. São
+- **Imperador Nero**, no castelo ao norte da praça: cinco missões que levam da primeira espada até a sua própria colônia. São
   opcionais. Volte a ele para entregar cada uma.
+- **Otto Rendel** e **Lúcio Arcano**, na sala do trono: o conselheiro engenheiro e o mago da corte. Um explica por onde começar com
+  máquinas; o outro, com magia e com o despertar.
+- **General Valka Ferraz**, no caminho do castelo: cuida da muralha e dos portões, e vende flechas, escudo e armadura de ferro.
 - **Mestra Odila**, na casa da guilda: registro de aventureiro e quadro de **contratos**, pagos em moedas.
 - **Caio das Rotas**, na praça: vende o caminho até vilas, torres e ruínas. O lugar aparece com um X no mapa que ele entrega
   e como ponto no seu minimapa. Se ele não achar nada por perto, não cobra.
 - **Cambista**, na praça: troca moedas. **10 bronzes = 1 prata, 25 pratas = 1 ouro, 10 ouros = 1 estelar.** Para juntar
   moedas pequenas numa grande, ele fica com uma a mais. Desfazer é de graça.
-- **Ferreiro, padeiro, alquimista, sacerdote e taverneiro** vendem o básico do ofício. Eles não compram: moeda vem de missão,
+- **Ferreiro, padeiro, alquimista e taverneira** vendem o básico do ofício. Eles não compram: moeda vem de missão,
   contrato e aventura.
 - **Perdeu-se?** `/soberania capital onde` diz a posição da cidade.
 
 **A sua colônia** precisa ficar a pelo menos 250 blocos do ponto onde se nasce. Conte uns 300 a partir da praça.
+
+### O seu governo
+
+Quando você funda a colônia, o chat pergunta como você quer governar. Clique no título que preferir. Dá para mudar depois com
+`/soberania governo` ou falando com o Imperador Nero.
+
+| Governo | Títulos |
+|---|---|
+| **Reino** (se você não escolher) | Rei, Rainha |
+| **Império** | Imperador, Imperatriz |
+| **Teocracia** | Sumo Sacerdote, Suma Sacerdotisa |
+| **Tecnocracia** | Grão-Engenheiro, Grã-Engenheira |
+
+É só o nome: nenhum é mais forte que o outro. Só quem fundou a colônia escolhe. O título aparece nas notícias do mundo, e os
+emissários passam a usá-lo. Neste guia, "reino" quer dizer a sua colônia, seja qual for o governo.
+
+### Mundo antigo
 
 Mundo criado antes da 0.17 não ganha a cidade sozinho. Quem tem comandos liberados pode erguer uma com
 `/soberania capital fundar`; faça uma cópia do mundo antes.
 
 ## O mundo em volta
 
-Outras nações vivem longe da sua: casam, brigam, enriquecem e caem, você participando ou não. As notícias chegam pelo chat, com a
-marca **[Mundo]**. Para ver todas, digite `/soberania mundo` ou pergunte ao rei, ao cambista ou ao Caio das Rotas.
+Além da Tecnocracia Stifler, há três nações, todas longe da sua terra e nenhuma muito amiga das outras:
+
+- **Concílio de Velaris:** magos. Votam até a cor da cortina, e costumam cumprir o que assinam.
+- **Clãs de Drakmor:** bárbaros. São os mais rápidos a mandar um exército.
+- **Liga de Ouro de Sarvessa:** mercadores. Preferem comprar você a brigar com você.
+
+Elas casam, brigam, enriquecem e trocam de governante, você participando ou não. As notícias chegam pelo chat, com a marca
+**[Mundo]**. Para ver todas, digite `/soberania mundo` ou pergunte ao Imperador ou ao Caio das Rotas.
 
 - **Emissário:** quando a sua colônia cresce, uma nação manda alguém até a **Prefeitura**. Ele propõe comércio, aliança, tributo
   ou paz. Quem responde é o dono da colônia ou um oficial. Sem resposta em três dias, ele vai embora, e a corte dele não gosta.
@@ -227,8 +254,8 @@ Cada jogador pode ter o seu reino. Quem prefere jogar junto entra como **oficial
 - **Sua terra é sua.** Quem não é da colônia não constrói, não quebra, não abre baú e não reivindica o terreno dela. Explosão não tira bloco.
 - **Em casa ninguém bate em você.** Dentro da própria colônia, jogador de fora só fere você em guerra. Na Capital, ninguém fere ninguém.
 - **Ninguém é atacado dormindo.** Invasão só acontece com o dono ou um oficial conectado.
-- **Moradores atendem todo mundo.** Várias pessoas podem falar e comprar com o mesmo mercador ao mesmo tempo. As missões do rei
-  são de cada um, e a morte de um monstro conta para quem estiver a até 32 blocos.
+- **Moradores atendem todo mundo.** Várias pessoas podem falar e comprar com o mesmo mercador ao mesmo tempo. As missões do
+  Imperador são de cada um, e a morte de um monstro conta para quem estiver a até 32 blocos.
 - **Guerra entre reinos** só com o aceite dos dois: `/soberania guerra desafiar <pratas> <reino>`. Cada lado aposta a mesma prata. Cada
   adversário derrotado fora da Capital vale um ponto. Vence quem fizer 7 ou estiver na frente em 15 minutos, e leva tudo. Nada quebra e
   ninguém perde item: quem cai acorda na própria Prefeitura.

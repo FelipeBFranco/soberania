@@ -3159,6 +3159,15 @@
     "marcar Peguei um contrato": 1
    }
   },
+  "corte": {
+   "n": 11,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Fui apresentado à corte": 1
+   }
+  },
   "estandarte": {
    "n": 10,
    "p": {
@@ -3186,6 +3195,15 @@
    },
    "t": {
     "marcar Conversei com os moradores": 1
+   }
+  },
+  "governo": {
+   "n": 12,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Escolhi o meu governo": 1
    }
   },
   "mapas": {

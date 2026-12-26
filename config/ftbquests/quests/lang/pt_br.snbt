@@ -14,6 +14,17 @@
 	chapter.3000000000000000.title: "Caça e Rank"
 	chapter.3100000000000000.title: "Nomes e Súditos"
 	chapter.3200000000000000.title: "O Caminho da Raça"
+	chapter.3300000000000000.title: "Como Funciona"
+	chapter.3400000000000000.title: "Forja Mágica"
+	chapter.3500000000000000.title: "A Guilda"
+	chapter.3600000000000000.title: "Escola de Habilidades"
+	chapter.3700000000000000.title: "Espíritos e Labirinto"
+	chapter.3800000000000000.title: "Grandes Caçadas I"
+	chapter.3900000000000000.title: "Semente e Ovo"
+	chapter.3A00000000000000.title: "Inferno e Grandes Caçadas II"
+	chapter.3B00000000000000.title: "Soberano"
+	chapter.3C00000000000000.title: "Outras Vidas"
+	chapter.3F00000000000000.title: "A Coroa"
 	chapter_group.0A000000000000E1.title: "Eras"
 	chapter_group.0A000000000000E2.title: "Pilares"
 	chapter_group.0A000000000000E3.title: "Ajuda"
@@ -4117,6 +4128,1554 @@
 	]
 	quest.3200000001018000.quest_subtitle: "Pede desculpa depois"
 	quest.3200000001018000.title: "Homem-Fera"
+	quest.3300000001001000.quest_desc: [
+		"Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, feito alcançado."
+		""
+		"Três coisas não: &bRaça&r, &bhabilidade&r e &bdespertar&r. Nessas, abra a quest e &eclique no ícone da tarefa&r. Se você já tem o que ela pede, ela se completa na hora."
+		""
+		"&7Dica: quest de raça ou de habilidade que parece travada quase sempre está só esperando o clique.&r"
+	]
+	quest.3300000001001000.quest_subtitle: "Ele confere, mas quer ser perguntado"
+	quest.3300000001001000.title: "O livro não adivinha"
+	quest.3300000001002000.quest_desc: [
+		"Todo ser vivo daqui tem uma letra, e a letra sai do EP máximo:"
+		""
+		"- &bD&r com mil, &bC&r com três mil, &bB&r com seis mil"
+		"- &bA&r com dez mil, &bEspecial A&r com cem mil"
+		"- &bS&r com quatrocentos mil, &bEspecial S&r com oitocentos mil"
+		""
+		"Repare no buraco entre A e Especial A. É lá que mora a maior parte da sua vida."
+	]
+	quest.3300000001002000.quest_subtitle: "Letras que decidem quem corre de quem"
+	quest.3300000001002000.title: "A tabela do medo"
+	quest.3300000001003000.quest_desc: [
+		"Cristal mágico é o que sobra de um monstro, e a qualidade segue o tamanho dele: &bmédio&r a partir de &e3.000 EP&r, &balto&r a partir de &e9.000&r."
+		""
+		"Boa parte das travas do reino pede cristal: Peça de Mestre, Sigilo Arcano, Coração do Reino. Quando a oficina parar por falta de um, o remédio é uma caçada um degrau acima."
+		""
+		"Guarde um cristal médio para provar que entendeu."
+	]
+	quest.3300000001003000.quest_subtitle: "O monstro paga conforme o que era"
+	quest.3300000001003000.title: "A bolsa de cristais"
+	quest.3300000001004000.quest_desc: [
+		"Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra, gasta energia à toa e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar."
+		""
+		"Enquanto aprende, cada tentativa custa bem mais do que vai custar depois. Treine num lugar calmo."
+		""
+		"Aprenda uma habilidade qualquer até o fim."
+		""
+		"&7Dica: o menu de habilidades mostra o ponto em que cada uma está.&r"
+	]
+	quest.3300000001004000.quest_subtitle: "Entre a teoria e a prática cabe muita queimadura"
+	quest.3300000001004000.title: "Aprender não é saber"
+	quest.3300000001005000.quest_desc: [
+		"&bResistência&r se aprende sentindo na pele. Levar dano de um tipo ensina a aguentar aquele tipo, desde que a pancada seja boa: arranhão não conta."
+		""
+		"Veneno, paralisia e corrosão são as fáceis. Calor, frio e elementos pedem mais. Ataque físico e magia são teimosia de anos."
+		""
+		"Resistência corta o dano pela metade. &bAnulação&r, que vem muito depois, corta inteiro."
+		""
+		"&7Dica: tomar muitos golpes fracos ensina menos que alguns fortes. Leve comida e alguém que saiba a hora de te puxar.&r"
+	]
+	quest.3300000001005000.quest_subtitle: "O que não te mata vira currículo"
+	quest.3300000001005000.title: "Apanhar com método"
+	quest.3300000001006000.quest_desc: [
+		"Quando um súdito seu mata, as quests de &bcaçar&r contam como se fosse você. Pode ficar atrás da linha sem culpa."
+		""
+		"O que ele não faz por você é o que pede a sua própria presença: entrar numa dimensão, rezar, evoluir, despertar."
+		""
+		"Um rei que só luta sozinho é um aventureiro com muito imposto a cobrar."
+	]
+	quest.3300000001006000.quest_subtitle: "Quem manda também leva crédito"
+	quest.3300000001006000.title: "A conta do exército"
+	quest.3400000001001000.quest_desc: [
+		"Fornalha comum derrete ferro. Para misturar metal com magia o reino precisa do &bForno&r do Tensura."
+		""
+		"Neste mundo ele pede uma &6Peça de Mestre&r, um Lingote de Netherite, dois caldeirões, um alto-forno e quatro obsidianas. O Ferreiro da colônia já fez a parte difícil."
+		""
+		"Tudo neste capítulo sai daqui, e termina com a sua cidade mais segura do que começou."
+		""
+		"&7Dica: ele queima o mesmo combustível de uma fornalha.&r"
+	]
+	quest.3400000001001000.quest_subtitle: "Mais quente que discussão de sucessão"
+	quest.3400000001001000.title: "&6O Forno de fusão&r"
+	quest.3400000001002000.quest_desc: [
+		"Magicules parados por tempo demais viram pedra. O &bMinério Mágico&r fica no subsolo e solta &bFragmentos&r."
+		""
+		"Ele é o tempero de tudo: quanto mais fragmento entra na mistura, mais mágico sai o metal. Volte da mina com pilhas, não com punhados."
+	]
+	quest.3400000001002000.quest_subtitle: "O chão também sonha"
+	quest.3400000001002000.title: "Pedra que brilha de volta"
+	quest.3400000001003000.quest_desc: [
+		"Derreta &eferro&r e &efragmentos de minério mágico&r no mesmo Forno. A proporção decide o resultado: bastante ferro e pouco fragmento dá &bMagipedra Inferior&r."
+		""
+		"É o aço de entrada: serve de lâmina, de armadura e de miolo para pedra mágica."
+		""
+		"&7Dica: o Forno mostra as duas quantidades lado a lado. Confira antes de despejar.&r"
+	]
+	quest.3400000001003000.quest_subtitle: "Ferro com segundas intenções"
+	quest.3400000001003000.title: "Magipedra Inferior"
+	quest.3400000001004000.quest_desc: [
+		"Inverta a conta: três vezes mais fragmento que ferro. Sai a &bMagipedra Superior&r, a liga que os bons ferreiros usam quando o cliente pretende voltar vivo."
+		""
+		"Quem mora perto de uma aldeia de anões pode comprar os esquemas dela com moeda de ouro."
+	]
+	quest.3400000001004000.quest_subtitle: "Agora o ferro é coadjuvante"
+	quest.3400000001004000.title: "Magipedra Superior"
+	quest.3400000001005000.quest_desc: [
+		"Só fragmento, muito fragmento, e nada mais. A &bMagipedra Pura&r é magia que aceitou ficar parada."
+		""
+		"Ela abre o motor que protege a cidade, a sela que doma fera grande e, bem mais tarde, a coroa."
+	]
+	quest.3400000001005000.quest_subtitle: "Nenhum ferro foi convidado"
+	quest.3400000001005000.title: "&6Magipedra Pura&r"
+	quest.3400000001006000.quest_desc: [
+		"&bPrata&r é macia, bonita e metade do caminho para o Mithril. Derreta o minério e guarde os lingotes: os próximos fornos cobram por eles."
+	]
+	quest.3400000001006000.quest_subtitle: "Serve para sopa e para sustos"
+	quest.3400000001006000.title: "Talher de lobisomem"
+	quest.3400000001007000.quest_desc: [
+		"Prata e fragmentos no Forno dão &bMithril&r. Se o Forno reclamar de espaço, faça em duas levas."
+		""
+		"É também o metal dos dois fornos que vêm depois. Guarde quatro lingotes antes de sonhar com espada."
+	]
+	quest.3400000001007000.quest_subtitle: "Leve como promessa, duro como dívida"
+	quest.3400000001007000.title: "Mithril"
+	quest.3400000001008000.quest_desc: [
+		"Quatro Lingotes de Mithril, dois de Netherite e dois caldeirões em volta do Forno que você já tem. O novo carrega &eo dobro&r."
+		""
+		"&7Dica: o Forno velho vira ingrediente. Esvazie antes.&r"
+	]
+	quest.3400000001008000.quest_subtitle: "Cabe o dobro de ambição"
+	quest.3400000001008000.title: "Forno de Mithril"
+	quest.3400000001009000.quest_desc: [
+		"A mesma receita do Mithril, com &eouro&r no lugar da prata. O &bOricalco&r é pesado, cor de pôr do sol, e as armas dele crescem melhor que quase todas."
+	]
+	quest.3400000001009000.quest_subtitle: "O ouro finalmente serve para alguma coisa"
+	quest.3400000001009000.title: "Oricalco"
+	quest.340000000100A000.quest_desc: [
+		"Último forno da linha, com &equatro vezes&r a capacidade do primeiro. Leva quatro Lingotes de Oricalco em volta do Forno de Mithril, mais Netherite e caldeirões."
+		""
+		"Quem equipa um exército inteiro precisa dele. Quem equipa só a si mesmo tem pressa ou vaidade, e as duas valem."
+	]
+	quest.340000000100A000.quest_subtitle: "O fogo já não cabe na casa"
+	quest.340000000100A000.title: "Forno de Oricalco"
+	quest.340000000100B000.quest_desc: [
+		"O metal sai do Forno; a peça sai da &bBancada de Ferraria&r. Bancada de trabalho, mesa de ferraria, duas tábuas e dois papéis."
+		""
+		"Ela só faz o que você sabe fazer, e saber vem de &bEsquemas&r."
+	]
+	quest.340000000100B000.quest_subtitle: "Papel, martelo e uma boa desculpa"
+	quest.340000000100B000.title: "Bancada de Ferraria"
+	quest.340000000100C000.quest_desc: [
+		"Segure um &bEsquema&r e &euse&r: a receita fica na sua cabeça para sempre."
+		""
+		"Metal novo costuma vir com o esquema do equipamento dele: a cada metal que você obtém pela primeira vez, confira o inventário. O resto se compra de ferreiros anões ou aparece em baús."
+	]
+	quest.340000000100C000.quest_subtitle: "Alguém já errou por você"
+	quest.340000000100C000.title: "O primeiro esquema"
+	quest.340000000100D000.quest_desc: [
+		"Magipedra Inferior e Cristal Mágico de Baixa Qualidade, na Bancada de Ferraria. A &bPedra Mágica&r é o coração de cajado, núcleo e botina voadora."
+		""
+		"Faça duas. A segunda some mais rápido do que você imagina."
+		""
+		"&7Veja antes: Magipedra Inferior.&r"
+	]
+	quest.340000000100D000.quest_subtitle: "O miolo de quase tudo"
+	quest.340000000100D000.title: "Pedra Mágica"
+	quest.340000000100E000.quest_desc: [
+		"Arma de metal mágico &bcresce&r. A cada morte ela guarda um pouco do EP da vítima, e com o bastante muda de metal na sua mão: a Inferior vira Superior, a Superior vira Pura."
+		""
+		"Tenha uma &eEspada Longa de Magipedra Superior&r, forjada ou criada desde pequena."
+		""
+		"&7Veja antes: Magipedra Superior.&r"
+		""
+		"&7Dica: trocar de arma toda semana é começar do zero toda semana.&r"
+	]
+	quest.340000000100E000.quest_subtitle: "Ela também sobe de rank"
+	quest.340000000100E000.title: "Aço que tem fome"
+	quest.340000000100F000.quest_desc: [
+		"Não adianta procurar a mistura de &bAdamantita&r: não achamos nenhuma. O caminho é uma arma ou armadura de Magipedra Pura ou de Mithril que já matou o suficiente para virar outra coisa."
+		""
+		"São centenas de milhares de EP bebidos pela mesma peça. Dê um nome a ela; vocês vão passar muito tempo juntos."
+		""
+		"&7Veja antes: Magipedra Pura.&r"
+		""
+		"&7Dica: o Oricalco pula este degrau e cresce direto para o Metal Divino, lá no capítulo Soberano.&r"
+	]
+	quest.340000000100F000.quest_subtitle: "Não se forja. Se merece."
+	quest.340000000100F000.title: "Adamantita"
+	quest.3400000001010000.quest_desc: [
+		"Aprenda &etodos&r os esquemas do Tensura. É coisa de colecionador, e o reino respeita colecionador porque um dia precisa exatamente daquilo que ele guardou."
+		""
+		"Alguns só caem de gente que não quer ser incomodada."
+	]
+	quest.3400000001010000.quest_subtitle: "A estante não fecha mais"
+	quest.3400000001010000.title: "Mestre ferreiro"
+	quest.3400000001011000.quest_desc: [
+		"Monstro nasce onde há Magicules no ar. O &bMotor Mágico&r seca o ar: tijolos, um Cristal de Alta Qualidade e um Lingote de Magipedra Pura."
+		""
+		"Ponha no centro da colônia e &eligue com o botão direito&r. Num raio de uns dezesseis blocos a energia despenca, e monstro mágico deixa de achar graça em nascer na sua praça."
+		""
+		"&7Dica: um motor não cobre a cidade toda. Comece pela Taverna e pelas casas, onde mora gente que não luta.&r"
+	]
+	quest.3400000001011000.quest_subtitle: "A muralha que você não vê"
+	quest.3400000001011000.title: "&6O Motor Mágico&r"
+	quest.3400000001012000.quest_desc: [
+		"Couro de Monstro (C), pepitas de Magipedra Pura e Fio de Aço viram uma &bSela de Monstro&r, na Bancada de Ferraria. É ela que aguenta as feras elementais, Serpente Emplumada, Gato Alado e companhia, depois que uma delas aceitar você."
+		""
+		"&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e Labirinto.&r"
+	]
+	quest.3400000001012000.quest_subtitle: "O estábulo ficou pequeno"
+	quest.3400000001012000.title: "Sela de Monstro"
+	quest.3400000001013000.quest_desc: [
+		"Oito Cristais Médios em volta de uma Pedra Mágica dão um &bNúcleo Elementar Vazio&r. Cercado por oito fragmentos do mesmo elemento, ele acorda: terra, fogo, espaço, água ou vento."
+		""
+		"Núcleo se encaixa em arma mágica. O de fogo também atiça o Forno."
+		""
+		"&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e Labirinto mostra onde eles moram.&r"
+	]
+	quest.3400000001013000.quest_subtitle: "O elemento, mas com alça"
+	quest.3400000001013000.title: "Núcleo Elementar"
+	quest.3400000001014000.quest_desc: [
+		"Encaixe &etrês núcleos elementares&r na mesma arma e use-a. Cada núcleo soma o seu elemento ao golpe, e o conjunto faz um barulho que os vizinhos comentam."
+	]
+	quest.3400000001014000.quest_subtitle: "Três cores e nenhum bom senso"
+	quest.3400000001014000.title: "Núcleos infinitos"
+	quest.3400000001015000.quest_desc: [
+		"Couro de Monstro (C), penas de Pavão-Dragão e uma Pedra Mágica. Os &bSapatos Alados&r são o jeito mais elegante de descobrir a altura da sua muralha."
+	]
+	quest.3400000001015000.quest_subtitle: "O chão virou sugestão"
+	quest.3400000001015000.title: "Sapatos Alados"
+	quest.3500000001001000.quest_desc: [
+		"O balcão da guilda na &bcapital&r te põe no livro de registros. Dali em diante cada contrato cumprido vira &bexperiência de aventureiro&r, que é outra escada, separada do EP."
+		""
+		"EP diz o quanto você assusta. O rank da guilda diz o quanto confiam em você."
+	]
+	quest.3500000001001000.quest_subtitle: "Profissão: resolver o problema dos outros"
+	quest.3500000001001000.title: "Assine aqui"
+	quest.3500000001002000.quest_desc: [
+		"Pegue um papel do quadro, faça o que ele manda e volte para entregar. Você tem &euma hora&r; depois disso o contrato vence e a reputação sente."
+		""
+		"&7Dica: leia o pedido antes de aceitar. O quadro tem nove papéis e repõe um a cada vinte e poucos minutos.&r"
+	]
+	quest.3500000001002000.quest_subtitle: "A letra miúda dizia \"sessenta minutos\""
+	quest.3500000001002000.title: "Primeiro contrato"
+	quest.3500000001003000.quest_desc: [
+		"Todo mundo começa em F. Passe de &e100&r pontos de experiência na guilda e a letra muda."
+		""
+		"Rank maior abre contrato maior e prateleira melhor na loja."
+	]
+	quest.3500000001003000.quest_subtitle: "Já te chamam pelo sobrenome"
+	quest.3500000001003000.title: "Rank E"
+	quest.3500000001004000.quest_desc: [
+		"Mais de &e500&r pontos. Contrato repetido paga o mesmo, mas cansa mais; varie entre caça e entrega, e olhe o que já tem no armazém."
+		""
+		"Pão, pedra, latão, ensopado: muito papel do quadro pede o que a sua gente faz todo dia. Usar isso se chama governar."
+	]
+	quest.3500000001004000.quest_subtitle: "O estagiário sumiu; agora é você"
+	quest.3500000001004000.title: "Rank C da guilda"
+	quest.3500000001005000.quest_desc: [
+		"Cumpra um contrato de &erank B&r. Aqui o alvo revida com método."
+		""
+		"&7Dica: contrato de grupo existe. Um esquadrão divide o trabalho e o susto.&r"
+	]
+	quest.3500000001005000.quest_subtitle: "Quem redigiu isto não voltou"
+	quest.3500000001005000.title: "Papel vermelho"
+	quest.3500000001006000.quest_desc: [
+		"Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira."
+		""
+		"O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura."
+	]
+	quest.3500000001006000.quest_subtitle: "O quadro inteiro olha para você"
+	quest.3500000001006000.title: "&6Rank A da guilda&r"
+	quest.3500000001007000.quest_desc: [
+		"Passe de &e2.000&r. É o topo do livro: dali para cima não há letra, só lenda e uma cadeira melhor. Dizem que o balconista passa a servir chá."
+	]
+	quest.3500000001007000.quest_subtitle: "Não sobrou letra"
+	quest.3500000001007000.title: "Rank S da guilda"
+	quest.3500000001008000.quest_desc: [
+		"Vários jogadores podem formar um &besquadrão&r na guilda. Alguns contratos só aparecem para quem anda em grupo."
+		""
+		"Escolham o nome antes de escolher o líder. É a briga menor."
+	]
+	quest.3500000001008000.quest_subtitle: "Pagar a conta também é trabalho em grupo"
+	quest.3500000001008000.title: "Esquadrão"
+	quest.3500000001009000.quest_desc: [
+		"Procure uma &baldeia de anões&r nas encostas, nos campos altos e nos bosques de cerejeira. De vez em quando um deles tem uma marca sobre a cabeça: é um pedido."
+		""
+		"Flor de hipokute, minério mágico, carapaça, couro. Leve o que ele quer e o povo dele passa a gostar do seu."
+		""
+		"&7Dica: anão com raiva não encomenda nada. Não bata em ninguém ali, nem por acidente.&r"
+	]
+	quest.3500000001009000.quest_subtitle: "Baixinho, ocupado e com pressa"
+	quest.3500000001009000.title: "O pedido do artesão"
+	quest.350000000100A000.quest_desc: [
+		"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei."
+	]
+	quest.350000000100A000.quest_subtitle: "O quarto pedido vem com café"
+	quest.350000000100A000.title: "Freguês da casa"
+	quest.350000000100B000.quest_desc: [
+		"Anão compra o que você tem de sobra e paga em &bmoeda&r. Venda carapaça, escama, couro, e guarde o troco: moeda de ouro compra esquema, tomo e mapa que ninguém fabrica."
+	]
+	quest.350000000100B000.quest_subtitle: "Os dois saíram achando que ganharam"
+	quest.350000000100B000.title: "Bom negócio"
+	quest.350000000100C000.quest_desc: [
+		"Junte prata até alguém trocar por &bouro&r. Um anão mercador faz a conta sem piscar."
+		""
+		"&7Dica: não derreta. Ela vale pela cara, não pelo peso.&r"
+	]
+	quest.350000000100C000.quest_subtitle: "Meu, meu, só meu"
+	quest.350000000100C000.title: "Moeda de Ouro"
+	quest.350000000100D000.quest_desc: [
+		"A sua &breputação&r com os anões sobe um tico a cada venda, um tanto a cada compra, e bastante quando você salva um deles de um monstro. Cai cinquenta se você virar ameaça."
+		""
+		"Chegue a &e25&r. No &e100&r, um rei muito forte aceita te receber, e ele não oferece chá."
+		""
+		"&7Dica: escolte a aldeia numa noite ruim. Rende mais que um mês de comércio.&r"
+	]
+	quest.350000000100D000.quest_subtitle: "Convidado para o casamento"
+	quest.350000000100D000.title: "Amigo do povo da montanha"
+	quest.350000000100E000.quest_desc: [
+		"O &bcartógrafo anão&r experiente vende, por moeda de ouro, mapa de um de três lugares: o &bPortão do Inferno&r, o &bLabirinto&r ou a caverna onde &bCharybdis&r dorme. Qual deles, é sorte."
+		""
+		"Compre o seu quando puder. Os três viram capítulo."
+		""
+		"&7Dica: os primeiros mapas dele são de outras aldeias. Continue comprando que ele sobe de nível.&r"
+	]
+	quest.350000000100E000.quest_subtitle: "Três lugares para não ir sozinho"
+	quest.350000000100E000.title: "O cartógrafo que já viu demais"
+	quest.350000000100F000.quest_desc: [
+		"Siga o mapa do artesão até a sede da &bGuilda Livre&r. É rara e fica longe, então vá com montaria e comida."
+		""
+		"O diretor é simpático. Repare que é simpático demais."
+		""
+		"&7Dica: não provoque ninguém lá dentro por enquanto.&r"
+	]
+	quest.350000000100F000.quest_subtitle: "O prédio não consta no imposto"
+	quest.350000000100F000.title: "A Guilda Livre"
+	quest.3500000001010000.quest_desc: [
+		"A &bMoeda de Ouro Estelar&r é a maior que existe. Só o mercador mais experiente troca por uma. Ter essa moeda é ter um tesouro nacional sem precisar da nação. Você tem as duas."
+	]
+	quest.3500000001010000.quest_subtitle: "Um país cabe no bolso"
+	quest.3500000001010000.title: "Moeda Estelar"
+	quest.3600000001001000.quest_desc: [
+		"Rank B é a hora em que força bruta para de resolver. Segure um &bTomo Mágico&r e &emantenha o uso&r até o fim: a magia entra na sua lista, ainda por aprender."
+		""
+		"Tomos ficam no baú de &btorres de mago&r em ruína, espalhadas por deserto, floresta, gelo e terra vermelha, e na bancada do instrutor de magia dos anões."
+		""
+		"&7Dica: um tomo sem nome sorteia a magia. Um com nome entrega o que promete.&r"
+	]
+	quest.3600000001001000.quest_subtitle: "Ler sem mexer os lábios é opcional"
+	quest.3600000001001000.title: "Tomo Mágico"
+	quest.3600000001002000.quest_desc: [
+		"Pedra Mágica, Magipedra Inferior e um graveto, com o esquema certo, dão um &bCajado Inferior&r. O instrutor anão também vende."
+		""
+		"O cajado &bcresce com o que você mata&r, igual às armas da Forja Mágica. Escolha um e fique com ele."
+	]
+	quest.3600000001002000.quest_subtitle: "Pau com opinião"
+	quest.3600000001002000.title: "Cajado Mágico"
+	quest.3600000001003000.quest_desc: [
+		"O primeiro &bGrimório&r é de letra D. Carregue-o enquanto caça: o EP dos abates o empurra para C, B, A e além."
+		""
+		"Aparece em baú de torre de mago. É por isso que as torres vivem reviradas."
+	]
+	quest.3600000001003000.quest_subtitle: "Um livro que engorda"
+	quest.3600000001003000.title: "Grimório"
+	quest.3600000001004000.quest_desc: [
+		"Leve o seu Grimório até a letra &eA&r. São três trocas de capa e algumas dezenas de milhares de EP bebidos."
+		""
+		"&7Dica: ele só bebe se estiver com você na hora do golpe.&r"
+	]
+	quest.3600000001004000.quest_subtitle: "Já responde quando você abre"
+	quest.3600000001004000.title: "Grimório (A)"
+	quest.3600000001005000.quest_desc: [
+		"Quatro Lingotes de Prata, obsidiana chorosa, uma Pedra Mágica e, neste mundo, um &6Sigilo Arcano&r do Feiticeiro da colônia."
+		""
+		"Nela você prende em um objeto o que normalmente só caberia na sua cabeça."
+	]
+	quest.3600000001005000.quest_subtitle: "Encadernação perigosa"
+	quest.3600000001005000.title: "Mesa de Encantamento de Feitiços"
+	quest.3600000001006000.quest_desc: [
+		"Existe uma magia que não serve para nada além de um buraco imenso. Conjure a &bExplosão&r no nível máximo."
+		""
+		"Avise a colônia. Avise a colônia vizinha. Afaste-se do que você construiu."
+	]
+	quest.3600000001006000.quest_subtitle: "Uma por dia, e olhe lá"
+	quest.3600000001006000.title: "Explosão"
+	quest.3600000001007000.quest_desc: [
+		"&bVontade de Batalha&r gasta Aura em vez de Magicules: corte à distância, passo instantâneo, corpo duro como diamante. Quem ensina é o &bManual&r, do mesmo jeito que o tomo."
+		""
+		"O dojo dos anões vende. As torres em ruína também guardam alguns."
+	]
+	quest.3600000001007000.quest_subtitle: "Magia para quem prefere bater"
+	quest.3600000001007000.title: "Vontade de Batalha"
+	quest.3600000001008000.quest_desc: [
+		"&bColmo&r, uma cerca e uma laje lisa dão um &bBoneco de Treinamento&r. O telhado das aldeias goblin é feito de Colmo; peça com educação. Entregue &equatro&r e monte outros quantos quiser num pátio da colônia."
+		""
+		"Um reino que só tem um herói tem um problema. Um reino com pátio de treino tem uma geração."
+	]
+	quest.3600000001008000.quest_subtitle: "Ele nunca reclamou"
+	quest.3600000001008000.title: "Campo de treino"
+	quest.3600000001009000.quest_desc: [
+		"Aprenda &bResistência a Veneno&r. É a mais fácil para começar: deixe o veneno te machucar de verdade, várias vezes, com cura à mão."
+		""
+		"Metade do que rasteja por aqui depende de veneno. Vai ser bonito ver a cara deles."
+		""
+		"&7Dica: o progresso conta por dano forte de cada vez. Depois de aprender, clique na tarefa.&r"
+	]
+	quest.3600000001009000.quest_subtitle: "Uma gota por dia, dizia o avô"
+	quest.3600000001009000.title: "O chá da manhã"
+	quest.360000000100A000.quest_desc: [
+		"&bResistência contra Calor&r pede golpes mais pesados que veneno, e mais deles."
+		""
+		"Há um Espírito de fogo e um lugar inteiro de areia vermelha nos próximos capítulos. Chegue com isto pronto."
+		""
+		"&7Dica: resistência aprendida ainda pode ser dominada, e a maestria leva um dia à Anulação.&r"
+	]
+	quest.360000000100A000.quest_subtitle: "O Inferno exige roupa adequada"
+	quest.360000000100A000.title: "Pés na brasa"
+	quest.360000000100B000.quest_desc: [
+		"Leve qualquer habilidade, magia ou técnica até a &bmaestria&r. Usar rende um pouco; acertar e matar com ela rende o dobro."
+		""
+		"Maestria é também a chave do andar de cima: as habilidades extras, como o Sábio, nascem do que você já dominou."
+	]
+	quest.360000000100B000.quest_subtitle: "Mil vezes o mesmo golpe"
+	quest.360000000100B000.title: "Dominar"
+	quest.360000000100C000.quest_desc: [
+		"&bSentido Mágico&r te mostra o mundo pelos Magicules que ele tem. Slimes já nascem com isso, por falta de alternativa. Os outros aprendem do jeito irônico: tentando enxergar enquanto estão &ecegos ou na Escuridão&r."
+		""
+		"Serve para mina, para neblina e para aquele vizinho invisível."
+	]
+	quest.360000000100C000.quest_subtitle: "Ver com os olhos fechados"
+	quest.360000000100C000.title: "Sentido Mágico"
+	quest.360000000100D000.quest_desc: [
+		"&bSábio&r é uma habilidade extra que nasce de outras: domine magias e técnicas diferentes até a sua cabeça organizar tudo sozinha."
+		""
+		"Com ele, aprender e dominar qualquer coisa fica mais rápido. É o melhor investimento desta escola inteira."
+		""
+		"&7Dica: varie. Dominar cinco coisas curtas vale mais do que insistir numa só.&r"
+	]
+	quest.360000000100D000.quest_subtitle: "A cabeça vira ferramenta"
+	quest.360000000100D000.title: "Sábio"
+	quest.360000000100E000.quest_desc: [
+		"A sua &bhabilidade Única&r veio junto com a sua alma. Você a usa desde o primeiro dia; agora leve-a até a &emaestria&r."
+		""
+		"É uma das coisas que separam quem tem poder de quem é poderoso. Os livros de história gostam da segunda."
+	]
+	quest.360000000100E000.quest_subtitle: "Só existe uma, e é sua"
+	quest.360000000100E000.title: "&6Dominar uma Única&r"
+	quest.360000000100F000.quest_desc: [
+		"&bSemente de Hipokute&r se planta em terra arada como qualquer outra. A diferença é o que ela come: Magicules do ar."
+		""
+		"Em lugar fraco de magia, ela perde a coragem no meio do caminho e &evira trigo&r. Não é defeito, é aviso: mude a horta para onde o ar é denso."
+		""
+		"&7Dica: longe do Motor Mágico. Muito longe do Motor Mágico.&r"
+	]
+	quest.360000000100F000.quest_subtitle: "Trigo que desistiu, ou quase"
+	quest.360000000100F000.title: "Horta de Hipokute"
+	quest.3600000001010000.quest_desc: [
+		"Quando o pé floresce, colha &ecom o botão direito&r: ele volta a crescer sem replantar."
+		""
+		"O alquimista anão paga por ela, artesãos fazem encomenda dela, e é dela que sai o melhor remédio deste mundo."
+	]
+	quest.3600000001010000.quest_subtitle: "Vale mais que a horta"
+	quest.3600000001010000.title: "Flor de Hipokute"
+	quest.3600000001011000.quest_desc: [
+		"Beba uma &bPoção Completa&r. Quem tem uma habilidade que &brefina&r faz com flor e um frasco mágico de água. Quem não tem compra do alquimista anão experiente, por ouro."
+		""
+		"Guarde algumas na Prefeitura. Chefe grande não espera a sua vida voltar sozinha."
+	]
+	quest.3600000001011000.quest_subtitle: "O braço voltou. O orgulho, não."
+	quest.3600000001011000.title: "Novo em folha"
+	quest.3700000001001000.quest_desc: [
+		"Quatro terras deste mundo têm a marca do Tensura: a &bFloresta Anciã&r, as &bTerras Áridas&r, o &bDeserto da Morte&r e as &bPlanícies Miásmicas&r."
+		""
+		"Pise nas quatro. Só a primeira deseja o seu bem, e mesmo ela tem dúvidas."
+	]
+	quest.3700000001001000.quest_subtitle: "O cartógrafo pediu demissão"
+	quest.3700000001001000.title: "Terras de outro mapa"
+	quest.3700000001002000.quest_desc: [
+		"Rank A na mão, você já pode bater na porta dos espíritos. Ela fica na &bFloresta Anciã&r: troncos do tamanho de torre e hipokute brotando entre as raízes."
+		""
+		"&7Dica: bússola de biomas ajuda. O mapa do cartógrafo anão, se a sorte for boa, leva direto à árvore certa.&r"
+	]
+	quest.3700000001002000.quest_subtitle: "As árvores te ouviram chegar"
+	quest.3700000001002000.title: "A Floresta Anciã"
+	quest.3700000001003000.quest_desc: [
+		"Rã Aquática, Gnomo Bestial, Serpente Alada, Gato Alado e Salamandra são &bespíritos médios&r. Cada um derrama &bessência&r e &bfragmentos&r do seu elemento."
+		""
+		"O Gato Alado é o do espaço, e é o fragmento mais disputado: sem ele não há núcleo de dobra."
+		""
+		"&7Dica: um espírito médio selvagem às vezes aceita contrato em vez de briga. É raro, mas educação ajuda.&r"
+	]
+	quest.3700000001003000.quest_subtitle: "Cinco elementos com dentes"
+	quest.3700000001003000.title: "O que mora na copa"
+	quest.3700000001004000.quest_desc: [
+		"Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço."
+		""
+		"Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
+	]
+	quest.3700000001004000.quest_subtitle: "Coleção de meteorologia"
+	quest.3700000001004000.title: "Um de cada"
+	quest.3700000001005000.quest_desc: [
+		"Uma das árvores da floresta é maior do que devia e tem uma porta na base. Dentro dela há um portal; do outro lado, o &bLabirinto&r."
+		""
+		"Lá você não quebra nem constrói. Leve comida, poções e paciência; o resto fica na porta."
+	]
+	quest.3700000001005000.quest_subtitle: "Entre pela raiz"
+	quest.3700000001005000.title: "&6O Labirinto&r"
+	quest.3700000001006000.quest_desc: [
+		"Ache o &bCaminho de Oração&r, suba nele e &efique agachado por dez segundos&r. A visão some; não se levante."
+		""
+		"Um espírito pode responder, de elemento e tamanho sorteados. Se vier, você ganha a magia dele. Se não vier, espere &evinte minutos&r e tente de novo."
+		""
+		"&7Dica: espírito igual ou menor que o que você já tem não soma nada. Acontece, e dói.&r"
+	]
+	quest.3700000001006000.quest_subtitle: "Joelho no chão, coroa na mão"
+	quest.3700000001006000.title: "O caminho de oração"
+	quest.3700000001007000.quest_desc: [
+		"Continue rezando até ter um contrato &bMédio&r, de qualquer elemento. As chances são razoáveis: três em dez, mais ou menos."
+		""
+		"Entre uma reza e outra, a floresta tem fragmento e o reino tem obra. Vinte minutos passam."
+		""
+		"&7Dica: depois do contrato, clique na tarefa para o livro conferir.&r"
+	]
+	quest.3700000001007000.quest_subtitle: "Agora ele tem nome próprio"
+	quest.3700000001007000.title: "Um espírito que se preze"
+	quest.3700000001008000.quest_desc: [
+		"No fundo do Labirinto mora o &bColosso Elemental&r. Quase todo mundo o conhece do mesmo jeito: de baixo."
+		""
+		"Se já aconteceu com você, aqui está a sua recompensa por sinceridade."
+	]
+	quest.3700000001008000.quest_subtitle: "Você não foi reprovado. Foi esmagado."
+	quest.3700000001008000.title: "Só um teste"
+	quest.3700000001009000.quest_desc: [
+		"O Colosso tem mais de &etrezentos mil&r de EP. É mais do que quase tudo que você já viu respirar, e ele nem respira."
+		""
+		"Leve &eduas Poções Completas&r, pérolas para sair do alcance do punho e alguém que grite \"para trás\"."
+		""
+		"&7Dica: ele acorda quando você entra no salão. Coma antes da porta.&r"
+	]
+	quest.3700000001009000.quest_subtitle: "A mala do otimista"
+	quest.3700000001009000.title: "Antes do Colosso"
+	quest.370000000100A000.quest_desc: [
+		"Derrube o guardião do Labirinto. Ele larga Magipedra Pura em blocos, mas não foi por isso que você veio."
+		""
+		"Quem o vence de verdade recebe a &bbênção&r: na próxima oração, os espíritos param de sortear e simplesmente vêm."
+		""
+		"&7Dica: a vitória vale por jogador. Num grupo, combinem de quem é a vez.&r"
+	]
+	quest.370000000100A000.quest_subtitle: "Cinco elementos e um único mau humor"
+	quest.370000000100A000.title: "&6O Colosso Elemental&r"
+	quest.370000000100B000.quest_desc: [
+		"Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto."
+		""
+		"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto."
+	]
+	quest.370000000100B000.quest_subtitle: "Vieram todos, e ficou apertado"
+	quest.370000000100B000.title: "&6Abençoado&r"
+	quest.370000000100C000.quest_desc: [
+		"Traga um pedaço da floresta para dentro dos muros. Entregue &e4 essências elementais&r e musgo, e reserve um canto da colônia para árvore grande, água e silêncio."
+		""
+		"Cidadão feliz trabalha melhor, e uma cidade que só tem muro parece uma prisão com boa administração."
+	]
+	quest.370000000100C000.quest_subtitle: "Agora o parque tem história"
+	quest.370000000100C000.title: "Jardim elemental"
+	quest.3800000001001000.quest_desc: [
+		"Existe monstro, e existe &bnome&r. Estes têm nome: param uma aldeia inteira só de passar perto."
+		""
+		"Cada caçada daqui tem uma quest de preparo que entrega o mapa. O mapa procura longe, mas não procura para sempre: se ele reclamar, ande uns milhares de blocos e tente de novo."
+		""
+		"&7Dica: o chefe de estrutura acorda quando alguém chega perto e volta cerca de uma hora depois de cair.&r"
+	]
+	quest.3800000001001000.quest_subtitle: "Lista de quem nunca foi derrotado, por enquanto"
+	quest.3800000001001000.title: "O quadro de caça"
+	quest.3800000001002000.quest_desc: [
+		"Oito Poções Superiores e quatro maçãs douradas são o mínimo para qualquer nome desta lista. Magipedra Superior na mão, também."
+		""
+		"E gente: súdito forte segura o chefe enquanto você pensa."
+	]
+	quest.3800000001002000.quest_subtitle: "Rei prevenido vale por dois enterros a menos"
+	quest.3800000001002000.title: "A sala de armas"
+	quest.3800000001003000.quest_desc: [
+		"O &bSlime Supermassivo&r é raríssimo em campo aberto, um entre mil. Mas existe um jeito mais direto: uma &bCoroa do Rei Slime&r, dessas que dormem em baú de masmorra velha."
+		""
+		"A sua primeira é por conta do reino. &eUse&r a coroa ao ar livre, na superfície, e ele cai a algumas dezenas de blocos de você."
+		""
+		"&7Dica: longe da vila. Ele tem o tamanho da vila.&r"
+	]
+	quest.3800000001003000.quest_subtitle: "Convite com data marcada"
+	quest.3800000001003000.title: "A Coroa do Rei Slime"
+	quest.3800000001004000.quest_desc: [
+		"Entre cinquenta e cem mil de EP, todos moles. O perigo não é o golpe, é o peso: não fique embaixo."
+		""
+		"Ele deixa &bNúcleo de Slime&r e pedaço para dar e vender."
+	]
+	quest.3800000001004000.quest_subtitle: "Gelatina com código postal"
+	quest.3800000001004000.title: "&6Slime Supermassivo&r"
+	quest.3800000001005000.quest_desc: [
+		"Entregue &e32 Pedaços de Slime&r para a obra do fosso. Barato, renovável e profundamente ofensivo para quem cair dentro."
+	]
+	quest.3800000001005000.quest_subtitle: "Ninguém escala o que escorrega"
+	quest.3800000001005000.title: "Defesa elástica"
+	quest.3800000001006000.quest_desc: [
+		"De cada mil orcs, um nasce &bLorde&r. Onde ele está, os outros param de fugir. Perto de noventa mil de EP e fome de sobra."
+		""
+		"Procure em terra de orc e desconfie do que comanda. Às vezes ele deixa &bSangue Real&r."
+		""
+		"&7Dica: Lorde que come demais deixa de ser Lorde. Se você viu um, não deixe para semana que vem.&r"
+	]
+	quest.3800000001006000.quest_subtitle: "Um banquete andando"
+	quest.3800000001006000.title: "O Lorde Orc"
+	quest.3800000001007000.quest_desc: [
+		"Um templo no deserto guarda o que sobra quando um Lorde come todos os outros. O mapa é seu; antes, mostre que está pronto: &e4 Lingotes de Magipedra Pura&r e poções."
+		""
+		"Reforce as armas com ele, ou carregue como desculpa. &eUse&r o mapa para ele apontar o templo mais próximo."
+	]
+	quest.3800000001007000.quest_subtitle: "Mapa manchado de alguma coisa"
+	quest.3800000001007000.title: "O templo na areia"
+	quest.3800000001008000.quest_desc: [
+		"Mais de &eduzentos mil&r de EP. Ele se cura do que come, e o cardápio inclui os seus súditos: deixe os fracos em casa."
+		""
+		"Derrube o Orc do Desastre e a fome acaba para um povo inteiro. Alguns vão bater no seu portão no dia seguinte."
+	]
+	quest.3800000001008000.quest_subtitle: "Ou você, ou o mapa inteiro"
+	quest.3800000001008000.title: "&6Orc do Desastre&r"
+	quest.3800000001009000.quest_desc: [
+		"Os orcs ficaram sem rei e com fome. Entregue &e128 pães&r: é o que a sua padaria faz num bom dia, e é mais do que qualquer um já fez por eles."
+		""
+		"Os Selos de Vassalagem da recompensa têm destino certo. Nomeie, traga, dê teto."
+	]
+	quest.3800000001009000.quest_subtitle: "Governar é alimentar quem te mordeu"
+	quest.3800000001009000.title: "Mesa para mais cem"
+	quest.380000000100A000.quest_desc: [
+		"Existe uma escola na planície, com carteiras no lugar e ninguém nelas. Quase ninguém."
+		""
+		"O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de Habilidades."
+	]
+	quest.380000000100A000.quest_subtitle: "Alguém ainda dá aula ali"
+	quest.380000000100A000.title: "A escola vazia"
+	quest.380000000100B000.quest_desc: [
+		"Quase duzentos mil de EP e uma espada que não treme. Ela luta como quem pede desculpas."
+		""
+		"Não baixe a guarda quando ela cair. A segunda metade da luta é quem estava lá dentro."
+	]
+	quest.380000000100B000.quest_subtitle: "A máscara está rachada"
+	quest.380000000100B000.title: "Shizu"
+	quest.380000000100C000.quest_desc: [
+		"&bIfrit&r é o Espírito Maior do fogo, e está irritado por ter perdido a casa. Derrote-o &elivre&r, sem contrato com ninguém."
+		""
+		"Água não resolve; distância e resistência, sim. O Núcleo de Fogo da recompensa, posto no Forno de fusão, atiça a chama."
+	]
+	quest.380000000100C000.quest_subtitle: "O inquilino"
+	quest.380000000100C000.title: "&6Ifrit&r"
+	quest.380000000100D000.quest_desc: [
+		"Entregue &e16 estantes e 2 atris&r e dê à colônia uma escola que não pegue fogo. MineColonies tem a dela, e criança que estuda vira adulto que trabalha melhor."
+		""
+		"Se quiser pôr um nome na porta, ela não se importaria."
+	]
+	quest.380000000100D000.quest_subtitle: "Desta vez com alunos"
+	quest.380000000100D000.title: "A escola reabre"
+	quest.3900000001001000.quest_desc: [
+		"Chegue a &e100.000 EP&r. Entre dez mil e aqui não existe letra nova, só estrada, e você acabou de sair dela."
+		""
+		"Daqui para a frente os reis deste mundo sabem o seu nome. Alguns já mandaram perguntar de que lado você está."
+	]
+	quest.3900000001001000.quest_subtitle: "Cem mil. Agora o silêncio é por sua causa."
+	quest.3900000001001000.title: "&6Especial A&r"
+	quest.3900000001002000.quest_desc: [
+		"Toda alma tem um &balinhamento&r, e ele veio com a sua raça. &bMajin&r carrega a &6Semente&r de Lorde Demônio. &bPadrão&r e &bSagrado&r podem chocar o &6Ovo&r do Herói. &bCaos&r tem as duas portas abertas e um problema de identidade."
+		""
+		"Os dois caminhos triplicam o seu EP. Os dois servem ao reino. Um passa por muita gente morta, o outro por muita reza."
+		""
+		"&7Dica: veja o seu alinhamento antes de planejar o mês. O painel da tecla K é o lugar.&r"
+	]
+	quest.3900000001002000.quest_subtitle: "Pergunta ruim, resposta boa"
+	quest.3900000001002000.title: "De que lado você está"
+	quest.3900000001003000.quest_desc: [
+		"Quem é Majin ou do Caos e passa de &e200.000 EP&r ganha a &bSemente de Lorde Demônio&r sozinho. Ninguém entrega, ninguém carimba."
+		""
+		"O que você matou antes dela não conta. A partir de agora, conta."
+		""
+		"&7Dica: clique na tarefa para o livro conferir. Isso vale para todas deste ramo.&r"
+	]
+	quest.3900000001003000.quest_subtitle: "Brotou sem pedir licença"
+	quest.3900000001003000.title: "A Semente"
+	quest.3900000001004000.quest_desc: [
+		"Cada abate vira &balma&r, na medida do EP da vítima. Coelho não enche balde; chefe enche."
+		""
+		"Junte as primeiras mil. O caminho limpo é caçar o que ameaça o reino: Inferno, templo, ninho. O outro caminho o reino não esquece."
+	]
+	quest.3900000001004000.quest_subtitle: "O começo de uma conta longa"
+	quest.3900000001004000.title: "Mil almas"
+	quest.3900000001005000.quest_desc: [
+		"Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta."
+		""
+		"O Inferno abre no capítulo seguinte e tem fila de voluntários."
+	]
+	quest.3900000001005000.quest_subtitle: "Você já não conta em voz alta"
+	quest.3900000001005000.title: "Cinco mil almas"
+	quest.3900000001006000.quest_desc: [
+		"O despertar vem com a &bFesta da Colheita&r: três minutos em que você fica &ecego e parado&r, e em que os seus &bsúditos nomeados&r a até trinta blocos evoluem com você."
+		""
+		"Escolha o lugar. Uma sala fechada, na sua cidade, com guarda na porta e todos os que merecem subir."
+		""
+		"&7Dica: quem não tem nome não ganha nada. Última chance de resolver isso.&r"
+	]
+	quest.3900000001006000.quest_subtitle: "Quem estiver perto muda junto"
+	quest.3900000001006000.title: "A corte reunida"
+	quest.3900000001007000.quest_desc: [
+		"Dez mil. O Menu de Evolução passa a oferecer &bDespertar&r."
+		""
+		"Não deixe acumular demais: aos vinte mil a festa começa sozinha, onde quer que você esteja. Já aconteceu com gente no banho."
+	]
+	quest.3900000001007000.quest_subtitle: "A balança tombou"
+	quest.3900000001007000.title: "Dez mil almas"
+	quest.3900000001008000.quest_desc: [
+		"Abra o &bMenu de Evolução&r no lugar que você preparou e &edesperte&r."
+		""
+		"Três minutos no escuro. Quando a luz voltar, o seu EP terá triplicado, os seus terão mudado de forma, e o mundo terá um rei a mais do que tinha."
+	]
+	quest.3900000001008000.quest_subtitle: "A festa era sua"
+	quest.3900000001008000.title: "&6Verdadeiro Lorde Demônio&r"
+	quest.3900000001009000.quest_desc: [
+		"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
+		""
+		"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
+		""
+		"&7Dica: clique em cada tarefa para conferir o contrato.&r"
+	]
+	quest.3900000001009000.quest_subtitle: "Reza que alguém escuta"
+	quest.3900000001009000.title: "Cinco vozes"
+	quest.390000000100A000.quest_desc: [
+		"Some aos cinco um espírito de &bluz&r ou de &btrevas&r, com alma que não seja Majin, e algo se forma dentro de você."
+		""
+		"Parece pouca coisa. É a parte difícil terminada e a parte perigosa começando."
+	]
+	quest.390000000100A000.quest_subtitle: "Não é de comer"
+	quest.390000000100A000.title: "O Ovo do Herói"
+	quest.390000000100B000.quest_desc: [
+		"Um Ovo só choca &eem luta&r, contra um chefe de &e400.000 EP&r ou mais que não seja súdito de ninguém."
+		""
+		"&bCarrion&r, o rei das feras, é o menor dos que servem, e o mapa do reino dele é a sua recompensa. Hinata, Gazel e Charybdis também valem, para quem gosta de ir ao médico."
+		""
+		"Leve quatro Poções Completas e um Totem."
+	]
+	quest.390000000100B000.quest_subtitle: "Precisa ser alguém que assuste"
+	quest.390000000100B000.title: "O rival certo"
+	quest.390000000100C000.quest_desc: [
+		"Leve o rival a &emenos da metade da vida&r e use &bDespertar&r no Menu de Evolução. Se a coisa desandar primeiro para o seu lado, com você perto da morte, o Ovo às vezes decide sozinho."
+		""
+		"Seu EP triplica no meio do golpe. Termine a luta. Ele vai entender."
+	]
+	quest.390000000100C000.quest_subtitle: "Chocou no pior momento, como sempre"
+	quest.390000000100C000.title: "&6Verdadeiro Herói&r"
+	quest.390000000100D000.quest_desc: [
+		"Lorde Demônio ou Herói, tanto faz para quem planta a sua comida. O que importa é que o reino agora tem alguém com quem os grandes precisam &econversar&r antes de atacar."
+		""
+		"Esta quest abre com qualquer um dos dois. Num grupo misto, comemorem na mesma mesa: é mais raro que o despertar."
+	]
+	quest.390000000100D000.quest_subtitle: "Os dois caminhos davam aqui"
+	quest.390000000100D000.title: "&6Desperto&r"
+	quest.390000000100E000.quest_desc: [
+		"Reis novos assinam leis; reis bons começam por um &bferiado&r. Entregue &e16 bolos e 32 fogos&r e dê o dia de folga à cidade."
+		""
+		"Os bolos são trabalho do seu Padeiro. Os fogos são trabalho do seu bom senso: longe da palha."
+	]
+	quest.390000000100E000.quest_subtitle: "Decreto número um"
+	quest.390000000100E000.title: "Feriado nacional"
+	quest.390000000100F000.quest_desc: [
+		"Passe de &e400.000 EP&r. Antes de despertar isto era um sonho; depois, é uma consequência."
+		""
+		"Rank S é a letra que faz país assinar tratado. Confira se o seu tem uma caneta."
+	]
+	quest.390000000100F000.quest_subtitle: "Uma catástrofe com endereço fixo"
+	quest.390000000100F000.title: "Rank S"
+	quest.3A00000001001000.quest_desc: [
+		"Ninguém constrói um portal desses: ele já existe, em ruína, em campo aberto, savana, terra vermelha ou deserto. É &emuito raro&r."
+		""
+		"O jeito são é o mapa do &bcartógrafo anão&r experiente, que aponta para o Portão, para o Labirinto ou para Charybdis conforme a sorte."
+		""
+		"&7Dica: marque o lugar no mapa. Você vai voltar mais vezes do que gostaria.&r"
+	]
+	quest.3A00000001001000.quest_subtitle: "Bata antes de entrar. Ou não."
+	quest.3A00000001001000.title: "O Portão do Inferno"
+	quest.3A00000001002000.quest_desc: [
+		"Atravesse. O chão é areia ou espinho, o céu não ajuda, e tudo que anda quer negociar a sua alma, começando por um lance baixo."
+		""
+		"O mesmo tipo de portal traz de volta. Decore onde ele fica antes de dar o primeiro passo."
+	]
+	quest.3A00000001002000.quest_subtitle: "Faz jus ao nome"
+	quest.3A00000001002000.title: "&6O Inferno&r"
+	quest.3A00000001003000.quest_desc: [
+		"O Inferno tem quatro regiões: o &bDeserto&r, os &bEspinhos&r, as &bAreias&r e as &bAreias Vermelhas do Submundo&r. Pise em todas."
+		""
+		"O reino precisa de um mapa disso. Alguém precisa fazer o mapa. Olhe em volta."
+	]
+	quest.3A00000001003000.quest_subtitle: "O guia desistiu no segundo dia"
+	quest.3A00000001003000.title: "Turismo profano"
+	quest.3A00000001004000.quest_desc: [
+		"Demônio que cai deixa &bEssência&r. Os Inferiores dão pouco, os Maiores dão mais, e os &bArquidemônios&r dão o bastante para você se perguntar se valeu."
+		""
+		"Junte &e16&r. Oito em volta de uma Pedra Mágica viram um Núcleo de Demônio."
+	]
+	quest.3A00000001004000.quest_subtitle: "Não tem cheiro. Pior: tem opinião."
+	quest.3A00000001004000.title: "Essência de Demônio"
+	quest.3A00000001005000.quest_desc: [
+		"Demônio é espírito: invocado, dura pouco e some. Para ficar, precisa de &bcorpo&r."
+		""
+		"Um &bNúcleo de Demônio&r, uma armadura completa e quatro lingotes do mesmo metal dão um &bGolem de Osso&r. Quanto melhor o metal, mais forte tem de ser o demônio que vai vesti-lo."
+	]
+	quest.3A00000001005000.quest_subtitle: "Tamanho único, serve em qualquer mal"
+	quest.3A00000001005000.title: "Construindo um corpo"
+	quest.3A00000001006000.quest_desc: [
+		"Tenha um &bdemônio como súdito&r. Subjugue um no Inferno, ou use o &eGolem de Osso&r num demônio invocado: ele ganha corpo e fica com você de vez."
+		""
+		"Depois, dê um nome. É a parte que eles nunca esperam, e a única que lembram."
+	]
+	quest.3A00000001006000.quest_subtitle: "Contrato lido, assinado e fumegante"
+	quest.3A00000001006000.title: "&6Alguém do outro lado&r"
+	quest.3A00000001007000.quest_desc: [
+		"Vença um &bArquidemônio&r. Eles vêm em sete linhagens, cada uma de uma cor, todas convencidas de que são a principal."
+		""
+		"&7Dica: um em cada vinte não é um Arquidemônio comum. É bem pior, e tem quest própria no capítulo Soberano.&r"
+	]
+	quest.3A00000001007000.quest_subtitle: "Educado, bem vestido e letal"
+	quest.3A00000001007000.title: "Arquidemônio"
+	quest.3A00000001008000.quest_desc: [
+		"Tenha &eum súdito Arquidemônio de cada linhagem&r. Sete. É provável que ninguém no servidor consiga, e é por isso que está escrito aqui."
+	]
+	quest.3A00000001008000.quest_subtitle: "O álbum mais caro do mundo"
+	quest.3A00000001008000.title: "Sete cores"
+	quest.3A00000001009000.quest_desc: [
+		"Demônio súdito precisa morar em algum lugar, e a Taverna já reclamou. Entregue a pedra e as lanternas e erga uma &bembaixada&r na colônia."
+		""
+		"Uma cidade onde orc, goblin e demônio pagam o mesmo imposto é mais segura que qualquer muralha. E bem mais barulhenta."
+	]
+	quest.3A00000001009000.quest_subtitle: "Com janela, a pedido deles"
+	quest.3A00000001009000.title: "Embaixada de baixo"
+	quest.3A0000000100A000.quest_desc: [
+		"Num lugar que cartógrafo de vila experiente conhece há uma arena, e nela um slime em forma de gente que já foi como você: caiu aqui sem nada e fez um país."
+		""
+		"Perto de cento e sessenta mil de EP. Vença-o e ele vai achar divertido."
+		""
+		"&7Dica: qualquer cartógrafo comum no último nível vende o Mapa da Arena do Rimuru por esmeraldas, se houver uma ao alcance.&r"
+	]
+	quest.3A0000000100A000.quest_subtitle: "Ele nem está bravo"
+	quest.3A0000000100A000.title: "A arena do rei slime"
+	quest.3A0000000100B000.quest_desc: [
+		"No deserto ou na terra vermelha fica o reino de &bCarrion&r, e o portão está aberto porque ninguém é louco de invadir."
+		""
+		"Mostre que está equipado: Magipedra Pura para consertar o que quebrar, poções para o resto. O mapa é seu."
+	]
+	quest.3A0000000100B000.quest_subtitle: "Convite impossível de recusar"
+	quest.3A0000000100B000.title: "O reino das feras"
+	quest.3A0000000100C000.quest_desc: [
+		"Mais de &eseiscentos mil&r de EP e nenhuma vontade de conversar. Coma antes, beba durante, comemore só depois."
+		""
+		"Vencido, ele respeita. Rei que respeita rei é o começo de uma fronteira tranquila."
+	]
+	quest.3A0000000100C000.quest_subtitle: "Ele sorriu. É mau sinal."
+	quest.3A0000000100C000.title: "&6Carrion, Rei das Feras&r"
+	quest.3A0000000100D000.quest_desc: [
+		"&bHinata&r defende gente comum de coisas como você. É a pior inimiga possível: a que tem um bom motivo."
+		""
+		"Poções Completas e um Totem. O mapa leva à igreja; ela prefere resolver do lado de dentro."
+	]
+	quest.3A0000000100D000.quest_subtitle: "Ela já sabia que você vinha"
+	quest.3A0000000100D000.title: "A igreja no caminho"
+	quest.3A0000000100E000.quest_desc: [
+		"Rápida, precisa e sem desperdício. Não troque golpes com ela: troque distância, terreno e paciência."
+		""
+		"Quando acabar, o reino ganha algo raro, uma ex-inimiga que confere as suas leis."
+	]
+	quest.3A0000000100E000.quest_subtitle: "Um duelo sem vilão"
+	quest.3A0000000100E000.title: "&6A Santa do Ocidente&r"
+	quest.3A0000000100F000.quest_desc: [
+		"&bGazel&r, o rei dos anões, só recebe dois tipos de gente: herói da nação ou inimigo dela. Os dois acabam na mesma sala."
+		""
+		"Compre, venda e proteja aldeias anãs até a reputação bater no teto."
+		""
+		"&7Dica: ser o inimigo é mais rápido e fecha todas as lojas. Pense bem.&r"
+	]
+	quest.3A0000000100F000.quest_subtitle: "O rei quer ver a sua cara"
+	quest.3A0000000100F000.title: "Reputação cem"
+	quest.3A00000001010000.quest_desc: [
+		"Suba a &btorre real&r de uma aldeia de anões que tenha uma, e &eagache sobre a placa de dobra&r. Ele chama de treino."
+		""
+		"Passa de um milhão de EP e luta como quem ensina. Aprenda o que der antes que ele decida que a aula acabou."
+	]
+	quest.3A00000001010000.quest_subtitle: "Treino de rei"
+	quest.3A00000001010000.title: "&6O Rei Herói&r"
+	quest.3A00000001011000.quest_desc: [
+		"Debaixo de planície, gelo, deserto ou terra vermelha há uma caverna com um &bnúcleo&r no meio. Ele se alimenta: tudo que morre a até uns dezesseis blocos dele entrega o EP a ele, e não a você."
+		""
+		"Quando junta &e100.000&r, começa a pulsar, explode, e &bCharybdis&r sai voando por cima do que sobrou."
+		""
+		"&7Dica: escolha a hora. Leve os monstros até o núcleo quando o grupo estiver pronto, e corra dez segundos antes.&r"
+	]
+	quest.3A00000001011000.quest_subtitle: "Não acorde o teto"
+	quest.3A00000001011000.title: "A caverna que respira"
+	quest.3A00000001012000.quest_desc: [
+		"Um milhão e meio de EP com asas, e ela não vem só: chama &bMegalodons&r para o banquete."
+		""
+		"Arqueiro, magia, dragão: leve tudo que alcança o alto. Espada serve para quando ela resolve descer, e aí é tarde para trocar."
+		""
+		"Ela deixa &bEssência de Dragão&r e escamas. O esquema da armadura vem junto com a vitória."
+	]
+	quest.3A00000001012000.quest_subtitle: "O céu tem dentes"
+	quest.3A00000001012000.title: "&6Charybdis&r"
+	quest.3A00000001013000.quest_desc: [
+		"Forje o &bPeitoral de Escama de Charybdis&r na Bancada de Ferraria."
+		""
+		"Poucos reinos têm uma armadura que já tentou comê-los. Pendure o resto das escamas na sala do trono; visita entende o recado."
+	]
+	quest.3A00000001013000.quest_subtitle: "Vista o problema"
+	quest.3A00000001013000.title: "Escama por escama"
+	quest.3B00000001001000.quest_desc: [
+		"&e800.000 EP&r. Não há rank depois deste, só silêncio e uns poucos nomes."
+		""
+		"Esta é a trilha da &6Era IV&r. O que falta não é mais força: é forma, aço e vizinhança."
+	]
+	quest.3B00000001001000.quest_subtitle: "Acabaram as letras"
+	quest.3B00000001001000.title: "&6Especial S&r"
+	quest.3B00000001002000.quest_desc: [
+		"Leve a sua raça até onde o Menu de Evolução não tenha &emais nenhuma opção&r. Quase todas pedem dois milhões de EP e uma lista de chefes no caminho."
+		""
+		"Cada raça termina em um lugar diferente. O seu reino termina com o rosto dela na moeda."
+		""
+		"&7Dica: clique na tarefa para conferir. Se ela não marcar, ainda existe um degrau.&r"
+	]
+	quest.3B00000001002000.quest_subtitle: "O espelho desistiu de adivinhar"
+	quest.3B00000001002000.title: "Forma final"
+	quest.3B00000001003000.quest_desc: [
+		"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo."
+		""
+		"A partir daí ela é sua, de um jeito que ninguém rouba."
+		""
+		"&7Dica: o Oricalco começa a contar de mais perto. Quem começou por ele chega antes.&r"
+	]
+	quest.3B00000001003000.quest_subtitle: "A espada sobreviveu a você três vezes"
+	quest.3B00000001003000.title: "Metal Divino"
+	quest.3B00000001004000.quest_desc: [
+		"Volte à sede da &bGuilda Livre&r. Lembra do diretor simpático? Um milhão e meio de EP de simpatia, e um palhaço por perto que ajuda quando ele apanha."
+		""
+		"Ele não começa. Quem dá o primeiro golpe é &evocê&r, e depois não tem conversa."
+		""
+		"&7Dica: tire os seus súditos fracos da sala antes.&r"
+	]
+	quest.3B00000001004000.quest_subtitle: "Ele nunca parou de sorrir"
+	quest.3B00000001004000.title: "O diretor simpático"
+	quest.3B00000001005000.quest_desc: [
+		"Há um castelo onde nunca amanhece, e uma rainha que governa de lá há mais tempo do que a sua língua existe."
+		""
+		"Oito Poções Completas, dois Totens e pelo menos uma das duas coisas: a sua última forma ou o aço que não quebra."
+	]
+	quest.3B00000001005000.quest_subtitle: "Traje de gala, sangue opcional"
+	quest.3B00000001005000.title: "A rosa noturna"
+	quest.3B00000001006000.quest_desc: [
+		"&bLuminous Valentine&r. Cinco milhões de EP. É a maior luta com mapa e endereço deste mundo."
+		""
+		"Vá em grupo, com tudo que o reino construiu: máquina, magia, dragão, súdito desperto. É para esta noite que serviu cada muro."
+	]
+	quest.3B00000001006000.quest_subtitle: "Cinco milhões, e boceja"
+	quest.3B00000001006000.title: "&6A Rainha dos Pesadelos&r"
+	quest.3B00000001007000.quest_desc: [
+		"De cada vinte Arquidemônios que nascem no Inferno, um é &bDiablo&r. Quatro a cinco milhões de EP e modos impecáveis."
+		""
+		"Não há mapa para ele. Ele é que acha você, quando você fica interessante."
+	]
+	quest.3B00000001007000.quest_subtitle: "Já estava esperando na porta"
+	quest.3B00000001007000.title: "O mordomo de preto"
+	quest.3B00000001008000.quest_desc: [
+		"Entregue ouro, Magipedra Pura e um tapete, e erga a &bsala do trono&r no prédio mais alto da colônia."
+		""
+		"Cadeira macia faz rei lento. Esta não tem esse defeito."
+	]
+	quest.3B00000001008000.quest_subtitle: "Desconfortável de propósito"
+	quest.3B00000001008000.title: "O trono"
+	quest.3B00000001009000.quest_desc: [
+		"Você chegou aqui sem nome, sem raça e sem teto. Agora dá nome aos outros, inventa raça nova no espelho e abriga mais gente do que consegue cumprimentar."
+		""
+		"O Tensura não tem mais nada a te ensinar. Falta a &6Coroa&r, e ela não pede só poder: pede ferro, mana, mundos e povo. Procure o capítulo &bA Coroa&r."
+	]
+	quest.3B00000001009000.quest_subtitle: "De poça a país"
+	quest.3B00000001009000.title: "&6Soberano&r"
+	quest.3C00000001001000.quest_desc: [
+		"O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
+		""
+		"Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho."
+		""
+		"&7Dica: quer trocar? A Ampulheta do Renascimento resolve, duas vezes por pessoa.&r"
+	]
+	quest.3C00000001001000.quest_subtitle: "Tem de tudo, inclusive macaco"
+	quest.3C00000001001000.title: "A vitrine das almas"
+	quest.3C00000001002000.quest_desc: [
+		"Asa, garra e uma opinião forte sobre quem anda a pé. Você vê a colônia de cima, que é de onde ela fica bonita."
+	]
+	quest.3C00000001002000.quest_subtitle: "Aluguel nas alturas"
+	quest.3C00000001002000.title: "Harpia"
+	quest.3C00000001003000.quest_desc: [
+		"Com &e200.000 EP&r as outras param de voar na sua frente. Dali em diante o caminho é de espírito: Pássaro Espiritual, e um dia algo que os templos vão ter de reformar o teto para receber."
+	]
+	quest.3C00000001003000.quest_subtitle: "O ninho virou corte"
+	quest.3C00000001003000.title: "Rainha Harpia"
+	quest.3C00000001004000.quest_desc: [
+		"Osso e teimosia. Você não come, não dorme e não entende por que os outros reclamam tanto da noite."
+	]
+	quest.3C00000001004000.quest_subtitle: "Emagreceu além da conta"
+	quest.3C00000001004000.title: "Espectro"
+	quest.3C00000001005000.quest_desc: [
+		"Chegue a &e200.000 EP&r. Existe outra saída no Menu de Evolução, a de voltar a ser gente, para quem sentiu saudade de pele."
+	]
+	quest.3C00000001005000.quest_subtitle: "A coroa assentou direto no osso"
+	quest.3C00000001005000.title: "Rei Espectro"
+	quest.3C00000001006000.quest_desc: [
+		"Você cabe na colônia, desde que ninguém tenha terminado o telhado. Em compensação, muralha para você é banco."
+	]
+	quest.3C00000001006000.quest_subtitle: "Cuidado com a porta"
+	quest.3C00000001006000.title: "Gigante"
+	quest.3C00000001007000.quest_desc: [
+		"São &e300.000 EP&r e &e20 Detritos Ancestrais&r, porque um corpo desses precisa de alicerce. Reserve uma temporada no Nether."
+	]
+	quest.3C00000001007000.quest_subtitle: "O chão pediu trégua"
+	quest.3C00000001007000.title: "Gigante Antigo"
+	quest.3C00000001008000.quest_desc: [
+		"Nasceu pequena, com fome e cercada de irmãs que também estão com fome. Tudo que você virar daqui em diante é mérito seu."
+	]
+	quest.3C00000001008000.quest_subtitle: "Oito patas, zero amigos"
+	quest.3C00000001008000.title: "Pequena Taratect"
+	quest.3C00000001009000.quest_desc: [
+		"Com &e20.000 EP&r você escolhe: seguir &bpequena&r, ágil e cheia de truque, ou engrossar o corpo pelo ramo &binferior&r, o do veneno pesado. A escolha define a família inteira."
+	]
+	quest.3C00000001009000.quest_subtitle: "A casca antiga ficou no canto"
+	quest.3C00000001009000.title: "Primeira muda"
+	quest.3C0000000100A000.quest_desc: [
+		"Você nasceu do que escuta debaixo da terra. Não tem rosto, mas já tem fama, e os mineiros da colônia andam pisando mais leve."
+	]
+	quest.3C0000000100A000.quest_subtitle: "O silêncio te fez"
+	quest.3C0000000100A000.title: "Verme de sculk"
+	quest.3C0000000100B000.quest_desc: [
+		"O caminho mais curto é o do &bGuinchador da alma&r, com &e4.000 EP&r. Essência de fogo ou de raio leva a outros vermes, bem menos discretos."
+	]
+	quest.3C0000000100B000.quest_subtitle: "Agora o chão grita por você"
+	quest.3C0000000100B000.title: "A segunda pele"
+	quest.3C0000000100C000.quest_desc: [
+		"Uma casca em branco. Formiga, vespa, louva-a-deus, besouro, centopeia, escorpião: ainda não está decidido, e a decisão é sua."
+	]
+	quest.3C0000000100C000.quest_subtitle: "Pequeno, por enquanto"
+	quest.3C0000000100C000.title: "Inseto místico"
+	quest.3C0000000100D000.quest_desc: [
+		"Escolha a sua casta no Menu de Evolução. Todas crescem em degraus de EP até virar &bInsectar&r, com corpo de gente e temperamento de colmeia."
+	]
+	quest.3C0000000100D000.quest_subtitle: "Cada um com seu ferrão"
+	quest.3C0000000100D000.title: "A casta"
+	quest.3C0000000100E000.quest_desc: [
+		"Quatro patas e faro para confusão. O Tensura tem lobos selvagens lá fora; você é o que pensa."
+	]
+	quest.3C0000000100E000.quest_subtitle: "A matilha é você"
+	quest.3C0000000100E000.title: "Lobo-terrível"
+	quest.3C0000000100F000.quest_desc: [
+		"A próxima forma depende do seu EP e de &bonde você está&r: cada bioma puxa uma presa diferente. Leia as opções no Menu de Evolução antes de viajar."
+	]
+	quest.3C0000000100F000.quest_subtitle: "O lugar te tinge"
+	quest.3C0000000100F000.title: "A cor da presa"
+	quest.3C00000001010000.quest_desc: [
+		"Você é um pedaço de elemento que resolveu ter vontade própria. Espíritos do Labirinto te tratam como parente distante."
+	]
+	quest.3C00000001010000.quest_subtitle: "Um susto com temperatura"
+	quest.3C00000001010000.title: "Elemental menor"
+	quest.3C00000001011000.quest_desc: [
+		"Chegue a &e20.000 EP&r. Depois vem o maior, com duzentos mil, e um dia o &bSenhor elemental&r, com oitocentos mil e nenhum patrão."
+	]
+	quest.3C00000001011000.quest_subtitle: "O clima já comenta"
+	quest.3C00000001011000.title: "Elemental médio"
+	quest.3C00000001012000.quest_desc: [
+		"Asas limpas, currículo vazio. Mandaram você ajudar. Ninguém disse a quem, então comece por quem está construindo a sua casa."
+	]
+	quest.3C00000001012000.quest_subtitle: "Estagiário do alto"
+	quest.3C00000001012000.title: "Anjo menor"
+	quest.3C00000001013000.quest_desc: [
+		"São &e20.000 EP&r. O degrau seguinte é o Arcanjo, com cento e quarenta mil. Há quem desça em vez de subir; a porta também abre para aquele lado."
+	]
+	quest.3C00000001013000.quest_subtitle: "Promovido por insistência"
+	quest.3C00000001013000.title: "Anjo maior"
+	quest.3C00000001014000.quest_desc: [
+		"Você já perdeu o que tinha para perder. Isso te faz um soldado excelente e um convidado estranho."
+	]
+	quest.3C00000001014000.quest_subtitle: "Alistado depois de morto"
+	quest.3C00000001014000.title: "Fantasma"
+	quest.3C00000001015000.quest_desc: [
+		"Com &e20.000 EP&r você ganha patente. General pede cento e sessenta mil, e o estado-maior, oitocentos mil. É a única raça com plano de carreira."
+	]
+	quest.3C00000001015000.quest_subtitle: "A farda atravessa, mas é sua"
+	quest.3C00000001015000.title: "Oficial de campo"
+	quest.3C00000001016000.quest_desc: [
+		"O mundo perdeu a sua ficha. Você começa sem lugar na história, o que é ruim para herança e ótimo para surpresa."
+	]
+	quest.3C00000001016000.quest_subtitle: "Quem?"
+	quest.3C00000001016000.title: "Esquecido"
+	quest.3C00000001017000.quest_desc: [
+		"Junte &e100.000 EP&r e a sua sombra volta a encostar no chão. Mais adiante existe uma escolha: ficar completo ou ficar vazio."
+	]
+	quest.3C00000001017000.quest_subtitle: "Alguém lembrou de você"
+	quest.3C00000001017000.title: "Remanescente"
+	quest.3C00000001018000.quest_desc: [
+		"Nasceu com a porta da magia trancada. Sobrou o corpo, e você tratou de fazer dele um argumento."
+	]
+	quest.3C00000001018000.quest_subtitle: "Sem magia. Com raiva."
+	quest.3C00000001018000.title: "Humano restrito"
+	quest.3C00000001019000.quest_desc: [
+		"Chegue a &e200.000 EP&r. Todo mundo que já te chamou de limitado vai querer foto. Cobre, e ponha o dinheiro no fundo da guarda."
+	]
+	quest.3C00000001019000.quest_subtitle: "Fez na mão o que os outros fazem rezando"
+	quest.3C00000001019000.title: "Santo restrito"
+	quest.3C0000000101A000.quest_desc: [
+		"Comprido, frio e ainda sem lado. Fogo ou gelo: a sua barriga decide, e ela ainda não provou nenhum dos dois."
+	]
+	quest.3C0000000101A000.quest_subtitle: "Dragão em rascunho"
+	quest.3C0000000101A000.title: "Wyrm sintonizado"
+	quest.3C0000000101B000.quest_desc: [
+		"Consuma &bessência de chama&r para virar wyrm de pira, ou &bessência de gelo&r para virar wyrm glacial. Não há terceira via, e o morno não evolui."
+	]
+	quest.3C0000000101B000.quest_subtitle: "Você é o que come"
+	quest.3C0000000101B000.title: "Pira ou geleira"
+	quest.3C0000000101C000.quest_desc: [
+		"Chifre, cauda e uma postura que ninguém ensinou. O preço vem depois: a próxima mudança é a mais longa deste capítulo."
+	]
+	quest.3C0000000101C000.quest_subtitle: "Metade dragão, metade paciência"
+	quest.3C0000000101C000.title: "Dragonoide"
+	quest.3C0000000101D000.quest_desc: [
+		"São &e2.000.000 de EP&r. Isso é despertar, Rank S e mais um tanto. Quando chegar, os dragões do reino abaixam a cabeça antes de você pedir."
+	]
+	quest.3C0000000101D000.quest_subtitle: "Dois milhões depois"
+	quest.3C0000000101D000.title: "Dragonoide verdadeiro"
+	quest.3C0000000101E000.quest_desc: [
+		"Você não acredita em raça, acredita em &bcultivo&r: respirar certo, engolir pílula e subir de estágio até o céu reclamar."
+	]
+	quest.3C0000000101E000.quest_subtitle: "Imortal em treinamento"
+	quest.3C0000000101E000.title: "Errante"
+	quest.3C0000000101F000.quest_desc: [
+		"Junte &e2.000 EP&r e tome uma &bPílula de Estabelecimento de Fundação&r: Couro de Monstro (B), Cristal de Alta Qualidade e lágrima de ghast na fornalha de alquimia. Depois vem o Núcleo Dourado, com trinta mil."
+	]
+	quest.3C0000000101F000.quest_subtitle: "Primeiro andar de um prédio sem teto"
+	quest.3C0000000101F000.title: "Estabelecimento da Fundação"
+	quest.3C00000001020000.quest_desc: [
+		"Rápido, esperto e incapaz de respeitar uma cerca. Há uma lenda sobre um macaco que brigou com o céu. Você leu como manual."
+	]
+	quest.3C00000001020000.quest_subtitle: "Ri primeiro, pergunta depois"
+	quest.3C00000001020000.title: "Macaco"
+	quest.3C00000001021000.quest_desc: [
+		"Coma &e10 Frutos espirituais&r. Eles crescem em folhas espirituais, e os outros macacos também sabem disso."
+	]
+	quest.3C00000001021000.quest_subtitle: "Dieta de dez frutos"
+	quest.3C00000001021000.title: "Macaco espiritual"
+	quest.3C00000001022000.quest_desc: [
+		"Alada, curiosa e perigosa nessa ordem. O reino precisa de biblioteca; você precisa de uma desculpa para ficar."
+	]
+	quest.3C00000001022000.quest_subtitle: "Coleciona livros e capitais inimigas"
+	quest.3C00000001022000.title: "Flügel"
+	quest.3C00000001023000.quest_desc: [
+		"Pede &e150.000 EP&r e uma lista de chefes derrubados. O Menu de Evolução mostra quantos faltam."
+	]
+	quest.3C00000001023000.quest_subtitle: "A estante cresceu, você também"
+	quest.3C00000001023000.title: "Flügel superior"
+	quest.3C00000001024000.quest_desc: [
+		"Você foi montado, não nascido. O Ferreiro te olha com carinho e com uma chave de fenda. Você ainda está avaliando a proposta."
+	]
+	quest.3C00000001024000.quest_subtitle: "Sentimento: em atualização"
+	quest.3C00000001024000.title: "Máquina"
+	quest.3C00000001025000.quest_desc: [
+		"Aos &e150.000 EP&r você escolhe um modelo: comando, combate, projeto, análise ou observação. É definitivo como toda boa especificação, ou seja, até a próxima."
+	]
+	quest.3C00000001025000.quest_subtitle: "Parâmetros aceitos"
+	quest.3C00000001025000.title: "Função definida"
+	quest.3C00000001026000.quest_desc: [
+		"Sangue de dragão, corpo de quem ainda vai crescer. Trate bem os dragões da colônia: vocês podem ter um tio em comum."
+	]
+	quest.3C00000001026000.quest_subtitle: "Orgulho em tamanho econômico"
+	quest.3C00000001026000.title: "Dragônia menor"
+	quest.3C00000001027000.quest_desc: [
+		"&e55.000 EP&r e &e5 chefes&r derrubados. A superior pede cem mil, e a partir dali cada nome é um mito."
+	]
+	quest.3C00000001027000.quest_subtitle: "Voz mais grossa"
+	quest.3C00000001027000.title: "Dragônia média"
+	quest.3C00000001028000.quest_desc: [
+		"Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita."
+	]
+	quest.3C00000001028000.quest_subtitle: "Baixinho com bigorna própria"
+	quest.3C00000001028000.title: "Anão da forja antiga"
+	quest.3C00000001029000.quest_desc: [
+		"Consuma &e50 Fragmentos de Minério Mágico&r. É menos do que um slime come para virar metal, e com muito mais tempero."
+	]
+	quest.3C00000001029000.quest_subtitle: "Cinquenta pedras no almoço"
+	quest.3C00000001029000.title: "Nii Tiruvirugu"
+	quest.3C0000000102A000.quest_desc: [
+		"Pequena, brilhante e com memória para ofensas. As flores da colônia nunca mais vão murchar sem explicação."
+	]
+	quest.3C0000000102A000.quest_subtitle: "Cabe no bolso, não na conversa"
+	quest.3C0000000102A000.title: "Fada menor"
+	quest.3C0000000102B000.quest_desc: [
+		"Chegue a &e100.000 EP&r. Senhor das fadas pede oitocentos mil. Rainha pede dois milhões e uma corte, que por sorte você já está montando."
+	]
+	quest.3C0000000102B000.quest_subtitle: "A purpurina não sai mais"
+	quest.3C0000000102B000.title: "Fada"
+	quest.3C0000000102C000.quest_desc: [
+		"Em algum lugar da sua família alguém se casou com um elemento. Ninguém fala disso nas festas."
+	]
+	quest.3C0000000102C000.quest_subtitle: "Filho do tempo, no sentido do clima"
+	quest.3C0000000102C000.title: "Genasi"
+	quest.3C0000000102D000.quest_desc: [
+		"Com &e200.000 EP&r a herança se decide: &bar, terra, fogo ou água&r. Os quatro se reencontram na forma ancestral, com um milhão."
+	]
+	quest.3C0000000102D000.quest_subtitle: "A avó tinha razão"
+	quest.3C0000000102D000.title: "O elemento da família"
+	quest.3C0000000102E000.quest_desc: [
+		"Todo mundo muda de calçada até precisar de você. Aí é \"nobre amigo\". Anote quem fez o quê."
+	]
+	quest.3C0000000102E000.quest_subtitle: "Os chifres são de família"
+	quest.3C0000000102E000.title: "Tiefling"
+	quest.3C0000000102F000.quest_desc: [
+		"Aos &e200.000 EP&r você assume uma linhagem: &babissal, ctônica ou infernal&r. As três levam ao Tiefling maior, com oitocentos mil."
+	]
+	quest.3C0000000102F000.quest_subtitle: "Escolha o avô menos pior"
+	quest.3C0000000102F000.title: "A linhagem"
+	quest.3C00000001030000.quest_desc: [
+		"Pequeno, organizado e apaixonado por qualquer coisa que brilhe. O Armazém da colônia tem medo de você."
+	]
+	quest.3C00000001030000.quest_subtitle: "Achado não é roubado"
+	quest.3C00000001030000.title: "Kobold"
+	quest.3C00000001031000.quest_desc: [
+		"Aos &e20.000 EP&r você abre banca. Guerreiro vem com cem mil, e Chefe com quatrocentos mil e um chapéu melhor."
+	]
+	quest.3C00000001031000.quest_subtitle: "Tudo tem preço, até o troco"
+	quest.3C00000001031000.title: "Comerciante Kobold"
+	quest.3C00000001032000.quest_desc: [
+		"Leve como boato. Viajantes te seguem achando que é uma lanterna; tente levá-los para a Taverna em vez do brejo."
+	]
+	quest.3C00000001032000.quest_subtitle: "A luz no pântano era você"
+	quest.3C00000001032000.title: "Povo-fátuo"
+	quest.3C00000001033000.quest_desc: [
+		"Chegue a &e100.000 EP&r. O vento passa a ser seu, e o Zéfiro, com quatrocentos mil, passa a ser meta."
+	]
+	quest.3C00000001033000.quest_subtitle: "O boato virou notícia"
+	quest.3C00000001033000.title: "Fátuo de vendaval"
+	quest.3C00000001034000.quest_desc: [
+		"Educada, elegante e envolvida em três confusões ao mesmo tempo. A colônia te adora e conta os talheres."
+	]
+	quest.3C00000001034000.quest_subtitle: "Uma cauda. Por ora."
+	quest.3C00000001034000.title: "Raposa mística"
+	quest.3C00000001035000.quest_desc: [
+		"&e100.000 EP&r. As &bNove caudas&r pedem quatrocentos mil e quatro chefes derrubados, e valem cada pelo."
+	]
+	quest.3C00000001035000.quest_subtitle: "As caudas estão a caminho"
+	quest.3C00000001035000.title: "Fera de alma"
+	quest.3C00000001036000.quest_desc: [
+		"Mora em flor, trabalha em segredo e cobra em mel. Cuide de um jardim na colônia e ele cuidará de você."
+	]
+	quest.3C00000001036000.quest_subtitle: "Prima da fada, menos paciente"
+	quest.3C00000001036000.title: "Pixie"
+	quest.3C00000001037000.quest_desc: [
+		"Chegue a &e100.000 EP&r. Mais tarde vem a &bDríade&r, com quatrocentos mil e quatro chefes, e a floresta inteira passa a ser parente."
+	]
+	quest.3C00000001037000.quest_subtitle: "A flor não aguenta mais o peso"
+	quest.3C00000001037000.title: "Alto Pixie"
+	quest.3C00000001038000.quest_desc: [
+		"Parecido com o inseto místico só para quem olha de longe. Este tem um caminho só, reto e blindado."
+	]
+	quest.3C00000001038000.quest_subtitle: "Casca grossa, coração também"
+	quest.3C00000001038000.title: "Inseto do trono"
+	quest.3C00000001039000.quest_desc: [
+		"Com &e100.000 EP&r você se levanta em duas pernas. O passo seguinte pede quatrocentos mil e o &bExoesqueleto&r dominado, então use a sua casca desde já."
+	]
+	quest.3C00000001039000.quest_subtitle: "De pé, enfim"
+	quest.3C00000001039000.title: "Insectar"
+	quest.3F00000001001000.quest_desc: [
+		"A &6Coroa de Ferro e Mana&r não cai de chefe e não se compra. Ela se monta com &edoze Regalias&r, e cada uma prova uma coisa que o seu reino sabe fazer:"
+		""
+		"- três &bdo Reino&r: casa, povo e guarda"
+		"- três &bde Ferro&r: energia, memória e braço"
+		"- três &bde Mana&r: página, rito e alma"
+		"- três &bdos Mundos&r: céu, asa e batalha"
+		""
+		"A ordem é sua. Num grupo, dividam: o marco vale para todos, e cada um recebe as suas."
+		""
+		"&7Dica: a Regalia é prêmio de quest e não tem receita. Pegue quando for usar, e guarde em cofre.&r"
+	]
+	quest.3F00000001001000.quest_subtitle: "Uma coroa que ninguém pode te dar"
+	quest.3F00000001001000.title: "&6Doze Regalias&r"
+	quest.3F00000001002000.quest_desc: [
+		"Leve a &bPrefeitura&r ao &enível 5&r. Daqui para a frente ela não é prédio de governo, é o miolo de um &bPalácio&r, e a obra dele é sua."
+		""
+		"&7Dica: construtor bom e armazém cheio adiantam mais que pressa.&r"
+	]
+	quest.3F00000001002000.quest_subtitle: "O prefeito pediu um elevador"
+	quest.3F00000001002000.title: "A Prefeitura no topo"
+	quest.3F00000001003000.quest_desc: [
+		"Entregue &e512 tijolos de pedra e 128 vidros&r. É carga de comboio, não de mochila: Pedreiro, Vidraceiro e as máquinas do reino fazem isso em uma tarde."
+		""
+		"Se você está quebrando pedra à mão a esta altura, volte dois capítulos."
+	]
+	quest.3F00000001003000.quest_subtitle: "Obra pública, prazo privado"
+	quest.3F00000001003000.title: "A pedra do Palácio"
+	quest.3F00000001004000.quest_desc: [
+		"Quartzo para o chão, ouro para os olhos das visitas, livros para fingir que alguém leu. Entregue tudo e &elevante o Palácio&r no mundo, do jeito que você imaginou."
+		""
+		"Ninguém vai conferir a planta. O reino inteiro vai conferir a fachada."
+	]
+	quest.3F00000001004000.quest_subtitle: "Eco incluso"
+	quest.3F00000001004000.title: "O grande salão"
+	quest.3F00000001005000.quest_desc: [
+		"O Palácio existe. Seu povo já marca encontro na frente dele, e crianças já descobriram qual corredor escorrega."
+		""
+		"Esta Regalia não é pelo ouro. É por ter terminado uma obra."
+	]
+	quest.3F00000001005000.quest_subtitle: "A primeira pedra e a última"
+	quest.3F00000001005000.title: "&6Regalia da Casa&r"
+	quest.3F00000001006000.quest_desc: [
+		"Tenha &e50 cidadãos&r. Cama, comida boa e segurança trazem gente; a pesquisa da &bUniversidade&r levanta o limite."
+		""
+		"&7Dica: súdito com Selo de Vassalagem também conta como cidadão depois de contratado.&r"
+	]
+	quest.3F00000001006000.quest_subtitle: "Alguém aprendeu o nome de todos"
+	quest.3F00000001006000.title: "Cinquenta almas"
+	quest.3F00000001007000.quest_desc: [
+		"Chegue a &e75 cidadãos&r. Goblin discute com elfo na fila do pão, e o pão acaba do mesmo jeito."
+		""
+		"Rei sem povo é só alguém bem vestido. Você já pode se vestir bem."
+	]
+	quest.3F00000001007000.quest_subtitle: "Setenta e cinco opiniões sobre o imposto"
+	quest.3F00000001007000.title: "&6Regalia do Povo&r"
+	quest.3F00000001008000.quest_desc: [
+		"Erga o &bQuartel&r. Uma cidade deste tamanho não pode depender de você estar em casa quando o ataque vem."
+		""
+		"Ele pede uma Peça de Mestre, e o Ferreiro já nem pergunta mais para quê."
+	]
+	quest.3F00000001008000.quest_subtitle: "Guarda que treina, guarda que volta"
+	quest.3F00000001008000.title: "Quem segura a noite"
+	quest.3F00000001009000.quest_desc: [
+		"Tenha &e30 guardas&r contratados. Torres, Quartel, arqueiro, cavaleiro: a mistura é sua."
+		""
+		"Na próxima invasão, sente na muralha e assista. É o melhor teste que existe, e o único com pipoca."
+	]
+	quest.3F00000001009000.quest_subtitle: "Trinta espadas e nenhuma sua"
+	quest.3F00000001009000.title: "&6Regalia da Guarda&r"
+	quest.3F0000000100A000.quest_desc: [
+		"Primeiro caminho da energia: o &bReator de Fusão&r do Mekanism. O controlador leva um &6Coração do Reino&r, e o resto é estrutura, combustível e fé."
+		""
+		"Monte a base e ligue. Depois não olhe direto."
+	]
+	quest.3F0000000100A000.quest_subtitle: "O seguro não cobre"
+	quest.3F0000000100A000.title: "Uma estrela na garagem"
+	quest.3F0000000100B000.quest_desc: [
+		"Segundo caminho da energia: o &bReator de Fusão&r do Modern Industrialization, para quem veio pelo vapor e nunca olhou para trás."
+		""
+		"Longo, caro e digno de fotografia na parede do Palácio."
+	]
+	quest.3F0000000100B000.quest_subtitle: "Mesma ideia, outra papelada"
+	quest.3F0000000100B000.title: "A estrela escravizada"
+	quest.3F0000000100C000.quest_desc: [
+		"Terceiro caminho da energia: o &bReator Nitro&r do Powah. Mais discreto, mesma conta no fim do mês."
+		""
+		"Um reator inteiro usa dezenas de blocos. Quatro mostram que você chegou ao último degrau; o resto é paciência."
+	]
+	quest.3F0000000100C000.quest_subtitle: "Para quem prefere cristal a plasma"
+	quest.3F0000000100C000.title: "Luz sem estrela"
+	quest.3F0000000100D000.quest_desc: [
+		"Basta &eum&r dos três reatores. Entregue a redstone da rede pública e ligue a cidade nele: ruas, oficinas, cozinhas."
+		""
+		"Um reino que nunca apaga é visto de longe. Prepare-se para visitas."
+	]
+	quest.3F0000000100D000.quest_subtitle: "Ninguém mais acende vela"
+	quest.3F0000000100D000.title: "&6Regalia da Chama&r"
+	quest.3F0000000100E000.quest_desc: [
+		"Primeiro caminho da memória: o &bControlador ME&r do Applied Energistics, com terminal de moldes para ele fabricar sozinho."
+		""
+		"O primeiro Controlador custa um Coração do Reino. Os seguintes, não."
+	]
+	quest.3F0000000100E000.quest_subtitle: "Prateleira nenhuma, resposta para tudo"
+	quest.3F0000000100E000.title: "O armazém que responde"
+	quest.3F0000000100F000.quest_desc: [
+		"Segundo caminho da memória: a &bControladora&r do Refined Storage e um autofabricador. Pede um Coração do Reino e devolve as suas noites."
+	]
+	quest.3F0000000100F000.quest_subtitle: "Menos canais, menos lágrimas"
+	quest.3F0000000100F000.title: "O armazém que obedece"
+	quest.3F00000001010000.quest_desc: [
+		"Com &eum&r dos dois armazéns no ar, aposente os baús velhos: entregue &e64&r. Cada um deles tem uma pá esquecida no fundo, e você sabe."
+		""
+		"Um governo que encontra as próprias coisas já está à frente da maioria."
+	]
+	quest.3F00000001010000.quest_subtitle: "O reino sabe quantos parafusos tem"
+	quest.3F00000001010000.title: "&6Regalia da Memória&r"
+	quest.3F00000001011000.quest_desc: [
+		"Primeiro caminho do braço: a &bMineradora Digital&r. Diga o que quer, e ela tira só isso, sem abrir cratera."
+	]
+	quest.3F00000001011000.quest_subtitle: "Ela não reclama de poeira"
+	quest.3F00000001011000.title: "A melhor amiga do buraco"
+	quest.3F00000001012000.quest_desc: [
+		"Segundo caminho do braço: a &bescavadeira&r. Nada de sutileza; ela desce até a rocha e volta com o chão no colo. Longe da vila, por favor."
+	]
+	quest.3F00000001012000.quest_subtitle: "Com placa e tudo"
+	quest.3F00000001012000.title: "O buraco oficial"
+	quest.3F00000001013000.quest_desc: [
+		"Terceiro caminho do braço: a &bBase de Laser de Minério&r. Brocas em volta, lente no meio, e o metal aparece sem ninguém descer uma escada."
+	]
+	quest.3F00000001013000.quest_subtitle: "Minério sem mina"
+	quest.3F00000001013000.title: "Luz que cava"
+	quest.3F00000001014000.quest_desc: [
+		"&eUma&r das três máquinas basta. Entregue &e64 blocos de ferro&r: se ela trabalhou de verdade, você nem vai sentir falta."
+		""
+		"A gente que desceria a mina agora pode aprender a ler. Foi para isso que o ferro veio."
+	]
+	quest.3F00000001014000.quest_subtitle: "O mineiro foi promovido"
+	quest.3F00000001014000.title: "&6Regalia do Braço&r"
+	quest.3F00000001015000.quest_desc: [
+		"Primeiro caminho da página: o &bLivro de Feitiços de Arquimago&r. Leva um Coração do Reino e abre todos os glifos que sobraram."
+	]
+	quest.3F00000001015000.quest_subtitle: "O último da estante"
+	quest.3F00000001015000.title: "O livro de Arquimago"
+	quest.3F00000001016000.quest_desc: [
+		"Segundo caminho da página: o &bLivro de Feitiços de Pele de Dragão&r, para quem lança magia de pergaminho. O couro vem do Fim, de alguém que ainda estava usando."
+	]
+	quest.3F00000001016000.quest_subtitle: "Não puxe pelo marcador"
+	quest.3F00000001016000.title: "O livro que rosna"
+	quest.3F00000001017000.quest_desc: [
+		"&eUm&r dos dois livros basta. Entregue &e64 livros em branco&r à biblioteca do Palácio."
+		""
+		"Magia que mora só na sua cabeça morre com você. No papel, ela vira escola."
+	]
+	quest.3F00000001017000.quest_subtitle: "O reino escreve os próprios livros"
+	quest.3F00000001017000.title: "&6Regalia da Página&r"
+	quest.3F00000001018000.quest_desc: [
+		"Primeiro caminho do rito: chame um &bMarid desvinculado&r pelo Occultism e sobreviva à visita. A &bEssência&r é o que ele deixa quando vai embora contrariado."
+	]
+	quest.3F00000001018000.quest_subtitle: "Sirva algo gelado"
+	quest.3F00000001018000.title: "O convidado das águas"
+	quest.3F00000001019000.quest_desc: [
+		"Segundo caminho do rito: o &bOrbe Senhor da Vida&r, do Neo Vitae. Vem de um altar de sangue grande e de uma relação madura com agulhas."
+	]
+	quest.3F00000001019000.quest_subtitle: "Doação mensal, sem lanche"
+	quest.3F00000001019000.title: "O orbe do Senhor"
+	quest.3F0000000101A000.quest_desc: [
+		"&eUm&r dos dois ritos basta. Entregue &e64 velas&r e reserve uma sala do Palácio para o assunto, com ralo."
+		""
+		"Todo reino tem um porão. O seu é organizado."
+	]
+	quest.3F0000000101A000.quest_subtitle: "As velas foram caras"
+	quest.3F0000000101A000.title: "&6Regalia do Rito&r"
+	quest.3F0000000101B000.quest_desc: [
+		"&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz."
+		""
+		"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos."
+	]
+	quest.3F0000000101B000.quest_subtitle: "Você, só que de verdade"
+	quest.3F0000000101B000.title: "&6Regalia da Alma&r"
+	quest.3F0000000101C000.quest_desc: [
+		"Pise na &bLua&r. A bancada espacial pede uma Peça de Mestre; foguete é obra de reino, e o Ferreiro pediu para acenar quando você passar."
+		""
+		"&7Dica: oxigênio. Parece óbvio até não ser.&r"
+	]
+	quest.3F0000000101C000.quest_subtitle: "A colônia ficou do tamanho de um botão"
+	quest.3F0000000101C000.title: "Um passo pequeno"
+	quest.3F0000000101D000.quest_desc: [
+		"Chegue a &bMarte&r. Não tem ninguém lá para impressionar, e é exatamente por isso que conta."
+		""
+		"O seu reino tem fronteira com o vazio. Os mapas vão precisar de outra folha."
+	]
+	quest.3F0000000101D000.quest_subtitle: "Bandeira em chão vermelho"
+	quest.3F0000000101D000.title: "&6Regalia do Céu&r"
+	quest.3F0000000101E000.quest_desc: [
+		"Primeiro caminho da asa: o &bvínculo verdadeiro&r com um dragão inteligente. Não se força; se convive. O capítulo Dragões acompanha você."
+	]
+	quest.3F0000000101E000.quest_subtitle: "Ele escolheu ficar"
+	quest.3F0000000101E000.title: "Confiança"
+	quest.3F0000000101F000.quest_desc: [
+		"Segundo caminho da asa: vença uma &bfera de guerra&r, daquelas que queimam aldeia por esporte, e faça &baço de dragão&r com o sangue dela."
+	]
+	quest.3F0000000101F000.quest_subtitle: "Este não quis amizade"
+	quest.3F0000000101F000.title: "O outro tipo de conversa"
+	quest.3F00000001020000.quest_desc: [
+		"&eUm&r dos dois caminhos basta. Entregue uma sela e carne suficiente para o ninho real: amigo ou troféu, alguém vai estar com fome."
+	]
+	quest.3F00000001020000.quest_subtitle: "A sombra no chão agora é sua"
+	quest.3F00000001020000.title: "&6Regalia da Asa&r"
+	quest.3F00000001021000.quest_desc: [
+		"Onze Regalias. Os grandes senhores deste mundo souberam, e nenhum deles gostou."
+		""
+		"Falta a última, e ela só se dá na &bbatalha&r. Seis nomes assinaram a carta. Vença &etrês&r, quaisquer três."
+		""
+		"&7Dica: se algum já caiu pela sua mão, conta. A carta dele devia estar atrasada.&r"
+	]
+	quest.3F00000001021000.quest_subtitle: "Chegou a carta. Estava queimada."
+	quest.3F00000001021000.title: "O Conselho dos Senhores"
+	quest.3F00000001022000.quest_desc: [
+		"A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa."
+	]
+	quest.3F00000001022000.quest_subtitle: "Assinou com os dentes"
+	quest.3F00000001022000.title: "Charybdis"
+	quest.3F00000001023000.quest_desc: [
+		"O Rei das Feras não tem nada contra você. Só acha que coroa se decide no braço, e nisso vocês dois estão de acordo."
+	]
+	quest.3F00000001023000.quest_subtitle: "Assinou com a garra"
+	quest.3F00000001023000.title: "Carrion"
+	quest.3F00000001024000.quest_desc: [
+		"O Campeão do Nether. Escudo do seu tamanho, espada maior que o escudo e uma relação ruim com quem se aproxima devagar."
+	]
+	quest.3F00000001024000.quest_subtitle: "Assinou, e a mesa pegou fogo"
+	quest.3F00000001024000.title: "Ignis"
+	quest.3F00000001025000.quest_desc: [
+		"O terror do oceano. Fora d'água ele não se machuca, então a luta é na casa dele. Respire antes, durante e, com sorte, depois."
+	]
+	quest.3F00000001025000.quest_subtitle: "A assinatura escorreu"
+	quest.3F00000001025000.title: "O Leviatã"
+	quest.3F00000001026000.quest_desc: [
+		"A Imperatriz da Tempestade não perde a calma. É a tempestade que perde por ela, e você vai estar embaixo."
+	]
+	quest.3F00000001026000.quest_subtitle: "Letra bonita, raio no lugar do selo"
+	quest.3F00000001026000.title: "Scylla"
+	quest.3F00000001027000.quest_desc: [
+		"Hidra, Ur-Ghast e Rainha da Neve valem por um nome só na carta. Derrube os três da Floresta do Crepúsculo."
+	]
+	quest.3F00000001027000.quest_subtitle: "Assinaram juntos, para economizar"
+	quest.3F00000001027000.title: "Os três do Crepúsculo"
+	quest.3F00000001028000.quest_desc: [
+		"Três senhores a menos, e os outros descobriram que tinham compromisso."
+		""
+		"É a &edécima segunda&r. Não há outra prova. Agora é trabalho de oficina."
+	]
+	quest.3F00000001028000.quest_subtitle: "Três cadeiras vazias no Conselho"
+	quest.3F00000001028000.title: "&6Regalia da Batalha&r"
+	quest.3F00000001029000.quest_desc: [
+		"A Coroa não cabe numa bancada. Ela se monta em &b23 Fabricadores Mecânicos&r do Create, em cinco fileiras, todos girando juntos."
+		""
+		"Além das doze Regalias, separe &e8 blocos de ouro&r, &e2 Lingotes de Magipedra Pura&r e &eum Coração do Reino&r. O ferro monta, a mana segura, o povo assiste."
+		""
+		"&7Dica: veja o desenho exato na receita da Coroa, pelo EMI, antes de ligar o eixo.&r"
+	]
+	quest.3F00000001029000.quest_subtitle: "Vinte e três mãos de latão"
+	quest.3F00000001029000.title: "A armação"
+	quest.3F0000000102A000.quest_desc: [
+		"Quando a última engrenagem parar, pegue-a com as duas mãos."
+		""
+		"Ela não te deixa mais forte. Não voa, não protege, não dá nada que você já não tenha. É só a prova de que uma pessoa sem nome chegou aqui, juntou gente, ligou máquinas, aprendeu magia, e &eficou&r."
+	]
+	quest.3F0000000102A000.quest_subtitle: "Pesa exatamente o que custou"
+	quest.3F0000000102A000.title: "&6A Coroa de Ferro e Mana&r"
+	quest.3F0000000102B000.quest_desc: [
+		"Chame todo mundo ao Palácio. Entregue bolo e fogos, suba os degraus, e diga em voz alta duas coisas: o &enome da sua nação&r e o &etítulo&r pelo qual vai ser lembrado."
+		""
+		"Escreva os dois num estandarte e pendure no salão. O resto do mundo aprende a soletrar."
+	]
+	quest.3F0000000102B000.quest_subtitle: "De pé. Todos."
+	quest.3F0000000102B000.title: "&6A coroação&r"
+	quest.3F0000000102C000.quest_desc: [
+		"De manhã um cidadão reclama do telhado, um dragão comeu a cerca e alguém quer saber do imposto. Isso não é o fim do jogo; é o emprego."
+		""
+		"O mundo continua grande, e agora tem um rei que sabe disso. Obrigado por ter construído alguma coisa aqui."
+	]
+	quest.3F0000000102C000.quest_subtitle: "A coroa não lava a louça"
+	quest.3F0000000102C000.title: "O dia seguinte"
 	reward.0A0000000000F301.title: "Kit do Construtor: picareta, machado e pá de ferro, 64 tábuas, 64 pedregulho, 32 tochas, 16 pães"
 	reward.0A0000000000F302.title: "Kit do Engenheiro: 24 liga de andesito, 6 engrenagens, 2 engrenagens grandes, 16 eixos, roda d'água, chave inglesa, 16 ferro"
 	reward.0A0000000000F303.title: "Kit Arcano: livro de novato, Tomo Esfarrapado, 12 gemas de Source, 8 arbustos de Source, 16 lápis-lazúli, 8 ametistas"
@@ -4381,6 +5940,41 @@
 	reward.3100000002001001.title: "Bater, parar, nomear"
 	reward.3100000002002001.title: "Vou escolher com calma"
 	reward.3200000002001001.title: "Já sei quem eu sou"
+	reward.3300000002001001.title: "Vou clicar quando for a hora"
+	reward.3300000002002001.title: "Decorei a escada"
+	reward.3300000002005001.title: "Entendi. Vai doer."
+	reward.3300000002006001.title: "Eles lutam, eu anoto"
+	reward.3500000002008001.title: "Temos um nome de esquadrão"
+	reward.350000000200D001.title: "Reputação 25 com os anões"
+	reward.350000000200E001.title: "Comprei um mapa do cartógrafo"
+	reward.3700000002007001.title: "Contrato com um espírito médio ou maior"
+	reward.3800000002001001.title: "Pendurei na parede da Prefeitura"
+	reward.3800000002003001.title: "Escolhi um campo bem longe da vila"
+	reward.3900000002002001.title: "Já vi o meu alinhamento no painel"
+	reward.3900000002003001.title: "Ter a Semente de Lorde Demônio"
+	reward.3900000002004001.title: "Mil almas recolhidas"
+	reward.3900000002005001.title: "Cinco mil almas recolhidas"
+	reward.3900000002006001.title: "Eles estão nomeados e a trinta blocos de mim"
+	reward.3900000002007001.title: "Dez mil almas recolhidas"
+	reward.3900000002008001.title: "Despertar como Lorde Demônio"
+	reward.3900000002009001.title: "Espírito Maior da terra"
+	reward.3900000002009002.title: "Espírito Maior do fogo"
+	reward.3900000002009003.title: "Espírito Maior da água"
+	reward.3900000002009004.title: "Espírito Maior do vento"
+	reward.3900000002009005.title: "Espírito Maior do espaço"
+	reward.390000000200A001.title: "Carregar o Ovo do Herói"
+	reward.390000000200C001.title: "Despertar como Herói"
+	reward.3A0000000200F001.title: "Reputação 100 com os anões"
+	reward.3A00000002011001.title: "Achei a caverna e saí na ponta dos pés"
+	reward.3B00000002002001.title: "Chegar à última forma da raça"
+	reward.3B00000002009001.title: "Este mundo sabe quem eu sou"
+	reward.3C00000002001001.title: "Olhei todas as placas"
+	reward.3F00000002001001.title: "Eu quero a Coroa"
+	reward.3F00000002005001.title: "O Palácio está de pé"
+	reward.3F00000002021001.title: "Diga a eles que eu vou"
+	reward.3F00000002028001.title: "O Conselho se cala"
+	reward.3F0000000202B003.title: "O reino tem nome, e eu tenho título"
+	reward.3F0000000202C001.title: "Voltar ao trabalho"
 	reward_table.0A000000000000F1.title: "Trouxa do Reencarnado"
 	reward_table.0A000000000000F2.title: "Bolsa da Grande Sábia"
 	reward_table.0A000000000000F3.title: "Escolha do Fundador"
@@ -4522,4 +6116,39 @@
 	task.3100000002001001.title: "Bater, parar, nomear"
 	task.3100000002002001.title: "Vou escolher com calma"
 	task.3200000002001001.title: "Já sei quem eu sou"
+	task.3300000002001001.title: "Vou clicar quando for a hora"
+	task.3300000002002001.title: "Decorei a escada"
+	task.3300000002005001.title: "Entendi. Vai doer."
+	task.3300000002006001.title: "Eles lutam, eu anoto"
+	task.3500000002008001.title: "Temos um nome de esquadrão"
+	task.350000000200D001.title: "Reputação 25 com os anões"
+	task.350000000200E001.title: "Comprei um mapa do cartógrafo"
+	task.3700000002007001.title: "Contrato com um espírito médio ou maior"
+	task.3800000002001001.title: "Pendurei na parede da Prefeitura"
+	task.3800000002003001.title: "Escolhi um campo bem longe da vila"
+	task.3900000002002001.title: "Já vi o meu alinhamento no painel"
+	task.3900000002003001.title: "Ter a Semente de Lorde Demônio"
+	task.3900000002004001.title: "Mil almas recolhidas"
+	task.3900000002005001.title: "Cinco mil almas recolhidas"
+	task.3900000002006001.title: "Eles estão nomeados e a trinta blocos de mim"
+	task.3900000002007001.title: "Dez mil almas recolhidas"
+	task.3900000002008001.title: "Despertar como Lorde Demônio"
+	task.3900000002009001.title: "Espírito Maior da terra"
+	task.3900000002009002.title: "Espírito Maior do fogo"
+	task.3900000002009003.title: "Espírito Maior da água"
+	task.3900000002009004.title: "Espírito Maior do vento"
+	task.3900000002009005.title: "Espírito Maior do espaço"
+	task.390000000200A001.title: "Carregar o Ovo do Herói"
+	task.390000000200C001.title: "Despertar como Herói"
+	task.3A0000000200F001.title: "Reputação 100 com os anões"
+	task.3A00000002011001.title: "Achei a caverna e saí na ponta dos pés"
+	task.3B00000002002001.title: "Chegar à última forma da raça"
+	task.3B00000002009001.title: "Este mundo sabe quem eu sou"
+	task.3C00000002001001.title: "Olhei todas as placas"
+	task.3F00000002001001.title: "Eu quero a Coroa"
+	task.3F00000002005001.title: "O Palácio está de pé"
+	task.3F00000002021001.title: "Diga a eles que eu vou"
+	task.3F00000002028001.title: "O Conselho se cala"
+	task.3F0000000202B003.title: "O reino tem nome, e eu tenho título"
+	task.3F0000000202C001.title: "Voltar ao trabalho"
 }

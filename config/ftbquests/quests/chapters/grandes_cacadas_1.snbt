@@ -1,0 +1,544 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "grandes_cacadas_1"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:royal_blood"
+	}
+	id: "3800000000000000"
+	order_index: 80
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3000000001008000"]
+			description: [
+				"Existe monstro, e existe &bnome&r. Estes têm nome: param uma aldeia inteira só de passar perto."
+				""
+				"Cada caçada daqui tem uma quest de preparo que entrega o mapa. O mapa procura longe, mas não procura para sempre: se ele reclamar, ande uns milhares de blocos e tente de novo."
+				""
+				"&7Dica: o chefe de estrutura acorda quando alguém chega perto e volta cerca de uma hora depois de cair.&r"
+			]
+			hide_dependency_lines: true
+			id: "3800000001001000"
+			rewards: [
+				{
+					id: "3800000003001001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3800000003001002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Lista de quem nunca foi derrotado, por enquanto"
+			tasks: [
+				{
+					id: "3800000002001001"
+					title: "Pendurei na parede da Prefeitura"
+					type: "checkmark"
+				}
+			]
+			title: "O quadro de caça"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3800000001001000"]
+			description: [
+				"Oito Poções Superiores e quatro maçãs douradas são o mínimo para qualquer nome desta lista. Magipedra Superior na mão, também."
+				""
+				"E gente: súdito forte segura o chefe enquanto você pensa."
+			]
+			id: "3800000001002000"
+			rewards: [
+				{
+					id: "3800000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3800000003002002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3800000003002003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Rei prevenido vale por dois enterros a menos"
+			tasks: [
+				{
+					count: 8L
+					id: "3800000002002001"
+					item: { count: 1, id: "tensura:high_potion" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3800000002002002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			title: "A sala de armas"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3800000001002000"]
+			description: [
+				"O &bSlime Supermassivo&r é raríssimo em campo aberto, um entre mil. Mas existe um jeito mais direto: uma &bCoroa do Rei Slime&r, dessas que dormem em baú de masmorra velha."
+				""
+				"A sua primeira é por conta do reino. &eUse&r a coroa ao ar livre, na superfície, e ele cai a algumas dezenas de blocos de você."
+				""
+				"&7Dica: longe da vila. Ele tem o tamanho da vila.&r"
+			]
+			hide_dependency_lines: true
+			id: "3800000001003000"
+			rewards: [
+				{
+					id: "3800000003003001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3800000003003002"
+					item: { count: 1, id: "tensura_boss_structure:slime_king_summon" }
+					type: "item"
+				}
+			]
+			subtitle: "Convite com data marcada"
+			tasks: [
+				{
+					id: "3800000002003001"
+					title: "Escolhi um campo bem longe da vila"
+					type: "checkmark"
+				}
+			]
+			title: "A Coroa do Rei Slime"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3800000001003000"]
+			description: [
+				"Entre cinquenta e cem mil de EP, todos moles. O perigo não é o golpe, é o peso: não fique embaixo."
+				""
+				"Ele deixa &bNúcleo de Slime&r e pedaço para dar e vender."
+			]
+			id: "3800000001004000"
+			rewards: [
+				{
+					id: "3800000003004001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3800000003004002"
+					item: { count: 32, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3800000003004003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Gelatina com código postal"
+			tasks: [
+				{
+					entity: "tensura:supermassive_slime"
+					id: "3800000002004001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&6Slime Supermassivo&r"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3800000001004000"]
+			description: [
+				"Entregue &e32 Pedaços de Slime&r para a obra do fosso. Barato, renovável e profundamente ofensivo para quem cair dentro."
+			]
+			id: "3800000001005000"
+			rewards: [
+				{
+					id: "3800000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3800000003005002"
+					item: { count: 16, id: "minecraft:slime_block" }
+					type: "item"
+				}
+				{
+					id: "3800000003005003"
+					item: { count: 1, id: "tensura:slime_core" }
+					type: "item"
+				}
+			]
+			subtitle: "Ninguém escala o que escorrega"
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "3800000002005001"
+					item: { count: 1, id: "tensura:slime_chunk" }
+					type: "item"
+				}
+			]
+			title: "Defesa elástica"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3800000001002000"]
+			description: [
+				"De cada mil orcs, um nasce &bLorde&r. Onde ele está, os outros param de fugir. Perto de noventa mil de EP e fome de sobra."
+				""
+				"Procure em terra de orc e desconfie do que comanda. Às vezes ele deixa &bSangue Real&r."
+				""
+				"&7Dica: Lorde que come demais deixa de ser Lorde. Se você viu um, não deixe para semana que vem.&r"
+			]
+			hide_dependency_lines: true
+			id: "3800000001006000"
+			rewards: [
+				{
+					id: "3800000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3800000003006002"
+					item: { count: 32, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3800000003006003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Um banquete andando"
+			tasks: [
+				{
+					entity: "tensura:orc_lord"
+					id: "3800000002006001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "O Lorde Orc"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3800000001006000"]
+			description: [
+				"Um templo no deserto guarda o que sobra quando um Lorde come todos os outros. O mapa é seu; antes, mostre que está pronto: &e4 Lingotes de Magipedra Pura&r e poções."
+				""
+				"Reforce as armas com ele, ou carregue como desculpa. &eUse&r o mapa para ele apontar o templo mais próximo."
+			]
+			id: "3800000001007000"
+			rewards: [
+				{
+					id: "3800000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "3800000003007002"
+					item: { count: 1, id: "tensura_boss_structure:orc_disaster_temple_map" }
+					type: "item"
+				}
+			]
+			subtitle: "Mapa manchado de alguma coisa"
+			tasks: [
+				{
+					count: 4L
+					id: "3800000002007001"
+					item: { count: 1, id: "tensura:pure_magisteel_ingot" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3800000002007002"
+					item: { count: 1, id: "tensura:high_potion" }
+					type: "item"
+				}
+			]
+			title: "O templo na areia"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3800000001007000"]
+			description: [
+				"Mais de &eduzentos mil&r de EP. Ele se cura do que come, e o cardápio inclui os seus súditos: deixe os fracos em casa."
+				""
+				"Derrube o Orc do Desastre e a fome acaba para um povo inteiro. Alguns vão bater no seu portão no dia seguinte."
+			]
+			id: "3800000001008000"
+			rewards: [
+				{
+					id: "3800000003008001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "3800000003008002"
+					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3800000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "Ou você, ou o mapa inteiro"
+			tasks: [
+				{
+					advancement: "tensura:eat_or_be_eaten"
+					criterion: ""
+					id: "3800000002008001"
+					type: "advancement"
+				}
+			]
+			title: "&6Orc do Desastre&r"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3800000001008000"]
+			description: [
+				"Os orcs ficaram sem rei e com fome. Entregue &e128 pães&r: é o que a sua padaria faz num bom dia, e é mais do que qualquer um já fez por eles."
+				""
+				"Os Selos de Vassalagem da recompensa têm destino certo. Nomeie, traga, dê teto."
+			]
+			id: "3800000001009000"
+			rewards: [
+				{
+					id: "3800000003009001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "3800000003009002"
+					item: { count: 4, id: "soberania:selo_de_vassalagem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3800000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Governar é alimentar quem te mordeu"
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "3800000002009001"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			title: "Mesa para mais cem"
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3800000001002000"]
+			description: [
+				"Existe uma escola na planície, com carteiras no lugar e ninguém nelas. Quase ninguém."
+				""
+				"O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de Habilidades."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "380000000100A000"
+			rewards: [
+				{
+					id: "380000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "380000000300A002"
+					item: { count: 1, id: "tensura_boss_structure:shizhu_school_map" }
+					type: "item"
+				}
+				{
+					id: "380000000300A003"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém ainda dá aula ali"
+			tasks: [
+				{
+					ability: "tensura:heat_resistance"
+					id: "380000000200A001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "A escola vazia"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["380000000100A000"]
+			description: [
+				"Quase duzentos mil de EP e uma espada que não treme. Ela luta como quem pede desculpas."
+				""
+				"Não baixe a guarda quando ela cair. A segunda metade da luta é quem estava lá dentro."
+			]
+			id: "380000000100B000"
+			rewards: [
+				{
+					id: "380000000300B001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "380000000300B002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "380000000300B003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "A máscara está rachada"
+			tasks: [
+				{
+					entity: "tensura:shizu"
+					id: "380000000200B001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Shizu"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["380000000100B000"]
+			description: [
+				"&bIfrit&r é o Espírito Maior do fogo, e está irritado por ter perdido a casa. Derrote-o &elivre&r, sem contrato com ninguém."
+				""
+				"Água não resolve; distância e resistência, sim. O Núcleo de Fogo da recompensa, posto no Forno de fusão, atiça a chama."
+			]
+			id: "380000000100C000"
+			rewards: [
+				{
+					id: "380000000300C001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "380000000300C002"
+					item: { count: 1, id: "tensura:element_core_fire" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "380000000300C003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.7d
+			subtitle: "O inquilino"
+			tasks: [
+				{
+					advancement: "tensura:conqueror_of_flames"
+					criterion: ""
+					id: "380000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "&6Ifrit&r"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["380000000100C000"]
+			description: [
+				"Entregue &e16 estantes e 2 atris&r e dê à colônia uma escola que não pegue fogo. MineColonies tem a dela, e criança que estuda vira adulto que trabalha melhor."
+				""
+				"Se quiser pôr um nome na porta, ela não se importaria."
+			]
+			id: "380000000100D000"
+			rewards: [
+				{
+					id: "380000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "380000000300D002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "380000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Desta vez com alunos"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "380000000200D001"
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "380000000200D002"
+					item: { count: 1, id: "minecraft:lectern" }
+					type: "item"
+				}
+			]
+			title: "A escola reabre"
+			x: 9.0d
+			y: 5.25d
+		}
+	]
+	title: "Grandes Caçadas I"
+}

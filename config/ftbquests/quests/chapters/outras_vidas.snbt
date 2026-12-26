@@ -1,0 +1,1935 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "outras_vidas"
+	group: "0A000000000000E4"
+	icon: {
+		id: "tensura:race_reset_scroll"
+	}
+	id: "3C00000000000000"
+	order_index: 35
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A00000000000101"]
+			description: [
+				"O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
+				""
+				"Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho."
+				""
+				"&7Dica: quer trocar? A Ampulheta do Renascimento resolve, duas vezes por pessoa.&r"
+			]
+			hide_dependency_lines: true
+			id: "3C00000001001000"
+			rewards: [
+				{
+					id: "3C00000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003001002"
+					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Tem de tudo, inclusive macaco"
+			tasks: [
+				{
+					id: "3C00000002001001"
+					title: "Olhei todas as placas"
+					type: "checkmark"
+				}
+			]
+			title: "A vitrine das almas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Asa, garra e uma opinião forte sobre quem anda a pé. Você vê a colônia de cima, que é de onde ela fica bonita."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "3C00000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003002001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003002002"
+					item: { count: 16, id: "minecraft:feather" }
+					type: "item"
+				}
+			]
+			subtitle: "Aluguel nas alturas"
+			tasks: [
+				{
+					id: "3C00000002002001"
+					race: "tensura:harpy"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Harpia"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001002000"]
+			description: [
+				"Com &e200.000 EP&r as outras param de voar na sua frente. Dali em diante o caminho é de espírito: Pássaro Espiritual, e um dia algo que os templos vão ter de reformar o teto para receber."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003003002"
+					item: { count: 8, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+			]
+			subtitle: "O ninho virou corte"
+			tasks: [
+				{
+					id: "3C00000002003001"
+					race: "tensura:harpy_queen"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Rainha Harpia"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Osso e teimosia. Você não come, não dorme e não entende por que os outros reclamam tanto da noite."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "3C00000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003004001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003004002"
+					item: { count: 16, id: "minecraft:bone" }
+					type: "item"
+				}
+			]
+			subtitle: "Emagreceu além da conta"
+			tasks: [
+				{
+					id: "3C00000002004001"
+					race: "tensura:wight"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Espectro"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001004000"]
+			description: [
+				"Chegue a &e200.000 EP&r. Existe outra saída no Menu de Evolução, a de voltar a ser gente, para quem sentiu saudade de pele."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003005002"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+			]
+			subtitle: "A coroa assentou direto no osso"
+			tasks: [
+				{
+					id: "3C00000002005001"
+					race: "tensura:wight_king"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Rei Espectro"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você cabe na colônia, desde que ninguém tenha terminado o telhado. Em compensação, muralha para você é banco."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cobblestone_wall"
+			}
+			id: "3C00000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003006001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003006002"
+					item: { count: 32, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Cuidado com a porta"
+			tasks: [
+				{
+					id: "3C00000002006001"
+					race: "tensura:giant"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Gigante"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001006000"]
+			description: [
+				"São &e300.000 EP&r e &e20 Detritos Ancestrais&r, porque um corpo desses precisa de alicerce. Reserve uma temporada no Nether."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003007001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003007002"
+					item: { count: 2, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+			]
+			subtitle: "O chão pediu trégua"
+			tasks: [
+				{
+					id: "3C00000002007001"
+					race: "tensura:ancient_giant"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Gigante Antigo"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Nasceu pequena, com fome e cercada de irmãs que também estão com fome. Tudo que você virar daqui em diante é mérito seu."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "3C00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003008001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003008002"
+					item: { count: 32, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			subtitle: "Oito patas, zero amigos"
+			tasks: [
+				{
+					id: "3C00000002008001"
+					race: "tensura_kumodesu:small_lesser_taratect"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Pequena Taratect"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001008000"]
+			description: [
+				"Com &e20.000 EP&r você escolhe: seguir &bpequena&r, ágil e cheia de truque, ou engrossar o corpo pelo ramo &binferior&r, o do veneno pesado. A escolha define a família inteira."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003009002"
+					item: { count: 8, id: "minecraft:fermented_spider_eye" }
+					type: "item"
+				}
+			]
+			subtitle: "A casca antiga ficou no canto"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C00000002009001"
+					type: "advancement"
+				}
+			]
+			title: "Primeira muda"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você nasceu do que escuta debaixo da terra. Não tem rosto, mas já tem fama, e os mineiros da colônia andam pisando mais leve."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "3C0000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300A001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000300A002"
+					item: { count: 16, id: "minecraft:sculk" }
+					type: "item"
+				}
+			]
+			subtitle: "O silêncio te fez"
+			tasks: [
+				{
+					id: "3C0000000200A001"
+					race: "mysticism:sculk_worm"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Verme de sculk"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C0000000100A000"]
+			description: [
+				"O caminho mais curto é o do &bGuinchador da alma&r, com &e4.000 EP&r. Essência de fogo ou de raio leva a outros vermes, bem menos discretos."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300B001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C0000000300B002"
+					item: { count: 2, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora o chão grita por você"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "A segunda pele"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Uma casca em branco. Formiga, vespa, louva-a-deus, besouro, centopeia, escorpião: ainda não está decidido, e a decisão é sua."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "3C0000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300C001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000300C002"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Pequeno, por enquanto"
+			tasks: [
+				{
+					id: "3C0000000200C001"
+					race: "mysticism:insect"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Inseto místico"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C0000000100C000"]
+			description: [
+				"Escolha a sua casta no Menu de Evolução. Todas crescem em degraus de EP até virar &bInsectar&r, com corpo de gente e temperamento de colmeia."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300D001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C0000000300D002"
+					item: { count: 16, id: "minecraft:honeycomb" }
+					type: "item"
+				}
+			]
+			subtitle: "Cada um com seu ferrão"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "A casta"
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Quatro patas e faro para confusão. O Tensura tem lobos selvagens lá fora; você é o que pensa."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bone_meal"
+			}
+			id: "3C0000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300E001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000300E002"
+					item: { count: 16, id: "minecraft:beef" }
+					type: "item"
+				}
+			]
+			subtitle: "A matilha é você"
+			tasks: [
+				{
+					id: "3C0000000200E001"
+					race: "mysticism:direwolf"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Lobo-terrível"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C0000000100E000"]
+			description: [
+				"A próxima forma depende do seu EP e de &bonde você está&r: cada bioma puxa uma presa diferente. Leia as opções no Menu de Evolução antes de viajar."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000300F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C0000000300F002"
+					item: { count: 16, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+			]
+			subtitle: "O lugar te tinge"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000200F001"
+					type: "advancement"
+				}
+			]
+			title: "A cor da presa"
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você é um pedaço de elemento que resolveu ter vontade própria. Espíritos do Labirinto te tratam como parente distante."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "3C00000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003010001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003010002"
+					item: { count: 8, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+			]
+			subtitle: "Um susto com temperatura"
+			tasks: [
+				{
+					id: "3C00000002010001"
+					race: "mysticism:lesser_elemental"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Elemental menor"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001010000"]
+			description: [
+				"Chegue a &e20.000 EP&r. Depois vem o maior, com duzentos mil, e um dia o &bSenhor elemental&r, com oitocentos mil e nenhum patrão."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003011001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003011002"
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "O clima já comenta"
+			tasks: [
+				{
+					id: "3C00000002011001"
+					race: "mysticism:medium_elemental"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Elemental médio"
+			x: 24.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Asas limpas, currículo vazio. Mandaram você ajudar. Ninguém disse a quem, então comece por quem está construindo a sua casa."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "3C00000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003012001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003012002"
+					item: { count: 8, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "Estagiário do alto"
+			tasks: [
+				{
+					id: "3C00000002012001"
+					race: "mysticism:lesser_angel"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Anjo menor"
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000001012000"]
+			description: [
+				"São &e20.000 EP&r. O degrau seguinte é o Arcanjo, com cento e quarenta mil. Há quem desça em vez de subir; a porta também abre para aquele lado."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003013001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003013002"
+					item: { count: 8, id: "minecraft:glowstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Promovido por insistência"
+			tasks: [
+				{
+					id: "3C00000002013001"
+					race: "mysticism:greater_angel"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Anjo maior"
+			x: 27.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você já perdeu o que tinha para perder. Isso te faz um soldado excelente e um convidado estranho."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "3C00000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003014001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003014002"
+					item: { count: 4, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+			]
+			subtitle: "Alistado depois de morto"
+			tasks: [
+				{
+					id: "3C00000002014001"
+					race: "mysticism:phantom"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Fantasma"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001014000"]
+			description: [
+				"Com &e20.000 EP&r você ganha patente. General pede cento e sessenta mil, e o estado-maior, oitocentos mil. É a única raça com plano de carreira."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003015001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003015002"
+					item: { count: 1, id: "minecraft:iron_sword" }
+					type: "item"
+				}
+			]
+			subtitle: "A farda atravessa, mas é sua"
+			tasks: [
+				{
+					id: "3C00000002015001"
+					race: "mysticism:field_officer"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Oficial de campo"
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"O mundo perdeu a sua ficha. Você começa sem lugar na história, o que é ruim para herança e ótimo para surpresa."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "3C00000001016000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003016001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003016002"
+					item: { count: 1, id: "minecraft:writable_book" }
+					type: "item"
+				}
+			]
+			subtitle: "Quem?"
+			tasks: [
+				{
+					id: "3C00000002016001"
+					race: "mysticism:forgotten"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Esquecido"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001016000"]
+			description: [
+				"Junte &e100.000 EP&r e a sua sombra volta a encostar no chão. Mais adiante existe uma escolha: ficar completo ou ficar vazio."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003017001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003017002"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			subtitle: "Alguém lembrou de você"
+			tasks: [
+				{
+					id: "3C00000002017001"
+					race: "mysticism:remnant"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Remanescente"
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Nasceu com a porta da magia trancada. Sobrou o corpo, e você tratou de fazer dele um argumento."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "3C00000001018000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003018001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003018002"
+					item: { count: 24, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem magia. Com raiva."
+			tasks: [
+				{
+					id: "3C00000002018001"
+					race: "mysticism:restricted_human"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Humano restrito"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001018000"]
+			description: [
+				"Chegue a &e200.000 EP&r. Todo mundo que já te chamou de limitado vai querer foto. Cobre, e ponha o dinheiro no fundo da guarda."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001019000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003019001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003019002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Fez na mão o que os outros fazem rezando"
+			tasks: [
+				{
+					id: "3C00000002019001"
+					race: "mysticism:restricted_saint"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Santo restrito"
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Comprido, frio e ainda sem lado. Fogo ou gelo: a sua barriga decide, e ela ainda não provou nenhum dos dois."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:turtle_scute"
+			}
+			id: "3C0000000101A000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301A001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000301A002"
+					item: { count: 16, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Dragão em rascunho"
+			tasks: [
+				{
+					id: "3C0000000201A001"
+					race: "mysticism:attuned_wyrm"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Wyrm sintonizado"
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C0000000101A000"]
+			description: [
+				"Consuma &bessência de chama&r para virar wyrm de pira, ou &bessência de gelo&r para virar wyrm glacial. Não há terceira via, e o morno não evolui."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000101B000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301B001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C0000000301B002"
+					item: { count: 4, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+			]
+			subtitle: "Você é o que come"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000201B001"
+					type: "advancement"
+				}
+			]
+			title: "Pira ou geleira"
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Chifre, cauda e uma postura que ninguém ensinou. O preço vem depois: a próxima mudança é a mais longa deste capítulo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_breath"
+			}
+			id: "3C0000000101C000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301C001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000301C002"
+					item: { count: 16, id: "minecraft:cooked_mutton" }
+					type: "item"
+				}
+			]
+			subtitle: "Metade dragão, metade paciência"
+			tasks: [
+				{
+					id: "3C0000000201C001"
+					race: "mysticism:dragonoid"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Dragonoide"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C0000000101C000"]
+			description: [
+				"São &e2.000.000 de EP&r. Isso é despertar, Rank S e mais um tanto. Quando chegar, os dragões do reino abaixam a cabeça antes de você pedir."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000101D000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C0000000301D002"
+					item: { count: 1, id: "minecraft:dragon_head" }
+					type: "item"
+				}
+			]
+			subtitle: "Dois milhões depois"
+			tasks: [
+				{
+					id: "3C0000000201D001"
+					race: "mysticism:true_dragonoid"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Dragonoide verdadeiro"
+			x: 12.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você não acredita em raça, acredita em &bcultivo&r: respirar certo, engolir pílula e subir de estágio até o céu reclamar."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bamboo"
+			}
+			id: "3C0000000101E000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301E001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000301E002"
+					item: { count: 32, id: "minecraft:bamboo" }
+					type: "item"
+				}
+			]
+			subtitle: "Imortal em treinamento"
+			tasks: [
+				{
+					id: "3C0000000201E001"
+					race: "mortal_cultivation:wastelander_race"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Errante"
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C0000000101E000"]
+			description: [
+				"Junte &e2.000 EP&r e tome uma &bPílula de Estabelecimento de Fundação&r: Couro de Monstro (B), Cristal de Alta Qualidade e lágrima de ghast na fornalha de alquimia. Depois vem o Núcleo Dourado, com trinta mil."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000101F000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000301F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C0000000301F002"
+					item: { count: 2, id: "minecraft:ghast_tear" }
+					type: "item"
+				}
+			]
+			subtitle: "Primeiro andar de um prédio sem teto"
+			tasks: [
+				{
+					id: "3C0000000201F001"
+					race: "mortal_cultivation:foundation_establishment_race"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Estabelecimento da Fundação"
+			x: 15.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Rápido, esperto e incapaz de respeitar uma cerca. Há uma lenda sobre um macaco que brigou com o céu. Você leu como manual."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:melon_slice"
+			}
+			id: "3C00000001020000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003020001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003020002"
+					item: { count: 32, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+			]
+			subtitle: "Ri primeiro, pergunta depois"
+			tasks: [
+				{
+					id: "3C00000002020001"
+					race: "mortal_cultivation:monkey_race"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Macaco"
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001020000"]
+			description: [
+				"Coma &e10 Frutos espirituais&r. Eles crescem em folhas espirituais, e os outros macacos também sabem disso."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001021000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003021001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003021002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Dieta de dez frutos"
+			tasks: [
+				{
+					id: "3C00000002021001"
+					race: "mortal_cultivation:spirit_monkey_race"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Macaco espiritual"
+			x: 18.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Alada, curiosa e perigosa nessa ordem. O reino precisa de biblioteca; você precisa de uma desculpa para ficar."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3C00000001022000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003022001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003022002"
+					item: { count: 16, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Coleciona livros e capitais inimigas"
+			tasks: [
+				{
+					id: "3C00000002022001"
+					race: "tennogamenolife:flugel"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Flügel"
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001022000"]
+			description: [
+				"Pede &e150.000 EP&r e uma lista de chefes derrubados. O Menu de Evolução mostra quantos faltam."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001023000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003023001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003023002"
+					item: { count: 8, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
+			subtitle: "A estante cresceu, você também"
+			tasks: [
+				{
+					id: "3C00000002023001"
+					race: "tennogamenolife:higher_flugel"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Flügel superior"
+			x: 21.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Você foi montado, não nascido. O Ferreiro te olha com carinho e com uma chave de fenda. Você ainda está avaliando a proposta."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "3C00000001024000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003024001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003024002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Sentimento: em atualização"
+			tasks: [
+				{
+					id: "3C00000002024001"
+					race: "tennogamenolife:machine"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Máquina"
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001024000"]
+			description: [
+				"Aos &e150.000 EP&r você escolhe um modelo: comando, combate, projeto, análise ou observação. É definitivo como toda boa especificação, ou seja, até a próxima."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001025000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003025001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003025002"
+					item: { count: 8, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Parâmetros aceitos"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C00000002025001"
+					type: "advancement"
+				}
+			]
+			title: "Função definida"
+			x: 24.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Sangue de dragão, corpo de quem ainda vai crescer. Trate bem os dragões da colônia: vocês podem ter um tio em comum."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "3C00000001026000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003026001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003026002"
+					item: { count: 16, id: "minecraft:cooked_porkchop" }
+					type: "item"
+				}
+			]
+			subtitle: "Orgulho em tamanho econômico"
+			tasks: [
+				{
+					id: "3C00000002026001"
+					race: "tennogamenolife:lesser_dragonia"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Dragônia menor"
+			x: 27.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C00000001026000"]
+			description: [
+				"&e55.000 EP&r e &e5 chefes&r derrubados. A superior pede cem mil, e a partir dali cada nome é um mito."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001027000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003027001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003027002"
+					item: { count: 16, id: "minecraft:fire_charge" }
+					type: "item"
+				}
+			]
+			subtitle: "Voz mais grossa"
+			tasks: [
+				{
+					id: "3C00000002027001"
+					race: "tennogamenolife:middle_dragonia"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Dragônia média"
+			x: 27.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "3C00000001028000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003028001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003028002"
+					item: { count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Baixinho com bigorna própria"
+			tasks: [
+				{
+					id: "3C00000002028001"
+					race: "tennogamenolife:dwarf"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Anão da forja antiga"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001028000"]
+			description: [
+				"Consuma &e50 Fragmentos de Minério Mágico&r. É menos do que um slime come para virar metal, e com muito mais tempero."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001029000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003029001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003029002"
+					item: { count: 1, id: "minecraft:anvil" }
+					type: "item"
+				}
+			]
+			subtitle: "Cinquenta pedras no almoço"
+			tasks: [
+				{
+					id: "3C00000002029001"
+					race: "tennogamenolife:nii_tiruvirugu"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Nii Tiruvirugu"
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Pequena, brilhante e com memória para ofensas. As flores da colônia nunca mais vão murchar sem explicação."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:pink_petals"
+			}
+			id: "3C0000000102A000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302A001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000302A002"
+					item: { count: 8, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Cabe no bolso, não na conversa"
+			tasks: [
+				{
+					id: "3C0000000202A001"
+					race: "trarcane:lesser_fairy"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Fada menor"
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C0000000102A000"]
+			description: [
+				"Chegue a &e100.000 EP&r. Senhor das fadas pede oitocentos mil. Rainha pede dois milhões e uma corte, que por sorte você já está montando."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000102B000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C0000000302B002"
+					item: { count: 32, id: "minecraft:glow_berries" }
+					type: "item"
+				}
+			]
+			subtitle: "A purpurina não sai mais"
+			tasks: [
+				{
+					id: "3C0000000202B001"
+					race: "trarcane:fairy"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Fada"
+			x: 3.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Em algum lugar da sua família alguém se casou com um elemento. Ninguém fala disso nas festas."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:prismarine_shard"
+			}
+			id: "3C0000000102C000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302C001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000302C002"
+					item: { count: 8, id: "minecraft:prismarine_shard" }
+					type: "item"
+				}
+			]
+			subtitle: "Filho do tempo, no sentido do clima"
+			tasks: [
+				{
+					id: "3C0000000202C001"
+					race: "trarcane:genasi"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Genasi"
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C0000000102C000"]
+			description: [
+				"Com &e200.000 EP&r a herança se decide: &bar, terra, fogo ou água&r. Os quatro se reencontram na forma ancestral, com um milhão."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000102D000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C0000000302D002"
+					item: { count: 1, id: "minecraft:heart_of_the_sea" }
+					type: "item"
+				}
+			]
+			subtitle: "A avó tinha razão"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000202D001"
+					type: "advancement"
+				}
+			]
+			title: "O elemento da família"
+			x: 6.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Todo mundo muda de calçada até precisar de você. Aí é \"nobre amigo\". Anote quem fez o quê."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_wart"
+			}
+			id: "3C0000000102E000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302E001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C0000000302E002"
+					item: { count: 16, id: "minecraft:nether_wart" }
+					type: "item"
+				}
+			]
+			subtitle: "Os chifres são de família"
+			tasks: [
+				{
+					id: "3C0000000202E001"
+					race: "trarcane:tiefling"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Tiefling"
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C0000000102E000"]
+			description: [
+				"Aos &e200.000 EP&r você assume uma linhagem: &babissal, ctônica ou infernal&r. As três levam ao Tiefling maior, com oitocentos mil."
+			]
+			hide_until_deps_complete: true
+			id: "3C0000000102F000"
+			optional: true
+			rewards: [
+				{
+					id: "3C0000000302F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C0000000302F002"
+					item: { count: 16, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+			]
+			subtitle: "Escolha o avô menos pior"
+			tasks: [
+				{
+					advancement: "tensura:grow_spurt"
+					criterion: ""
+					id: "3C0000000202F001"
+					type: "advancement"
+				}
+			]
+			title: "A linhagem"
+			x: 9.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Pequeno, organizado e apaixonado por qualquer coisa que brilhe. O Armazém da colônia tem medo de você."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:raw_gold"
+			}
+			id: "3C00000001030000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003030001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003030002"
+					item: { count: 8, id: "minecraft:raw_gold" }
+					type: "item"
+				}
+			]
+			subtitle: "Achado não é roubado"
+			tasks: [
+				{
+					id: "3C00000002030001"
+					race: "stextras:kobold"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Kobold"
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001030000"]
+			description: [
+				"Aos &e20.000 EP&r você abre banca. Guerreiro vem com cem mil, e Chefe com quatrocentos mil e um chapéu melhor."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001031000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003031001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3C00000003031002"
+					item: { count: 4, id: "tensura:silver_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "Tudo tem preço, até o troco"
+			tasks: [
+				{
+					id: "3C00000002031001"
+					race: "stextras:kobold_trader"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Comerciante Kobold"
+			x: 12.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Leve como boato. Viajantes te seguem achando que é uma lanterna; tente levá-los para a Taverna em vez do brejo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "3C00000001032000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003032001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003032002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "A luz no pântano era você"
+			tasks: [
+				{
+					id: "3C00000002032001"
+					race: "stextras:wispfolk"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Povo-fátuo"
+			x: 15.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001032000"]
+			description: [
+				"Chegue a &e100.000 EP&r. O vento passa a ser seu, e o Zéfiro, com quatrocentos mil, passa a ser meta."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001033000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003033001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003033002"
+					item: { count: 16, id: "minecraft:wind_charge" }
+					type: "item"
+				}
+			]
+			subtitle: "O boato virou notícia"
+			tasks: [
+				{
+					id: "3C00000002033001"
+					race: "stextras:gale_wisp"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Fátuo de vendaval"
+			x: 15.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Educada, elegante e envolvida em três confusões ao mesmo tempo. A colônia te adora e conta os talheres."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sweet_berries"
+			}
+			id: "3C00000001034000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003034001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003034002"
+					item: { count: 32, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma cauda. Por ora."
+			tasks: [
+				{
+					id: "3C00000002034001"
+					race: "stextras:mystic_fox"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Raposa mística"
+			x: 18.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001034000"]
+			description: [
+				"&e100.000 EP&r. As &bNove caudas&r pedem quatrocentos mil e quatro chefes derrubados, e valem cada pelo."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001035000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003035001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003035002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "As caudas estão a caminho"
+			tasks: [
+				{
+					id: "3C00000002035001"
+					race: "stextras:soul_beast"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Fera de alma"
+			x: 18.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Mora em flor, trabalha em segredo e cobra em mel. Cuide de um jardim na colônia e ele cuidará de você."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:azalea"
+			}
+			id: "3C00000001036000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003036001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003036002"
+					item: { count: 4, id: "minecraft:flowering_azalea" }
+					type: "item"
+				}
+			]
+			subtitle: "Prima da fada, menos paciente"
+			tasks: [
+				{
+					id: "3C00000002036001"
+					race: "stextras:pixie"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Pixie"
+			x: 21.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001036000"]
+			description: [
+				"Chegue a &e100.000 EP&r. Mais tarde vem a &bDríade&r, com quatrocentos mil e quatro chefes, e a floresta inteira passa a ser parente."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001037000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003037001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003037002"
+					item: { count: 1, id: "minecraft:spore_blossom" }
+					type: "item"
+				}
+			]
+			subtitle: "A flor não aguenta mais o peso"
+			tasks: [
+				{
+					id: "3C00000002037001"
+					race: "stextras:high_pixie"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Alto Pixie"
+			x: 21.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3C00000001001000"]
+			description: [
+				"Parecido com o inseto místico só para quem olha de longe. Este tem um caminho só, reto e blindado."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:brown_dye"
+			}
+			id: "3C00000001038000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003038001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3C00000003038002"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Casca grossa, coração também"
+			tasks: [
+				{
+					id: "3C00000002038001"
+					race: "stextras:insect"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Inseto do trono"
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3C00000001038000"]
+			description: [
+				"Com &e100.000 EP&r você se levanta em duas pernas. O passo seguinte pede quatrocentos mil e o &bExoesqueleto&r dominado, então use a sua casca desde já."
+			]
+			hide_until_deps_complete: true
+			id: "3C00000001039000"
+			optional: true
+			rewards: [
+				{
+					id: "3C00000003039001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C00000003039002"
+					item: { count: 8, id: "minecraft:honey_block" }
+					type: "item"
+				}
+			]
+			subtitle: "De pé, enfim"
+			tasks: [
+				{
+					id: "3C00000002039001"
+					race: "stextras:insectar"
+					type: "tensura_ftb:race"
+				}
+			]
+			title: "Insectar"
+			x: 24.0d
+			y: 11.75d
+		}
+	]
+	title: "Outras Vidas"
+}

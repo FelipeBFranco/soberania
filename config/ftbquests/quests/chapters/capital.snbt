@@ -13,7 +13,7 @@
 	quests: [
 		{
 			description: [
-				"Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
+				"Este mundo tem uma &bcapital&r, a da &bTecnocracia Stifler&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
 				""
 				"Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância."
 				""
@@ -77,7 +77,7 @@
 					type: "checkmark"
 				}
 			]
-			title: "Dez rostos"
+			title: "Doze rostos"
 			x: 0.0d
 			y: 1.75d
 		}
@@ -173,7 +173,74 @@
 		{
 			dependencies: ["2600000001001000"]
 			description: [
-				"O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho."
+				"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
+				""
+				"A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente."
+				""
+				"Pergunte ao Imperador pelas outras três bandeiras: o &bConcílio de Velaris&r, os &bClãs de Drakmor&r e a &bLiga de Ouro de Sarvessa&r. Um dia elas batem na sua porta, e é bom saber quem é."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:wrench"
+			}
+			id: "260000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "260000000300B001"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "O trono não gira mais"
+			tasks: [
+				{
+					id: "260000000200B001"
+					title: "Fui apresentado à corte"
+					type: "checkmark"
+				}
+			]
+			title: "A corte de Nero"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["260000000100B000"]
+			description: [
+				"Fundou a colônia? Escolha o que ela é: &breino&r, &bimpério&r, &bteocracia&r ou &btecnocracia&r. O seu título vem junto, de Rainha a Grão-Engenheiro."
+				""
+				"É só o nome: nenhum governo é mais forte que o outro. Se você não escolher, fica reino."
+				""
+				"&7Dica: a lista aparece no chat quando você funda a colônia.&r Fechou sem ler? Digite &e/soberania governo&r ou fale com o Imperador."
+			]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "260000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "260000000300C001"
+					type: "xp"
+					xp: 30
+				}
+			]
+			subtitle: "O carimbo é por sua conta"
+			tasks: [
+				{
+					id: "260000000200C001"
+					title: "Escolhi o meu governo"
+					type: "checkmark"
+				}
+			]
+			title: "O nome na porta"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2600000001001000"]
+			description: [
+				"O &bImperador Nero&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho. Não precisa se ajoelhar: atrasa a produção."
 				""
 				"O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem."
 			]
@@ -193,18 +260,18 @@
 					advancement: "soberania:rei/1_estrada"
 					criterion: ""
 					id: "2600000002006001"
-					title: "Cumprir a missão do rei"
+					title: "Cumprir a missão do Imperador"
 					type: "advancement"
 				}
 			]
 			title: "A estrada é de todos"
-			x: 7.5d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2600000001006000"]
 			description: [
-				"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."
+				"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O Imperador recebe bem quem chega com comida."
 			]
 			id: "2600000001007000"
 			optional: true
@@ -221,18 +288,18 @@
 					advancement: "soberania:rei/2_celeiro"
 					criterion: ""
 					id: "2600000002007001"
-					title: "Cumprir a missão do rei"
+					title: "Cumprir a missão do Imperador"
 					type: "advancement"
 				}
 			]
 			title: "Celeiro vazio"
-			x: 7.5d
+			x: 10.5d
 			y: 1.75d
 		}
 		{
 			dependencies: ["2600000001007000"]
 			description: [
-				"O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
+				"O Imperador marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
 				""
 				"&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r"
 			]
@@ -251,12 +318,12 @@
 					advancement: "soberania:rei/3_vizinhos"
 					criterion: ""
 					id: "2600000002008001"
-					title: "Cumprir a missão do rei"
+					title: "Cumprir a missão do Imperador"
 					type: "advancement"
 				}
 			]
 			title: "Os vizinhos"
-			x: 7.5d
+			x: 10.5d
 			y: 3.5d
 		}
 		{
@@ -279,12 +346,12 @@
 					advancement: "soberania:rei/4_terra"
 					criterion: ""
 					id: "2600000002009001"
-					title: "Cumprir a missão do rei"
+					title: "Cumprir a missão do Imperador"
 					type: "advancement"
 				}
 			]
 			title: "Terra própria"
-			x: 7.5d
+			x: 10.5d
 			y: 5.25d
 		}
 		{
@@ -310,18 +377,18 @@
 				}
 			]
 			shape: "gear"
-			subtitle: "Dois reinos nesta estrada"
+			subtitle: "Dois governos nesta estrada"
 			tasks: [
 				{
 					advancement: "soberania:rei/5_estandarte"
 					criterion: ""
 					id: "260000000200A001"
-					title: "Cumprir a missão do rei"
+					title: "Cumprir a missão do Imperador"
 					type: "advancement"
 				}
 			]
 			title: "O estandarte cinza"
-			x: 7.5d
+			x: 10.5d
 			y: 7.0d
 		}
 	]

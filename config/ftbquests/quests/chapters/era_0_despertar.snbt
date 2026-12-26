@@ -55,7 +55,7 @@
 			id: "0A00000000000102"
 			rewards: [
 				{ id: "0A00000000000402", item: { count: 4, id: "tensura:low_quality_magic_crystal" }, type: "item" }
-				{ id: "0A00000000000502", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A00000000000502", type: "xp", xp: 15 }
 			]
 			subtitle: "A pedra que brilha"
 			tasks: [{
@@ -80,7 +80,7 @@
 			id: "0A00000000000103"
 			rewards: [
 				{ existence: "MAX_EP", id: "0A00000000000403", type: "tensura_ftb:existence_value", value: 100 }
-				{ id: "0A00000000000503", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A00000000000503", type: "xp", xp: 15 }
 			]
 			subtitle: "Quanto você existe"
 			tasks: [{
@@ -105,7 +105,7 @@
 			id: "0A00000000000105"
 			rewards: [
 				{ existence: "MAX_EP", id: "0A00000000000405", type: "tensura_ftb:existence_value", value: 150 }
-				{ id: "0A00000000000505", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A00000000000505", type: "xp", xp: 20 }
 			]
 			subtitle: "Use até virar parte de você"
 			tasks: [{
@@ -133,7 +133,7 @@
 			id: "0A00000000000106"
 			rewards: [
 				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0A00000000000406", table_id: 720575940379279604L, type: "random" }
-				{ id: "0A00000000000506", type: "xp_levels", xp_levels: 50 }
+				{ id: "0A00000000000506", type: "xp", xp: 30 }
 				{ exclude_from_claim_all: true, id: "0A00000000000606", table_id: 720575940379279602L, type: "random" }
 			]
 			shape: "hexagon"
@@ -162,7 +162,7 @@
 			id: "0A00000000000107"
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000407", table_id: 720575940379279602L, type: "random" }
-				{ id: "0A00000000000507", type: "xp_levels", xp_levels: 100 }
+				{ id: "0A00000000000507", type: "xp", xp: 40 }
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -189,7 +189,7 @@
 			id: "0A00000000000108"
 			rewards: [
 				{ id: "0A00000000000408", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }
-				{ id: "0A00000000000508", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A00000000000508", type: "xp", xp: 15 }
 			]
 			subtitle: "Aqui"
 			tasks: [{
@@ -211,7 +211,7 @@
 			id: "0A00000000000109"
 			rewards: [
 				{ id: "0A00000000000409", item: { count: 16, id: "minecraft:torch" }, type: "item" }
-				{ id: "0A00000000000509", type: "xp_levels", xp_levels: 5 }
+				{ id: "0A00000000000509", type: "xp", xp: 10 }
 			]
 			subtitle: "Só sobreviva"
 			tasks: [{
@@ -236,7 +236,7 @@
 			id: "0A0000000000010A"
 			rewards: [
 				{ id: "0A0000000000040A", item: { count: 1, id: "minecolonies:ancienttome" }, type: "item" }
-				{ id: "0A0000000000050A", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A0000000000050A", type: "xp", xp: 20 }
 			]
 			subtitle: "Antes da cidade"
 			tasks: [{
@@ -259,7 +259,7 @@
 			]
 			id: "0A0000000000010B"
 			rewards: [
-				{ id: "0A0000000000040B", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A0000000000040B", type: "xp", xp: 20 }
 				{ exclude_from_claim_all: true, id: "0A0000000000050B", table_id: 720575940379279601L, type: "random" }
 			]
 			subtitle: "Quem desenha, manda"
@@ -285,7 +285,7 @@
 			optional: true
 			rewards: [
 				{ id: "0A0000000000040C", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }
-				{ id: "0A0000000000050C", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A0000000000050C", type: "xp", xp: 15 }
 			]
 			subtitle: "Nem tudo que brilha é ferro"
 			tasks: [{
@@ -311,7 +311,7 @@
 			optional: true
 			rewards: [
 				{ id: "0A0000000000040D", item: { count: 2, id: "create:cogwheel" }, type: "item" }
-				{ id: "0A0000000000050D", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A0000000000050D", type: "xp", xp: 20 }
 			]
 			subtitle: "Força de graça"
 			tasks: [
@@ -344,7 +344,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A0000000000040E", table_id: 720575940379279601L, type: "random" }
-				{ id: "0A0000000000050E", type: "xp_levels", xp_levels: 50 }
+				{ id: "0A0000000000050E", type: "xp", xp: 30 }
 			]
 			subtitle: "O primeiro braço do reino"
 			tasks: [{
@@ -368,7 +368,7 @@
 			id: "0A0000000000010F"
 			optional: true
 			rewards: [
-				{ id: "0A0000000000040F", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A0000000000040F", type: "xp", xp: 15 }
 			]
 			subtitle: "Não leia tudo ainda"
 			tasks: [{
@@ -393,7 +393,7 @@
 			optional: true
 			rewards: [
 				{ id: "0A00000000000410", item: { count: 4, id: "ars_nouveau:sourceberry_bush" }, type: "item" }
-				{ id: "0A00000000000510", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A00000000000510", type: "xp", xp: 20 }
 			]
 			subtitle: "A magia tem um preço"
 			tasks: [{
@@ -419,7 +419,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000411", table_id: 720575940379279601L, type: "random" }
-				{ id: "0A00000000000511", type: "xp_levels", xp_levels: 50 }
+				{ id: "0A00000000000511", type: "xp", xp: 30 }
 			]
 			subtitle: "Um livro, um gesto"
 			tasks: [{
@@ -443,7 +443,7 @@
 			id: "0A00000000000112"
 			optional: true
 			rewards: [
-				{ id: "0A00000000000412", type: "xp_levels", xp_levels: 10 }
+				{ id: "0A00000000000412", type: "xp", xp: 15 }
 			]
 			subtitle: "Maior do que a clareira"
 			tasks: [{
@@ -468,7 +468,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000413", table_id: 720575940379279601L, type: "random" }
-				{ id: "0A00000000000513", type: "xp_levels", xp_levels: 25 }
+				{ id: "0A00000000000513", type: "xp", xp: 20 }
 			]
 			subtitle: "Não terminou bem para eles"
 			tasks: [
@@ -495,7 +495,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000414", table_id: 720575940379279602L, type: "random" }
-				{ id: "0A00000000000514", type: "xp_levels", xp_levels: 50 }
+				{ id: "0A00000000000514", type: "xp", xp: 30 }
 			]
 			subtitle: "Onde os elfos não querem visita"
 			tasks: [{
@@ -516,7 +516,7 @@
 			]
 			id: "0A00000000000115"
 			optional: true
-			rewards: [{ id: "0A00000000000415", type: "xp_levels", xp_levels: 5 }]
+			rewards: [{ id: "0A00000000000415", type: "xp", xp: 10 }]
 			shape: "diamond"
 			subtitle: "Tecla K"
 			tasks: [{ id: "0A00000000000215", title: "Abri o painel", type: "checkmark" }]
@@ -533,7 +533,7 @@
 			]
 			id: "0A00000000000116"
 			optional: true
-			rewards: [{ id: "0A00000000000416", type: "xp_levels", xp_levels: 5 }]
+			rewards: [{ id: "0A00000000000416", type: "xp", xp: 10 }]
 			shape: "diamond"
 			subtitle: "Comuns, Únicas, Supremas"
 			tasks: [{ id: "0A00000000000216", title: "Entendi as habilidades", type: "checkmark" }]
@@ -552,7 +552,7 @@
 			]
 			id: "0A00000000000117"
 			optional: true
-			rewards: [{ id: "0A00000000000417", type: "xp_levels", xp_levels: 5 }]
+			rewards: [{ id: "0A00000000000417", type: "xp", xp: 10 }]
 			shape: "diamond"
 			subtitle: "Quanto você existe"
 			tasks: [{ id: "0A00000000000217", title: "Entendi EP e ranks", type: "checkmark" }]
@@ -571,7 +571,7 @@
 			]
 			id: "0A00000000000119"
 			optional: true
-			rewards: [{ id: "0A00000000000419", type: "xp_levels", xp_levels: 5 }]
+			rewards: [{ id: "0A00000000000419", type: "xp", xp: 10 }]
 			shape: "diamond"
 			subtitle: "Cidadãos têm fome"
 			tasks: [{ id: "0A00000000000219", title: "Entendi a colônia", type: "checkmark" }]
@@ -622,7 +622,7 @@
 				{ id: "0A0000000000041B", table_id: 720575940379279603L, type: "choice" }
 				{ exclude_from_claim_all: true, id: "0A0000000000051B", table_id: 720575940379279602L, type: "random" }
 				{ id: "0A0000000000061B", item: { count: 1, id: "minecolonies:clipboard" }, type: "item" }
-				{ id: "0A0000000000071B", type: "xp_levels", xp_levels: 150 }
+				{ id: "0A0000000000071B", type: "xp", xp: 50 }
 			]
 			shape: "gear"
 			size: 2.0d

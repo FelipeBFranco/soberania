@@ -14,7 +14,7 @@ import java.util.TreeMap;
 /** Peoples and events, read from {@code data/<ns>/cultures} and {@code data/<ns>/world_events}. */
 public final class NationRules {
     /** Names and lore stay in files; the core never sees the game's classes, so its codecs live here. */
-    private record CultureFile(String people, double aggression, double commerce, double honor, String raiders, int color, List<String> nations,
+    private record CultureFile(String formal, String people, double aggression, double commerce, double honor, String raiders, int color, List<String> nations,
                                List<String> houses, List<String> rulers, List<Culture.Coin> coins, Map<String, Integer> goods) {}
 
     private static final Codec<Culture.Coin> COIN = RecordCodecBuilder.create(i -> i.group(
@@ -25,6 +25,7 @@ public final class NationRules {
     private static final Codec<List<String>> NAMES = Codec.STRING.listOf(1, 64);
 
     static final Codec<CultureFile> CULTURE = RecordCodecBuilder.create(i -> i.group(
+        Codec.STRING.optionalFieldOf("formal", "").forGetter(CultureFile::formal),
         Codec.STRING.fieldOf("people").forGetter(CultureFile::people),
         Codec.doubleRange(0, 1).fieldOf("aggression").forGetter(CultureFile::aggression),
         Codec.doubleRange(0, 1).fieldOf("commerce").forGetter(CultureFile::commerce),
@@ -58,7 +59,7 @@ public final class NationRules {
     }
 
     public static Codec<Culture> cultureCodec() {
-        return CULTURE.xmap(NationRules::toCulture, c -> new CultureFile(c.people(), c.aggression(), c.commerce(), c.honor(), c.raiders(),
+        return CULTURE.xmap(NationRules::toCulture, c -> new CultureFile(c.formal(), c.people(), c.aggression(), c.commerce(), c.honor(), c.raiders(),
             c.color(), c.nations(), c.houses(), c.rulers(), c.coins(), c.goods()));
     }
 
@@ -67,12 +68,12 @@ public final class NationRules {
     }
 
     private static Culture toCulture(CultureFile f) {
-        return new Culture("", f.people, f.aggression, f.commerce, f.honor, f.raiders, f.color, f.nations, f.houses, f.rulers, f.coins, f.goods);
+        return new Culture("", f.formal, f.people, f.aggression, f.commerce, f.honor, f.raiders, f.color, f.nations, f.houses, f.rulers, f.coins, f.goods);
     }
 
     public static void replaceCultures(Map<ResourceLocation, Culture> loaded) {
         Map<String, Culture> next = new TreeMap<>();
-        loaded.forEach((id, c) -> next.put(id.toString(), new Culture(id.toString(), c.people(), c.aggression(), c.commerce(), c.honor(), c.raiders(),
+        loaded.forEach((id, c) -> next.put(id.toString(), new Culture(id.toString(), c.formal(), c.people(), c.aggression(), c.commerce(), c.honor(), c.raiders(),
             c.color(), c.nations(), c.houses(), c.rulers(), c.coins(), c.goods())));
         cultures = Map.copyOf(next);
     }

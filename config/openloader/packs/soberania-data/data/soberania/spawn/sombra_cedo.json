@@ -1,0 +1,15 @@
+{
+  "entity": "bookofdragons:nightfury",
+  "weight": 5,
+  "world_cap": {"max": 2},
+  "radius_cap": {"radius": 1024, "max": 1},
+  "placement": "air",
+  "when": [
+    {"dimension": "minecraft:overworld"},
+    {"world_age": {"min_days": 5}},
+    {"biome": "#bookofdragons:cold"},
+    {"time": "active"},
+    {"above_ground": {"min": 50, "max": 110}},
+    {"player_distance": {"min": 64}}
+  ]
+}

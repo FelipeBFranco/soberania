@@ -45,6 +45,13 @@ public final class Nations {
         if (!BridgeConfig.NATIONS.get()) return;
         MinecraftServer server = event.getServer();
         NationData data = NationData.of(server);
+        for (Nation stray : data.world.strays()) {
+            data.diplomacy.lose(stray);
+            data.contracts.values().removeIf(c -> c.nation == stray.id || c.prey == stray.id);
+            data.posts.remove(stray.id);
+            data.world.remove(stray);
+            data.setDirty();
+        }
         if (data.world.nations.values().stream().allMatch(Nation::isPlayer)) {
             long seed = server.overworld().getSeed();
             BlockPos center = CapitalData.of(server).center();
@@ -114,6 +121,8 @@ public final class Nations {
                 data.world.chronicle.add(news);
                 data.setDirty();
                 tell(server, List.of(news));
+                ServerPlayer founder = server.getPlayerList().getPlayer(colony.getPermissions().getOwner());
+                if (founder != null) Governments.offer(founder);
             }
             nation.name = colony.getName();
             nation.population = colony.getCitizenManager().getCitizens().size();
@@ -181,7 +190,7 @@ public final class Nations {
     static MutableComponent prefix() {
         return Component.literal("[Mundo] ").withStyle(style -> style.withColor(ChatFormatting.GOLD)
             .withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, "/soberania mundo"))
-            .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, Component.literal("Ver os reinos e a crônica"))));
+            .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, Component.literal("Ver as nações e a crônica"))));
     }
 
     static void tellColony(IColony colony, String text) {

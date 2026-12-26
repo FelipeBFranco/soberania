@@ -1,0 +1,44 @@
+{
+  "formal": "Liga de Ouro de Sarvessa",
+  "people": "povo dos mercadores",
+  "aggression": 0.35,
+  "commerce": 0.9,
+  "honor": 0.45,
+  "raiders": "pirate_ground_raid",
+  "color": 14711067,
+  "nations": [
+    "Sarvessa"
+  ],
+  "houses": [
+    "Casa da Balança",
+    "Casa das Velas",
+    "Casa do Sal",
+    "Casa dos Sete Portos",
+    "Casa da Seda",
+    "Casa do Cofre Fundo"
+  ],
+  "rulers": [
+    "Doge Marcello",
+    "Dogaresa Lívia",
+    "Doge Orsino",
+    "Dogaresa Bianca",
+    "Doge Tadeo",
+    "Dogaresa Fiammetta"
+  ],
+  "coins": [
+    {
+      "singular": "ducado",
+      "plural": "ducados"
+    },
+    {
+      "singular": "dobrão",
+      "plural": "dobrões"
+    }
+  ],
+  "goods": {
+    "minecraft:gold_ingot": 120,
+    "minecraft:ink_sac": 40,
+    "minecraft:prismarine_shard": 60,
+    "minecraft:honey_bottle": 70
+  }
+}

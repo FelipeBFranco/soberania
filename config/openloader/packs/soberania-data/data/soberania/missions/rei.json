@@ -84,7 +84,7 @@
       "title": "Terra própria",
       "offer": "Você já conhece a estrada. Agora escolha um pedaço de chão fora dos meus muros e funde a sua colônia. Eu não mando nela: quero um vizinho, não um criado.",
       "waiting": "Um povo começa com uma Prefeitura. Deixe uns trezentos blocos entre a sua terra e a minha.",
-      "done": "Então temos um novo reino no mapa. Pequeno, mas todos começam assim. Leve o meu presente de boa vizinhança.",
+      "done": "Então temos uma bandeira nova no mapa. Pequena, mas todas começam assim. Se quiser escolher como vão chamar o seu governo, fale comigo. Leve o meu presente de boa vizinhança.",
       "objectives": [
         {
           "text": "Fundar a sua colônia",
@@ -109,7 +109,7 @@
     },
     {
       "title": "O estandarte cinza",
-      "offer": "Saqueadores ergueram um posto perto demais. Eles testam os fracos primeiro, e a sua terra é nova. Vá até lá e mostre que há dois reinos nesta estrada, não um.",
+      "offer": "Saqueadores ergueram um posto perto demais. Eles testam os fracos primeiro, e a sua terra é nova. Vá até lá e mostre que há dois governos nesta estrada, não um.",
       "waiting": "O estandarte deles ainda está de pé. Leve escudo: besta não pergunta quem é.",
       "done": "Hoje a estrada tem dois nomes: o meu e o seu. Tome este ouro. E guarde a espada perto: nem todo vizinho nosso vai gostar da notícia.",
       "objectives": [
@@ -136,5 +136,5 @@
       "advancement": "soberania:rei/5_estandarte"
     }
   ],
-  "finished": "Você já fez por esta cidade mais do que muito nobre com brasão. Cuide do seu povo. Quando os outros reinos se mexerem, vamos conversar de novo."
+  "finished": "Você já fez por esta cidade mais do que muito nobre com brasão. Cuide do seu povo. Quando as outras bandeiras se mexerem, vamos conversar de novo."
 }

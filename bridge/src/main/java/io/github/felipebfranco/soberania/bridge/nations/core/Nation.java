@@ -8,6 +8,8 @@ public final class Nation {
     public String name;
     public String house;
     public String ruler;
+    /** For a player's nation: the title its founder chose, or nothing. */
+    public String title = "";
     public String coin = "";
     public String coins = "";
     /** What it sells and what it lacks: item ids. */

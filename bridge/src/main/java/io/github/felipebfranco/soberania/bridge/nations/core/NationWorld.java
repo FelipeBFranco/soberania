@@ -49,6 +49,8 @@ public final class NationWorld {
         choices.sort(Comparator.comparing(Culture::id));
         if (choices.isEmpty()) return;
         java.util.Collections.shuffle(choices, random);
+        // Never two nations with one name: few names in the files mean few nations in the world.
+        count = Math.min(count, (int) choices.stream().flatMap(c -> c.nations().stream()).distinct().count());
         double turn = random.nextDouble() * Math.PI * 2;
         for (int i = 0; i < count; i++) {
             Culture culture = choices.get(i % choices.size());
@@ -166,7 +168,7 @@ public final class NationWorld {
             relation.memories.clear();
             if (relation.state == Relation.State.WAR) truce(relation);
         }
-        today.add(new News(day, 3, "A " + old + " caiu em " + nation.name + ". Quem reina agora é " + nation.ruler + ", da " + nation.house + "."));
+        today.add(new News(day, 3, Words.the(old) + " caiu em " + nation.name + ". Quem governa agora é " + nation.ruler + ", " + Words.of(nation.house) + "."));
     }
 
     /** What is far from the throne obeys less: a nation that grows too much loses its edges to the smallest one. */
@@ -362,6 +364,11 @@ public final class NationWorld {
     public void remove(Nation nation) {
         nations.remove(nation.id);
         relations.keySet().removeIf(key -> (int) (key >> 32) == nation.id || (int) (long) key == nation.id);
+    }
+
+    /** Nations of peoples that no longer exist in the files. */
+    public List<Nation> strays() {
+        return nations.values().stream().filter(n -> !n.isPlayer() && !cultures.containsKey(n.culture)).toList();
     }
 
     // Names.

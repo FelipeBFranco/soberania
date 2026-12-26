@@ -32,7 +32,7 @@ public class Simular {
                 Map<String, Integer> bens = new TreeMap<>();
                 o.getAsJsonObject("goods").entrySet().forEach(e -> bens.put(e.getKey(), e.getValue().getAsInt()));
                 String id = "soberania:" + p.getFileName().toString().replace(".json", "");
-                POVOS.put(id, new Culture(id, o.get("people").getAsString(), num(o, "aggression"), num(o, "commerce"), num(o, "honor"), o.get("raiders").getAsString(),
+                POVOS.put(id, new Culture(id, o.has("formal") ? o.get("formal").getAsString() : "", o.get("people").getAsString(), num(o, "aggression"), num(o, "commerce"), num(o, "honor"), o.get("raiders").getAsString(),
                     o.get("color").getAsInt(), nomes(o, "nations"), nomes(o, "houses"), nomes(o, "rulers"), moedas, bens));
             }
         }
@@ -66,6 +66,7 @@ public class Simular {
         for (int s = 0; s < mundos; s++) {
             int n = 4 + s % 5, calado = 0;
             NationWorld w = mundo(s * 7919L + 1, n);
+            n = w.nations.size();
             for (int d = 0; d < dias; d++) {
                 List<News> hoje = w.step();
                 calado = hoje.isEmpty() ? calado + 1 : 0;

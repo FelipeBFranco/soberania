@@ -3706,16 +3706,16 @@
 	quest.250000000100C000.quest_subtitle: "Presente de dragão não se recusa"
 	quest.250000000100C000.title: "Trocas de pele"
 	quest.250000000100D000.quest_desc: [
-		"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma."
+		"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela começa a rondar no fim da primeira semana do mundo e não se impressiona com coroa nenhuma."
 		""
 		"Conquiste a confiança dela. Vá de mãos vazias."
 		""
-		"&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r"
+		"&7Dica: suba numa região fria e alta, de noite, longe de casa. São poucas no mundo inteiro: paciência.&r"
 	]
 	quest.250000000100D000.quest_subtitle: "Quando você ouve, já passou"
 	quest.250000000100D000.title: "A sombra sem barulho"
 	quest.2600000001001000.quest_desc: [
-		"Este mundo tem uma &bcapital&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
+		"Este mundo tem uma &bcapital&r, a da &bTecnocracia Stifler&r, e é nela que você nasce. Dentro dos muros ninguém briga, nada explode e não aparece monstro."
 		""
 		"Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância."
 		""
@@ -3729,7 +3729,7 @@
 		"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
 	]
 	quest.2600000001002000.quest_subtitle: "Bom dia não custa moeda"
-	quest.2600000001002000.title: "Dez rostos"
+	quest.2600000001002000.title: "Doze rostos"
 	quest.2600000001003000.quest_desc: [
 		"Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar."
 		""
@@ -3752,19 +3752,19 @@
 	quest.2600000001005000.quest_subtitle: "Quase sempre voltou"
 	quest.2600000001005000.title: "O homem que foi e voltou"
 	quest.2600000001006000.quest_desc: [
-		"O &bRei Aldemar&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho."
+		"O &bImperador Nero&r tem cinco serviços, um depois do outro. Procure-o no castelo e pergunte por trabalho. Não precisa se ajoelhar: atrasa a produção."
 		""
 		"O primeiro é limpar a estrada: dez criaturas da noite. Os amigos por perto também recebem a contagem."
 	]
 	quest.2600000001006000.quest_subtitle: "Dez a menos na noite"
 	quest.2600000001006000.title: "A estrada é de todos"
 	quest.2600000001007000.quest_desc: [
-		"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O rei aceita bem quem chega com comida."
+		"Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O Imperador recebe bem quem chega com comida."
 	]
 	quest.2600000001007000.quest_subtitle: "Pão agora, telhado depois"
 	quest.2600000001007000.title: "Celeiro vazio"
 	quest.2600000001008000.quest_desc: [
-		"O rei marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
+		"O Imperador marca no mapa a vila mais próxima. Vá, veja se está de pé e volte para contar."
 		""
 		"&7Dica: o ponto dourado do minimapa some quando você chega. O pergaminho de retorno do prêmio economiza a volta seguinte.&r"
 	]
@@ -3780,8 +3780,26 @@
 		""
 		"&7Dica: escudo levantado para flecha de besta. E não mate o capitão deles perto da sua vila sem estar pronto para uma invasão.&r"
 	]
-	quest.260000000100A000.quest_subtitle: "Dois reinos nesta estrada"
+	quest.260000000100A000.quest_subtitle: "Dois governos nesta estrada"
 	quest.260000000100A000.title: "O estandarte cinza"
+	quest.260000000100B000.quest_desc: [
+		"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
+		""
+		"A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente."
+		""
+		"Pergunte ao Imperador pelas outras três bandeiras: o &bConcílio de Velaris&r, os &bClãs de Drakmor&r e a &bLiga de Ouro de Sarvessa&r. Um dia elas batem na sua porta, e é bom saber quem é."
+	]
+	quest.260000000100B000.quest_subtitle: "O trono não gira mais"
+	quest.260000000100B000.title: "A corte de Nero"
+	quest.260000000100C000.quest_desc: [
+		"Fundou a colônia? Escolha o que ela é: &breino&r, &bimpério&r, &bteocracia&r ou &btecnocracia&r. O seu título vem junto, de Rainha a Grão-Engenheiro."
+		""
+		"É só o nome: nenhum governo é mais forte que o outro. Se você não escolher, fica reino."
+		""
+		"&7Dica: a lista aparece no chat quando você funda a colônia.&r Fechou sem ler? Digite &e/soberania governo&r ou fale com o Imperador."
+	]
+	quest.260000000100C000.quest_subtitle: "O carimbo é por sua conta"
+	quest.260000000100C000.title: "O nome na porta"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""
@@ -4408,7 +4426,7 @@
 	quest.3500000001006000.quest_desc: [
 		"Mais de &e1.000&r pontos. A loja do Rank A vende coisa que não se acha em baú, e os outros aventureiros param de rir da sua bandeira."
 		""
-		"O reino ganha com isso: agora, quando a capital tem um problema grande, é a sua porta que ela procura."
+		"O reino ganha com isso: agora, quando a Tecnocracia tem um problema grande, é na sua porta que ela bate."
 	]
 	quest.3500000001006000.quest_subtitle: "O quadro inteiro olha para você"
 	quest.3500000001006000.title: "&6Rank A da guilda&r"
@@ -4434,7 +4452,7 @@
 	quest.3500000001009000.quest_subtitle: "Baixinho, ocupado e com pressa"
 	quest.3500000001009000.title: "O pedido do artesão"
 	quest.350000000100A000.quest_desc: [
-		"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do rei."
+		"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do Imperador."
 	]
 	quest.350000000100A000.quest_subtitle: "O quarto pedido vem com café"
 	quest.350000000100A000.title: "Freguês da casa"
@@ -5683,6 +5701,8 @@
 		"Chame todo mundo ao Palácio. Entregue bolo e fogos, suba os degraus, e diga em voz alta duas coisas: o &enome da sua nação&r e o &etítulo&r pelo qual vai ser lembrado."
 		""
 		"Escreva os dois num estandarte e pendure no salão. O resto do mundo aprende a soletrar."
+		""
+		"&7Dica: o título ainda não combina com a coroa?&r Troque com &e/soberania governo&r."
 	]
 	quest.3F0000000102B000.quest_subtitle: "De pé. Todos."
 	quest.3F0000000102B000.title: "&6A coroação&r"
@@ -9510,11 +9530,13 @@
 	reward.2600000002001001.title: "Entrar na capital"
 	reward.2600000002002001.title: "Conversei com os moradores"
 	reward.2600000002004001.title: "Peguei um contrato"
-	reward.2600000002006001.title: "Cumprir a missão do rei"
-	reward.2600000002007001.title: "Cumprir a missão do rei"
-	reward.2600000002008001.title: "Cumprir a missão do rei"
-	reward.2600000002009001.title: "Cumprir a missão do rei"
-	reward.260000000200A001.title: "Cumprir a missão do rei"
+	reward.2600000002006001.title: "Cumprir a missão do Imperador"
+	reward.2600000002007001.title: "Cumprir a missão do Imperador"
+	reward.2600000002008001.title: "Cumprir a missão do Imperador"
+	reward.2600000002009001.title: "Cumprir a missão do Imperador"
+	reward.260000000200A001.title: "Cumprir a missão do Imperador"
+	reward.260000000200B001.title: "Fui apresentado à corte"
+	reward.260000000200C001.title: "Escolhi o meu governo"
 	reward.3000000002001001.title: "Vou olhar as barras"
 	reward.3000000002002001.title: "Entendi o preço"
 	reward.3000000002003001.title: "Certo, lá fora então"
@@ -9872,11 +9894,13 @@
 	task.2600000002001001.title: "Entrar na capital"
 	task.2600000002002001.title: "Conversei com os moradores"
 	task.2600000002004001.title: "Peguei um contrato"
-	task.2600000002006001.title: "Cumprir a missão do rei"
-	task.2600000002007001.title: "Cumprir a missão do rei"
-	task.2600000002008001.title: "Cumprir a missão do rei"
-	task.2600000002009001.title: "Cumprir a missão do rei"
-	task.260000000200A001.title: "Cumprir a missão do rei"
+	task.2600000002006001.title: "Cumprir a missão do Imperador"
+	task.2600000002007001.title: "Cumprir a missão do Imperador"
+	task.2600000002008001.title: "Cumprir a missão do Imperador"
+	task.2600000002009001.title: "Cumprir a missão do Imperador"
+	task.260000000200A001.title: "Cumprir a missão do Imperador"
+	task.260000000200B001.title: "Fui apresentado à corte"
+	task.260000000200C001.title: "Escolhi o meu governo"
 	task.3000000002001001.title: "Vou olhar as barras"
 	task.3000000002002001.title: "Entendi o preço"
 	task.3000000002003001.title: "Certo, lá fora então"

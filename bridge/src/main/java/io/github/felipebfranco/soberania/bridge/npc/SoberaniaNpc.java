@@ -63,6 +63,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         return npcId;
     }
 
+    /** A texture of this mod, and after an "@", if any, the player whose skin is worn over it. */
     public String skin() {
         return entityData.get(SKIN);
     }
@@ -101,7 +102,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         if (definition == null) return;
         setCustomName(Component.literal(title.isEmpty() ? definition.name() : title));
         setCustomNameVisible(true);
-        entityData.set(SKIN, definition.skin());
+        entityData.set(SKIN, definition.skin() + definition.player().map(name -> "@" + name).orElse(""));
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
         setDropChance(EquipmentSlot.MAINHAND, 0);
     }

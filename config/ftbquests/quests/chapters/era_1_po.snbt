@@ -24,7 +24,7 @@
 			}
 			id: "0B00000000000101"
 			rewards: [
-				{ id: "0B00000000000401", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000401", type: "xp", xp: 30 }
 				{ exclude_from_claim_all: true, id: "0B00000000000501", table_id: 720575940379279601L, type: "random" }
 			]
 			shape: "gear"
@@ -47,7 +47,7 @@
 			id: "0B00000000000102"
 			rewards: [
 				{ id: "0B00000000000402", item: { count: 32, id: "minecraft:oak_log" }, type: "item" }
-				{ id: "0B00000000000502", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000502", type: "xp", xp: 30 }
 			]
 			subtitle: "Quem constrói o resto"
 			tasks: [{
@@ -72,7 +72,7 @@
 			id: "0B00000000000103"
 			rewards: [
 				{ id: "0B00000000000403", item: { count: 16, id: "minecraft:cooked_beef" }, type: "item" }
-				{ id: "0B00000000000503", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000503", type: "xp", xp: 30 }
 				{ exclude_from_claim_all: true, id: "0B00000000000603", table_id: 720575940379279601L, type: "random" }
 			]
 			subtitle: "Onde tem cerveja, tem gente"
@@ -98,7 +98,7 @@
 			id: "0B00000000000104"
 			rewards: [
 				{ id: "0B00000000000404", item: { count: 1, id: "minecolonies:blockhutcitizen" }, type: "item" }
-				{ id: "0B00000000000504", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000504", type: "xp", xp: 40 }
 			]
 			subtitle: "Já brigam por comida"
 			tasks: [{
@@ -125,7 +125,7 @@
 			rewards: [
 				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000405", table_id: 720575940379279604L, type: "random" }
 				{ exclude_from_claim_all: true, id: "0B00000000000505", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000605", type: "xp_levels", xp_levels: 100 }
+				{ id: "0B00000000000605", type: "xp", xp: 60 }
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -150,7 +150,7 @@
 			id: "0B00000000000106"
 			rewards: [
 				{ existence: "MAX_EP", id: "0B00000000000406", type: "tensura_ftb:existence_value", value: 300 }
-				{ id: "0B00000000000506", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000506", type: "xp", xp: 40 }
 			]
 			subtitle: "Um elogio perigoso"
 			tasks: [{
@@ -177,7 +177,7 @@
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000407", table_id: 720575940379279602L, type: "random" }
 				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000507", table_id: 720575940379279604L, type: "random" }
-				{ id: "0B00000000000607", type: "xp_levels", xp_levels: 100 }
+				{ id: "0B00000000000607", type: "xp", xp: 60 }
 			]
 			shape: "hexagon"
 			size: 1.5d
@@ -204,7 +204,7 @@
 			id: "0B00000000000108"
 			rewards: [
 				{ id: "0B00000000000408", item: { count: 1, id: "minecraft:iron_axe" }, type: "item" }
-				{ id: "0B00000000000508", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000508", type: "xp", xp: 30 }
 			]
 			subtitle: "Machado na mão, árvore no chão"
 			tasks: [{
@@ -229,7 +229,7 @@
 			id: "0B00000000000109"
 			rewards: [
 				{ id: "0B00000000000409", item: { count: 32, id: "minecraft:bone_meal" }, type: "item" }
-				{ id: "0B00000000000509", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000509", type: "xp", xp: 30 }
 			]
 			subtitle: "A primeira metade do problema"
 			tasks: [{
@@ -253,7 +253,7 @@
 			]
 			id: "0B0000000000010A"
 			rewards: [
-				{ id: "0B0000000000040A", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B0000000000040A", type: "xp", xp: 30 }
 				{ exclude_from_claim_all: true, id: "0B0000000000050A", table_id: 720575940379279601L, type: "random" }
 			]
 			subtitle: "Papelada"
@@ -277,7 +277,7 @@
 			id: "0B0000000000010B"
 			rewards: [
 				{ id: "0B0000000000040B", item: { count: 1, id: "minecolonies:blockhutdeliveryman" }, type: "item" }
-				{ id: "0B0000000000050B", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B0000000000050B", type: "xp", xp: 40 }
 			]
 			subtitle: "O coração logístico"
 			tasks: [{
@@ -303,7 +303,7 @@
 			rewards: [
 				{ id: "0B0000000000040C", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }
 				{ id: "0B0000000000050C", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }
-				{ id: "0B0000000000060C", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B0000000000060C", type: "xp", xp: 40 }
 				{ exclude_from_claim_all: true, id: "0B0000000000070C", table_id: 720575940379279602L, type: "random" }
 			]
 			subtitle: "Coragem com armadura"
@@ -328,7 +328,7 @@
 			optional: true
 			rewards: [
 				{ id: "0B0000000000040D", item: { count: 16, id: "minecraft:paper" }, type: "item" }
-				{ id: "0B0000000000050D", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B0000000000050D", type: "xp", xp: 40 }
 			]
 			subtitle: "A árvore do reino"
 			tasks: [{
@@ -349,7 +349,7 @@
 			]
 			id: "0B0000000000010E"
 			optional: true
-			rewards: [{ id: "0B0000000000040E", type: "xp_levels", xp_levels: 25 }]
+			rewards: [{ id: "0B0000000000040E", type: "xp", xp: 30 }]
 			subtitle: "Tudo vira pó"
 			tasks: [{
 				id: "0B0000000000020E"
@@ -369,7 +369,7 @@
 			]
 			id: "0B0000000000010F"
 			optional: true
-			rewards: [{ id: "0B0000000000040F", type: "xp_levels", xp_levels: 25 }]
+			rewards: [{ id: "0B0000000000040F", type: "xp", xp: 30 }]
 			subtitle: "Não distingue tronco de perna"
 			tasks: [{
 				id: "0B0000000000020F"
@@ -391,7 +391,7 @@
 			optional: true
 			rewards: [
 				{ id: "0B00000000000410", item: { count: 16, id: "create:andesite_alloy" }, type: "item" }
-				{ id: "0B00000000000510", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000510", type: "xp", xp: 30 }
 			]
 			subtitle: "Máquina sem logística é barulho"
 			tasks: [
@@ -413,7 +413,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000411", table_id: 720575940379279601L, type: "random" }
-				{ id: "0B00000000000511", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000511", type: "xp", xp: 40 }
 			]
 			subtitle: "A primeira fábrica"
 			tasks: [{
@@ -434,7 +434,7 @@
 			]
 			id: "0B00000000000112"
 			optional: true
-			rewards: [{ id: "0B00000000000412", type: "xp_levels", xp_levels: 25 }]
+			rewards: [{ id: "0B00000000000412", type: "xp", xp: 30 }]
 			subtitle: "Onde se aprende glifo"
 			tasks: [{
 				id: "0B00000000000212"
@@ -456,7 +456,7 @@
 			optional: true
 			rewards: [
 				{ id: "0B00000000000413", item: { count: 4, id: "ars_nouveau:source_gem" }, type: "item" }
-				{ id: "0B00000000000513", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000513", type: "xp", xp: 30 }
 			]
 			subtitle: "Pedra comum, alma nova"
 			tasks: [{
@@ -479,7 +479,7 @@
 			optional: true
 			rewards: [
 				{ id: "0B00000000000414", item: { count: 1, id: "irons_spellbooks:copper_spell_book" }, type: "item" }
-				{ id: "0B00000000000514", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000514", type: "xp", xp: 30 }
 			]
 			subtitle: "A outra escola"
 			tasks: [{
@@ -503,7 +503,7 @@
 			rewards: [
 				{ id: "0B00000000000415", item: { count: 8, id: "irons_spellbooks:arcane_essence" }, type: "item" }
 				{ exclude_from_claim_all: true, id: "0B00000000000515", table_id: 720575940379279601L, type: "random" }
-				{ id: "0B00000000000615", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000615", type: "xp", xp: 40 }
 			]
 			subtitle: "Um feitiço pronto"
 			tasks: [{
@@ -526,7 +526,7 @@
 			optional: true
 			rewards: [
 				{ id: "0B00000000000416", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_fire_resistance" } }, count: 2, id: "minecraft:potion" }, type: "item" }
-				{ id: "0B00000000000516", type: "xp_levels", xp_levels: 25 }
+				{ id: "0B00000000000516", type: "xp", xp: 30 }
 			]
 			subtitle: "Mais quente e mal-humorado"
 			tasks: [{
@@ -550,7 +550,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000417", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000517", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000517", type: "xp", xp: 40 }
 			]
 			subtitle: "Corredores e baús"
 			tasks: [{
@@ -573,7 +573,7 @@
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000418", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000518", type: "xp_levels", xp_levels: 50 }
+				{ id: "0B00000000000518", type: "xp", xp: 40 }
 			]
 			subtitle: "Noite eterna"
 			tasks: [{
@@ -602,7 +602,7 @@
 				{ id: "0B00000000000419", item: { count: 1, id: "minecolonies:blockhutbarracks" }, type: "item" }
 				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000519", table_id: 720575940379279604L, type: "random" }
 				{ exclude_from_claim_all: true, id: "0B00000000000619", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000719", type: "xp_levels", xp_levels: 250 }
+				{ id: "0B00000000000719", type: "xp", xp: 100 }
 			]
 			shape: "gear"
 			size: 2.0d

@@ -1584,6 +1584,8 @@
 				"Chame todo mundo ao Palácio. Entregue bolo e fogos, suba os degraus, e diga em voz alta duas coisas: o &enome da sua nação&r e o &etítulo&r pelo qual vai ser lembrado."
 				""
 				"Escreva os dois num estandarte e pendure no salão. O resto do mundo aprende a soletrar."
+				""
+				"&7Dica: o título ainda não combina com a coroa?&r Troque com &e/soberania governo&r."
 			]
 			icon: {
 				id: "minecraft:firework_rocket"

@@ -1,13 +1,14 @@
 {
-  "name": "Rei Aldemar",
+  "name": "Imperador Nero",
   "skin": "rei",
+  "player": "RuivoBR",
   "hand": {
     "id": "minecraft:golden_sword",
     "count": 1
   },
   "dialogue": {
     "start": {
-      "text": "Ah, {player}. Levante-se, aqui ninguém fica de joelhos por muito tempo: dá dor nas costas.\n\nEsta cidade abre o portão para qualquer um, de pele, de escama ou de gosma. O que me interessa é o que a pessoa faz.",
+      "text": "Ah, {player}. Levante-se, aqui ninguém fica de joelhos por muito tempo: dá dor nas costas e atrasa a produção.\n\nA Tecnocracia Stifler abre o portão para qualquer um, de pele, de escama ou de gosma. O que me interessa é o que a pessoa faz.",
       "options": [
         {
           "text": "Tem trabalho para mim?",
@@ -22,15 +23,27 @@
           "next": "monstros"
         },
         {
+          "text": "Quem são as pessoas ao seu lado?",
+          "next": "corte"
+        },
+        {
+          "text": "Que governo eu posso ter?",
+          "action": "government"
+        },
+        {
           "text": "Até logo."
         }
       ]
     },
     "reino": {
-      "text": "Soberania já foi um reino só. Hoje são muitos, cada um com a sua coroa e a sua mania de grandeza.\n\nEu cuido desta cidade. Do muro para fora, a terra é de quem conseguir erguer um povo nela. Pode ser você.",
+      "text": "Esta é a capital da Tecnocracia Stifler. Aqui manda quem sabe consertar, e eu mando porque consertei isto aqui inteiro.\n\nDo muro para fora há outras três bandeiras. O resto da terra é de quem conseguir erguer um povo nela. Pode ser você.",
       "options": [
         {
-          "text": "Que outras coroas existem hoje?",
+          "text": "Quais são as três bandeiras?",
+          "next": "rivais"
+        },
+        {
+          "text": "Como anda o mundo hoje?",
           "action": "world"
         },
         {
@@ -50,6 +63,24 @@
     },
     "bye": {
       "text": "Vá com cuidado. E limpe os pés na próxima vez."
+    },
+    "rivais": {
+      "text": "O Concílio de Velaris, magos que votam até a cor da cortina. Os Clãs de Drakmor, que resolvem tudo no machado, inclusive as contas. E a Liga de Ouro de Sarvessa, que compraria os outros dois se achasse troco.\n\nCada uma vai bater na sua porta um dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "corte": {
+      "text": "Otto Rendel, meu conselheiro: se tem engrenagem, foi ele. Lúcio Arcano, mago da corte: se brilha e não devia, foi ele. E a General Valka Ferraz, que cuida da muralha e não ri em serviço.\n\nCom os três na mesma sala, eu quase não preciso mandar.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
     }
   },
   "missions": "soberania:rei"

@@ -1,0 +1,57 @@
+{
+  "name": "Lúcio Arcano",
+  "skin": "mago_da_corte",
+  "hand": {
+    "id": "minecraft:enchanted_book",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Sinto um pouco de mana em você, {player}. Pouca, mas educada. Lúcio Arcano, mago da corte e guardião da mana desta casa.",
+      "options": [
+        {
+          "text": "Como aprendo magia?",
+          "next": "magia"
+        },
+        {
+          "text": "O que é esse tal despertar?",
+          "next": "despertar"
+        },
+        {
+          "text": "O que acha de Velaris?",
+          "next": "velaris"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "magia": {
+      "text": "Há mais de uma escola, e todas juram ser a primeira. Escolha uma no livro de missões, a que lhe der menos medo, e estude até acertar sem queimar a sobrancelha.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "despertar": {
+      "text": "É quando a alma não cabe mais no corpo e pede outro maior. Alguns chegam lá pela colheita de dez mil almas; outros, encarando um rival à altura.\n\nNos dois casos, faça perto de casa e com gente de confiança. Dê nome aos seus antes: eles crescem junto.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "velaris": {
+      "text": "Estudei lá. Saí no meio de uma votação sobre a pauta da votação seguinte. Dizem que ainda não terminou.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

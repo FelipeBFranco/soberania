@@ -106,11 +106,11 @@ hash = "41a33ad595cc2c92ee46bdd59bf8ca91a87528d11bc6c352add118e929d0131c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_coroa.snbt"
-hash = "bbee9be13c6244aad5022578f169c9b7463e2d471c6eb56900454abc038c3c22"
+hash = "2aa4279a117ca3acc11c0ca6c0b341032cc0c68f3b26150d5fdc381a8937a3cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_guilda.snbt"
-hash = "8604e33bbdf7f1a9d0b9de959202ff0928a0480b12ecd0669c3ca390bdf9e797"
+hash = "e387ce9cdaedd586d875e3fca16c563bee929a4c029e90048d2d0d3b16351d16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
@@ -146,7 +146,7 @@ hash = "8655a46f7aaaf1e6bebffb079937da7760244f6f212a47713e7808df5131781b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/capital.snbt"
-hash = "f757165bbc5fe7430e453c22952a30c6e116ebeeebfed16a884cf358fc57a176"
+hash = "796e23110526a150bd660661278f373425c70321eef902aada190ebf752a2b47"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/como_funciona.snbt"
@@ -158,7 +158,7 @@ hash = "9258e7871c06e9ebc2120f399caa6c254cfc56054d687c920d1420d24de52988"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragoes.snbt"
-hash = "3ef85710758e9dd1dc04510695bc0d1863499b10ea80311f71417115f7e4c388"
+hash = "940f7985bf1acafe5e949de0b26b5105b47ab407e445e2b64584904687c7ebd6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ender_io.snbt"
@@ -174,11 +174,11 @@ hash = "fc3f3db1a5a8393f27b3a4ffbc7193c5ca61ed99e88fda00dbc3ca8efbd56f27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
-hash = "92e146ae09eb8fc0610b9adbb6625630fe33a43193828041c5f6835a564e22f5"
+hash = "ca7759cc49b5bb0388f14ea3e2271785fbd42d4cd0beae5f90a2cdc61ffb7369"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
-hash = "8b8eafbc0420a6c53e656466cfaf98504a66607e8da108f0ddacd386d8abccb2"
+hash = "ffe2d0108c9b69bf1471bc0f547c75ffbbc858058744571fa085816e959ef52c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_2_ferro.snbt"
@@ -302,7 +302,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "5eccf167c58a7f83b6f9c6e1fa83bc4b5f69216a6537d5981d6719f8e3bf029f"
+hash = "30d6c19c2465250e552921884c97fcc45a390f7e8c6f26e7dfe78a5478623202"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -2693,24 +2693,16 @@ file = "config/openloader/packs/soberania-data/data/soberania/crafterrecipes/mec
 hash = "1a6aec89a658e9c10276298c47700d91bc2139a9b64a96b7a8159004b9b99c63"
 
 [[files]]
-file = "config/openloader/packs/soberania-data/data/soberania/cultures/areia.json"
-hash = "512c53e120a4af9653d5e2ed5121c6ec2f96487cc1af622d5b5dd284d7524337"
+file = "config/openloader/packs/soberania-data/data/soberania/cultures/drakmor.json"
+hash = "26bdf45115ae094e1a4f5d403ab6e034cd3106012c15976a9486432b90263159"
 
 [[files]]
-file = "config/openloader/packs/soberania-data/data/soberania/cultures/mar.json"
-hash = "4a12d82c6d9330ca0a4bf76109b618301e01cba7aa8c21ae7847737cf6404280"
+file = "config/openloader/packs/soberania-data/data/soberania/cultures/sarvessa.json"
+hash = "c1a886fe43bcdcfea6a44cd3d8d9ba31691bc78faf31de4f340514e23a5b80be"
 
 [[files]]
-file = "config/openloader/packs/soberania-data/data/soberania/cultures/mata.json"
-hash = "1f6db94b9c56d50cf723bb8eed308b11123bf92d98d605c2d92a42f076579946"
-
-[[files]]
-file = "config/openloader/packs/soberania-data/data/soberania/cultures/norte.json"
-hash = "8b6cf6c18b454f162a7475e7d79b3aaa13a9fe9fe512a9fb106ec8acb4605381"
-
-[[files]]
-file = "config/openloader/packs/soberania-data/data/soberania/cultures/vale.json"
-hash = "9ed5ad7ebc0937bba21bbf6040de9f63444ad9f83b9e2100ffb50119a5eb23df"
+file = "config/openloader/packs/soberania-data/data/soberania/cultures/velaris.json"
+hash = "a19991db38cd96c4622b612f685e4d411c6959e128e9ce1e5e0f199b53d7095f"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/guild_tasks/a_cidade_antiga.json"
@@ -2846,7 +2838,7 @@ hash = "ca6be8ca61fdc7878ed37a9bca89b108b1eb6c5b5d7b54f965c221cf01b94a4c"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/missions/rei.json"
-hash = "d95405ed8b8d9a8bb6b142738b4bd5fe2b0fa0df481895c5ae8b8794dad9fdda"
+hash = "3e894ba22f80c1925db862865e427d3b83ad8d54933477ddccce454c367b798a"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/book.json"
@@ -2982,11 +2974,11 @@ hash = "5b426e2fafe627b6ab7f43fcdbb129b3eb88b122061e87194674b78a442276ed"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/cambista.json"
-hash = "bd18dbb2b7d4925805dab38ffecc715e7c40b9d55d0ad14b25c78ea48699626a"
+hash = "4ca9a2a044780a2405f2e634eefc3a693539d16c488bb54ec2b3ca973640763b"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/capitao.json"
-hash = "ae02e9e63d166fd5ba74fb755df8b436276667797e7dcd24f83e43390f6d9295"
+hash = "60face314c41222ea5032500b4f2ab26f945724df9a0329318756423cd0a4f62"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/caravaneiro.json"
@@ -2995,6 +2987,10 @@ hash = "c847dd3642df64338341569eb93f7575ca84612016274e0eacb5c095a5791341"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/emissario.json"
 hash = "8d16baefb49e0ad39c5a0674557e34eb4ed272d9a17c1ae332456bcd40e133e8"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/engenheiro.json"
+hash = "ac047aa5bd8682d24f73d661ff35b74f01ab4e0d270894f6f3769f17ab732cb8"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/ferreiro.json"
@@ -3009,8 +3005,12 @@ file = "config/openloader/packs/soberania-data/data/soberania/npcs/guilda.json"
 hash = "f4f0ed7253d0e714314e816e6f8f6bba08062bfb27f53470ea8ae71a5b5bf518"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/mago_da_corte.json"
+hash = "85fe9f8415fca63edbdff2385df2a52de3211d598ebf0104a23e431be11861d4"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/mercador_de_mapas.json"
-hash = "e5d649bc726e9ac85be2650fcf022ff3f68a16265d9c4ab4eedd6fe603c898e3"
+hash = "2843d2734220b2c99b3b7ccd29ec1cbb34ee84ae78716dffd000703ba27d2866"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/padeiro.json"
@@ -3018,7 +3018,7 @@ hash = "4d3a28a457e59b0e070ff295904a187967f406a0ee9ec4d012b1d2a6c6ae3afa"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/rei.json"
-hash = "be8e8a975e250f6da968eae1affff085a693b7ccccefed3edc613fd047c482a3"
+hash = "d0a47d35e69be90e8df7ba79a80249aa8ca4438ed246990013ea2d1c7f678c23"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/sacerdote.json"
@@ -3026,7 +3026,11 @@ hash = "6779b3404937ea523031ad631cb374a3dfb7d73626d2dde7d5685e58e704ad36"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/taverneiro.json"
-hash = "bcabeb89e9c43973862b62569575a41ef7f8c75430ab18469244af5e00dc4ec1"
+hash = "85dfa2439dc4c9725e2ff2befa5cb69396b537f250b1a9275297f0c03c6c8822"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/spawn/sombra_cedo.json"
+hash = "f69b9481acc537e4fccf8203b7ede0c08aa1fb2ec972a332ead084cede84aa35"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/ameacas_da_estrada.json"
@@ -5950,7 +5954,7 @@ hash = "c2f4f2ea664cf7a230262f711a742f8b30ae19c463cf6b2221f07ab92e1cb8fc"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensuramoreskills/lang/pt_br.json"
-hash = "c656a678cea78a5e8097a0173f8c422989ea35f1d045ed89e879e3b2293cc050"
+hash = "0eec9fbf44b2e62ecf6eb8ca409aa53d200afa4a95d347a65a203e191e4728ce"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tesseract_api/lang/pt_br.json"
@@ -6322,7 +6326,7 @@ hash = "a75b5512eafce48d40b665278ac53795b749d239801a99c09292debafc96deff"
 
 [[files]]
 file = "config/openloader/packs/tensura-pt-br/assets/tensuramoreskills/lang/pt_br.json"
-hash = "aa72340ebee9e3c243303fb1d2044f9b682f75dafbdad3203bf70299fcda709a"
+hash = "821c05ce63fea788efe65d66e1d5914aa2ce9e81ce512dd4d810fbe969305e76"
 
 [[files]]
 file = "config/openloader/packs/tensura-pt-br/assets/tno_tensura_extras/lang/pt_br.json"
@@ -6382,11 +6386,11 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "bf9ba76be12ea9948e8e72bf18ad9a44c0e6b0976bb9340113d465a5752afa10"
+hash = "f22c9e4b3567c805b72be1757f0b07ff8ec9468555ee72a4c451a74ef785862d"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "d5e055d262f378f034afdc77e8b7cd0a81aa47594f7d7453c5c0411ba09c8cd2"
+hash = "f6ad72c26b6ea7614db9cf9cf2883f871114e46bcb00fdc100c18be6e9881174"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -8451,7 +8455,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "1ecab2aa2d214ebd7ff22f50cf5db8913f0395c3f176f4858c56ed0b0fdbe1bc"
+hash = "13ec98069f18853a07c89266723ee5a58b640fab89fcceb539180f7fcad3aaf3"
 metafile = true
 
 [[files]]

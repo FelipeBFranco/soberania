@@ -5,7 +5,10 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 
 ## 1. Chegada (15 minutos)
 - [ ] O jogo abre sem erro, e você nasce na praça da Capital.
-- [ ] Fale com o rei, o cambista, um mercador e a guilda. As falas cabem na tela?
+- [ ] Fale com o Imperador Nero, o cambista, um mercador e a guilda. As falas cabem na tela?
+- [ ] O Imperador usa a skin do jogador escolhido, igual à que ele tem no jogo. Sem internet, usa a do pack.
+- [ ] Otto Rendel e Lúcio Arcano estão na sala do trono, um de cada lado do Imperador. A General Valka Ferraz responde pela muralha.
+- [ ] Pergunte pelas três bandeiras. Ninguém mais fala em Rei Aldemar nem em Capitã Ivone, no jogo ou no livro.
 - [ ] Compre algo. Troque moedas no cambista.
 - [ ] Ninguém fere ninguém dentro da Capital, e você não quebra nada dela.
 
@@ -16,14 +19,18 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 - [ ] Uma ferramenta que quebra é trocada por outra igual da mochila.
 
 ## 3. Colônia (1 hora)
-- [ ] Funde a Prefeitura. A notícia da bandeira nova aparece no chat.
+- [ ] Funde a Prefeitura. A notícia da bandeira nova aparece no chat, e logo depois a escolha de governo.
+- [ ] Clique num título. A notícia sai com o governo certo, e `/soberania mundo` mostra o título com o seu nome.
+- [ ] Troque de governo falando com o Imperador e com `/soberania governo`. Quem não fundou colônia recebe um não.
 - [ ] `/soberania colonos` diz o que cada colono espera e quem está sem casa.
 - [ ] Os colonos trabalham na chuva e andam pelas estradas sem travar.
 - [ ] Traga um monstro com alma como súdito, com o Selo de Vassalagem.
+- [ ] Com a **Adaptabilidade** ligada, a roda aparece sobre a cabeça, gira e brilha a cada golpe repetido? No quarto, o ataque para de ferir? Lava e afogamento param de ferir antes de matar? Os outros também veem e ouvem a roda?
 
-## 4. Reinos (1 hora)
-Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz passar um dia dos reinos.
-- [ ] O primeiro emissário chega à Prefeitura. Aceite o tratado de comércio.
+## 4. Nações (1 hora)
+Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz passar um dia das nações.
+- [ ] `/soberania mundo` mostra só três nações de fora: Concílio de Velaris, Clãs de Drakmor e Liga de Ouro de Sarvessa.
+- [ ] O primeiro emissário chega à Prefeitura e chama você pelo título escolhido. Aceite o tratado de comércio.
 - [ ] Mande uma carga. O caravaneiro aparece com as duas lhamas e vai embora depois.
 - [ ] Vá ao posto de fronteira marcado em `/soberania mundo`. Venda uma carga em pessoa.
 - [ ] Pegue um trabalho, cace e receba.
@@ -32,6 +39,7 @@ Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz 
 
 ## 5. Missões (30 minutos)
 - [ ] Os capítulos abrem, e os ícones não ficam uns sobre os outros.
+- [ ] Com o mundo recém-criado, as Eras II, III e IV já aparecem no livro, trancadas.
 - [ ] Missão de item, de monstro, de raça, de habilidade e de despertar se completa sozinha, sem clicar em nada.
 - [ ] O ritmo dos prêmios está bom, ou pobre, ou exagerado?
 
@@ -52,11 +60,12 @@ Em cada ponto vale a escolha mais simples. Tudo aqui se troca.
 
 | Assunto | Como ficou |
 |---|---|
-| Moradores da Capital | feitos no nosso próprio mod; nomes e falas provisórios; emissários e guardas são invulneráveis |
+| Moradores da Capital | feitos no nosso próprio mod; a corte segue a sua lore, os outros têm nomes e falas provisórios; emissários e guardas são invulneráveis |
 | Moedas | 10 bronzes valem 1 prata, 25 pratas valem 1 ouro; cada nação tem a sua moeda, que só ela aceita |
 | Distância entre colônias | 250 blocos |
-| Cidade do rei | neutra: ninguém a conquista, ninguém se fere nela |
-| Nações | 5 a 7, com nomes e povos provisórios; só fazem conta de números, sem exércitos andando pelo mapa |
+| Capital da Tecnocracia Stifler | neutra: ninguém a conquista, ninguém se fere nela |
+| Governo do jogador | reino, império, teocracia ou tecnocracia; é só o nome e o título; sem escolha, fica reino |
+| Nações | três, as da sua lore: Velaris, Drakmor e Sarvessa; só fazem conta de números, sem exércitos andando pelo mapa |
 | Ultimato | 5 pratas, mais 5 por tamanho da colônia; três dias de prazo; pagar dá 14 dias de trégua; regatear corta metade, uma vez |
 | Vassalagem | tributo semanal de 1 prata, mais 1 por tamanho da colônia |
 | Cerco | no máximo um a cada 14 dias; não quebra construção; o exército desiste depois de 4 noites sem conseguir atacar |
@@ -70,10 +79,10 @@ Em cada ponto vale a escolha mais simples. Tudo aqui se troca.
 # O que só você decide
 
 1. **A Coroa** é mesmo a meta final do pack?
-2. A **próxima era** aparece no livro desde o começo, ou só quando chega?
-3. **Experiência** nas Eras 0 e I: mantém os níveis que dá hoje, ou diminui?
-4. O **latão** (Create) pode sair sem ir ao Nether?
-5. O **despertar** do Tensura deve ser longo ou curto?
-6. O **Fúria da Noite** chega na Era III. Cedo ou tarde?
+2. ~~A **próxima era** aparece no livro desde o começo, ou só quando chega?~~ Aparece desde o começo, trancada.
+3. ~~**Experiência** nas Eras 0 e I: mantém os níveis que dá hoje, ou diminui?~~ Diminuiu: as missões davam de 5 a 250 níveis e agora dão de 10 a 100 pontos.
+4. ~~O **latão** (Create) pode sair sem ir ao Nether?~~ Pode: uma barra de zinco e três de cobre na bancada viram quatro.
+5. ~~O **despertar** do Tensura deve ser longo ou curto?~~ Fica como o mod faz.
+6. ~~O **Fúria da Noite** chega na Era III. Cedo ou tarde?~~ Mais cedo: ronda a partir do dia 5 do mundo, e a missão abre na Era II.
 7. As **cartas de permissão** aos autores dos mods: quer mandar?
-8. Os **nomes no servidor**: quem entra na lista de convidados?
+8. ~~Os **nomes no servidor**: quem entra na lista de convidados?~~ Definidos, direto no servidor.

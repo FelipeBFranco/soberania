@@ -6,6 +6,7 @@ Cidade medieval murada de 160×160, montada por script. O centro é a praça, on
 - `gerar_capital.py JAR_DO_MINECOLONIES capital.schem`: monta a cidade. Mesmo jar, mesmo arquivo, byte a byte.
 - `conferir_capital.py capital.schem`: valida sem abrir o jogo; sai com código 1 se reprovar. Precisa do despejo de registro e dos mods de uma instalação do pack: `--registro`, `--mods` e `--cliente` dizem onde estão.
 - `vistas.py capital.schem vistas`: desenha as imagens da pasta `vistas/`.
+- `skins_da_corte.py`: desenha as skins do conselheiro e do mago da corte.
 - `comum.py`: leitura e escrita de NBT, giro de blocos, luz e caminhada.
 
 Python 3 puro (testado no 3.12).
@@ -41,6 +42,8 @@ Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"}`
 | mercador_de_mapas | 95, 7, 68 | +15, 0, -12 |
 | sacerdote | 24, 9, 48 | -56, +2, -32 |
 | taverneiro | 41, 7, 94 | -39, 0, +14 |
+| engenheiro | 77, 9, 32 | -3, +2, -48 |
+| mago_da_corte | 83, 9, 32 | +3, +2, -48 |
 
 ## Decisões
 - **MineColonies e Structurize:** nenhum bloco deles fica na cidade. Cabanas viraram bancadas e estantes; os portões viraram vão aberto com grade em cima.

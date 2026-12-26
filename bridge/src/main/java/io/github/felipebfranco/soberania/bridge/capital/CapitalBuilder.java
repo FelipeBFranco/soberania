@@ -7,9 +7,11 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.TicketType;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -17,6 +19,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.AABB;
 
+import java.util.Comparator;
+import java.util.List;
 import java.util.Map;
 
 /** Puts the capital in the world: clears the lot, lays a foundation, smooths the edges, pastes the blocks and brings the people. */
@@ -24,6 +28,7 @@ final class CapitalBuilder {
     private static final int FLAGS = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE | Block.UPDATE_SUPPRESS_DROPS;
     /** Width of the belt around the city where the land is reshaped to meet the streets. */
     static final int BELT = 24;
+    private static final TicketType<ChunkPos> LAND = TicketType.create("soberania_capital", Comparator.comparingLong(ChunkPos::toLong));
     private static final int CLEAR_ABOVE = 48;
     private static final int MAX_FOUNDATION = 64;
 
@@ -41,6 +46,7 @@ final class CapitalBuilder {
     void build() {
         long start = System.nanoTime();
         removeEntities();
+        generateLand();
         shapeBelt();
         for (int x = 0; x < plan.width; x++) {
             for (int z = 0; z < plan.length; z++) column(x, z);
@@ -49,6 +55,15 @@ final class CapitalBuilder {
         int people = settle();
         SoberaniaBridge.LOG.info("Capital built at {} ({}x{}x{}, {} people) in {} ms", origin.toShortString(),
             plan.width, plan.height, plan.length, people, (System.nanoTime() - start) / 1_000_000);
+    }
+
+    /** Asks for all the land at once: chunk by chunk, seven of a server's eight cores would sit idle. */
+    private void generateLand() {
+        List<ChunkPos> chunks = ChunkPos.rangeClosed(new ChunkPos(origin.offset(-BELT, 0, -BELT)),
+            new ChunkPos(origin.offset(plan.width + BELT, 0, plan.length + BELT))).toList();
+        for (ChunkPos chunk : chunks) level.getChunkSource().addRegionTicket(LAND, chunk, 0, chunk);
+        for (ChunkPos chunk : chunks) level.getChunk(chunk.x, chunk.z);
+        for (ChunkPos chunk : chunks) level.getChunkSource().removeRegionTicket(LAND, chunk, 0, chunk);
     }
 
     /** Repasting must not leave old people, item frames or stray animals behind. Players stay. */

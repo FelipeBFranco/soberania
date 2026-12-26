@@ -5,8 +5,11 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "AbstractEntityAIGuardMixin",
+    "ArchitecturyEventFactoryMixin",
     "CitizenDataMixin",
-    "WalkAnimationStateAccessor"
+    "DivinationRodItemMixin",
+    "WalkAnimationStateAccessor",
+    "WoodcutterRecipesMixin"
   ],
   "injectors": {
     "defaultRequire": 1

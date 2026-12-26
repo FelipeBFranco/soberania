@@ -182,7 +182,24 @@ Quem tem o computador mais forte abre o mundo e escolhe **Abrir para LAN**. Todo
 - Alguém "voltando no tempo"? Quem hospeda digita `/spark tps`. Abaixo de 18, o computador não está dando conta:
   diminua a distância de simulação. Se estiver em 20, o problema é a rede (prefira cabo ao Wi-Fi).
 
+### Vários reinos no mesmo mundo
+
+Cada jogador pode ter o seu reino. Quem prefere jogar junto entra como **oficial** na colônia do amigo, pela Prefeitura.
+
+- **Sua terra é sua.** Quem não é da colônia não constrói, não quebra, não abre baú e não reivindica o terreno dela. Explosão não tira bloco.
+- **Em casa ninguém bate em você.** Dentro da própria colônia, jogador de fora só fere você em guerra. Na Capital, ninguém fere ninguém.
+- **Ninguém é atacado dormindo.** Invasão só acontece com o dono ou um oficial conectado.
+- **Moradores atendem todo mundo.** Várias pessoas podem falar e comprar com o mesmo mercador ao mesmo tempo. As missões do rei
+  são de cada um, e a morte de um monstro conta para quem estiver a até 32 blocos.
+- **Guerra entre reinos** só com o aceite dos dois: `/soberania guerra desafiar <pratas> <reino>`. Cada lado aposta a mesma prata. Cada
+  adversário derrotado fora da Capital vale um ponto. Vence quem fizer 7 ou estiver na frente em 15 minutos, e leva tudo. Nada quebra e
+  ninguém perde item: quem cai acorda na própria Prefeitura.
+
 ## Colono parado? Confira em 10 minutos
+
+**Comece por `/soberania colonos`.** Ele lista, na sua colônia, o que cada um espera de você (e de quem é o pedido), por que
+cada parado está parado, e os lugares onde alguém fica preso no caminho, com as coordenadas. Toda manhã, se houver algo a
+resolver, o dono e os oficiais recebem uma linha de aviso. Se ainda restar dúvida:
 
 1. Olhe o ícone sobre a cabeça dele, a hora e o tempo. De noite ou em invasão, ele não trabalha. Chuva não para ninguém: neste pack os colonos trabalham na chuva.
 2. Abra a **Prancheta** perto da colônia. Pedido em aberto quer dizer que falta item, e não que ele se perdeu.

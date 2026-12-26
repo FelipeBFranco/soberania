@@ -23,7 +23,6 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.inventory.MerchantMenu;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.trading.Merchant;
 import net.minecraft.world.item.trading.MerchantOffer;
@@ -178,20 +177,19 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         return false;
     }
 
-    // Shop. The vanilla menu needs the merchant to be an entity, so it serves one player at a time, like a villager.
+    // Shop. The vanilla menu wants a merchant that is an entity with a single customer, so every player gets a counter
+    // of their own: a copy of this NPC that is never placed in the world. Nobody waits in line.
 
+    @SuppressWarnings("unchecked")
     public boolean openShop(ServerPlayer player) {
         NpcDefinition definition = definition();
         if (definition == null || definition.trades().isEmpty()) return false;
-        if (customer != null && customer != player && isTradingWith(customer)) return false;
-        customer = player;
-        offers = definition.offers();
-        openTradingScreen(player, getDisplayName(), 0);
+        SoberaniaNpc counter = new SoberaniaNpc((EntityType<? extends SoberaniaNpc>) getType(), level());
+        counter.setPos(position());
+        counter.customer = player;
+        counter.offers = definition.offers();
+        counter.openTradingScreen(player, getDisplayName(), 0);
         return true;
-    }
-
-    private boolean isTradingWith(Player player) {
-        return !player.isRemoved() && player.isAlive() && player.containerMenu instanceof MerchantMenu && player.distanceToSqr(this) < 100;
     }
 
     @Override

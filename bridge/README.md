@@ -44,6 +44,12 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - Desligar: `nacoes.ligadas` e `nacoes.noticias_no_chat` em `config/soberania_bridge-common.toml`.
 - **Terra de colônia** (`compat/ColonyLand`): quem não pode construir numa colônia também não pode reivindicar os chunks dela no FTB Chunks.
 
+### Vários jogadores
+- **Loja** (`npc/SoberaniaNpc`): cada cliente ganha um balcão próprio, sem fila.
+- **Guerra combinada** (`nations/KingdomWars`): `/soberania guerra desafiar|aceitar|recusar`. A derrota cancela a morte, então não depende de mod de túmulo.
+  Apostas e placar ficam salvos; quem estiver fora recebe ao voltar. Um lado sem ninguém por 3 minutos encerra a guerra pelo placar.
+- **Em casa**, dano de jogador de fora é cancelado se os reinos não estiverem em guerra.
+
 ## Compilar
 Os jars dos mods não vão para o git. Antes do primeiro build, copie para `libs/` (da pasta `mods` de uma instalação do pack):
 MineColonies, Structurize, BlockUI, Domum Ornamentum, Tensura, Tensura: Guild, SmartBrainLib, GeckoLib, Architectury, FTB Chunks,

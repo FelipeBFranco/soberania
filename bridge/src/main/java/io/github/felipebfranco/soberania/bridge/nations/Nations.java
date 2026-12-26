@@ -158,7 +158,7 @@ public final class Nations {
 
     // News.
 
-    private static void tell(MinecraftServer server, List<News> news) {
+    static void tell(MinecraftServer server, List<News> news) {
         if (!BridgeConfig.NATION_NEWS.get() || news.isEmpty()) return;
         // The most important ones, told in the order they happened.
         long most = Math.max(MOST_LINES, news.stream().filter(n -> n.weight() >= 3).count());

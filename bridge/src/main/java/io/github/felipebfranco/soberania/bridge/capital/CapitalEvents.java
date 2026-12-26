@@ -19,12 +19,15 @@ import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.level.LevelEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 
 import java.io.IOException;
 
 /** Founds the capital when a world is created and looks after it from then on. */
 public final class CapitalEvents {
     public static final ResourceLocation ARRIVED = ResourceLocation.fromNamespaceAndPath("soberania", "capital/chegada");
+
+    private static boolean toBuild;
 
     private CapitalEvents() {}
 
@@ -62,12 +65,24 @@ public final class CapitalEvents {
 
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onServerStarted(ServerStartedEvent event) {
+        toBuild = false;
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
             CapitalProtection.apply(event.getServer());
             return;
         }
+        toBuild = true;
+    }
+
+    /**
+     * The city goes up in the server's first tick, before anyone can log in. Built while the server is still starting, its time
+     * would add up with that of every other mod, and a slow machine would be taken for frozen by the watchdog.
+     */
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onFirstTick(ServerTickEvent.Pre event) {
+        if (!toBuild) return;
+        toBuild = false;
         try {
             build(event.getServer());
         } catch (IOException | RuntimeException e) {

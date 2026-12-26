@@ -59,7 +59,7 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Em campo:** segue o dono e só luta com quem ele ataca, ou com quem ataca ele ou as sombras. Não quebra blocos, não deixa itens, XP nem EP, não é domada nem vira vassalo. Volta para a sombra quando o dono sai, morre ou troca de dimensão.
 - **Escudo:** metade do dano do portador é dividida entre as sombras dos espaços. A que morre assim fica presa por uma hora ou mais, junto com o espaço; a que cai em combate volta em 60 a 600 s. O tempo só corre com o portador no jogo.
 - **As contas** ficam em `ShadowRules`, sem nada do Minecraft, e `gradlew check` as confere.
-- **Sons:** `sombra.surgir`, `sombra.voltar` e `sombra.morta` apontam por enquanto para sons do próprio jogo. Para trocar, basta pôr os arquivos e mudar `sounds.json`.
+- **Sons:** quatro, próprios, montados por `arte/montar_sons_da_sombra.py` a partir de gravações CC0 do OpenGameArt. A origem está em `sounds/sombra/ORIGEM.md`, que vai no jar.
 - **Para testar** (permissão 2, serve no console): `/soberania sombras <jogador> dar | tirar | estado | colecao | colecionar <tipo> | espaco <n> <tipo ou vazio> | escolher <n> | invocar [n] | recolher [n] | zerar | dano <valor> | matar <n> | maestria <valor> | abrir`.
 
 ### Vários jogadores

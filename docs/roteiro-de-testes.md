@@ -4,7 +4,8 @@ Uma lista só, da 0.15.1 em diante. Mundo novo, na versão mais recente. Marque 
 Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). Com dois, a parte 7.
 
 ## 1. Chegada (15 minutos)
-- [ ] O jogo abre sem erro, e você nasce na praça da Capital.
+- [ ] O jogo abre sem erro, e você nasce na praça da Capital, de frente para o palácio.
+- [ ] A cidade nova: palácio, academia, fábricas, muralha e trem suspenso. Algum bloco flutuando, porta que não abre ou canto escuro?
 - [ ] Fale com o Imperador Nero, o cambista, um mercador e a guilda. As falas cabem na tela?
 - [ ] O Imperador usa a skin do jogador escolhido, igual à que ele tem no jogo. Sem internet, usa a do pack.
 - [ ] Otto Rendel e Lúcio Arcano estão na sala do trono, um de cada lado do Imperador. A General Valka Ferraz responde pela muralha.
@@ -26,6 +27,15 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 - [ ] Os colonos trabalham na chuva e andam pelas estradas sem travar.
 - [ ] Traga um monstro com alma como súdito, com o Selo de Vassalagem.
 - [ ] Com a **Adaptabilidade** ligada, a roda aparece sobre a cabeça, gira e brilha a cada golpe repetido? No quarto, o ataque para de ferir? Lava e afogamento param de ferir antes de matar? Os outros também veem e ouvem a roda?
+
+## 3b. Sombras e bichos (40 minutos)
+- [ ] Quem tem o **Domador das Sombras** mata uma criatura e recebe o aviso de sombra nova. Agachado, a tecla abre a Legião.
+- [ ] Ponha criaturas nos espaços e invoque todas, uma só e recolha. Elas saem com a aparência certa?
+- [ ] Elas só atacam quem você ataca ou quem ataca você? Umas não atacam as outras, nem gente do seu time?
+- [ ] Metade do dano vai para as sombras? A que morre assim prende o espaço por uma hora?
+- [ ] Dá para ler e usar as sombras na tela sem atrapalhar as habilidades?
+- [ ] Ache e dome um bicho. Ele segue, senta, come e tem filhote? A montaria aceita sela e anda bem?
+- [ ] O lobo guardião defende você, sem ferir seus bichos nem seus amigos?
 
 ## 4. Nações (1 hora)
 Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz passar um dia das nações.

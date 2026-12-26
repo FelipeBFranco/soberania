@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "7291f8c82f6c811e07dd339d043a30c2a0d323d658d21b8af32ef08a0bff9cbb"
+hash = "bd8cf25d059850466e21b14b73fdc8b1cbcf726a8741260e2c6569fbf619ffd4"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -6082,7 +6082,7 @@ hash = "42822ac41815875c40f2f811dd20a597f9879b271a766e3bfe86e4d7a592fd0f"
 
 [[files]]
 file = "config/openloader/packs/tensura-pt-br/assets/foxablazeaqzl_wiki/wiki/skill_descriptions.json"
-hash = "3309479a52a9f44b58c55b4bc00c2da68c003ec1b5ce6bb4636a4e0c6ca27ea0"
+hash = "b9ad3ae5b20ebb8979bf4ada7360765d3b6ec8539286c2b981e94ce5bf5e7207"
 
 [[files]]
 file = "config/openloader/packs/tensura-pt-br/assets/foxablazeultimate/lang/pt_br.json"
@@ -6386,11 +6386,11 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "f22c9e4b3567c805b72be1757f0b07ff8ec9468555ee72a4c451a74ef785862d"
+hash = "a38cb40e1c740c041bb1feb6ffb7c50d8b99004003acfb1c67f376338fc34265"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "f6ad72c26b6ea7614db9cf9cf2883f871114e46bcb00fdc100c18be6e9881174"
+hash = "7ffdd381d7693f19d27016dea368dfa38facedad15f7827aa771a26677c4b250"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

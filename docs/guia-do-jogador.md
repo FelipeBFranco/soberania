@@ -155,7 +155,8 @@ item no corpo ou no inventário.
 
 ## A Capital
 
-Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero. Lá dentro não
+Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero: uma cidade murada de
+engrenagens, cobre e cristal, com palácio, academia de magia, fábricas e um trem suspenso. Lá dentro não
 nasce monstro, ninguém se fere em briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir
 nem quebrar.
 
@@ -193,7 +194,8 @@ emissários passam a usá-lo. Neste guia, "reino" quer dizer a sua colônia, sej
 
 ### Mundo antigo
 
-Mundo criado antes da 0.17 não ganha a cidade sozinho. Quem tem comandos liberados pode erguer uma com
+Mundo criado antes da 0.23 continua com a Capital que já tinha: a cidade nova só aparece em mundo novo. Mundo criado antes da 0.17 não ganha
+a cidade sozinho. Quem tem comandos liberados pode erguer uma com
 `/soberania capital fundar`; faça uma cópia do mundo antes.
 
 ## O mundo em volta
@@ -301,6 +303,33 @@ fere mais e você recupera 30% da vida. Lava, fogo, afogamento, frio e veneno n�
 quando você está com menos de metade da vida. Quedas grandes e explosões ainda matam de uma vez. Contra quem resiste aos seus
 golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de cada lado, ou 6 com a habilidade dominada. Morrer
 apaga tudo, e um dia do jogo sem aquele ataque também.
+
+## Domador das Sombras
+
+Habilidade única, que pode sair no sorteio de quem reencarna. Toda criatura que você mata deixa a sombra para trás, e ela passa a ser sua,
+de qualquer mod. Da mesma criatura fica guardada a mais forte que você matou.
+
+- **Escolher:** agachado, aperte a tecla da habilidade. Abre a **Legião das Sombras**: clique num espaço e depois na criatura. Pode repetir.
+- **Invocar:** em pé, a mesma tecla faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. **Alt** troca o modo, como nas
+  outras habilidades. Cada invocação gasta magículas, e criatura forte custa mais.
+- **Espaços:** são 5. Dominar a habilidade abre 7, e despertar abre 10. Só cabe um chefe por vez.
+- **Na luta:** as sombras seguem você e só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
+- **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
+- **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
+  Esse tempo só corre com você no jogo.
+- As sombras não quebram blocos e não deixam itens nem experiência. Elas voltam sozinhas se você sair, morrer ou trocar de dimensão.
+
+## Bichos de companhia
+
+São sete: três levam você nas costas, três só querem companhia, e um lobo guarda você. Eles nascem soltos pelo mundo e são raros.
+
+- **Domar:** ofereça comida até ele aceitar. Caninos gostam de carne e osso; felinos, de peixe. A mesma comida cura e dá filhote.
+- **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.
+- **Montar:** ponha uma sela. A tesoura tira a sela, e corante pinta a coleira.
+- **O guardião** ataca com lâminas de luz quem ataca você e abre um escudo no golpe. Ele poupa você, os seus bichos e o seu time.
+
+Os modelos de seis deles vêm do [Cobblemon](https://cobblemon.com), do Cobblemon Team, com licença de uso não comercial. Os créditos completos
+estão na [página do projeto](https://github.com/FelipeBFranco/soberania#créditos).
 
 ## Problemas comuns
 

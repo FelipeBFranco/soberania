@@ -39,12 +39,8 @@ public final class BridgeConfig {
         .defineInRange("sombras.limite_da_colecao", 1024, 10, 4096);
 
     public static final ModConfigSpec.BooleanValue SHADOW_HUD = BUILDER
-        .comment("Só na tela de quem joga: mostra as sombras na lateral.")
+        .comment("Só na tela de quem joga: mostra as sombras na borda direita da tela. Quando nada acontece, ela se recolhe.")
         .define("sombras.equipe_na_lateral", true);
-
-    public static final ModConfigSpec.BooleanValue SHADOW_HUD_RIGHT = BUILDER
-        .comment("Só na tela de quem joga: põe as sombras do lado direito. Do esquerdo, elas ficam ao lado das habilidades do Tensura.")
-        .define("sombras.equipe_na_direita", false);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

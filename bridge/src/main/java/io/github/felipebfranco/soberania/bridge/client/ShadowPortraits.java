@@ -19,6 +19,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SpawnEggItem;
 import org.jetbrains.annotations.Nullable;
+import org.lwjgl.opengl.GL11;
 
 import java.util.HashMap;
 import java.util.HashSet;
@@ -34,6 +35,8 @@ final class ShadowPortraits {
     /** Making one may load models and textures: a few for each frame, and the screen never stops. */
     private static final int NEW_EACH_FRAME = 2;
     private static final int KEPT = 512;
+    /** So small, the dark ones need more light than they have. */
+    private static final float BUST_LIGHT = 1.35F;
 
     /** Two of the same kind may look different. */
     private record Look(ResourceLocation id, CompoundTag look) {}
@@ -67,23 +70,44 @@ final class ShadowPortraits {
      * @param light from 0, only a dark shape, to 1
      */
     static void draw(GuiGraphics graphics, Creature creature, int x0, int y0, int x1, int y1, float turn, float light) {
-        if (x1 - x0 < 4 || y1 - y0 < 4) return;
+        draw(graphics, creature, x0, y0, x1, y1, x1, turn, light, light, light, false);
+    }
+
+    /**
+     * From the chest up, for who is tall, so that the face is seen even in a tiny box. What is drawn later goes over it.
+     *
+     * @param cutAt what is to the right of this is not seen
+     * @param color the light on it
+     */
+    static void drawBust(GuiGraphics graphics, Creature creature, int x0, int y0, int x1, int y1, int cutAt, int color) {
+        draw(graphics, creature, x0, y0, x1, y1, Math.min(x1, cutAt), 28, (color >> 16 & 255) * BUST_LIGHT / 255, (color >> 8 & 255) * BUST_LIGHT / 255, (color & 255) * BUST_LIGHT / 255, true);
+    }
+
+    private static void draw(GuiGraphics graphics, Creature creature, int x0, int y0, int x1, int y1, int cutAt, float turn, float red, float green, float blue, boolean bust) {
+        if (cutAt <= x0 || x1 - x0 < 4 || y1 - y0 < 4) return;
         LivingEntity standIn = standIn(creature);
         if (standIn == null) {
-            if (BROKEN.contains(creature.id())) drawIcon(graphics, creature, x0, y0, x1, y1);
+            if (BROKEN.contains(creature.id()) && cutAt == x1) drawIcon(graphics, creature, x0, y0, x1, y1);
             return;
         }
         graphics.flush();
-        graphics.enableScissor(x0, y0, x1, y1);
-        RenderSystem.setShaderColor(light, light, light, 1);
+        graphics.enableScissor(x0, y0, cutAt, y1);
+        RenderSystem.setShaderColor(red, green, blue, 1);
         EntityRenderDispatcher dispatcher = Minecraft.getInstance().getEntityRenderDispatcher();
         try {
             pose(standIn, turn);
             float wide = Math.max(0.4F, standIn.getBbWidth() * 1.25F), tall = Math.max(0.4F, standIn.getBbHeight() * 1.15F);
-            float scale = Math.min((x1 - x0) / wide, (y1 - y0) / tall);
+            float scale = Math.min((x1 - x0) / wide, (y1 - y0) / tall), feet = y1 - (y1 - y0) * 0.06F;
+            if (bust) {
+                float side = Math.max(Math.max(0.5F, standIn.getBbWidth() * 1.35F), standIn.getBbHeight() * 0.45F);
+                scale = Math.max(x1 - x0, y1 - y0) / side;
+                float over = standIn.getBbHeight() * 1.05F * scale - (y1 - y0);
+                // Whoever fits whole stands on the ground; the others lose their legs.
+                feet = over > 0 ? y1 + over : feet;
+            }
             PoseStack pose = new PoseStack();
             pose.mulPose(graphics.pose().last().pose());
-            pose.translate((x0 + x1) / 2F, y1 - (y1 - y0) * 0.06F, 50);
+            pose.translate((x0 + x1) / 2F, feet, 50);
             pose.scale(scale, scale, -scale);
             pose.mulPose(Axis.ZP.rotationDegrees(180));
             pose.mulPose(Axis.XP.rotationDegrees(-8));
@@ -91,6 +115,7 @@ final class ShadowPortraits {
             dispatcher.setRenderShadow(false);
             RenderSystem.runAsFancy(() -> dispatcher.render(standIn, 0, 0, 0, 0, 1, pose, buffers, LightTexture.FULL_BRIGHT));
             buffers.endBatch();
+            if (bust) RenderSystem.clear(GL11.GL_DEPTH_BUFFER_BIT, Minecraft.ON_OSX);
         } catch (Throwable error) {
             markBroken(creature.id(), error);
             buffers = MultiBufferSource.immediate(new ByteBufferBuilder(1536));

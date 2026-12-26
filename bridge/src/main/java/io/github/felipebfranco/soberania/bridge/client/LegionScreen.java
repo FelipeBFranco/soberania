@@ -235,15 +235,11 @@ final class LegionScreen extends Screen {
             boolean out = place.state() == LegionStatePayload.OUT;
             drawFitted(graphics, label(out ? "em_campo" : "na_sombra").getString(), x + 2, textTop, slotWidth - 4, out ? VIOLET : FAINT);
             graphics.fill(x + 2, y + slotHeight - 3, x + slotWidth - 2, y + slotHeight - 1, 0xFF000000);
-            graphics.fill(x + 2, y + slotHeight - 3, x + 2 + Math.round((slotWidth - 4) * place.life()), y + slotHeight - 1, lifeColor(place.life()));
+            graphics.fill(x + 2, y + slotHeight - 3, x + 2 + Math.round((slotWidth - 4) * place.life()), y + slotHeight - 1, LegionPanel.lifeColor(place.life()));
         }
         boolean hovered = slotAt(mouseX, mouseY) == slot;
         if (!chosen) graphics.fill(x, y, x + slotWidth, y + slotHeight, hovered ? 0x22FFFFFF : 0x60000000);
         graphics.pose().popPose();
-    }
-
-    static int lifeColor(float life) {
-        return life > 0.5F ? 0xFF6BD86B : life > 0.25F ? 0xFFE8B23A : 0xFFE04B4B;
     }
 
     /** Shrinks the text down to half when it does not fit, and cuts it only after that. */

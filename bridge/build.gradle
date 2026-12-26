@@ -167,7 +167,7 @@ publishing {
 }
 
 // The shadow legion without the game running: plain mains check its rules, and what it writes to the disk and to the network.
-['ShadowRulesTest', 'LegionDataTest'].each { name ->
+['ShadowRulesTest', 'ShadowFightTest', 'LegionDataTest', 'LegionTextsTest'].each { name ->
     var run = tasks.register("run${name}", JavaExec) {
         group = 'verification'
         classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
@@ -178,6 +178,21 @@ publishing {
         doFirst { folder.mkdirs() }
     }
     tasks.named('check') { dependsOn run }
+}
+var runLegionLayoutTest = tasks.register('runLegionLayoutTest', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.client.LegionLayoutTest'
+}
+tasks.named('check') { dependsOn runLegionLayoutTest }
+
+// Draws the team panel without the game: gradlew runLegionPanelPreview -Ptelas=screenshots -Psaida=folder -Pfonte=ascii.png
+tasks.register('runLegionPanelPreview', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.client.LegionPanelPreview'
+    systemProperty 'java.awt.headless', 'true'
+    args providers.gradleProperty('telas').getOrElse(''), providers.gradleProperty('saida').getOrElse(''), providers.gradleProperty('fonte').getOrElse('')
 }
 tasks.named('test') { failOnNoDiscoveredTests = false }
 

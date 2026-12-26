@@ -3,6 +3,7 @@ package io.github.felipebfranco.soberania.bridge.client;
 import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
 import com.mojang.blaze3d.vertex.PoseStack;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.LivingEntity;
@@ -15,6 +16,7 @@ import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.event.RenderLivingEvent;
 import net.neoforged.neoforge.client.event.RenderPlayerEvent;
 import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
+import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
 
 @EventBusSubscriber(modid = SoberaniaBridge.MOD_ID, value = Dist.CLIENT)
 public final class ClientEvents {
@@ -72,6 +74,11 @@ public final class ClientEvents {
         DharmaWheels.tick();
         ClientLegion.tick();
         ShadowScenes.tick();
+    }
+
+    @SubscribeEvent
+    public static void onAttack(AttackEntityEvent event) {
+        if (event.getEntity().level().isClientSide() && event.getEntity() == Minecraft.getInstance().player) LegionHud.stir();
     }
 
     @SubscribeEvent

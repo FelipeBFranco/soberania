@@ -25,7 +25,7 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 - [ ] `/soberania colonos` diz o que cada colono espera e quem está sem casa.
 - [ ] Os colonos trabalham na chuva e andam pelas estradas sem travar.
 - [ ] Traga um monstro com alma como súdito, com o Selo de Vassalagem.
-- [ ] Com a **Adaptabilidade** ligada, a roda aparece sobre a cabeça, gira e brilha a cada golpe repetido? No quarto, o ataque para de ferir? Os outros também veem a roda?
+- [ ] Com a **Adaptabilidade** ligada, a roda aparece sobre a cabeça, gira e brilha a cada golpe repetido? No quarto, o ataque para de ferir? Lava e afogamento param de ferir antes de matar? Os outros também veem e ouvem a roda?
 
 ## 4. Nações (1 hora)
 Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz passar um dia das nações.

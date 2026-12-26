@@ -18,7 +18,6 @@ import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.FastColor;
 import net.minecraft.world.entity.player.Player;
@@ -32,6 +31,9 @@ public final class DharmaWheels {
 
     private static final ResourceLocation TEXTURE = texture("roda_do_dharma");
     private static final ResourceLocation FLASH = texture("clarao_da_roda");
+    private static final SoundEvent TURN_SOUND = sound("gira");
+    /** Louder than 1 only means heard from farther. */
+    private static final SoundEvent COMPLETE_SOUND = sound("completa");
     /** Half the side of the flash, in blocks: it closes in while the wheel turns, and spreads again as it dies out. */
     private static final float FLASH_FROM = 0.7F;
     private static final float FLASH_TO = 1;
@@ -55,6 +57,10 @@ public final class DharmaWheels {
         return ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/" + name + ".png");
     }
 
+    private static SoundEvent sound(String name) {
+        return SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "roda." + name));
+    }
+
     static void setHudWheel(DharmaWheelModel wheel) {
         hudWheel = wheel;
     }
@@ -72,17 +78,12 @@ public final class DharmaWheels {
         if (spin == null) SPINS.put(playerId, new WheelSpin(clock, strong));
         else spin.again(clock, strong);
 
-        play(player, SoundEvents.CHAIN_PLACE, 0.6F, 0.6F, 0);
-        if (strong) {
-            play(player, SoundEvents.ANVIL_LAND, 0.35F, 1.4F, WheelSpin.STRONG_TURN);
-            play(player, SoundEvents.BELL_BLOCK, 1, 0.7F, WheelSpin.STRONG_TURN);
-        } else {
-            play(player, SoundEvents.BELL_BLOCK, 0.35F, 1.3F, WheelSpin.TURN);
-        }
+        play(player, TURN_SOUND, 0.8F, 0);
+        if (strong) play(player, COMPLETE_SOUND, 2, WheelSpin.STRONG_TURN);
     }
 
-    private static void play(Player player, SoundEvent sound, float volume, float pitch, int delay) {
-        SimpleSoundInstance instance = new SimpleSoundInstance(sound, SoundSource.PLAYERS, volume, pitch, player.getRandom(),
+    private static void play(Player player, SoundEvent sound, float volume, int delay) {
+        SimpleSoundInstance instance = new SimpleSoundInstance(sound, SoundSource.PLAYERS, volume, 1, player.getRandom(),
             player.getX(), player.getEyeY(), player.getZ());
         if (delay == 0) Minecraft.getInstance().getSoundManager().play(instance);
         else Minecraft.getInstance().getSoundManager().playDelayed(instance, delay);

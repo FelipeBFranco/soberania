@@ -296,9 +296,11 @@ tecla de falar (**'**; no teclado brasileiro, a tecla do **~**) e diga uma frase
 [grande-sabia-comandos-de-voz.md](grande-sabia-comandos-de-voz.md).
 
 Quem tem a única **Adaptabilidade** carrega uma **roda do dharma** sobre a cabeça. Com a habilidade ligada, cada ataque é aprendido
-separado: a cada golpe repetido a roda gira e o próximo machuca 25% menos. No quarto giro, aquele ataque não fere mais e você
-recupera 30% da vida. Contra quem resiste aos seus golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de
-cada lado, ou 6 com a habilidade dominada. Morrer apaga tudo, e um dia do jogo sem aquele ataque também.
+separado: a cada golpe repetido a roda gira, o próximo machuca 25% menos e parte da vida volta. No quarto giro, aquele ataque não
+fere mais e você recupera 30% da vida. Lava, fogo, afogamento, frio e veneno não matam antes de a roda terminar, e ela gira em dobro
+quando você está com menos de metade da vida. Quedas grandes e explosões ainda matam de uma vez. Contra quem resiste aos seus
+golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de cada lado, ou 6 com a habilidade dominada. Morrer
+apaga tudo, e um dia do jogo sem aquele ataque também.
 
 ## Problemas comuns
 

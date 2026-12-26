@@ -27,7 +27,7 @@ Os pilares dependem uns dos outros: a oficina pede cristal mágico, a guarda ped
 
 1. Baixe o `.zip` na aba **[Releases](https://github.com/FelipeBFranco/soberania/releases/latest)**.
 2. No CurseForge App: **Criar perfil personalizado → Importar**, e escolha o arquivo.
-3. Reserve 12 GB de memória (10 se o PC tiver 16 GB) e abra o jogo.
+3. Abra o jogo. O app já reserva 10 GB de memória para o pack.
 
 O [guia do jogador](docs/guia-do-jogador.md) explica os primeiros passos, as teclas e a Grande Sábia.
 

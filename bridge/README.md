@@ -12,6 +12,8 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
   do NBT guardado no juramento, com pose, rotação, animação de andar e equipamento do cidadão.
 - **Alma Tensura** (M2): EP, magículas, aura e todas as skills (com maestria) do monstro passam para o cidadão; as passivas valem
   no corpo dele, e o que ele ganhar como cidadão é lido de volta para o registro (sobrevive à recriação da entidade).
+- **Quem não jura**: tipos de criatura na tag `soberania:nao_jura_vassalagem` (dragões do Ice and Fire, pelo datapack do pack)
+  são recusados pelo Selo. O juramento tira a criatura do mundo, e uma montaria viraria morador da Taverna.
 - **Ficha**: usar o Selo num cidadão-vassalo mostra nome, raça, classe, EP e skills no chat (o Selo não é gasto).
 - **Trégua**: guardas não atacam súditos do Tensura cujo dono é membro (não hostil) da colônia
   (mixin em `AbstractEntityAIGuard.isAttackableTarget`).

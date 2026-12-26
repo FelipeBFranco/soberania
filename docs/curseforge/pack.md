@@ -27,7 +27,7 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 
 ## Antes de jogar
 
-- Reserve **12 GB de memória** (10 se o PC tiver 16 GB) e escolha o idioma **Português (Brasil)**.
+- O app já reserva **10 GB de memória** para o pack. Escolha o idioma **Português (Brasil)**.
 - **Estado:** em desenvolvimento, já jogável. O livro de missões cobre as Eras 0 e I, e o balanceamento continua. Faça cópia do seu mundo antes de atualizar.
 - As imagens usam o *Complementary Reimagined*. O Iris vem no pack, **o shader não**.
 

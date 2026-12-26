@@ -19,7 +19,7 @@ LIVRO = [
     T('Os quatro pilares', '**Reino:** uma colônia viva, com gente que mora e trabalha.' + N + '**Ferro:** máquinas, energia e automação.' + N + '**Mana:** feitiços, rituais e os seus poderes.' + N + '**Mundo:** masmorras, chefes e outras dimensões.'),
     T('Está perdido?', 'Leia ' + ir('A sua primeira hora', 'comeco/primeira_hora') + '.' + N + 'Não gostou da raça ou das habilidades? Veja ' + ir('Nascer de novo', 'comeco/renascer') + '.' + N + 'Sem ideia do que fazer? Abra ' + ir('Cardápio de ideias', 'coroa/ideias') + '.' + N + 'Aperte **L** para o livro de missões: ele dá recompensas.')]),
   ('primeira_hora', 'A sua primeira hora', 'Seis passos, sem pressa', 'minecraft:clock', 2, 0, (0, 0), ['bem_vindo'], [
-    T('Passo a passo', '**1.** Madeira, ferramentas de pedra, comida e cama. As noites aqui são perigosas.' + N + '**2.** Aperte **L** e pegue a primeira missão: ela dá comida, tochas e uma Pedra de Teletransporte.' + N + '**3.** Aperte **B** para ver sua raça, seu poder e suas habilidades.'),
+    T('Passo a passo', '**1.** Madeira, ferramentas de pedra, comida e cama. As noites aqui são perigosas.' + N + '**2.** Aperte **L** e pegue a primeira missão: ela dá comida, tochas e uma Pedra de Teletransporte.' + N + '**3.** Aperte **K** para ver sua raça, seu poder e suas habilidades.'),
     T('Depois', '**4.** Desça a uma caverna, entre as camadas 0 e 40, e quebre Minério Mágico. Picareta de pedra basta.' + N + '**5.** Mate monstros até ter 500 EP, e depois 2.000.' + N + '**6.** Dê nome a uma criatura e funde a colônia. Aí o jogo de verdade começa.'),
     I('tensura:low_quality_magic_crystal', 'Cristal Mágico', 'Sai do Minério Mágico e dos monstros. Guarde: máquinas, magias e o Selo de Vassalagem usam. Monstros mais fortes soltam cristais melhores.'),
     I('waystones:waystone', 'Obelisco', 'Faça um perto de casa e clique nele. A Pedra de Teletransporte traz você de volta de qualquer lugar.')]),
@@ -29,8 +29,8 @@ LIVRO = [
     T('O que fica', 'Itens, baús, construções, a colônia, os Obeliscos ativados e as missões feitas.' + N + 'Algumas raças nascem **em outro lugar do mundo**. Antes de virar a Ampulheta, ative um Obelisco e leve a Pedra de Teletransporte com você.'),
     T('Acabou a areia?', 'São duas por pessoa, para sempre: a Ampulheta de outro jogador não aumenta a sua conta.' + N + 'Depois disso só com o [Pergaminho de Reinício de Personagem](item://tensura:character_reset_scroll), que pede Magisteel Puro. É coisa de fim de jogo.')]),
   ('teclas', 'Teclas', 'As que valem decorar', 'minecraft:oak_sign', 0, 2, (0, 1), ['bem_vindo'], [
-    T('Você', '**B** painel: raça, EP, habilidades\\\n**Z X C** habilidades 1, 2 e 3\\\n**Alt** troca o modo da habilidade\\\n**V** esquiva\\\n**R** habilidade da raça\\\n**N** nomear uma criatura\\\n**L** livro de missões'),
-    T('O resto', '**K** mochila\\\n**M** mapa; **J** marca o lugar\\\n**P** aproxima a visão\\\n**Crase** segure para minerar o veio\\\n**G** lança magia; **H** escolhe\\\n**O** livro de feitiços do Ars\\\n\\\nCom o mouse sobre um item: **R** mostra a receita, **U** mostra os usos.')]),
+    T('Você', '**K** painel: raça, EP, habilidades\\\n**Z X C** habilidades 1, 2 e 3\\\n**Alt** troca o modo da habilidade\\\n**V** esquiva\\\n**R** habilidade da raça\\\n**N** nomear uma criatura\\\n**L** livro de missões'),
+    T('O resto', '**B** mochila\\\n**M** mapa; **J** marca o lugar\\\n**P** aproxima a visão\\\n**Crase** segure para minerar o veio\\\n**G** lança magia; **H** escolhe\\\n**O** livro de feitiços do Ars\\\n\\\nCom o mouse sobre um item: **R** mostra a receita, **U** mostra os usos.')]),
   ('tomo', 'O Tomo dos Guias', 'O outro livro da sua mochila', 'akashictome:tome', 2, 2, (0, 1), ['bem_vindo'], [
     I('akashictome:tome', 'Tomo dos Guias', 'Os **manuais dos mods**, num livro só. Clique com o botão direito e escolha.' + N + 'Para voltar ao Tomo, bata no ar com o livro na mão.'),
     T('Não leia tudo', 'São mais de quarenta manuais. Ninguém precisa ler todos.' + N + 'Abra o de um mod **quando for mexer nele**. Este livro aqui, o da Soberania, é o que mostra o caminho.' + N + 'Perdeu o Tomo? Um livro e uma estante fazem outro.')]),
@@ -62,7 +62,7 @@ LIVRO = [
     T('E mais ferro', '**Immersive Engineering:** fornos de coque, aço, fios e máquinas gigantes.' + N + '**Mineradora Digital:** busca sozinha os minérios que você escolher. É o sonho do meio do jogo, e pede um Coração do Reino.')]),
   ('ae2', 'Tudo num lugar só', 'Armazenamento digital', 'ae2:controller', 4, 0, (0, 0), ['energia'], [
     I('ae2:controller', 'Controlador ME', 'O **Applied Energistics 2** guarda tudo numa rede e fabrica sob encomenda.' + N + 'O primeiro controlador pede um Coração do Reino. Os seguintes saem dele, sem gastar outro.'),
-    T('Antes disso', 'O **Terminal de armazenamento** (do Tom) junta todos os seus baús numa tela, e é barato.' + N + 'Mochilas e barris melhoráveis resolvem o resto. **Ctrl + B** abre o terminal sem fio.')]),
+    T('Antes disso', 'O **Terminal de armazenamento** (do Tom) junta todos os seus baús numa tela, e é barato.' + N + 'Mochilas e barris melhoráveis resolvem o resto. **Ctrl + I** abre o terminal sem fio.')]),
   ('fabricas', 'Outras fábricas', 'Escolha uma e vá fundo', 'enderio:alloy_smelter', 0, 2, (0, 1), ['create'], [
     T('Um mundo de máquinas', 'São muitas, e você **não precisa de todas**. Cada família resolve quase tudo do seu jeito. Comece por uma.' + N + 'A primeira máquina de cada uma pede uma Peça de Mestre ou um cristal de monstro. Depois disso, o caminho é livre.'),
     T('Qual é a sua?', '**Ender IO:** compacto, com cabos que dividem o mesmo bloco.' + N + '**Industrial Foregoing:** fazenda, criação e plástico.' + N + '**PneumaticCraft:** ar comprimido, drones e elevadores.' + N + '**Modern Industrialization:** do vapor à fábrica gigante, devagar e sempre.'),
@@ -77,10 +77,10 @@ LIVRO = [
  ('mana', 'Mana', 'ars_nouveau:novice_spell_book', 'mana', [
   ('ep', 'O seu poder', 'EP, raça e evolução', 'tensura:magic_stone', 0, 0, (1, 1), [], [
     T('O que é EP', '**Pontos de Existência:** é o quanto você existe. Todo ser tem, e mostra quem ganha de quem.' + N + 'Sobe matando monstros, comendo carne de monstro e treinando habilidades.' + N + 'Se o EP do outro for dez vezes o seu, a estratégia certa se chama *outro dia*.'),
-    T('Evoluir', 'Cada raça tem um caminho próprio: goblin vira hobgoblin, orc vira orc superior, e assim por diante.' + N + 'No painel **B** você vê o que falta para a próxima forma.' + N + 'Lá longe esperam dois títulos: **Herói Verdadeiro** e **Lorde Demônio Verdadeiro**.')]),
+    T('Evoluir', 'Cada raça tem um caminho próprio: goblin vira hobgoblin, orc vira orc superior, e assim por diante.' + N + 'No painel **K** você vê o que falta para a próxima forma.' + N + 'Lá longe esperam dois títulos: **Herói Verdadeiro** e **Lorde Demônio Verdadeiro**.')]),
   ('habilidades', 'Habilidades', 'Use até virar parte de você', 'minecraft:enchanted_book', 2, -1, (0, 0), ['ep'], [
     T('De onde vêm', '**Resistências:** apanhando.' + N + '**Comuns e Extras:** usando o corpo, lutando e estudando.' + N + '**Intrínsecas:** da raça.' + N + '**Únicas:** raras. Uma vem no nascimento; as outras são conquista ou muita sorte.'),
-    T('Maestria', 'Toda habilidade tem uma barra. Quanto mais usa, mais enche, e cheia ela melhora.' + N + 'Coloque as preferidas em **Z**, **X** e **C** pelo painel **B**.' + N + 'Quem tem o **Grande Sábio** ganha uma conselheira com voz própria: aperte **Y**.')]),
+    T('Maestria', 'Toda habilidade tem uma barra. Quanto mais usa, mais enche, e cheia ela melhora.' + N + 'Coloque as preferidas em **Z**, **X** e **C** pelo painel **K**.' + N + 'Quem tem o **Grande Sábio** ganha uma conselheira com voz própria: aperte **Y**.')]),
   ('feiticos', 'Feitiços', 'Três jeitos de fazer magia', 'ars_nouveau:novice_spell_book', 2, 1, (0, 0), ['ep'], [
     T('Escolha o seu', '**Ars Nouveau:** você monta o feitiço com peças, como uma frase. *Projétil + Dano* já mata zumbi.' + N + '**Iron\'s Spells:** feitiços prontos em pergaminhos e grimórios. Ache em masmorras e lance com **G**.' + N + '**Occultism:** desenhe um círculo com giz e chame espíritos para trabalhar.'),
     I('ars_nouveau:novice_spell_book', 'Livro de Novato', 'O começo do Ars. As peças novas se aprendem na Mesa do Escriba. Abra o livro com **O**.')]),
@@ -108,7 +108,7 @@ LIVRO = [
     I('soberania:coracao_do_reino', 'Coração do Reino', 'Junta o Ferreiro, o Feiticeiro e o cristal de um monstro com **9.000 EP** ou mais.'),
     T('O que ele abre', 'É a melhor meta de longo prazo: pede colônia, máquina, magia e força. Com ele você faz:\n\n- Controlador ME\n- Mineradora Digital\n- Reator de Fusão\n- Livro de Arquimago\n- tudo que está em [Recurso sem fim](entry://soberania:livro/ferro/sem_fim)')]),
   ('ideias', 'Cardápio de ideias', 'Para quando bater o tédio', 'minecraft:cake', 2, 1, (0, 0), ['diferente'], [
-    T('Uma noite', '- achar um Obelisco novo\n- montar um feitiço e testar num zumbi\n- domar a Roda d\'Água\n- nomear um lobo e levar para caçar\n- limpar uma masmorra\n- ler o painel **B** inteiro'),
+    T('Uma noite', '- achar um Obelisco novo\n- montar um feitiço e testar num zumbi\n- domar a Roda d\'Água\n- nomear um lobo e levar para caçar\n- limpar uma masmorra\n- ler o painel **K** inteiro'),
     T('Um fim de semana', '- colônia com dez cidadãos\n- três vassalos de raças diferentes\n- minério dobrando sozinho\n- primeiro chefe da Floresta do Crepúsculo\n- evoluir de raça\n- uma rede de Obeliscos\n- voar de vassoura'),
     T('Uma vida inteira', '- Prefeitura no nível 5\n- Coração do Reino\n- virar Herói ou Lorde Demônio\n- reator de fusão ligado\n- grimório de Arquimago\n- pisar em Marte\n- criar um dragão\n- um castelo que assuste quem chega\n- e, claro, a coroa')]),
  ]),

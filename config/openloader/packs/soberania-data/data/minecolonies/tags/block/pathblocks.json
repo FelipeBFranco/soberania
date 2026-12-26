@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#mcwpaths:stone_paths", "required": false },
+    { "id": "#mcwpaths:stone_pavings", "required": false },
+    { "id": "#mcwpaths:stone_engraved_blocks", "required": false },
+    { "id": "#mcwpaths:soil_paths", "required": false },
+    { "id": "#mcwpaths:wooden_paths", "required": false },
+    { "id": "#mcwpaths:slab_paths", "required": false },
+    { "id": "#mcwpaths:path_stairs", "required": false },
+    { "id": "biomeswevegone:lush_dirt_path", "required": false },
+    { "id": "biomeswevegone:sandy_dirt_path", "required": false },
+    { "id": "aether:aether_dirt_path", "required": false },
+    { "id": "regions_unexplored:peat_dirt_path", "required": false },
+    { "id": "regions_unexplored:silt_dirt_path", "required": false }
+  ]
+}

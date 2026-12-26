@@ -1,0 +1,8 @@
+{
+  "key.categories.invtweaks": "Organizar inventário",
+  "key.invtweaks_sort_player.desc": "Organizar o seu inventário",
+  "key.invtweaks_sort_inventory.desc": "Organizar o baú aberto",
+  "key.invtweaks_sort_either.desc": "Organizar o que está sob o mouse",
+  "invtweaks.button.quick_stack.to_container": "Guardar no baú o que ele já tem\nShift + clique: guardar tudo",
+  "invtweaks.button.quick_stack.to_player": "Pegar do baú o que você já tem\nShift + clique: pegar tudo"
+}

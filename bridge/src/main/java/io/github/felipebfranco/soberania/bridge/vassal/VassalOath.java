@@ -19,6 +19,7 @@ import java.util.UUID;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -26,6 +27,8 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -38,6 +41,8 @@ import org.jetbrains.annotations.Nullable;
 public final class VassalOath {
     public static final ResourceLocation SEAL = ResourceLocation.fromNamespaceAndPath("soberania", "selo_de_vassalagem");
     private static final ResourceLocation RECRUIT_COST = ResourceLocation.fromNamespaceAndPath("tensura", "low_quality_magic_crystal");
+    /** Creatures that never become citizens (mounts such as dragons): the oath would remove them from the world. Filled by datapack. */
+    public static final TagKey<EntityType<?>> NO_OATH = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("soberania", "nao_jura_vassalagem"));
 
     private VassalOath() {}
 
@@ -62,6 +67,9 @@ public final class VassalOath {
         UUID owner = existence.getPermanentOwner();
         if (!player.getUUID().equals(owner)) {
             return Component.literal(name + " não é seu súdito. Ninguém jura lealdade a um estranho.");
+        }
+        if (target.getType().is(NO_OATH)) {
+            return Component.literal(name + " não troca o céu por uma taverna. O Selo não funciona nesta criatura.");
         }
 
         ServerLevel level = player.serverLevel();

@@ -84,7 +84,7 @@ public final class Destinations {
         }
         if (!running.step(WORK_PER_TICK)) return;
         Optional<BlockPos> found = running.result();
-        SoberaniaBridge.LOG.info("Search for {}: {} after {} ms of work", request.structure(), found.map(BlockPos::toShortString).orElse("nothing"), running.workedMillis());
+        SoberaniaBridge.LOG.info("Search for {}: {} after {}", request.structure(), found.map(BlockPos::toShortString).orElse("nothing"), running.cost());
         CACHE.put(runningKey, found);
         next();
         request.whenFound().accept(found);

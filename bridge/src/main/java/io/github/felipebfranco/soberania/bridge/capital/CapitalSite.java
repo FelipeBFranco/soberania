@@ -35,7 +35,8 @@ final class CapitalSite {
                     }
                 }
             }
-            if (bestScore <= FLAT) break;
+            // The further out, the less picky.
+            if (bestScore <= FLAT + ring * 0.5) break;
         }
         return best;
     }

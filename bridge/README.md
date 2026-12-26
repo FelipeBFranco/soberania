@@ -1,9 +1,11 @@
 # Soberania Bridge
 
-Mod da ponte Tensura ↔ MineColonies do modpack *Soberania: Ferro e Mana* (NeoForge 21.1.264, Minecraft 1.21.1, Java 21).
+Mod próprio do modpack *Soberania: Ferro e Mana* (NeoForge 21.1.264, Minecraft 1.21.1, Java 21).
 Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tensura").
 
-## O que faz (v0.2.0: etapas M0, M1 e M2)
+## O que faz
+
+### Vassalos (Tensura ↔ MineColonies)
 - **Juramento de vassalagem**: o Selo de Vassalagem (`soberania:selo_de_vassalagem`, item registrado pelo KubeJS do pack)
   usado num súdito nomeado do jogador, dentro da colônia dele com Taverna construída, transforma o súdito num visitante da Taverna
   com nome, gênero, aptidões convertidas (classe por EP, raça e skills) e vida/dano extras. Qualquer raça jura; raças sem tabela
@@ -19,13 +21,26 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
   (mixin em `AbstractEntityAIGuard.isAttackableTarget`).
 - O vínculo cidadão ↔ vassalo fica no NBT do `CitizenData` (mixin) e sobrevive à contratação.
 
+### Capital, moradores e missões
+- **Capital** (`capital/`): em mundo novo, procura terreno plano e seco perto do ponto inicial, cola a cidade de
+  `resources/capital/capital.schem` (gerada por `tools/capital`), nivela a borda e põe os moradores nos marcadores. O jogador nasce na praça.
+  Desligar: `capital.erguer_em_mundos_novos` em `config/soberania_bridge-common.toml`.
+- **Proteção**: os chunks da cidade são de um time de servidor do FTB Chunks chamado "Capital", sem briga entre jogadores, sem explosão e sem dano de criatura.
+- **Comando** (nível 2, menos `onde`): `/soberania capital onde|recolar|proteger|fundar`.
+- **Moradores** (`npc/`): entidade `soberania:npc`, invulnerável, com fala, loja, missões e contratos descritos em `data/<ns>/npcs/*.json`.
+- **Missões** (`mission/`): correntes em `data/<ns>/missions/*.json` com objetivos `kill`, `deliver`, `advancement` e `visit`. Mortes contam para
+  quem está a até 32 blocos. O progresso é por jogador e fica no mundo.
+- **Destinos** (`destination/`): busca de estruturas em fatias de 12 ms por tick, para não travar o servidor, com mapa marcado e ponto no Xaero.
+- **Guilda** (`compat/GuildCompat`): o quadro do Tensura: Guild abre pelos nossos moradores; os contratos são os de `data/soberania/guild_tasks`.
+
 ## Compilar
 Os jars dos mods não vão para o git. Antes do primeiro build, copie para `libs/` (da pasta `mods` de uma instalação do pack):
-MineColonies, Structurize, BlockUI, Domum Ornamentum, Tensura, SmartBrainLib, GeckoLib, Architectury e os jars de dentro de
+MineColonies, Structurize, BlockUI, Domum Ornamentum, Tensura, Tensura: Guild, SmartBrainLib, GeckoLib, Architectury, FTB Chunks,
+FTB Teams, FTB Library, Xaero's Minimap e os jars de dentro de
 `META-INF/jars/` do ManasCore (`unzip -j manascore-neoforge-*.jar 'META-INF/jars/*.jar' -d libs`).
 
 ```bash
-./gradlew build      # gera build/libs/soberania_bridge-<versão>.jar
+sh gradlew build      # gera build/libs/soberania_bridge-<versão>.jar
 ```
 
 ## Testar

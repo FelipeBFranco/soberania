@@ -18,7 +18,7 @@ texto = [
   "",
   "Também não dá para quebrar nem construir ali. A sua terra fica do lado de fora: a colônia precisa de uns &e300 blocos&r de distância.",
   "",
-  "&7Dica: perdeu o caminho? Digite &e/soberania capital onde&7 no chat.&r",
+  "&7Dica: perdeu o caminho?&r Digite &e/soberania capital onde&r no chat.",
 ]
 tarefas = ["avanco soberania:capital/chegada | Entrar na capital"]
 premios = ["xp 30", "item tensura:bronze_coin 10"]

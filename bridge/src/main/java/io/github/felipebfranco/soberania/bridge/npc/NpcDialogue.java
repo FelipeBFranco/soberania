@@ -107,7 +107,14 @@ public final class NpcDialogue {
                 say(player, npc, "Não conheço nenhum lugar assim por perto. Guarde suas moedas.");
                 return;
             }
-            if (!player.isCreative()) take(player, cost);
+            if (!player.isCreative()) {
+                // The search takes a while; the coins may have been spent meanwhile.
+                if (count(player, cost) < cost.count()) {
+                    say(player, npc, "E as moedas, para onde foram? Volte quando tiver.");
+                    return;
+                }
+                take(player, cost);
+            }
             Destinations.guide(player, trip.structure(), trip.name(), found.get(), true);
             say(player, npc, "Aqui está: " + trip.name() + ", a uns " + Destinations.distance(player, found.get())
                 + " blocos daqui. Marquei no mapa e no seu minimapa.");

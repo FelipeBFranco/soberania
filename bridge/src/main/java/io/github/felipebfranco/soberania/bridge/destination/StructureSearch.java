@@ -1,13 +1,18 @@
 package io.github.felipebfranco.soberania.bridge.destination;
 
 import com.mojang.datafixers.util.Pair;
+import net.minecraft.Util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.SectionPos;
+import net.minecraft.server.level.ChunkLevel;
+import net.minecraft.server.level.ChunkResult;
+import net.minecraft.server.level.FullChunkStatus;
+import net.minecraft.server.level.ServerChunkCache;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.TicketType;
 import net.minecraft.world.level.ChunkPos;
-import net.minecraft.world.level.StructureManager;
 import net.minecraft.world.level.chunk.ChunkAccess;
 import net.minecraft.world.level.chunk.ChunkGeneratorStructureState;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
@@ -29,6 +34,7 @@ import java.util.Optional;
 import java.util.PriorityQueue;
 import java.util.Queue;
 import java.util.Set;
+import java.util.concurrent.CompletableFuture;
 
 /**
  * The game's own search for the nearest structure stops the server until it is done, seconds in a pack this size.
@@ -38,6 +44,10 @@ final class StructureSearch {
     /** How far from the start to look, in chunks. */
     private static final int REACH = 320;
     private static final int GAME_SEARCH_RINGS = 40;
+    private static final TicketType<ChunkPos> TICKET =
+        TicketType.create("soberania_search", Comparator.comparingLong(ChunkPos::toLong), 20 * 60);
+    /** Loads the chunk only as far as its structures. */
+    private static final int TICKET_DISTANCE = ChunkLevel.byStatus(FullChunkStatus.FULL) - ChunkLevel.byStatus(ChunkStatus.STRUCTURE_STARTS);
 
     private final ServerLevel level;
     private final BlockPos from;
@@ -48,6 +58,8 @@ final class StructureSearch {
     private @Nullable BlockPos best;
     private double bestDistance = Double.MAX_VALUE;
     private long worked;
+    private long slowest;
+    private @Nullable Waiting waiting;
 
     /** Square of placement cells at the same distance from the centre. */
     private record Ring(RandomSpreadStructurePlacement placement, List<Holder<Structure>> structures, int radius) {
@@ -56,7 +68,10 @@ final class StructureSearch {
         }
     }
 
-    private record Place(ChunkPos chunk, Ring ring) {}
+    private record Place(ChunkPos chunk, Holder<Structure> structure, StructurePlacement placement) {}
+
+    /** A chunk whose structures must be worked out before the answer is known. The game does that on its own threads. */
+    private record Waiting(Place place, CompletableFuture<ChunkResult<ChunkAccess>> chunk) {}
 
     StructureSearch(ServerLevel level, HolderSet<Structure> wanted, BlockPos from) {
         this.level = level;
@@ -78,33 +93,44 @@ final class StructureSearch {
     /** Works for about {@code budget} nanoseconds. True when the answer is final. */
     boolean step(long budget) {
         long start = System.nanoTime();
-        do {
-            if (!places.isEmpty()) {
-                check(places.poll());
-            } else if (!rings.isEmpty() && rings.peek().nearestChunk() <= REACH && rings.peek().nearestChunk() * 16.0 <= bestDistance) {
-                Ring ring = rings.poll();
-                open(ring);
-                rings.add(new Ring(ring.placement(), ring.structures(), ring.radius() + 1));
-            } else if (!others.isEmpty()) {
-                // Strongholds and the like sit in a list the game already keeps: its own search is quick for them.
-                Pair<BlockPos, Holder<Structure>> found = level.getChunkSource().getGenerator()
-                    .findNearestMapStructure(level, HolderSet.direct(others.poll()), from, GAME_SEARCH_RINGS, false);
-                if (found != null) offer(found.getFirst());
-            } else {
-                worked += System.nanoTime() - start;
-                return true;
-            }
-        } while (System.nanoTime() - start < budget);
-        worked += System.nanoTime() - start;
-        return false;
+        long last = start;
+        boolean finished = false;
+        while (!finished && last - start < budget) {
+            if (waiting != null && !collect()) break;
+            finished = !advance();
+            long now = System.nanoTime();
+            slowest = Math.max(slowest, now - last);
+            last = now;
+        }
+        worked += last - start;
+        return finished;
+    }
+
+    /** One small piece of work. False when there is nothing left to do. */
+    private boolean advance() {
+        if (!places.isEmpty()) {
+            check(places.poll());
+        } else if (!rings.isEmpty() && rings.peek().nearestChunk() <= REACH && rings.peek().nearestChunk() * 16.0 <= bestDistance) {
+            Ring ring = rings.poll();
+            open(ring);
+            rings.add(new Ring(ring.placement(), ring.structures(), ring.radius() + 1));
+        } else if (!others.isEmpty()) {
+            // Strongholds and the like sit in a list the game already keeps: its own search is quick for them.
+            Pair<BlockPos, Holder<Structure>> found = level.getChunkSource().getGenerator()
+                .findNearestMapStructure(level, HolderSet.direct(others.poll()), from, GAME_SEARCH_RINGS, false);
+            if (found != null) offer(found.getFirst());
+        } else {
+            return waiting != null;
+        }
+        return true;
     }
 
     Optional<BlockPos> result() {
         return Optional.ofNullable(best);
     }
 
-    long workedMillis() {
-        return worked / 1_000_000;
+    String cost() {
+        return worked / 1_000_000 + " ms of work, slowest step " + slowest / 1_000_000 + " ms";
     }
 
     private void open(Ring ring) {
@@ -114,27 +140,40 @@ final class StructureSearch {
         for (int x = -radius; x <= radius; x++) {
             boolean side = Math.abs(x) == radius;
             for (int z = -radius; z <= radius; z += side || radius == 0 ? 1 : 2 * radius) {
-                places.add(new Place(ring.placement().getPotentialStructureChunk(seed, center.x + spacing * x, center.z + spacing * z), ring));
+                ChunkPos chunk = ring.placement().getPotentialStructureChunk(seed, center.x + spacing * x, center.z + spacing * z);
+                for (Holder<Structure> structure : ring.structures()) places.add(new Place(chunk, structure, ring.placement()));
             }
         }
     }
 
     private void check(Place place) {
-        StructurePlacement placement = place.ring().placement();
-        StructureManager structures = level.structureManager();
-        BlockPos pos = placement.getLocatePos(place.chunk());
+        BlockPos pos = place.placement().getLocatePos(place.chunk());
         if (distance(pos) >= bestDistance) return;
-        for (Holder<Structure> structure : place.ring().structures()) {
-            StructureCheckResult result = structures.checkStructurePresence(place.chunk(), structure.value(), placement, false);
-            if (result == StructureCheckResult.START_NOT_PRESENT) continue;
-            if (result != StructureCheckResult.START_PRESENT) {
-                ChunkAccess chunk = level.getChunk(place.chunk().x, place.chunk().z, ChunkStatus.STRUCTURE_STARTS);
-                StructureStart start = structures.getStartForStructure(SectionPos.bottomOf(chunk), structure.value(), chunk);
-                if (start == null || !start.isValid()) continue;
-            }
-            offer(pos);
-            return;
-        }
+        StructureCheckResult result = level.structureManager().checkStructurePresence(place.chunk(), place.structure().value(), place.placement(), false);
+        if (result == StructureCheckResult.START_PRESENT) offer(pos);
+        else if (result == StructureCheckResult.CHUNK_LOAD_NEEDED) waiting = new Waiting(place, request(place.chunk()));
+    }
+
+    /** Asked from another thread, because on the server thread the game would stand still until the chunk is ready. */
+    private CompletableFuture<ChunkResult<ChunkAccess>> request(ChunkPos chunk) {
+        ServerChunkCache chunks = level.getChunkSource();
+        chunks.addRegionTicket(TICKET, chunk, TICKET_DISTANCE, chunk);
+        return CompletableFuture.supplyAsync(() -> chunks.getChunkFuture(chunk.x, chunk.z, ChunkStatus.STRUCTURE_STARTS, true), Util.backgroundExecutor())
+            .thenCompose(future -> future);
+    }
+
+    /** False while the chunk is not ready. */
+    private boolean collect() {
+        if (waiting == null) return true;
+        if (!waiting.chunk().isDone()) return false;
+        Place place = waiting.place();
+        ChunkAccess chunk = waiting.chunk().isCompletedExceptionally() ? null : waiting.chunk().join().orElse(null);
+        waiting = null;
+        level.getChunkSource().removeRegionTicket(TICKET, place.chunk(), TICKET_DISTANCE, place.chunk());
+        if (chunk == null) return true;
+        StructureStart start = level.structureManager().getStartForStructure(SectionPos.bottomOf(chunk), place.structure().value(), chunk);
+        if (start != null && start.isValid()) offer(place.placement().getLocatePos(place.chunk()));
+        return true;
     }
 
     private void offer(BlockPos pos) {

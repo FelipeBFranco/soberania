@@ -23,13 +23,13 @@ public final class MissionTalk {
         if (mission == null) {
             NpcDialogue.say(player, npc, chain.finished());
         } else if (!state.active) {
-            NpcDialogue.show(player, npc, new Node("§6" + mission.title() + "§r\n" + mission.offer() + "\n\n" + objectives(player, mission, state),
+            NpcDialogue.show(player, npc, new Node("§4" + mission.title() + "§r\n" + mission.offer() + "\n\n" + objectives(player, mission, state),
                 List.of(Option.run("Eu aceito.", Action.ACCEPT_MISSION), Option.goTo("Agora não.", NpcDefinition.START))));
         } else if (Missions.complete(player, mission, state)) {
-            NpcDialogue.show(player, npc, new Node("§6" + mission.title() + "§r\n" + objectives(player, mission, state),
+            NpcDialogue.show(player, npc, new Node("§4" + mission.title() + "§r\n" + objectives(player, mission, state),
                 List.of(Option.run("Está feito.", Action.DELIVER_MISSION))));
         } else {
-            NpcDialogue.show(player, npc, new Node("§6" + mission.title() + "§r\n" + mission.waiting() + "\n\n" + objectives(player, mission, state),
+            NpcDialogue.show(player, npc, new Node("§4" + mission.title() + "§r\n" + mission.waiting() + "\n\n" + objectives(player, mission, state),
                 List.of(Option.goTo("Volto já.", "bye"))));
         }
     }

@@ -79,17 +79,28 @@ public final class EnvoyTalk {
 
     private static void propose(Scene s, Proposal proposal) {
         String greeting = "Venho em nome " + of(s.nation.ruler) + ", da " + s.nation.house + ", que reina em " + s.nation.name + ". ";
-        String coins = proposal.amount() + (proposal.amount() == 1 ? " moeda de prata" : " moedas de prata");
+        String coins = coins(proposal.amount());
         String text = switch (proposal.kind()) {
             case TRADE -> greeting + "Vimos fumaça de chaminé onde antes só havia mato. Propomos um tratado de comércio: suas cargas chegam a nós, e as nossas a vocês.";
             case ALLIANCE -> greeting + "Vocês cumpriram a palavra até aqui, e isso anda raro. Queremos fazer do tratado uma aliança. Os nossos inimigos não vão gostar.";
             case TRIBUTE -> greeting + "As estradas daqui são seguras porque nós deixamos. Segurança tem preço: " + coins + ".";
             case PEACE -> greeting + "Isto já custou gente demais dos dois lados. Paguem " + coins + " pelos nossos mortos e teremos trinta dias de paz.";
+            case ULTIMATUM -> greeting + "Não vim conversar. " + coins(proposal.amount()) + " em " + days(Math.max(1, Proposal.PATIENCE - (s.data.world.day - proposal.day())))
+                + ", ou o exército vem buscar. Há um terceiro caminho: jurar lealdade " + (s.nation.ruler.startsWith("Rainha ") || s.nation.ruler.startsWith("Capitã ") ? "à " : "ao ") + s.nation.ruler + ".";
         };
         boolean paid = proposal.amount() > 0;
         List<Choice> choices = new ArrayList<>();
         choices.add(choice(paid ? "Aqui estão as " + coins + "." : "Eu aceito.", now -> answer(now, proposal, true)));
-        choices.add(choice(proposal.kind() == Proposal.Kind.TRIBUTE ? "Não pago nada." : "Não, obrigado.", now -> answer(now, proposal, false)));
+        if (proposal.kind() == Proposal.Kind.ULTIMATUM) {
+            if (!proposal.haggled()) choices.add(choice("É muito. Pense de novo no preço.", now -> haggle(now, proposal)));
+            choices.add(choice("Juramos lealdade.", now -> now.say("Um tributo pequeno, toda semana. Em troca, comércio e a nossa proteção. Quem quebra o juramento vira inimigo.",
+                choice("Eu juro.", then -> swear(then, proposal)), choice("Ainda não.", EnvoyTalk::start))));
+        }
+        choices.add(choice(switch (proposal.kind()) {
+            case TRIBUTE -> "Não pago nada.";
+            case ULTIMATUM -> "Venham buscar.";
+            default -> "Não, obrigado.";
+        }, now -> answer(now, proposal, false)));
         // An offer of alliance must not stand between the player and goods already on the road.
         if (ColonyDiplomacy.hasTreaty(relation(s))) choices.add(choice("Antes, os nossos negócios.", EnvoyTalk::business));
         choices.add(Choice.close("Preciso pensar."));
@@ -97,10 +108,7 @@ public final class EnvoyTalk {
     }
 
     private static void answer(Scene s, Proposal proposal, boolean accepted) {
-        if (!proposal.equals(s.data.diplomacy.proposals.get(s.host.id)) || !Nations.governs(s.player, s.colony)) {
-            start(s);
-            return;
-        }
+        if (!isStanding(s, proposal)) return;
         if (accepted && proposal.amount() > 0) {
             int bronze = proposal.amount() * BRONZE_PER_SILVER;
             if (!payBronze(s.player, bronze)) {
@@ -110,6 +118,31 @@ public final class EnvoyTalk {
         }
         s.say(s.data.diplomacy.answer(proposal, accepted));
         s.data.setDirty();
+    }
+
+    private static void haggle(Scene s, Proposal proposal) {
+        if (!isStanding(s, proposal)) return;
+        Proposal less = s.data.diplomacy.haggle(proposal);
+        s.data.setDirty();
+        s.say(less == null ? "O preço é esse. Lá fora ninguém espera por vocês, e aqui dentro ninguém os ajuda."
+            : "Temos pressa em outro lugar. " + coins(less.amount()) + ". Não vou perguntar de novo a " + s.nation.ruler + ".", choice("Entendo.", EnvoyTalk::start));
+    }
+
+    private static void swear(Scene s, Proposal proposal) {
+        if (!isStanding(s, proposal)) return;
+        s.say(s.data.diplomacy.swear(proposal));
+        s.data.setDirty();
+    }
+
+    /** Whether the offer the player is answering is still the one on the table. */
+    private static boolean isStanding(Scene s, Proposal proposal) {
+        if (proposal.equals(s.data.diplomacy.proposals.get(s.host.id)) && Nations.governs(s.player, s.colony)) return true;
+        start(s);
+        return false;
+    }
+
+    private static String coins(int silver) {
+        return silver + (silver == 1 ? " moeda de prata" : " moedas de prata");
     }
 
     // The treaty's business.
@@ -206,7 +239,11 @@ public final class EnvoyTalk {
 
     private static void standing(Scene s) {
         Relation relation = relation(s);
-        StringBuilder text = new StringBuilder(relation.state == Relation.State.ALLIANCE ? "Somos aliados. " : "Temos um tratado de comércio. ");
+        StringBuilder text = new StringBuilder(switch (relation.state) {
+            case ALLIANCE -> "Somos aliados. ";
+            case VASSALAGE -> "Vocês juraram lealdade, e nós juramos proteção. ";
+            default -> "Temos um tratado de comércio. ";
+        });
         int opinion = relation.opinion();
         text.append(opinion >= 40 ? "Lá se fala bem de vocês." : opinion >= 10 ? "Vocês são bem-vistos." : opinion > -10 ? "Ninguém tem queixa." : "Há resmungos na corte.");
         relation.memories.stream().sorted(Comparator.comparingInt((Relation.Memory m) -> Math.abs(m.value())).reversed()).limit(4)

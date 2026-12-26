@@ -5,7 +5,9 @@ import java.util.List;
 
 /** How two nations stand. Opinion is mutual and comes from what each remembers of the other. */
 public final class Relation {
-    public enum State { NEUTRAL, TRADE, ALLIANCE, WAR, TRUCE }
+    public enum State { NEUTRAL, TRADE, ALLIANCE, WAR, TRUCE,
+        /** Only between a colony and the kingdom it swore to. */
+        VASSALAGE }
 
     /** A reason with a date to be forgotten, so that every decision can be explained. */
     public record Memory(String reason, int value, int until) {}

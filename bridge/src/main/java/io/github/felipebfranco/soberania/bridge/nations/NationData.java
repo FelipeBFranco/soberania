@@ -5,6 +5,7 @@ import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.NationWorld;
 import io.github.felipebfranco.soberania.bridge.nations.core.News;
 import io.github.felipebfranco.soberania.bridge.nations.core.Proposal;
+import io.github.felipebfranco.soberania.bridge.nations.core.Raid;
 import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
 import io.github.felipebfranco.soberania.bridge.nations.core.Route;
 import net.minecraft.core.HolderLookup;
@@ -72,6 +73,7 @@ public final class NationData extends SavedData {
             out.putInt("colony", proposal.colony());
             out.putInt("amount", proposal.amount());
             out.putInt("day", proposal.day());
+            out.putBoolean("haggled", proposal.haggled());
             return out;
         }));
         tag.put("agendas", list(diplomacy.agendas.entrySet(), entry -> {
@@ -80,6 +82,16 @@ public final class NationData extends SavedData {
             out.putInt("founded", entry.getValue().founded);
             out.putInt("last_envoy", entry.getValue().lastEnvoy);
             out.putInt("last_raid", entry.getValue().lastRaid);
+            out.putInt("last_tribute", entry.getValue().lastTribute);
+            return out;
+        }));
+        tag.put("sieges", list(diplomacy.sieges.values(), raid -> {
+            CompoundTag out = new CompoundTag();
+            out.putInt("nation", raid.nation());
+            out.putInt("colony", raid.colony());
+            out.putDouble("strength", raid.strength());
+            out.putInt("day", raid.day());
+            out.putInt("tries", raid.tries());
             return out;
         }));
         tag.put("routes", list(diplomacy.routes, NationData::saveRoute));
@@ -189,12 +201,15 @@ public final class NationData extends SavedData {
         each(tag, "relations", t -> world.relations.put(t.getLong("pair"), loadRelation(t)));
         each(tag, "chronicle", t -> world.chronicle.add(new News(t.getInt("day"), t.getInt("weight"), t.getString("text"))));
         each(tag, "proposals", t -> data.diplomacy.proposals.put(t.getInt("colony"), new Proposal(Proposal.Kind.valueOf(t.getString("kind")),
-            t.getInt("nation"), t.getInt("colony"), t.getInt("amount"), t.getInt("day"))));
+            t.getInt("nation"), t.getInt("colony"), t.getInt("amount"), t.getInt("day"), t.getBoolean("haggled"))));
+        each(tag, "sieges", t -> data.diplomacy.sieges.put(t.getInt("colony"),
+            new Raid(t.getInt("nation"), t.getInt("colony"), t.getDouble("strength"), t.getInt("day"), t.getInt("tries"))));
         each(tag, "agendas", t -> {
             ColonyDiplomacy.Agenda agenda = new ColonyDiplomacy.Agenda();
             agenda.founded = t.getInt("founded");
             agenda.lastEnvoy = t.getInt("last_envoy");
             agenda.lastRaid = t.getInt("last_raid");
+            agenda.lastTribute = t.getInt("last_tribute");
             data.diplomacy.agendas.put(t.getInt("colony"), agenda);
         });
         each(tag, "routes", t -> {

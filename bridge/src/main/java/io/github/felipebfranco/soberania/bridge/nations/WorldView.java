@@ -103,6 +103,7 @@ public record WorldView(int day, List<Entry> nations, List<String> chronicle) im
             case ALLIANCE -> "aliança";
             case WAR -> "guerra";
             case TRUCE -> "trégua";
+            case VASSALAGE -> "vassalagem";
         };
     }
 

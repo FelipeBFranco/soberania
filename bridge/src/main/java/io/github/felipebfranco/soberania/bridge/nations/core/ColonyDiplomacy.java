@@ -21,6 +21,14 @@ public final class ColonyDiplomacy {
     private static final int PEACE_DAYS = 30;
     /** Who is everyone's friend is nobody's. */
     private static final int MOST_ALLIES = 2;
+    /** A vassal pays a small tribute, once in this many days. */
+    private static final int DAYS_BETWEEN_TRIBUTES = 7;
+    /** Peace bought by paying an ultimatum. */
+    private static final int BOUGHT_DAYS = 14;
+    /** An army does not camp forever at the gates of a colony it cannot attack. */
+    private static final int SIEGE_PATIENCE = 4;
+    /** What each friend takes from the strength of a siege. */
+    private static final double HELP = 0.8;
     /** Blocks a caravan covers in a day. */
     private static final double DAILY_MARCH = 1800;
     /** The colony earns this much more than the market price when it sells what is lacking. */
@@ -34,10 +42,13 @@ public final class ColonyDiplomacy {
         public int founded;
         public int lastEnvoy = -1000;
         public int lastRaid = -1000;
+        public int lastTribute = -1000;
     }
 
     public final Map<Integer, Proposal> proposals = new HashMap<>();
     public final Map<Integer, Agenda> agendas = new HashMap<>();
+    /** The siege on its way to each colony. */
+    public final Map<Integer, Raid> sieges = new HashMap<>();
     public final List<Route> routes = new ArrayList<>();
     public int nextRoute = 1;
 
@@ -56,6 +67,7 @@ public final class ColonyDiplomacy {
 
     public void forget(Nation colony) {
         proposals.remove(colony.id);
+        sieges.remove(colony.id);
         agendas.remove(colony.id);
         routes.removeIf(route -> route.colony == colony.id);
     }
@@ -81,13 +93,19 @@ public final class ColonyDiplomacy {
             if (!colony.isPlayer()) continue;
             if (!awake.contains(colony.id)) {
                 Proposal waiting = proposals.get(colony.id);
-                if (waiting != null) proposals.put(colony.id, new Proposal(waiting.kind(), waiting.nation(), waiting.colony(), waiting.amount(), waiting.day() + 1));
+                if (waiting != null) proposals.put(colony.id, new Proposal(waiting.kind(), waiting.nation(), waiting.colony(), waiting.amount(), waiting.day() + 1, waiting.haggled()));
+                Raid siege = sieges.get(colony.id);
+                if (siege != null) sieges.put(colony.id, new Raid(siege.nation(), siege.colony(), siege.strength(), siege.day() + 1, siege.tries()));
                 continue;
             }
             expire(colony, news);
             for (Nation nation : own) keepUp(colony, nation, own, news);
+            if (!proposals.containsKey(colony.id)) collectTribute(colony, own);
+            if (!proposals.containsKey(colony.id)) maybeUltimatum(colony, own, random, news);
             if (!proposals.containsKey(colony.id)) sendEnvoy(colony, own, random);
-            maybeRaid(colony, own, random, raids);
+            Raid siege = sieges.get(colony.id);
+            if (siege != null && !world.nations.containsKey(siege.nation())) sieges.remove(colony.id);
+            else if (siege != null && world.day >= siege.day()) raids.add(sieges.remove(colony.id));
         }
         return new Day(raids, news);
     }
@@ -101,7 +119,7 @@ public final class ColonyDiplomacy {
             if (other == nation) continue;
             Relation.State ours = world.between(colony, other).state;
             Relation theirs = world.between(nation, other);
-            if (ours == Relation.State.ALLIANCE && (theirs.state == Relation.State.WAR || theirs.opinion() <= -20)) {
+            if ((ours == Relation.State.ALLIANCE || ours == Relation.State.VASSALAGE) && (theirs.state == Relation.State.WAR || theirs.opinion() <= -20)) {
                 relation.remember("aliado do inimigo", -40, world.day + 12);
             } else if (ours == Relation.State.TRADE && theirs.state == Relation.State.WAR) {
                 relation.remember("negocia com o inimigo", -20, world.day + 10);
@@ -123,6 +141,11 @@ public final class ColonyDiplomacy {
             proposals.remove(colony.id);
         } else if (world.day - proposal.day() >= Proposal.PATIENCE) {
             proposals.remove(colony.id);
+            if (proposal.kind() == Proposal.Kind.ULTIMATUM) {
+                besiege(colony, nation, world.day);
+                news.add(new News(world.day, 3, "O prazo de " + nation.name + " para " + colony.name + " acabou sem resposta."));
+                return;
+            }
             if (proposal.kind() == Proposal.Kind.TRIBUTE) refuseTribute(world.between(colony, nation));
             else world.between(colony, nation).remember("deixou o emissário esperando", -8, world.day + 20);
             news.add(new News(world.day, 2, "O emissário de " + nation.name + " cansou de esperar em " + colony.name + " e foi embora."));
@@ -152,7 +175,7 @@ public final class ColonyDiplomacy {
         int opinion = relation.opinion();
         boolean bold = random.nextDouble() < nation.aggression && nation.stage() > colony.stage();
         Proposal.Kind kind;
-        if (relation.state == Relation.State.TRUCE || relation.state == Relation.State.ALLIANCE) return null;
+        if (relation.state == Relation.State.TRUCE || relation.state == Relation.State.ALLIANCE || relation.state == Relation.State.VASSALAGE) return null;
         if (opinion <= -30) kind = Proposal.Kind.PEACE;
         else if (relation.state == Relation.State.TRADE) {
             if (opinion < 30 || allies(colony) >= MOST_ALLIES || random.nextDouble() > nation.honor) return null;
@@ -163,9 +186,22 @@ public final class ColonyDiplomacy {
         int amount = switch (kind) {
             case TRIBUTE -> 2 + colony.stage() * 3;
             case PEACE -> 4 + colony.stage() * 4;
+            case ULTIMATUM -> 5 + colony.stage() * 5;
             default -> 0;
         };
         return new Proposal(kind, nation.id, colony.id, amount, world.day);
+    }
+
+    /** A vassal's dues. They stay low: the lord wants a friend at the border, not a ruin. */
+    private void collectTribute(Nation colony, List<Nation> own) {
+        Agenda agenda = agenda(colony);
+        if (world.day - agenda.lastTribute < DAYS_BETWEEN_TRIBUTES) return;
+        for (Nation nation : own) {
+            if (world.between(colony, nation).state != Relation.State.VASSALAGE) continue;
+            agenda.lastTribute = world.day;
+            proposals.put(colony.id, new Proposal(Proposal.Kind.TRIBUTE, nation.id, colony.id, 1 + colony.stage(), world.day));
+            return;
+        }
     }
 
     /** The player's answer. The coins, if any, were already taken by the caller. Returns what the envoy says. */
@@ -187,7 +223,14 @@ public final class ColonyDiplomacy {
                     relation.remember("juramento de aliança", 25, day + 120);
                 }
                 case TRIBUTE -> relation.remember("pagou o tributo", 12, day + 20);
+                case ULTIMATUM -> {
+                    relation.remember("cedeu ao ultimato", 10, day + 25);
+                    relation.become(Relation.State.TRUCE, day);
+                    relation.until = day + BOUGHT_DAYS;
+                }
                 case PEACE -> {
+                    Raid siege = sieges.get(colony.id);
+                    if (siege != null && siege.nation() == nation.id) sieges.remove(colony.id);
                     relation.memories.removeIf(memory -> memory.value() < 0);
                     relation.become(Relation.State.TRUCE, day);
                     relation.until = day + PEACE_DAYS;
@@ -198,22 +241,57 @@ public final class ColonyDiplomacy {
                 case ALLIANCE -> "Palavra dada é palavra cumprida. Quem marchar contra vocês vai encontrar menos coragem no caminho.";
                 case TRIBUTE -> "Sábia decisão. " + nation.ruler + " vai lembrar disso, por algum tempo.";
                 case PEACE -> "Trinta dias sem espada. Use bem.";
+                case ULTIMATUM -> "Conferido. O exército volta para casa, e por duas semanas ninguém daqui ouve falar de nós.";
             };
         }
         switch (proposal.kind()) {
             case TRADE, ALLIANCE -> relation.remember("recusou o tratado", -4, day + 15);
             case TRIBUTE -> refuseTribute(relation);
             case PEACE -> relation.remember("recusou a paz", -15, day + 25);
+            case ULTIMATUM -> besiege(colony, nation, day + 1);
         }
         return switch (proposal.kind()) {
             case TRADE, ALLIANCE -> "Uma pena. Se mudar de ideia, nós voltamos.";
             case TRIBUTE -> nation.ruler + " não vai gostar. Durma com a guarda acordada.";
             case PEACE -> "Então que fale o aço.";
+            case ULTIMATUM -> "Coragem não falta. Amanhã, ao cair da noite, " + nation.name + " estará nos seus muros. " + help(colony);
         };
     }
 
+    /** Asks for less. Works once per ultimatum, and only when they have a reason to hurry home. */
+    public Proposal haggle(Proposal proposal) {
+        Nation colony = world.nations.get(proposal.colony());
+        Nation nation = world.nations.get(proposal.nation());
+        if (colony == null || nation == null || proposal.haggled() || !world.isAtWar(nation) && allies(colony) == 0 && nation.honor < 0.6) return null;
+        Proposal less = new Proposal(proposal.kind(), proposal.nation(), proposal.colony(), Math.max(1, proposal.amount() / 2), proposal.day(), true);
+        proposals.put(colony.id, less);
+        return less;
+    }
+
+    /** Kneels before the kingdom that sent the ultimatum: protection and trade, for a weekly tribute. */
+    public String swear(Proposal proposal) {
+        proposals.remove(proposal.colony());
+        Nation colony = world.nations.get(proposal.colony());
+        Nation nation = world.nations.get(proposal.nation());
+        if (colony == null || nation == null) return "Não há mais o que conversar.";
+        for (Nation other : world.nations.values()) {
+            Relation old = world.between(colony, other);
+            // Nobody serves two lords.
+            if (other != nation && other != colony && old.state == Relation.State.VASSALAGE) endTreaty(colony, other);
+        }
+        Relation relation = world.between(colony, nation);
+        relation.memories.removeIf(memory -> memory.value() < 0);
+        relation.become(Relation.State.VASSALAGE, world.day);
+        relation.remember("juramento de vassalagem", 20, world.day + 60);
+        agenda(colony).lastTribute = world.day;
+        return "Levante-se. De hoje em diante, quem marchar contra " + colony.name + " responde a " + nation.name + ". O tributo é semanal, e pequeno.";
+    }
+
     private void refuseTribute(Relation relation) {
-        relation.remember("recusou o tributo", -35, world.day + 30);
+        if (relation.state == Relation.State.VASSALAGE) {
+            relation.become(Relation.State.NEUTRAL, world.day);
+            relation.remember("quebrou o juramento de vassalagem", -45, world.day + 40);
+        } else relation.remember("recusou o tributo", -35, world.day + 30);
     }
 
     public void endTreaty(Nation colony, Nation nation) {
@@ -227,28 +305,55 @@ public final class ColonyDiplomacy {
     }
 
     public static boolean hasTreaty(Relation relation) {
-        return relation.state == Relation.State.TRADE || relation.state == Relation.State.ALLIANCE;
+        return relation.state == Relation.State.TRADE || relation.state == Relation.State.ALLIANCE || relation.state == Relation.State.VASSALAGE;
+    }
+
+    private List<Nation> friends(Nation colony) {
+        return world.nations.values().stream().filter(n -> !n.isPlayer() && (world.between(colony, n).state == Relation.State.ALLIANCE
+            || world.between(colony, n).state == Relation.State.VASSALAGE)).toList();
     }
 
     private long allies(Nation colony) {
-        return world.nations.values().stream().filter(n -> !n.isPlayer() && world.between(colony, n).state == Relation.State.ALLIANCE).count();
+        return friends(colony).size();
+    }
+
+    /** Who stands by the colony, in words. */
+    public String help(Nation colony) {
+        List<Nation> friends = friends(colony);
+        if (friends.isEmpty()) return "";
+        return String.join(" e ", friends.stream().map(n -> n.name).toList()) + (friends.size() == 1 ? " promete" : " prometem") + " cortar o caminho de parte da tropa.";
     }
 
     // Raids.
 
-    private void maybeRaid(Nation colony, List<Nation> own, Random random, List<Raid> raids) {
+    /** War never comes unannounced: first an envoy with a price and a deadline. */
+    private void maybeUltimatum(Nation colony, List<Nation> own, Random random, List<News> news) {
         Agenda agenda = agenda(colony);
-        if (world.day - agenda.founded < PEACEFUL_START || world.day - agenda.lastRaid < DAYS_BETWEEN_RAIDS) return;
+        if (world.day - agenda.founded < PEACEFUL_START || world.day - agenda.lastRaid < DAYS_BETWEEN_RAIDS || sieges.containsKey(colony.id)) return;
         for (Nation nation : own) {
             Relation relation = world.between(colony, nation);
             if (relation.opinion() > -30 || relation.state != Relation.State.NEUTRAL || random.nextDouble() > 0.2 + nation.aggression * 0.5) continue;
-            double strength = (0.7 + nation.stage() * 0.12) * Math.pow(0.8, allies(colony));
             agenda.lastRaid = world.day;
-            // They came, they fought, they are even: a grudge does not feed itself forever.
-            relation.remember("a noite do ataque", 12, world.day + 25);
-            raids.add(new Raid(nation.id, colony.id, strength));
+            agenda.lastEnvoy = world.day;
+            proposals.put(colony.id, new Proposal(Proposal.Kind.ULTIMATUM, nation.id, colony.id, 5 + colony.stage() * 5, world.day));
+            news.add(new News(world.day, 3, nation.name + " mandou um ultimato a " + colony.name + ". O prazo é de " + Proposal.PATIENCE + " dias. Motivo: " + worstReason(relation) + "."));
             return;
         }
+    }
+
+    private void besiege(Nation colony, Nation nation, int day) {
+        double strength = (0.7 + nation.stage() * 0.12) * Math.pow(HELP, allies(colony));
+        sieges.put(colony.id, new Raid(nation.id, colony.id, strength, day, 0));
+        agenda(colony).lastRaid = world.day;
+        // They came, they fought, they are even: a grudge does not feed itself forever.
+        world.between(colony, nation).remember("a noite do cerco", 12, world.day + 25);
+    }
+
+    /** The colony could not be attacked tonight. Returns false when the army gives up. */
+    public boolean postpone(Raid raid) {
+        if (raid.tries() + 1 >= SIEGE_PATIENCE) return false;
+        sieges.put(raid.colony(), new Raid(raid.nation(), raid.colony(), raid.strength(), world.day + 1, raid.tries() + 1));
+        return true;
     }
 
     // Trade.

@@ -11,7 +11,6 @@ import io.github.felipebfranco.soberania.bridge.nations.core.Culture;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.News;
 import io.github.felipebfranco.soberania.bridge.nations.core.Raid;
-import io.github.felipebfranco.soberania.bridge.nations.core.Relation;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.ClickEvent;
@@ -84,6 +83,7 @@ public final class Nations {
         news.addAll(day.news());
         for (Raid raid : day.raids()) {
             News announcement = march(data, raid);
+            if (announcement == null && !data.diplomacy.postpone(raid)) announcement = giveUp(data, raid);
             if (announcement != null) {
                 news.add(announcement);
                 data.world.chronicle.add(announcement);
@@ -151,9 +151,16 @@ public final class Nations {
         int amount = (int) Math.round(raiders.calculateRaiderAmount(raiders.getColonyRaidLevel()) * raid.strength());
         if (!raiders.canRaid() || raiders.isRaided() || amount <= 0 || raiders.calculateSpawnLocation() == null) return null;
         raiders.setRaidNextNight(new IRaiderManager.RaidSettings(false, culture.raiders(), false, amount, null));
-        Relation relation = data.world.between(attacker, target);
-        String reason = relation.memories.stream().min(Comparator.comparingInt(Relation.Memory::value)).map(Relation.Memory::reason).orElse("velhas contas");
-        return new News(data.world.day, 3, attacker.name + " marcha contra " + target.name + ". Chegam ao cair da noite. Motivo: " + reason + ".");
+        String help = data.diplomacy.help(target);
+        return new News(data.world.day, 3, attacker.name + " marcha contra " + target.name + ". Chegam ao cair da noite." + (help.isEmpty() ? "" : " " + help));
+    }
+
+    /** The army waited for days outside a colony that was never ready for a siege. */
+    private static @Nullable News giveUp(NationData data, Raid raid) {
+        Nation attacker = data.world.nations.get(raid.nation());
+        Nation target = data.world.nations.get(raid.colony());
+        if (attacker == null || target == null) return null;
+        return new News(data.world.day, 2, "O exército de " + attacker.name + " desistiu de " + target.name + " e voltou para casa.");
     }
 
     // News.

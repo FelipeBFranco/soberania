@@ -1,0 +1,804 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alquimia_e_arcanos"
+	group: "0A000000000000E2"
+	icon: {
+		id: "theurgy:incubator"
+	}
+	id: "4D00000000000000"
+	order_index: 44
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Vidro e gravetos fazem a &bVarinha de Adivinhação de Vidro&r, do &bTheurgy&r. &eAgache e clique&r num minério para sintonizar; depois &esegure o botão direito&r e ela procura o bloco mais próximo daquele tipo."
+				""
+				"Serve para carvão, cobre, ferro e madeira. Ouro e diamante pedem varinhas melhores."
+				""
+				"&7Dica: clique sem segurar para rever o último achado sem gastar a varinha.&r"
+			]
+			hide_dependency_lines: true
+			id: "4D00000001001000"
+			rewards: [
+				{
+					id: "4D00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4D00000003001002"
+					item: { count: 4, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Mineração com boa educação"
+			tasks: [
+				{
+					id: "4D00000002001001"
+					item: { count: 1, id: "theurgy:divination_rod_t1" }
+					type: "item"
+				}
+			]
+			title: "A varinha que aponta"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D00000001001000"]
+			description: [
+				"A &bespagíria&r separa a matéria em três partes, &bSal, Enxofre e Mercúrio&r, e junta de novo com lucro. No fim desta fila, um ferro bruto vira &6três lingotes&r."
+				""
+				"Cada aparelho trabalha em cima de um &bBraseiro Piromântico&r com carvão dentro. São quatro aparelhos quentes, então faça logo quatro."
+			]
+			id: "4D00000001002000"
+			rewards: [
+				{
+					id: "4D00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4D00000003002002"
+					item: { count: 32, id: "minecraft:charcoal" }
+					type: "item"
+				}
+			]
+			subtitle: "Todo laboratório cheira a carvão"
+			tasks: [
+				{
+					count: 4L
+					id: "4D00000002002001"
+					item: { count: 1, id: "theurgy:pyromantic_brazier" }
+					type: "item"
+				}
+			]
+			title: "Quatro braseiros"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4D00000001002000"]
+			description: [
+				"Ponha o &bForno de Calcinação&r sobre um braseiro e jogue minério, lingote ou &ecarvão vegetal&r nele. De mão vazia, recolha o &bSal Mineral&r."
+				""
+				"Carvão vegetal é a melhor escolha, porque floresta cresce de novo e minério não."
+			]
+			id: "4D00000001003000"
+			rewards: [
+				{
+					id: "4D00000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D00000003003002"
+					item: { count: 32, id: "minecraft:charcoal" }
+					type: "item"
+				}
+			]
+			subtitle: "Não é para a sopa"
+			tasks: [
+				{
+					id: "4D00000002003001"
+					item: { count: 1, id: "theurgy:calcination_oven" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4D00000002003002"
+					item: { count: 1, id: "theurgy:alchemical_salt_mineral" }
+					type: "item"
+				}
+			]
+			title: "Sal, o corpo"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D00000001002000"]
+			description: [
+				"O &bDestilador de Mercúrio&r, sobre outro braseiro, tira &bfragmentos de mercúrio&r de quase tudo: colheita, comida, pedra, areia, vidro."
+				""
+				"Coisa barata rende pouco, então ponha várias de uma vez. É o destino digno do pedregulho que entope os seus baús."
+			]
+			id: "4D00000001004000"
+			rewards: [
+				{
+					id: "4D00000003004001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D00000003004002"
+					item: { count: 64, id: "minecraft:cobblestone" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedra também tem alma, só que pouca"
+			tasks: [
+				{
+					id: "4D00000002004001"
+					item: { count: 1, id: "theurgy:distiller" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4D00000002004002"
+					item: { count: 1, id: "theurgy:mercury_shard" }
+					type: "item"
+				}
+			]
+			title: "Mercúrio, o espírito"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D00000001002000"]
+			description: [
+				"Empilhe o &bAcumulador de Sal Amoníaco&r em cima do &bTanque&r e encha o acumulador de água, até dez baldes. Ele vai pingando solvente no tanque."
+				""
+				"Com pressa? Um &bCristal de Sal Amoníaco&r, achado minerando, acelera muito o processo."
+			]
+			icon: {
+				id: "theurgy:sal_ammoniac_accumulator"
+			}
+			id: "4D00000001005000"
+			rewards: [
+				{
+					id: "4D00000003005001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D00000003005002"
+					item: { count: 2, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Água com paciência"
+			tasks: [
+				{
+					id: "4D00000002005001"
+					item: { count: 1, id: "theurgy:sal_ammoniac_accumulator" }
+					type: "item"
+				}
+				{
+					id: "4D00000002005002"
+					item: { count: 1, id: "theurgy:sal_ammoniac_tank" }
+					type: "item"
+				}
+			]
+			title: "Sal amoníaco"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D00000001005000"]
+			description: [
+				"Encha o &bCaldeirão de Liquefação&r com um balde de sal amoníaco, ponha &eferro bruto&r e aqueça. Sai &bEnxofre Alquímico de Ferro&r, e sai mais de um por peça."
+				""
+				"É nesta etapa que o minério se multiplica. O resto do processo é só embalar."
+			]
+			id: "4D00000001006000"
+			rewards: [
+				{
+					id: "4D00000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4D00000003006002"
+					item: { count: 8, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Aqui um vira vários"
+			tasks: [
+				{
+					id: "4D00000002006001"
+					item: { count: 1, id: "theurgy:liquefaction_cauldron" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4D00000002006002"
+					item: { count: 1, id: "theurgy:alchemical_sulfur_iron" }
+					type: "item"
+				}
+			]
+			title: "Enxofre, a alma"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4D00000001003000" "4D00000001004000" "4D00000001006000"]
+			description: [
+				"A &bIncubadora&r fica sobre o quarto braseiro, com três &brecipientes&r em volta: um de Sal, um de Enxofre e um de Mercúrio. Encha cada um com a sua parte."
+				""
+				"Um tempo depois, saem os lingotes. &6Um ferro bruto, três lingotes de ferro.&r O mesmo vale para os outros metais e gemas do Theurgy."
+				""
+				"&7Dica: funil não é proibido. Uma linha dessas anda sozinha.&r"
+			]
+			id: "4D00000001007000"
+			rewards: [
+				{
+					id: "4D00000003007001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4D00000003007002"
+					item: { count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D00000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Junte tudo e finja surpresa"
+			tasks: [
+				{
+					id: "4D00000002007001"
+					item: { count: 1, id: "theurgy:incubator" }
+					type: "item"
+				}
+				{
+					id: "4D00000002007002"
+					item: { count: 1, id: "theurgy:incubator_salt_vessel" }
+					type: "item"
+				}
+				{
+					id: "4D00000002007003"
+					item: { count: 1, id: "theurgy:incubator_mercury_vessel" }
+					type: "item"
+				}
+				{
+					id: "4D00000002007004"
+					item: { count: 1, id: "theurgy:incubator_sulfur_vessel" }
+					type: "item"
+				}
+			]
+			title: "Incubadora"
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4D00000001007000"]
+			description: [
+				"O &bArranjo de Reformação&r troca um enxofre por outro do mesmo tipo e valor. Ele tem um &bPedestal de Fonte&r, com o que você tem de sobra, um &bde Alvo&r, com uma amostra do que falta, e um &bde Resultado&r."
+				""
+				"Quem empurra tudo é o &bEmissor de Fluxo Sulfúrico&r, alimentado com mercúrio. A Hermética, no Tomo dos Guias, mostra a posição de cada peça."
+				""
+				"A amostra não se gasta. Um reino com alquimista troca o que sobra pelo que falta sem ligar para mercado."
+			]
+			icon: {
+				id: "theurgy:reformation_target_pedestal"
+			}
+			id: "4D00000001008000"
+			rewards: [
+				{
+					id: "4D00000003008001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4D00000003008002"
+					item: { count: 2, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D00000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Lápis entra, quartzo sai"
+			tasks: [
+				{
+					id: "4D00000002008001"
+					item: { count: 1, id: "theurgy:sulfuric_flux_emitter" }
+					type: "item"
+				}
+				{
+					id: "4D00000002008002"
+					item: { count: 1, id: "theurgy:reformation_source_pedestal" }
+					type: "item"
+				}
+				{
+					id: "4D00000002008003"
+					item: { count: 1, id: "theurgy:reformation_target_pedestal" }
+					type: "item"
+				}
+				{
+					id: "4D00000002008004"
+					item: { count: 1, id: "theurgy:reformation_result_pedestal" }
+					type: "item"
+				}
+			]
+			title: "Arranjo de Reformação"
+			x: 3.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bForbidden & Arcanus&r começa cavando. O minério de &bCristal Arcano&r aparece entre as camadas &e-40 e 14&r, e a &bPedra Sombria&r fica bem no fundo, colada na rocha matriz."
+				""
+				"Asse o minério para tirar o cristal, e asse o cristal num alto-forno para tirar o &bpó&r."
+				""
+				"&7Dica: traga pedra sombria aos montes. A forja lá na frente come mais de uma pilha.&r"
+			]
+			hide_dependency_lines: true
+			id: "4D00000001009000"
+			rewards: [
+				{
+					id: "4D00000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D00000003009002"
+					item: { count: 16, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Proibido por quem, ninguém lembra"
+			tasks: [
+				{
+					count: 8L
+					id: "4D00000002009001"
+					item: { count: 1, id: "forbidden_arcanus:arcane_crystal" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "4D00000002009002"
+					item: { count: 1, id: "forbidden_arcanus:darkstone" }
+					type: "item"
+				}
+			]
+			title: "Cristal Arcano"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D00000001009000"]
+			description: [
+				"Pó de cristal arcano, redstone, pó de blaze, farinha de osso, membrana de phantom e pólvora. Esse pó acorda estruturas: é com ele que construções comuns viram máquinas arcanas."
+				""
+				"Use em cima do bloco certo, com o desenho completo em volta. Desenho errado, nada acontece."
+				""
+				"&7Dica: um creeper também aceita o pó. Ele fica carregado. Você foi avisado.&r"
+			]
+			id: "4D0000000100A000"
+			rewards: [
+				{
+					id: "4D0000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D0000000300A002"
+					item: { count: 2, id: "minecraft:phantom_membrane" }
+					type: "item"
+				}
+			]
+			subtitle: "Diga três vezes sem errar"
+			tasks: [
+				{
+					count: 2L
+					id: "4D0000000200A001"
+					item: { count: 1, id: "forbidden_arcanus:mundabitur_dust" }
+					type: "item"
+				}
+			]
+			title: "Pó de Mundabitur"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4D0000000100A000"]
+			description: [
+				"Um lingote de ouro cercado de carvão vegetal, pó de cristal arcano e Mundabitur vira &bDeorum&r. É o metal do ofício: entra nos martelos, nos jarros e nos blocos da forja."
+			]
+			id: "4D0000000100B000"
+			rewards: [
+				{
+					id: "4D0000000300B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4D0000000300B002"
+					item: { count: 4, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Ouro com pretensões"
+			tasks: [
+				{
+					count: 2L
+					id: "4D0000000200B001"
+					item: { count: 1, id: "forbidden_arcanus:deorum_ingot" }
+					type: "item"
+				}
+			]
+			title: "Barra de Deorum"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D0000000100A000"]
+			description: [
+				"Um cubo de 3 por 3 por 3, &eoco no meio&r: cantos de &bPedra Sombria Polida&r, o resto de &btijolos&r dela, e o &bNúcleo de Clibano&r no centro de uma das faces."
+				""
+				"Use Mundabitur no núcleo e o cubo vira um forno só. Ele assa mais rápido e dá resíduos que viram material extra."
+			]
+			id: "4D0000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "4D0000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4D0000000300C002"
+					item: { count: 2, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Um forno do tamanho de um quarto"
+			tasks: [
+				{
+					id: "4D0000000200C001"
+					item: { count: 1, id: "forbidden_arcanus:clibano_core" }
+					type: "item"
+				}
+				{
+					id: "4D0000000200C002"
+					title: "Acordei o Clibano"
+					type: "checkmark"
+				}
+			]
+			title: "Clibano"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D0000000100B000"]
+			description: [
+				"Um piso redondo de 9 blocos de Pedra Sombria Polida. No centro, um bloco &bTalhado Dourado&r, com quatro &bArcanos Cinzelados&r encostados nos lados."
+				""
+				"Outros oito Dourados formam a roda onde vão os pedestais: a &e3 blocos&r do centro nas quatro direções, e a &e2 e 2&r nas diagonais. Ponha uma &eMesa de Ferraria&r no meio e use &bMundabitur&r nela."
+				""
+				"Se um raio vermelho cair, deu certo. Se não cair, conte de novo."
+			]
+			icon: {
+				id: "minecraft:smithing_table"
+			}
+			id: "4D0000000100D000"
+			rewards: [
+				{
+					id: "4D0000000300D001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4D0000000300D002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D0000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Sessenta e um blocos de compromisso"
+			tasks: [
+				{
+					count: 9L
+					id: "4D0000000200D001"
+					item: { count: 1, id: "forbidden_arcanus:gilded_chiseled_polished_darkstone" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4D0000000200D002"
+					item: { count: 1, id: "forbidden_arcanus:chiseled_arcane_polished_darkstone" }
+					type: "item"
+				}
+				{
+					id: "4D0000000200D003"
+					title: "Acordei a Forja de Hefesto"
+					type: "checkmark"
+				}
+			]
+			title: "Forja de Hefesto"
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4D0000000100D000"]
+			description: [
+				"Oito &bPedestais de Pedra Sombria&r sobre os blocos dourados seguram os ingredientes. O item principal fica na própria forja, e quem dá a partida é um &bMartelo de Ferreiro&r batido nela."
+				""
+				"Cada ritual gasta quatro essências: &baureal, almas, sangue e experiência&r. A tela da forja mostra quanto há de cada uma, e o EMI mostra quanto cada receita quer."
+				""
+				"Aqui saem prismas de ferramenta, armaduras de dragão e a forja do nível seguinte."
+			]
+			id: "4D0000000100E000"
+			rewards: [
+				{
+					id: "4D0000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4D0000000300E002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D0000000300E003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Bata para começar"
+			tasks: [
+				{
+					count: 4L
+					id: "4D0000000200E001"
+					item: { count: 1, id: "forbidden_arcanus:darkstone_pedestal" }
+					type: "item"
+				}
+				{
+					id: "4D0000000200E002"
+					item: { count: 1, id: "forbidden_arcanus:iron_blacksmith_gavel" }
+					type: "item"
+				}
+			]
+			title: "Pedestais e martelo"
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bMahou Tsukai&r tem uma exigência só: sangrar um pouco. Machuque-se com a &bAdaga&r e, logo em seguida, aperte a tecla de desenhar círculo, em &eControles, Mahou Tsukai&r."
+				""
+				"Se deu certo, há um círculo vermelho no chão e uma barra de mana na tela. Quanto mais você usa, maior ela fica. Barriga cheia e uma noite de sono a recuperam."
+				""
+				"&7Dica: esta mana é só deste ofício. Não é a do Ars, nem os seus magículos.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "mahoutsukai:dagger"
+			}
+			id: "4D0000000100F000"
+			rewards: [
+				{
+					id: "4D0000000300F001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4D0000000300F002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O currículo é um círculo no chão"
+			tasks: [
+				{
+					advancement: "mahoutsukai:root"
+					criterion: ""
+					id: "4D0000000200F001"
+					title: "Desenhar um círculo de sangue"
+					type: "advancement"
+				}
+			]
+			title: "Você está qualificado"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D0000000100F000"]
+			description: [
+				"O livro lista cada feitiço e os &etrês catalisadores&r que ele pede. São sete tipos: ferro para barreiras, pérola para deslocamento, diamante para projeção, esmeralda para troca, ouro para o místico, quartzo para inteligência e olho do End para os olhos místicos."
+				""
+				"Um feitiço por página, e nenhuma receita de bolo."
+			]
+			id: "4D00000001010000"
+			rewards: [
+				{
+					id: "4D00000003010001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4D00000003010002"
+					item: { count: 8, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Papel, couro e muito corante vermelho"
+			tasks: [
+				{
+					id: "4D00000002010001"
+					item: { count: 1, id: "mahoutsukai:guidebook" }
+					type: "item"
+				}
+			]
+			title: "Compêndio de Conhecimento"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4D00000001010000"]
+			description: [
+				"Com o &bMartelo&r ou o &bPilão e Socador&r, amasse ferro, ouro ou o que o feitiço pedir. Faça também um &bTecido de Feitiços&r, de lã e adaga."
+				""
+				"Se a receita dá um pergaminho, o tecido vai no chão primeiro e o círculo por cima. Depois use os três pós no círculo, um a um."
+			]
+			id: "4D00000001011000"
+			rewards: [
+				{
+					id: "4D00000003011001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4D00000003011002"
+					item: { count: 8, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			subtitle: "Tudo é mais mágico moído"
+			tasks: [
+				{
+					id: "4D00000002011001"
+					item: { count: 1, id: "mahoutsukai:hammer" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "4D00000002011002"
+					item: { count: 1, id: "mahoutsukai:powdered_iron" }
+					type: "item"
+				}
+				{
+					id: "4D00000002011003"
+					item: { count: 1, id: "mahoutsukai:spell_cloth" }
+					type: "item"
+				}
+			]
+			title: "Catalisadores em pó"
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4D00000001011000"]
+			description: [
+				"O &bPergaminho de Projeção&r memoriza, no primeiro uso, a arma ou ferramenta que você estiver olhando. No segundo, entrega uma &bcópia&r com pouca durabilidade."
+				""
+				"Encoste a melhor espada do reino na parede e distribua réplicas à guarda antes da invasão. O ferreiro não precisa saber."
+			]
+			id: "4D00000001012000"
+			rewards: [
+				{
+					id: "4D00000003012001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4D00000003012002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Pergaminho de Projeção"
+			tasks: [
+				{
+					id: "4D00000002012001"
+					item: { count: 1, id: "mahoutsukai:scroll_projection" }
+					type: "item"
+				}
+			]
+			title: "Cópia não autorizada"
+			x: 10.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4D00000001012000"]
+			description: [
+				"O círculo de &bConsolidação de Poder&r vira um lago, que cresce gastando a sua mana. Quando chegar ao tamanho máximo, jogue nele uma &eespada encantada&r."
+				""
+				"Volta a &6Caliburn&r, com o dano da espada que você jogou mais o dos encantamentos. Mortos-vivos têm medo dela, e com razão."
+				""
+				"&7Dica: encantamentos contra mortos-vivos contam mais. E dá para encantar a Caliburn e jogá-la de novo.&r"
+			]
+			icon: {
+				id: "mahoutsukai:caliburn"
+			}
+			id: "4D00000001013000"
+			rewards: [
+				{
+					id: "4D00000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4D00000003013002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D00000003013003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "A dona do lago saiu de férias"
+			tasks: [
+				{
+					advancement: "mahoutsukai:sword_in_the_lake"
+					criterion: ""
+					id: "4D00000002013001"
+					title: "Tirar a Caliburn do lago"
+					type: "advancement"
+				}
+			]
+			title: "A espada no lago"
+			x: 10.5d
+			y: 7.0d
+		}
+	]
+	title: "Alquimia e arcanos"
+}

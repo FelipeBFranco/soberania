@@ -1,0 +1,824 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ruinas_da_superficie"
+	group: "0A000000000000E2"
+	icon: {
+		id: "explorerscompass:explorerscompass"
+	}
+	id: "5300000000000000"
+	order_index: 50
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Escolha uma &bestrutura&r na lista e a bússola aponta para a mais próxima. Pesquise por nome ou por mod, e use &ebuscar próxima&r quando essa já estiver vazia."
+				""
+				"Teias e tijolos de pedra rachados em volta de uma bússola comum. Este mundo tem ruína demais para andar sem uma."
+			]
+			hide_dependency_lines: true
+			id: "5300000001001000"
+			rewards: [
+				{
+					id: "5300000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5300000003001002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Aponta para problemas"
+			tasks: [
+				{
+					id: "5300000002001001"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+			]
+			title: "Bússola do Explorador"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Mudas e troncos em volta de uma bússola. Ela encontra &bbiomas&r, inclusive os que mods acrescentaram, e mostra a distância."
+				""
+				"Procura deserto para vidro, pântano para slime ou um lugar bonito para o próximo posto avançado? É esta."
+			]
+			hide_dependency_lines: true
+			id: "5300000001002000"
+			rewards: [
+				{
+					id: "5300000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5300000003002002"
+					item: { count: 8, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "E esta, para paisagens"
+			tasks: [
+				{
+					id: "5300000002002001"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+			]
+			title: "Bússola da Natureza"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"&bObeliscos&r aparecem em vilas e ruínas. Clique para ativar e, dali em diante, qualquer obelisco leva a qualquer outro que você já conheça."
+				""
+				"Ponha o seu no meio do reino. Um &bPergaminho de Retorno&r na mochila traz você de volta quando a ruína não ajuda."
+			]
+			hide_dependency_lines: true
+			id: "5300000001003000"
+			rewards: [
+				{
+					id: "5300000003003001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5300000003003002"
+					item: { count: 2, id: "waystones:warp_scroll" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Ir a pé é para quem tem tempo"
+			tasks: [
+				{
+					id: "5300000002003001"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5300000002003002"
+					item: { count: 1, id: "waystones:return_scroll" }
+					type: "item"
+				}
+			]
+			title: "Obelisco"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"As masmorras pequenas ganharam cômodos, móveis e mais baús. O &bgerador&r continua no centro, trabalhando."
+				""
+				"Tochas nos cantos, balde de água na mão, e depois decida se quebra o gerador ou se leva para casa."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "5300000001004000"
+			rewards: [
+				{
+					id: "5300000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5300000003004002"
+					item: { count: 64, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Reformada, mobiliada e habitada"
+			tasks: [
+				{
+					advancement: "betterdungeons:small_dungeon"
+					criterion: ""
+					id: "5300000002004001"
+					title: "Entrar numa Sala de Monstros"
+					type: "advancement"
+				}
+			]
+			title: "Sala de monstros"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5300000001004000"]
+			description: [
+				"Corredores de túmulos debaixo da terra, com &bzumbis&r de sobra e um saque que paga a espada nova."
+				""
+				"Avance devagar e feche passagens atrás de você. Catacumba castiga quem corre."
+			]
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "5300000001005000"
+			rewards: [
+				{
+					id: "5300000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5300000003005002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Muita gente. Pouco assunto."
+			tasks: [
+				{
+					advancement: "betterdungeons:zombie_dungeon"
+					criterion: ""
+					id: "5300000002005001"
+					title: "Pisar numa Catacumba"
+					type: "advancement"
+				}
+			]
+			title: "Catacumba"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5300000001004000"]
+			description: [
+				"Um buraco forrado de &bteia&r com aranhas de caverna descendo de todos os lados. O veneno não mata, mas prepara o prato."
+				""
+				"Leite no cinto e tesoura na outra mão. A teia que você recolher faz mais bússolas."
+			]
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "5300000001006000"
+			rewards: [
+				{
+					id: "5300000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5300000003006002"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+				{
+					id: "5300000003006003"
+					item: { count: 8, id: "minecraft:cobweb" }
+					type: "item"
+				}
+			]
+			subtitle: "Leve uma tesoura. E coragem."
+			tasks: [
+				{
+					advancement: "betterdungeons:spider_dungeon"
+					criterion: ""
+					id: "5300000002006001"
+					title: "Descobrir uma Caverna de Aranhas"
+					type: "advancement"
+				}
+			]
+			title: "Caverna de Aranhas"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5300000001005000" "5300000001006000"]
+			description: [
+				"Uma fortaleza inteira ocupada por &besqueletos&r. Os arqueiros ficam no alto e você, claro, chega por baixo."
+				""
+				"Escudo sempre levantado. No fim, há mais baú do que mochila."
+			]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "5300000001007000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "5300000003007001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5300000003007002"
+					item: { count: 64, id: "minecraft:arrow" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003007003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Eles aprenderam a mirar"
+			tasks: [
+				{
+					advancement: "betterdungeons:skeleton_dungeon"
+					criterion: ""
+					id: "5300000002007001"
+					title: "Entrar numa Fortaleza dos Mortos-Vivos"
+					type: "advancement"
+				}
+			]
+			title: "Fortaleza dos Mortos-Vivos"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5300000001004000"]
+			description: [
+				"Uma entrada discreta na superfície e, embaixo, &bandares&r e mais andares, cada um de outro material e mais perigoso que o de cima."
+				""
+				"Procure &edungeoncrawl&r na Bússola do Explorador. Marque o caminho com tochas à esquerda: na volta, ficam à direita."
+				""
+				"&7Veja antes: Bússola do Explorador.&r"
+			]
+			icon: {
+				id: "minecraft:cracked_stone_bricks"
+			}
+			id: "5300000001008000"
+			rewards: [
+				{
+					id: "5300000003008001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5300000003008002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003008003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Mais um andar. O último. Juro."
+			tasks: [
+				{
+					id: "5300000002008001"
+					structure: "dungeoncrawl:dungeon"
+					title: "Encontrar um calabouço em andares"
+					type: "structure"
+				}
+			]
+			title: "Dungeon Crawl"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5300000001002000"]
+			description: [
+				"Sob as terras geladas ficam as &bCavernas Geladas&r; sob os desertos, as &bCavernas Perdidas&r, com vento e tempestade de areia lá dentro."
+				""
+				"As duas têm blocos que não existem em outro lugar. O Pedreiro vai pedir amostras."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "5300000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5300000003009001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5300000003009002"
+					item: { count: 16, id: "minecraft:packed_ice" }
+					type: "item"
+				}
+				{
+					id: "5300000003009003"
+					item: { count: 32, id: "minecraft:sandstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Duas maneiras de se perder"
+			tasks: [
+				{
+					advancement: "yungscavebiomes:frosted_caves"
+					criterion: ""
+					id: "5300000002009001"
+					title: "Descobrir as Cavernas Geladas"
+					type: "advancement"
+				}
+				{
+					advancement: "yungscavebiomes:lost_caves"
+					criterion: ""
+					id: "5300000002009002"
+					title: "Pisar nas Cavernas Perdidas"
+					type: "advancement"
+				}
+			]
+			title: "Cavernas de gelo e areia"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5300000001001000"]
+			description: [
+				"O templo do deserto virou uma &bpirâmide&r de verdade: salas, armadilhas e uma maldição que deixa a sua picareta &emuito lenta&r enquanto o morador viver."
+				""
+				"Então não adianta cavar. Desça pela porta, como convidado."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+			}
+			id: "530000000100A000"
+			rewards: [
+				{
+					id: "530000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "530000000300A002"
+					item: { count: 32, id: "minecraft:sandstone" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O dono ainda recebe visitas"
+			tasks: [
+				{
+					advancement: "betterdeserttemples:temple_entry"
+					criterion: ""
+					id: "530000000200A001"
+					title: "Entrar num templo do deserto"
+					type: "advancement"
+				}
+			]
+			title: "Uma tumba antiga"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["530000000100A000"]
+			description: [
+				"O &bFaraó&r espera na câmara do fundo. Derrote-o e a maldição do templo some junto: agora sim, pode cavar."
+				""
+				"É a primeira ruína que você deixa mais segura do que encontrou. Guarde essa sensação."
+			]
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "530000000100B000"
+			rewards: [
+				{
+					id: "530000000300B001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "530000000300B002"
+					item: { count: 32, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530000000300B003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Desta vez, eterno mesmo"
+			tasks: [
+				{
+					advancement: "betterdeserttemples:temple_clear"
+					criterion: ""
+					id: "530000000200B001"
+					title: "Derrotar o Faraó"
+					type: "advancement"
+				}
+			]
+			title: "Sono Eterno"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5300000001001000"]
+			description: [
+				"Nas &bterras áridas&r, torres e vilas de bandidos. Muita besta apontada, muito baú atrás delas."
+				""
+				"Suba por fora se souber construir, por dentro se souber brigar. Quem governa a região a partir de hoje é você."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "530000000100C000"
+			rewards: [
+				{
+					id: "530000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "530000000300C002"
+					item: { count: 16, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Eles também acham que são um reino"
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_bandit_towers"
+					criterion: ""
+					id: "530000000200C001"
+					title: "Encontrar as Torres dos Bandidos"
+					type: "advancement"
+				}
+			]
+			title: "Torres dos Bandidos"
+			x: 15.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["530000000100C000" "530000000100A000"]
+			description: [
+				"No meio das &bplanícies&r, uma arena de pedra. O chão é limpo por um motivo: ninguém que lutou ali ficou para varrer."
+				""
+				"Entre com a armadura inteira e a barriga cheia. Dá uma praça de guerra excelente quando esvazia."
+			]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "530000000100D000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "530000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "530000000300D002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "A plateia já chegou. A plateia morde."
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_coliseum"
+					criterion: ""
+					id: "530000000200D001"
+					title: "Encontrar o Coliseu"
+					type: "advancement"
+				}
+			]
+			title: "Coliseu"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["530000000100C000" "530000000100A000"]
+			description: [
+				"No &boceano&r navega, ou quase, um navio pirata com gente que esqueceu de morrer. De longe parece bonito. De perto cheira."
+				""
+				"Aborde de noite só se quiser contar vantagem. De dia já é vantagem suficiente."
+			]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "530000000100E000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "530000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "530000000300E002"
+					item: { count: 1, id: "minecraft:heart_of_the_sea" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "A tripulação não desembarcou"
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_undead_pirate_ship"
+					criterion: ""
+					id: "530000000200E001"
+					title: "Encontrar o Navio Pirata Morto-Vivo"
+					type: "advancement"
+				}
+			]
+			title: "Navio dos mortos"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["530000000100D000" "530000000100E000"]
+			description: [
+				"Nas terras &bnevadas&r, um forte inteiro de Illagers, com pátio, torres e patrulha. É o que uma guarnição faz quando ninguém a incomoda."
+				""
+				"Olhe bem o desenho das muralhas antes de tomar. O Construtor aceita ideias roubadas."
+			]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "530000000100F000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "530000000300F001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "530000000300F002"
+					item: { count: 1, id: "minecraft:totem_of_undying" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "530000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Muralha bonita. Pena o dono."
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_illager_fort"
+					criterion: ""
+					id: "530000000200F001"
+					title: "Encontrar o Forte Illager"
+					type: "advancement"
+				}
+			]
+			title: "Forte Illager"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["530000000100F000" "530000000100B000"]
+			description: [
+				"No &bdeserto&r há um palácio que vale por três ruínas, em ouro e em gente disposta a defendê-lo. Reserve uma tarde."
+				""
+				"Leve pérolas e uma saída marcada. O palácio é maior por dentro do que a sua pressa."
+			]
+			icon: {
+				id: "minecraft:blue_glazed_terracotta"
+			}
+			id: "5300000001010000"
+			rewards: [
+				{
+					id: "5300000003010001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5300000003010002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mil e uma noites, todas perigosas"
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_shiraz_palace"
+					criterion: ""
+					id: "5300000002010001"
+					title: "Encontrar o Palácio de Shiraz"
+					type: "advancement"
+				}
+			]
+			title: "Palácio de Shiraz"
+			x: 15.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5300000001010000"]
+			description: [
+				"No &bpântano&r, a maior de todas: a &6Fortaleza Kayra&r. Ela se vê de longe e se sente de perto."
+				""
+				"Poucos exploradores voltam com o mapa completo. Vá em grupo, com vassalos ou com um testamento em ordem."
+			]
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "5300000001011000"
+			rewards: [
+				{
+					id: "5300000003011001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5300000003011002"
+					item: { count: 2, id: "minecraft:diamond_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003011003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Toda lenda tem um endereço"
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_keep_kayra"
+					criterion: ""
+					id: "5300000002011001"
+					title: "Encontrar a Fortaleza Kayra"
+					type: "advancement"
+				}
+			]
+			title: "Fortaleza Kayra"
+			x: 15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5300000001001000" "0B00000000000116"]
+			description: [
+				"No &bNether&r há cidades inteiras onde ninguém paga imposto a ninguém. Entre numa delas e conte as casas acesas."
+				""
+				"Poção de resistência ao fogo antes, turismo depois. As fortalezas de lá também cresceram: não reconheça o caminho de memória."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
+			id: "5300000001012000"
+			rewards: [
+				{
+					id: "5300000003012001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5300000003012002"
+					item: { count: 8, id: "minecraft:magma_cream" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003012003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Imóveis baratos, vizinhança quente"
+			tasks: [
+				{
+					advancement: "repurposed_structures:city_nether"
+					criterion: ""
+					id: "5300000002012001"
+					title: "Entrar numa cidade do Nether"
+					type: "advancement"
+				}
+			]
+			title: "Cidade do Nether"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5300000001012000" "0C00000001006000"]
+			description: [
+				"Nas ilhas de fora do &bEnd&r, uma gaiola do tamanho de um castelo. Não se sabe quem prendia o quê ali dentro."
+				""
+				"Pérolas, bloco para fazer ponte e nada de olhar para Enderman no meio da luta."
+			]
+			icon: {
+				id: "minecraft:purpur_pillar"
+			}
+			id: "5300000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "5300000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5300000003013002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5300000003013003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Os pássaros foram embora. Sobrou o resto."
+			tasks: [
+				{
+					advancement: "dungeons_arise:find_aviary"
+					criterion: ""
+					id: "5300000002013001"
+					title: "Encontrar o Aviário"
+					type: "advancement"
+				}
+			]
+			title: "Aviário"
+			x: 19.5d
+			y: 1.75d
+		}
+	]
+	title: "Ruínas da superfície"
+}

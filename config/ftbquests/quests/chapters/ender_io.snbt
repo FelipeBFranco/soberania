@@ -1,0 +1,841 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ender_io"
+	group: "0A000000000000E2"
+	icon: {
+		id: "enderio:vibrant_crystal"
+	}
+	id: "4500000000000000"
+	order_index: 28
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Desça até a camada da &bardósia&r ou da rocha-mãe e acenda &efogo&r em cima dela com pederneira. Quando a chama apaga, sobra um pó escuro: são os &bGrãos do Infinito&r."
+				""
+				"Na rocha-mãe rende mais e quase sempre. Na ardósia, menos da metade das vezes, e o bloco vira pedregulho."
+				""
+				"&7Dica: só funciona na Superfície. Não adianta queimar o chão do Nether, ele já está acostumado.&r"
+			]
+			hide_dependency_lines: true
+			id: "4500000001001000"
+			rewards: [
+				{
+					id: "4500000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4500000003001002"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Pôr fogo no chão, com método"
+			tasks: [
+				{
+					count: 16L
+					id: "4500000002001001"
+					item: { count: 1, id: "enderio:grains_of_infinity" }
+					type: "item"
+				}
+			]
+			title: "Grãos do Infinito"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4500000001001000"]
+			description: [
+				"Ferro nos lados e grãos nos cantos fazem o &bChassis do Vazio&r, o corpo de quase toda máquina do mod."
+				""
+				"Com ele, uma fornalha e obsidiana, o &bGerador Stirling&r queima carvão e dá a primeira energia. É feio e funciona."
+			]
+			id: "4500000001002000"
+			rewards: [
+				{
+					id: "4500000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003002002"
+					item: { count: 64, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma caixa cheia de nada, na medida certa"
+			tasks: [
+				{
+					count: 2L
+					id: "4500000002002001"
+					item: { count: 1, id: "enderio:void_chassis" }
+					type: "item"
+				}
+				{
+					id: "4500000002002002"
+					item: { count: 1, id: "enderio:stirling_generator" }
+					type: "item"
+				}
+			]
+			title: "Chassis do Vazio"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4500000001002000" "0C00000001002000"]
+			description: [
+				"Pede uma &6Peça de Mestre&r e abre o mod inteiro. Três metais entram, uma liga sai, e cada liga tem um serviço."
+				""
+				"Vem com um seletor: só ligas, só forno comum ou os dois. Deixe em ligas, a menos que goste de surpresa."
+			]
+			id: "4500000001003000"
+			rewards: [
+				{
+					id: "4500000003003001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4500000003003002"
+					item: { count: 16, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Três entradas, nenhuma desculpa"
+			tasks: [
+				{
+					id: "4500000002003001"
+					item: { count: 1, id: "enderio:alloy_smelter" }
+					type: "item"
+				}
+			]
+			title: "Fundição de Ligas"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4500000001003000"]
+			description: [
+				"Um ferro, um pó de carvão e uma obsidiana. Sai o &bAço Sombrio&r, que uma explosão não arranha."
+				""
+				"Vira espada, asa de planador, bigorna que não quebra e a carcaça das máquinas maiores."
+			]
+			id: "4500000001004000"
+			rewards: [
+				{
+					id: "4500000003004001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003004002"
+					item: { count: 16, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			subtitle: "Ferro, carvão e má companhia"
+			tasks: [
+				{
+					count: 8L
+					id: "4500000002004001"
+					item: { count: 1, id: "enderio:dark_steel_ingot" }
+					type: "item"
+				}
+			]
+			title: "Aço Sombrio"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4500000001003000"]
+			description: [
+				"Ouro, redstone e &bLiga Condutora&r dão a &bLiga Energética&r. Ela com pérola do End e pó de pedra luminosa dá a &bLiga Vibrante&r."
+				""
+				"São o sangue dos capacitores bons e dos condutores rápidos. Faça de baciada."
+			]
+			id: "4500000001005000"
+			rewards: [
+				{
+					id: "4500000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4500000003005002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma zumbe, a outra canta"
+			tasks: [
+				{
+					count: 8L
+					id: "4500000002005001"
+					item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4500000002005002"
+					item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+					type: "item"
+				}
+			]
+			title: "Energética e Vibrante"
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4500000001005000"]
+			description: [
+				"Quase nada do Ender IO liga sem um &bcapacitor&r no espaço dele. O básico faz funcionar, o de &bCamada Dupla&r faz correr e o &bOctádico&r faz voar."
+				""
+				"&7Dica: baús de ruína guardam Capacitores de Saque com poderes próprios. Um deles pode ser melhor que qualquer um da bancada.&r"
+			]
+			id: "4500000001006000"
+			rewards: [
+				{
+					id: "4500000003006001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4500000003006002"
+					item: { count: 8, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "A máquina só anda com um dentro"
+			tasks: [
+				{
+					count: 2L
+					id: "4500000002006001"
+					item: { count: 1, id: "enderio:double_layer_capacitor" }
+					type: "item"
+				}
+				{
+					id: "4500000002006002"
+					item: { count: 1, id: "enderio:octadic_capacitor" }
+					type: "item"
+				}
+			]
+			title: "Capacitores"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4500000001003000"]
+			description: [
+				"O &bTriturador SAG&r mói minério em pó e às vezes joga um subproduto de brinde. Ponha uma &bbola de moagem&r dentro e o brinde vem mais vezes."
+				""
+				"É a trituração mais compacta do reino: uma máquina, um cabo, uma saída."
+			]
+			id: "4500000001007000"
+			rewards: [
+				{
+					id: "4500000003007001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003007002"
+					item: { count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Um tambor com bolas de aço"
+			tasks: [
+				{
+					id: "4500000002007001"
+					item: { count: 1, id: "enderio:sag_mill" }
+					type: "item"
+				}
+			]
+			title: "Triturador SAG"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4500000001003000"]
+			description: [
+				"Cascalho, areia e argila viram um composto; o forno faz o resto. Com &bAglomerante&r e a liga certa se fazem &bcondutores&r de energia, itens, fluidos e redstone."
+				""
+				"Todos passam pelo &emesmo bloco&r. Quatro redes, um buraco na parede."
+			]
+			hide_dependency_lines: true
+			id: "4500000001008000"
+			rewards: [
+				{
+					id: "4500000003008001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003008002"
+					item: { count: 32, id: "minecraft:gravel" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A cola de toda a fiação"
+			tasks: [
+				{
+					count: 32L
+					id: "4500000002008001"
+					item: { count: 1, id: "enderio:conduit_binder" }
+					type: "item"
+				}
+			]
+			title: "Aglomerante de Condutor"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4500000001008000"]
+			description: [
+				"Pinte uma &bFachada&r com o bloco que quiser na &bMáquina de Pintura&r e ponha por cima do condutor. A parede continua parede, e a fábrica some dentro dela."
+				""
+				"O decorador do reino chora de alegria. É a primeira vez."
+			]
+			id: "4500000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "4500000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003009002"
+					item: { count: 64, id: "minecraft:stone_bricks" }
+					type: "item"
+				}
+			]
+			subtitle: "O que os olhos não veem"
+			tasks: [
+				{
+					count: 4L
+					id: "4500000002009001"
+					item: { count: 1, id: "enderio:conduit_facade" }
+					type: "item"
+				}
+				{
+					id: "4500000002009002"
+					item: { count: 1, id: "enderio:painting_machine" }
+					type: "item"
+				}
+			]
+			title: "Fachada de Condutor"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4500000001006000"]
+			description: [
+				"Blocos de &bBanco de Capacitores&r encostados viram um só, com a soma de todos. Clique para escolher o que cada lado faz: entra, sai ou os dois."
+				""
+				"A reserva do reino pode ser uma coluna inteira na praça. Com o medidor na cara, vira relógio."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "enderio:basic_capacitor_bank"
+			}
+			id: "450000000100A000"
+			rewards: [
+				{
+					id: "450000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "450000000300A002"
+					item: { count: 8, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Cresce de lado e guarda calado"
+			tasks: [
+				{
+					advancement: "enderio:place_capacitor_bank"
+					criterion: ""
+					id: "450000000200A001"
+					title: "Colocar um Banco de Capacitores"
+					type: "advancement"
+				}
+			]
+			title: "Banco de Capacitores"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4500000001008000"]
+			description: [
+				"Um &bCristal Pulsante&r, ferro e aglomerante. Suba numa &bÂncora&r, olhe para outra que esteja à vista e &epule&r: você já chegou."
+				""
+				"Ponha uma no pé e uma no alto de cada torre. O elevador do reino custa um diamante e não toca musiquinha."
+			]
+			hide_dependency_lines: true
+			id: "450000000100B000"
+			rewards: [
+				{
+					id: "450000000300B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "450000000300B002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			subtitle: "Pule para lá olhando para lá"
+			tasks: [
+				{
+					count: 2L
+					id: "450000000200B001"
+					item: { count: 1, id: "enderio:travel_anchor" }
+					type: "item"
+				}
+			]
+			title: "Âncora de Viagem"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["450000000100B000"]
+			description: [
+				"Um &bCristal do Ender&r em dois lingotes de Aço Sombrio. Carregado, o &bCajado&r pula entre âncoras de longe, e &eagachado&r avança alguns blocos para onde você olha."
+				""
+				"O cristal nasce no Vinculador, com a alma de um &eenderman&r e um Cristal Vibrante."
+				""
+				"&7Veja antes: Vinculador de Almas.&r"
+			]
+			id: "450000000100C000"
+			rewards: [
+				{
+					id: "450000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "450000000300C002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "450000000300C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A âncora mora na sua mão"
+			tasks: [
+				{
+					id: "450000000200C001"
+					item: { count: 1, id: "enderio:staff_of_travelling" }
+					type: "item"
+				}
+			]
+			title: "Cajado de Viagem"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4500000001003000"]
+			description: [
+				"&eAreia das almas&r e ouro na Fundição dão o &bAlmário&r. Com ele, correntes e quartzo sai o &bChassis de Almas&r, o corpo das máquinas mais estranhas."
+				""
+				"Se ouvir sussurros vindo do baú, é normal. Se responderem, feche o baú."
+			]
+			hide_dependency_lines: true
+			id: "450000000100D000"
+			rewards: [
+				{
+					id: "450000000300D001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "450000000300D002"
+					item: { count: 32, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+			]
+			subtitle: "Areia que geme e ouro que ouve"
+			tasks: [
+				{
+					count: 8L
+					id: "450000000200D001"
+					item: { count: 1, id: "enderio:soularium_ingot" }
+					type: "item"
+				}
+				{
+					id: "450000000200D002"
+					item: { count: 1, id: "enderio:ensouled_chassis" }
+					type: "item"
+				}
+			]
+			title: "Lingote de Almário"
+			x: 14.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["450000000100D000"]
+			description: [
+				"Clique com o &bFrasco&r num monstro ou bicho e ele vai morar lá dentro. Clique no chão e ele sai, um pouco ofendido."
+				""
+				"Serve para mudar vaca de pasto e para alimentar o Vinculador de Almas. Chefe não cabe. Tentaram."
+			]
+			id: "450000000100E000"
+			rewards: [
+				{
+					id: "450000000300E001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "450000000300E002"
+					item: { count: 8, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Cabe um zumbi inteiro, sem dobrar"
+			tasks: [
+				{
+					count: 4L
+					id: "450000000200E001"
+					item: { count: 1, id: "enderio:soul_vial" }
+					type: "item"
+				}
+			]
+			title: "Frasco de Alma"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["450000000100D000"]
+			description: [
+				"Cabeça de monstro, almário e grade de ferro. Com um &emachado&r e uma &etesoura&r dentro, a máquina junta cabeça, silício e redstone em peças que &epensam&r."
+				""
+				"A mais pedida é o &bControlador Lógico Z&r. É um zumbi decidindo por você. Não conte ao povo."
+				""
+				"&7Veja antes: Energética e Vibrante.&r"
+			]
+			id: "450000000100F000"
+			rewards: [
+				{
+					id: "450000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "450000000300F002"
+					item: { count: 32, id: "minecraft:rotten_flesh" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "450000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O dentista do submundo"
+			tasks: [
+				{
+					id: "450000000200F001"
+					item: { count: 1, id: "enderio:slice_and_splice" }
+					type: "item"
+				}
+				{
+					id: "450000000200F002"
+					item: { count: 1, id: "enderio:z_logic_controller" }
+					type: "item"
+				}
+			]
+			title: "Fatiar e Emendar"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["450000000100E000" "450000000100F000"]
+			description: [
+				"Ponha um &bFrasco cheio&r, um item e um pouco da sua experiência. A alma passa para o item e o frasco volta vazio."
+				""
+				"Alma de enderman num Cristal Vibrante dá o &bCristal do Ender&r. Alma num gerador quebrado diz o que ele vai gerar."
+			]
+			id: "4500000001010000"
+			rewards: [
+				{
+					id: "4500000003010001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4500000003010002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Assina-se com um Frasco"
+			tasks: [
+				{
+					id: "4500000002010001"
+					item: { count: 1, id: "enderio:soul_binder" }
+					type: "item"
+				}
+				{
+					id: "4500000002010002"
+					item: { count: 1, id: "enderio:ender_crystal" }
+					type: "item"
+				}
+			]
+			title: "Vinculador de Almas"
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4500000001010000"]
+			description: [
+				"Quebre um &bgerador de monstros&r de masmorra e guarde o que cair. O &bGerador Quebrado&r ainda sabe que bicho fazia."
+				""
+				"Com vinculação, dá para trocar a alma dele por outra que você tenha no Frasco."
+			]
+			id: "4500000001011000"
+			rewards: [
+				{
+					id: "4500000003011001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4500000003011002"
+					item: { count: 64, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			subtitle: "Quebrou, mas lembra de tudo"
+			tasks: [
+				{
+					id: "4500000002011001"
+					item: { count: 1, id: "enderio:broken_spawner" }
+					type: "item"
+				}
+			]
+			title: "Gerador Quebrado"
+			x: 13.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4500000001011000"]
+			description: [
+				"Junte o Gerador Quebrado ao Chassis de Almas e a dois &bCristais Vibrantes&r. O &bGerador Energizado&r trabalha com eletricidade, sem precisar de você por perto o tempo todo."
+				""
+				"&7Dica: os chefes e as criaturas do Tensura não se deixam gerar. EP ainda se conquista a pé.&r"
+			]
+			id: "4500000001012000"
+			rewards: [
+				{
+					id: "4500000003012001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4500000003012002"
+					item: { count: 32, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500000003012003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Monstro com hora marcada"
+			tasks: [
+				{
+					id: "4500000002012001"
+					item: { count: 1, id: "enderio:powered_spawner" }
+					type: "item"
+				}
+			]
+			title: "Gerador Energizado"
+			x: 13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["450000000100F000"]
+			description: [
+				"A &bEstação Agrícola&r ara, planta, colhe e corta árvore em volta dela. Dê sementes, ferramentas e energia, e venha buscar o resultado."
+				""
+				"Junte ao Refeitório da colônia por um condutor de itens e o cozinheiro nunca mais vai ao campo."
+			]
+			id: "4500000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "4500000003013001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4500000003013002"
+					item: { count: 8, id: "minecraft:bone_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4500000003013003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Uma fazenda com um só empregado, e ele é uma caixa"
+			tasks: [
+				{
+					id: "4500000002013001"
+					item: { count: 1, id: "enderio:farming_station" }
+					type: "item"
+				}
+			]
+			title: "Estação Agrícola"
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["450000000100D000" "4500000001005000"]
+			description: [
+				"Guarde os seus níveis no &bObelisco&r antes de descer para uma luta e retire na volta. Morrer passa a custar só o orgulho."
+				""
+				"É também o caixa do Vinculador e do Encantador, que cobram em experiência."
+			]
+			hide_dependency_lines: true
+			id: "4500000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4500000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4500000003014002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			subtitle: "Poupança com juros morais"
+			tasks: [
+				{
+					id: "4500000002014001"
+					item: { count: 1, id: "enderio:xp_obelisk" }
+					type: "item"
+				}
+			]
+			title: "Obelisco de XP"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4500000001004000"]
+			description: [
+				"Livro com pena, lápis-lazúli e o ingrediente certo no &bEncantador&r dão exatamente o &blivro encantado&r que você pediu, no nível que você pagou."
+				""
+				"A Mesa de Encantamentos é loteria. Isto é encomenda."
+			]
+			hide_dependency_lines: true
+			id: "4500000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "4500000003015001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4500000003015002"
+					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem sorteio, sem reza"
+			tasks: [
+				{
+					id: "4500000002015001"
+					item: { count: 1, id: "enderio:enchanter" }
+					type: "item"
+				}
+			]
+			title: "Encantador"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4500000001005000"]
+			description: [
+				"Ligado, ele puxa para o seu bolso o que estiver caído em volta. &eAgache e clique&r para ligar ou desligar."
+				""
+				"Desligue perto de máquina com esteira. O ferreiro não achou graça."
+			]
+			hide_dependency_lines: true
+			id: "4500000001016000"
+			optional: true
+			rewards: [
+				{
+					id: "4500000003016001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4500000003016002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Tudo vem até você"
+			tasks: [
+				{
+					id: "4500000002016001"
+					item: { count: 1, id: "enderio:electromagnet" }
+					type: "item"
+				}
+			]
+			title: "Eletroímã"
+			x: 21.0d
+			y: 0.0d
+		}
+	]
+	title: "Ender IO"
+}

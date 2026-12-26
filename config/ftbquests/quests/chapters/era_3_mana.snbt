@@ -1,0 +1,1453 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "era_3_mana"
+	group: "0A000000000000E1"
+	icon: {
+		id: "soberania:coracao_do_reino"
+	}
+	id: "4000000000000000"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001009000"]
+			description: [
+				"As máquinas ficaram para trás do portão, trabalhando. Aqui dentro o ar pesa. Pedra responde, livro reclama, e a noite passou a ter opinião sobre você."
+				""
+				"São sete metas, na ordem que você quiser: o &bCoração do Reino&r, &bduas escolas de magia&r, &bum armazém que pensa&r, &bduas fronteiras&r, a &bPrefeitura 5&r, &bdois gigantes&r e o seu próprio &bdespertar&r."
+			]
+			hide_dependency_lines: true
+			id: "4000000001001000"
+			rewards: [
+				{
+					id: "4000000003001001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4000000003001002"
+					item: { count: 16, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O que o ferro empurra, a mana convence"
+			tasks: [
+				{
+					id: "4000000002001001"
+					title: "Que a mana cante"
+					type: "checkmark"
+				}
+			]
+			title: "【História】 Mana"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Duas &bPeças de Mestre&r, dois &bSigilos Arcanos&r, ouro nos cantos e, no meio, um &bCristal Mágico de Alta Qualidade&r, que só cai de monstros com 9.000 EP ou mais."
+				""
+				"É o ferreiro e o feiticeiro do reino trabalhando na mesma bancada pela primeira vez. Toda obra grande daqui para a frente começa com um destes."
+				""
+				"&7Dica: guarde os cristais altos. Você vai querer mais de um Coração, e o reino só tem um caçador: você.&r"
+			]
+			id: "4000000001002000"
+			rewards: [
+				{
+					id: "4000000003002001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003002002"
+					item: { count: 8, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003002003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Agora ele bate sozinho"
+			tasks: [
+				{
+					id: "4000000002002001"
+					item: { count: 1, id: "soberania:coracao_do_reino" }
+					type: "item"
+				}
+			]
+			title: "【História】 Coração do Reino"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["400000000100A000" "400000000100B000" "400000000100C000" "400000000100D000" "400000000100E000" "400000000100F000"]
+			description: [
+				"Leve &eduas escolas de magia&r até a meta delas, no ramo Escolas. Uma dá poder, duas dão escolha."
+				""
+				"Chame alguém do grupo para cuidar de cada uma. Reino em que só o rei faz magia para quando o rei dorme."
+			]
+			hide_dependency_lines: true
+			id: "4000000001003000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "4000000003003001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003003002"
+					item: { count: 2, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003003003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Quem lê um livro só vira fanático"
+			tasks: [
+				{
+					id: "4000000002003001"
+					title: "Duas escolas de pé"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Duas escolas"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001011000" "4000000001012000"]
+			description: [
+				"Ponha de pé &euma rede digital&r, do Applied Energistics 2 ou do Refined Storage. As duas fazem o mesmo: guardam tudo num lugar só e &bfabricam sob encomenda&r."
+				""
+				"Ligue a rede ao Armazém da colônia e o Mensageiro para de pedir tijolo a você às três da manhã."
+			]
+			hide_dependency_lines: true
+			id: "4000000001004000"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "4000000003004001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003004002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003004003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Peça, e ele fabrica"
+			tasks: [
+				{
+					id: "4000000002004001"
+					title: "O armazém responde quando eu chamo"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 O armazém que pensa"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001013000" "4000000001014000" "4000000001015000" "4000000001016000" "4000000001017000"]
+			description: [
+				"Complete &eduas fronteiras&r do ramo Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa."
+				""
+				"Leve um &bAtlas&r e uma Pedra de Warp. Voltar também é uma habilidade."
+			]
+			hide_dependency_lines: true
+			id: "4000000001005000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "4000000003005001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003005002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003005003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O mapa acabou. Você não."
+			tasks: [
+				{
+					id: "4000000002005001"
+					title: "Duas bandeiras fincadas longe de casa"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Duas fronteiras"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001019000"]
+			description: [
+				"Leve a &6Prefeitura&r ao nível 5, o último. A fronteira da colônia cresce, e a pesquisa &bCidade&r, a última de população, passa a depender só da universidade."
+				""
+				"É a maior obra do reino. Comece cedo e deixe o Construtor trabalhar enquanto você apanha de gigante."
+			]
+			hide_dependency_lines: true
+			id: "4000000001006000"
+			rewards: [
+				{
+					id: "4000000003006001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					existence: "MAX_EP"
+					id: "4000000003006002"
+					type: "tensura_ftb:existence_value"
+					value: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003006003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O último andar"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall_5"
+					criterion: ""
+					id: "4000000002006001"
+					type: "advancement"
+				}
+			]
+			title: "【Marco】 Prefeitura 5"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["400000000101C000" "400000000101D000" "400000000101E000" "400000000101F000" "4000000001020000"]
+			description: [
+				"Derrote &edois gigantes&r do ramo Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali."
+				""
+				"&7Dica: nenhum deles pode ser duplicado nem chamado por máquina. Cada vitória é uma viagem.&r"
+			]
+			hide_dependency_lines: true
+			id: "4000000001007000"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "4000000003007001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4000000003007002"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Eles tinham nome antes de você nascer"
+			tasks: [
+				{
+					id: "4000000002007001"
+					title: "Dois gigantes no chão"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Dois gigantes"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001022000"]
+			description: [
+				"Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão nos capítulos de Tensura."
+				""
+				"Quando acontecer, o reino sente junto. Quem estiver ao seu lado, e sob o seu nome, cresce com você."
+				""
+				"&7Dica: não faça isso sozinho num buraco. Desperte em casa, com os súditos por perto.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "tensura:high_quality_magic_crystal"
+			}
+			id: "4000000001008000"
+			rewards: [
+				{
+					id: "4000000003008001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					existence: "MAX_EP"
+					id: "4000000003008002"
+					type: "tensura_ftb:existence_value"
+					value: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Todo mundo percebeu antes de você"
+			tasks: [
+				{
+					advancement: "tensura:higher_form"
+					criterion: ""
+					id: "4000000002008001"
+					title: "Despertar como Lorde Demônio ou Herói"
+					type: "advancement"
+				}
+			]
+			title: "【Marco】 Despertar"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001002000" "4000000001003000" "4000000001004000" "4000000001005000" "4000000001006000" "4000000001007000" "4000000001008000"]
+			description: [
+				"Duas escolas, um armazém que responde, a cidade cheia, gigantes no chão e um nome que os espíritos repetem baixo."
+				""
+				"Feche as sete metas, cada uma no pé do seu ramo, e a &6Era IV: Soberania&r se abre:"
+				"- o &bCoração do Reino&r e &bduas escolas&r"
+				"- o &barmazém digital&r e &bduas fronteiras&r"
+				"- a &bPrefeitura 5&r, &bdois gigantes&r e o &bdespertar&r"
+				""
+				"Daqui para a frente ninguém manda em você. Aproveite, e lembre que alguém vai precisar mandar."
+			]
+			id: "4000000001009000"
+			rewards: [
+				{
+					id: "4000000003009001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "4000000003009002"
+					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003009003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Do outro lado só tem céu"
+			tasks: [
+				{
+					id: "4000000002009001"
+					title: "Abrir a última porta"
+					type: "checkmark"
+				}
+			]
+			title: "【Marco】 Ninguém acima"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4000000001001000" "2100000001035000"]
+			description: [
+				"A meta desta escola é o &bTributo de Wilden&r, que a &6Quimera&r deixa quando perde. Ela só vem se você chamar."
+				""
+				"Com o Tributo e um Coração do Reino, o &bLivro de Arquimago&r fica a uma bancada de distância."
+			]
+			hide_dependency_lines: true
+			id: "400000000100A000"
+			rewards: [
+				{
+					id: "400000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300A002"
+					item: { count: 16, id: "ars_nouveau:source_gem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Três bichos, um rancor"
+			tasks: [
+				{
+					id: "400000000200A001"
+					item: { count: 1, id: "ars_nouveau:wilden_tribute" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Ars Nouveau: a Quimera"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "4900000001013000"]
+			description: [
+				"Bússola Desviada na mão, luz na outra. Desça às &bCatacumbas&r e tire o &6Rei Morto&r do trono."
+				""
+				"É a prova de que os seus feitiços servem para alguma coisa além de assustar ovelha."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "irons_spellbooks:necronomicon_spell_book"
+			}
+			id: "400000000100B000"
+			rewards: [
+				{
+					id: "400000000300B001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300B002"
+					item: { count: 16, id: "irons_spellbooks:arcane_essence" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ele ainda usa a coroa"
+			tasks: [
+				{
+					entity: "irons_spellbooks:dead_king"
+					id: "400000000200B001"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "[Mana] Iron's Spells: o Rei Morto"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "4A00000001011000"]
+			description: [
+				"Vincule um Djinni a uma matriz e monte o &bAtuador de Armazenamento Dimensional&r. É o maior serviço que um espírito presta a um reino sem pedir a alma em troca."
+			]
+			hide_dependency_lines: true
+			id: "400000000100C000"
+			rewards: [
+				{
+					id: "400000000300C001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300C002"
+					item: { count: 8, id: "minecraft:quartz_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Empregado de outro mundo, ponto em dia"
+			tasks: [
+				{
+					id: "400000000200C001"
+					item: { count: 1, id: "occultism:storage_controller" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Occultism: um Djinni no armazém"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "4B00000001009000"]
+			description: [
+				"Suba o altar ao segundo anel, monte uma &bPedra de Ritual Mestra&r e acorde um ritual qualquer. A partir daí a sua essência trabalha enquanto você almoça."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "neovitae:master_ritual_stone"
+			}
+			id: "400000000100D000"
+			rewards: [
+				{
+					id: "400000000300D001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300D002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Doeu, mas está funcionando"
+			tasks: [
+				{
+					advancement: "neovitae:neovitae/first_ritual"
+					criterion: ""
+					id: "400000000200D001"
+					title: "Acordar um ritual"
+					type: "advancement"
+				}
+			]
+			title: "[Mana] Neo Vitae: o círculo aceso"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "4C00000001003000"]
+			description: [
+				"Caldeirão, corvo e, no fim, uma &bVassoura de Salgueiro&r. A bruxa do reino é a primeira a chegar em qualquer incêndio, e não só porque às vezes foi ela."
+			]
+			hide_dependency_lines: true
+			id: "400000000100E000"
+			rewards: [
+				{
+					id: "400000000300E001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300E002"
+					item: { count: 8, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Sem asa, sem foguete, sem vergonha"
+			tasks: [
+				{
+					id: "400000000200E001"
+					item: { count: 1, id: "hexerei:willow_broom" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Bruxaria: voo próprio"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "4D00000001007000"]
+			description: [
+				"Domine a espagíria até montar o &bArranjo de Reformação&r, que troca um material por outro do mesmo valor."
+				""
+				"O mercador do reino vai chorar. Ofereça a ele um emprego no laboratório."
+			]
+			hide_dependency_lines: true
+			id: "400000000100F000"
+			rewards: [
+				{
+					id: "400000000300F001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "400000000300F002"
+					item: { count: 4, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000300F003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Chumbo em ouro é conversa. Lápis em quartzo, não."
+			tasks: [
+				{
+					id: "400000000200F001"
+					item: { count: 1, id: "theurgy:sulfuric_flux_emitter" }
+					type: "item"
+				}
+				{
+					id: "400000000200F002"
+					item: { count: 1, id: "theurgy:reformation_target_pedestal" }
+					type: "item"
+				}
+			]
+			title: "[Mana] Alquimia: o que sobra vira o que falta"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000" "2200000001030000"]
+			description: [
+				"Ponha uma &ebússola&r no Carregador e ela vira a &bBússola de Meteoritos&r. Siga, cave e leve a &bPedra do Céu&r."
+				""
+				"No centro do meteorito há um bloco estranho. Quebre: dentro dele estão os &bmoldes&r que o Inscritor usa para fazer processadores."
+				""
+				"&7Dica: asse a Pedra do Céu para alisar. É a versão lisa que entra no Controlador.&r"
+			]
+			hide_dependency_lines: true
+			id: "4000000001010000"
+			rewards: [
+				{
+					id: "4000000003010001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4000000003010002"
+					item: { count: 32, id: "minecraft:quartz" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedra do céu e moldes de graça"
+			tasks: [
+				{
+					count: 8L
+					id: "4000000002010001"
+					item: { count: 1, id: "ae2:smooth_sky_stone_block" }
+					type: "item"
+				}
+				{
+					id: "4000000002010002"
+					item: { count: 1, id: "ae2:inscriber" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] O que caiu do céu"
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001010000"]
+			description: [
+				"Pedra do Céu lisa, cristais de &bFluix&r, um Processador de Engenharia e um &6Coração do Reino&r. Fluix se faz jogando quartzo, redstone e &bquartzo certus carregado&r na água."
+				""
+				"Ligue a energia, um &bGabinete ME&r com células e um &bTerminal&r. Cada aparelho gasta um canal, e o Controlador é quem os distribui."
+				""
+				"&7Veja antes: 【História】 Coração do Reino.&r"
+				""
+				"&7Dica: só o primeiro Controlador pede Coração. Os outros saem dele por uma receita barata.&r"
+			]
+			id: "4000000001011000"
+			rewards: [
+				{
+					id: "4000000003011001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003011002"
+					item: { count: 8, id: "ae2:fluix_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003011003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "O cérebro cabe num bloco"
+			tasks: [
+				{
+					id: "4000000002011001"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Controlador ME"
+			x: 22.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2200000001031000" "4000000001002000"]
+			description: [
+				"Ferro enriquecido em quartzo, silício, um Processador Avançado, uma carcaça de máquina e um &6Coração do Reino&r."
+				""
+				"A rede é mais simples que a do AE2: cabo, unidade de disco, grade. Se ninguém do grupo quer fazer conta de canal, comece por aqui."
+			]
+			hide_dependency_lines: true
+			id: "4000000001012000"
+			rewards: [
+				{
+					id: "4000000003012001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003012002"
+					item: { count: 16, id: "refinedstorage:quartz_enriched_iron" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003012003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A mesma ideia, sem canais"
+			tasks: [
+				{
+					id: "4000000002012001"
+					item: { count: 1, id: "refinedstorage:controller" }
+					type: "item"
+				}
+			]
+			title: "[Ferro] Controladora do Refined Storage"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Ache a fortaleza, complete o portal com &eOlhos do End&r e derrube o &6Dragão do End&r."
+				""
+				"Além do ovo, ele deixa o que outros ofícios cobram: o &bCoração de Dragão&r das fusões dracônicas e a pele dos livros de feitiço mais caros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "4000000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003013002"
+					item: { count: 1, id: "minecraft:shulker_box" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003013003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Doze olhos e uma dona de casa irritada"
+			tasks: [
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "4000000002013001"
+					type: "advancement"
+				}
+			]
+			title: "[Mundo] O Fim"
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Nas &bCidades Ancestrais&r há uma moldura enorme que ninguém sabia para que servia. O &bCoração das profundezas&r, que o Defensor deixa ao morrer, acende."
+				""
+				"Do outro lado é tudo sculk e silêncio. Ande agachado, leve lã e não discuta com nada que não tenha olhos."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "4000000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003014001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003014002"
+					item: { count: 4, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003014003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Abaixo da rocha-mãe tem gente"
+			tasks: [
+				{
+					advancement: "deeperdarker:main/enter_otherside"
+					criterion: ""
+					id: "4000000002014001"
+					title: "Entrar no Outro Lado"
+					type: "advancement"
+				}
+			]
+			title: "[Mundo] O Outro Lado"
+			x: 1.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000" "0C0000000101E000"]
+			description: [
+				"Passe pelo Guardião do Portal, entre em &bEternal Starlight&r e faça um &bOlho do Buscador&r com flores de luz estelar e uma pérola. Ele aponta para a forja onde dorme o &6Golem&r."
+				""
+				"Ele é duro enquanto os blocos de energia em volta estiverem ligados. Desligue antes de bater."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "4000000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003015001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003015002"
+					item: { count: 8, id: "minecraft:amethyst_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003015003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Bata onde brilha"
+			tasks: [
+				{
+					advancement: "eternal_starlight:kill_golem"
+					criterion: ""
+					id: "4000000002015001"
+					title: "Derrotar o Golem da Luz Estelar"
+					type: "advancement"
+				}
+			]
+			title: "[Mundo] O Golem da Luz Estelar"
+			x: 3.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000" "0C00000001020000"]
+			description: [
+				"Na &bGeleira&r da Floresta do Crepúsculo há um palácio de gelo com cor de aurora. No topo dele, a &6Rainha da Neve&r."
+				""
+				"A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo da Floresta do Crepúsculo conta a ordem."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "4000000001016000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003016001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4000000003016002"
+					item: { count: 16, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003016003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O palácio é lindo. A anfitriã, nem tanto."
+			tasks: [
+				{
+					advancement: "twilightforest:progress_glacier"
+					criterion: ""
+					id: "4000000002016001"
+					title: "Derrotar a Rainha da Neve"
+					type: "advancement"
+				}
+			]
+			title: "[Mundo] A Rainha da Neve"
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000" "0C0000000101B000"]
+			description: [
+				"Bronze, prata e ouro: as masmorras do &bAether&r se abrem nessa ordem, e a de ouro é a casa do &6Espírito do Sol&r."
+				""
+				"Vença e o céu do Aether, que vive num dia eterno, passa a ter noite. É raro um chefe entregar a chave do horário."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			id: "4000000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003017001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4000000003017002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003017003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Quem manda no dia de lá"
+			tasks: [
+				{
+					advancement: "aether:gold_dungeon"
+					criterion: ""
+					id: "4000000002017001"
+					title: "Vencer a masmorra de ouro"
+					type: "advancement"
+				}
+			]
+			title: "[Mundo] O Espírito do Sol"
+			x: 6.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000" "2400000001038000"]
+			description: [
+				"A colônia trava em 50 moradores até a universidade terminar a pesquisa &bAldeia&r, que leva o limite a 100. Ela cobra 128 bifes assados e casas que somem nível."
+				""
+				"Suba as residências, encha o Refeitório e deixe o pesquisador trabalhar. Ele demora, mas não esquece."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "4000000001018000"
+			rewards: [
+				{
+					id: "4000000003018001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4000000003018002"
+					item: { count: 64, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Cem camas, no papel"
+			tasks: [
+				{
+					id: "4000000002018001"
+					title: "A universidade terminou a Aldeia"
+					type: "checkmark"
+				}
+			]
+			title: "[Reino] A pesquisa que abre a porta"
+			x: 9.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001018000"]
+			description: [
+				"Chegue a &675 cidadãos&r. Nesta altura cada ofício tem gente, e cada gente tem reclamação."
+				""
+				"Quase tudo aqui é conforto: comida variada, guarda por perto, casa boa. Cidadão feliz tem filho, e filho cresce e trabalha."
+			]
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "4000000001019000"
+			rewards: [
+				{
+					id: "4000000003019001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4000000003019002"
+					item: { count: 32, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003019003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Já não dá para saber o nome de todos"
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_75"
+					criterion: ""
+					id: "4000000002019001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Setenta e cinco moradores"
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Construa a &bTorre do Feiticeiro&r. Ele junta experiência das outras cabanas e devolve em livros encantados."
+				""
+				"É como se equipa um exército inteiro sem passar a semana numa Mesa de Encantamentos."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutenchanter"
+			}
+			id: "400000000101A000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301A001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "400000000301A002"
+					item: { count: 4, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Mago com salário"
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_enchanter"
+					criterion: ""
+					id: "400000000201A001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] A Torre do Feiticeiro"
+			x: 10.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001019000" "2400000001030000"]
+			description: [
+				"Tenha &630 guardas&r empregados, entre torres, guaritas e quartel. As invasões crescem com a cidade, e trinta espadas é o mínimo para dormir tranquilo."
+				""
+				"&7Dica: o reino também precisa enterrar quem cai. Um Cemitério bem cuidado às vezes devolve um soldado.&r"
+			]
+			icon: {
+				id: "minecolonies:banner_rally_guards"
+			}
+			id: "400000000101B000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301B001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "400000000301B002"
+					item: { count: 8, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000301B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Agora é um exército, sem aspas"
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_30"
+					criterion: ""
+					id: "400000000201B001"
+					type: "advancement"
+				}
+			]
+			title: "[Reino] Trinta espadas"
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Jogue um &bOlho do Vazio&r nas terras altas do End e siga até a &bCidadela Arruinada&r. Ele está na câmara do fundo, e não precisa ser chamado."
+				""
+				"Os golens do caminho são o aperitivo. Se já doeu, volte outro dia."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			id: "400000000101C000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301C001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "400000000301C002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000301C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O Encerrador de Jornadas, no cartão de visita"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ender_guardian"
+					criterion: ""
+					id: "400000000201C001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Guardião Ender"
+			x: 13.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Um &bOlho Flamejante&r leva à &bArena Ardente&r, nos ermos do Nether. Os revenants de lá soltam brasas: quatro viram &bCinzas Flamejantes&r."
+				""
+				"Ponha as cinzas no &bAltar de Fogo&r e saia da frente. O escudo dele quebra, o seu também."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "400000000101D000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301D001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "400000000301D002"
+					item: { count: 16, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000301D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Campeão do Nether, invicto até ontem"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "400000000201D001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Ignis"
+			x: 15.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Com um &bOlho Mecânico&r, ache a &bFábrica Antiga&r debaixo da Superfície. A máquina no centro está dormindo, e só uma &eEstrela do Nether&r a acorda."
+				""
+				"Sim, você vai gastar um Wither para brigar com outro. Este tem mísseis."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "400000000101E000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301E001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "400000000301E002"
+					item: { count: 4, id: "minecraft:netherite_scrap" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000301E003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Alguém deixou ligado"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_harbinger"
+					criterion: ""
+					id: "400000000201E001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] A Máquina das Cavernas"
+			x: 16.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"O &bOlho do Deserto&r aponta para a &bPirâmide Amaldiçoada&r. Escove a areia suspeita até achar o &bColar do Deserto&r e devolva ao dono, que está deitado ali perto."
+				""
+				"Ele é grande, é velho e acorda de mau humor."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:desert_eye"
+			}
+			id: "400000000101F000"
+			optional: true
+			rewards: [
+				{
+					id: "400000000301F001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "400000000301F002"
+					item: { count: 4, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "400000000301F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Arqueologia de contato"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_remnant"
+					criterion: ""
+					id: "400000000201F001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] O Fóssil Ancestral"
+			x: 18.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Um &bOlho do Abismo&r leva à &bCidade Submersa&r, no fundo do mar. Deixe um &bSacrifício Abissal&r no altar mais fundo e respire enquanto dá."
+				""
+				"&7Dica: respiração e velocidade na água valem mais que armadura aqui. Quem luta parado vira petisco.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			id: "4000000001020000"
+			optional: true
+			rewards: [
+				{
+					id: "4000000003020001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4000000003020002"
+					item: { count: 1, id: "minecraft:heart_of_the_sea" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003020003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O oceano tem dono"
+			tasks: [
+				{
+					advancement: "cataclysm:kill_leviathan"
+					criterion: ""
+					id: "4000000002020001"
+					type: "advancement"
+				}
+			]
+			title: "[Caçada] Leviatã"
+			x: 19.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001001000"]
+			description: [
+				"Passe de &e10.000 EP&r. Neste patamar, aventureiros param de convidar você para missões e começam a escrever relatórios sobre você."
+				""
+				"É também quando os monstros que soltam &bCristal de Alta Qualidade&r viram caça, e não o contrário."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "4000000001021000"
+			rewards: [
+				{
+					id: "4000000003021001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4000000003021002"
+					item: { count: 8, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003021003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "A guilda mudou de tom com você"
+			tasks: [
+				{
+					advancement: "tensura:a_rank"
+					criterion: ""
+					id: "4000000002021001"
+					title: "Alcançar 10.000 EP"
+					type: "advancement"
+				}
+			]
+			title: "[Mana] Classe A"
+			x: 22.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4000000001021000"]
+			description: [
+				"Passe de &e100.000 EP&r. O mundo chama isso de &6Calamidade&r, e manda avisar as cidades vizinhas."
+				""
+				"Chefes, súditos nomeados e gigantes aceleram a conta. Caçar coelho, não."
+			]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "4000000001022000"
+			rewards: [
+				{
+					id: "4000000003022001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4000000003022002"
+					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4000000003022003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Agora é você que evacuam"
+			tasks: [
+				{
+					advancement: "tensura:sa_rank"
+					criterion: ""
+					id: "4000000002022001"
+					title: "Alcançar 100.000 EP"
+					type: "advancement"
+				}
+			]
+			title: "[Mana] Classe Calamidade"
+			x: 22.5d
+			y: 8.5d
+		}
+	]
+	title: "Era III — Mana"
+}

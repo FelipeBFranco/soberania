@@ -1,0 +1,831 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumaticcraft"
+	group: "0A000000000000E2"
+	icon: {
+		id: "pneumaticcraft:pressure_gauge"
+	}
+	id: "4700000000000000"
+	order_index: 30
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Jogue uma pilha de &elingotes de ferro&r no chão, ponha &eTNT&r do lado e corra. O que sobrar é &bFerro Comprimido&r. Um pouco se perde. É o preço."
+				""
+				"Todo o &bPneumaticCraft&r é feito dele. Nada aqui usa eletricidade: tudo anda a &bar comprimido&r, medido em bar."
+				""
+				"&7Dica: longe do Armazém. Sério. Faça num buraco e o ferro nem voa para longe.&r"
+			]
+			hide_dependency_lines: true
+			id: "4700000001001000"
+			rewards: [
+				{
+					id: "4700000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4700000003001002"
+					item: { count: 4, id: "minecraft:tnt" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Pela primeira vez, exploda de propósito"
+			tasks: [
+				{
+					count: 32L
+					id: "4700000002001001"
+					item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+					type: "item"
+				}
+			]
+			title: "Ferro Comprimido"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4700000001001000"]
+			description: [
+				"Pedra reforçada, uma fornalha e um tubo. O &bCompressor de Ar&r queima carvão e enche os &bTubos de Pressão&r ligados a ele."
+				""
+				"Cada tubo e cada máquina aguenta até certo limite. Passou da faixa vermelha, estoura, e estoura &cde verdade&r."
+				""
+				"&7Dica: um Módulo de Segurança no tubo solta a sobra antes do desastre.&r"
+			]
+			id: "4700000001002000"
+			rewards: [
+				{
+					id: "4700000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4700000003002002"
+					item: { count: 4, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma fornalha que aprendeu a soprar"
+			tasks: [
+				{
+					id: "4700000002002001"
+					item: { count: 1, id: "pneumaticcraft:air_compressor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4700000002002002"
+					item: { count: 1, id: "pneumaticcraft:pressure_tube" }
+					type: "item"
+				}
+				{
+					id: "4700000002002003"
+					item: { count: 1, id: "pneumaticcraft:safety_tube_module" }
+					type: "item"
+				}
+			]
+			title: "Compressor de Ar"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4700000001002000" "0C00000001002000"]
+			description: [
+				"A &bVálvula&r leva uma &6Peça de Mestre&r e rende dezesseis. Monte um cubo &eoco&r de três, quatro ou cinco de lado, com paredes nas quinas e a válvula no meio de uma face."
+				""
+				"Jogue os ingredientes lá dentro e encha de ar. As &bInterfaces&r põem e tiram itens por funil, sem você abrir a parede."
+			]
+			icon: {
+				id: "pneumaticcraft:pressure_chamber_valve"
+			}
+			id: "4700000001003000"
+			rewards: [
+				{
+					id: "4700000003003001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4700000003003002"
+					item: { count: 8, id: "pneumaticcraft:pressure_chamber_glass" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4700000003003003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Um cubo oco com muita paciência"
+			tasks: [
+				{
+					advancement: "pneumaticcraft:pressure_chamber"
+					criterion: ""
+					id: "4700000002003001"
+					title: "Montar uma Câmara de Pressão"
+					type: "advancement"
+				}
+			]
+			title: "Câmara de Pressão"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4700000001002000"]
+			description: [
+				"Ferramentas e armaduras do mod guardam ar. Ponha na &bEstação de Carga&r ligada ao tubo e espere o ponteiro subir. É ali também que se instalam &bmelhorias&r."
+				""
+				"Comece pela &bChave Inglesa Pneumática&r: gira, desmonta e guarda qualquer máquina daqui sem quebrar."
+			]
+			icon: {
+				id: "pneumaticcraft:pneumatic_wrench"
+			}
+			id: "4700000001004000"
+			rewards: [
+				{
+					id: "4700000003004001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4700000003004002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Encha o tanque, calibre os pneus"
+			tasks: [
+				{
+					id: "4700000002004001"
+					item: { count: 1, id: "pneumaticcraft:charging_station" }
+					type: "item"
+				}
+				{
+					advancement: "pneumaticcraft:pneumatic_wrench_charged"
+					criterion: ""
+					id: "4700000002004002"
+					title: "Carregar a Chave Inglesa Pneumática"
+					type: "advancement"
+				}
+			]
+			title: "Estação de Carga"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["470000000100C000"]
+			description: [
+				"Este transforma a &benergia&r da rede do reino em ar. Quem já tem reator para de carregar carvão."
+				""
+				"O &bDínamo Pneumático&r faz a conta ao contrário. Ligar um no outro não dá lucro. O Ferreiro já tentou."
+			]
+			hide_dependency_lines: true
+			id: "4700000001005000"
+			rewards: [
+				{
+					id: "4700000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4700000003005002"
+					item: { count: 8, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Tomada de um lado, vento do outro"
+			tasks: [
+				{
+					id: "4700000002005001"
+					item: { count: 1, id: "pneumaticcraft:flux_compressor" }
+					type: "item"
+				}
+			]
+			title: "Compressor de Fluxo"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4700000001002000"]
+			description: [
+				"Há lagos de &bpetróleo&r espalhados pelo mundo, muito mais comuns lá no fundo do que na superfície. Pegue um balde para provar que achou."
+				""
+				"O &bElevador a Gás&r desce um cano e puxa o lago inteiro. Dele saem combustível, plástico e lubrificante."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "pneumaticcraft:gas_lift"
+			}
+			id: "4700000001006000"
+			rewards: [
+				{
+					id: "4700000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4700000003006002"
+					item: { count: 4, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Fedido, preto e muito bem-vindo"
+			tasks: [
+				{
+					advancement: "pneumaticcraft:oil_bucket"
+					criterion: ""
+					id: "4700000002006001"
+					title: "Encher um balde de petróleo"
+					type: "advancement"
+				}
+			]
+			title: "Petróleo"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4700000001006000"]
+			description: [
+				"Um &bControlador&r e de duas a quatro &bSaídas&r empilhadas. Precisa de &ecalor&r acima de 100 graus: ponha lava ou fogo encostado e, em volta, algo que segure o quente."
+				""
+				"Em cima sai o mais leve, o &bGLP&r. Embaixo, diesel. Com quatro saídas você ganha gasolina e querosene no caminho."
+			]
+			icon: {
+				id: "pneumaticcraft:refinery"
+			}
+			id: "4700000001007000"
+			rewards: [
+				{
+					id: "4700000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4700000003007002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro torneiras, quatro humores"
+			tasks: [
+				{
+					advancement: "pneumaticcraft:refinery"
+					criterion: ""
+					id: "4700000002007001"
+					title: "Montar uma Refinaria"
+					type: "advancement"
+				}
+			]
+			title: "Refinaria"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4700000001007000"]
+			description: [
+				"Na &bPlanta Termopneumática&r, GLP e um carvão, com calor, viram &bplástico derretido&r. Despeje no chão, espere endurecer e recolha as folhas."
+				""
+				"É o esqueleto dos circuitos, dos drones e de tudo o que o mod tem de bonito."
+			]
+			icon: {
+				id: "pneumaticcraft:plastic"
+			}
+			id: "4700000001008000"
+			rewards: [
+				{
+					id: "4700000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4700000003008002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4700000003008003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Dez séculos de futuro numa folha"
+			tasks: [
+				{
+					id: "4700000002008001"
+					item: { count: 1, id: "pneumaticcraft:thermopneumatic_processing_plant" }
+					type: "item"
+				}
+				{
+					advancement: "pneumaticcraft:plastic"
+					criterion: ""
+					id: "4700000002008002"
+					title: "Fazer plástico"
+					type: "advancement"
+				}
+			]
+			title: "Plástico"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4700000001008000"]
+			description: [
+				"Diesel e redstone na mesma Planta dão &blubrificante&r. Com ele, açúcar e lápis-lazúli se fazem as &bMelhorias de Velocidade&r."
+				""
+				"Entram em quase toda máquina do mod. Mais rápido e mais ar gasto, claro."
+			]
+			id: "4700000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "4700000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4700000003009002"
+					item: { count: 32, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			subtitle: "Óleo nas juntas e ninguém range"
+			tasks: [
+				{
+					count: 4L
+					id: "4700000002009001"
+					item: { count: 1, id: "pneumaticcraft:speed_upgrade" }
+					type: "item"
+				}
+			]
+			title: "Melhorias de Velocidade"
+			x: 6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4700000001008000" "4700000001004000"]
+			description: [
+				"Marque um baú e um tanque seus com o &bTablet&r, escolha uma oferta e um drone vem buscar o pagamento e deixar a encomenda."
+				""
+				"A compra que interessa é o &bProjeto de PCI&r: sem ele não há circuito. Quem não gosta de tela pode procurar o mecânico de pressão numa vila."
+			]
+			hide_dependency_lines: true
+			id: "470000000100A000"
+			rewards: [
+				{
+					id: "470000000300A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "470000000300A002"
+					item: { count: 16, id: "minecraft:emerald" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "470000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Entrega em domicílio, por drone"
+			tasks: [
+				{
+					id: "470000000200A001"
+					item: { count: 1, id: "pneumaticcraft:amadron_tablet" }
+					type: "item"
+				}
+				{
+					id: "470000000200A002"
+					item: { count: 1, id: "pneumaticcraft:pcb_blueprint" }
+					type: "item"
+				}
+			]
+			title: "Tablet Amadron"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["470000000100A000"]
+			description: [
+				"Faça &bPCIs Vazias&r na Câmara de Pressão. Exponha na &bCaixa de Luz UV&r até perto dos 100% e mergulhe no &bTanque de Corrosão&r cheio de ácido."
+				""
+				"A porcentagem da luz é a chance de dar certo. As que falham voltam a ser vazias num alto-forno, sem drama."
+				""
+				"&7Veja antes: Câmara de Pressão.&r"
+			]
+			id: "470000000100B000"
+			rewards: [
+				{
+					id: "470000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "470000000300B002"
+					item: { count: 4, id: "minecraft:redstone_lamp" }
+					type: "item"
+				}
+			]
+			subtitle: "Óculos escuros são obrigatórios"
+			tasks: [
+				{
+					id: "470000000200B001"
+					item: { count: 1, id: "pneumaticcraft:uv_light_box" }
+					type: "item"
+				}
+				{
+					id: "470000000200B002"
+					item: { count: 1, id: "pneumaticcraft:etching_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "470000000200B003"
+					item: { count: 1, id: "pneumaticcraft:unassembled_pcb" }
+					type: "item"
+				}
+			]
+			title: "Luz e ácido"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["470000000100B000"]
+			description: [
+				"&bTransistores&r e &bcapacitores&r nascem na Câmara de Pressão. Solde dois de cada numa placa corroída e está pronto: a &bPCI Finalizada&r."
+				""
+				"Drone, armadura, linha de montagem: tudo o que pensa neste mod pensa com uma destas."
+			]
+			id: "470000000100C000"
+			rewards: [
+				{
+					id: "470000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "470000000300C002"
+					item: { count: 16, id: "pneumaticcraft:plastic" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "470000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O cérebro de lata do reino"
+			tasks: [
+				{
+					count: 4L
+					id: "470000000200C001"
+					item: { count: 1, id: "pneumaticcraft:printed_circuit_board" }
+					type: "item"
+				}
+			]
+			title: "PCI Finalizada"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["470000000100C000"]
+			description: [
+				"Lado a lado: &bControlador&r, plataforma, broca, laser e duas unidades de entrada e saída. Dê um &bprograma&r ao controlador e só ele precisa de ar."
+				""
+				"É ela que faz os &bTubos Avançados&r, que aguentam quatro vezes a pressão dos comuns. Cada oito custam vinte Válvulas, então junte Peças de Mestre antes."
+			]
+			icon: {
+				id: "pneumaticcraft:assembly_controller"
+			}
+			id: "470000000100D000"
+			rewards: [
+				{
+					id: "470000000300D001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "470000000300D002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "470000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Braços sem corpo, muito educados"
+			tasks: [
+				{
+					advancement: "pneumaticcraft:assembly_controller"
+					criterion: ""
+					id: "470000000200D001"
+					type: "advancement"
+				}
+				{
+					count: 8L
+					id: "470000000200D002"
+					item: { count: 1, id: "pneumaticcraft:advanced_pressure_tube" }
+					type: "item"
+				}
+			]
+			title: "Linha de montagem"
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4700000001003000"]
+			description: [
+				"Quatro &brotores&r e uma ideia no meio. O &bDrone Colheitadeiro&r colhe a horta em volta de um baú. O &bDrone Guarda&r ataca o que chegar perto."
+				""
+				"Não precisam de programação nem de salário. Ponha no chão ao lado do trabalho e saia de perto."
+			]
+			hide_dependency_lines: true
+			id: "470000000100E000"
+			rewards: [
+				{
+					id: "470000000300E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "470000000300E002"
+					item: { count: 32, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Quatro hélices e uma vocação"
+			tasks: [
+				{
+					id: "470000000200E001"
+					item: { count: 1, id: "pneumaticcraft:harvesting_drone" }
+					type: "item"
+				}
+			]
+			title: "Drones de serviço"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["470000000100E000"]
+			description: [
+				"Prenda uma &bMoldura&r no baú: uma diz &eofereço&r, outra diz &epreciso&r. O &bDrone de Logística&r lê as etiquetas e faz as viagens."
+				""
+				"Um Armazém inteiro se arruma sozinho com meia dúzia de molduras. O Mensageiro passou a cuidar da poesia."
+			]
+			id: "470000000100F000"
+			rewards: [
+				{
+					id: "470000000300F001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "470000000300F002"
+					item: { count: 8, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "Você põe a etiqueta, ele carrega"
+			tasks: [
+				{
+					id: "470000000200F001"
+					item: { count: 1, id: "pneumaticcraft:logistics_drone" }
+					type: "item"
+				}
+				{
+					id: "470000000200F002"
+					item: { count: 1, id: "pneumaticcraft:logistics_frame_requester" }
+					type: "item"
+				}
+			]
+			title: "Logística"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["470000000100E000"]
+			description: [
+				"No &bProgramador&r, encaixe &bPeças de Quebra-Cabeça&r como quem monta uma frase: comece, pegue dali, cave esta área, entregue acolá. Grave no drone e solte."
+				""
+				"Ele cava, constrói, planta, briga e carrega. Só faz exatamente o que você escreveu, inclusive os erros."
+				""
+				"&7Veja antes: PCI Finalizada.&r"
+			]
+			icon: {
+				id: "pneumaticcraft:programmer"
+			}
+			id: "4700000001010000"
+			rewards: [
+				{
+					id: "4700000003010001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4700000003010002"
+					item: { count: 32, id: "pneumaticcraft:programming_puzzle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4700000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Peças de encaixe com consequências"
+			tasks: [
+				{
+					id: "4700000002010001"
+					item: { count: 1, id: "pneumaticcraft:programmer" }
+					type: "item"
+				}
+				{
+					advancement: "pneumaticcraft:program_drone"
+					criterion: ""
+					id: "4700000002010002"
+					title: "Programar o primeiro drone"
+					type: "advancement"
+				}
+			]
+			title: "Programar um drone"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4700000001008000" "4700000001004000"]
+			description: [
+				"A &bBritadeira&r cava depressa enquanto tiver ar. Troque a broca, de ferro até netherita, e ela aprende modos novos: túnel, veio, plataforma."
+				""
+				"Barulhenta, pesada e absolutamente necessária."
+			]
+			hide_dependency_lines: true
+			id: "4700000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "4700000003011001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4700000003011002"
+					item: { count: 1, id: "pneumaticcraft:drill_bit_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Os vizinhos vão adorar"
+			tasks: [
+				{
+					id: "4700000002011001"
+					item: { count: 1, id: "pneumaticcraft:jackhammer" }
+					type: "item"
+				}
+			]
+			title: "Britadeira"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4700000001008000"]
+			description: [
+				"A &bBase do Elevador&r empurra uma plataforma para cima com ar. Ponha um &bChamador&r em cada andar e o castelo ganha botão."
+				""
+				"Se faltar pressão no meio do caminho, aproveite a vista."
+			]
+			hide_dependency_lines: true
+			id: "4700000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "4700000003012001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4700000003012002"
+					item: { count: 32, id: "minecraft:smooth_stone" }
+					type: "item"
+				}
+			]
+			subtitle: "Térreo: masmorra. Primeiro: trono."
+			tasks: [
+				{
+					count: 2L
+					id: "4700000002012001"
+					item: { count: 1, id: "pneumaticcraft:elevator_base" }
+					type: "item"
+				}
+				{
+					id: "4700000002012002"
+					item: { count: 1, id: "pneumaticcraft:elevator_caller" }
+					type: "item"
+				}
+			]
+			title: "Elevador"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["470000000100C000"]
+			description: [
+				"Ferro Comprimido por fora, uma PCI por dentro. A armadura protege pouco sozinha: quem faz o serviço são as &bmelhorias&r postas na Estação de Carga."
+				""
+				"Rastreador de monstros no visor, correr e pular mais, e &bBotas a Jato&r que voam. Encha de ar antes de pular do telhado."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "pneumaticcraft:pneumatic_chestplate"
+			}
+			id: "4700000001013000"
+			rewards: [
+				{
+					id: "4700000003013001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4700000003013002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4700000003013003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A cabine abre pela frente"
+			tasks: [
+				{
+					advancement: "pneumaticcraft:pneumatic_armor"
+					criterion: ""
+					id: "4700000002013001"
+					title: "Vestir a Armadura Pneumática completa"
+					type: "advancement"
+				}
+			]
+			title: "Armadura Pneumática"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4700000001008000"]
+			description: [
+				"A &bTorreta&r é uma minigun num pé de plástico. Dê munição, escreva na janela o que ela deve odiar e volte a dormir."
+				""
+				"&7Dica: o filtro de alvos importa. Escreva só monstros, a menos que o vizinho mereça.&r"
+			]
+			hide_dependency_lines: true
+			id: "4700000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4700000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4700000003014002"
+					item: { count: 2, id: "pneumaticcraft:gun_ammo" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma minigun com emprego fixo"
+			tasks: [
+				{
+					id: "4700000002014001"
+					item: { count: 1, id: "pneumaticcraft:sentry_turret" }
+					type: "item"
+				}
+			]
+			title: "Torreta Sentinela"
+			x: 21.0d
+			y: 0.0d
+		}
+	]
+	title: "PneumaticCraft"
+}

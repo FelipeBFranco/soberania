@@ -61,18 +61,23 @@ public final class VassalSoul {
             existence.setPermanentOwner(vassal.owner());
             existence.markDirty();
         }
+        teach(entity, soul, vassal.name());
+        data.putBoolean(APPLIED, true);
+        return true;
+    }
+
+    /** Gives back every skill of a captured soul that the entity does not have yet. */
+    public static void teach(LivingEntity entity, CompoundTag soul, String name) {
         Skills skills = SkillAPI.getSkillsFrom(entity);
         for (CompoundTag tag : skillTags(soul)) {
             try {
                 ManasSkillInstance skill = ManasSkillInstance.fromNBT(tag);
                 if (skills.getSkill(skill.getSkillId()).isEmpty()) skills.learnSkill(skill);
             } catch (RuntimeException e) {
-                SoberaniaBridge.LOG.warn("Skill do vassalo {} não pôde ser restaurada: {}", vassal.name(), tag, e);
+                SoberaniaBridge.LOG.warn("Skill de {} não pôde ser restaurada: {}", name, tag, e);
             }
         }
         skills.markDirty();
-        data.putBoolean(APPLIED, true);
-        return true;
     }
 
     /** The vassal's sheet, shown when the Seal is used on it. */

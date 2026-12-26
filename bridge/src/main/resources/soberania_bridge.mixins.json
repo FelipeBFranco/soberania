@@ -8,11 +8,13 @@
     "ArchitecturyEventFactoryMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",
+    "MobMixin",
     "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"
   ],
   "client": [
+    "EntityRenderDispatcherMixin",
     "PlayerRendererMixin"
   ],
   "server": [

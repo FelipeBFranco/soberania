@@ -81,6 +81,9 @@ neoForge {
         }
     }
 
+    // The tests touch the game's data classes, never a running game.
+    addModdingDependenciesTo(sourceSets.test)
+
     mods {
         // define mod <-> source bindings
         // these are used to tell the game which sources are for which mod
@@ -162,6 +165,19 @@ publishing {
         }
     }
 }
+
+// The shadow legion without the game running: plain mains check its rules, and what it writes to the disk and to the network.
+['ShadowRulesTest', 'LegionDataTest'].each { name ->
+    var run = tasks.register("run${name}", JavaExec) {
+        group = 'verification'
+        classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+        mainClass = "io.github.felipebfranco.soberania.bridge.shadow.${name}"
+        // The game's classes write a log wherever they run.
+        workingDir = temporaryDir
+    }
+    tasks.named('check') { dependsOn run }
+}
+tasks.named('test') { failOnNoDiscoveredTests = false }
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation

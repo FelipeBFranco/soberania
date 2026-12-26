@@ -4,7 +4,12 @@ import io.github.felipebfranco.soberania.bridge.nations.NationCoin;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.world.item.Item;
 import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
+import io.github.felipebfranco.soberania.bridge.shadow.ShadowTamerSkill;
+import io.github.manasmods.manascore.skill.api.ManasSkill;
+import io.github.manasmods.manascore.skill.api.SkillAPI;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.neoforged.bus.api.IEventBus;
@@ -30,12 +35,28 @@ public final class SoberaniaContent {
     public static final DeferredHolder<Item, NationCoin.CoinItem> NATION_COIN = ITEMS.register("moeda_de_nacao",
         () -> new NationCoin.CoinItem(new Item.Properties()));
 
+    private static final DeferredRegister<ManasSkill> SKILLS = DeferredRegister.create(SkillAPI.getSkillRegistryKey(), "soberania");
+
+    public static final DeferredHolder<ManasSkill, ShadowTamerSkill> SHADOW_TAMER = SKILLS.register("domador_das_sombras", ShadowTamerSkill::new);
+
+    private static final DeferredRegister<SoundEvent> SOUNDS = DeferredRegister.create(Registries.SOUND_EVENT, SoberaniaBridge.MOD_ID);
+
+    public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_RISES = sound("sombra.surgir");
+    public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_RETURNS = sound("sombra.voltar");
+    public static final DeferredHolder<SoundEvent, SoundEvent> SHADOW_DIES = sound("sombra.morta");
+
     private SoberaniaContent() {}
+
+    private static DeferredHolder<SoundEvent, SoundEvent> sound(String name) {
+        return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, name)));
+    }
 
     static void register(IEventBus modBus) {
         ENTITIES.register(modBus);
         COMPONENTS.register(modBus);
         ITEMS.register(modBus);
+        SKILLS.register(modBus);
+        SOUNDS.register(modBus);
         modBus.addListener((EntityAttributeCreationEvent event) -> event.put(NPC.get(), SoberaniaNpc.attributes().build()));
     }
 }

@@ -11,6 +11,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.event.RenderLivingEvent;
 import net.neoforged.neoforge.client.event.RenderPlayerEvent;
 import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
@@ -61,12 +62,21 @@ public final class ClientEvents {
         ClientVassals.clear();
         ClientWaypoints.clear();
         DharmaWheels.clear();
+        ClientLegion.clear();
+        ShadowScenes.clear();
     }
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         ClientWaypoints.flush();
         DharmaWheels.tick();
+        ClientLegion.tick();
+        ShadowScenes.tick();
+    }
+
+    @SubscribeEvent
+    public static void onRenderLevel(RenderLevelStageEvent event) {
+        if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_ENTITIES) ShadowScenes.draw(event);
     }
 
     @SubscribeEvent

@@ -1,0 +1,22 @@
+{
+  "values": [
+    "minecraft:ender_dragon",
+    "soberania:npc",
+    {
+      "id": "minecolonies:citizen",
+      "required": false
+    },
+    {
+      "id": "minecolonies:visitor",
+      "required": false
+    },
+    {
+      "id": "minecolonies:mercenary",
+      "required": false
+    },
+    {
+      "id": "the_bumblezone:cosmic_crystal_entity",
+      "required": false
+    }
+  ]
+}

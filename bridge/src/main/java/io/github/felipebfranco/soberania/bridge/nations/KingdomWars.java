@@ -9,6 +9,7 @@ import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import io.github.felipebfranco.soberania.bridge.nations.core.Nation;
 import io.github.felipebfranco.soberania.bridge.nations.core.News;
+import io.github.felipebfranco.soberania.bridge.shadow.Legions;
 import net.minecraft.ChatFormatting;
 import net.minecraft.Util;
 import net.minecraft.commands.CommandSourceStack;
@@ -25,6 +26,7 @@ import net.minecraft.world.BossEvent;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.OwnableEntity;
 import net.minecraft.world.entity.vehicle.DismountHelper;
@@ -214,7 +216,8 @@ public final class KingdomWars {
     }
 
     private static @Nullable Object attacker(DamageSource source) {
-        return source.getEntity() instanceof OwnableEntity pet ? pet.getOwner() : source.getEntity();
+        Entity shadowOwner = Legions.ownerOrSelf(source.getEntity());
+        return shadowOwner instanceof OwnableEntity pet ? pet.getOwner() : shadowOwner;
     }
 
     private static void sendHome(ServerPlayer player, IColony colony) {

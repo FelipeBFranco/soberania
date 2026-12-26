@@ -1,8 +1,45 @@
 {
   "roda.gira": {
-    "sounds": ["soberania_bridge:roda/gira"]
+    "sounds": [
+      "soberania_bridge:roda/gira"
+    ]
   },
   "roda.completa": {
-    "sounds": ["soberania_bridge:roda/completa"]
+    "sounds": [
+      "soberania_bridge:roda/completa"
+    ]
+  },
+  "sombra.surgir": {
+    "subtitle": "soberania_bridge.legenda.sombra.surgir",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.dig",
+        "type": "event",
+        "volume": 0.6,
+        "pitch": 0.8
+      }
+    ]
+  },
+  "sombra.voltar": {
+    "subtitle": "soberania_bridge.legenda.sombra.voltar",
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_catalyst.bloom",
+        "type": "event",
+        "volume": 1.0,
+        "pitch": 0.6
+      }
+    ]
+  },
+  "sombra.morta": {
+    "subtitle": "soberania_bridge.legenda.sombra.morta",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_charge",
+        "type": "event",
+        "volume": 0.6,
+        "pitch": 0.7
+      }
+    ]
   }
 }

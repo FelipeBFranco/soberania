@@ -12,6 +12,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RenderLivingEvent;
+import net.neoforged.neoforge.client.event.RenderPlayerEvent;
 import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
 
 @EventBusSubscriber(modid = SoberaniaBridge.MOD_ID, value = Dist.CLIENT)
@@ -59,10 +60,17 @@ public final class ClientEvents {
     public static void onLoggingOut(ClientPlayerNetworkEvent.LoggingOut event) {
         ClientVassals.clear();
         ClientWaypoints.clear();
+        AdaptationRings.clear();
     }
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         ClientWaypoints.flush();
+        AdaptationRings.tick();
+    }
+
+    @SubscribeEvent
+    public static void onRenderPlayer(RenderPlayerEvent.Post event) {
+        AdaptationRings.draw(event);
     }
 }

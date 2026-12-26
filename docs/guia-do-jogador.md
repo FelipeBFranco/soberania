@@ -156,8 +156,17 @@ marca **[Mundo]**. Para ver todas, digite `/soberania mundo` ou pergunte ao rei,
 - **Cargas:** com tratado, o emissário fica. Ele leva 64 do que falta na terra dele e paga na **moeda de lá**, que só serve para
   comprar dele ou para trocar no cambista da Capital. O valor muda com a sorte da nação. A viagem leva dias, e às vezes há bandidos.
 - **Palavra tem peso:** cada nação lembra do que você fez. Aliar-se a uma incomoda as inimigas dela.
-- **Guerra:** nação com rancor pode atacar, com aviso no chat e chegada ao cair da noite. Só colônia já crescida é atacada, no máximo
-  uma vez a cada duas semanas do jogo. Os invasores arrombam portas, mas não quebram a construção.
+- **Ultimato:** ninguém ataca sem avisar. A nação com rancor manda um emissário com um preço em pratas e **três dias** de prazo.
+  Você pode **pagar** (duas semanas de trégua), **regatear** uma vez (só cede quem está em guerra, tem palavra, ou vê que você tem
+  aliados), **jurar lealdade** ou recusar.
+- **Vassalagem:** quem jura paga um tributo pequeno por semana e ganha comércio e proteção. Quebrar o juramento cria um inimigo.
+- **Cerco:** recusado o ultimato, o exército chega ao cair da noite do dia marcado. Só colônia já crescida é atacada, no máximo
+  uma vez a cada duas semanas do jogo. Aliados cortam o caminho de parte da tropa. Os invasores arrombam portas, mas não quebram a construção.
+- **Caravana:** quando há carga para levar ou para receber, um caravaneiro com duas lhamas vem até a Prefeitura.
+- **Posto de fronteira:** cada nação tem um, no lugar marcado em `/soberania mundo`. Ele aparece quando alguém chega perto pela
+  primeira vez. Levar a carga em pessoa, com tratado, paga um quarto a mais e não tem bandido no caminho.
+- **Trabalho:** emissários e guardas de posto pagam, na moeda deles, por caçar o que assombra as estradas. Um trabalho por
+  jogador, com cinco dias de prazo. O que um amigo caçar a até 32 blocos de você também conta.
 - **O tempo da sua colônia só corre com ela acordada.** Ninguém ataca quem está fora do jogo.
 
 ## Dragões

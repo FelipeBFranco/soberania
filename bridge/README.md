@@ -44,10 +44,12 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - Desligar: `nacoes.ligadas` e `nacoes.noticias_no_chat` em `config/soberania_bridge-common.toml`.
 - **Terra de colônia** (`compat/ColonyLand`): quem não pode construir numa colônia também não pode reivindicar os chunks dela no FTB Chunks.
 
-### Anel da Adaptabilidade
-- Quando a habilidade única Adaptabilidade (Tensura: More Skills) aprende um golpe, uma engrenagem de ferro com runas aparece atrás da cabeça do
-  jogador, gira um dente e some; a imunidade ao corte espiritual tem uma versão maior, com clarão e sino. Quem está a até 48 blocos vê.
-- `compat/AdaptabilityWatch` só lê os números que a habilidade guarda no jogador, e só é ligado se o mod existir. O desenho é de `arte/gerar_anel.py`.
+### Roda do dharma (Adaptabilidade)
+- Quem tem a habilidade única Adaptabilidade (Tensura: More Skills) carrega uma roda de oito raios sobre a cabeça, mais apagada se a habilidade
+  estiver desligada. A cada adaptação ela gira um raio e brilha; a imunidade ao corte espiritual dá um giro maior, com clarão. O giro é visto a até 48 blocos.
+- Não há sincronização própria de quem tem a roda: o ManasCore já manda as habilidades de um jogador a todos que o veem.
+- `compat/AdaptabilityWatch` só lê os números que a habilidade guarda no jogador, e só é ligado se o mod existir. As texturas são de `arte/gerar_roda.py`.
+- Teste: `/soberania roda` e `/soberania roda forte` (nível 2) mostram o giro sem mexer na habilidade.
 
 ### Vários jogadores
 - **Loja** (`npc/SoberaniaNpc`): cada cliente ganha um balcão próprio, sem fila.

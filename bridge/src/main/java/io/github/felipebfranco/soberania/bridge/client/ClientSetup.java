@@ -3,6 +3,8 @@ package io.github.felipebfranco.soberania.bridge.client;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.SoberaniaContent;
 import io.github.felipebfranco.soberania.bridge.nations.NationCoin;
+import net.minecraft.client.renderer.entity.player.PlayerRenderer;
+import net.minecraft.client.resources.PlayerSkin;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -21,8 +23,23 @@ public final class ClientSetup {
     }
 
     @SubscribeEvent
+    public static void onRegisterLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        event.registerLayerDefinition(DharmaWheels.MODEL, DharmaWheelModel::createLayer);
+    }
+
+    /** Also runs again when the resources are reloaded. */
+    @SubscribeEvent
+    public static void onAddLayers(EntityRenderersEvent.AddLayers event) {
+        DharmaWheelModel wheel = new DharmaWheelModel(event.getContext().bakeLayer(DharmaWheels.MODEL));
+        DharmaWheels.setHudWheel(wheel);
+        for (PlayerSkin.Model skin : event.getSkins()) {
+            if (event.getSkin(skin) instanceof PlayerRenderer renderer) renderer.addLayer(new DharmaWheelLayer(renderer, wheel));
+        }
+    }
+
+    @SubscribeEvent
     public static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
-        event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "adaptation"), AdaptationRings::drawHud);
+        event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "adaptation"), DharmaWheels::drawHud);
     }
 
     /** The coin is drawn in grey and takes the color of its nation. */

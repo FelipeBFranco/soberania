@@ -12,6 +12,9 @@
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"
   ],
+  "client": [
+    "PlayerRendererMixin"
+  ],
   "server": [
     "DedicatedServerMixin"
   ],

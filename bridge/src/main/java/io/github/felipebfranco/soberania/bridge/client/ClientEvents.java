@@ -60,17 +60,17 @@ public final class ClientEvents {
     public static void onLoggingOut(ClientPlayerNetworkEvent.LoggingOut event) {
         ClientVassals.clear();
         ClientWaypoints.clear();
-        AdaptationRings.clear();
+        DharmaWheels.clear();
     }
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         ClientWaypoints.flush();
-        AdaptationRings.tick();
+        DharmaWheels.tick();
     }
 
     @SubscribeEvent
     public static void onRenderPlayer(RenderPlayerEvent.Post event) {
-        AdaptationRings.draw(event);
+        DharmaWheels.drawFlash(event);
     }
 }

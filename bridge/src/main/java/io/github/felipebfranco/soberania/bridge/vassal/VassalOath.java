@@ -17,6 +17,7 @@ import io.github.manasmods.tensura.storage.ep.IExistence;
 import java.util.Map;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
+import net.minecraft.advancements.AdvancementHolder;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -43,6 +44,8 @@ public final class VassalOath {
     private static final ResourceLocation RECRUIT_COST = ResourceLocation.fromNamespaceAndPath("tensura", "low_quality_magic_crystal");
     /** Creatures that never become citizens (mounts such as dragons): the oath would remove them from the world. Filled by datapack. */
     public static final TagKey<EntityType<?>> NO_OATH = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("soberania", "nao_jura_vassalagem"));
+
+    private static final ResourceLocation OATH_ADVANCEMENT = ResourceLocation.fromNamespaceAndPath("soberania", "suditos/juramento");
 
     private VassalOath() {}
 
@@ -130,6 +133,7 @@ public final class VassalOath {
         target.discard();
         if (!player.isCreative()) seal.shrink(1);
 
+        markOath(player);
         player.sendSystemMessage(Component.literal(name + " (" + race + ", classe " + profile.rank.name()
             + ") jurou lealdade e partiu para a Taverna de " + colony.getName() + ".").withStyle(ChatFormatting.GOLD));
         SoberaniaBridge.LOG.info("vassalagem: {} → {} ({}, EP {}, {}) colônia {}; skills {}", player.getGameProfile().getName(), name, race,
@@ -142,8 +146,15 @@ public final class VassalOath {
     private static Component showSoul(ServerPlayer player, AbstractEntityCitizen citizen) {
         Vassal vassal = VassalRegistry.get(player.server).get(VassalHolder.vassalIdOf(citizen.getCivilianData()));
         if (vassal == null) return Component.literal("Este cidadão não jurou vassalagem.");
+        if (player.getUUID().equals(vassal.owner())) markOath(player); // oaths sworn before the advancement existed
         VassalSoul.describe(vassal).forEach(player::sendSystemMessage);
         return null;
+    }
+
+    /** Completes the quest of the first oath. The advancement comes from the pack datapack, so it may be absent. */
+    private static void markOath(ServerPlayer player) {
+        AdvancementHolder oath = player.server.getAdvancements().get(OATH_ADVANCEMENT);
+        if (oath != null) player.getAdvancements().award(oath, "jurou");
     }
 
     @Nullable

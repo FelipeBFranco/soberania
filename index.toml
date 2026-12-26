@@ -161,6 +161,10 @@ file = "config/mysticalagriculture-common.toml"
 hash = "fe8c63b529b6e3490588a843ceaa72e764bc3aad9a0523023961efb31cf508b9"
 
 [[files]]
+file = "config/neovitae/materials.json"
+hash = "008dfaae51963b94150cc0d5cb8e3904f9224f448cbebf1dae8dc8ea78f311c8"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/ad_astra/entity_existence/corrupted_lunarian.json"
 hash = "c9828ca7f593f2dab5e7afc57ec3bc0e903ce5f48618d6a5964658acbb4cc1d4"
 

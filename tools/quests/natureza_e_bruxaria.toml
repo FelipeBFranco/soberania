@@ -1,0 +1,354 @@
+titulo = "Natureza e bruxaria"
+grupo = "pilares"
+icone = "hexerei:mixing_cauldron"
+ordem = 43
+prefixo = "4C"
+era = 2
+laterais = "texto"
+modo = "flexible"
+
+# Três ofícios de quem pisa na terra: Hexerei (caldeirão e vassoura), Nature's Aura (a força do lugar) e Roots Classic (pilão e cajado).
+
+# ─── Bruxaria (Hexerei) ──────────────────────────────────────────────────────
+
+[[q]]
+nome = "salvia"
+ramo = "Bruxaria"
+titulo = "Sálvia no mato"
+sub = "Toda bruxa começa capinando"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "Quebre mato até aparecer a &bSemente de Sálvia&r e plante. É a erva de limpeza das bruxas, e também o ingrediente do livro delas.",
+  "",
+  "Com um livro, couro e uma vela, a semente vira o &bLivro das Sombras&r. Abra sobre um altar para virar as páginas: ele explica cada planta, bicho e ferramenta do &bHexerei&r.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item hexerei:sage 8", "item hexerei:book_of_shadows"]
+sem_receita = "a sálvia vem da plantação"
+premios = ["xp 50", "item minecraft:candle 4"]
+
+[[q]]
+nome = "pantano"
+ramo = "Bruxaria"
+titulo = "Vizinhança suspeita"
+sub = "Pântano com salgueiro"
+texto = [
+  "Salgueiros crescem em pântanos, e mandrágora, beladona e artemísia crescem perto deles. Cinco gravetos e folhas fazem uma &bVara de Rabdomante&r, que aponta o caminho.",
+  "",
+  "&eAgache e use&r para escolher entre pântano e selva; use de novo para procurar. Colha as flores maduras com o botão direito, como bagas.",
+  "",
+  "&7Dica: leve mudas de salgueiro para casa. E cabanas de bruxa têm bruxa dentro, por coerência.&r",
+]
+depende = ["salvia"]
+tarefas = ["item hexerei:willow_log 16", "item hexerei:mandrake_root 4"]
+sem_receita = "colha no pântano"
+premios = ["xp 60", "item minecraft:lily_pad 8"]
+
+[[q]]
+nome = "caldeirao"
+ramo = "Bruxaria"
+titulo = "Caldeirão de Mistura"
+sub = "Mexa, não sacuda"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Um caldeirão comum, ferro, duas tochas e um &bCristal Mágico de Baixa Qualidade&r, tirado de monstro. É a bancada, o fogão e a adega da bruxa.",
+  "",
+  "Encha com até dois baldes de líquido e jogue os itens por cima, ou use a tela. Algumas receitas querem &efogo, lava ou magma&r embaixo.",
+  "",
+  "&7Dica: aquecido, ele também faz poções em lote. Com água e duas verrugas do Nether já sai a base.&r",
+]
+depende = ["salvia"]
+tarefas = ["item hexerei:mixing_cauldron"]
+premios = ["xp 75", "item minecraft:water_bucket", "item minecraft:magma_block 4"]
+
+[[q]]
+nome = "casa_limpa"
+ramo = "Bruxaria"
+titulo = "Casa sem visitas"
+sub = "Quarenta e oito blocos de sossego"
+texto = [
+  "Amarre oito folhas de sálvia com linha, seque o maço no &bVaral de Secagem&r e ponha no &bPrato de Queima de Sálvia&r, feito de ouro no caldeirão.",
+  "",
+  "Aceso, ele impede monstros de surgir num raio de &e48 blocos&r. Para uma vila com aldeões distraídos, vale mais que dez tochas por esquina.",
+  "",
+  "&7Dica: botão direito de mão vazia muda a fumaça. Um dos modos mostra o alcance no chão.&r",
+]
+depende = ["caldeirao"]
+tarefas = ["item hexerei:sage_burning_plate", "item hexerei:dried_sage_bundle"]
+premios = ["xp 100", "item minecraft:gold_ingot 8", "trouxa"]
+
+[[q]]
+nome = "corvo"
+ramo = "Bruxaria"
+titulo = "Exército de corvos"
+sub = "Eles roubam. Legalmente, são seus."
+texto = [
+  "Moa sementes de trigo, abóbora, melancia, beterraba e sálvia no &bPilão e Almofariz&r. A mistura domestica corvos, principalmente se for jogada no chão perto deles.",
+  "",
+  "Um corvo segue você, colhe a plantação, junta o que caiu ou &bbate a carteira de aldeões&r. A &bFlauta de Corvo&r dá ordem a vários de uma vez.",
+  "",
+  "&7Dica: deixe um corvo colhendo e outro coletando para uma Arca. É uma fazenda com penas.&r",
+]
+depende = ["caldeirao"]
+tarefas = ["item hexerei:seed_mixture", "marcar Domestiquei um corvo"]
+premios = ["xp 75", "item minecraft:melon_seeds 4", "item minecraft:pumpkin_seeds 4"]
+
+[[q]]
+nome = "sangue_de_bruxa"
+ramo = "Bruxaria"
+titulo = "Três pulinhos"
+sub = "Não é superstição, é receita"
+icone = "hexerei:blood_sigil"
+texto = [
+  "O &bSigilo de Sangue&r vai no espaço do canto do caldeirão. Depois é só &epular lá dentro&r três vezes: cada pulo tira um pouco do seu sangue, e três enchem uma garrafa.",
+  "",
+  "Recolha com uma garrafa vazia. Bruxas voam a sangue, e a próxima missão explica com o quê.",
+]
+depende = ["caldeirao"]
+tarefas = ["item hexerei:blood_sigil", "item hexerei:blood_bottle"]
+sem_receita = "garrafa vazia no caldeirão com sangue"
+premios = ["xp 60", "item minecraft:glass_bottle 4"]
+
+[[q]]
+nome = "vassoura"
+ramo = "Bruxaria"
+titulo = "Vassoura de Salgueiro"
+sub = "Habilitação categoria V"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "Troncos de salgueiro, ouro, mandrágora, trigo, uma garrafa de sangue e um &bSigilo Arcano&r, tudo num balde de água no caldeirão.",
+  "",
+  "Falta a &bEscova&r, que é o motor: trigo, mandrágora, artemísia e labaça-amarela no caldeirão, depois secar no varal. Ponha a vassoura no chão, &eagache e use&r para abrir os espaços e encaixar a escova.",
+  "",
+  "&7Dica: a escova gasta no voo e, quando acaba, a vassoura cai. Leve outra. Sério.&r",
+]
+depende = ["pantano", "sangue_de_bruxa", "era_2_ferro:sigilo"]
+tarefas = ["item hexerei:willow_broom", "item hexerei:broom_brush 2"]
+sem_receita = "caldeirão ou altar: veja no EMI"
+premios = ["xp 150", "item minecraft:hay_block 4", "bolsa"]
+
+[[q]]
+nome = "bagageiro"
+ramo = "Bruxaria"
+titulo = "Vassoura com bagageiro"
+sub = "Nove espaços e um apito"
+opcional = true
+texto = [
+  "Uma &bBolsa Pequena&r, feita no caldeirão com couro, linha e uma pepita de ouro, dá nove espaços à vassoura. É onde moram as escovas extras.",
+  "",
+  "Há bolsas maiores, ponteira que atravessa lava e outra que voa debaixo d'água. Escolha conforme o tipo de besteira que você pretende fazer.",
+]
+depende = ["vassoura"]
+tarefas = ["item hexerei:small_satchel"]
+premios = ["xp 75", "item minecraft:leather 16"]
+
+# ─── Aura natural ────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "folha_de_ouro"
+ramo = "Aura natural"
+titulo = "Árvore brilhante"
+sub = "Dinheiro dá em árvore, sim"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "O &bNature's Aura&r trabalha com a força que já está no lugar. Comece com uma &bFibra Brilhante&r, de folhas, pepitas de ouro e mato, e use nas folhas de uma árvore.",
+  "",
+  "Espere. A copa inteira vai ficando dourada, e quebrar as folhas maduras dá &bFolhas de ouro&r.",
+  "",
+  "&7Dica: não corte a árvore no meio do caminho. O ouro se espalha de folha em folha, com calma.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item naturesaura:gold_leaf 16"]
+sem_receita = "cai das folhas da árvore brilhante"
+premios = ["xp 50", "item minecraft:gold_nugget 32"]
+
+[[q]]
+nome = "ritual_da_floresta"
+ramo = "Aura natural"
+titulo = "Ritual da Floresta"
+sub = "Uma árvore por item. Peça desculpas."
+texto = [
+  "Moa folhas em &bPó de ouro&r e desenhe com ele no chão, com &bSuportes de madeira&r em volta segurando os ingredientes. O livro do mod mostra o desenho.",
+  "",
+  "Plante a muda certa no meio. Quando ela crescer, sozinha ou com farinha de osso, a árvore é consumida e deixa o item no lugar.",
+  "",
+  "&7Dica: não precisa usar todos os suportes, só um para cada ingrediente.&r",
+]
+depende = ["folha_de_ouro"]
+tarefas = ["item naturesaura:wood_stand 6", "item naturesaura:gold_powder 16"]
+premios = ["xp 60", "item minecraft:bone_meal 16"]
+
+[[q]]
+nome = "olho"
+ramo = "Aura natural"
+titulo = "Olho ambiental"
+sub = "Agora dá para ver o estrago"
+opcional = true
+texto = [
+  "Um olho de aranha, ouro e duas folhas douradas no ritual, com muda de carvalho. Guardado na barra rápida, o &bOlho ambiental&r mostra quanta aura há em volta.",
+  "",
+  "Barra pela metade é o normal. Abaixo disso, a terra começa a sofrer com o que você tira dela; acima, as plantações agradecem.",
+]
+depende = ["ritual_da_floresta"]
+tarefas = ["item naturesaura:eye"]
+sem_receita = "Ritual da Floresta"
+premios = ["xp 60", "item minecraft:oak_sapling 8"]
+
+[[q]]
+nome = "alegria"
+ramo = "Aura natural"
+titulo = "Token da alegria"
+sub = "Felicidade em madeira entalhada"
+texto = [
+  "Faça uma &bGarrafa e rolha&r e use no ar, ao sol, para guardar aura da Superfície. No ritual, com folha dourada, uma flor pequena, uma maçã, uma tocha e ferro, ela vira o &bToken da alegria&r.",
+  "",
+  "Também existem os do medo, da raiva e da tristeza. Cada máquina deste ofício pede o seu humor.",
+]
+depende = ["ritual_da_floresta"]
+tarefas = ["item naturesaura:token_joy"]
+sem_receita = "Ritual da Floresta"
+premios = ["xp 75", "item minecraft:apple 8"]
+
+[[q]]
+nome = "altar_natural"
+ramo = "Aura natural"
+titulo = "Altar natural"
+sub = "Uma bacia para o que não se vê"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Pedra, ouro, folha dourada e o Token da alegria no ritual dão o &bAltar natural&r. Ele fica no meio de uma base de madeira e tijolos de pedra, com colunas coroadas por &bTijolos de pedra dourada&r. O livro mostra em 3D.",
+  "",
+  "Montado, puxa aura do lugar sozinho. Ponha ferro em cima e espere: sai &bferro infuso&r, que as ferramentas e máquinas do ofício usam.",
+  "",
+  "&7Dica: o altar para antes de esgotar o terreno. As outras máquinas não têm a mesma educação.&r",
+]
+depende = ["alegria"]
+tarefas = ["item naturesaura:nature_altar", "item naturesaura:infused_iron 8"]
+sem_receita = "Ritual da Floresta e Altar natural"
+premios = ["xp 125", "item minecraft:iron_ingot 32", "trouxa"]
+
+[[q]]
+nome = "muda_antiga"
+ramo = "Aura natural"
+titulo = "Devolver o que tirou"
+sub = "Reflorestamento obrigatório"
+texto = [
+  "A &bMuda antiga&r nasce do ritual com muda de carvalho, dente-de-leão, papoula, sementes, cana e folha dourada. As folhas dela soltam aura no lugar até secarem.",
+  "",
+  "Plante algumas perto do altar. Outra saída é o &bAbsorvedor herbívoro&r, que come flores e funciona melhor com espécies variadas.",
+  "",
+  "&7Dica: as duas só funcionam na Superfície.&r",
+]
+depende = ["altar_natural"]
+tarefas = ["item naturesaura:ancient_sapling 2"]
+sem_receita = "Ritual da Floresta"
+premios = ["xp 75", "item minecraft:dandelion 8", "item minecraft:poppy 8"]
+
+[[q]]
+nome = "cache"
+ramo = "Aura natural"
+titulo = "Cache de aura"
+sub = "Bateria de clorofila"
+opcional = true
+texto = [
+  "Rocha e ferro infusos em volta de um balde dão o &bCache de aura&r. Encha no altar e leve com você.",
+  "",
+  "Com ele no inventário, &efique parado e agachado&r com uma ferramenta do botânico na mão e ela se conserta aos poucos.",
+]
+depende = ["altar_natural"]
+tarefas = ["item naturesaura:aura_cache"]
+sem_receita = "caldeirão ou altar: veja no EMI"
+premios = ["xp 75", "item minecraft:stone 32"]
+
+[[q]]
+nome = "oferenda"
+ramo = "Aura natural"
+titulo = "Oferenda aos deuses"
+sub = "Eles aceitam pagamento em ferro"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Cerque a &bMesa de oferendas&r com flores, como no livro. Deixe ferro infuso na tigela e jogue por perto um &bEspírito do chamado&r, feito de aura engarrafada, diamante, ferro infuso e ouro contaminado.",
+  "",
+  "Se os deuses estiverem de bom humor, chove &bbarra dos céus&r. Com ouro contaminado na tigela, chove o dobro.",
+  "",
+  "Dela saem o Catalisador de transmutação e o &bAltar do nascimento&r, que cria animais a partir de aura.",
+]
+depende = ["altar_natural"]
+tarefas = ["item naturesaura:offering_table", "item naturesaura:sky_ingot"]
+sem_receita = "Oferenda aos deuses"
+premios = ["xp 150", "item minecraft:diamond 2", "dadiva"]
+
+# ─── Raízes (Roots Classic) ──────────────────────────────────────────────────
+
+[[q]]
+nome = "raiz_antiga"
+ramo = "Raízes"
+titulo = "Raiz Antiga"
+sub = "Uma em quarenta, e paciência"
+forma = "gear"
+tamanho = 1.5
+texto = [
+  "De vez em quando, mato alto solta uma &bRaiz Antiga&r. Com pedra e sementes de trigo ela vira a &bTabuleta Rúnica&r, o guia do &bRoots Classic&r.",
+  "",
+  "Aqui não há máquina nem sigilo. É pilão, flor e um graveto que sabe demais. Boa escola para quem quer magia sem montar fábrica.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item rootsclassic:old_root 4", "item rootsclassic:runic_tablet"]
+sem_receita = "cai do mato alto"
+premios = ["xp 50", "item minecraft:wheat_seeds 16"]
+
+[[q]]
+nome = "almofariz"
+ramo = "Raízes"
+titulo = "Moer feitiço"
+sub = "Rende uma porção"
+texto = [
+  "Faça o &bAlmofariz&r de pedra e o &bPilão&r de diorito. Ponha uma Raiz Antiga, depois os ingredientes do feitiço que a Tabuleta ensina, e amasse.",
+  "",
+  "Sai &bPó de Feitiço&r. Girassol queima mortos-vivos, lilás faz a lavoura crescer, margarida acelera fornalhas. O botânico do reino vai olhar para você com outros olhos.",
+]
+depende = ["raiz_antiga"]
+tarefas = ["item rootsclassic:mortar", "item rootsclassic:pestle", "item rootsclassic:spell_powder"]
+premios = ["xp 60", "item minecraft:sunflower 4"]
+
+[[q]]
+nome = "cajado"
+ramo = "Raízes"
+titulo = "Imbuidor"
+sub = "Um graveto com carreira"
+forma = "hexagon"
+tamanho = 1.25
+texto = [
+  "O &bImbuidor&r passa o pó para um graveto e devolve um &bCajado&r. &eSegure o botão direito&r por um segundo e solte para lançar.",
+  "",
+  "O cajado tem cargas contadas e some no fim. Redstone na mistura dá mais usos, pedra luminosa dá mais força e pólvora aumenta a área.",
+  "",
+  "&7Dica: raiz não aceita modificador. Use um Ramo Verdejante, que cai de plantação madura, para um; Bulbo Infernal, para dois.&r",
+]
+depende = ["almofariz"]
+tarefas = ["item rootsclassic:imbuer", "item rootsclassic:staff"]
+sem_receita = "graveto e pó no Imbuidor"
+premios = ["xp 100", "item minecraft:redstone 16", "item minecraft:glowstone_dust 16"]
+
+[[q]]
+nome = "altar_de_conjuracao"
+ramo = "Raízes"
+titulo = "Altar de Conjuração"
+sub = "Pedras em pé, incenso aceso"
+opcional = true
+texto = [
+  "Pedra, um bloco de ouro, uma papoula e dois &bRamos Verdejantes&r fazem o altar. Em volta vão as &bPedras Verticais&r e os &bBraseiros&r com incenso.",
+  "",
+  "Com ele se fazem as ferramentas vivas, que se consertam sozinhas, a armadura silvestre e pedras que empurram, puxam ou aceleram o que passar perto.",
+  "",
+  "&7Dica: cada ritual tem seu desenho de pedras na Tabuleta.&r",
+]
+depende = ["cajado"]
+tarefas = ["item rootsclassic:altar", "item rootsclassic:brazier 2", "item rootsclassic:mundane_standing_stone 4"]
+premios = ["xp 125", "item minecraft:lapis_block 2", "trouxa"]

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "bookofdragons:gronckle", "required": false },
+    { "id": "bookofdragons:deadlynadder", "required": false },
+    { "id": "bookofdragons:hideous_zippleback", "required": false },
+    { "id": "bookofdragons:whispering_death", "required": false },
+    { "id": "bookofdragons:monstrousnightmare", "required": false },
+    { "id": "bookofdragons:skrill", "required": false },
+    { "id": "bookofdragons:nightfury", "required": false }
+  ]
+}

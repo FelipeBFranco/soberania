@@ -21,6 +21,10 @@ file = "config/astralsorcery.toml"
 hash = "48393ea5bbaf1e44ea2aefd32fd6fd8117e2ffda09b8a8aa4bc1185b05ece5da"
 
 [[files]]
+file = "config/bookofdragons-common.toml"
+hash = "b1273f1ce3a731fccc1fcc1094bb61c6f7d5e337e1517161156f1731b9c64a80"
+
+[[files]]
 file = "config/chloride-client.toml"
 hash = "18ec050d9a911f6205d7f2c4bc84a75b38740fa4b3a48f08433816507c0e8b92"
 
@@ -30,7 +34,7 @@ hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "551c81015bdedb29ba5d186418038a35bc75035796876dc8d30e2cddfe238877"
+hash = "5e4394ecc1dc134ae10e43a373fcd4f9b8fdf50f4d93406d9e665ffa01d0d972"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -113,6 +117,10 @@ file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "9258e7871c06e9ebc2120f399caa6c254cfc56054d687c920d1420d24de52988"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/dragoes.snbt"
+hash = "3ef85710758e9dd1dc04510695bc0d1863499b10ea80311f71417115f7e4c388"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
 hash = "92e146ae09eb8fc0610b9adbb6625630fe33a43193828041c5f6835a564e22f5"
 
@@ -146,7 +154,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "4427f88916254ff9fad65bbbe4eb66789b28e57b15004577ddd0733389e5a74d"
+hash = "f6ec8313f0f7fb68714747338f95f3a732b4e87154b51f739c1194445fb8d936"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -615,6 +623,46 @@ hash = "a5444adddde35c0f631c06af495774875c4e0ef13bf97de63694cbfaf1afdf38"
 [[files]]
 file = "config/openloader/packs/soberania-data/data/biomeswevegone/entity_existence/oddion.json"
 hash = "cd6a11c12e23be6ae4b0defbf5547bad51c455a3eb5622fb87fece6b40fba7c2"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/deadlynadder.json"
+hash = "1e39aec9b27c94530d147a0dbd044e3d6bacf786cf56dbe077731dfb4a8dedaf"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/gronckle.json"
+hash = "05c21fe9f6edcdc2fdd37840aa0c53acd00138f0f12b04861c625036123bcac3"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/hideous_zippleback.json"
+hash = "c9b6d2945aeebc6c3729d401716d2a8bbab2328db709504c589e19cd184d7c0d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/hobgobbler.json"
+hash = "7f72516182db50ee0da3e9463b48068f050b0e90a3cf9dea6a8e7045b66172fd"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/monstrousnightmare.json"
+hash = "1ddc194c70ac7009b1908a7e73e2ffcfc76902557862c5059a99a95bb359915f"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/nightfury.json"
+hash = "c998c8f61f36c2530b864fbb025767f8e8418ca3f8fedc6ad5d448eb2234b5a5"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/skrill.json"
+hash = "f9966c7733414f9fe41ec2b0112c8ce2200196818f691d1e8087c7bdf2514b80"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/speed_stinger.json"
+hash = "01a59de04f1a747ed43316e224aa8226005af10cfdd20c15a3692874110caf1d"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/terrible_terror.json"
+hash = "c51755fff58ef440548ee3dfb907dadb63c76c36875920bfeaa65a4965e64f8a"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/bookofdragons/entity_existence/whispering_death.json"
+hash = "7e8fcd93ef4582dcc0873deaaaf3760549811358e1bc8c5c48df2082fe0c3ad9"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/c/tags/block/ores/silver.json"
@@ -2618,7 +2666,15 @@ hash = "149f915a0ebb5b9e02788d947d54c0a29e7dab638e830741db11d97b7157de0b"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/tags/entity_type/nao_jura_vassalagem.json"
-hash = "748304172747a4f9395cb3002445ad580edbefe061b644183030d7ff226e7651"
+hash = "77431f8ec7a12c814fa43265f327c29d67d3f4a76ee63358c90560e84f076e23"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/tensura/tags/entity_type/can_be_named.json"
+hash = "4728fcda5465b8b1d22010aa128a32f34e36ef2a40c650b7fb9f8c81dfa73154"
+
+[[files]]
+file = "config/openloader/packs/soberania-data/data/tensura/tags/entity_type/no_mind_control.json"
+hash = "bfbd957e8bccd5bf7a0acc6d343e72867641831e63ae865c4509ef1215644c80"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/tensura/tags/worldgen/biome/aqua_frog_spawn.json"
@@ -5882,7 +5938,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "65816bdc84b39c1cc9755dff4c5d3a20f4acb585aa92f2f762572adc624927de"
+hash = "568adc0212f754e9a3f60ff7ef30afc5068c476a865f53b5b5f2ce78e7f0f083"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -6294,6 +6350,11 @@ metafile = true
 [[files]]
 file = "mods/blueflame.pw.toml"
 hash = "21431b82e71182125ee81eeea652ba6386aabfefa4e9a1412165ba2168ba0fb0"
+metafile = true
+
+[[files]]
+file = "mods/book-of-dragons.pw.toml"
+hash = "24ad96ad6cac263e71da83bacd6d7ac531f197fb98b5170b8fb86f7752ee7425"
 metafile = true
 
 [[files]]
@@ -6794,6 +6855,11 @@ metafile = true
 [[files]]
 file = "mods/fastworkbench.pw.toml"
 hash = "0d13e70b59a7f4623237f6b03e22368235d123030f36f18312fd20a8f7d2e459"
+metafile = true
+
+[[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "da5b924e93e4a2c7c142c2ebb836d8ea1bee4ec8e013cfdce407b755a32cd14e"
 metafile = true
 
 [[files]]
@@ -7908,7 +7974,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "aea947ef31ddd913b52c43db6e251060ed559627776965a678b2df0abc2381c6"
+hash = "dd714017680b21f01848144a90976e3679aa5d82537ff90d7a5d8d788c79dcf2"
 metafile = true
 
 [[files]]

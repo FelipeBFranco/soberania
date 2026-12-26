@@ -1,0 +1,12 @@
+{
+  "type": "bookofdragons:nightfury",
+  "abilities": [
+    "tensura:dragon_eye",
+    "tensura:dragon_ear"
+  ],
+  "spiritualHealth": 1000,
+  "min_aura": 6000,
+  "max_aura": 9000,
+  "min_magicule": 16000,
+  "max_magicule": 22000
+}

@@ -1,0 +1,13 @@
+{
+  "type": "bookofdragons:terrible_terror",
+  "abilities": [
+    "tensura:dragon_eye",
+    "tensura:dragon_ear",
+    "tensura:flame_attack_resistance"
+  ],
+  "spiritualHealth": 80,
+  "min_aura": 300,
+  "max_aura": 600,
+  "min_magicule": 800,
+  "max_magicule": 1800
+}

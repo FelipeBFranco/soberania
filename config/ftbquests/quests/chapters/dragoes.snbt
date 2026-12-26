@@ -1,0 +1,499 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragoes"
+	group: "0A000000000000E2"
+	icon: {
+		id: "bookofdragons:book_of_dragons"
+	}
+	id: "2500000000000000"
+	order_index: 60
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Existem duas famílias de dragão neste mundo. Uns são &bferas de guerra&r: enormes, territoriais, destroem o que veem. Outros são &bbichos inteligentes&r, com humor, medo e memória. Este capítulo é sobre os segundos."
+				""
+				"Chegue perto o bastante para reconhecer um. Perto o bastante para fugir também."
+				""
+				"&7Dica: as espécies aparecem conforme os dias do mundo passam. As mais perigosas só vêm mais tarde.&r"
+			]
+			id: "2500000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2500000003001002"
+					item: { count: 16, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "E ela já viu você"
+			tasks: [
+				{
+					advancement: "bookofdragons:we_have_dragons"
+					criterion: ""
+					id: "2500000002001001"
+					type: "advancement"
+				}
+			]
+			title: "Tem coisa no céu"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000001001000"]
+			description: [
+				"De vez em quando um &bmercante de dragões&r acampa por perto; o jogo avisa quando ele chega. Negocie com ele."
+				""
+				"É dele que sai o livro com as fichas de cada espécie. Quem quer domar sem ler o livro costuma terminar na ficha, como exemplo."
+			]
+			id: "2500000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2500000003002002"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			subtitle: "Vende livro, não vende juízo"
+			tasks: [
+				{
+					advancement: "bookofdragons:meet_hooligan"
+					criterion: ""
+					id: "2500000002002001"
+					type: "advancement"
+				}
+			]
+			title: "O homem do norte"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2500000001002000"]
+			description: [
+				"Abra o livro. Cada página se completa quando você observa a espécie de verdade: o que ela come, do que tem medo, a que horas acorda."
+				""
+				"É a mesma lição da colônia: quem conhece o próprio povo governa melhor."
+			]
+			id: "2500000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2500000003003002"
+					item: { count: 3, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "Página um: não corra"
+			tasks: [
+				{
+					advancement: "bookofdragons:root"
+					criterion: ""
+					id: "2500000002003001"
+					type: "advancement"
+				}
+			]
+			title: "Leitura obrigatória"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2500000001001000"]
+			description: [
+				"Dragão deste tipo não se doma na pancada. Guarde a arma, tire a armadura e chegue devagar. Ele mostra o que quer: um peixe, uma brincadeira, uma presa."
+				""
+				"Atenda a um pedido."
+				""
+				"&7Dica: comece por um pequeno ou por um que passa o dia dormindo. Os orgulhosos ficam para depois.&r"
+			]
+			hide_dependency_lines: true
+			id: "2500000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2500000003004002"
+					item: { count: 16, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele pede, você entrega, ninguém morre"
+			tasks: [
+				{
+					advancement: "bookofdragons:sworn_you_had_teeth"
+					criterion: ""
+					id: "2500000002004001"
+					type: "advancement"
+				}
+			]
+			title: "Escute o bicho"
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000001004000"]
+			description: [
+				"Siga atendendo aos pedidos até ele aceitar você."
+				""
+				"&bDragão não jura vassalagem.&r O Selo se recusa: ele é companheiro, não cidadão da Taverna. Os guardas da colônia, por outro lado, reconhecem o dono e deixam o seu em paz."
+				""
+				"&7Dica: domado, ele não morre; cai ferido e se recupera. Mesmo assim, não abuse.&r"
+			]
+			id: "2500000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					existence: "MAX_EP"
+					id: "2500000003005002"
+					type: "tensura_ftb:existence_value"
+					value: 500
+				}
+				{
+					id: "2500000003005003"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Alimentar duas vezes por dia"
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_tamer"
+					criterion: ""
+					id: "2500000002005001"
+					type: "advancement"
+				}
+			]
+			title: "Meu primeiro dragão"
+			x: 3.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2500000001005000"]
+			description: [
+				"Vincule o seu dragão a um &bApito&r ou a um &bCajado&r. O apito chama um; o cajado comanda vários."
+				""
+				"&7Dica: o apito só funciona ao ar livre e no mundo principal. Não conte com ele dentro da mina.&r"
+			]
+			id: "2500000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003006001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2500000003006002"
+					item: { count: 1, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			subtitle: "Dois ossos e uma pepita"
+			tasks: [
+				{
+					advancement: "bookofdragons:i_alone_control"
+					criterion: ""
+					id: "2500000002006001"
+					type: "advancement"
+				}
+			]
+			title: "Vem cá"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2500000001005000"]
+			description: [
+				"O vínculo cresce com o tempo que vocês passam juntos: voar, caçar, cuidar. Cada faixa destrava alguma coisa."
+				""
+				"Um reino que tem um dragão por gosto, e não por corrente, é outra conversa na mesa de negociação."
+			]
+			id: "2500000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003007001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					existence: "MAX_EP"
+					id: "2500000003007002"
+					type: "tensura_ftb:existence_value"
+					value: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2500000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mil pontos de amizade não se compram"
+			tasks: [
+				{
+					advancement: "bookofdragons:true_bond"
+					criterion: ""
+					id: "2500000002007001"
+					type: "advancement"
+				}
+			]
+			title: "Laço de verdade"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2500000001005000" "0C00000001001000"]
+			description: [
+				"Só as espécies grandes levam gente. A primeira montaria é um rodeio: fique em cima até ele parar de se sacudir. Depois, uma &bsela&r."
+				""
+				"&7Dica: as teclas do voo ficam nas setas: cima usa a segunda habilidade, direita agarra, baixo duas vezes desmonta, esquerda abre o alforje. O sopro é o botão esquerdo.&r"
+			]
+			hide_dependency_lines: true
+			id: "2500000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003008001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2500000003008002"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Oito segundos parecem oito anos"
+			tasks: [
+				{
+					advancement: "bookofdragons:dragon_rider"
+					criterion: ""
+					id: "2500000002008001"
+					type: "advancement"
+				}
+			]
+			title: "Aguente firme"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2500000001008000"]
+			description: [
+				"Decole. Dê uma volta sobre a colônia e veja de cima o que está faltando: estrada, luz, muro."
+				""
+				"&6Atenção:&r voo rápido para terreno novo obriga o jogo a gerar mapa sem parar. Se travar, voe mais devagar ou pré-gere a região com o Chunky."
+			]
+			id: "2500000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "2500000003009001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2500000003009002"
+					item: { count: 16, id: "minecraft:lantern" }
+					type: "item"
+				}
+			]
+			subtitle: "De longe até a Prefeitura parece organizada"
+			tasks: [
+				{
+					advancement: "bookofdragons:nice_and_slow"
+					criterion: ""
+					id: "2500000002009001"
+					type: "advancement"
+				}
+			]
+			title: "O reino visto de cima"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2500000001009000"]
+			description: [
+				"Faça uma manobra no ar montado nele."
+				""
+				"Serve para desviar de flecha, de sopro e de vizinho ofendido."
+			]
+			id: "250000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "250000000300A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "250000000300A002"
+					item: { count: 16, id: "minecraft:firework_rocket" }
+					type: "item"
+				}
+			]
+			subtitle: "Tente não olhar para baixo"
+			tasks: [
+				{
+					advancement: "bookofdragons:position_four"
+					criterion: ""
+					id: "250000000200A001"
+					type: "advancement"
+				}
+			]
+			title: "Barriga para cima"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2500000001001000"]
+			description: [
+				"Penhascos, cavernas, clareiras e pântanos escondem &bninhos&r. Encontre um e entre."
+				""
+				"Ninho é a casa de alguém. Entre como visita, saia como visita."
+			]
+			hide_dependency_lines: true
+			id: "250000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "250000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "250000000300B002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Bata antes de entrar"
+			tasks: [
+				{
+					advancement: "bookofdragons:roost_discoverer"
+					criterion: ""
+					id: "250000000200B001"
+					type: "advancement"
+				}
+			]
+			title: "A casa deles"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["250000000100B000"]
+			description: [
+				"Junte uma escama de cada espécie. Não precisa matar ninguém: dragão solta escama de tempos em tempos, e a &btesoura&r recolhe."
+				""
+				"&7Dica: malha de escama não pega fogo. O Ferreiro da colônia vai querer ver isso.&r"
+			]
+			id: "250000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "250000000300C001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "250000000300C002"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Presente de dragão não se recusa"
+			tasks: [
+				{
+					advancement: "bookofdragons:scale_collector"
+					criterion: ""
+					id: "250000000200C001"
+					type: "advancement"
+				}
+			]
+			title: "Trocas de pele"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2500000001007000" "0C00000001009000"]
+			description: [
+				"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma."
+				""
+				"Conquiste a confiança dela. Vá de mãos vazias."
+				""
+				"&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r"
+			]
+			hide_dependency_lines: true
+			id: "250000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "250000000300D001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					existence: "MAX_EP"
+					id: "250000000300D002"
+					type: "tensura_ftb:existence_value"
+					value: 3000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "250000000300D003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Quando você ouve, já passou"
+			tasks: [
+				{
+					advancement: "bookofdragons:lightning_and_death"
+					criterion: ""
+					id: "250000000200D001"
+					type: "advancement"
+				}
+			]
+			title: "A sombra sem barulho"
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+	title: "Dragões"
+}

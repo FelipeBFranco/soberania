@@ -1,0 +1,8 @@
+{
+  "type": "bookofdragons:hobgobbler",
+  "spiritualHealth": 80,
+  "min_aura": 200,
+  "max_aura": 400,
+  "min_magicule": 800,
+  "max_magicule": 1500
+}

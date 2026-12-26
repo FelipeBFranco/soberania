@@ -1,0 +1,14 @@
+name = "Book of Dragons"
+filename = "bookofdragons-1.4.2-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9692290
+project-id = 1413424

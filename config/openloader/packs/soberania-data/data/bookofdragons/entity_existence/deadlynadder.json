@@ -1,0 +1,13 @@
+{
+  "type": "bookofdragons:deadlynadder",
+  "abilities": [
+    "tensura:dragon_eye",
+    "tensura:dragon_ear",
+    "tensura:flame_attack_resistance"
+  ],
+  "spiritualHealth": 400,
+  "min_aura": 2500,
+  "max_aura": 4000,
+  "min_magicule": 6000,
+  "max_magicule": 9000
+}

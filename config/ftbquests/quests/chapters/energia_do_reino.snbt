@@ -1,0 +1,910 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "energia_do_reino"
+	group: "0A000000000000E2"
+	icon: {
+		id: "powah:crystal_niotic"
+	}
+	id: "4200000000000000"
+	order_index: 25
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Sete lingotes de cobre, uma fornalha e um bloco de redstone. O &bGerador de Cobre&r queima carvão, lenha, o que você tiver, e devolve energia aos blocos encostados nele."
+				""
+				"É pouco, e é tudo de que a primeira máquina do reino precisa. Cada gerador seguinte leva o anterior dentro, então nada aqui vira lixo."
+				""
+				"&7Dica: encoste um Tubo de Energia do Pipez e leve a luz para onde quiser.&r"
+			]
+			hide_dependency_lines: true
+			id: "4200000001001000"
+			rewards: [
+				{
+					id: "4200000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4200000003001002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Uma fornalha com ambição"
+			tasks: [
+				{
+					id: "4200000002001001"
+					item: { count: 1, id: "generatorgalore:copper_generator" }
+					type: "item"
+				}
+			]
+			title: "Gerador de Cobre"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4200000001001000"]
+			description: [
+				"O &bGerador de Ferro&r nasce do de cobre e rende o dobro. O de &bOuro&r nasce do de ferro e dobra outra vez, gastando menos lenha."
+				""
+				"Se o gerador já está no chão e ligado, há &bMelhorias&r que se aplicam nele ali mesmo, sem desmontar a sala."
+			]
+			id: "4200000001002000"
+			rewards: [
+				{
+					id: "4200000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4200000003002002"
+					item: { count: 4, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "O dobro, e o dobro de novo"
+			tasks: [
+				{
+					id: "4200000002002001"
+					item: { count: 1, id: "generatorgalore:gold_generator" }
+					type: "item"
+				}
+			]
+			title: "Ferro, depois ouro"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4200000001002000"]
+			description: [
+				"Este come &bcomida&r. Quanto mais a comida enche a barriga, mais energia sai, e a colônia produz batata mais depressa do que o povo mastiga."
+				""
+				"É o destino honesto daquele baú de cenouras que ninguém admite ter plantado."
+			]
+			id: "4200000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4200000003003002"
+					item: { count: 32, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Sobrou bolo? Sobrou luz."
+			tasks: [
+				{
+					id: "4200000002003001"
+					item: { count: 1, id: "generatorgalore:culinary_generator" }
+					type: "item"
+				}
+			]
+			title: "Gerador Culinário"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4200000001002000"]
+			description: [
+				"Um gerador de &bDiamante&r cercado de &bObsidiana&r. Queima devagar e entrega oito vezes o que o de ferro entregava."
+				""
+				"Dele saem os ramos estranhos da família: o &bMagmático&r, que bebe lava, o de &bEncantamentos&r, que lê livros até o fim, e o de &bEnder&r."
+			]
+			id: "4200000001004000"
+			rewards: [
+				{
+					id: "4200000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4200000003004002"
+					item: { count: 16, id: "minecraft:obsidian" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Pesado, escuro e com fome moderada"
+			tasks: [
+				{
+					id: "4200000002004001"
+					item: { count: 1, id: "generatorgalore:obsidian_generator" }
+					type: "item"
+				}
+			]
+			title: "Gerador de Obsidiana"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4200000001004000"]
+			description: [
+				"Leve &blava&r por cano até ele e esqueça a carvoaria. O Nether tem um oceano inteiro disso, e ninguém lá pediu recibo."
+				""
+				"&7Dica: uma bomba no Nether e um tanque de ender resolvem o abastecimento da cidade.&r"
+			]
+			id: "4200000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4200000003005002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Lava no copo, por favor"
+			tasks: [
+				{
+					id: "4200000002005001"
+					item: { count: 1, id: "generatorgalore:magmatic_generator" }
+					type: "item"
+				}
+			]
+			title: "Gerador Magmático"
+			x: 0.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4200000001004000"]
+			description: [
+				"O topo da família come &bEstrelas do Nether&r, e uma só dura muito. A energia que sai dele faz os outros geradores parecerem velas de aniversário."
+				""
+				"Vale quando matar Wither virou rotina. Até lá, a estrela rende mais num Sinalizador."
+			]
+			id: "4200000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4200000003006002"
+					item: { count: 16, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003006003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Queimar troféu também é um jeito"
+			tasks: [
+				{
+					id: "4200000002006001"
+					item: { count: 1, id: "generatorgalore:netherstar_generator" }
+					type: "item"
+				}
+			]
+			title: "Gerador de Estrela do Nether"
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Carvão, argila e um &ebalde de lava&r viram &bPasta Dielétrica&r. Com ela se fazem hastes, capacitores e o &bInvólucro Dielétrico&r, que está dentro de tudo o que é do Powah."
+				""
+				"Pasta e um livro dão o manual do mod, em inglês, mas com figuras."
+			]
+			hide_dependency_lines: true
+			id: "4200000001007000"
+			rewards: [
+				{
+					id: "4200000003007001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4200000003007002"
+					item: { count: 32, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Barro, carvão e um balde de coragem"
+			tasks: [
+				{
+					count: 16L
+					id: "4200000002007001"
+					item: { count: 1, id: "powah:dielectric_paste" }
+					type: "item"
+				}
+				{
+					id: "4200000002007002"
+					item: { count: 1, id: "powah:dielectric_casing" }
+					type: "item"
+				}
+			]
+			title: "Pasta Dielétrica"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4200000001007000"]
+			description: [
+				"O &bGerador Térmico&r fica &eem cima&r de algo quente, como lava, e precisa de &eágua&r dentro para funcionar. Não gasta a lava. Só a água, aos poucos."
+				""
+				"É a primeira energia do reino que não pede lenha nem gente."
+			]
+			id: "4200000001008000"
+			rewards: [
+				{
+					id: "4200000003008001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4200000003008002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Sente em cima do calor e tome água"
+			tasks: [
+				{
+					id: "4200000002008001"
+					item: { count: 1, id: "powah:thermo_generator_starter" }
+					type: "item"
+				}
+			]
+			title: "Gerador Térmico"
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4200000001007000"]
+			description: [
+				"O &bPainel Solar&r rende enquanto vê o céu. Qualquer bloco em cima dele acaba com a festa."
+				""
+				"Cubra o telhado do Armazém, guarde a sobra numa &bCélula de Energia&r e a cidade atravessa a noite acesa."
+				""
+				"&7Dica: uma Lente de Ender aplicada no painel faz ele enxergar através dos blocos.&r"
+			]
+			id: "4200000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4200000003009002"
+					item: { count: 32, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			subtitle: "O patrão de folga à noite"
+			tasks: [
+				{
+					count: 4L
+					id: "4200000002009001"
+					item: { count: 1, id: "powah:solar_panel_starter" }
+					type: "item"
+				}
+			]
+			title: "Painel Solar"
+			x: 6.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4200000001007000"]
+			description: [
+				"Ferro, capacitores e um invólucro. A &bCélula de Energia&r guarda o que os geradores fazem de sobra e devolve quando a conta aperta."
+				""
+				"Reino sem reserva apaga no meio da invasão. Os níveis seguintes da célula reaproveitam a anterior."
+			]
+			id: "420000000100A000"
+			rewards: [
+				{
+					id: "420000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "420000000300A002"
+					item: { count: 4, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+			]
+			subtitle: "O celeiro da luz"
+			tasks: [
+				{
+					id: "420000000200A001"
+					item: { count: 1, id: "powah:energy_cell_starter" }
+					type: "item"
+				}
+			]
+			title: "Célula de Energia"
+			x: 8.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["420000000100A000" "0C00000001005000"]
+			description: [
+				"O coração do Powah pede um &6Sigilo Arcano&r. O &bOrbe&r não usa energia: quem usa são as &bHastes Energizantes&r em volta dele, a até quatro blocos de distância, cada uma sobre um cabo ou uma célula."
+				""
+				"Ponha os itens no Orbe e deixe as hastes atirarem. Mais hastes, mais depressa."
+				""
+				"&7Dica: a Chave Inglesa do mod, no modo de ligação, liga haste e Orbe à mão.&r"
+			]
+			id: "420000000100B000"
+			rewards: [
+				{
+					id: "420000000300B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "420000000300B002"
+					item: { count: 32, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "420000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "O raio aprendeu a ter pontaria"
+			tasks: [
+				{
+					id: "420000000200B001"
+					item: { count: 1, id: "powah:energizing_orb" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "420000000200B002"
+					item: { count: 1, id: "powah:energizing_rod_starter" }
+					type: "item"
+				}
+			]
+			title: "Orbe Energizante"
+			x: 8.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["420000000100B000"]
+			description: [
+				"Um lingote de &eferro&r e um de &eouro&r no Orbe, juntos. O raio faz a apresentação e sai &bAço Energizado&r."
+				""
+				"Com ele, geradores, painéis e células sobem para o nível &bEndurecido&r."
+			]
+			id: "420000000100C000"
+			rewards: [
+				{
+					id: "420000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "420000000300C002"
+					item: { count: 16, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Ferro e ouro, apresentados com violência"
+			tasks: [
+				{
+					count: 16L
+					id: "420000000200C001"
+					item: { count: 1, id: "powah:steel_energized" }
+					type: "item"
+				}
+			]
+			title: "Aço Energizado"
+			x: 8.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["420000000100C000"]
+			description: [
+				"O mesmo Orbe dá os cristais dos níveis seguintes. Vara de blaze vira cristal &bFlamejante&r, diamante vira &bNiótico&r, esmeralda vira &bVibrante&r."
+				""
+				"Cada um é um degrau inteiro de geradores e células. Deixe um baú alimentando o Orbe e vá cuidar da vida."
+			]
+			id: "420000000100D000"
+			rewards: [
+				{
+					id: "420000000300D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "420000000300D002"
+					item: { count: 8, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "420000000300D003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Blaze, diamante e esmeralda, nessa ordem"
+			tasks: [
+				{
+					count: 4L
+					id: "420000000200D001"
+					item: { count: 1, id: "powah:crystal_blazing" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "420000000200D002"
+					item: { count: 1, id: "powah:crystal_niotic" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "420000000200D003"
+					item: { count: 1, id: "powah:crystal_spirited" }
+					type: "item"
+				}
+			]
+			title: "Três cristais"
+			x: 7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4200000001007000"]
+			description: [
+				"Um minério verde que aparece fundo, em veios de um a cinco blocos. Os &bdensos&r ficam abaixo da camada 0, e picareta de ferro já basta."
+				""
+				"É o combustível do reator do Powah. Passe o minério pelo Orbe para tirar mais de cada bloco."
+			]
+			id: "420000000100E000"
+			rewards: [
+				{
+					id: "420000000300E001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "420000000300E002"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+			]
+			subtitle: "Brilha no escuro. Não lamba."
+			tasks: [
+				{
+					count: 16L
+					id: "420000000200E001"
+					item: { count: 1, id: "powah:uraninite" }
+					type: "item"
+				}
+			]
+			title: "Uraninita"
+			x: 9.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["420000000100E000" "420000000100C000"]
+			description: [
+				"Junte &e36 blocos de Reator&r do mesmo nível na mão e ponha um no chão, numa área livre de 3 por 3 com 4 de altura. Ele se ergue sozinho."
+				""
+				"Queima &bUraninita&r e pede refrigeração: água no tanque e, se quiser caprichar, &bGelo Seco&r. É a fonte que sustenta uma cidade inteira de máquinas."
+			]
+			id: "420000000100F000"
+			rewards: [
+				{
+					id: "420000000300F001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "420000000300F002"
+					item: { count: 16, id: "minecraft:blue_ice" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "420000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Trinta e seis blocos e nenhuma planta baixa"
+			tasks: [
+				{
+					count: 36L
+					id: "420000000200F001"
+					item: { count: 1, id: "powah:reactor_starter" }
+					type: "item"
+				}
+			]
+			title: "Reator do Powah"
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["420000000100D000"]
+			description: [
+				"Estrela do Nether, dois blocos de redstone e um &ebloco&r de Cristal Flamejante no Orbe. O raio demora e o resultado é o &bCristal de Nitro&r, topo da escada do Powah."
+				""
+				"Ponha mais hastes, e melhores, antes de tentar. Com as iniciais, dá tempo de plantar uma floresta."
+			]
+			id: "4200000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003010001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4200000003010002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "O último degrau tem estrela"
+			tasks: [
+				{
+					count: 4L
+					id: "4200000002010001"
+					item: { count: 1, id: "powah:crystal_nitro" }
+					type: "item"
+				}
+			]
+			title: "Cristal de Nitro"
+			x: 7.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"Um &bMedidor de energia&r no meio do cabo mostra quanto passa por ali. Um de cada lado da sala conta quem produz e quem só come."
+				""
+				"Todo reino descobre, cedo ou tarde, qual máquina estava roubando a luz da escola."
+			]
+			hide_dependency_lines: true
+			id: "4200000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003011001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4200000003011002"
+					item: { count: 4, id: "minecraft:comparator" }
+					type: "item"
+				}
+			]
+			subtitle: "O que não se mede, apaga"
+			tasks: [
+				{
+					id: "4200000002011001"
+					item: { count: 1, id: "energymeter:meter" }
+					type: "item"
+				}
+			]
+			title: "Medidor de energia"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"Desça até a &brocha-mãe&r. Deixe um bloco de ar em cima dela, uma &eobsidiana&r sobre o vão e jogue &eredstone&r no buraco. Agora dê um soco na obsidiana."
+				""
+				"A pancada prensa tudo e a redstone vira &bFlux&r. Às vezes a obsidiana não aguenta e vira pedregulho; leve algumas."
+				""
+				"&7Dica: um Bloco de Flux no lugar da rocha-mãe faz o mesmo serviço. Traga a oficina para casa.&r"
+			]
+			hide_dependency_lines: true
+			id: "4200000001012000"
+			rewards: [
+				{
+					id: "4200000003012001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4200000003012002"
+					item: { count: 8, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Redstone prensada contra o fundo do mundo"
+			tasks: [
+				{
+					count: 32L
+					id: "4200000002012001"
+					item: { count: 1, id: "fluxnetworks:flux_dust" }
+					type: "item"
+				}
+			]
+			title: "Flux"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4200000001012000"]
+			description: [
+				"O &bPlugue de Flux&r engole a energia do bloco encostado nele. O &bPonto de Flux&r cospe do outro lado, a qualquer distância. Os dois precisam estar na &emesma rede&r, que você cria na janela de qualquer um deles."
+				""
+				"A usina pode morar no Nether e a luz, no quarto do rei. Compartilhe a rede com o grupo na aba de membros."
+			]
+			id: "4200000001013000"
+			rewards: [
+				{
+					id: "4200000003013001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4200000003013002"
+					item: { count: 4, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003013003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Cabo é coisa de quem não tem Flux"
+			tasks: [
+				{
+					id: "4200000002013001"
+					item: { count: 1, id: "fluxnetworks:flux_plug" }
+					type: "item"
+				}
+				{
+					id: "4200000002013002"
+					item: { count: 1, id: "fluxnetworks:flux_point" }
+					type: "item"
+				}
+			]
+			title: "Plugue e Ponto"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4200000001013000"]
+			description: [
+				"Um &bControlador de Flux&r por rede liga o &bcarregamento sem fio&r: o que você veste e segura se enche de energia enquanto a rede tiver o que dar."
+				""
+				"Escolha na janela dele quais partes do inventário recebem. Broca, mochila a jato e escudo param de morrer no meio do serviço."
+			]
+			id: "4200000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4200000003014002"
+					item: { count: 8, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003014003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ferramenta que se carrega no seu bolso"
+			tasks: [
+				{
+					id: "4200000002014001"
+					item: { count: 1, id: "fluxnetworks:flux_controller" }
+					type: "item"
+				}
+			]
+			title: "Controlador de Flux"
+			x: 14.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4200000001013000"]
+			description: [
+				"O &bArmazenamento Básico de Flux&r guarda dois milhões de unidades direto na rede, sem cabo. Os maiores, Hercúleo e Gigantesco, guardam muito mais."
+				""
+				"Ponha um e pare de perder o que os painéis fazem ao meio-dia."
+			]
+			id: "4200000001015000"
+			optional: true
+			rewards: [
+				{
+					id: "4200000003015001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4200000003015002"
+					item: { count: 16, id: "minecraft:glass_pane" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma caixa-d'água para raios"
+			tasks: [
+				{
+					id: "4200000002015001"
+					item: { count: 1, id: "fluxnetworks:basic_flux_storage" }
+					type: "item"
+				}
+			]
+			title: "Armazenamento de Flux"
+			x: 15.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001004000"]
+			description: [
+				"Asse carvão para ter &bBarras de Grafite&r e fure o fundo do mundo atrás de &burânio&r. Os dois são o começo do Extreme Reactors."
+				""
+				"Urânio serve de combustível e entra nas &bBarras de Combustível&r. Junte bastante antes de erguer a primeira parede."
+			]
+			hide_dependency_lines: true
+			id: "4200000001016000"
+			rewards: [
+				{
+					id: "4200000003016001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4200000003016002"
+					item: { count: 32, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Lápis de um lado, juízo do outro"
+			tasks: [
+				{
+					count: 32L
+					id: "4200000002016001"
+					item: { count: 1, id: "bigreactors:graphite_ingot" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4200000002016002"
+					item: { count: 1, id: "mekanism:ingot_uranium" }
+					type: "item"
+				}
+			]
+			title: "Grafite e urânio"
+			x: 18.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4200000001016000" "0C00000001002000"]
+			description: [
+				"O controlador pede uma &6Peça de Mestre&r. O menor reator é um cubo de 3: revestimento em toda a volta, uma &bBarra de Combustível&r no centro e uma &bHaste de Controle&r logo acima dela."
+				""
+				"Nas paredes, o &bControlador&r, uma &bPorta de Acesso de Sólidos&r em modo de entrada, por onde vai o urânio, e uma &bSaída de Energia&r ativa."
+				""
+				"&7Dica: se ele não se formar, clique num bloco com o botão direito. Ele diz o que está errado.&r"
+			]
+			id: "4200000001017000"
+			rewards: [
+				{
+					id: "4200000003017001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4200000003017002"
+					item: { count: 8, id: "mekanism:ingot_uranium" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4200000003017003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Três por três por três, e um pouco de fé"
+			tasks: [
+				{
+					id: "4200000002017001"
+					item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+					type: "item"
+				}
+				{
+					count: 22L
+					id: "4200000002017002"
+					item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+					type: "item"
+				}
+				{
+					id: "4200000002017003"
+					item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+					type: "item"
+				}
+				{
+					id: "4200000002017004"
+					item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+					type: "item"
+				}
+				{
+					id: "4200000002017005"
+					item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }
+					type: "item"
+				}
+				{
+					id: "4200000002017006"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_active" }
+					type: "item"
+				}
+			]
+			title: "O primeiro reator"
+			x: 18.75d
+			y: 1.75d
+		}
+	]
+	title: "Energia do reino"
+}

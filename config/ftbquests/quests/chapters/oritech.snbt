@@ -1,0 +1,846 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oritech"
+	group: "0A000000000000E2"
+	icon: {
+		id: "oritech:machine_core_4"
+	}
+	id: "4800000000000000"
+	order_index: 31
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bOritech&r gosta de peças: &bBobina Magnética&r e &bMotor&r entram em quase toda máquina dele. O metal da casa é o &bníquel&r, que você acha no meio do fundo do mundo."
+				""
+				"O mod traz um manual completo dentro do jogo, em inglês. Quando uma quest daqui parecer curta, é porque ele explica melhor."
+			]
+			hide_dependency_lines: true
+			id: "4800000001001000"
+			rewards: [
+				{
+					id: "4800000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4800000003001002"
+					item: { count: 32, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Gira. Já é um começo."
+			tasks: [
+				{
+					count: 2L
+					id: "4800000002001001"
+					item: { count: 1, id: "oritech:motor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4800000002001002"
+					item: { count: 1, id: "oritech:magnetic_coil" }
+					type: "item"
+				}
+			]
+			title: "Motor e bobina"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001001000"]
+			description: [
+				"Barato, sem estrutura, queima carvão e madeira. Um segura a primeira máquina; dois ou três seguram a primeira sala."
+				""
+				"Ligue com o &bTubo de Energia&r do próprio mod ou com o que o reino já usa. A corrente é a mesma."
+			]
+			id: "4800000001002000"
+			rewards: [
+				{
+					id: "4800000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4800000003002002"
+					item: { count: 64, id: "minecraft:coal" }
+					type: "item"
+				}
+			]
+			subtitle: "Come tudo o que a fornalha come"
+			tasks: [
+				{
+					id: "4800000002002001"
+					item: { count: 1, id: "oritech:basic_generator_block" }
+					type: "item"
+				}
+			]
+			title: "Gerador Básico"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4800000001002000"]
+			description: [
+				"Mói minério em pó e rende mais que o forno. É lento e simples, e por isso é a primeira máquina que vale a pena deixar ligada."
+				""
+				"Também faz &bbiomassa&r de planta e pó de carvão, que daqui a pouco você vai querer."
+			]
+			id: "4800000001003000"
+			rewards: [
+				{
+					id: "4800000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4800000003003002"
+					item: { count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+			]
+			subtitle: "Devagar e sempre, mais ou menos"
+			tasks: [
+				{
+					id: "4800000002003001"
+					item: { count: 1, id: "oritech:pulverizer_block" }
+					type: "item"
+				}
+			]
+			title: "Pulverizador"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4800000001001000"]
+			description: [
+				"As máquinas maiores são ocas: clique nelas com o botão direito e elas mostram onde vão os &bNúcleos&r. Com um núcleo na mão, o clique já põe no lugar."
+				""
+				"O primeiro é uma bancada cercada de tábuas. Núcleo melhor não deixa mais rápido, deixa a máquina aceitar &bmais complementos&r."
+			]
+			id: "4800000001004000"
+			rewards: [
+				{
+					id: "4800000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4800000003004002"
+					item: { count: 64, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+			]
+			subtitle: "O recheio das máquinas grandes"
+			tasks: [
+				{
+					count: 4L
+					id: "4800000002004001"
+					item: { count: 1, id: "oritech:machine_core_1" }
+					type: "item"
+				}
+			]
+			title: "Núcleo de Máquina"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4800000001004000" "4800000001002000"]
+			description: [
+				"Quatro ingredientes em qualquer ordem, energia e pronto. Quase toda peça do Oritech sai mais barata na &bMontadora&r do que na bancada, e algumas só saem nela."
+				""
+				"Pede três núcleos. É a máquina em que você vai passar mais tempo clicando, então ponha num lugar bonito."
+			]
+			id: "4800000001005000"
+			rewards: [
+				{
+					id: "4800000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4800000003005002"
+					item: { count: 32, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Quatro espaços e nenhuma opinião"
+			tasks: [
+				{
+					id: "4800000002005001"
+					item: { count: 1, id: "oritech:assembler_block" }
+					type: "item"
+				}
+			]
+			title: "Montadora"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4800000001005000"]
+			description: [
+				"Dá para juntar níquel e diamante na bancada e chamar de &bAdamante&r. A &bFundição&r faz o mesmo com menos dos dois."
+				""
+				"Aço, electro, adamante, energita: se é liga e é do Oritech, é aqui."
+			]
+			hide_dependency_lines: true
+			id: "4800000001006000"
+			rewards: [
+				{
+					id: "4800000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4800000003006002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "Menos ingrediente, mais lingote"
+			tasks: [
+				{
+					id: "4800000002006001"
+					item: { count: 1, id: "oritech:foundry_block" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4800000002006002"
+					item: { count: 1, id: "oritech:adamant_ingot" }
+					type: "item"
+				}
+			]
+			title: "Fundição"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001005000" "4800000001003000"]
+			description: [
+				"Pó de carvão girado vira &bFios de Fibra de Carbono&r. Amontoado de minério girado vira pó limpo. Com um &bComplemento de Fluido&r, ela também separa líquidos."
+				""
+				"Fibra de carbono e redstone fazem o núcleo do &bnível 3&r."
+			]
+			hide_dependency_lines: true
+			id: "4800000001007000"
+			rewards: [
+				{
+					id: "4800000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4800000003007002"
+					item: { count: 8, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Rode até confessar"
+			tasks: [
+				{
+					id: "4800000002007001"
+					item: { count: 1, id: "oritech:centrifuge_block" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4800000002007002"
+					item: { count: 1, id: "oritech:carbon_fibre_strands" }
+					type: "item"
+				}
+			]
+			title: "Centrífuga"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001007000" "4800000001006000"]
+			description: [
+				"Sete núcleos e um martelo do tamanho de um boi. Minério bruto entra, sai &bamontoado&r e ainda sobra um pouco de &eoutro metal&r. De níquel, por exemplo, sai platina."
+				""
+				"Passe o amontoado na Centrífuga e o minério do reino rende o que nunca rendeu."
+			]
+			id: "4800000001008000"
+			rewards: [
+				{
+					id: "4800000003008001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4800000003008002"
+					item: { count: 32, id: "minecraft:raw_gold" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003008003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Quebrar com educação"
+			tasks: [
+				{
+					id: "4800000002008001"
+					item: { count: 1, id: "oritech:fragment_forge_block" }
+					type: "item"
+				}
+			]
+			title: "Forja de Fragmentos"
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4800000001005000"]
+			description: [
+				"Encoste &bComplementos&r nos pontos marcados de uma máquina: velocidade, eficiência, processamento, rendimento. O efeito soma, e o consumo também."
+				""
+				"Quando faltar lugar, o &bExtensor&r abre novos encaixes, até onde os núcleos aguentarem."
+			]
+			hide_dependency_lines: true
+			id: "4800000001009000"
+			rewards: [
+				{
+					id: "4800000003009001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4800000003009002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Pendure mais uma caixa. E mais uma."
+			tasks: [
+				{
+					count: 2L
+					id: "4800000002009001"
+					item: { count: 1, id: "oritech:machine_speed_addon" }
+					type: "item"
+				}
+				{
+					id: "4800000002009002"
+					item: { count: 1, id: "oritech:machine_efficiency_addon" }
+					type: "item"
+				}
+			]
+			title: "Complementos"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001006000"]
+			description: [
+				"Uma cava, a outra derruba a árvore inteira. As duas usam energia no lugar de durabilidade: carregue no &bCarregador de Equipamentos&r."
+				""
+				"Com o &bExo-Peitoral&r vestido, a carga das ferramentas se repõe sozinha."
+			]
+			hide_dependency_lines: true
+			id: "480000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "480000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "480000000300A002"
+					item: { count: 64, id: "minecraft:oak_log" }
+					type: "item"
+				}
+			]
+			subtitle: "Sente-se um cavaleiro. Um cavaleiro lenhador."
+			tasks: [
+				{
+					id: "480000000200A001"
+					item: { count: 1, id: "oritech:hand_drill" }
+					type: "item"
+				}
+				{
+					id: "480000000200A002"
+					item: { count: 1, id: "oritech:chainsaw" }
+					type: "item"
+				}
+			]
+			title: "Broca e motosserra"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480000000100A000"]
+			description: [
+				"O capacete enxerga no escuro. O peitoral carrega suas ferramentas. A calça corre. As botas não acreditam em queda."
+				""
+				"Aceita encantamento como qualquer armadura. É o uniforme ideal para fiscal de obra."
+			]
+			icon: {
+				id: "oritech:exo_helmet"
+			}
+			id: "480000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "480000000300B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "480000000300B002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "480000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Quatro peças, quatro manias"
+			tasks: [
+				{
+					id: "480000000200B001"
+					item: { count: 1, id: "oritech:exo_helmet" }
+					type: "item"
+				}
+				{
+					id: "480000000200B002"
+					item: { count: 1, id: "oritech:exo_chestplate" }
+					type: "item"
+				}
+				{
+					id: "480000000200B003"
+					item: { count: 1, id: "oritech:exo_leggings" }
+					type: "item"
+				}
+				{
+					id: "480000000200B004"
+					item: { count: 1, id: "oritech:exo_boots" }
+					type: "item"
+				}
+			]
+			title: "Exotraje"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4800000001005000"]
+			description: [
+				"O &bCortador&r olha para a frente, acha uma árvore e a derruba bloco por bloco, folha por folha. Guarda madeira, muda e fruta."
+				""
+				"Ponha um &bBloco Colocador&r replantando e a serraria da colônia nunca mais fica sem fila."
+			]
+			hide_dependency_lines: true
+			id: "480000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "480000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "480000000300C002"
+					item: { count: 16, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+			]
+			subtitle: "Oito mil blocos de tronco? Pode vir."
+			tasks: [
+				{
+					id: "480000000200C001"
+					item: { count: 1, id: "oritech:treefeller_block" }
+					type: "item"
+				}
+			]
+			title: "Cortador de Árvores"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480000000100E000"]
+			description: [
+				"Uma ponte de &bEstruturas de Máquina&r em volta de uma área e o &bDestruidor&r correndo por cima dela. Com o &bfiltro de plantação&r, ele só colhe o que está maduro."
+				""
+				"Com complementos de &bpedreira&r, desce. Cada um multiplica a profundidade por oito."
+			]
+			hide_dependency_lines: true
+			id: "480000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "480000000300D001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "480000000300D002"
+					item: { count: 4, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			subtitle: "O nome não deixa dúvida"
+			tasks: [
+				{
+					id: "480000000200D001"
+					item: { count: 1, id: "oritech:destroyer_block" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "480000000200D002"
+					item: { count: 1, id: "oritech:machine_frame_block" }
+					type: "item"
+				}
+			]
+			title: "Destruidor"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001006000"]
+			description: [
+				"Use o &bDesignador de Alvo&r para dizer a direção. O laser atravessa até &e128 blocos&r, quebrando o que encontrar e guardando o que cair."
+				""
+				"Mirado numa máquina, ele não quebra: &benergiza&r. Mirado em ametista, acelera o crescimento e colhe &bfluxite&r."
+				""
+				"&7Dica: um sinal de redstone desliga. Tenha a alavanca pronta antes da primeira prova.&r"
+			]
+			hide_dependency_lines: true
+			id: "480000000100E000"
+			rewards: [
+				{
+					id: "480000000300E001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "480000000300E002"
+					item: { count: 8, id: "minecraft:amethyst_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "480000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Aponte para longe da creche"
+			tasks: [
+				{
+					id: "480000000200E001"
+					item: { count: 1, id: "oritech:laser_arm_block" }
+					type: "item"
+				}
+				{
+					id: "480000000200E002"
+					item: { count: 1, id: "oritech:target_designator" }
+					type: "item"
+				}
+			]
+			title: "Laser Endérico"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480000000100E000"]
+			description: [
+				"A &bForja Atômica&r não aceita cabo. A energia chega por um &eLaser Endérico&r apontado para ela, e mais lasers fazem o serviço andar."
+				""
+				"Dela saem as &bUnidades de Processamento&r e, um dia, os materiais que nenhuma outra máquina sabe fazer."
+				""
+				"&7Veja antes: Forja de Fragmentos.&r"
+			]
+			id: "480000000100F000"
+			rewards: [
+				{
+					id: "480000000300F001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "480000000300F002"
+					item: { count: 2, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "480000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Alimentada a raio, de colher"
+			tasks: [
+				{
+					id: "480000000200F001"
+					item: { count: 1, id: "oritech:atomic_forge_block" }
+					type: "item"
+				}
+				{
+					id: "480000000200F002"
+					item: { count: 1, id: "oritech:processing_unit" }
+					type: "item"
+				}
+			]
+			title: "Forja Atômica"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["480000000100F000"]
+			description: [
+				"Pedregulhos de minério na superfície marcam um &bnódulo&r exatamente embaixo, na rocha-mãe. O &bExtrator&r, com seus 26 núcleos, senta em cima dele e tira &eminério sem fim&r."
+				""
+				"Só se alimenta por laser. É uma mina que não acaba e não pede capacete."
+			]
+			id: "4800000001010000"
+			rewards: [
+				{
+					id: "4800000003010001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4800000003010002"
+					item: { count: 16, id: "minecraft:raw_iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003010003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Encoste no fundo e insista"
+			tasks: [
+				{
+					id: "4800000002010001"
+					item: { count: 1, id: "oritech:deep_drill_block" }
+					type: "item"
+				}
+			]
+			title: "Extrator de Rocha Matriz"
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["480000000100F000"]
+			description: [
+				"Entre na máquina e pesquise melhorias para o &eseu corpo&r: mais vida, mais braço, respirar na água, crescer, encolher. As &bEstações de Pesquisa&r em volta fazem a conta."
+				""
+				"Slime, demônio ou gente, ela não pergunta a raça. Só avisa que é para sempre."
+			]
+			hide_dependency_lines: true
+			id: "4800000001011000"
+			rewards: [
+				{
+					id: "4800000003011001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4800000003011002"
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003011003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "A carne é fraca. Assine aqui."
+			tasks: [
+				{
+					id: "4800000002011001"
+					item: { count: 1, id: "oritech:augment_application_block" }
+					type: "item"
+				}
+				{
+					id: "4800000002011002"
+					item: { count: 1, id: "oritech:simple_augment_station" }
+					type: "item"
+				}
+			]
+			title: "Centro de Aumentação"
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480000000100F000"]
+			description: [
+				"Dois portos, a pelo menos &e50 blocos&r um do outro, ligados pelo Designador de Alvo. O drone leva a carga e volta sem pedir gorjeta."
+				""
+				"O chunk da chegada precisa estar carregado. Carta para terra adormecida não chega."
+			]
+			hide_dependency_lines: true
+			id: "4800000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "4800000003012001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4800000003012002"
+					item: { count: 8, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003012003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Correio aéreo do reino"
+			tasks: [
+				{
+					count: 2L
+					id: "4800000002012001"
+					item: { count: 1, id: "oritech:drone_port_block" }
+					type: "item"
+				}
+			]
+			title: "Porto de Drones"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["480000000100F000"]
+			description: [
+				"Paredes, varetas, respiros e absorvedores, no formato que você desenhar, até 64 blocos. O &bControlador&r numa parede confere e liga."
+				""
+				"Vareta junta de vareta rende mais e esquenta mais. Deixe o calor passar do ponto e o mapa ganha um lago redondo."
+			]
+			hide_dependency_lines: true
+			id: "4800000001013000"
+			rewards: [
+				{
+					id: "4800000003013001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "4800000003013002"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003013003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Oritech Inc. não se responsabiliza"
+			tasks: [
+				{
+					id: "4800000002013001"
+					item: { count: 1, id: "oritech:reactor_controller" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4800000002013002"
+					item: { count: 1, id: "oritech:reactor_rod" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4800000002013003"
+					item: { count: 1, id: "oritech:reactor_vent" }
+					type: "item"
+				}
+			]
+			title: "Reator Nuclear"
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4800000001013000"]
+			description: [
+				"Um anel de &bGuias&r e &bMotores&r do tamanho que o terreno deixar. Ponha um item no controlador, deixe a partícula ganhar velocidade e faça duas se encontrarem."
+				""
+				"O que sai da batida não existia antes. No fim dessa estrada está o &bpromécio&r, e com ele uma picareta que não quebra nunca."
+				""
+				"&7Veja antes: Extrator de Rocha Matriz.&r"
+			]
+			id: "4800000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "4800000003014001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "4800000003014002"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4800000003014003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "Bater duas coisas, com ciência"
+			tasks: [
+				{
+					id: "4800000002014001"
+					item: { count: 1, id: "oritech:accelerator_controller" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4800000002014002"
+					item: { count: 1, id: "oritech:accelerator_ring" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4800000002014003"
+					item: { count: 1, id: "oritech:accelerator_motor" }
+					type: "item"
+				}
+			]
+			title: "Acelerador de Partículas"
+			x: 22.5d
+			y: 1.75d
+		}
+	]
+	title: "Oritech"
+}

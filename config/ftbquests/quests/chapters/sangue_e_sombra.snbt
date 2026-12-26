@@ -1,0 +1,1200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sangue_e_sombra"
+	group: "0A000000000000E2"
+	icon: {
+		id: "neovitae:ara_vitae"
+	}
+	id: "4B00000000000000"
+	order_index: 42
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Outras escolas gastam mana. O &bNeo Vitae&r gasta você. O &bAltar da Vida&r é uma bacia de ardósia profunda, ouro e uma fornalha, e transforma sangue em &bEssência da Vida&r (EV)."
+				""
+				"&eBotão direito&r com um item na mão põe o item na bacia. De mão vazia, tira. Tudo o que esta escola faz começa ou termina aqui."
+				""
+				"&7Dica: monte num porão com espaço. Nos níveis altos as runas ocupam uma sala inteira em volta dele.&r"
+			]
+			hide_dependency_lines: true
+			id: "4B00000001001000"
+			rewards: [
+				{
+					id: "4B00000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B00000003001002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "A magia que cobra à vista"
+			tasks: [
+				{
+					id: "4B00000002001001"
+					item: { count: 1, id: "neovitae:ara_vitae" }
+					type: "item"
+				}
+			]
+			title: "Altar da Vida"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B00000001001000"]
+			description: [
+				"Ponha um &ediamante&r no altar vazio e fique por perto. Sem essência guardada, ele puxa o que falta de quem estiver ao lado sem um orbe. Dói, mas não mata."
+				""
+				"São 2.000 EV, e sai o &bOrbe Noviço da Vida&r. Use o orbe uma vez para ligá-lo a você: é ele que abre a sua &bAlma&r, a reserva de essência de onde bebem selos, bancadas e rituais."
+				""
+				"&7Dica: afaste os amigos e os cidadãos. O altar não pergunta de quem é o sangue.&r"
+			]
+			id: "4B00000001002000"
+			rewards: [
+				{
+					id: "4B00000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B00000003002002"
+					item: { count: 8, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Um diamante e um pouco de tontura"
+			tasks: [
+				{
+					id: "4B00000002002001"
+					item: { count: 1, id: "neovitae:blood_orb_weak" }
+					type: "item"
+				}
+			]
+			title: "O primeiro corte"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B00000001002000"]
+			description: [
+				"Com o orbe na mão, &ebotão direito&r sacrifica um coração. Perto de um altar, o sangue vai para a bacia; longe dele, fica no orbe."
+				""
+				"Para encher a &bAlma&r, faça o contrário: deixe o orbe &edentro&r do altar cheio e ele bebe sozinho. A bacia começa com 10.000 EV de espaço."
+				""
+				"Coma, sangre, espere, repita. Um Refeitório ao lado do porão nunca fez tanto sentido."
+			]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "4B00000001003000"
+			rewards: [
+				{
+					id: "4B00000003003001"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4B00000003003002"
+					item: { count: 32, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Um coração de cada vez"
+			tasks: [
+				{
+					id: "4B00000002003001"
+					title: "Enchi a minha Alma com o orbe no altar"
+					type: "checkmark"
+				}
+			]
+			title: "Encher a bacia"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B00000001002000"]
+			description: [
+				"Ponha &bardósia profunda&r lisa no altar. Por 1.000 EV cada, ela vira &bTábula Rasa&r, a peça que entra em runas, selos, bancada e forja."
+				""
+				"Faça quatro para começar, e já saiba que vai voltar por mais vinte."
+				""
+				"&7Dica: sem ardósia profunda? O altar converte pedregulho em ardósia arredondada por 50 EV. Depois é só assar.&r"
+			]
+			id: "4B00000001004000"
+			rewards: [
+				{
+					id: "4B00000003004001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B00000003004002"
+					item: { count: 32, id: "minecraft:deepslate" }
+					type: "item"
+				}
+			]
+			subtitle: "Pedra que presta atenção"
+			tasks: [
+				{
+					count: 4L
+					id: "4B00000002004001"
+					item: { count: 1, id: "neovitae:tabula_rasa" }
+					type: "item"
+				}
+			]
+			title: "Tábula Rasa"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B00000001004000"]
+			description: [
+				"Oito &bRunas Vazias&r em anel em volta do altar e ele sobe para o &6nível 1&r. Cada runa leva ardósia profunda, uma Tábula Rasa e o orbe, que volta para a sua mão."
+				""
+				"Do nível 1 em diante, as quatro runas do meio de cada lado podem ser trocadas por runas com efeito."
+				""
+				"&7Dica: o guia do mod mostra o desenho em 3D. Está no Tomo dos Guias.&r"
+			]
+			id: "4B00000001005000"
+			rewards: [
+				{
+					id: "4B00000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B00000003005002"
+					item: { count: 2, id: "minecraft:redstone_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B00000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Altar de nível 1"
+			tasks: [
+				{
+					count: 8L
+					id: "4B00000002005001"
+					item: { count: 1, id: "neovitae:rune_blank" }
+					type: "item"
+				}
+			]
+			title: "Oito runas em roda"
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4B00000001008000"]
+			description: [
+				"A &bRuna de Velocidade&r acelera o altar em 20% cada. A de &bAutossacrifício&r rende 10% mais essência do seu próprio sangue, e a de &bSacrifício&r faz o mesmo com o dos outros."
+				""
+				"Faça uma de velocidade e uma de autossacrifício e troque pelas runas do meio."
+				""
+				"&7Dica: runa de velocidade também acelera a perda. Altar que seca no meio do trabalho desfaz tudo mais depressa.&r"
+			]
+			icon: {
+				id: "neovitae:rune_speed"
+			}
+			id: "4B00000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "4B00000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B00000003006002"
+					item: { count: 16, id: "minecraft:sugar" }
+					type: "item"
+				}
+			]
+			subtitle: "Velocidade e autossacrifício"
+			tasks: [
+				{
+					id: "4B00000002006001"
+					item: { count: 1, id: "neovitae:rune_speed" }
+					type: "item"
+				}
+				{
+					id: "4B00000002006002"
+					item: { count: 1, id: "neovitae:rune_sacrifice_self" }
+					type: "item"
+				}
+			]
+			title: "Mais rápido, mais farto"
+			x: 0.75d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4B00000001005000"]
+			description: [
+				"Um bloco de redstone no altar de nível 1, com 5.000 EV, vira o &bOrbe Discípulo da Vida&r. Ele guarda mais e destranca receitas que o Noviço não alcança."
+				""
+				"Encha a bacia antes de pôr o bloco. Este altar drena devagar, mas cobra se faltar."
+				""
+				"&7Dica: com o orbe na outra mão, criatura que você mata também rende essência. Suas veias agradecem.&r"
+			]
+			id: "4B00000001007000"
+			rewards: [
+				{
+					id: "4B00000003007001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B00000003007002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "O estágio acabou"
+			tasks: [
+				{
+					id: "4B00000002007001"
+					item: { count: 1, id: "neovitae:blood_orb_apprentice" }
+					type: "item"
+				}
+			]
+			title: "Orbe Discípulo"
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4B00000001007000"]
+			description: [
+				"Devolva uma Tábula Rasa ao altar de nível 1. Por 2.000 EV ela vira &bTábula Robusta&r."
+				""
+				"São quatro por Pedra de Ritual, então ponha as Rasas em fila e vá cuidar do reino. Oito é um bom número para guardar."
+			]
+			id: "4B00000001008000"
+			rewards: [
+				{
+					id: "4B00000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B00000003008002"
+					item: { count: 16, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			subtitle: "A mesma pedra, com convicção"
+			tasks: [
+				{
+					count: 8L
+					id: "4B00000002008001"
+					item: { count: 1, id: "neovitae:tabula_robur" }
+					type: "item"
+				}
+			]
+			title: "Tábula Robusta"
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4B00000001008000"]
+			description: [
+				"O &6nível 2&r pede um segundo anel de runas, mais largo e um bloco abaixo do primeiro, com pilares nos cantos. O guia do mod mostra o desenho e aponta o que falta."
+				""
+				"Com ele de pé, um &ebloco de ouro&r e 25.000 EV viram o &bOrbe Feiticeiro da Vida&r. É mais do que a bacia comporta de uma vez, então mantenha sangue entrando enquanto ele trabalha."
+				""
+				"Daqui para a frente existe ritual."
+			]
+			id: "4B00000001009000"
+			rewards: [
+				{
+					id: "4B00000003009001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4B00000003009002"
+					item: { count: 1, id: "minecraft:gold_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B00000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "O anel de fora"
+			tasks: [
+				{
+					id: "4B00000002009001"
+					item: { count: 1, id: "neovitae:blood_orb_magician" }
+					type: "item"
+				}
+			]
+			title: "Orbe Feiticeiro"
+			x: 2.25d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4B00000001004000"]
+			description: [
+				"Esta bancada fabrica com a essência da sua Alma. O orbe vai no espaço da direita, e o nível dele decide o que ela aceita."
+				""
+				"Além de reagentes e ferramentas, ela faz pequenos milagres de cozinha: carne podre vira couro, areia vira argila, cascalho vira sílex."
+				""
+				"&7Dica: parou? Ou o orbe não está ligado a você, ou a Alma está vazia.&r"
+			]
+			hide_dependency_lines: true
+			id: "4B0000000100A000"
+			rewards: [
+				{
+					id: "4B0000000300A001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B0000000300A002"
+					item: { count: 16, id: "minecraft:redstone" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma bancada com plano de saúde"
+			tasks: [
+				{
+					id: "4B0000000200A001"
+					item: { count: 1, id: "neovitae:tabula_vitae" }
+					type: "item"
+				}
+			]
+			title: "Tábula da Vida"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B0000000100A000"]
+			description: [
+				"Redstone, corante branco, pólvora e carvão na Tábula da Vida viram a &bFerramenta de Escriba Arcano&r. Ela dura vinte desenhos."
+				""
+				"Use no chão para riscar uma &bMatriz de Alquimia&r. Clique com o primeiro item, a base, e depois com o segundo, o catalisador. Os dois somem e sobra o resultado."
+				""
+				"&7Dica: se o desenho mudou quando você pôs a base, está no caminho certo.&r"
+			]
+			id: "4B0000000100B000"
+			rewards: [
+				{
+					id: "4B0000000300B001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B0000000300B002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Desenhar no chão, agora com diploma"
+			tasks: [
+				{
+					id: "4B0000000200B001"
+					item: { count: 1, id: "neovitae:arcane_scribe_tool" }
+					type: "item"
+				}
+			]
+			title: "Ferramenta de Escriba"
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B0000000100B000"]
+			description: [
+				"Risque a matriz, ponha &eredstone&r e depois uma &eTábula Rasa&r. Sai o &bSelo de Divinação&r."
+				""
+				"Usado no ar, mostra quanta essência há na sua Alma. Usado num altar, mostra nível, conteúdo e capacidade. Nunca mais adivinhe se o altar aguenta a próxima receita."
+			]
+			id: "4B0000000100C000"
+			rewards: [
+				{
+					id: "4B0000000300C001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B0000000300C002"
+					item: { count: 16, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "Quanto ainda me resta?"
+			tasks: [
+				{
+					id: "4B0000000200C001"
+					item: { count: 1, id: "neovitae:sigil_divination" }
+					type: "item"
+				}
+			]
+			title: "Selo de Divinação"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B0000000100C000"]
+			description: [
+				"Um açúcar e dois baldes de água na Tábula da Vida dão o &bReagente de Água&r. Na matriz, com uma Tábula Rasa por cima, ele vira um selo que põe água onde você apontar, por 100 EV."
+				""
+				"Dentro da Tábula da Vida o selo substitui o balde em qualquer receita, e não é gasto."
+				""
+				"&7Dica: se a Alma secar, o selo cobra direto da sua vida. Sede tem preço.&r"
+			]
+			id: "4B0000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "4B0000000300D001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B0000000300D002"
+					item: { count: 1, id: "minecraft:sponge" }
+					type: "item"
+				}
+			]
+			subtitle: "Balde é coisa de quem tem as mãos livres"
+			tasks: [
+				{
+					id: "4B0000000200D001"
+					item: { count: 1, id: "neovitae:sigil_water" }
+					type: "item"
+				}
+			]
+			title: "Selo de Água"
+			x: 5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4B0000000100A000"]
+			description: [
+				"Dois lingotes de ferro e linha na Tábula da Vida viram um punhado de &bAdagas de Arremesso&r."
+				""
+				"Acerte um monstro com uma delas e mate-o enquanto está marcado. Ele larga &bEspírito&r, a malícia que o movia. É a segunda moeda desta escola: sangue paga o altar, espírito paga a forja."
+			]
+			hide_dependency_lines: true
+			id: "4B0000000100E000"
+			rewards: [
+				{
+					id: "4B0000000300E001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B0000000300E002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Marcar antes de matar"
+			tasks: [
+				{
+					id: "4B0000000200E001"
+					item: { count: 1, id: "neovitae:throwing_dagger" }
+					type: "item"
+				}
+				{
+					advancement: "neovitae:neovitae/spiritus"
+					criterion: ""
+					id: "4B0000000200E002"
+					title: "Colher Espírito"
+					type: "advancement"
+				}
+			]
+			title: "Adaga de Arremesso"
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B0000000100E000"]
+			description: [
+				"A &bForja do Fogo do Inferno&r é o segundo pilar da escola. Leva ferro, ardósia profunda e uma Tábula Rasa."
+				""
+				"Ela não queima carvão, queima espírito: um item ou uma &bGema de Espírito&r carregada vai no espaço próprio, e a receita bebe dele."
+			]
+			id: "4B0000000100F000"
+			rewards: [
+				{
+					id: "4B0000000300F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B0000000300F002"
+					item: { count: 1, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "O ferreiro pediu demissão"
+			tasks: [
+				{
+					id: "4B0000000200F001"
+					item: { count: 1, id: "neovitae:hellfire_forge" }
+					type: "item"
+				}
+			]
+			title: "Forja do Fogo do Inferno"
+			x: 8.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B0000000100F000"]
+			description: [
+				"Redstone, ouro, vidro e lápis-lazúli na forja, mais uma gota de espírito, dão a &bGema de Espírito Insignificante&r. O nome é maldoso, a gema é útil: espírito que cai perto de você entra nela sozinho."
+				""
+				"Com diamante e blocos de lápis e de redstone ela sobe para &bInferior&r e guarda quatro vezes mais."
+			]
+			id: "4B00000001010000"
+			rewards: [
+				{
+					id: "4B00000003010001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B00000003010002"
+					item: { count: 2, id: "minecraft:lapis_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma garrafa para a raiva alheia"
+			tasks: [
+				{
+					id: "4B00000002010001"
+					item: { count: 1, id: "neovitae:spiritus_gem_petty" }
+					type: "item"
+				}
+			]
+			title: "Gema de Espírito"
+			x: 8.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B00000001010000"]
+			description: [
+				"Uma espada de ferro na forja, com uma Gema de Espírito junto, vira a &bEspada Senciente&r. Todo monstro que ela mata rende espírito, sem adaga e sem marca."
+				""
+				"Quanto mais espírito você carrega na gema, mais forte ela bate. &eBotão direito&r faz a lâmina se ajustar depois de uma boa colheita."
+				""
+				"&7Dica: conserte com Espírito Cristalizado na bigorna.&r"
+			]
+			id: "4B00000001011000"
+			rewards: [
+				{
+					id: "4B00000003011001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4B00000003011002"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B00000003011003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ela tem opinião, e fome"
+			tasks: [
+				{
+					id: "4B00000002011001"
+					item: { count: 1, id: "neovitae:sentient_sword" }
+					type: "item"
+				}
+			]
+			title: "Espada Senciente"
+			x: 8.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4B00000001009000"]
+			description: [
+				"Quatro Tábulas Robustas, quatro obsidianas e um orbe na bancada dão &bPedras de Ritual&r. O orbe volta."
+				""
+				"A &bPedra de Ritual Mestra&r vai no centro de todo círculo. Ela leva mais quatro pedras, quatro obsidianas e o Orbe Feiticeiro."
+			]
+			hide_dependency_lines: true
+			id: "4B00000001012000"
+			rewards: [
+				{
+					id: "4B00000003012001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4B00000003012002"
+					item: { count: 32, id: "minecraft:obsidian" }
+					type: "item"
+				}
+			]
+			subtitle: "Obsidiana com função social"
+			tasks: [
+				{
+					count: 8L
+					id: "4B00000002012001"
+					item: { count: 1, id: "neovitae:ritual_stone" }
+					type: "item"
+				}
+				{
+					id: "4B00000002012002"
+					item: { count: 1, id: "neovitae:master_ritual_stone" }
+					type: "item"
+				}
+			]
+			title: "Pedras de Ritual"
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B00000001009000"]
+			description: [
+				"Lava, vidro, obsidiana e um diamante dão o &bCristal de Lava&r, que acende qualquer fornalha com essência no lugar de carvão. No altar de nível 2, com 10.000 EV, ele vira o &bCristal de Ativação Fraco&r."
+				""
+				"É com ele que se acorda um ritual. Ligue o cristal a você antes de usar."
+			]
+			hide_dependency_lines: true
+			id: "4B00000001013000"
+			rewards: [
+				{
+					id: "4B00000003013001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4B00000003013002"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Todo círculo dorme até alguém bater"
+			tasks: [
+				{
+					id: "4B00000002013001"
+					item: { count: 1, id: "neovitae:activation_crystal_weak" }
+					type: "item"
+				}
+			]
+			title: "A faísca"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B00000001012000"]
+			description: [
+				"Decorar o desenho de um ritual é castigo. O &bAdivinhador de Ritual&r sabe todos: use no ar para escolher, depois segure o uso mirando na Pedra Mestra, e ele coloca as pedras do seu inventário uma por uma."
+				""
+				"Ele leva quatro diamantes e as quatro &bFerramentas de Inscrição&r, feitas no altar de nível 2."
+				""
+				"&7Dica: a do ar nasce de uma lágrima de ghast. As outras três, veja no EMI.&r"
+			]
+			id: "4B00000001014000"
+			rewards: [
+				{
+					id: "4B00000003014001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4B00000003014002"
+					item: { count: 2, id: "minecraft:diamond" }
+					type: "item"
+				}
+			]
+			subtitle: "O mestre de obras do círculo"
+			tasks: [
+				{
+					id: "4B00000002014001"
+					item: { count: 1, id: "neovitae:ritual_diviner" }
+					type: "item"
+				}
+			]
+			title: "Adivinhador de Ritual"
+			x: 11.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B00000001013000" "4B00000001014000"]
+			description: [
+				"Escolha um ritual no Adivinhador, monte em volta da Pedra Mestra e bata nela com o &bCristal de Ativação&r. Se a Alma tiver essência para pagar a partida, o círculo acorda e fica trabalhando."
+				""
+				"Comece por um simples, como o que faz brotar água, e observe o consumo antes de pensar em algo maior."
+				""
+				"Um reino com ritual aceso tem coisas acontecendo sem ninguém segurando a alavanca. É essa a ideia."
+				""
+				"&7Dica: náusea que não passa é ritual cobrando o que você não tem. Encha a Alma ou apague o círculo.&r"
+			]
+			icon: {
+				id: "neovitae:master_ritual_stone"
+			}
+			id: "4B00000001015000"
+			rewards: [
+				{
+					id: "4B00000003015001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4B00000003015002"
+					item: { count: 2, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B00000003015003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Primeiro ritual"
+			tasks: [
+				{
+					advancement: "neovitae:neovitae/first_ritual"
+					criterion: ""
+					id: "4B00000002015001"
+					title: "Acordar um ritual"
+					type: "advancement"
+				}
+			]
+			title: "O círculo acorda"
+			x: 11.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bEvilCraft&r começa numa pedra. O &bMinério Sombrio&r aparece mais ou menos onde aparece redstone, e pede picareta de ferro ou melhor."
+				""
+				"Junte 16 gemas. Com Fortuna, ele às vezes solta também &bGema Sombria Esmagada&r, que entra em anéis e caixas."
+				""
+				"&7Dica: o Espremedor do Integrated Dynamics e o triturador do Occultism tiram o pó da gema, sem depender da sorte.&r"
+			]
+			hide_dependency_lines: true
+			id: "4B00000001016000"
+			rewards: [
+				{
+					id: "4B00000003016001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B00000003016002"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Brilha pouco e observa muito"
+			tasks: [
+				{
+					count: 16L
+					id: "4B00000002016001"
+					item: { count: 1, id: "evilcraft:dark_gem" }
+					type: "item"
+				}
+			]
+			title: "Gema Sombria"
+			x: 17.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B00000001016000"]
+			description: [
+				"Maçã com Gema Sombria dá uma &bMaçã Escurecida&r. Dê a um animal, espere o pior, e jogue um &elivro&r na anomalia que ficou no lugar dele. Volta o manual da escola."
+				""
+				"Ele descreve cada máquina, criatura e templo, na voz de alguém que claramente precisava sair mais."
+				""
+				"&7Dica: não coma a maçã. Está escrito no livro, mas aí já é tarde.&r"
+			]
+			id: "4B00000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "4B00000003017001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B00000003017002"
+					item: { count: 4, id: "minecraft:book" }
+					type: "item"
+				}
+			]
+			subtitle: "O bibliotecário não recomenda"
+			tasks: [
+				{
+					advancement: "evilcraft:evil_source"
+					criterion: ""
+					id: "4B00000002017001"
+					title: "Conseguir as Origens da Escuridão"
+					type: "advancement"
+				}
+			]
+			title: "Origens da Escuridão"
+			x: 15.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B00000001016000"]
+			description: [
+				"Três &bEspinhos&r (gema e ferro), vidro e uma gema fazem o &bExtrator de Sangue&r. Deixe no inventário e lute: o que você mata enche o frasco."
+				""
+				"Manchas no chão também servem. &eAgache e use&r nelas. Elas aparecem onde algum bicho morreu de queda."
+				""
+				"&7Dica: dois extratores juntos na bancada viram um só, com o dobro do espaço.&r"
+			]
+			id: "4B00000001018000"
+			rewards: [
+				{
+					id: "4B00000003018001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B00000003018002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele anda com você e não derrama"
+			tasks: [
+				{
+					id: "4B00000002018001"
+					item: { count: 1, id: "evilcraft:blood_extractor" }
+					type: "item"
+				}
+			]
+			title: "Extrator de Sangue"
+			x: 17.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B00000001018000"]
+			description: [
+				"Ferro, vidro e duas gemas fazem um tanque de 16 baldes que não perde o conteúdo ao ser quebrado. Vários juntos na bancada somam a capacidade."
+				""
+				"É onde o sangue do reino espera a próxima máquina, e serve para qualquer outro líquido."
+			]
+			id: "4B00000001019000"
+			rewards: [
+				{
+					id: "4B00000003019001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4B00000003019002"
+					item: { count: 16, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			subtitle: "Dezesseis baldes debaixo do braço"
+			tasks: [
+				{
+					count: 2L
+					id: "4B00000002019001"
+					item: { count: 1, id: "evilcraft:dark_tank" }
+					type: "item"
+				}
+			]
+			title: "Tanque Sombrio"
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B00000001018000"]
+			description: [
+				"Despeje &ecinco baldes&r de sangue lado a lado, com o botão direito do extrator, e jogue uma Gema Sombria na poça, mirando num bloco de fonte. Ela sai como &bGema de Poder Sombrio&r."
+				""
+				"Só é preciso passar por isso uma vez. A próxima máquina faz o mesmo por um quarto de balde."
+				""
+				"&7Dica: em lugar seco o sangue endurece. Guarde a ideia, ela é a próxima missão.&r"
+			]
+			id: "4B0000000101A000"
+			rewards: [
+				{
+					id: "4B0000000301A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B0000000301A002"
+					item: { count: 4, id: "evilcraft:dark_gem" }
+					type: "item"
+				}
+			]
+			subtitle: "Gema de Poder Sombrio"
+			tasks: [
+				{
+					id: "4B0000000201A001"
+					item: { count: 1, id: "evilcraft:dark_power_gem" }
+					type: "item"
+				}
+			]
+			title: "Banho de sangue, no bom sentido"
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4B0000000101A000"]
+			description: [
+				"Sangue parado em lugar seco vira pedra. Quebre essa pedra com um &eisqueiro&r e ela solta &bFragmentos de Sangue Endurecido&r. Com picareta ela só volta a ser sangue."
+				""
+				"Você precisa de oito para o núcleo da próxima máquina."
+				""
+				"&7Dica: quem tem uma Bacia de Secagem do Integrated Dynamics faz o bloco lá e assa no forno.&r"
+			]
+			id: "4B0000000101B000"
+			rewards: [
+				{
+					id: "4B0000000301B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B0000000301B002"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+			]
+			subtitle: "Deixe secar"
+			tasks: [
+				{
+					count: 8L
+					id: "4B0000000201B001"
+					item: { count: 1, id: "evilcraft:hardened_blood_shard" }
+					type: "item"
+				}
+			]
+			title: "Sangue Endurecido"
+			x: 18.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4B0000000101B000"]
+			description: [
+				"Oito fragmentos em volta de uma Gema de Poder fazem o &bNúcleo de Infusão&r. Com pedregulho e um &bSigilo Arcano&r, ele vira o &bInfusor de Sangue&r."
+				""
+				"Encha de sangue e ponha um item dentro: Gema Sombria vira Gema de Poder, arbusto morto vira muda de morto-vivo, tanque vazio sai cheio."
+				""
+				"&7Dica: sinal de redstone pausa a máquina.&r"
+			]
+			id: "4B0000000101C000"
+			rewards: [
+				{
+					id: "4B0000000301C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4B0000000301C002"
+					item: { count: 8, id: "evilcraft:dark_gem" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B0000000301C003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Mergulhe e espere"
+			tasks: [
+				{
+					id: "4B0000000201C001"
+					item: { count: 1, id: "evilcraft:blood_infuser" }
+					type: "item"
+				}
+			]
+			title: "Infusor de Sangue"
+			x: 18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4B0000000101C000"]
+			description: [
+				"Um arbusto morto e 800 de sangue no Infusor voltam como &bMuda de Morto-Vivo&r. A árvore que cresce dela tem veias, e às vezes solta sangue."
+				""
+				"As tábuas com uma Gema Sombria dão &bGravetos Sombrios&r, cabo das ferramentas desta escola. Dizem que, jogados no chão, eles sempre apontam para algum lugar."
+			]
+			id: "4B0000000101D000"
+			optional: true
+			rewards: [
+				{
+					id: "4B0000000301D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B0000000301D002"
+					item: { count: 32, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Muda de Morto-Vivo"
+			tasks: [
+				{
+					id: "4B0000000201D001"
+					item: { count: 1, id: "evilcraft:undead_sapling" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4B0000000201D002"
+					item: { count: 1, id: "evilcraft:dark_stick" }
+					type: "item"
+				}
+			]
+			title: "Jardinagem póstuma"
+			x: 16.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4B0000000101C000" "4B00000001019000"]
+			description: [
+				"O &bPedestal Sanguinário&r recolhe as manchas de sangue à volta e manda para o tanque mais próximo. Embaixo de uma torre de queda de monstros, ele trabalha sozinho."
+				""
+				"Uma &bPlaca com Espinhos&r em cima dele resolve as duas coisas no mesmo bloco: mata e recolhe."
+				""
+				"&7Dica: monstro que morre sem a sua mão não dá EP. Isto é para sangue, não para poder.&r"
+			]
+			id: "4B0000000101E000"
+			optional: true
+			rewards: [
+				{
+					id: "4B0000000301E001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4B0000000301E002"
+					item: { count: 2, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			subtitle: "O ralo mais útil do reino"
+			tasks: [
+				{
+					id: "4B0000000201E001"
+					item: { count: 1, id: "evilcraft:sanguinary_pedestal_0" }
+					type: "item"
+				}
+				{
+					id: "4B0000000201E002"
+					item: { count: 1, id: "evilcraft:spiked_plate" }
+					type: "item"
+				}
+			]
+			title: "Pedestal Sanguinário"
+			x: 18.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4B00000001016000"]
+			description: [
+				"Quem morre deixa raiva no ar. O &bAnel da Vingança&r, de ferro e gema esmagada, mostra esses espíritos e, ligado, dá força a quem o usa. O preço é que eles também passam a enxergar você."
+				""
+				"Com mais ferro e gema o anel vira o &bFoco da Vingança&r, que congela um espírito para guardá-lo numa &bCaixa de Confinamento Eterno&r."
+			]
+			id: "4B0000000101F000"
+			optional: true
+			rewards: [
+				{
+					id: "4B0000000301F001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B0000000301F002"
+					item: { count: 4, id: "evilcraft:dark_gem_crushed" }
+					type: "item"
+				}
+			]
+			subtitle: "Eles também estão vendo você"
+			tasks: [
+				{
+					id: "4B0000000201F001"
+					item: { count: 1, id: "evilcraft:vengeance_ring" }
+					type: "item"
+				}
+			]
+			title: "Anel da Vingança"
+			x: 18.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4B0000000101F000" "4B0000000101C000"]
+			description: [
+				"Mire um espírito com o &bFoco da Vingança&r até ele congelar e deixe uma &bCaixa de Confinamento Eterno&r aberta por perto. Ela puxa e fecha."
+				""
+				"Espírito preso serve de molde para a &bFornalha Espiritual&r, uma máquina grande que revive a criatura só pelo espólio, e que bebe sangue como se fosse água."
+			]
+			id: "4B00000001020000"
+			optional: true
+			rewards: [
+				{
+					id: "4B00000003020001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4B00000003020002"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B00000003020003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Despejo ao contrário"
+			tasks: [
+				{
+					advancement: "evilcraft:closure"
+					criterion: ""
+					id: "4B00000002020001"
+					title: "Prender um espírito"
+					type: "advancement"
+				}
+			]
+			title: "Confinamento Eterno"
+			x: 19.5d
+			y: 8.75d
+		}
+	]
+	title: "Sangue e sombra"
+}

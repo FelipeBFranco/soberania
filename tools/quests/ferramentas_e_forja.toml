@@ -1,0 +1,300 @@
+titulo = "Ferramentas e forja"
+grupo = "pilares"
+icone = "silentgear:blueprint_paper"
+ordem = 17
+prefixo = "4E"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# ── Oficina ──
+[[q]]
+nome = "bigorna_de_pedra"
+ramo = "Oficina"
+titulo = "Bigorna de Pedra"
+sub = "Barata, feia e suficiente"
+texto = [
+  "No &bSilent Gear&r cada ferramenta é montada por partes, com o material que você quiser. A oficina começa com uma &bBigorna de Pedra&r e uma &bFaca Bruta&r.",
+  "",
+  "Ponha um tronco na bigorna e clique nele com a faca. Saem &bPlacas de Molde&r, das quais nasce o resto.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco silentgear:stone_anvil | Fazer a Bigorna de Pedra", "avanco silentgear:template_board | Cortar Placas de Molde"]
+premios = ["xp 50", "item minecraft:oak_log 16"]
+icone = "silentgear:stone_anvil"
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "projeto"
+ramo = "Oficina"
+titulo = "Papel de Projeto"
+sub = "Desenhe uma vez, forje para sempre"
+texto = [
+  "Um &bmolde&r de madeira serve uma vez e acaba. Um &bprojeto&r de papel azul não gasta nunca. Faça o papel e, com gravetos, o projeto da peça que quiser.",
+  "",
+  "O &bLivro de Projetos&r guarda todos e funciona como se fosse cada um deles na bancada.",
+]
+depende = ["bigorna_de_pedra"]
+tarefas = ["avanco silentgear:blueprint_paper | Fazer Papel de Projeto", "item silentgear:blueprint_book"]
+sem_receita = "Livro na bancada, com Placas de Molde"
+premios = ["xp 50", "item minecraft:paper 32"]
+icone = "silentgear:blueprint_book"
+
+[[q]]
+nome = "primeira_ferramenta"
+ramo = "Oficina"
+titulo = "Ferramentas do seu jeito"
+sub = "Cabeça, vara e um pouco de vaidade"
+texto = [
+  "Projeto mais material vira &bcabeça&r. Projeto de vara mais material vira &bvara&r. Junte as duas na bancada: picareta, pá e machado, com nome e números próprios.",
+  "",
+  "Misture materiais na mesma cabeça e as qualidades se misturam. &bPonta&r, ligadura, empunhadura e revestimento entram depois.",
+]
+depende = ["projeto"]
+tarefas = ["avanco silentgear:standard_tools | Picareta, pá e machado do Silent Gear"]
+premios = ["xp 75", "item minecraft:iron_ingot 16", "trouxa"]
+icone = "silentgear:pickaxe_blueprint"
+forma = "hexagon"
+
+[[q]]
+nome = "grandes"
+ramo = "Oficina"
+titulo = "Trabalho pesado"
+sub = "Martelo, escavadeira e serra"
+texto = [
+  "O &bMartelo&r abre 3x3 na pedra. A &bEscavadeira&r faz o mesmo na terra. A &bSerra&r põe a árvore toda no chão de uma vez.",
+  "",
+  "Nenhuma das três distingue morro de obra pronta. Lembre disso antes de consertar a parede da Prefeitura.",
+]
+depende = ["primeira_ferramenta"]
+tarefas = ["avanco silentgear:big_job_tools | Martelo, escavadeira e serra"]
+premios = ["xp 75", "item minecraft:iron_block 2"]
+icone = "silentgear:hammer_blueprint"
+
+[[q]]
+nome = "reparo"
+ramo = "Oficina"
+titulo = "Kit de Reparo"
+sub = "Quebrou, mas ainda gosta de você"
+texto = [
+  "Ferramenta do Silent Gear não some quando a durabilidade acaba: fica &equebrada&r na mão, à espera.",
+  "",
+  "Encha um &bKit de Reparo&r com o material dela e junte os dois na bancada. A mesma picareta pode acompanhar você da Era I até a Coroa.",
+]
+depende = ["primeira_ferramenta"]
+tarefas = ["avanco silentgear:repair_kit | Fazer um Kit de Reparo"]
+premios = ["xp 50", "item minecraft:iron_ingot 8"]
+icone = "silentgear:crude_repair_kit"
+
+# ── Ligas ──
+[[q]]
+nome = "carmesim"
+ramo = "Ligas"
+titulo = "Ferro Carmesim"
+sub = "O Nether também tem ferreiro"
+texto = [
+  "Procure minério de &bFerro Carmesim&r no Nether. Com vara de Blaze e creme de magma ele vira &bAço Carmesim&r, que é ferramenta para muito tempo.",
+  "",
+  "Aproveite a viagem: ouro com pó de Blaze dá &bOuro de Blaze&r, e a oficina vai pedir.",
+]
+depende = ["primeira_ferramenta", "era1:nether"]
+tarefas = ["avanco silentgear:crimson_iron | Fundir Ferro Carmesim", "avanco silentgear:blaze_gold | Fazer Ouro de Blaze", "avanco silentgear:crimson_steel | Fazer Aço Carmesim"]
+premios = ["xp 100", "item minecraft:blaze_powder 8", "trouxa"]
+icone = "silentgear:crimson_steel_ingot"
+forma = "hexagon"
+
+[[q]]
+nome = "classificador"
+ramo = "Ligas"
+titulo = "Classificador de Materiais"
+sub = "Este lingote tirou nota máxima"
+texto = [
+  "Dois lingotes iguais não são iguais. O &bClassificador&r, com um &bcatalisador&r de pó brilhante, dá uma nota a cada material, e nota alta melhora a ferramenta feita com ele.",
+  "",
+  "&7Dica: classifique antes de forjar. Depois de pronta, a nota não muda.&r",
+]
+depende = ["carmesim"]
+tarefas = ["avanco silentgear:material_grader | Fazer o Classificador e o primeiro catalisador"]
+premios = ["xp 75", "item minecraft:glowstone_dust 32"]
+icone = "silentgear:material_grader"
+
+[[q]]
+nome = "reciclador"
+ramo = "Ligas"
+titulo = "Reciclador"
+sub = "Onde as espadas de esqueleto se aposentam"
+texto = [
+  "Jogue no &bReciclador&r o equipamento velho e receba de volta parte do que foi gasto nele. Quanto mais inteiro, mais volta.",
+  "",
+  "Um baú de masmorra cheio de armadura feia é, na verdade, um baú de lingotes.",
+]
+depende = ["carmesim"]
+tarefas = ["avanco silentgear:salvager | Fazer o Reciclador"]
+premios = ["xp 75", "item minecraft:iron_ingot 16"]
+icone = "silentgear:salvager"
+opcional = true
+
+[[q]]
+nome = "azure"
+ramo = "Ligas"
+titulo = "Prata Azure"
+sub = "Mineração com vista para o nada"
+texto = [
+  "No &bEnd&r há minério de &bPrata Azure&r. Com ouro e uma pérola, vira &bEletro Azure&r: das ligas mais velozes que uma picareta pode ter.",
+  "",
+  "Segure firme. Ela não espera por você.",
+]
+depende = ["carmesim"]
+tarefas = ["avanco silentgear:azure_silver | Fundir Prata Azure", "avanco silentgear:azure_electrum | Fazer Eletro Azure"]
+premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
+icone = "silentgear:azure_electrum_ingot"
+era = 2
+forma = "gear"
+tamanho = 1.5
+
+[[q]]
+nome = "gemas"
+ramo = "Ligas"
+titulo = "Gemas"
+sub = "Rubi, safira e o resto da joalheria"
+texto = [
+  "O &bSilent Gems&r espalha dezenas de gemas pelo mundo, e cada uma serve de material para as suas ferramentas.",
+  "",
+  "Na mesma terra há &bminério do caos&r. A &bEssência do Caos&r que ele solta, com prata e ouro, faz os teletransportadores de gema: dois da mesma cor, ligados, e o reino encolhe.",
+]
+depende = ["primeira_ferramenta"]
+tarefas = ["item silentgems:chaos_essence 4", "item silentgems:ruby"]
+sem_receita = "minérios do Silent Gems"
+premios = ["xp 60", "item minecraft:emerald 8"]
+opcional = true
+
+# ── Fundição ──
+[[q]]
+nome = "refratario"
+ramo = "Fundição"
+titulo = "Tijolo Refratário"
+sub = "Barro com ambição"
+texto = [
+  "Argila e areia viram &bArgila Refratária&r; o forno faz o tijolo. É a única matéria-prima da &bFundição&r do Productive Metalworks.",
+  "",
+  "Separe umas duas pilhas. Controlador, dreno, tanque e mesa saem todos dele.",
+]
+depende = ["era1:po"]
+tarefas = ["item productivemetalworks:fire_brick 64"]
+premios = ["xp 50", "item minecraft:clay 16"]
+
+[[q]]
+nome = "fundicao"
+ramo = "Fundição"
+titulo = "Fundição"
+sub = "Três por três de péssimas ideias quentes"
+texto = [
+  "Chão de &bBobinas de Aquecimento&r, paredes de tijolo com um &bControlador&r, um &bTanque&r e um &bDreno&r. O menor tamanho é 3x3 com dois de altura e ar no meio.",
+  "",
+  "Encha o tanque de lava, jogue o metal pela boca e veja derreter. As quinas são opcionais. Olhar para dentro também.",
+  "",
+  "&7Dica: segure a tecla do Ponder sobre o controlador e o próprio mod mostra a montagem.&r",
+]
+depende = ["refratario"]
+tarefas = ["item productivemetalworks:black_foundry_controller", "item productivemetalworks:black_foundry_tank", "item productivemetalworks:black_foundry_drain", "item productivemetalworks:liquid_heating_coil"]
+premios = ["xp 100", "item minecraft:lava_bucket", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "moldes"
+ramo = "Fundição"
+titulo = "Moldes"
+sub = "Derrame com carinho"
+texto = [
+  "Uma &bTorneira&r no dreno, uma &bMesa&r embaixo. Ponha um lingote qualquer na mesa e derrame ouro por cima: o lingote some e fica o &bMolde&r.",
+  "",
+  "A &bBacia&r faz blocos. Há molde de placa, vara, engrenagem e gema, e há moldes de peça do Silent Gear também.",
+]
+depende = ["fundicao"]
+tarefas = ["item productivemetalworks:foundry_tap", "item productivemetalworks:casting_table", "item productivemetalworks:casting_basin", "item productivemetalworks:ingot_cast"]
+sem_receita = "derrame um metal sobre um lingote, na Mesa de Moldagem"
+premios = ["xp 75", "item minecraft:gold_ingot 8"]
+icone = "productivemetalworks:casting_table"
+
+[[q]]
+nome = "carne"
+ramo = "Fundição"
+titulo = "Lingote de Carne"
+sub = "Alguém tinha que tentar"
+texto = [
+  "Derreta carne na Fundição. Moldou? Parabéns, agora existe um &bLingote de Carne&r no reino.",
+  "",
+  "O Curtidor pediu para não ser incluído nisto. O Cozinheiro pediu mais dois.",
+]
+depende = ["moldes"]
+tarefas = ["item productivemetalworks:meat_ingot 4"]
+sem_receita = "carne derretida no molde de lingote"
+premios = ["xp 50", "item minecraft:cooked_beef 16"]
+opcional = true
+
+# ── Ferramentas modernas ──
+[[q]]
+nome = "vara"
+ramo = "Obras"
+titulo = "Vara de Construção"
+sub = "A parede cresce sozinha, quase"
+texto = [
+  "Aponte a &bVara&r para uma face, clique, e os blocos iguais do inventário completam a parede. Ferro põe mais que madeira, diamante mais que ferro.",
+  "",
+  "Na mesa de ferraria ela aceita &bmodelos&r: colocar no ar, trocar blocos, demolir.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco constructionstick:iron_stick | Fazer uma Vara de Construção"]
+premios = ["xp 50", "item minecraft:stone_bricks 64"]
+icone = "constructionstick:iron_stick"
+forma = "hexagon"
+
+[[q]]
+nome = "acessorios"
+ramo = "Obras"
+titulo = "Copiar e colar"
+sub = "Arquitetura por plágio de si mesmo"
+texto = [
+  "O &bAcessório de Construção&r ergue linhas e planos. O de &bCopiar e Colar&r guarda uma casa inteira e a repete, desde que você tenha os blocos.",
+  "",
+  "Todos usam energia: ponha na &bEstação de Carregamento&r com um carvão. Uma vila simétrica está a três cliques daqui.",
+]
+depende = ["vara", "era_2_ferro:energia"]
+tarefas = ["item buildinggadgets2:gadget_building", "item buildinggadgets2:gadget_copy_paste", "item charginggadgets:charging_station"]
+premios = ["xp 100", "item minecraft:redstone 32", "trouxa"]
+era = 2
+
+[[q]]
+nome = "minerador_portatil"
+ramo = "Obras"
+titulo = "Dispositivo de Mineração"
+sub = "Um laser. Na mão. Que alegria."
+texto = [
+  "Aponte e segure: a pedra some. Na &bBancada de Modificação&r ele recebe tamanho, fortuna, toque de seda, ímã e a &bLixeira&r, que joga fora o pedregulho antes de você ver.",
+  "",
+  "O MK1 já basta para começar. A diferença entre os modelos é quantas melhorias cabem.",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item mininggadgets:mininggadget_simple", "item mininggadgets:modificationtable"]
+premios = ["xp 125", "item minecraft:diamond 3", "trouxa"]
+era = 2
+forma = "hexagon"
+
+[[q]]
+nome = "jetpack"
+ramo = "Obras"
+titulo = "Jetpack"
+sub = "Comece pelo de madeira. Sim, madeira."
+texto = [
+  "Tira de couro, bobinas, dois &bPropulsores&r e um &bCapacitor&r. O primeiro modelo é de &emadeira&r e o seguinte se faz com ele: pedra, cobre, ferro, até os que cruzam o reino sem descer.",
+  "",
+  "Carregue como qualquer bateria. Material melhor sobe mais rápido e dura mais no ar.",
+  "",
+  "&7Dica: aprenda onde fica a tecla de pairar antes de aprender onde fica o chão.&r",
+]
+depende = ["era_2_ferro:energia"]
+tarefas = ["item ironjetpacks:jetpack"]
+premios = ["xp 125", "item minecraft:feather 8", "bolsa"]
+era = 2

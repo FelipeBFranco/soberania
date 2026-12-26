@@ -1,0 +1,639 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "undergarden"
+	group: "0A000000000000E2"
+	icon: {
+		id: "undergarden:catalyst"
+	}
+	id: "5600000000000000"
+	order_index: 53
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C0000000101C000"]
+			description: [
+				"Uma floresta inteira no escuro, com cogumelos azuis, rios e coisas que acham você apetitoso. Marque o portal com luz: aqui tudo se parece."
+				""
+				"Faça um &bEstilingue&r com gravetos e um galho retorcido e recolha &bseixos&r. É arma barata e munição que se cata no chão."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "undergarden:slingshot"
+			}
+			id: "5600000001001000"
+			rewards: [
+				{
+					id: "5600000003001001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5600000003001002"
+					item: { count: 64, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O sol nunca ouviu falar daqui"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/slingshot"
+					criterion: ""
+					id: "5600000002001001"
+					title: "Fazer um Estilingue"
+					type: "advancement"
+				}
+				{
+					advancement: "undergarden:undergarden/shoot_slingshot"
+					criterion: ""
+					id: "5600000002001002"
+					title: "Acertar algo com um seixo"
+					type: "advancement"
+				}
+			]
+			title: "Jardim de baixo"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5600000001001000"]
+			description: [
+				"Plante a semente do &bJerimum Deprimido&r. Cresce no escuro, vira torta, lanterna e, mais tarde, cabeça de máquina."
+				""
+				"O Fazendeiro acha triste. O Cozinheiro acha saboroso. Os dois têm razão."
+			]
+			icon: {
+				id: "undergarden:gloomgourd"
+			}
+			id: "5600000001002000"
+			rewards: [
+				{
+					id: "5600000003002001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5600000003002002"
+					item: { count: 16, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Nem ele queria nascer aqui"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/plant_gloomgourd"
+					criterion: ""
+					id: "5600000002002001"
+					title: "Plantar um Jerimum Deprimido"
+					type: "advancement"
+				}
+			]
+			title: "Jerimum Deprimido"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5600000001001000"]
+			description: [
+				"Nos lagos nada um bichinho que não decidiu o que é. Pegue um com um &ebalde&r de água."
+				""
+				"Um aquário na sala do trono impressiona mais que cabeça de dragão. E não cheira. Quase."
+			]
+			icon: {
+				id: "undergarden:gwibling_bucket"
+			}
+			id: "5600000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5600000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5600000003003002"
+					item: { count: 2, id: "minecraft:bucket" }
+					type: "item"
+				}
+			]
+			subtitle: "Meio boi, meio peixe, inteiro fofo"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/catch_gwibling"
+					criterion: ""
+					id: "5600000002003001"
+					title: "Pescar um Boixinho com balde"
+					type: "advancement"
+				}
+			]
+			title: "Boixinho"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5600000001001000"]
+			description: [
+				"O metal comum daqui é o &bObstrúmio&r. A armadura dele é boa e as ferramentas servem de base para as melhores da dimensão."
+				""
+				"Nas terras frias há também &bAço Gélido&r, que esfria quem apanha."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "undergarden:cloggrum_ingot"
+			}
+			id: "5600000001004000"
+			rewards: [
+				{
+					id: "5600000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5600000003004002"
+					item: { count: 32, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5600000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Pesado, teimoso, resistente"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/mine_ore"
+					criterion: ""
+					id: "5600000002004001"
+					title: "Tirar um minério do Undergarden"
+					type: "advancement"
+				}
+				{
+					advancement: "undergarden:undergarden/cloggrum_armor"
+					criterion: ""
+					id: "5600000002004002"
+					title: "Vestir a armadura completa de Obstrúmio"
+					type: "advancement"
+				}
+			]
+			title: "Obstrúmio"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5600000001004000"]
+			description: [
+				"Os &bPedrudos&r são grandes, calmos e fazem negócio. A moeda deles é o &bRegálio&r, então mine um pouco antes de puxar assunto."
+				""
+				"Só ficam bravos se você bater. Trate como trataria o Mestre de Obras."
+			]
+			icon: {
+				id: "undergarden:regalium_crystal"
+			}
+			id: "5600000001005000"
+			rewards: [
+				{
+					id: "5600000003005001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5600000003005002"
+					item: { count: 8, id: "minecraft:emerald" }
+					type: "item"
+				}
+			]
+			subtitle: "Freguês fiel, conversa curta"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/stoneborn_trade"
+					criterion: ""
+					id: "5600000002005001"
+					title: "Fazer uma troca com um Pedrudo"
+					type: "advancement"
+				}
+			]
+			title: "Comércio com um Pedrudo"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5600000001001000"]
+			description: [
+				"Os &bApodrecidos&r carregam &bfragmentos utáricos&r. Com um graveto, viram uma tocha que &efere&r os que chegam perto."
+				""
+				"Cerque o portal com elas antes de dormir deste lado. Depois, durma do outro."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "undergarden:shard_torch"
+			}
+			id: "5600000001006000"
+			rewards: [
+				{
+					id: "5600000003006001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5600000003006002"
+					item: { count: 32, id: "minecraft:stick" }
+					type: "item"
+				}
+			]
+			subtitle: "Luz que morde"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/kill_rotling"
+					criterion: ""
+					id: "5600000002006001"
+					title: "Matar um Podrito"
+					type: "advancement"
+				}
+				{
+					advancement: "undergarden:undergarden/shard_torch"
+					criterion: ""
+					id: "5600000002006002"
+					title: "Fazer a Tocha de Fragmento"
+					type: "advancement"
+				}
+			]
+			title: "Tocha de Fragmento"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5600000001004000"]
+			description: [
+				"As &bCatacumbas&r são um emaranhado de tijolo cinza, com os antigos donos ainda de serviço. Alguns carregam um &bMachado de Batalha&r de Obstrúmio."
+				""
+				"Tome um deles. É a melhor arma que se acha antes do que está no fundo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "undergarden:cloggrum_battleaxe"
+			}
+			id: "5600000001007000"
+			rewards: [
+				{
+					id: "5600000003007001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5600000003007002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5600000003007003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Quem esqueceu, esqueceu lá dentro"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/catacombs"
+					criterion: ""
+					id: "5600000002007001"
+					title: "Entrar nas Catacumbas"
+					type: "advancement"
+				}
+				{
+					advancement: "undergarden:undergarden/cloggrum_battleaxe"
+					criterion: ""
+					id: "5600000002007002"
+					title: "Tomar um Machado de Batalha"
+					type: "advancement"
+				}
+			]
+			title: "Corredores Esquecidos"
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5600000001007000"]
+			description: [
+				"Uma máquina de guerra ainda guarda as Catacumbas, sem saber de quê. O golpe do &6Guardião Esquecido&r joga longe: lute com espaço atrás de você."
+				""
+				"As pepitas que ele larga formam o &bLingote Esquecido&r."
+			]
+			icon: {
+				id: "undergarden:forgotten_nugget"
+			}
+			id: "5600000001008000"
+			rewards: [
+				{
+					id: "5600000003008001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5600000003008002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5600000003008003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "Fora de garantia"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/kill_forgotten_guardian"
+					criterion: ""
+					id: "5600000002008001"
+					title: "Derrotar o Guardião Esquecido"
+					type: "advancement"
+				}
+			]
+			title: "Guardião Esquecido"
+			x: 9.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5600000001008000"]
+			description: [
+				"Na mesa de ferraria, com o &bMolde&r e um &bLingote Esquecido&r, o que era Obstrúmio vira equipamento &6Esquecido&r. Comece pela &epicareta&r: é a única que abre o chão desta dimensão."
+				""
+				"O molde sai dos baús das Catacumbas e se copia com sete diamantes. Copie antes de gastar o último. Depois, o Machado de Batalha."
+			]
+			icon: {
+				id: "undergarden:forgotten_pickaxe"
+			}
+			id: "5600000001009000"
+			rewards: [
+				{
+					id: "5600000003009001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5600000003009002"
+					item: { count: 7, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5600000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Alguém lembrou como se faz"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/forgotten_ingot"
+					criterion: ""
+					id: "5600000002009001"
+					title: "Forjar um Lingote Esquecido"
+					type: "advancement"
+				}
+				{
+					id: "5600000002009002"
+					item: { count: 1, id: "undergarden:forgotten_pickaxe" }
+					type: "item"
+				}
+			]
+			title: "Ferramentas Esquecidas"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5600000001008000"]
+			description: [
+				"Ponha um &bJerimum Deprimido esculpido&r em cima de um &bBloco Esquecido&r. O pequeno que aparece atira nos monstros por você."
+				""
+				"É o guarda mais barato desta terra, se você não contar o Guardião que precisou derrubar."
+				""
+				"&7Veja antes: Jerimum Deprimido.&r"
+			]
+			icon: {
+				id: "undergarden:carved_gloomgourd"
+			}
+			id: "560000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "560000000300A001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "560000000300A002"
+					item: { count: 2, id: "minecraft:iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Agora é sua. Boa sorte."
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/summon_minion"
+					criterion: ""
+					id: "560000000200A001"
+					title: "Montar uma Máquina Esquecida"
+					type: "advancement"
+				}
+			]
+			title: "Máquina Esquecida"
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5600000001009000" "5600000001006000"]
+			description: [
+				"O fundo do Undergarden é uma camada de &bPavorrocha&r, que só cede à &epicareta Esquecida&r. Abra passagem e desça para as &6Profundezas&r, onde a doença dos Apodrecidos começa."
+				""
+				"Lá embaixo a &bInfecção Utárica&r pega em você também. Não fique até a barra encher."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "undergarden:dreadrock"
+			}
+			id: "560000000100B000"
+			rewards: [
+				{
+					id: "560000000300B001"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "560000000300B002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Havia um motivo para a barreira"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/enter_depths"
+					criterion: ""
+					id: "560000000200B001"
+					title: "Entrar nas Profundezas"
+					type: "advancement"
+				}
+			]
+			title: "Cada vez mais fundo"
+			x: 14.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["560000000100B000"]
+			description: [
+				"O &bRogdório&r é minério da Pavorrocha, nas Profundezas, e baixa a infecção: &ecoma&r um pedaço ou uma pepita."
+				""
+				"Ande sempre com alguns no bolso. O Curandeiro da colônia não atende neste andar."
+			]
+			icon: {
+				id: "undergarden:rogdorium"
+			}
+			id: "560000000100C000"
+			rewards: [
+				{
+					id: "560000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "560000000300C002"
+					item: { count: 4, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Coma a pedra. Confie."
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/cure_utheric_infection"
+					criterion: ""
+					id: "560000000200C001"
+					title: "Curar a Infecção Utárica"
+					type: "advancement"
+				}
+			]
+			title: "Antídoto"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["560000000100C000"]
+			description: [
+				"Pavorrocha, rogdório e um aglomerado utárico fazem o &bInfusor&r. Ele tem dois combustíveis, &bUtário&r e &bRogdório&r, e o resultado muda conforme qual você queima."
+				""
+				"O EMI mostra as duas metades. Com rogdório queimando, o aglomerado vira &bCristal de Utário&r."
+			]
+			icon: {
+				id: "undergarden:infuser"
+			}
+			id: "560000000100D000"
+			rewards: [
+				{
+					id: "560000000300D001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "560000000300D002"
+					item: { count: 4, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Doença de um lado, cura do outro"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/craft_infuser"
+					criterion: ""
+					id: "560000000200D001"
+					title: "Fazer o Infusor"
+					type: "advancement"
+				}
+			]
+			title: "Infusor"
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["560000000100B000"]
+			description: [
+				"Há gente morando nas Profundezas: os &bCidadãos&r, de máscara, em volta da fogueira. Olhe sem apagar o fogo deles, a menos que queira brigar com todos."
+				""
+				"Um povo inteiro que você não sabia que existia. Reinos têm disso, e a sua Coroa um dia vai ter que decidir o que fazer."
+			]
+			icon: {
+				id: "undergarden:denizen_mask"
+			}
+			id: "560000000100E000"
+			rewards: [
+				{
+					id: "560000000300E001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "560000000300E002"
+					item: { count: 4, id: "minecraft:campfire" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "560000000300E003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Eles chegaram primeiro"
+			tasks: [
+				{
+					advancement: "undergarden:undergarden/enter_denizen_camp"
+					criterion: ""
+					id: "560000000200E001"
+					title: "Encontrar um acampamento"
+					type: "advancement"
+				}
+			]
+			title: "Acampamento dos Cidadãos"
+			x: 15.0d
+			y: 1.75d
+		}
+	]
+	title: "Undergarden"
+}

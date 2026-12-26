@@ -1,0 +1,358 @@
+titulo = "Iron's Spells"
+grupo = "pilares"
+icone = "irons_spellbooks:diamond_spell_book"
+ordem = 40
+prefixo = "49"
+era = 1
+laterais = "texto"
+modo = "flexible"
+
+# Magia de combate: achar pergaminhos, inscrever, forjar, melhorar e caçar os donos dos livros raros.
+
+# ─── Primeiros feitiços ──────────────────────────────────────────────────────
+
+[[q]]
+nome = "pergaminho"
+ramo = "Aprendiz"
+titulo = "Magia de segunda mão"
+sub = "Achado não é roubado, exceto quando é"
+forma = "gear"
+tamanho = 1.5
+icone = "irons_spellbooks:scroll"
+texto = [
+  "O &bIron's Spells&r é a magia de quem vai na frente da tropa: bola de fogo, raio, escudo, cura. Ela começa com &bpergaminhos&r, que estão em baús pelo mundo e no bolso de magos.",
+  "",
+  "Dá para gastar um na hora com &ebotão direito&r, de graça e uma vez só. Melhor guardar: num livro, o mesmo feitiço vira seu para sempre.",
+  "",
+  "&7Dica: torre com mago dentro tem baú bom. O mago não gosta de visita, muito menos de visita que mexe no baú.&r",
+]
+depende = ["era1:po"]
+tarefas = ["item irons_spellbooks:scroll"]
+sem_receita = "baús de estruturas e magos"
+premios = ["xp 50", "item irons_spellbooks:arcane_essence 4"]
+
+[[q]]
+nome = "mesa_de_inscricao"
+ramo = "Aprendiz"
+titulo = "Mesa de Inscrição"
+sub = "Onde o papel vira hábito"
+texto = [
+  "Um livro, lajes, cercas e um &bCristal Mágico de Baixa Qualidade&r. A mesa passa o feitiço do pergaminho para o livro.",
+  "",
+  "Mudou de ideia? Tire o pergaminho de volta por ali mesmo. Nada se perde, só a vergonha de ter escolhido mal.",
+]
+depende = ["pergaminho"]
+tarefas = ["item irons_spellbooks:inscription_table"]
+premios = ["xp 50", "item minecraft:paper 16"]
+
+[[q]]
+nome = "diario"
+ramo = "Aprendiz"
+titulo = "Diário Frágil"
+sub = "Toda lenda começa num caderninho"
+texto = [
+  "Papel, cobre e linha fazem o &bDiário Frágil&r. Equipe no espaço de livro, junto dos acessórios, e escolha o feitiço com a tecla de seleção do mod.",
+  "",
+  "Magia gasta &bmana&r, que volta sozinha. Livros melhores têm mais espaços e aumentam a sua reserva.",
+  "",
+  "&7Dica: as teclas estão em Controles, na categoria do Iron's Spells. Vale ajustar antes de precisar.&r",
+]
+depende = ["mesa_de_inscricao"]
+tarefas = ["item irons_spellbooks:copper_spell_book", "avanco irons_spellbooks:irons_spellbooks/spell_book_equip | Equipar um livro de feitiços"]
+premios = ["xp 60", "item irons_spellbooks:arcane_essence 4"]
+
+[[q]]
+nome = "cajado"
+ramo = "Aprendiz"
+titulo = "Cajado do Barba-Cinzenta"
+sub = "Uma pá com doutorado"
+texto = [
+  "Uma pá de madeira, um lingote de ferro e &bEssência Arcana&r. Com um cajado na mão, &ebotão direito&r lança o feitiço ativo, sem tecla nenhuma.",
+  "",
+  "Cajados também dão bônus só por estarem na mão. É menos bonito que uma espada e faz mais estrago.",
+]
+depende = ["diario"]
+tarefas = ["item irons_spellbooks:graybeard_staff"]
+premios = ["xp 50", "item minecraft:amethyst_shard 4"]
+
+[[q]]
+nome = "mago_errante"
+ramo = "Aprendiz"
+titulo = "Traje de Mago Errante"
+sub = "Couro com autoestima"
+opcional = true
+texto = [
+  "Armadura de couro e Essência Arcana, peça por peça. O &bMago Errante&r protege pouco, mas aumenta a sua mana máxima, e no começo isso vale mais que ferro.",
+  "",
+  "É o uniforme ideal para o curandeiro da expedição, que não devia mesmo estar na frente.",
+]
+depende = ["diario"]
+tarefas = ["item irons_spellbooks:wandering_magician_helmet", "item irons_spellbooks:wandering_magician_chestplate", "item irons_spellbooks:wandering_magician_leggings", "item irons_spellbooks:wandering_magician_boots"]
+premios = ["xp 75", "item minecraft:leather 8"]
+
+[[q]]
+nome = "tomo_de_ferro"
+ramo = "Aprendiz"
+titulo = "Tomo Encadernado em Ferro"
+sub = "As correntes são para o leitor"
+texto = [
+  "Couro, papel e três correntes. O &bTomo Encadernado em Ferro&r tem mais espaços que o diário, e nesta altura você já tem feitiço para encher.",
+  "",
+  "Leve um de ataque, um de fuga e um de cura. Quem leva cinco de ataque vira história contada na taverna.",
+]
+depende = ["diario"]
+tarefas = ["item irons_spellbooks:iron_spell_book"]
+premios = ["xp 60", "item minecraft:chain 8"]
+
+[[q]]
+nome = "torres"
+ramo = "Aprendiz"
+titulo = "Visita ao mago"
+sub = "Ele não estava esperando ninguém"
+texto = [
+  "Há torres de &bPiromante&r em campos e florestas, torres de &bCriomante&r nas montanhas e nas terras geladas, e cabanas de &bApotecário&r nos pântanos.",
+  "",
+  "Derrote um desses magos. Eles soltam essência e pergaminhos da própria escola, e às vezes uma &bRuna&r, que você vai querer guardar.",
+  "",
+  "&7Dica: quebre a linha de visão. Mago no aberto ganha de guerreiro no aberto.&r",
+]
+depende = ["cajado"]
+tarefas = ["mata irons_spellbooks:pyromancer"]
+premios = ["xp 100", "item minecraft:golden_apple 2", "trouxa"]
+
+# ─── Ofício ──────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "tecido"
+ramo = "Ofício"
+titulo = "Tecido Arcano"
+sub = "Lã que ouviu demais"
+texto = [
+  "Oito Essências Arcanas em volta de uma lã. O &bTecido Arcano&r entra nas túnicas das escolas e nos livros melhores.",
+  "",
+  "Oito é bastante. Quem paga são as torres e as masmorras, então junte a guarda e faça um dia de cobrança.",
+]
+depende = ["torres"]
+tarefas = ["item irons_spellbooks:magic_cloth 2"]
+premios = ["xp 60", "item irons_spellbooks:arcane_essence 8"]
+
+[[q]]
+nome = "livro_de_aprendiz"
+ramo = "Ofício"
+titulo = "Livro de Feitiços de Aprendiz"
+sub = "O nome é modesto, o preço não"
+texto = [
+  "Ouro, Essência Arcana e &bPele de Hoglin&r, que só se consegue no Nether e só com o antigo dono contrariado.",
+  "",
+  "Mais espaços e mais mana. É o primeiro livro que faz um guerreiro perder tempo lendo em combate.",
+]
+depende = ["tomo_de_ferro", "era1:nether"]
+tarefas = ["item irons_spellbooks:gold_spell_book"]
+premios = ["xp 75", "item minecraft:gold_ingot 8"]
+
+[[q]]
+nome = "forja"
+ramo = "Ofício"
+titulo = "Forja de Pergaminhos"
+sub = "Chega de garimpar baú"
+forma = "hexagon"
+tamanho = 1.5
+era = 2
+texto = [
+  "Ardósia profunda polida, obsidiana chorona e um &bSigilo Arcano&r. Na forja, três coisas fazem um feitiço: &epapel&r, &etinta&r e um &efoco&r.",
+  "",
+  "O foco escolhe a escola: vara de blaze para fogo, osso congelado para gelo, garrafa de relâmpago para raio, pérola divina para o sagrado. A cor da tinta decide a raridade.",
+  "",
+  "&7Dica: pérola divina se faz com ouro e ametista. É o foco mais barato para treinar, e ainda cura.&r",
+]
+depende = ["torres", "era_2_ferro:sigilo"]
+tarefas = ["item irons_spellbooks:scroll_forge"]
+premios = ["xp 125", "item irons_spellbooks:divine_pearl 2", "item minecraft:paper 16"]
+
+[[q]]
+nome = "essencia_de_cinzas"
+ramo = "Ofício"
+titulo = "Campo de batalha antigo"
+sub = "Alguém perdeu feio aqui"
+era = 2
+texto = [
+  "O Nether guarda &bcampos de batalha&r e uma &bCidadela&r enorme, nos mesmos biomas dos bastiões. O que sobrou da guerra ainda solta &bEssência de Cinzas&r.",
+  "",
+  "Procure nas covas dos campos e nos prêmios da Cidadela. Os cavaleiros que patrulham os corredores também carregam.",
+  "",
+  "&7Dica: dois Fragmentos de Conhecimento Ancestral, duas essências e papel viram um mapa para a Cidadela mais próxima.&r",
+]
+depende = ["livro_de_aprendiz"]
+tarefas = ["item irons_spellbooks:cinder_essence 2"]
+sem_receita = "campos de batalha e Cidadela, no Nether"
+premios = ["xp 100", "item minecraft:golden_carrot 8"]
+
+[[q]]
+nome = "caldeirao"
+ramo = "Ofício"
+titulo = "Caldeirão de Alquimista"
+sub = "Pergaminho repetido vira tinta"
+era = 2
+texto = [
+  "Ferro, um caldeirão, &bGrama Hipokute&r, duas essências arcanas e uma de cinzas. Ponha fogo embaixo e água dentro.",
+  "",
+  "Jogue os pergaminhos que você não quer e recolha &bTinta&r com garrafas vazias. Dá também para apurar: quatro garrafas de comum com cobre viram uma incomum, e com ferro a incomum vira rara.",
+  "",
+  "&7Dica: aquele feitiço ruim que apareceu sete vezes finalmente tem utilidade.&r",
+]
+depende = ["essencia_de_cinzas", "forja"]
+tarefas = ["item irons_spellbooks:alchemist_cauldron", "avanco irons_spellbooks:irons_spellbooks/ink_root | Conseguir qualquer tinta"]
+premios = ["xp 100", "item minecraft:glass_bottle 8"]
+
+[[q]]
+nome = "livro_encantado"
+ramo = "Ofício"
+titulo = "Livro de Feitiços Encantado"
+sub = "Agora sim, uma arma"
+era = 2
+texto = [
+  "Diamantes, pele de hoglin, Tecido Arcano e um &elivro encantado&r qualquer. É o melhor livro que dá para fazer sem netherita.",
+  "",
+  "A partir daqui, o que falta não é espaço, é nível. E para nível existe a bigorna.",
+]
+depende = ["tecido", "livro_de_aprendiz"]
+tarefas = ["item irons_spellbooks:diamond_spell_book"]
+premios = ["xp 125", "item minecraft:diamond 2", "bolsa"]
+
+[[q]]
+nome = "bigorna"
+ramo = "Ofício"
+titulo = "Bigorna Arcana"
+sub = "Bater em papel até ele melhorar"
+forma = "hexagon"
+tamanho = 1.5
+texto = [
+  "Ametista, um diamante, ardósia profunda, uma bigorna e uma &bPeça de Mestre&r. Um pergaminho mais a tinta do nível seguinte sobe um nível.",
+  "",
+  "Ela também &bimbui&r feitiços em armas, então a espada do capitão pode soltar uma rajada de gelo sem o capitão saber ler.",
+  "",
+  "&7Dica: o feitiço preso num livro único sobe de nível aqui, com um pergaminho melhor do mesmo feitiço.&r",
+]
+depende = ["torres"]
+tarefas = ["item irons_spellbooks:arcane_anvil"]
+premios = ["xp 100", "item irons_spellbooks:arcane_essence 8", "trouxa"]
+
+# ─── Mestre ──────────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "escola"
+ramo = "Mestre"
+titulo = "Vestir a camisa"
+sub = "E a túnica, e o chapéu"
+icone = "irons_spellbooks:pyromancer_chestplate"
+texto = [
+  "Oito Tecidos Arcanos fazem as &bTúnicas de Mago&r. Com uma &bRuna&r e essência, ela vira a túnica de uma escola: fogo, gelo, raio, sagrado, ender, natureza e outras.",
+  "",
+  "Cada peça aumenta só o dano da própria escola. Escolha uma e fique bom nela, em vez de medíocre em sete.",
+  "",
+  "&7Dica: runas saem das estruturas e dos magos. Uma runa errada pode ser limpa com a Pedra da Absolvição e regravada.&r",
+]
+depende = ["tecido", "bigorna"]
+tarefas = ["item irons_spellbooks:wizard_chestplate"]
+premios = ["xp 100", "item irons_spellbooks:shriving_stone"]
+
+[[q]]
+nome = "mithril"
+ramo = "Mestre"
+titulo = "Mithril"
+sub = "Leve como pena, raro como paciência"
+era = 2
+texto = [
+  "O minério fica abaixo da camada &e-38&r, sempre cercado de pedra, nunca à mostra numa caverna. Um alto-forno tira &bSucata de Mithril&r, e quatro sucatas fazem um lingote.",
+  "",
+  "Você precisa de um. Só um. Boa escavação.",
+]
+depende = ["bigorna"]
+tarefas = ["item irons_spellbooks:mithril_ingot"]
+premios = ["xp 125", "item minecraft:torch 64"]
+
+[[q]]
+nome = "orbe_de_melhoria"
+ramo = "Mestre"
+titulo = "Orbe de Melhoria"
+sub = "O último degrau é redondo"
+era = 2
+texto = [
+  "Um lingote de mithril, quatro de &bMetal Arcano&r e quatro Essências de Cinzas fazem o orbe vazio. Oito runas iguais em volta dele decidem o que ele melhora.",
+  "",
+  "Aplique na Bigorna Arcana, em armaduras ou livros. É caro, é permanente e é o que separa o arquimago do rapaz que sabe acender fogueira.",
+]
+depende = ["mithril", "essencia_de_cinzas"]
+tarefas = ["item irons_spellbooks:upgrade_orb"]
+premios = ["xp 150", "item irons_spellbooks:arcane_essence 16", "bolsa"]
+
+[[q]]
+nome = "joalheria"
+ramo = "Mestre"
+titulo = "Joalheria e Você"
+sub = "Autoajuda com pedras"
+opcional = true
+texto = [
+  "Um livro e um lingote de cobre dão o guia; cobre e tábuas dão a &bEstação de Joalheria&r. Anéis e colares saem de um &bpadrão&r, um metal e uma gema.",
+  "",
+  "Padrões bons estão em baús e com aldeões. Metal arcano, mithril e pérola divina também servem de material, com bônus para magos.",
+]
+depende = ["mesa_de_inscricao"]
+tarefas = ["item irons_jewelry:jewelcrafting_station", "item irons_jewelry:jewelcrafting_guide"]
+premios = ["xp 60", "item minecraft:gold_ingot 4"]
+
+# ─── Reis e almas ────────────────────────────────────────────────────────────
+
+[[q]]
+nome = "bussola"
+ramo = "Reis e almas"
+titulo = "Bússola Desviada"
+sub = "Ela aponta para o problema"
+texto = [
+  "Ferro, Essência Arcana e uma lanterna de alma. A &bBússola Desviada&r não liga para o norte: ela aponta para as &bCatacumbas&r.",
+  "",
+  "Lá embaixo há um rei que não aceitou a aposentadoria. Entre com comida, luz e pelo menos um amigo que corra mais devagar que você.",
+]
+depende = ["torres"]
+tarefas = ["item irons_spellbooks:wayward_compass", "avanco irons_spellbooks:irons_spellbooks/enter_catacombs | Entrar nas Catacumbas"]
+premios = ["xp 100", "item minecraft:lantern 8"]
+
+[[q]]
+nome = "rei_morto"
+ramo = "Reis e almas"
+titulo = "O Rei Morto"
+sub = "Longa morte ao rei"
+forma = "pentagon"
+tamanho = 1.75
+era = 2
+icone = "irons_spellbooks:necronomicon_spell_book"
+texto = [
+  "O &6Rei Morto&r espera no fundo das Catacumbas. Ele invoca mortos, levanta a mão e a sala piora. Não lute num canto.",
+  "",
+  "Ele pode largar o &bCajado Sangrento&r e um livro de feitiços negros que ninguém consegue fabricar. Um reino com esse livro na estante dorme de olho aberto.",
+  "",
+  "&7Dica: caçada de grupo. Feitiços sagrados e fogo doem mais em morto-vivo.&r",
+]
+depende = ["bussola"]
+tarefas = ["mata irons_spellbooks:dead_king"]
+premios = ["xp 250", "item minecraft:golden_apple 4", "dadiva"]
+
+[[q]]
+nome = "convocador"
+ramo = "Reis e almas"
+titulo = "Um eco na Cidadela"
+sub = "Chame, e ele responde"
+forma = "pentagon"
+tamanho = 1.75
+era = 3
+icone = "irons_spellbooks:cinderous_soulcaller"
+texto = [
+  "Seis Essências de Cinzas, duas sucatas de netherita e um &bFragmento Ecoante&r fazem o &bConvocador de Almas Cinosas&r. Na &bCidadela&r do Nether há uma pedra que escuta: use o convocador perto dela.",
+  "",
+  "Responde o senhor da casa, e ele vem em chamas. Resistência a fogo não é sugestão.",
+  "",
+  "&7Dica: se nada ecoar de volta, você está longe da pedra certa. Ande pela Cidadela e tente de novo.&r",
+]
+depende = ["rei_morto", "essencia_de_cinzas"]
+tarefas = ["item irons_spellbooks:cinderous_soulcaller", "mata irons_spellbooks:fire_boss"]
+premios = ["xp 300", "item minecraft:netherite_scrap 2", "dadiva"]

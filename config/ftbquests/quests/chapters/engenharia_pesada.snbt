@@ -1,0 +1,1123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engenharia_pesada"
+	group: "0A000000000000E2"
+	icon: {
+		id: "immersiveengineering:heavy_engineering"
+	}
+	id: "4300000000000000"
+	order_index: 27
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bImmersive Engineering&r faz máquinas do tamanho de casas: você empilha os blocos na forma certa e bate com o &eMartelo&r. Se estiver certo, vira uma máquina."
+				""
+				"Um livro e uma alavanca dão o &bManual do Engenheiro&r, que mostra cada estrutura em 3D, camada por camada. Leve no bolso."
+			]
+			hide_dependency_lines: true
+			id: "4300000001001000"
+			rewards: [
+				{
+					id: "4300000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4300000003001002"
+					item: { count: 16, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Noventa por cento de tudo aqui"
+			tasks: [
+				{
+					id: "4300000002001001"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+				{
+					id: "4300000002001002"
+					item: { count: 1, id: "immersiveengineering:manual" }
+					type: "item"
+				}
+			]
+			title: "Martelo do Engenheiro"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001001000"]
+			description: [
+				"Um cubo de três por três por três de &bTijolos de Coque&r, e o Martelo no meio de um lado. Põe carvão, sai &bcoque&r e um óleo escuro chamado &bcreosoto&r."
+				""
+				"Coque queima o dobro e é o único combustível que o alto-forno aceita, junto com o carvão vegetal."
+			]
+			icon: {
+				id: "immersiveengineering:coke_oven"
+			}
+			id: "4300000001002000"
+			rewards: [
+				{
+					id: "4300000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003002002"
+					item: { count: 8, id: "minecraft:coal_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Vinte e sete tijolos e um tapa"
+			tasks: [
+				{
+					advancement: "immersiveengineering:main/mb_cokeoven"
+					criterion: ""
+					id: "4300000002002001"
+					title: "Formar o Forno de Coque"
+					type: "advancement"
+				}
+			]
+			title: "Forno de Coque"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001002000"]
+			description: [
+				"Oito tábuas em volta de um balde de &ecreosoto&r. A &bMadeira Tratada&r não apodrece, e metade das receitas do mod pede por ela."
+				""
+				"É também um belo piso de fábrica. O decorador da colônia finge que não gostou."
+			]
+			id: "4300000001003000"
+			rewards: [
+				{
+					id: "4300000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4300000003003002"
+					item: { count: 64, id: "minecraft:oak_planks" }
+					type: "item"
+				}
+			]
+			subtitle: "Cheira mal e dura para sempre"
+			tasks: [
+				{
+					count: 32L
+					id: "4300000002003001"
+					item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+					type: "item"
+				}
+			]
+			title: "Madeira tratada"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4300000001002000"]
+			description: [
+				"Outro cubo de 27, agora de &bTijolos Refratários&r, e outro tapa no meio. Ferro e coque entram, &bAço&r e escória saem."
+				""
+				"Este primeiro é na mão. O &bAlto-forno Aprimorado&r, com tijolos reforçados e um funil em cima, aceita esteira na entrada e na saída."
+				""
+				"&7Dica: tire a escória. Se ela encher, o forno para e não avisa ninguém.&r"
+			]
+			icon: {
+				id: "immersiveengineering:blastbrick"
+			}
+			id: "4300000001004000"
+			rewards: [
+				{
+					id: "4300000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4300000003004002"
+					item: { count: 32, id: "minecraft:nether_brick" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O aço do jeito antigo"
+			tasks: [
+				{
+					advancement: "immersiveengineering:main/mb_blastfurnace"
+					criterion: ""
+					id: "4300000002004001"
+					title: "Formar o Alto-forno"
+					type: "advancement"
+				}
+				{
+					count: 16L
+					id: "4300000002004002"
+					item: { count: 1, id: "mekanism:ingot_steel" }
+					type: "item"
+				}
+			]
+			title: "Alto-forno"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4300000001003000" "0C00000001002000"]
+			description: [
+				"Pede uma &6Peça de Mestre&r. Ponha nela uma &bPlanta do Engenheiro&r e ela passa a fazer o que a planta mostra: componentes, moldes, balas."
+				""
+				"Comece pela planta de &ecomponentes&r e pela de &emoldes&r. Os &bComponentes Mecânicos&r entram em toda máquina grande."
+			]
+			id: "4300000001005000"
+			rewards: [
+				{
+					id: "4300000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4300000003005002"
+					item: { count: 16, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Plantas, moldes e um pouco de graxa"
+			tasks: [
+				{
+					id: "4300000002005001"
+					item: { count: 1, id: "immersiveengineering:workbench" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4300000002005002"
+					item: { count: 1, id: "immersiveengineering:component_iron" }
+					type: "item"
+				}
+			]
+			title: "Bancada do Engenheiro"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4300000001003000"]
+			description: [
+				"Um &bDínamo Cinético&r e um &bMoinho de Vento&r na ponta. Quanto mais alto e mais livre o ar em volta, melhor."
+				""
+				"Moinho no telhado, vila com cara de cartão-postal e a luz da rua por conta do clima."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "immersiveengineering:windmill"
+			}
+			id: "4300000001006000"
+			rewards: [
+				{
+					id: "4300000003006001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003006002"
+					item: { count: 16, id: "minecraft:white_wool" }
+					type: "item"
+				}
+			]
+			subtitle: "O primeiro patrão que trabalha de graça"
+			tasks: [
+				{
+					advancement: "immersiveengineering:main/place_dynamo"
+					criterion: ""
+					id: "4300000002006001"
+					title: "Colocar um Dínamo"
+					type: "advancement"
+				}
+				{
+					advancement: "immersiveengineering:main/place_windmill"
+					criterion: ""
+					id: "4300000002006002"
+					title: "Colocar um Moinho de Vento"
+					type: "advancement"
+				}
+			]
+			title: "Vento e dínamo"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001006000"]
+			description: [
+				"Ponha dois &bConectores&r, clique num com a &bBobina de Fio&r e depois no outro. A energia corre pelo ar, com poste e barriga no cabo."
+				""
+				"Baixa, média e alta tensão usam fios e conectores diferentes, e só o &bTransformador&r junta uma com a outra. Fio pelado dá choque em quem encosta."
+			]
+			icon: {
+				id: "immersiveengineering:wirecoil_copper"
+			}
+			id: "4300000001007000"
+			rewards: [
+				{
+					id: "4300000003007001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003007002"
+					item: { count: 8, id: "immersiveengineering:connector_lv" }
+					type: "item"
+				}
+			]
+			subtitle: "Passarinho pousa, criança não"
+			tasks: [
+				{
+					advancement: "immersiveengineering:main/connect_wire"
+					criterion: ""
+					id: "4300000002007001"
+					title: "Ligar um fio entre dois conectores"
+					type: "advancement"
+				}
+			]
+			title: "Fios de verdade"
+			x: 5.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001007000"]
+			description: [
+				"Com o &bGancho&r na mão, segure o &ebotão direito&r perto de um cabo e deslize por ele até o próximo poste."
+				""
+				"Quem planejou a rede com capricho ganhou, sem saber, um sistema de transporte."
+				""
+				"&7Veja antes: Bancada do Engenheiro.&r"
+			]
+			id: "4300000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003008001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4300000003008002"
+					item: { count: 16, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			subtitle: "O bonde do reino, versão de um passageiro"
+			tasks: [
+				{
+					id: "4300000002008001"
+					item: { count: 1, id: "immersiveengineering:skyhook" }
+					type: "item"
+				}
+			]
+			title: "Gancho"
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4300000001007000"]
+			description: [
+				"Uma locomotiva parada que faz alta tensão. Bebe &bbiodiesel&r: óleo da &bPrensa&r de sementes e etanol do &bFermentador&r, juntos na &bRefinaria&r."
+				""
+				"É a única usina do reino que nasce na lavoura. O fazendeiro passou a andar de peito estufado."
+				""
+				"&7Veja antes: Bancada do Engenheiro.&r"
+			]
+			icon: {
+				id: "immersiveengineering:diesel_generator"
+			}
+			id: "4300000001009000"
+			rewards: [
+				{
+					id: "4300000003009001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4300000003009002"
+					item: { count: 64, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003009003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Faz barulho de progresso"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_refinery"
+					criterion: ""
+					id: "4300000002009001"
+					title: "Formar a Refinaria"
+					type: "advancement"
+				}
+				{
+					advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+					criterion: ""
+					id: "4300000002009002"
+					title: "Formar o Gerador de Diesel"
+					type: "advancement"
+				}
+			]
+			title: "Gerador de Diesel"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4300000001005000"]
+			description: [
+				"Monte a forma do Manual e bata no pistão. Com um &bmolde&r encaixado, a &bPrensa de Metal&r faz chapas, varas, fios ou engrenagens de tudo o que passar pela esteira."
+				""
+				"Uma por molde, enfileiradas, e a oficina inteira do reino passa a comer em bandeja."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "immersiveengineering:metal_press"
+			}
+			id: "430000000100A000"
+			rewards: [
+				{
+					id: "430000000300A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "430000000300A002"
+					item: { count: 16, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430000000300A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Um molde para cada teimosia"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_metalpress"
+					criterion: ""
+					id: "430000000200A001"
+					title: "Formar a Prensa de Metal"
+					type: "advancement"
+				}
+				{
+					id: "430000000200A002"
+					item: { count: 1, id: "immersiveengineering:mold_plate" }
+					type: "item"
+				}
+			]
+			title: "Prensa de Metal"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["430000000100A000"]
+			description: [
+				"Dois tambores de aço que moem o que cair em cima: &bdois pós por minério&r, cascalho por pedra e, sim, monstros por engano."
+				""
+				"O minério entra por cima e o pó sai na frente, embaixo. Ponha uma grade. Os cidadãos são curiosos."
+			]
+			icon: {
+				id: "immersiveengineering:crusher"
+			}
+			id: "430000000100B000"
+			rewards: [
+				{
+					id: "430000000300B001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "430000000300B002"
+					item: { count: 4, id: "minecraft:raw_iron_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Não use gravata perto"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_crusher"
+					criterion: ""
+					id: "430000000200B001"
+					title: "Formar a Trituradora"
+					type: "advancement"
+				}
+			]
+			title: "Trituradora"
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001005000" "4300000001007000"]
+			description: [
+				"Terra, semente, água e energia dentro de uma &bEstufa&r de vidro. A planta cresce, é colhida e replantada sozinha, dia e noite."
+				""
+				"Cânhamo, trigo, até fruta de coro. Adubo por cima acelera ainda mais."
+			]
+			hide_dependency_lines: true
+			id: "430000000100C000"
+			rewards: [
+				{
+					id: "430000000300C001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "430000000300C002"
+					item: { count: 32, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma floresta do tamanho de um vaso"
+			tasks: [
+				{
+					count: 2L
+					id: "430000000200C001"
+					item: { count: 1, id: "immersiveengineering:cloche" }
+					type: "item"
+				}
+			]
+			title: "Estufa"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["430000000100B000"]
+			description: [
+				"Uma cuba de aço com três &beletrodos&r de grafite em cima. Funde muitos itens de uma vez, faz ligas e recicla armadura velha em metal."
+				""
+				"Os eletrodos se gastam e só você pode trocar. É a máquina mais imponente da fábrica, e ela sabe disso."
+			]
+			icon: {
+				id: "immersiveengineering:arc_furnace"
+			}
+			id: "430000000100D000"
+			rewards: [
+				{
+					id: "430000000300D001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "430000000300D002"
+					item: { count: 2, id: "mekanism:block_steel" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430000000300D003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Três raios domesticados"
+			tasks: [
+				{
+					advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+					criterion: ""
+					id: "430000000200D001"
+					title: "Formar a Fornalha de Arco"
+					type: "advancement"
+				}
+			]
+			title: "Fornalha de Arco"
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["430000000100D000"]
+			description: [
+				"Com as &bFerramentas de Pesquisa&r, clique em pedra e terra pelo mundo para achar &bVeios Minerais&r, riqueza espalhada que picareta nenhuma alcança."
+				""
+				"Sobre o veio, erga a &bEscavadora&r, a maior máquina do mod. A roda desce, o chão devolve minério, e a fila de carroças começa."
+			]
+			icon: {
+				id: "immersiveengineering:excavator"
+			}
+			id: "430000000100E000"
+			rewards: [
+				{
+					id: "430000000300E001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "430000000300E002"
+					item: { count: 8, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430000000300E003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "A roda que come montanha"
+			tasks: [
+				{
+					id: "430000000200E001"
+					item: { count: 1, id: "immersiveengineering:survey_tools" }
+					type: "item"
+				}
+				{
+					advancement: "immersiveengineering:multiblocks/mb_excavator"
+					criterion: ""
+					id: "430000000200E002"
+					title: "Formar a Escavadora"
+					type: "advancement"
+				}
+			]
+			title: "Escavadora"
+			x: 9.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4300000001005000"]
+			description: [
+				"A &bMineradoura&r é uma broca a combustível que abre túnel de três por três. Encha com biodiesel e escolha a cabeça, de ferro ou de aço."
+				""
+				"Na Bancada ela aceita melhorias, até para trabalhar debaixo d'água."
+			]
+			hide_dependency_lines: true
+			id: "430000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "430000000300F001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "430000000300F002"
+					item: { count: 2, id: "minecraft:iron_block" }
+					type: "item"
+				}
+			]
+			subtitle: "Três por três, com motor"
+			tasks: [
+				{
+					id: "430000000200F001"
+					item: { count: 1, id: "immersiveengineering:drill" }
+					type: "item"
+				}
+				{
+					id: "430000000200F002"
+					item: { count: 1, id: "immersiveengineering:drillhead_iron" }
+					type: "item"
+				}
+			]
+			title: "Broca de mão"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001005000"]
+			description: [
+				"Peças no tambor, balas numa planta própria. O &bRevólver&r leva oito cartuchos e cada tipo faz uma coisa: perfura, queima, explode."
+				""
+				"Num mundo de espada e feitiço, é uma opinião impopular e barulhenta."
+			]
+			hide_dependency_lines: true
+			id: "4300000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003010001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "4300000003010002"
+					item: { count: 16, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+			]
+			subtitle: "Oito argumentos, no máximo"
+			tasks: [
+				{
+					id: "4300000002010001"
+					item: { count: 1, id: "immersiveengineering:revolver" }
+					type: "item"
+				}
+			]
+			title: "Revólver"
+			x: 15.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001010000"]
+			description: [
+				"A &bTorreta de Arma&r mira sozinha no que você mandar. Ela precisa de energia, de balas e de um &esinal de redstone&r para ficar ligada."
+				""
+				"&7Veja antes: Fios de verdade.&r"
+				""
+				"&7Dica: na janela dela há uma lista de nomes que não devem levar tiro. Confira antes da próxima invasão, os seus cidadãos agradecem.&r"
+			]
+			id: "4300000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003011001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4300000003011002"
+					item: { count: 32, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003011003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O guarda que não pede almoço"
+			tasks: [
+				{
+					id: "4300000002011001"
+					item: { count: 1, id: "immersiveengineering:turret_gun" }
+					type: "item"
+				}
+			]
+			title: "Torreta"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001010000"]
+			description: [
+				"Segure o botão até a carga chegar a 99 e solte. O &bCanhão Elétrico&r atira varas de ferro ou de aço, e até tridentes, longe demais para o alvo reclamar."
+				""
+				"Uma no alto de cada torre e a muralha ganha outro sentido."
+			]
+			id: "4300000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003012001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4300000003012002"
+					item: { count: 16, id: "mekanism:ingot_steel" }
+					type: "item"
+				}
+			]
+			subtitle: "Varas de aço em alta velocidade"
+			tasks: [
+				{
+					id: "4300000002012001"
+					item: { count: 1, id: "immersiveengineering:railgun" }
+					type: "item"
+				}
+			]
+			title: "Canhão Elétrico"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bRailcraft&r faz trilhos melhores que os comuns: a &bLaminadora Manual&r transforma ferro em carris, e carris sobre dormentes viram trilho."
+				""
+				"Dá também para desmontar trilho comum em carril, na bancada. Comece com a linha mina-Armazém, que se paga em um dia."
+			]
+			hide_dependency_lines: true
+			id: "4300000001013000"
+			rewards: [
+				{
+					id: "4300000003013001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003013002"
+					item: { count: 32, id: "minecraft:rail" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Ferro no chão, reino maior"
+			tasks: [
+				{
+					id: "4300000002013001"
+					item: { count: 1, id: "railcraft:manual_rolling_machine" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4300000002013002"
+					item: { count: 1, id: "railcraft:standard_rail" }
+					type: "item"
+				}
+			]
+			title: "Trilhos do Railcraft"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001013000"]
+			description: [
+				"Com o &bPé de Cabra&r, &eagache e clique&r num carrinho e depois no outro: eles se engatam e andam juntos. A &bMarreta de Pregos&r transforma um trilho reto em desvio."
+				""
+				"É assim que um carrinho vira trem, e um trilho vira rede."
+			]
+			icon: {
+				id: "railcraft:iron_crowbar"
+			}
+			id: "4300000001014000"
+			rewards: [
+				{
+					id: "4300000003014001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003014002"
+					item: { count: 2, id: "railcraft:cargo_minecart" }
+					type: "item"
+				}
+			]
+			subtitle: "Agachar nunca foi tão importante"
+			tasks: [
+				{
+					advancement: "railcraft:carts/link_carts"
+					criterion: ""
+					id: "4300000002014001"
+					title: "Engatar dois carrinhos"
+					type: "advancement"
+				}
+				{
+					id: "4300000002014002"
+					item: { count: 1, id: "railcraft:iron_spike_maul" }
+					type: "item"
+				}
+			]
+			title: "Engatar vagões"
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001014000"]
+			description: [
+				"A &bLocomotiva a vapor&r leva &eágua&r e &ecarvão&r e puxa o que estiver engatado atrás. Escolha o sentido e a velocidade na janela dela."
+				""
+				"Pinte com as cores do reino. Se a chaminé não for vermelha, qual era o objetivo?"
+			]
+			id: "4300000001015000"
+			rewards: [
+				{
+					id: "4300000003015001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "4300000003015002"
+					item: { count: 16, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003015003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Piuí é linguagem técnica"
+			tasks: [
+				{
+					id: "4300000002015001"
+					item: { count: 1, id: "railcraft:steam_locomotive" }
+					type: "item"
+				}
+			]
+			title: "Locomotiva a vapor"
+			x: 21.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4300000001015000"]
+			description: [
+				"O &bCarregador de Itens&r põe coisas no vagão parado, e o &bDescarregador&r tira. Um na mina, outro no Armazém."
+				""
+				"O Mensageiro do MineColonies viu o trem passar e pediu férias."
+			]
+			id: "4300000001016000"
+			rewards: [
+				{
+					id: "4300000003016001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4300000003016002"
+					item: { count: 4, id: "minecraft:hopper" }
+					type: "item"
+				}
+			]
+			subtitle: "O trem chega, enche e vai embora"
+			tasks: [
+				{
+					id: "4300000002016001"
+					item: { count: 1, id: "railcraft:item_loader" }
+					type: "item"
+				}
+				{
+					id: "4300000002016002"
+					item: { count: 1, id: "railcraft:item_unloader" }
+					type: "item"
+				}
+			]
+			title: "Estação de carga"
+			x: 19.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4300000001015000"]
+			description: [
+				"Uma máquina sobre trilhos que abre o próprio túnel e assenta a linha enquanto anda. Precisa de uma &bCabeça&r, combustível, lastro e trilhos."
+				""
+				"Aponte para onde quer a próxima província e tire todo mundo da frente."
+			]
+			id: "4300000001017000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003017001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4300000003017002"
+					item: { count: 8, id: "minecraft:tnt" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4300000003017003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Ela não desvia. De nada."
+			tasks: [
+				{
+					id: "4300000002017001"
+					item: { count: 1, id: "railcraft:tunnel_bore" }
+					type: "item"
+				}
+				{
+					id: "4300000002017002"
+					item: { count: 1, id: "railcraft:iron_tunnel_bore_head" }
+					type: "item"
+				}
+			]
+			title: "Tuneladora"
+			x: 21.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4300000001015000"]
+			description: [
+				"O &bTrilho de Alta Velocidade&r leva você muito além do carrinho comum. Entre nele com impulso, e só com a linha livre: bater aqui não é arranhão."
+				""
+				"Capital e fronteira a poucos minutos, sem feitiço e sem Sigilo."
+			]
+			id: "4300000001018000"
+			optional: true
+			rewards: [
+				{
+					id: "4300000003018001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4300000003018002"
+					item: { count: 16, id: "minecraft:powered_rail" }
+					type: "item"
+				}
+			]
+			subtitle: "Feche a boca, tem mosca"
+			tasks: [
+				{
+					count: 32L
+					id: "4300000002018001"
+					item: { count: 1, id: "railcraft:high_speed_track" }
+					type: "item"
+				}
+			]
+			title: "Alta velocidade"
+			x: 22.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"O &bSteve's Carts&r monta carrinhos por módulos. No &bMontador&r, ponha um &bcasco&r e depois o que ele deve ser: motor, baú, broca, fazenda. Cada casco aguenta um peso."
+				""
+				"O Montador come carvão enquanto trabalha. O carrinho também, se o motor for o a carvão."
+			]
+			hide_dependency_lines: true
+			id: "4300000001019000"
+			rewards: [
+				{
+					id: "4300000003019001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4300000003019002"
+					item: { count: 32, id: "minecraft:rail" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "Peças de Steve, projeto seu"
+			tasks: [
+				{
+					id: "4300000002019001"
+					item: { count: 1, id: "stevescarts:blockcartassembler" }
+					type: "item"
+				}
+				{
+					id: "4300000002019002"
+					item: { count: 1, id: "stevescarts:module_wooden_hull" }
+					type: "item"
+				}
+				{
+					id: "4300000002019003"
+					item: { count: 1, id: "stevescarts:module_tiny_coal_engine" }
+					type: "item"
+				}
+			]
+			title: "Montador de carrinhos"
+			x: 26.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4300000001019000"]
+			description: [
+				"&bCasco padrão&r, motor a carvão, &bBroca básica&r, &bTrilhador&r e um baú. O Trilhador assenta os trilhos à frente enquanto a broca abre caminho."
+				""
+				"Encha de trilhos e carvão, aponte para a pedra e empurre. Ele volta cheio, ou não volta. Mineração é assim."
+			]
+			id: "430000000101A000"
+			rewards: [
+				{
+					id: "430000000301A001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "430000000301A002"
+					item: { count: 64, id: "minecraft:rail" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "430000000301A003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Cava, ilumina e põe o próprio trilho"
+			tasks: [
+				{
+					id: "430000000201A001"
+					item: { count: 1, id: "stevescarts:module_standard_hull" }
+					type: "item"
+				}
+				{
+					id: "430000000201A002"
+					item: { count: 1, id: "stevescarts:module_basic_drill" }
+					type: "item"
+				}
+				{
+					id: "430000000201A003"
+					item: { count: 1, id: "stevescarts:module_railer" }
+					type: "item"
+				}
+			]
+			title: "O carrinho mineiro"
+			x: 25.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4300000001019000"]
+			description: [
+				"O módulo &bFazendeiro básico&r ara, planta e colhe os dois lados do trilho enquanto passa. Faça um laço em volta da horta e deixe rodar."
+				""
+				"A colônia passa a ter um agricultor que não envelhece nem casa."
+			]
+			id: "430000000101B000"
+			optional: true
+			rewards: [
+				{
+					id: "430000000301B001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "430000000301B002"
+					item: { count: 32, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+			]
+			subtitle: "Dá a volta na plantação até o sol cansar"
+			tasks: [
+				{
+					id: "430000000201B001"
+					item: { count: 1, id: "stevescarts:module_basic_farmer" }
+					type: "item"
+				}
+			]
+			title: "O carrinho fazendeiro"
+			x: 27.0d
+			y: 1.75d
+		}
+	]
+	title: "Engenharia pesada"
+}

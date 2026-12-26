@@ -1,0 +1,658 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reliquias"
+	group: "0A000000000000E2"
+	icon: {
+		id: "artifacts:crystal_heart"
+	}
+	id: "5200000000000000"
+	order_index: 46
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Baús de masmorra, vilas e areia suspeita escondem &bartefatos&r: um guarda-chuva que plana, um par de patins, um bife que não acaba."
+				""
+				"Vista-os nos &bespaços de acessório&r do inventário. Não ocupam lugar de armadura nem ligam para a sua era."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "artifacts:umbrella"
+			}
+			id: "5200000001001000"
+			rewards: [
+				{
+					id: "5200000003001001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5200000003001002"
+					item: { count: 32, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "Tesouro com manual em branco"
+			tasks: [
+				{
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+					id: "5200000002001001"
+					title: "Achar um artefato"
+					type: "advancement"
+				}
+			]
+			title: "Primeiro artefato"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5200000001001000"]
+			description: [
+				"Em &bacampamentos&r abandonados nas cavernas, um dos baús tem dentes. Ele pula, morde e, se cair, entrega um &eartefato&r."
+				""
+				"&7Dica: escudo levantado, bata quando ele pousar. E bata em todo baú antes de abrir. Todo mundo começa a fazer isso.&r"
+			]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "5200000001002000"
+			rewards: [
+				{
+					id: "5200000003002001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5200000003002002"
+					item: { count: 4, id: "minecraft:chest" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003002003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "O baú também quer abrir você"
+			tasks: [
+				{
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+					id: "5200000002002001"
+					title: "Derrotar um Mímico"
+					type: "advancement"
+				}
+			]
+			title: "Mímico"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001001000"]
+			description: [
+				"Alguns artefatos são de comer. A &bCarne Eterna&r, por exemplo, volta para a sua mão depois da mordida, só que um pouco ofendida."
+				""
+				"Coma um. O museu entende."
+			]
+			icon: {
+				id: "artifacts:everlasting_beef"
+			}
+			id: "5200000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5200000003003001"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5200000003003002"
+					item: { count: 16, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Não está escrito que não pode"
+			tasks: [
+				{
+					advancement: "artifacts:adventurous_eater"
+					criterion: ""
+					id: "5200000002003001"
+					title: "Comer um artefato"
+					type: "advancement"
+				}
+			]
+			title: "Paladar ousado"
+			x: 1.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001001000"]
+			description: [
+				"As relíquias do mod &bRelics&r têm habilidades trancadas. Com o cursor em cima de uma, segure a &etecla de pesquisa&r mostrada no texto dela."
+				""
+				"Ligue as estrelas escondidas até formar o desenho de fundo e a habilidade se abre. Custa experiência. Com &eShift&r a pesquisa se resolve sozinha."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "relics:reflective_necklace"
+			}
+			id: "5200000001004000"
+			rewards: [
+				{
+					id: "5200000003004001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "5200000003004002"
+					item: { count: 8, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003004003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Ligue os pontos, literalmente"
+			tasks: [
+				{
+					id: "5200000002004001"
+					title: "Pesquisei uma habilidade de relíquia"
+					type: "checkmark"
+				}
+			]
+			title: "Constelação"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5200000001004000"]
+			description: [
+				"Use a relíquia para o que ela serve e ela ganha &bexperiência própria&r. Cada nível dá um ponto para melhorar uma habilidade, e a aba de fontes diz o que conta."
+				""
+				"No teto, dá para subir o &brank&r: zera as melhorias e aumenta o limite. Pense duas vezes. Ela não pensa."
+			]
+			icon: {
+				id: "relics:relic_experience_bottle"
+			}
+			id: "5200000001005000"
+			rewards: [
+				{
+					id: "5200000003005001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5200000003005002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003005003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Ela aprende fazendo"
+			tasks: [
+				{
+					id: "5200000002005001"
+					title: "Melhorei uma habilidade com pontos"
+					type: "checkmark"
+				}
+			]
+			title: "Relíquia bem tratada"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001001000" "0B00000000000116"]
+			description: [
+				"Monstros hostis às vezes largam um &bcoração vermelho&r em miniatura. Com osso de Wither, a &bMaçã Relíquia&r e um recipiente vazio, ele vira vida extra."
+				""
+				"Os recipientes só valem dentro do &bAmuleto de Coração&r, vestido como acessório. Vários do mesmo tipo se somam."
+			]
+			hide_dependency_lines: true
+			id: "5200000001006000"
+			rewards: [
+				{
+					id: "5200000003006001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "5200000003006002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003006003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mais uma fileira para estragar"
+			tasks: [
+				{
+					id: "5200000002006001"
+					item: { count: 1, id: "bhc:red_heart_canister" }
+					type: "item"
+				}
+				{
+					id: "5200000002006002"
+					item: { count: 1, id: "bhc:heart_amulet" }
+					type: "item"
+				}
+			]
+			title: "Coração Vermelho"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5200000001006000"]
+			description: [
+				"O &bcoração amarelo&r cai de chefes. Junte a um recipiente vermelho e a uma &emaçã dourada encantada&r."
+				""
+				"Cada cor é feita com a anterior, então não tenha pressa em gastar as vermelhas."
+			]
+			id: "5200000001007000"
+			rewards: [
+				{
+					id: "5200000003007001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5200000003007002"
+					item: { count: 8, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003007003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Só chefe tem"
+			tasks: [
+				{
+					id: "5200000002007001"
+					item: { count: 1, id: "bhc:yellow_heart_canister" }
+					type: "item"
+				}
+			]
+			title: "Coração Amarelo"
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001007000"]
+			description: [
+				"O &bcoração verde&r é do dragão, e pede estrela do Nether e casca de shulker. O &bazul&r é do &bWarden&r, e pede um bloco de netherita."
+				""
+				"Quem carrega os quatro aguenta uma conversa com qualquer gigante das eras seguintes."
+			]
+			id: "5200000001008000"
+			rewards: [
+				{
+					id: "5200000003008001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5200000003008002"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			subtitle: "Um é do dragão. O outro ouviu você."
+			tasks: [
+				{
+					id: "5200000002008001"
+					item: { count: 1, id: "bhc:green_heart_canister" }
+					type: "item"
+				}
+				{
+					id: "5200000002008002"
+					item: { count: 1, id: "bhc:blue_heart_canister" }
+					type: "item"
+				}
+			]
+			title: "Verde, depois azul"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B00000000000101"]
+			description: [
+				"Com o &bReliquary&r, cada monstro larga uma peça só sua: &bCoração Nebuloso&r do Enderman, &bPérola de Slime&r, &bNúcleo Fundido&r do Blaze."
+				""
+				"Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste ramo se faz com essas partes."
+			]
+			hide_dependency_lines: true
+			id: "5200000001009000"
+			rewards: [
+				{
+					id: "5200000003009001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5200000003009002"
+					item: { count: 4, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Agora o Enderman também tem coração"
+			tasks: [
+				{
+					count: 2L
+					id: "5200000002009001"
+					item: { count: 1, id: "reliquary:nebulous_heart" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5200000002009002"
+					item: { count: 1, id: "reliquary:bat_wing" }
+					type: "item"
+				}
+				{
+					id: "5200000002009003"
+					item: { count: 1, id: "reliquary:slime_pearl" }
+					type: "item"
+				}
+			]
+			title: "Partes de monstro"
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5200000001009000"]
+			description: [
+				"Agachado, clique com a &bMoeda&r e ela puxa itens e experiência em volta. Segurando o clique, puxa de bem mais longe."
+				""
+				"Quem minera com ela nunca mais desce para buscar o que caiu no buraco."
+			]
+			id: "520000000100A000"
+			rewards: [
+				{
+					id: "520000000300A001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "520000000300A002"
+					item: { count: 8, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "O chão devolve tudo"
+			tasks: [
+				{
+					id: "520000000200A001"
+					item: { count: 1, id: "reliquary:fortune_coin" }
+					type: "item"
+				}
+			]
+			title: "Moeda da Fortuna"
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001009000" "0B00000000000116"]
+			description: [
+				"Guarde nela um único tipo de item, aos milhares. Ela recolhe o que você pega do chão e devolve o que falta na mão."
+				""
+				"É também o coração dos melhores &bcajados&r do mod: o do Ender teletransporta, o do Viajante planta tochas de longe."
+			]
+			id: "520000000100B000"
+			rewards: [
+				{
+					id: "520000000300B001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "520000000300B002"
+					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "520000000300B003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Um bolso dentro do nada"
+			tasks: [
+				{
+					id: "520000000200B001"
+					item: { count: 1, id: "reliquary:void_tear" }
+					type: "item"
+				}
+			]
+			title: "Lágrima do Vazio"
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["520000000100B000"]
+			description: [
+				"Encha o &bCajado do Ender&r de pérolas e ele lança uma por vez, perto ou longe. Agachado e girando a roda do mouse, você muda de modo."
+				""
+				"Vinculado a um &bNó de Espectro&r no castelo, ele leva você para casa. Um nó por reino costuma bastar."
+			]
+			id: "520000000100C000"
+			rewards: [
+				{
+					id: "520000000300C001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "520000000300C002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "520000000300C003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			subtitle: "Pérola sem tombo"
+			tasks: [
+				{
+					id: "520000000200C001"
+					item: { count: 1, id: "reliquary:ender_staff" }
+					type: "item"
+				}
+				{
+					id: "520000000200C002"
+					item: { count: 1, id: "reliquary:wraith_node" }
+					type: "item"
+				}
+			]
+			title: "Cajado do Ender"
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5200000001009000" "0B00000000000116"]
+			description: [
+				"A &bTocha de Interdição&r repele monstros e flechas em volta dela. Ponha na porta do Hospital, na creche, no berço do Senhor."
+				""
+				"Ela não mata ninguém. Só deixa claro que a visita acabou."
+			]
+			id: "520000000100D000"
+			rewards: [
+				{
+					id: "520000000300D001"
+					type: "xp"
+					xp: 75
+				}
+				{
+					id: "520000000300D002"
+					item: { count: 4, id: "minecraft:blaze_rod" }
+					type: "item"
+				}
+			]
+			subtitle: "Ilumina e empurra"
+			tasks: [
+				{
+					count: 2L
+					id: "520000000200D001"
+					item: { count: 1, id: "reliquary:interdiction_torch" }
+					type: "item"
+				}
+			]
+			title: "Tocha de Interdição"
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5200000001009000"]
+			description: [
+				"O &bFrasco de Coração de Anjo&r quebra no seu lugar quando o golpe seria o último. Três deles e uma &bPena Angelical&r viram a &bPluma de Fênix&r."
+				""
+				"Leve dois na mochila antes de qualquer gigante. Um para você, outro para o orgulho."
+			]
+			id: "520000000100E000"
+			rewards: [
+				{
+					id: "520000000300E001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "520000000300E002"
+					item: { count: 16, id: "minecraft:glass_pane" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "520000000300E003"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Morrer, mas só um pouco"
+			tasks: [
+				{
+					count: 2L
+					id: "520000000200E001"
+					item: { count: 1, id: "reliquary:angelheart_vial" }
+					type: "item"
+				}
+			]
+			title: "Coração de Anjo"
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["520000000100B000"]
+			description: [
+				"Cano, cão e empunhadura, cada um feito de partes. Encha &bcarregadores&r com o disparo certo: exorcismo para mortos-vivos, rastreador para quem corre."
+				""
+				"Clique atira, segurar recarrega. O Cavaleiro finge que não viu."
+			]
+			id: "520000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "520000000300F001"
+					type: "xp"
+					xp: 125
+				}
+				{
+					id: "520000000300F002"
+					item: { count: 32, id: "minecraft:gunpowder" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "520000000300F003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Era medieval, mais ou menos"
+			tasks: [
+				{
+					id: "520000000200F001"
+					item: { count: 1, id: "reliquary:handgun" }
+					type: "item"
+				}
+			]
+			title: "Pistola do Caçador"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["520000000100B000"]
+			description: [
+				"Alimentada com &bpedra luminosa&r, a &bPedra de Midas&r conserta sozinha o que é de ouro no seu inventário."
+				""
+				"Ouro quebra à toa e encanta como nenhum outro. Com ela, a primeira parte deixa de importar."
+			]
+			id: "5200000001010000"
+			rewards: [
+				{
+					id: "5200000003010001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5200000003010002"
+					item: { count: 16, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5200000003010003"
+					table_id: 720575940379279602L
+					type: "random"
+				}
+			]
+			subtitle: "Toque em tudo. Quase tudo."
+			tasks: [
+				{
+					id: "5200000002010001"
+					item: { count: 1, id: "reliquary:midas_touchstone" }
+					type: "item"
+				}
+			]
+			title: "Pedra de Toque de Midas"
+			x: 13.5d
+			y: 3.5d
+		}
+	]
+	title: "Relíquias"
+}

@@ -1,0 +1,260 @@
+titulo = "Relíquias"
+grupo = "pilares"
+icone = "artifacts:crystal_heart"
+ordem = 46
+prefixo = "52"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# ── Achados ──
+[[q]]
+nome = "artefato"
+ramo = "Achados"
+titulo = "Primeiro artefato"
+sub = "Tesouro com manual em branco"
+texto = [
+  "Baús de masmorra, vilas e areia suspeita escondem &bartefatos&r: um guarda-chuva que plana, um par de patins, um bife que não acaba.",
+  "",
+  "Vista-os nos &bespaços de acessório&r do inventário. Não ocupam lugar de armadura nem ligam para a sua era.",
+]
+depende = ["era1:po"]
+tarefas = ["avanco artifacts:amateur_archaeologist | Achar um artefato"]
+premios = ["xp 50", "item minecraft:torch 32"]
+icone = "artifacts:umbrella"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "mimico"
+ramo = "Achados"
+titulo = "Mímico"
+sub = "O baú também quer abrir você"
+texto = [
+  "Em &bacampamentos&r abandonados nas cavernas, um dos baús tem dentes. Ele pula, morde e, se cair, entrega um &eartefato&r.",
+  "",
+  "&7Dica: escudo levantado, bata quando ele pousar. E bata em todo baú antes de abrir. Todo mundo começa a fazer isso.&r",
+]
+depende = ["artefato"]
+tarefas = ["avanco artifacts:chest_slayer | Derrotar um Mímico"]
+premios = ["xp 100", "item minecraft:chest 4", "trouxa"]
+icone = "minecraft:chest"
+
+[[q]]
+nome = "artefato_na_mesa"
+ramo = "Achados"
+titulo = "Paladar ousado"
+sub = "Não está escrito que não pode"
+texto = [
+  "Alguns artefatos são de comer. A &bCarne Eterna&r, por exemplo, volta para a sua mão depois da mordida, só que um pouco ofendida.",
+  "",
+  "Coma um. O museu entende.",
+]
+depende = ["artefato"]
+tarefas = ["avanco artifacts:adventurous_eater | Comer um artefato"]
+premios = ["xp 50", "item minecraft:cooked_beef 16"]
+icone = "artifacts:everlasting_beef"
+opcional = true
+
+# ── Relíquias que crescem ──
+[[q]]
+nome = "constelacao"
+ramo = "Relíquias vivas"
+titulo = "Constelação"
+sub = "Ligue os pontos, literalmente"
+texto = [
+  "As relíquias do mod &bRelics&r têm habilidades trancadas. Com o cursor em cima de uma, segure a &etecla de pesquisa&r mostrada no texto dela.",
+  "",
+  "Ligue as estrelas escondidas até formar o desenho de fundo e a habilidade se abre. Custa experiência. Com &eShift&r a pesquisa se resolve sozinha.",
+]
+depende = ["artefato"]
+tarefas = ["marcar Pesquisei uma habilidade de relíquia"]
+premios = ["xp 75", "item minecraft:experience_bottle 8", "trouxa"]
+icone = "relics:reflective_necklace"
+forma = "hexagon"
+
+[[q]]
+nome = "subir_reliquia"
+ramo = "Relíquias vivas"
+titulo = "Relíquia bem tratada"
+sub = "Ela aprende fazendo"
+texto = [
+  "Use a relíquia para o que ela serve e ela ganha &bexperiência própria&r. Cada nível dá um ponto para melhorar uma habilidade, e a aba de fontes diz o que conta.",
+  "",
+  "No teto, dá para subir o &brank&r: zera as melhorias e aumenta o limite. Pense duas vezes. Ela não pensa.",
+]
+depende = ["constelacao"]
+tarefas = ["marcar Melhorei uma habilidade com pontos"]
+premios = ["xp 100", "item minecraft:experience_bottle 16", "trouxa"]
+icone = "relics:relic_experience_bottle"
+
+# ── Corações ──
+[[q]]
+nome = "recipiente"
+ramo = "Corações"
+titulo = "Coração Vermelho"
+sub = "Mais uma fileira para estragar"
+texto = [
+  "Monstros hostis às vezes largam um &bcoração vermelho&r em miniatura. Com osso de Wither, a &bMaçã Relíquia&r e um recipiente vazio, ele vira vida extra.",
+  "",
+  "Os recipientes só valem dentro do &bAmuleto de Coração&r, vestido como acessório. Vários do mesmo tipo se somam.",
+]
+depende = ["artefato", "era1:nether"]
+tarefas = ["item bhc:red_heart_canister", "item bhc:heart_amulet"]
+sem_receita = "corações caem de monstros; o recipiente é de bancada"
+premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
+era = 2
+forma = "hexagon"
+
+[[q]]
+nome = "coracao_amarelo"
+ramo = "Corações"
+titulo = "Coração Amarelo"
+sub = "Só chefe tem"
+texto = [
+  "O &bcoração amarelo&r cai de chefes. Junte a um recipiente vermelho e a uma &emaçã dourada encantada&r.",
+  "",
+  "Cada cor é feita com a anterior, então não tenha pressa em gastar as vermelhas.",
+]
+depende = ["recipiente"]
+tarefas = ["item bhc:yellow_heart_canister"]
+sem_receita = "corações caem de monstros; o recipiente é de bancada"
+premios = ["xp 200", "item minecraft:golden_apple 8", "bolsa"]
+era = 2
+
+[[q]]
+nome = "coracao_azul"
+ramo = "Corações"
+titulo = "Verde, depois azul"
+sub = "Um é do dragão. O outro ouviu você."
+texto = [
+  "O &bcoração verde&r é do dragão, e pede estrela do Nether e casca de shulker. O &bazul&r é do &bWarden&r, e pede um bloco de netherita.",
+  "",
+  "Quem carrega os quatro aguenta uma conversa com qualquer gigante das eras seguintes.",
+]
+depende = ["coracao_amarelo"]
+tarefas = ["item bhc:green_heart_canister", "item bhc:blue_heart_canister"]
+sem_receita = "corações caem de monstros; o recipiente é de bancada"
+premios = ["xp 350", "item minecraft:enchanted_golden_apple", "dadiva"]
+era = 3
+forma = "gear"
+tamanho = 1.6
+
+# ── Relicário ──
+[[q]]
+nome = "partes"
+ramo = "Relicário"
+titulo = "Partes de monstro"
+sub = "Agora o Enderman também tem coração"
+texto = [
+  "Com o &bReliquary&r, cada monstro larga uma peça só sua: &bCoração Nebuloso&r do Enderman, &bPérola de Slime&r, &bNúcleo Fundido&r do Blaze.",
+  "",
+  "Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste ramo se faz com essas partes.",
+]
+depende = ["era1:po"]
+tarefas = ["item reliquary:nebulous_heart 2", "item reliquary:bat_wing 2", "item reliquary:slime_pearl"]
+sem_receita = "cai de Enderman, morcego e slime"
+premios = ["xp 60", "item minecraft:ender_pearl 4"]
+forma = "hexagon"
+
+[[q]]
+nome = "moeda"
+ramo = "Relicário"
+titulo = "Moeda da Fortuna"
+sub = "O chão devolve tudo"
+texto = [
+  "Agachado, clique com a &bMoeda&r e ela puxa itens e experiência em volta. Segurando o clique, puxa de bem mais longe.",
+  "",
+  "Quem minera com ela nunca mais desce para buscar o que caiu no buraco.",
+]
+depende = ["partes"]
+tarefas = ["item reliquary:fortune_coin"]
+premios = ["xp 75", "item minecraft:gold_ingot 8"]
+
+[[q]]
+nome = "lagrima"
+ramo = "Relicário"
+titulo = "Lágrima do Vazio"
+sub = "Um bolso dentro do nada"
+texto = [
+  "Guarde nela um único tipo de item, aos milhares. Ela recolhe o que você pega do chão e devolve o que falta na mão.",
+  "",
+  "É também o coração dos melhores &bcajados&r do mod: o do Ender teletransporta, o do Viajante planta tochas de longe.",
+]
+depende = ["partes", "era1:nether"]
+tarefas = ["item reliquary:void_tear"]
+premios = ["xp 100", "item minecraft:lapis_lazuli 32", "trouxa"]
+
+[[q]]
+nome = "cajados"
+ramo = "Relicário"
+titulo = "Cajado do Ender"
+sub = "Pérola sem tombo"
+texto = [
+  "Encha o &bCajado do Ender&r de pérolas e ele lança uma por vez, perto ou longe. Agachado e girando a roda do mouse, você muda de modo.",
+  "",
+  "Vinculado a um &bNó de Espectro&r no castelo, ele leva você para casa. Um nó por reino costuma bastar.",
+]
+depende = ["lagrima"]
+tarefas = ["item reliquary:ender_staff", "item reliquary:wraith_node"]
+premios = ["xp 125", "item minecraft:ender_pearl 16", "trouxa"]
+era = 2
+
+[[q]]
+nome = "tocha"
+ramo = "Relicário"
+titulo = "Tocha de Interdição"
+sub = "Ilumina e empurra"
+texto = [
+  "A &bTocha de Interdição&r repele monstros e flechas em volta dela. Ponha na porta do Hospital, na creche, no berço do Senhor.",
+  "",
+  "Ela não mata ninguém. Só deixa claro que a visita acabou.",
+]
+depende = ["partes", "era1:nether"]
+tarefas = ["item reliquary:interdiction_torch 2"]
+premios = ["xp 75", "item minecraft:blaze_rod 4"]
+
+[[q]]
+nome = "anjo"
+ramo = "Relicário"
+titulo = "Coração de Anjo"
+sub = "Morrer, mas só um pouco"
+texto = [
+  "O &bFrasco de Coração de Anjo&r quebra no seu lugar quando o golpe seria o último. Três deles e uma &bPena Angelical&r viram a &bPluma de Fênix&r.",
+  "",
+  "Leve dois na mochila antes de qualquer gigante. Um para você, outro para o orgulho.",
+]
+depende = ["partes"]
+tarefas = ["item reliquary:angelheart_vial 2"]
+premios = ["xp 100", "item minecraft:glass_pane 16", "trouxa"]
+forma = "hexagon"
+
+[[q]]
+nome = "pistola"
+ramo = "Relicário"
+titulo = "Pistola do Caçador"
+sub = "Era medieval, mais ou menos"
+texto = [
+  "Cano, cão e empunhadura, cada um feito de partes. Encha &bcarregadores&r com o disparo certo: exorcismo para mortos-vivos, rastreador para quem corre.",
+  "",
+  "Clique atira, segurar recarrega. O Cavaleiro finge que não viu.",
+]
+depende = ["lagrima"]
+tarefas = ["item reliquary:handgun"]
+premios = ["xp 125", "item minecraft:gunpowder 32", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "midas"
+ramo = "Relicário"
+titulo = "Pedra de Toque de Midas"
+sub = "Toque em tudo. Quase tudo."
+texto = [
+  "Alimentada com &bpedra luminosa&r, a &bPedra de Midas&r conserta sozinha o que é de ouro no seu inventário.",
+  "",
+  "Ouro quebra à toa e encanta como nenhum outro. Com ela, a primeira parte deixa de importar.",
+]
+depende = ["lagrima"]
+tarefas = ["item reliquary:midas_touchstone"]
+premios = ["xp 150", "item minecraft:glowstone 16", "bolsa"]
+era = 2

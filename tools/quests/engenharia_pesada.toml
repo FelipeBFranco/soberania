@@ -1,0 +1,430 @@
+titulo = "Engenharia pesada"
+grupo = "pilares"
+icone = "immersiveengineering:heavy_engineering"
+ordem = 27
+prefixo = "43"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# ── Immersive Engineering ──
+[[q]]
+nome = "martelo"
+ramo = "Oficina"
+titulo = "Martelo do Engenheiro"
+sub = "Noventa por cento de tudo aqui"
+texto = [
+  "O &bImmersive Engineering&r faz máquinas do tamanho de casas: você empilha os blocos na forma certa e bate com o &eMartelo&r. Se estiver certo, vira uma máquina.",
+  "",
+  "Um livro e uma alavanca dão o &bManual do Engenheiro&r, que mostra cada estrutura em 3D, camada por camada. Leve no bolso.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item immersiveengineering:hammer", "item immersiveengineering:manual"]
+premios = ["xp 50", "item minecraft:iron_ingot 16"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "coque"
+ramo = "Oficina"
+titulo = "Forno de Coque"
+sub = "Vinte e sete tijolos e um tapa"
+texto = [
+  "Um cubo de três por três por três de &bTijolos de Coque&r, e o Martelo no meio de um lado. Põe carvão, sai &bcoque&r e um óleo escuro chamado &bcreosoto&r.",
+  "",
+  "Coque queima o dobro e é o único combustível que o alto-forno aceita, junto com o carvão vegetal.",
+]
+depende = ["martelo"]
+tarefas = ["avanco immersiveengineering:main/mb_cokeoven | Formar o Forno de Coque"]
+premios = ["xp 60", "item minecraft:coal_block 8"]
+icone = "immersiveengineering:coke_oven"
+
+[[q]]
+nome = "madeira_tratada"
+ramo = "Oficina"
+titulo = "Madeira tratada"
+sub = "Cheira mal e dura para sempre"
+texto = [
+  "Oito tábuas em volta de um balde de &ecreosoto&r. A &bMadeira Tratada&r não apodrece, e metade das receitas do mod pede por ela.",
+  "",
+  "É também um belo piso de fábrica. O decorador da colônia finge que não gostou.",
+]
+depende = ["coque"]
+tarefas = ["item immersiveengineering:treated_wood_horizontal 32"]
+premios = ["xp 50", "item minecraft:oak_planks 64"]
+
+[[q]]
+nome = "alto_forno"
+ramo = "Oficina"
+titulo = "Alto-forno"
+sub = "O aço do jeito antigo"
+texto = [
+  "Outro cubo de 27, agora de &bTijolos Refratários&r, e outro tapa no meio. Ferro e coque entram, &bAço&r e escória saem.",
+  "",
+  "Este primeiro é na mão. O &bAlto-forno Aprimorado&r, com tijolos reforçados e um funil em cima, aceita esteira na entrada e na saída.",
+  "",
+  "&7Dica: tire a escória. Se ela encher, o forno para e não avisa ninguém.&r",
+]
+depende = ["coque"]
+tarefas = ["avanco immersiveengineering:main/mb_blastfurnace | Formar o Alto-forno", "item mekanism:ingot_steel 16"]
+premios = ["xp 75", "item minecraft:nether_brick 32", "trouxa"]
+icone = "immersiveengineering:blastbrick"
+
+[[q]]
+nome = "bancada"
+ramo = "Oficina"
+titulo = "Bancada do Engenheiro"
+sub = "Plantas, moldes e um pouco de graxa"
+texto = [
+  "Pede uma &6Peça de Mestre&r. Ponha nela uma &bPlanta do Engenheiro&r e ela passa a fazer o que a planta mostra: componentes, moldes, balas.",
+  "",
+  "Comece pela planta de &ecomponentes&r e pela de &emoldes&r. Os &bComponentes Mecânicos&r entram em toda máquina grande.",
+]
+depende = ["madeira_tratada", "era_2_ferro:peca_de_mestre"]
+tarefas = ["item immersiveengineering:workbench", "item immersiveengineering:component_iron 4"]
+premios = ["xp 100", "item minecraft:paper 16", "trouxa"]
+forma = "hexagon"
+tamanho = 1.5
+
+# ── Rede ──
+[[q]]
+nome = "moinho"
+ramo = "Rede"
+titulo = "Vento e dínamo"
+sub = "O primeiro patrão que trabalha de graça"
+texto = [
+  "Um &bDínamo Cinético&r e um &bMoinho de Vento&r na ponta. Quanto mais alto e mais livre o ar em volta, melhor.",
+  "",
+  "Moinho no telhado, vila com cara de cartão-postal e a luz da rua por conta do clima.",
+]
+depende = ["madeira_tratada"]
+tarefas = ["avanco immersiveengineering:main/place_dynamo | Colocar um Dínamo", "avanco immersiveengineering:main/place_windmill | Colocar um Moinho de Vento"]
+premios = ["xp 60", "item minecraft:white_wool 16"]
+icone = "immersiveengineering:windmill"
+
+[[q]]
+nome = "fios"
+ramo = "Rede"
+titulo = "Fios de verdade"
+sub = "Passarinho pousa, criança não"
+texto = [
+  "Ponha dois &bConectores&r, clique num com a &bBobina de Fio&r e depois no outro. A energia corre pelo ar, com poste e barriga no cabo.",
+  "",
+  "Baixa, média e alta tensão usam fios e conectores diferentes, e só o &bTransformador&r junta uma com a outra. Fio pelado dá choque em quem encosta.",
+]
+depende = ["moinho"]
+tarefas = ["avanco immersiveengineering:main/connect_wire | Ligar um fio entre dois conectores"]
+premios = ["xp 60", "item immersiveengineering:connector_lv 8"]
+icone = "immersiveengineering:wirecoil_copper"
+
+[[q]]
+nome = "gancho"
+ramo = "Rede"
+titulo = "Gancho"
+sub = "O bonde do reino, versão de um passageiro"
+texto = [
+  "Com o &bGancho&r na mão, segure o &ebotão direito&r perto de um cabo e deslize por ele até o próximo poste.",
+  "",
+  "Quem planejou a rede com capricho ganhou, sem saber, um sistema de transporte.",
+]
+depende = ["fios", "bancada"]
+tarefas = ["item immersiveengineering:skyhook"]
+premios = ["xp 75", "item minecraft:string 16"]
+opcional = true
+
+[[q]]
+nome = "diesel"
+ramo = "Rede"
+titulo = "Gerador de Diesel"
+sub = "Faz barulho de progresso"
+texto = [
+  "Uma locomotiva parada que faz alta tensão. Bebe &bbiodiesel&r: óleo da &bPrensa&r de sementes e etanol do &bFermentador&r, juntos na &bRefinaria&r.",
+  "",
+  "É a única usina do reino que nasce na lavoura. O fazendeiro passou a andar de peito estufado.",
+]
+depende = ["fios", "bancada"]
+tarefas = ["avanco immersiveengineering:multiblocks/mb_refinery | Formar a Refinaria", "avanco immersiveengineering:multiblocks/mb_dieselgen | Formar o Gerador de Diesel"]
+premios = ["xp 150", "item minecraft:wheat_seeds 64", "bolsa"]
+icone = "immersiveengineering:diesel_generator"
+forma = "hexagon"
+
+# ── Máquinas grandes ──
+[[q]]
+nome = "prensa"
+ramo = "Máquinas"
+titulo = "Prensa de Metal"
+sub = "Um molde para cada teimosia"
+texto = [
+  "Monte a forma do Manual e bata no pistão. Com um &bmolde&r encaixado, a &bPrensa de Metal&r faz chapas, varas, fios ou engrenagens de tudo o que passar pela esteira.",
+  "",
+  "Uma por molde, enfileiradas, e a oficina inteira do reino passa a comer em bandeja.",
+]
+depende = ["bancada"]
+tarefas = ["avanco immersiveengineering:multiblocks/mb_metalpress | Formar a Prensa de Metal", "item immersiveengineering:mold_plate"]
+sem_receita = "receita do mod: veja no EMI"
+premios = ["xp 100", "item immersiveengineering:conveyor_basic 16", "trouxa"]
+icone = "immersiveengineering:metal_press"
+
+[[q]]
+nome = "trituradora"
+ramo = "Máquinas"
+titulo = "Trituradora"
+sub = "Não use gravata perto"
+texto = [
+  "Dois tambores de aço que moem o que cair em cima: &bdois pós por minério&r, cascalho por pedra e, sim, monstros por engano.",
+  "",
+  "O minério entra por cima e o pó sai na frente, embaixo. Ponha uma grade. Os cidadãos são curiosos.",
+]
+depende = ["prensa"]
+tarefas = ["avanco immersiveengineering:multiblocks/mb_crusher | Formar a Trituradora"]
+premios = ["xp 125", "item minecraft:raw_iron_block 4", "trouxa"]
+icone = "immersiveengineering:crusher"
+forma = "hexagon"
+
+[[q]]
+nome = "estufa"
+ramo = "Máquinas"
+titulo = "Estufa"
+sub = "Uma floresta do tamanho de um vaso"
+texto = [
+  "Terra, semente, água e energia dentro de uma &bEstufa&r de vidro. A planta cresce, é colhida e replantada sozinha, dia e noite.",
+  "",
+  "Cânhamo, trigo, até fruta de coro. Adubo por cima acelera ainda mais.",
+]
+depende = ["bancada", "fios"]
+tarefas = ["item immersiveengineering:cloche 2"]
+sem_receita = "receita do mod: veja no EMI"
+premios = ["xp 75", "item minecraft:bone_meal 32"]
+
+[[q]]
+nome = "arco"
+ramo = "Máquinas"
+titulo = "Fornalha de Arco"
+sub = "Três raios domesticados"
+texto = [
+  "Uma cuba de aço com três &beletrodos&r de grafite em cima. Funde muitos itens de uma vez, faz ligas e recicla armadura velha em metal.",
+  "",
+  "Os eletrodos se gastam e só você pode trocar. É a máquina mais imponente da fábrica, e ela sabe disso.",
+]
+depende = ["trituradora"]
+tarefas = ["avanco immersiveengineering:multiblocks/mb_arcfurnace | Formar a Fornalha de Arco"]
+premios = ["xp 150", "item mekanism:block_steel 2", "bolsa"]
+icone = "immersiveengineering:arc_furnace"
+
+[[q]]
+nome = "escavadora"
+ramo = "Máquinas"
+titulo = "Escavadora"
+sub = "A roda que come montanha"
+texto = [
+  "Com as &bFerramentas de Pesquisa&r, clique em pedra e terra pelo mundo para achar &bVeios Minerais&r, riqueza espalhada que picareta nenhuma alcança.",
+  "",
+  "Sobre o veio, erga a &bEscavadora&r, a maior máquina do mod. A roda desce, o chão devolve minério, e a fila de carroças começa.",
+]
+depende = ["arco"]
+tarefas = ["item immersiveengineering:survey_tools", "avanco immersiveengineering:multiblocks/mb_excavator | Formar a Escavadora"]
+sem_receita = "receita do mod: veja no EMI"
+premios = ["xp 250", "item minecraft:diamond 8", "dadiva"]
+icone = "immersiveengineering:excavator"
+forma = "gear"
+tamanho = 1.6
+
+[[q]]
+nome = "broca"
+ramo = "Máquinas"
+titulo = "Broca de mão"
+sub = "Três por três, com motor"
+texto = [
+  "A &bMineradoura&r é uma broca a combustível que abre túnel de três por três. Encha com biodiesel e escolha a cabeça, de ferro ou de aço.",
+  "",
+  "Na Bancada ela aceita melhorias, até para trabalhar debaixo d'água.",
+]
+depende = ["bancada"]
+tarefas = ["item immersiveengineering:drill", "item immersiveengineering:drillhead_iron"]
+premios = ["xp 75", "item minecraft:iron_block 2"]
+opcional = true
+
+# ── Defesa ──
+[[q]]
+nome = "revolver"
+ramo = "Defesa"
+titulo = "Revólver"
+sub = "Oito argumentos, no máximo"
+texto = [
+  "Peças no tambor, balas numa planta própria. O &bRevólver&r leva oito cartuchos e cada tipo faz uma coisa: perfura, queima, explode.",
+  "",
+  "Num mundo de espada e feitiço, é uma opinião impopular e barulhenta.",
+]
+depende = ["bancada"]
+tarefas = ["item immersiveengineering:revolver"]
+premios = ["xp 75", "item minecraft:gunpowder 16"]
+opcional = true
+
+[[q]]
+nome = "torreta"
+ramo = "Defesa"
+titulo = "Torreta"
+sub = "O guarda que não pede almoço"
+texto = [
+  "A &bTorreta de Arma&r mira sozinha no que você mandar. Ela precisa de energia, de balas e de um &esinal de redstone&r para ficar ligada.",
+  "",
+  "&7Dica: na janela dela há uma lista de nomes que não devem levar tiro. Confira antes da próxima invasão, os seus cidadãos agradecem.&r",
+]
+depende = ["revolver", "fios"]
+tarefas = ["item immersiveengineering:turret_gun"]
+sem_receita = "receita do mod: veja no EMI"
+premios = ["xp 125", "item minecraft:gunpowder 32", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "canhao"
+ramo = "Defesa"
+titulo = "Canhão Elétrico"
+sub = "Varas de aço em alta velocidade"
+texto = [
+  "Segure o botão até a carga chegar a 99 e solte. O &bCanhão Elétrico&r atira varas de ferro ou de aço, e até tridentes, longe demais para o alvo reclamar.",
+  "",
+  "Uma no alto de cada torre e a muralha ganha outro sentido.",
+]
+depende = ["revolver"]
+tarefas = ["item immersiveengineering:railgun"]
+sem_receita = "receita do mod: veja no EMI"
+premios = ["xp 125", "item mekanism:ingot_steel 16"]
+opcional = true
+
+# ── Ferrovia ──
+[[q]]
+nome = "trilho"
+ramo = "Ferrovia"
+titulo = "Trilhos do Railcraft"
+sub = "Ferro no chão, reino maior"
+texto = [
+  "O &bRailcraft&r faz trilhos melhores que os comuns: a &bLaminadora Manual&r transforma ferro em carris, e carris sobre dormentes viram trilho.",
+  "",
+  "Dá também para desmontar trilho comum em carril, na bancada. Comece com a linha mina-Armazém, que se paga em um dia.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item railcraft:manual_rolling_machine", "item railcraft:standard_rail 32"]
+premios = ["xp 60", "item minecraft:rail 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "pe_de_cabra"
+ramo = "Ferrovia"
+titulo = "Engatar vagões"
+sub = "Agachar nunca foi tão importante"
+texto = [
+  "Com o &bPé de Cabra&r, &eagache e clique&r num carrinho e depois no outro: eles se engatam e andam juntos. A &bMarreta de Pregos&r transforma um trilho reto em desvio.",
+  "",
+  "É assim que um carrinho vira trem, e um trilho vira rede.",
+]
+depende = ["trilho"]
+tarefas = ["avanco railcraft:carts/link_carts | Engatar dois carrinhos", "item railcraft:iron_spike_maul"]
+premios = ["xp 60", "item railcraft:cargo_minecart 2"]
+icone = "railcraft:iron_crowbar"
+
+[[q]]
+nome = "locomotiva"
+ramo = "Ferrovia"
+titulo = "Locomotiva a vapor"
+sub = "Piuí é linguagem técnica"
+texto = [
+  "A &bLocomotiva a vapor&r leva &eágua&r e &ecarvão&r e puxa o que estiver engatado atrás. Escolha o sentido e a velocidade na janela dela.",
+  "",
+  "Pinte com as cores do reino. Se a chaminé não for vermelha, qual era o objetivo?",
+]
+depende = ["pe_de_cabra"]
+tarefas = ["item railcraft:steam_locomotive"]
+premios = ["xp 125", "item minecraft:coal_block 16", "bolsa"]
+forma = "hexagon"
+
+[[q]]
+nome = "estacao"
+ramo = "Ferrovia"
+titulo = "Estação de carga"
+sub = "O trem chega, enche e vai embora"
+texto = [
+  "O &bCarregador de Itens&r põe coisas no vagão parado, e o &bDescarregador&r tira. Um na mina, outro no Armazém.",
+  "",
+  "O Mensageiro do MineColonies viu o trem passar e pediu férias.",
+]
+depende = ["locomotiva"]
+tarefas = ["item railcraft:item_loader", "item railcraft:item_unloader"]
+premios = ["xp 100", "item minecraft:hopper 4"]
+
+[[q]]
+nome = "tuneladora"
+ramo = "Ferrovia"
+titulo = "Tuneladora"
+sub = "Ela não desvia. De nada."
+texto = [
+  "Uma máquina sobre trilhos que abre o próprio túnel e assenta a linha enquanto anda. Precisa de uma &bCabeça&r, combustível, lastro e trilhos.",
+  "",
+  "Aponte para onde quer a próxima província e tire todo mundo da frente.",
+]
+depende = ["locomotiva"]
+tarefas = ["item railcraft:tunnel_bore", "item railcraft:iron_tunnel_bore_head"]
+premios = ["xp 150", "item minecraft:tnt 8", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "alta_velocidade"
+ramo = "Ferrovia"
+titulo = "Alta velocidade"
+sub = "Feche a boca, tem mosca"
+texto = [
+  "O &bTrilho de Alta Velocidade&r leva você muito além do carrinho comum. Entre nele com impulso, e só com a linha livre: bater aqui não é arranhão.",
+  "",
+  "Capital e fronteira a poucos minutos, sem feitiço e sem Sigilo.",
+]
+depende = ["locomotiva"]
+tarefas = ["item railcraft:high_speed_track 32"]
+premios = ["xp 100", "item minecraft:powered_rail 16"]
+opcional = true
+
+# ── Carrinhos com profissão ──
+[[q]]
+nome = "montador"
+ramo = "Carrinhos"
+titulo = "Montador de carrinhos"
+sub = "Peças de Steve, projeto seu"
+texto = [
+  "O &bSteve's Carts&r monta carrinhos por módulos. No &bMontador&r, ponha um &bcasco&r e depois o que ele deve ser: motor, baú, broca, fazenda. Cada casco aguenta um peso.",
+  "",
+  "O Montador come carvão enquanto trabalha. O carrinho também, se o motor for o a carvão.",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["item stevescarts:blockcartassembler", "item stevescarts:module_wooden_hull", "item stevescarts:module_tiny_coal_engine"]
+premios = ["xp 60", "item minecraft:rail 32"]
+forma = "hexagon"
+tamanho = 1.4
+
+[[q]]
+nome = "carro_mineiro"
+ramo = "Carrinhos"
+titulo = "O carrinho mineiro"
+sub = "Cava, ilumina e põe o próprio trilho"
+texto = [
+  "&bCasco padrão&r, motor a carvão, &bBroca básica&r, &bTrilhador&r e um baú. O Trilhador assenta os trilhos à frente enquanto a broca abre caminho.",
+  "",
+  "Encha de trilhos e carvão, aponte para a pedra e empurre. Ele volta cheio, ou não volta. Mineração é assim.",
+]
+depende = ["montador"]
+tarefas = ["item stevescarts:module_standard_hull", "item stevescarts:module_basic_drill", "item stevescarts:module_railer"]
+premios = ["xp 100", "item minecraft:rail 64", "trouxa"]
+
+[[q]]
+nome = "carro_fazenda"
+ramo = "Carrinhos"
+titulo = "O carrinho fazendeiro"
+sub = "Dá a volta na plantação até o sol cansar"
+texto = [
+  "O módulo &bFazendeiro básico&r ara, planta e colhe os dois lados do trilho enquanto passa. Faça um laço em volta da horta e deixe rodar.",
+  "",
+  "A colônia passa a ter um agricultor que não envelhece nem casa.",
+]
+depende = ["montador"]
+tarefas = ["item stevescarts:module_basic_farmer"]
+premios = ["xp 75", "item minecraft:wheat_seeds 32"]
+opcional = true

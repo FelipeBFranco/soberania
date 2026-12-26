@@ -1,0 +1,398 @@
+titulo = "Era IV — Soberania"
+grupo = "eras"
+icone = "minecraft:nether_star"
+ordem = 4
+prefixo = "41"
+era = 4
+laterais = "texto"
+
+# ── Fio principal ──
+[[q]]
+nome = "soberania"
+ramo = "Fio principal"
+titulo = "【História】 Soberania"
+sub = "Ninguém acima de você. E agora?"
+texto = [
+  "Os livros param aqui. Ninguém escreveu o que faz um rei depois que ninguém mais pode com ele.",
+  "",
+  "Quatro obras dizem que o reino vai durar mais que você: uma &bfonte que não seca&r, um &bsol no porão&r, um &bpé nas estrelas&r e uma &bcidade de verdade&r. Faça na ordem que quiser.",
+]
+depende = ["era_3_mana:porta"]
+tarefas = ["marcar Que o reino dure"]
+premios = ["xp 200", "item tensura:high_quality_magic_crystal 8"]
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "fonte_sem_fim"
+ramo = "Fio principal"
+titulo = "【Marco】 A fonte que não seca"
+sub = "A última picareta vai para o museu"
+texto = [
+  "Ponha &edois&r dos ofícios do ramo Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre.",
+  "",
+  "&7Dica: replicador de matéria não existe aqui, de propósito. Riqueza neste reino tem que vir de algum lugar.&r",
+]
+depende = ["plantar_minerio", "simular", "escavadeira", "laser", "mineradora"]
+minimo = 2
+tarefas = ["marcar Os baús enchem sem mim"]
+premios = ["xp 300", "item minecraft:diamond_block 4", "dadiva"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "sol_no_porao"
+ramo = "Fio principal"
+titulo = "【Marco】 Um sol no porão"
+sub = "Não precisa apagar a luz ao sair"
+texto = [
+  "Ligue &eum&r dos reatores do ramo Energia. A conta de luz do reino acaba, e a de juízo aumenta.",
+  "",
+  "&7Dica: longe da praça. Longe da escola. Longe do seu quarto também.&r",
+]
+depende = ["fusao", "reator_reforcado"]
+minimo = 1
+tarefas = ["marcar O reator está ligado e a cidade também"]
+premios = ["xp 300", "item minecraft:nether_star", "dadiva"]
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "cem_almas"
+ramo = "Fio principal"
+titulo = "【Marco】 Cem moradores"
+sub = "Os vizinhos chamam de capital"
+texto = [
+  "Conclua a pesquisa &bVila&r, que leva o limite a 150, e passe de &6100 cidadãos&r. Confira o número na janela da Prefeitura.",
+  "",
+  "São cem camas, cem pratos e cem opiniões sobre o seu governo. Nenhum chefe deste pack foi tão difícil.",
+]
+depende = ["vila"]
+tarefas = ["marcar A Prefeitura conta 100 moradores"]
+premios = ["xp 400", "ep 500", "dadiva"]
+icone = "minecolonies:blockhuttownhall"
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "alicerce"
+ramo = "Fio principal"
+titulo = "【Marco】 O alicerce"
+sub = "Só falta o peso na cabeça"
+texto = [
+  "Matéria que não acaba, luz que não apaga, uma bandeira na Lua e cem pessoas que chamam isto de casa.",
+  "",
+  "Um reino assim já não precisa de você para sobreviver. Precisa só que alguém aceite o cargo, com tudo o que vem junto.",
+  "",
+  "O que falta não é uma máquina nem um feitiço. É uma &6Coroa&r.",
+]
+depende = ["fonte_sem_fim", "sol_no_porao", "lua", "cem_almas"]
+tarefas = ["marcar O reino está de pé"]
+premios = ["xp 1000", "item tensura:high_quality_magic_crystal 32", "dadiva"]
+forma = "gear"
+tamanho = 2.0
+
+# ── Recursos: dois bastam ──
+[[q]]
+nome = "plantar_minerio"
+ramo = "Recursos"
+titulo = "[Reino] Plantar minério"
+sub = "O fazendeiro pediu aumento, e merece"
+texto = [
+  "O &bAltar de Infusão&r do Mystical Agriculture leva um &6Coração do Reino&r e trabalha com oito &bPedestais&r em volta. Nele, uma semente comum aprende a dar ferro, ouro, diamante.",
+  "",
+  "Comece juntando &bInferium&r: ele é a base de toda essência maior. Depois plante, colha e devolva parte da colheita ao altar.",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item mysticalagriculture:infusion_altar", "item mysticalagriculture:infusion_pedestal 8"]
+premios = ["xp 200", "item minecraft:wheat_seeds 32", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "simular"
+ramo = "Recursos"
+titulo = "[Mana] Monstros por correspondência"
+sub = "Eles nem precisam existir"
+texto = [
+  "O &bAprendiz profundo&r, no bolso, estuda o que você mata e guarda num modelo. A &bCâmara de simulação&r, que nasce de um &6Coração do Reino&r, repete a luta sozinha e entrega o espólio.",
+  "",
+  "&7Dica: chefes e as criaturas do Tensura ficam de fora. EP continua sendo coisa de quem suja a mão.&r",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item hostilenetworks:deep_learner", "item hostilenetworks:sim_chamber"]
+premios = ["xp 200", "item minecraft:ender_pearl 8", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "escavadeira"
+ramo = "Recursos"
+titulo = "[Ferro] Escavadeira"
+sub = "Um buraco com vista para a rocha-mãe"
+texto = [
+  "A &bQuarry Plus&r leva um Coração, duas picaretas de diamante e um marcador. Marque a área, ligue a energia e ela desce até acabar o mundo.",
+  "",
+  "&7Dica: num chunk longe da vila. O Construtor não sabe tapar um buraco desse tamanho, e você também não.&r",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item quarryplus:quarry"]
+premios = ["xp 200", "item minecraft:obsidian 16", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "laser"
+ramo = "Recursos"
+titulo = "[Ferro] Laser de minério"
+sub = "O chão devolve se você insistir"
+texto = [
+  "A &bBase de Laser de Minério&r do Industrial Foregoing, com &bBrocas a Laser&r apontadas para ela, tira minério do nada. Lentes coloridas mudam o que tem mais chance de sair.",
+  "",
+  "Sem buraco e sem monstro. Só energia, e bastante.",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item industrialforegoing:ore_laser_base", "item industrialforegoing:laser_drill 4"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:glass 32", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "mineradora"
+ramo = "Recursos"
+titulo = "[Ferro] Mineradora Digital"
+sub = "Era o seu melhor amigo. Agora é uma máquina."
+texto = [
+  "Um &bRobit&r, liga atômica, núcleos de teletransporte e um &6Coração do Reino&r. A &bMineradora Digital&r procura pelo filtro que você escolher e puxa o bloco sem cavar o resto.",
+  "",
+  "Peça só o que falta. Ela obedece, e o terreno agradece.",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item mekanism:digital_miner"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 200", "item minecraft:redstone_block 16", "bolsa"]
+opcional = true
+
+# ── Energia: um basta ──
+[[q]]
+nome = "fusao"
+ramo = "Energia"
+titulo = "[Ferro] Reator de Fusão"
+sub = "Prender uma estrela, com garantia"
+texto = [
+  "O &bControlador do Reator de Fusão&r leva um &6Coração do Reino&r, circuitos supremos e a carcaça do próprio reator. Em volta dele, vidro, portas e um &bfoco de laser&r.",
+  "",
+  "Trítio e deutério alimentam; um disparo de &blaser&r acende. Depois disso ele se mantém enquanto houver combustível.",
+  "",
+  "&7Dica: comece pelo capítulo do Mekanism. Fusão é o fim daquela estrada, não o atalho.&r",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item mekanismgenerators:fusion_reactor_controller"]
+sem_receita = "máquinas do mod: veja no EMI"
+premios = ["xp 300", "item minecraft:diamond 16", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "reator_reforcado"
+ramo = "Energia"
+titulo = "[Ferro] Reator Reforçado"
+sub = "Maior, mais quente, mesma ideia ruim"
+texto = [
+  "O &bControlador Reforçado&r do Extreme Reactors troca a Peça de Mestre por um &6Coração do Reino&r e aceita um reator muito maior que o básico, inclusive um que ferve água para &bturbinas&r.",
+  "",
+  "Mais barras de combustível rendem mais, e esquentam mais. Refrigerante no meio não é enfeite.",
+]
+depende = ["soberania", "era_3_mana:coracao"]
+tarefas = ["item bigreactors:reinforced_reactorcontroller"]
+premios = ["xp 300", "item minecraft:diamond 16", "bolsa"]
+opcional = true
+
+# ── Estrelas ──
+[[q]]
+nome = "foguete"
+ramo = "Estrelas"
+titulo = "[Ferro] O primeiro foguete"
+sub = "Ferro, combustível e otimismo"
+texto = [
+  "Na &bBancada da NASA&r se monta o &bFoguete de nível 1&r. Ele parte de uma &bPlataforma de lançamento&r de três por três, com o tanque cheio de combustível.",
+  "",
+  "Vista o &btraje espacial&r inteiro e encha de oxigênio antes de sentar. No espaço não existe voltar para buscar.",
+]
+depende = ["soberania"]
+tarefas = ["avanco ad_astra:tier_1_rocket", "avanco ad_astra:astronaut | Vestir o traje espacial"]
+premios = ["xp 200", "item minecraft:iron_block 8", "bolsa"]
+icone = "ad_astra:tier_1_rocket"
+
+[[q]]
+nome = "lua"
+ramo = "Estrelas"
+titulo = "【Marco】 Bandeira na Lua"
+sub = "O território ficou mais alto"
+texto = [
+  "Pouse na &6Lua&r. É a primeira terra que nenhum rei antes de você reclamou, porque ninguém teve o mau gosto de tentar.",
+  "",
+  "Leve material para voltar: uma plataforma, combustível e paciência. E olhe para baixo. Dá para ver o reino inteiro, se você souber onde procurar.",
+]
+depende = ["foguete"]
+tarefas = ["avanco ad_astra:moon"]
+premios = ["xp 300", "item minecraft:end_rod 16", "dadiva"]
+icone = "ad_astra:launch_pad"
+forma = "hexagon"
+tamanho = 1.3
+
+[[q]]
+nome = "ar_de_casa"
+ramo = "Estrelas"
+titulo = "[Ferro] Ar de casa"
+sub = "Tire o capacete. Agora sim."
+texto = [
+  "O &bDistribuidor de oxigênio&r enche de ar um cômodo fechado. Com ele, a Lua deixa de ser passeio e vira província.",
+  "",
+  "Leva &bdesh&r, um metal que só existe por lá. Primeiro se sofre, depois se mora.",
+]
+depende = ["lua"]
+tarefas = ["avanco ad_astra:oxygen_distributor"]
+premios = ["xp 250", "item minecraft:oak_sapling 16", "bolsa"]
+icone = "ad_astra:oxygen_distributor"
+opcional = true
+
+[[q]]
+nome = "marte"
+ramo = "Estrelas"
+titulo = "[Mundo] Marte"
+sub = "Segunda província, mesmo rei"
+texto = [
+  "Um foguete de &bnível 2&r alcança &6Marte&r. O caminho é o mesmo de antes, com metal mais raro e mais tanque.",
+  "",
+  "Vênus e Mercúrio vêm depois. O sistema solar é grande e, até prova em contrário, está sem dono.",
+]
+depende = ["ar_de_casa"]
+tarefas = ["avanco ad_astra:mars"]
+premios = ["xp 300", "item minecraft:magma_block 16", "bolsa"]
+icone = "minecraft:red_sandstone"
+opcional = true
+
+# ── Cidade ──
+[[q]]
+nome = "vila"
+ramo = "Cidade"
+titulo = "[Reino] A pesquisa Vila"
+sub = "Duzentos e cinquenta e seis bifes de ciência"
+texto = [
+  "Com a Prefeitura no nível 4 ou acima, a universidade pode pesquisar &bVila&r e levar o limite de moradores de 100 para 150. O preço são &e256 bifes assados&r.",
+  "",
+  "Sim, a ciência aqui funciona a churrasco. Ninguém reclamou até hoje.",
+]
+depende = ["soberania", "era_3_mana:cidade"]
+tarefas = ["marcar A universidade terminou a Vila"]
+premios = ["xp 200", "item minecraft:cooked_beef 64"]
+icone = "minecolonies:blockhutuniversity"
+
+[[q]]
+nome = "oitenta_guardas"
+ramo = "Cidade"
+titulo = "[Reino] Oitenta espadas"
+sub = "Paz se escreve com exército"
+texto = [
+  "Tenha &680 guardas&r empregados. É o suficiente para cada muralha, cada portão e ainda sobrar uma companhia para sair com você.",
+  "",
+  "O maior ataque que um reino sofre aqui traz oitenta invasores. A conta fecha de propósito.",
+]
+depende = ["cem_almas"]
+tarefas = ["avanco minecolonies:military/army_80"]
+premios = ["xp 400", "item minecraft:netherite_ingot 2", "dadiva"]
+icone = "minecolonies:banner_rally_guards"
+opcional = true
+
+[[q]]
+nome = "pesquisa_cidade"
+ramo = "Cidade"
+titulo = "[Reino] A pesquisa Cidade"
+sub = "Quinhentos bifes e doze a mais, por garantia"
+texto = [
+  "A última pesquisa de população pede a &6Prefeitura 5&r e 512 bifes assados, e leva o teto ao máximo que este mundo aguenta: &b250 moradores&r.",
+  "",
+  "Não é meta, é horizonte. Mas é bom saber que ele existe.",
+]
+depende = ["cem_almas"]
+tarefas = ["marcar A universidade terminou a Cidade"]
+premios = ["xp 300", "item minecraft:golden_carrot 64", "bolsa"]
+icone = "minecolonies:blockhutuniversity"
+opcional = true
+
+# ── Prestígio ──
+[[q]]
+nome = "arquimago"
+ramo = "Prestígio"
+titulo = "[Mana] Arquimago do reino"
+sub = "O título vem com torre"
+texto = [
+  "O &bLivro de Feitiços de Arquimago&r junta um Coração, uma Estrela do Nether, um Totem, o Tributo de Wilden e o livro que você carregou até aqui.",
+  "",
+  "Todo reino tem um mago. Poucos têm o último.",
+]
+depende = ["soberania", "ars_nouveau:arquimago"]
+tarefas = ["item ars_nouveau:archmage_spell_book"]
+premios = ["xp 300", "item ars_nouveau:source_gem 32", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "draconico"
+ramo = "Prestígio"
+titulo = "[Ferro] Fusão dracônica"
+sub = "Quatro injetores e um pedido de desculpas"
+texto = [
+  "O &bNúcleo de criação de fusão&r leva um &6Coração do Reino&r e um núcleo de draconium. Em volta, &bInjetores&r apontados para ele, cada um com um ingrediente.",
+  "",
+  "O metal vem do End. O passo seguinte é o &bdraconium despertado&r, e esse cobra o coração de um dragão.",
+]
+depende = ["soberania", "era_3_mana:dragao"]
+tarefas = ["item draconicevolution:crafting_core", "item draconicevolution:basic_crafting_injector 4"]
+premios = ["xp 300", "item minecraft:diamond_block 2", "bolsa"]
+opcional = true
+
+[[q]]
+nome = "despertado"
+ramo = "Prestígio"
+titulo = "[Ferro] Draconium despertado"
+sub = "Agora o metal olha de volta"
+texto = [
+  "Quatro blocos de draconium no centro, seis núcleos e um &bCoração de Dragão&r em volta, com injetores de nível &bWyvern&r. O resultado alimenta as armaduras e o armazenamento de energia mais exagerados do reino.",
+  "",
+  "Peça licença ao povo antes de ligar qualquer coisa feita disto.",
+]
+depende = ["draconico"]
+tarefas = ["item draconicevolution:awakened_draconium_block"]
+premios = ["xp 400", "item minecraft:dragon_breath 8", "dadiva"]
+opcional = true
+
+[[q]]
+nome = "todos_os_gigantes"
+ramo = "Prestígio"
+titulo = "[Caçada] Nenhum gigante de pé"
+sub = "O salão de troféus precisou de reforma"
+texto = [
+  "Derrote &etodos os chefes do Cataclysm&r. Além dos cinco da Era III e da Monstruosidade, faltam a &6Imperatriz da Tempestade&r, na Acrópole do mar quente, e o &6Cavaleiro Amaldiçoado&r, na prisão gelada.",
+  "",
+  "&7Dica: Olho da Tempestade para uma, Olho da Maldição para o outro. A prisão só abre com a Chave Estranha, que um dos guardas carrega.&r",
+]
+depende = ["soberania", "era_3_mana:dois_gigantes"]
+tarefas = ["avanco cataclysm:kill_all_bosses | Derrotar todos os chefes do Cataclysm"]
+premios = ["xp 600", "ep 1000", "dadiva"]
+icone = "minecraft:netherite_sword"
+forma = "pentagon"
+tamanho = 1.5
+opcional = true
+
+[[q]]
+nome = "catastrofe"
+ramo = "Prestígio"
+titulo = "[Mana] Classe Catástrofe"
+sub = "Não há mais nada acima na tabela"
+texto = [
+  "Passe de &e400.000 EP&r, a &6Classe S&r. Quem mede poder por profissão guarda o caderno e muda de cidade.",
+  "",
+  "Existe um degrau depois deste. Ninguém que chegou lá quis explicar.",
+]
+depende = ["soberania"]
+tarefas = ["avanco tensura:s_rank | Alcançar 400.000 EP"]
+premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+icone = "minecraft:dragon_breath"
+opcional = true

@@ -2578,6 +2578,141 @@
    }
   }
  },
+ "dragoes": {
+  "aguente_firme": {
+   "n": 8,
+   "p": {
+    "item minecraft:saddle": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:dragon_rider": 1
+   }
+  },
+  "apito": {
+   "n": 6,
+   "p": {
+    "item minecraft:name_tag": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:i_alone_control": 1
+   }
+  },
+  "avistamento": {
+   "n": 1,
+   "p": {
+    "item minecraft:cod": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:we_have_dragons": 1
+   }
+  },
+  "escamas": {
+   "n": 12,
+   "p": {
+    "dadiva": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:scale_collector": 1
+   }
+  },
+  "livro": {
+   "n": 3,
+   "p": {
+    "item minecraft:book": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:root": 1
+   }
+  },
+  "manobra": {
+   "n": 10,
+   "p": {
+    "item minecraft:firework_rocket": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:position_four": 1
+   }
+  },
+  "mercador": {
+   "n": 2,
+   "p": {
+    "item minecraft:emerald": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:meet_hooligan": 1
+   }
+  },
+  "ninho": {
+   "n": 11,
+   "p": {
+    "trouxa": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:roost_discoverer": 1
+   }
+  },
+  "o_que_ele_pede": {
+   "n": 4,
+   "p": {
+    "item minecraft:salmon": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:sworn_you_had_teeth": 1
+   }
+  },
+  "primeiro_dragao": {
+   "n": 5,
+   "p": {
+    "ep": 2,
+    "item minecraft:golden_apple": 3,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:dragon_tamer": 1
+   }
+  },
+  "primeiro_voo": {
+   "n": 9,
+   "p": {
+    "item minecraft:lantern": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:nice_and_slow": 1
+   }
+  },
+  "sombra": {
+   "n": 13,
+   "p": {
+    "dadiva": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:lightning_and_death": 1
+   }
+  },
+  "vinculo": {
+   "n": 7,
+   "p": {
+    "bolsa": 3,
+    "ep": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco bookofdragons:true_bond": 1
+   }
+  }
+ },
  "era_2_ferro": {
   "alem_aether": {
    "n": 27,

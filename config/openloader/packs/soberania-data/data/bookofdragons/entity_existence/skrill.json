@@ -1,0 +1,12 @@
+{
+  "type": "bookofdragons:skrill",
+  "abilities": [
+    "tensura:dragon_eye",
+    "tensura:dragon_ear"
+  ],
+  "spiritualHealth": 900,
+  "min_aura": 5000,
+  "max_aura": 8000,
+  "min_magicule": 14000,
+  "max_magicule": 20000
+}

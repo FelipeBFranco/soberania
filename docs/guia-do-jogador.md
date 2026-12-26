@@ -103,6 +103,9 @@ As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum m
 | **F10** | Óculos do construtor da colônia |
 | **'** (no teclado brasileiro, a tecla do **~**) | Segure para falar com a Grande Sábia |
 
+**Montado num dragão:** o sopro é o botão esquerdo; **↑** segunda habilidade, **→** agarrar, **←** alforje, **↓** duas vezes para
+desmontar, **Shift direito** trava o alvo e **Ctrl** dá a arrancada.
+
 Jatos, coletes, varinhas e outros aparelhos raros vêm **sem tecla**. Quando for usar um, abra Opções → Controles,
 procure pelo nome do mod na busca e escolha a sua.
 
@@ -120,6 +123,17 @@ Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você f
 - **Morreu:** os itens ficam num túmulo, no lugar da morte.
 - **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
 - **Dragão domado** não quebra blocos. O selvagem quebra.
+
+## Dragões
+
+Há dois tipos, e eles não se misturam:
+
+- **Feras de guerra** (Ice and Fire): grandes, agressivas, nascem de ovo. As selvagens quebram blocos; a domada, não.
+- **Companheiros** (Book of Dragons): conquistam-se pela confiança, sem arma nem armadura. Não queimam nem quebram o mapa.
+  As espécies chegam aos poucos, conforme os dias do mundo passam.
+
+O capítulo **Dragões** do livro mostra o caminho, do primeiro avistamento à montaria. Ele é opcional: nada da história depende dele.
+O Selo de Vassalagem recusa dragões, e os guardas da colônia deixam em paz o dragão domado de quem é da casa.
 
 ## Jogar com amigos
 

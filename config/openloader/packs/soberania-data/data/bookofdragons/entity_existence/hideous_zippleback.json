@@ -1,0 +1,13 @@
+{
+  "type": "bookofdragons:hideous_zippleback",
+  "abilities": [
+    "tensura:dragon_eye",
+    "tensura:dragon_ear",
+    "tensura:flame_attack_resistance"
+  ],
+  "spiritualHealth": 450,
+  "min_aura": 3000,
+  "max_aura": 4500,
+  "min_magicule": 7000,
+  "max_magicule": 10000
+}

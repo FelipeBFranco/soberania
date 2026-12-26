@@ -1,0 +1,219 @@
+titulo = "Dragões"
+grupo = "pilares"
+icone = "bookofdragons:book_of_dragons"
+ordem = 60
+prefixo = "25"
+era = 1
+modo = "flexible"
+
+# Ramo opcional inteiro: nada da história depende deste capítulo. Os nomes e as fichas das espécies são do próprio mod.
+
+[[q]]
+nome = "avistamento"
+ramo = "Primeiros encontros"
+titulo = "Tem coisa no céu"
+sub = "E ela já viu você"
+texto = [
+  "Existem duas famílias de dragão neste mundo. Uns são &bferas de guerra&r: enormes, territoriais, destroem o que veem. Outros são &bbichos inteligentes&r, com humor, medo e memória. Este capítulo é sobre os segundos.",
+  "",
+  "Chegue perto o bastante para reconhecer um. Perto o bastante para fugir também.",
+  "",
+  "&7Dica: as espécies aparecem conforme os dias do mundo passam. As mais perigosas só vêm mais tarde.&r",
+]
+tarefas = ["avanco bookofdragons:we_have_dragons"]
+premios = ["xp 50", "item minecraft:cod 16"]
+opcional = true
+forma = "gear"
+
+[[q]]
+nome = "mercador"
+ramo = "Primeiros encontros"
+titulo = "O homem do norte"
+sub = "Vende livro, não vende juízo"
+texto = [
+  "De vez em quando um &bmercante de dragões&r acampa por perto; o jogo avisa quando ele chega. Negocie com ele.",
+  "",
+  "É dele que sai o livro com as fichas de cada espécie. Quem quer domar sem ler o livro costuma terminar na ficha, como exemplo.",
+]
+depende = ["avistamento"]
+tarefas = ["avanco bookofdragons:meet_hooligan"]
+premios = ["xp 50", "item minecraft:emerald 8"]
+opcional = true
+
+[[q]]
+nome = "livro"
+ramo = "Primeiros encontros"
+titulo = "Leitura obrigatória"
+sub = "Página um: não corra"
+texto = [
+  "Abra o livro. Cada página se completa quando você observa a espécie de verdade: o que ela come, do que tem medo, a que horas acorda.",
+  "",
+  "É a mesma lição da colônia: quem conhece o próprio povo governa melhor.",
+]
+depende = ["mercador"]
+tarefas = ["avanco bookofdragons:root"]
+premios = ["xp 50", "item minecraft:book 3"]
+opcional = true
+
+[[q]]
+nome = "o_que_ele_pede"
+ramo = "Confiança"
+titulo = "Escute o bicho"
+sub = "Ele pede, você entrega, ninguém morre"
+texto = [
+  "Dragão deste tipo não se doma na pancada. Guarde a arma, tire a armadura e chegue devagar. Ele mostra o que quer: um peixe, uma brincadeira, uma presa.",
+  "",
+  "Atenda a um pedido.",
+  "",
+  "&7Dica: comece por um pequeno ou por um que passa o dia dormindo. Os orgulhosos ficam para depois.&r",
+]
+depende = ["avistamento"]
+tarefas = ["avanco bookofdragons:sworn_you_had_teeth"]
+premios = ["xp 50", "item minecraft:salmon 16"]
+opcional = true
+
+[[q]]
+nome = "primeiro_dragao"
+ramo = "Confiança"
+titulo = "Meu primeiro dragão"
+sub = "Alimentar duas vezes por dia"
+texto = [
+  "Siga atendendo aos pedidos até ele aceitar você.",
+  "",
+  "&bDragão não jura vassalagem.&r O Selo se recusa: ele é companheiro, não cidadão da Taverna. Os guardas da colônia, por outro lado, reconhecem o dono e deixam o seu em paz.",
+  "",
+  "&7Dica: domado, ele não morre; cai ferido e se recupera. Mesmo assim, não abuse.&r",
+]
+depende = ["o_que_ele_pede"]
+tarefas = ["avanco bookofdragons:dragon_tamer"]
+premios = ["xp 100", "ep 500", "item minecraft:golden_apple"]
+opcional = true
+forma = "hexagon"
+tamanho = 1.5
+
+[[q]]
+nome = "apito"
+ramo = "Confiança"
+titulo = "Vem cá"
+sub = "Dois ossos e uma pepita"
+texto = [
+  "Vincule o seu dragão a um &bApito&r ou a um &bCajado&r. O apito chama um; o cajado comanda vários.",
+  "",
+  "&7Dica: o apito só funciona ao ar livre e no mundo principal. Não conte com ele dentro da mina.&r",
+]
+depende = ["primeiro_dragao"]
+tarefas = ["avanco bookofdragons:i_alone_control"]
+premios = ["xp 50", "item minecraft:name_tag"]
+opcional = true
+
+[[q]]
+nome = "vinculo"
+ramo = "Confiança"
+titulo = "Laço de verdade"
+sub = "Mil pontos de amizade não se compram"
+texto = [
+  "O vínculo cresce com o tempo que vocês passam juntos: voar, caçar, cuidar. Cada faixa destrava alguma coisa.",
+  "",
+  "Um reino que tem um dragão por gosto, e não por corrente, é outra conversa na mesa de negociação.",
+]
+depende = ["primeiro_dragao"]
+tarefas = ["avanco bookofdragons:true_bond"]
+premios = ["xp 100", "ep 1000", "bolsa"]
+opcional = true
+forma = "hexagon"
+
+[[q]]
+nome = "aguente_firme"
+ramo = "Nos ares"
+titulo = "Aguente firme"
+sub = "Oito segundos parecem oito anos"
+texto = [
+  "Só as espécies grandes levam gente. A primeira montaria é um rodeio: fique em cima até ele parar de se sacudir. Depois, uma &bsela&r.",
+  "",
+  "&7Dica: as teclas do voo ficam nas setas: cima usa a segunda habilidade, direita agarra, baixo duas vezes desmonta, esquerda abre o alforje. O sopro é o botão esquerdo.&r",
+]
+depende = ["primeiro_dragao", "era_2_ferro:ferro"]
+tarefas = ["avanco bookofdragons:dragon_rider"]
+premios = ["xp 100", "item minecraft:saddle"]
+opcional = true
+forma = "hexagon"
+
+[[q]]
+nome = "primeiro_voo"
+ramo = "Nos ares"
+titulo = "O reino visto de cima"
+sub = "De longe até a Prefeitura parece organizada"
+texto = [
+  "Decole. Dê uma volta sobre a colônia e veja de cima o que está faltando: estrada, luz, muro.",
+  "",
+  "&6Atenção:&r voo rápido para terreno novo obriga o jogo a gerar mapa sem parar. Se travar, voe mais devagar ou pré-gere a região com o Chunky.",
+]
+depende = ["aguente_firme"]
+tarefas = ["avanco bookofdragons:nice_and_slow"]
+premios = ["xp 100", "item minecraft:lantern 16"]
+opcional = true
+
+[[q]]
+nome = "manobra"
+ramo = "Nos ares"
+titulo = "Barriga para cima"
+sub = "Tente não olhar para baixo"
+texto = [
+  "Faça uma manobra no ar montado nele.",
+  "",
+  "Serve para desviar de flecha, de sopro e de vizinho ofendido.",
+]
+depende = ["primeiro_voo"]
+tarefas = ["avanco bookofdragons:position_four"]
+premios = ["xp 50", "item minecraft:firework_rocket 16"]
+opcional = true
+
+[[q]]
+nome = "ninho"
+ramo = "Nos ares"
+titulo = "A casa deles"
+sub = "Bata antes de entrar"
+texto = [
+  "Penhascos, cavernas, clareiras e pântanos escondem &bninhos&r. Encontre um e entre.",
+  "",
+  "Ninho é a casa de alguém. Entre como visita, saia como visita.",
+]
+depende = ["avistamento"]
+tarefas = ["avanco bookofdragons:roost_discoverer"]
+premios = ["xp 100", "trouxa"]
+opcional = true
+
+[[q]]
+nome = "escamas"
+ramo = "Nos ares"
+titulo = "Trocas de pele"
+sub = "Presente de dragão não se recusa"
+texto = [
+  "Junte uma escama de cada espécie. Não precisa matar ninguém: dragão solta escama de tempos em tempos, e a &btesoura&r recolhe.",
+  "",
+  "&7Dica: malha de escama não pega fogo. O Ferreiro da colônia vai querer ver isso.&r",
+]
+depende = ["ninho"]
+tarefas = ["avanco bookofdragons:scale_collector"]
+premios = ["xp 150", "dadiva"]
+opcional = true
+forma = "diamond"
+
+[[q]]
+nome = "sombra"
+ramo = "Nos ares"
+titulo = "A sombra sem barulho"
+sub = "Quando você ouve, já passou"
+texto = [
+  "Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma.",
+  "",
+  "Conquiste a confiança dela. Vá de mãos vazias.",
+  "",
+  "&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r",
+]
+depende = ["vinculo", "era_2_ferro:porta"]
+tarefas = ["avanco bookofdragons:lightning_and_death"]
+premios = ["xp 200", "ep 3000", "dadiva"]
+opcional = true
+forma = "gear"
+tamanho = 2.0

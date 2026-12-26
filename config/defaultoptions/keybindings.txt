@@ -78,6 +78,13 @@ key_key.dragon_fireAttack:key.keyboard.up:
 key_key.dragon_strike:key.keyboard.right:
 key_key.dragon_down:key.keyboard.down:
 key_key.dragon_change_view:key.keyboard.left:
+key_key.bookofdragons.secondary_ability:key.keyboard.up:
+key_key.bookofdragons.grab:key.keyboard.right:
+key_key.bookofdragons.dismount:key.keyboard.down:
+key_key.bookofdragons.open_inventory:key.keyboard.left:
+key_key.bookofdragons.target_lock:key.keyboard.right.shift:
+key_key.bookofdragons.debug_toggle:key.keyboard.unknown:
+key_key.bookofdragons.roost_lines:key.keyboard.unknown:
 key_key.railcraft.loco.faster:key.keyboard.up:
 key_key.railcraft.loco.slower:key.keyboard.down:
 key_key.railcraft.loco.reverse:key.keyboard.left:

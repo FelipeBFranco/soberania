@@ -9,6 +9,7 @@
 	chapter.2200000000000000.title: "Armazém e logística"
 	chapter.2300000000000000.title: "Manual do reencarnado"
 	chapter.2400000000000000.title: "Ofícios da colônia"
+	chapter.2500000000000000.title: "Dragões"
 	chapter.3000000000000000.title: "Caça e Rank"
 	chapter.3100000000000000.title: "Nomes e Súditos"
 	chapter.3200000000000000.title: "O Caminho da Raça"
@@ -3579,6 +3580,105 @@
 	]
 	quest.240000000103A000.quest_subtitle: "Capital, com todas as letras"
 	quest.240000000103A000.title: "Prefeitura nível 5"
+	quest.2500000001001000.quest_desc: [
+		"Existem duas famílias de dragão neste mundo. Uns são &bferas de guerra&r: enormes, territoriais, destroem o que veem. Outros são &bbichos inteligentes&r, com humor, medo e memória. Este capítulo é sobre os segundos."
+		""
+		"Chegue perto o bastante para reconhecer um. Perto o bastante para fugir também."
+		""
+		"&7Dica: as espécies aparecem conforme os dias do mundo passam. As mais perigosas só vêm mais tarde.&r"
+	]
+	quest.2500000001001000.quest_subtitle: "E ela já viu você"
+	quest.2500000001001000.title: "Tem coisa no céu"
+	quest.2500000001002000.quest_desc: [
+		"De vez em quando um &bmercante de dragões&r acampa por perto; o jogo avisa quando ele chega. Negocie com ele."
+		""
+		"É dele que sai o livro com as fichas de cada espécie. Quem quer domar sem ler o livro costuma terminar na ficha, como exemplo."
+	]
+	quest.2500000001002000.quest_subtitle: "Vende livro, não vende juízo"
+	quest.2500000001002000.title: "O homem do norte"
+	quest.2500000001003000.quest_desc: [
+		"Abra o livro. Cada página se completa quando você observa a espécie de verdade: o que ela come, do que tem medo, a que horas acorda."
+		""
+		"É a mesma lição da colônia: quem conhece o próprio povo governa melhor."
+	]
+	quest.2500000001003000.quest_subtitle: "Página um: não corra"
+	quest.2500000001003000.title: "Leitura obrigatória"
+	quest.2500000001004000.quest_desc: [
+		"Dragão deste tipo não se doma na pancada. Guarde a arma, tire a armadura e chegue devagar. Ele mostra o que quer: um peixe, uma brincadeira, uma presa."
+		""
+		"Atenda a um pedido."
+		""
+		"&7Dica: comece por um pequeno ou por um que passa o dia dormindo. Os orgulhosos ficam para depois.&r"
+	]
+	quest.2500000001004000.quest_subtitle: "Ele pede, você entrega, ninguém morre"
+	quest.2500000001004000.title: "Escute o bicho"
+	quest.2500000001005000.quest_desc: [
+		"Siga atendendo aos pedidos até ele aceitar você."
+		""
+		"&bDragão não jura vassalagem.&r O Selo se recusa: ele é companheiro, não cidadão da Taverna. Os guardas da colônia, por outro lado, reconhecem o dono e deixam o seu em paz."
+		""
+		"&7Dica: domado, ele não morre; cai ferido e se recupera. Mesmo assim, não abuse.&r"
+	]
+	quest.2500000001005000.quest_subtitle: "Alimentar duas vezes por dia"
+	quest.2500000001005000.title: "Meu primeiro dragão"
+	quest.2500000001006000.quest_desc: [
+		"Vincule o seu dragão a um &bApito&r ou a um &bCajado&r. O apito chama um; o cajado comanda vários."
+		""
+		"&7Dica: o apito só funciona ao ar livre e no mundo principal. Não conte com ele dentro da mina.&r"
+	]
+	quest.2500000001006000.quest_subtitle: "Dois ossos e uma pepita"
+	quest.2500000001006000.title: "Vem cá"
+	quest.2500000001007000.quest_desc: [
+		"O vínculo cresce com o tempo que vocês passam juntos: voar, caçar, cuidar. Cada faixa destrava alguma coisa."
+		""
+		"Um reino que tem um dragão por gosto, e não por corrente, é outra conversa na mesa de negociação."
+	]
+	quest.2500000001007000.quest_subtitle: "Mil pontos de amizade não se compram"
+	quest.2500000001007000.title: "Laço de verdade"
+	quest.2500000001008000.quest_desc: [
+		"Só as espécies grandes levam gente. A primeira montaria é um rodeio: fique em cima até ele parar de se sacudir. Depois, uma &bsela&r."
+		""
+		"&7Dica: as teclas do voo ficam nas setas: cima usa a segunda habilidade, direita agarra, baixo duas vezes desmonta, esquerda abre o alforje. O sopro é o botão esquerdo.&r"
+	]
+	quest.2500000001008000.quest_subtitle: "Oito segundos parecem oito anos"
+	quest.2500000001008000.title: "Aguente firme"
+	quest.2500000001009000.quest_desc: [
+		"Decole. Dê uma volta sobre a colônia e veja de cima o que está faltando: estrada, luz, muro."
+		""
+		"&6Atenção:&r voo rápido para terreno novo obriga o jogo a gerar mapa sem parar. Se travar, voe mais devagar ou pré-gere a região com o Chunky."
+	]
+	quest.2500000001009000.quest_subtitle: "De longe até a Prefeitura parece organizada"
+	quest.2500000001009000.title: "O reino visto de cima"
+	quest.250000000100A000.quest_desc: [
+		"Faça uma manobra no ar montado nele."
+		""
+		"Serve para desviar de flecha, de sopro e de vizinho ofendido."
+	]
+	quest.250000000100A000.quest_subtitle: "Tente não olhar para baixo"
+	quest.250000000100A000.title: "Barriga para cima"
+	quest.250000000100B000.quest_desc: [
+		"Penhascos, cavernas, clareiras e pântanos escondem &bninhos&r. Encontre um e entre."
+		""
+		"Ninho é a casa de alguém. Entre como visita, saia como visita."
+	]
+	quest.250000000100B000.quest_subtitle: "Bata antes de entrar"
+	quest.250000000100B000.title: "A casa deles"
+	quest.250000000100C000.quest_desc: [
+		"Junte uma escama de cada espécie. Não precisa matar ninguém: dragão solta escama de tempos em tempos, e a &btesoura&r recolhe."
+		""
+		"&7Dica: malha de escama não pega fogo. O Ferreiro da colônia vai querer ver isso.&r"
+	]
+	quest.250000000100C000.quest_subtitle: "Presente de dragão não se recusa"
+	quest.250000000100C000.title: "Trocas de pele"
+	quest.250000000100D000.quest_desc: [
+		"Há uma espécie negra que só voa à noite, no frio, e que quase ninguém viu duas vezes. Ela não aparece antes da terceira semana do mundo e não se impressiona com coroa nenhuma."
+		""
+		"Conquiste a confiança dela. Vá de mãos vazias."
+		""
+		"&7Dica: esta espera pela Era III de propósito. Feche antes o Portão da Era II.&r"
+	]
+	quest.250000000100D000.quest_subtitle: "Quando você ouve, já passou"
+	quest.250000000100D000.title: "A sombra sem barulho"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""

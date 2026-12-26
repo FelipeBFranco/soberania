@@ -1,0 +1,11 @@
+{
+  "type": "bookofdragons:whispering_death",
+  "abilities": [
+    "tensura:dragon_ear"
+  ],
+  "spiritualHealth": 600,
+  "min_aura": 4000,
+  "max_aura": 6000,
+  "min_magicule": 9000,
+  "max_magicule": 13000
+}

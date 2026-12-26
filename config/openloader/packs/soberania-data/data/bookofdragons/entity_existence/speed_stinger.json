@@ -1,0 +1,8 @@
+{
+  "type": "bookofdragons:speed_stinger",
+  "spiritualHealth": 150,
+  "min_aura": 1000,
+  "max_aura": 1800,
+  "min_magicule": 2000,
+  "max_magicule": 3500
+}

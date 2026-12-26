@@ -7,6 +7,10 @@ import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
+import io.github.felipebfranco.soberania.bridge.nations.NationCommand;
+import io.github.felipebfranco.soberania.bridge.nations.NationRules;
+import io.github.felipebfranco.soberania.bridge.nations.Nations;
+import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
@@ -21,6 +25,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddReloadListenerEvent;
 import net.neoforged.neoforge.event.OnDatapackSyncEvent;
@@ -30,7 +35,8 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import org.slf4j.Logger;
 
 /**
- * The Soberania modpack's own mod: vassals (Tensura and MineColonies, ADR-007) and the capital with its people and missions.
+ * The Soberania modpack's own mod: vassals (Tensura and MineColonies, ADR-007) the capital with its people and missions,
+ * and the nations that live beyond it.
  */
 @Mod(SoberaniaBridge.MOD_ID)
 public final class SoberaniaBridge {
@@ -46,23 +52,29 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Destinations.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
+        NeoForge.EVENT_BUS.register(Nations.class);
+        NeoForge.EVENT_BUS.register(NationCommand.class);
+        modBus.addListener((FMLCommonSetupEvent event) -> event.enqueueWork(Nations::listenToColonies));
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);
         NeoForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedOutEvent event) -> NpcDialogue.forget(event.getEntity().getUUID()));
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("2");
+        PayloadRegistrar registrar = event.registrar("3");
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
         registrar.playToClient(GuildTasksPayload.TYPE, GuildTasksPayload.STREAM_CODEC, GuildTasksPayload::handleOnClient);
+        registrar.playToClient(WorldView.TYPE, WorldView.STREAM_CODEC, WorldView::handleOnClient);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }
 
     private static void addReloadListeners(AddReloadListenerEvent event) {
         event.addListener(new JsonDefinitions<>("npcs", NpcDefinition.CODEC, event.getRegistryAccess(), NpcDefinitions::replace));
         event.addListener(new JsonDefinitions<>("missions", Mission.Chain.CODEC, event.getRegistryAccess(), Missions::replace));
+        event.addListener(new JsonDefinitions<>("cultures", NationRules.cultureCodec(), event.getRegistryAccess(), NationRules::replaceCultures));
+        event.addListener(new JsonDefinitions<>("world_events", NationRules.eventCodec(), event.getRegistryAccess(), NationRules::replaceEvents));
     }
 
     /** Runs when a player joins and after /reload. */

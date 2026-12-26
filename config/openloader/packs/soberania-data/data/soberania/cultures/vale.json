@@ -1,0 +1,48 @@
+{
+  "people": "povo do vale",
+  "aggression": 0.3,
+  "commerce": 0.7,
+  "honor": 0.6,
+  "raiders": "barbarian_raid",
+  "color": 7048782,
+  "nations": [
+    "Valdria",
+    "Ribeirana",
+    "Campos de Olmo",
+    "Marvão",
+    "Belmonte",
+    "Trigueira"
+  ],
+  "houses": [
+    "Casa Olmeiro",
+    "Casa Ribalta",
+    "Casa Moinho",
+    "Casa Seabra",
+    "Casa Trigal",
+    "Casa Fontes"
+  ],
+  "rulers": [
+    "Rainha Leonor",
+    "Rei Duarte",
+    "Rainha Inês",
+    "Rei Tomé",
+    "Rainha Brites",
+    "Rei Gonçalo"
+  ],
+  "coins": [
+    {
+      "singular": "espiga",
+      "plural": "espigas"
+    },
+    {
+      "singular": "moinho",
+      "plural": "moinhos"
+    }
+  ],
+  "goods": {
+    "minecraft:wheat": 24,
+    "minecraft:leather": 48,
+    "minecraft:oak_log": 16,
+    "minecraft:pumpkin": 24
+  }
+}

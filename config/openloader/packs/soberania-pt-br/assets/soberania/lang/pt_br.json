@@ -243,5 +243,6 @@
   "task.soberania.s_ignis.description": "Ignis desafia o reino da sua arena no Nether. Aceite o duelo e vença.",
   "task.soberania.s_leviata.title": "Terror do oceano",
   "task.soberania.s_leviata.description": "As rotas do mar fecharam. Encontre o Leviatã no fundo e derrote-o.",
-  "entity.soberania.npc": "Habitante da capital"
+  "entity.soberania.npc": "Habitante da capital",
+  "item.soberania.moeda_de_nacao": "Moeda de nação"
 }

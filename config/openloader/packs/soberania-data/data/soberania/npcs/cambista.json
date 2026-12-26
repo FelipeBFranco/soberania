@@ -14,6 +14,10 @@
           "action": "shop"
         },
         {
+          "text": "Tenho moeda de outro reino.",
+          "action": "exchange"
+        },
+        {
           "text": "Quanto vale cada uma?",
           "next": "taxa"
         },

@@ -3,6 +3,8 @@ package io.github.felipebfranco.soberania.bridge.npc;
 import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.mission.MissionTalk;
+import io.github.felipebfranco.soberania.bridge.nations.EnvoyTalk;
+import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -13,19 +15,30 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
+import java.util.function.BiConsumer;
 
 /** Runs conversations on the server. The client only draws the text and says which answer was picked. */
 public final class NpcDialogue {
     private static final double MAX_DISTANCE_SQR = 64;
-    private static final NpcDefinition.Option BYE =
-        new NpcDefinition.Option("Até logo.", java.util.Optional.empty(), java.util.Optional.empty(), java.util.Optional.empty());
+    private static final Choice BYE = Choice.close("Até logo.");
     private static final Map<UUID, Talk> TALKS = new HashMap<>();
 
-    private record Talk(int npc, List<NpcDefinition.Option> options) {}
+    /** An answer the player may pick, and what it does. */
+    public record Choice(String text, BiConsumer<ServerPlayer, SoberaniaNpc> action) {
+        public static Choice close(String text) {
+            return new Choice(text, (player, npc) -> NpcDialogue.close(player));
+        }
+    }
+
+    private record Talk(int npc, List<Choice> choices) {}
 
     private NpcDialogue() {}
 
     public static void open(ServerPlayer player, SoberaniaNpc npc) {
+        if (npc.isEnvoy()) {
+            EnvoyTalk.open(player, npc);
+            return;
+        }
         NpcDefinition definition = npc.definition();
         if (definition == null) {
             player.displayClientMessage(Component.literal("Esta pessoa não tem nada a dizer (" + npc.npcId() + ")."), true);
@@ -45,30 +58,39 @@ public final class NpcDialogue {
     }
 
     public static void show(ServerPlayer player, SoberaniaNpc npc, NpcDefinition.Node node) {
-        List<NpcDefinition.Option> options = node.options().isEmpty() ? List.of(BYE) : node.options();
-        TALKS.put(player.getUUID(), new Talk(npc.getId(), options));
-        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), npc.getName().getString(),
-            node.text().replace("{player}", player.getGameProfile().getName()), options.stream().map(NpcDefinition.Option::text).toList()));
+        showChoices(player, npc, node.text(), node.options().stream()
+            .map(option -> new Choice(option.text(), (p, n) -> pick(p, n, option))).toList());
     }
 
-    private static void close(ServerPlayer player) {
+    /** With no choices, the only answer is goodbye. */
+    public static void showChoices(ServerPlayer player, SoberaniaNpc npc, String text, List<Choice> choices) {
+        List<Choice> shown = choices.isEmpty() ? List.of(BYE) : choices;
+        TALKS.put(player.getUUID(), new Talk(npc.getId(), shown));
+        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), npc.getName().getString(),
+            text.replace("{player}", player.getGameProfile().getName()), shown.stream().map(Choice::text).toList()));
+    }
+
+    public static void close(ServerPlayer player) {
         forget(player.getUUID());
         PacketDistributor.sendToPlayer(player, DialoguePayload.CLOSE);
     }
 
     public static void choose(ServerPlayer player, int entityId, int index) {
         Talk talk = TALKS.get(player.getUUID());
-        if (talk == null || talk.npc() != entityId || index < 0 || index >= talk.options().size()) return;
+        if (talk == null || talk.npc() != entityId || index < 0 || index >= talk.choices().size()) return;
         if (!(player.level().getEntity(entityId) instanceof SoberaniaNpc npc) || npc.distanceToSqr(player) > MAX_DISTANCE_SQR) {
             close(player);
             return;
         }
+        talk.choices().get(index).action().accept(player, npc);
+    }
+
+    private static void pick(ServerPlayer player, SoberaniaNpc npc, NpcDefinition.Option option) {
         NpcDefinition definition = npc.definition();
         if (definition == null) {
             close(player);
             return;
         }
-        NpcDefinition.Option option = talk.options().get(index);
         if (option.trip().isPresent()) guide(player, npc, option.trip().get());
         else if (option.action().isPresent()) run(player, npc, definition, option.action().get());
         else if (option.next().isPresent()) showNode(player, npc, definition, option.next().get());
@@ -91,6 +113,11 @@ public final class NpcDialogue {
             case JOIN_GUILD -> {
                 close(player);
                 if (!GuildCompat.register(player, npc)) say(player, npc, "Não encontro o livro de registros. Volte depois.");
+            }
+            case EXCHANGE -> EnvoyTalk.exchange(player, npc);
+            case WORLD -> {
+                close(player);
+                WorldView.show(player);
             }
         }
     }

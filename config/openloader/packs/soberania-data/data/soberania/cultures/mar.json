@@ -1,0 +1,48 @@
+{
+  "people": "povo do mar",
+  "aggression": 0.6,
+  "commerce": 0.75,
+  "honor": 0.25,
+  "raiders": "pirate_ground_raid",
+  "color": 4026254,
+  "nations": [
+    "Porto Sal",
+    "Corvina",
+    "Barravento",
+    "Maré Alta",
+    "Quebra-Mar",
+    "Farol Velho"
+  ],
+  "houses": [
+    "Casa Maresia",
+    "Casa do Leme",
+    "Casa Tormenta",
+    "Casa Âncora",
+    "Casa do Sargaço",
+    "Casa Bombordo"
+  ],
+  "rulers": [
+    "Capitã Rosa Negra",
+    "Capitão Bento",
+    "Capitã Marina",
+    "Capitão Zé Tormenta",
+    "Capitã Alva",
+    "Capitão Lourenço"
+  ],
+  "coins": [
+    {
+      "singular": "dobrão",
+      "plural": "dobrões"
+    },
+    {
+      "singular": "concha",
+      "plural": "conchas"
+    }
+  ],
+  "goods": {
+    "minecraft:dried_kelp": 18,
+    "minecraft:ink_sac": 40,
+    "minecraft:prismarine_shard": 60,
+    "minecraft:gunpowder": 64
+  }
+}

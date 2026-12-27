@@ -20,6 +20,7 @@
     "MapUploadMixin",
     "OverlayHandlerAccessor",
     "PlayerRendererMixin",
+    "QuestPanelAccessor",
     "QuestScreenMixin"
   ],
   "server": [

@@ -112,12 +112,6 @@ def secao(q): return q.get('cartao', q.get('ramo', ''))
 def tamanho(q): return quadros.PAPEIS[q.get('papel', 'comum')][1]
 
 
-def foco(qs, medida):
-    """Página alta abre pelo começo, e não pelo meio: a missão mais perto do centro da parte de cima."""
-    if medida[1] <= 12.5: return None
-    return min((q for q in qs if not q.get('escondida')), key=lambda q: abs(q['_x'] - medida[0] / 2) + 1.5 * abs(q['_y'] - 5.0))
-
-
 def papeis(c):
     """Forma por função, igual no livro todo: a primeira abre, e o que é opcional num capítulo que não é todo opcional vira losango."""
     misto = not all(q.get('opcional') for q in c['q'][1:])
@@ -192,7 +186,6 @@ def arrumar_a_mao(nome, m, txt):
         if forma: b = re.sub(r'^\t\t\tsubtitle: ', f'\t\t\tshape: {s(forma)}\n\t\t\tsize: {num(tam)}\n\\g<0>', b, count=1, flags=re.M)
         saida.append(re.sub(r'^\t\t\ttitle: .*\n', f"\\g<0>\t\t\tx: {num(q['_x'])}\n\t\t\ty: {num(q['_y'])}\n", b, count=1, flags=re.M))
     cab = re.sub(r'^\t(autofocus_id|group|order_index|quest_links): .*\n', '', re.sub(r'^\timages: \[\n.*?^\t\]\n', '', cab, flags=re.M | re.S), flags=re.M)
-    if f := foco(c['q'], c['_medida']): cab = cab.replace('{\n', f"{{\n\tautofocus_id: {s(f['_id'])}\n", 1)
     cab = re.sub(r'^\tfilename: .*\n', f"\\g<0>\tgroup: {s(GRUPOS[m['grupo']][0])}\n", cab, flags=re.M) + '\n'.join([*fundo(c), f"\torder_index: {m['ordem']}", '\tquest_links: [ ]', ''])
     return c, cab + corte.join([topo, *saida]) + '\n'.join(['\n\t]', '\tsubtitle: [', f"\t\t{s(m['dica'])}", '\t]', f"\ttitle: {s(m['titulo'])}", '}', ''])
 
@@ -206,7 +199,6 @@ def escrever(c, ids, externas, prefixos):
         if cap in ids and q in ids[cap]: return id_de(prefixos[cap], 1, ids[cap][q]['n'])
         raise SystemExit(f'{onde}: dependência "{dep}" não existe')
     L.append('{')
-    if f := foco(c['q'], c['_medida']): L.append(f"\tautofocus_id: {s(id_de(pref, 1, d[f['nome']]['n']))}")
     L += ['\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: {s(onde)}', f"\tgroup: {s(GRUPOS[c['grupo']][0])}",
           '\ticon: {', f"\t\tid: {s(c['icone'])}", '\t}', f'\tid: {s(id_de(pref, 0, 0))}', *fundo(c), f"\torder_index: {c['ordem']}"]
     if c.get('modo'): L.append(f"\tprogression_mode: {s(c['modo'])}")

@@ -17,6 +17,7 @@
   "client": [
     "BarrierDispatcherMixin",
     "EntityRenderDispatcherMixin",
+    "MapUploadMixin",
     "OverlayHandlerAccessor",
     "PlayerRendererMixin"
   ],

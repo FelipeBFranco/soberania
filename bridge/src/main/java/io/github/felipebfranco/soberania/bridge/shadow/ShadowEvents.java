@@ -142,7 +142,10 @@ public final class ShadowEvents {
         }
         RaisedShadow killer = Legions.behind(event.getSource().getEntity());
         if (killer != null) Legions.learnFromKill(killer);
-        ServerPlayer bearer = event.getSource().getEntity() instanceof ServerPlayer player ? player : victim.getKillCredit() instanceof ServerPlayer player ? player : null;
+        // What the legion kills is the bearer's too, even when the bearer never touched it. Whoever struck last comes first.
+        UUID legion = ShadowTies.legionBehind(event.getSource(), victim);
+        ServerPlayer bearer = event.getSource().getEntity() instanceof ServerPlayer player ? player : legion != null ? Legions.bearer(legion)
+            : victim.getKillCredit() instanceof ServerPlayer player ? player : null;
         if (bearer != null && victim instanceof Mob creature) Legions.collect(bearer, creature);
     }
 

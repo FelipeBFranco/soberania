@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "block_factorys_bosses"
+    }
+  ],
+  "type": "block_factorys_bosses:dragon_guard_sword",
+  "spiritualHealth": 120,
+  "min_aura": 0,
+  "max_aura": 0,
+  "min_magicule": 2000,
+  "max_magicule": 6000
+}

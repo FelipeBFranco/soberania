@@ -19,7 +19,7 @@ def ler(b):
     def valor(t):
         nonlocal p
         if t in (1, 2, 3, 4, 5, 6): return num('bhiqfd'[t - 1], (1, 2, 4, 8, 4, 8)[t - 1])
-        if t in (7, 11, 12): p += num('i', 4) * {7: 1, 11: 4, 12: 8}[t]; return None
+        if t in (7, 11, 12): n = num('i', 4); p += n * {7: 1, 11: 4, 12: 8}[t]; return None
         if t == 8: return texto()
         if t == 9: i = num('b', 1); return [valor(i) for _ in range(num('i', 4))]
         d = {}

@@ -1,0 +1,59 @@
+# Masmorras do Cataclysm mais dificeis. So o que muda do padrao (1.0); o jogo completa o resto.
+
+# Chefes
+[mobs.ender_guardian.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.netherite_monstrosity.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.ignis.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.harbinger.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.leviathan.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.ancient_remnant.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.maledictus.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+[mobs.scylla.combat_config]
+	health_multiplier = 1.75
+	attack_multiplier = 1.3
+
+# Guardas das masmorras
+[mobs.ender_golem.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.netherite_ministrosity.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.ignited_revenant.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.prowler.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.amethyst_crab.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.modern_remnant.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.kobolediator.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.wadjet.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.aptrgangr.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2
+[mobs.clawdian.combat_config]
+	health_multiplier = 1.5
+	attack_multiplier = 1.2

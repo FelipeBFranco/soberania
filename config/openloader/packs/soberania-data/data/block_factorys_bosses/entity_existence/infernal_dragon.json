@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "block_factorys_bosses"
+    }
+  ],
+  "type": "block_factorys_bosses:infernal_dragon",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:heat_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1200,
+  "min_aura": 40000,
+  "max_aura": 100000,
+  "min_magicule": 100000,
+  "max_magicule": 260000
+}

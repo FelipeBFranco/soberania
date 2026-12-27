@@ -1,0 +1,14 @@
+# Chefes do Bosses'Rise. So o que muda do padrao (vida 200 a 500); o maximo do mod e 1024.
+["Boss Health"]
+	"Sandworm Health" = 600.0
+	"Yeti Health" = 700.0
+	"Dragon Health" = 900.0
+	"Knight Health" = 800.0
+	"Kraken Health" = 1000.0
+
+["Base Boss Damages"]
+	"Sandworm Damage" = 14.0
+	"Yeti Damage" = 24.0
+	"Dragon Damage" = 20.0
+	"Knight Damage" = 18.0
+	"Kraken Damage" = 14.0

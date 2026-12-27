@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "type": "bosses_of_mass_destruction:obsidilith",
+  "abilities": [
+    "tensura:spatial_attack_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1200,
+  "min_aura": 40000,
+  "max_aura": 100000,
+  "min_magicule": 110000,
+  "max_magicule": 280000
+}

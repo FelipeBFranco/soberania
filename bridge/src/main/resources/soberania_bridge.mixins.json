@@ -9,7 +9,10 @@
     "CitizenDataMixin",
     "DivinationRodItemMixin",
     "EntityMixin",
+    "ExplorationScrollMixin",
     "MobMixin",
+    "OldGraveMixin",
+    "SoulStarMixin",
     "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"

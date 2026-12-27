@@ -48,5 +48,12 @@
   "soberania.armadura.poder.firmeza": "Não é empurrado",
   "soberania.armadura.poder.brasa": "Quem bate de perto pega fogo",
   "soberania.armadura.poder.caldeira": "Caldeira: a luta enche a pressão; cheia, sobrecarga de força e velocidade",
-  "soberania.armadura.poder.pistoes": "Pistões: atropela correndo; a queda vira onda de choque"
+  "soberania.armadura.poder.pistoes": "Pistões: atropela correndo; a queda vira onda de choque",
+  "soberania.armadura.poder.respirar": "Respira debaixo da água",
+  "soberania.armadura.poder.visao": "Enxerga no escuro",
+  "soberania.armadura.poder.ressonancia": "Ressonância: a luta e a magia enchem o medidor; cheio, magia mais forte pela metade do custo e cristais que atiram sozinhos",
+  "soberania.armadura.poder.escudo": "Escudo de cristal: segura um golpe a cada %s s e devolve estilhaços",
+  "soberania.armadura.poder.passo": "Passo de cristal [%s]: teleporte curto; o cristal que fica explode",
+  "key.soberania_bridge.passo_de_cristal": "Passo de cristal (armadura de Velarita)",
+  "key.categories.soberania_bridge": "Soberania"
 }

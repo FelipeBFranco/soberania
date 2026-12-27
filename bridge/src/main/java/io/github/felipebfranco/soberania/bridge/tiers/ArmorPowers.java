@@ -2,6 +2,7 @@ package io.github.felipebfranco.soberania.bridge.tiers;
 
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.network.MetalPowerPayload;
+import io.github.manasmods.tensura.registry.attribute.TensuraAttributes;
 import it.unimi.dsi.fastutil.ints.Int2IntOpenHashMap;
 import net.minecraft.core.Holder;
 import net.minecraft.core.particles.BlockParticleOption;
@@ -28,6 +29,7 @@ import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.neoforge.event.entity.living.LivingBreatheEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
 import net.neoforged.neoforge.event.entity.living.LivingFallEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
@@ -40,7 +42,9 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
@@ -50,7 +54,9 @@ public final class ArmorPowers {
     static final class Session {
         @Nullable RoyalMetal worn;
         Vec3 last;
-        int dealtAt = -1, takenAt = -1;
+        int dealtAt = -1, takenAt = -1, castAt = -1;
+        int stepAgain;
+        final List<CrystalPowers.Crystal> crystals = new ArrayList<>();
         /** What was run over, and when it may be again. */
         final Int2IntOpenHashMap trampled = new Int2IntOpenHashMap();
         int toldCharge, toldSurge;
@@ -78,8 +84,9 @@ public final class ArmorPowers {
 
     @SubscribeEvent
     public static void onTick(PlayerTickEvent.Post event) {
-        if (!(event.getEntity() instanceof ServerPlayer player)) return;
-        RoyalMetal worn = player.isSpectator() || player.isDeadOrDying() ? null : RoyalSet.worn(player);
+        // Who is dying keeps what the gauge had for the next life.
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.isDeadOrDying()) return;
+        RoyalMetal worn = player.isSpectator() ? null : RoyalSet.worn(player);
         Session session = SESSIONS.get(player.getUUID());
         if (session == null) {
             if (worn == null) return;
@@ -93,6 +100,7 @@ public final class ArmorPowers {
         if (player.getRemainingFireTicks() > 0 && ArmorPower.FIRE.in(worn)) player.clearFire();
         if (ArmorPower.PISTONS.in(worn)) trample(player, session);
         session.last = player.position();
+        if (worn.compareTo(RoyalMetal.VELARITA) >= 0) CrystalPowers.tick(player, session);
         surge(player, session);
     }
 
@@ -100,6 +108,8 @@ public final class ArmorPowers {
         RoyalMetal before = session.worn;
         session.worn = worn;
         gift(player, Attributes.BURNING_TIME, "fogo", ArmorPower.FIRE.in(worn) ? -1 : 0, Operation.ADD_MULTIPLIED_TOTAL);
+        CrystalPowers.sight(player, worn);
+        if (worn == null) session.crystals.clear();
         SurgeMeter meter = state(player).meter;
         // Another set starts from nothing. On the way in, whoever left in the middle of it goes on from there.
         if (before != null || ArmorPower.surgeOf(worn) == null) meter.empty();
@@ -125,7 +135,6 @@ public final class ArmorPowers {
     @SubscribeEvent
     public static void onClone(PlayerEvent.Clone event) {
         SESSIONS.remove(event.getEntity().getUUID());
-        if (event.isWasDeath() && event.getEntity() instanceof ServerPlayer player) state(player).meter.empty();
     }
 
     @SubscribeEvent
@@ -150,22 +159,55 @@ public final class ArmorPowers {
             tell(player, session, true);
         }
         if (player.tickCount % 4 == 0) tell(player, session, false);
+        if (meter.surge() > 0 && meter.surge() % ArmorConfig.SHOT_TICKS.get() == 0 && isSurging(player, session, ArmorPower.RESONANCE)) CrystalPowers.shoot(player, session);
     }
 
     private static void gain(ServerPlayer player, double amount) {
         Session session = SESSIONS.get(player.getUUID());
         ArmorPower power = session == null ? null : ArmorPower.surgeOf(session.worn);
         if (power == null || !state(player).meter.gain(amount, ArmorConfig.CHARGE_LASTS.get() * 20)) return;
-        state(player).meter.open(ArmorConfig.BOILER_SECONDS.get() * 20);
+        state(player).meter.open(20 * (power == ArmorPower.RESONANCE ? ArmorConfig.RESONANCE_SECONDS : ArmorConfig.BOILER_SECONDS).get());
         surgeGifts(player, power);
         player.serverLevel().playSound(null, player.blockPosition(), SoundEvents.BLAZE_SHOOT, SoundSource.PLAYERS, 1, 0.5F);
         player.serverLevel().sendParticles(ParticleTypes.CLOUD, player.getX(), player.getY(1), player.getZ(), 24, 0.4, 0.3, 0.4, 0.08);
         tell(player, session, true);
     }
 
+    /** The state of a metal also does what those of the metals below it do, as long as each one is on. */
     private static void surgeGifts(ServerPlayer player, @Nullable ArmorPower power) {
-        gift(player, Attributes.ATTACK_DAMAGE, "caldeira_forca", power == null ? 0 : ArmorConfig.BOILER_STRENGTH.get(), Operation.ADD_MULTIPLIED_TOTAL);
-        gift(player, Attributes.MOVEMENT_SPEED, "caldeira_velocidade", power == null ? 0 : ArmorConfig.BOILER_SPEED.get(), Operation.ADD_MULTIPLIED_BASE);
+        boolean boiler = power != null && ArmorPower.BOILER.isOn(), resonance = power != null && power.compareTo(ArmorPower.RESONANCE) >= 0 && ArmorPower.RESONANCE.isOn();
+        gift(player, Attributes.ATTACK_DAMAGE, "caldeira_forca", boiler ? ArmorConfig.BOILER_STRENGTH.get() : 0, Operation.ADD_MULTIPLIED_TOTAL);
+        gift(player, Attributes.MOVEMENT_SPEED, "caldeira_velocidade", boiler ? ArmorConfig.BOILER_SPEED.get() : 0, Operation.ADD_MULTIPLIED_BASE);
+        gift(player, TensuraAttributes.MAGIC_COST_MULTIPLIER, "ressonancia_custo", resonance ? ArmorConfig.MAGIC_COST.get() - 1 : 0, Operation.ADD_MULTIPLIED_TOTAL);
+    }
+
+    private static boolean isSurging(ServerPlayer player, @Nullable Session session, ArmorPower power) {
+        if (session == null || !power.in(session.worn) || state(player).meter.surge() <= 0) return false;
+        ArmorPower open = ArmorPower.surgeOf(session.worn);
+        return open != null && open.compareTo(power) >= 0;
+    }
+
+    /** What part of the cost of a spell this player pays now. */
+    static double magicCost(ServerPlayer player) {
+        return isSurging(player, SESSIONS.get(player.getUUID()), ArmorPower.RESONANCE) ? ArmorConfig.MAGIC_COST.get() : 1;
+    }
+
+    /** A spell went out. One that goes on and on counts twice a second. */
+    static void cast(ServerPlayer player) {
+        Session session = SESSIONS.get(player.getUUID());
+        if (session == null || !ArmorPower.RESONANCE.in(session.worn) || player.tickCount - session.castAt < 10 && player.tickCount >= session.castAt) return;
+        session.castAt = player.tickCount;
+        gain(player, ArmorConfig.CHARGE_CAST.get());
+    }
+
+    public static void step(ServerPlayer player) {
+        Session session = SESSIONS.get(player.getUUID());
+        if (session != null && ArmorPower.STEP.in(session.worn)) CrystalPowers.step(player, session);
+    }
+
+    @SubscribeEvent
+    public static void onBreathe(LivingBreatheEvent event) {
+        if (!event.canBreathe() && ArmorPower.WATER.in(wornBy(event.getEntity()))) event.setCanBreathe(true);
     }
 
     private static void tell(ServerPlayer player, Session session, boolean everyone) {
@@ -190,6 +232,10 @@ public final class ArmorPowers {
 
     @SubscribeEvent
     public static void onIncoming(LivingIncomingDamageEvent event) {
+        if (SESSIONS.isEmpty()) return;
+        if (!ours && event.getSource().getEntity() instanceof ServerPlayer author && isSurging(author, SESSIONS.get(author.getUUID()), ArmorPower.RESONANCE) && MagicLink.isMagic(event.getSource())) {
+            event.setAmount((float) (event.getAmount() * (1 + ArmorConfig.MAGIC_POWER.get())));
+        }
         RoyalMetal worn = wornBy(event.getEntity());
         if (worn == null) return;
         DamageSource source = event.getSource();
@@ -200,6 +246,7 @@ public final class ArmorPowers {
         if (ArmorPower.EMBER.in(worn) && isCloseBlow(source) && !Sides.isFriend((ServerPlayer) event.getEntity(), source.getEntity())) {
             source.getEntity().igniteForSeconds(ArmorConfig.EMBER_SECONDS.get());
         }
+        if (ArmorPower.SHIELD.in(worn) && event.getEntity() instanceof ServerPlayer player && CrystalPowers.hold(player, SESSIONS.get(player.getUUID()), source, event.getAmount())) event.setCanceled(true);
     }
 
     private static boolean isCloseBlow(DamageSource source) {
@@ -245,11 +292,15 @@ public final class ArmorPowers {
     /** A blow of a power, in the name of the player, that answers to the armor and the limits of whoever takes it. */
     static boolean strike(ServerPlayer player, LivingEntity foe, DamageSource source, float amount) {
         boolean before = ours;
+        // It neither waits for the rest the foe has after each blow nor gives it one: the sword of the player goes on as if it were not there.
+        int rest = foe.invulnerableTime;
+        foe.invulnerableTime = 0;
         ours = true;
         try {
             return amount > 0 && foe.hurt(source, amount);
         } finally {
             ours = before;
+            foe.invulnerableTime = rest;
         }
     }
 

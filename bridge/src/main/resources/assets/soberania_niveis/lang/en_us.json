@@ -48,5 +48,12 @@
   "soberania.armadura.poder.firmeza": "Cannot be knocked back",
   "soberania.armadura.poder.brasa": "Whoever strikes you up close catches fire",
   "soberania.armadura.poder.caldeira": "Boiler: fighting builds pressure; when full, a surge of strength and speed",
-  "soberania.armadura.poder.pistoes": "Pistons: tramples while sprinting; a fall becomes a shockwave"
+  "soberania.armadura.poder.pistoes": "Pistons: tramples while sprinting; a fall becomes a shockwave",
+  "soberania.armadura.poder.respirar": "Breathes underwater",
+  "soberania.armadura.poder.visao": "Sees in the dark",
+  "soberania.armadura.poder.ressonancia": "Resonance: fighting and magic fill the gauge; when full, stronger magic at half the cost and crystals that shoot on their own",
+  "soberania.armadura.poder.escudo": "Crystal shield: holds a blow every %s s and throws shards back",
+  "soberania.armadura.poder.passo": "Crystal step [%s]: short teleport; the crystal left behind bursts",
+  "key.soberania_bridge.passo_de_cristal": "Crystal step (Velarita armor)",
+  "key.categories.soberania_bridge": "Soberania"
 }

@@ -32,6 +32,8 @@ import io.github.felipebfranco.soberania.bridge.network.LegionPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
+import io.github.felipebfranco.soberania.bridge.network.CrystalStepPayload;
+import io.github.felipebfranco.soberania.bridge.network.MetalEffectPayload;
 import io.github.felipebfranco.soberania.bridge.network.MetalPowerPayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
@@ -43,6 +45,7 @@ import io.github.felipebfranco.soberania.bridge.npc.Sayings;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
 import io.github.felipebfranco.soberania.bridge.tiers.ArmorPowers;
+import io.github.felipebfranco.soberania.bridge.tiers.MagicLink;
 import io.github.felipebfranco.soberania.bridge.tiers.OreSeeding;
 import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
@@ -93,6 +96,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(ArmorPowers.class);
+        MagicLink.register();
         NeoForge.EVENT_BUS.register(OreSeeding.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
@@ -119,6 +123,8 @@ public final class SoberaniaBridge {
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
         registrar.playToClient(MetalPowerPayload.TYPE, MetalPowerPayload.STREAM_CODEC, MetalPowerPayload::handleOnClient);
+        registrar.playToClient(MetalEffectPayload.TYPE, MetalEffectPayload.STREAM_CODEC, MetalEffectPayload::handleOnClient);
+        registrar.playToServer(CrystalStepPayload.TYPE, CrystalStepPayload.STREAM_CODEC, CrystalStepPayload::handleOnServer);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

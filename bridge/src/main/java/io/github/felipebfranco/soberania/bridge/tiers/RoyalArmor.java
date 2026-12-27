@@ -55,11 +55,7 @@ public final class RoyalArmor extends ArmorItem {
                 ItemAttributeModifiers given = with(armor, Attributes.MOVEMENT_SPEED, perks.speed(), Operation.ADD_MULTIPLIED_BASE);
                 yield perks.elements() ? with(given, NeoForgeMod.SWIM_SPEED, 0.5, Operation.ADD_MULTIPLIED_BASE) : given;
             }
-            case CHESTPLATE -> {
-                ItemAttributeModifiers given = with(armor, Attributes.MAX_HEALTH, perks.life(), Operation.ADD_VALUE);
-                yield perks.sovereign() ? with(given, NeoForgeMod.CREATIVE_FLIGHT, 1, Operation.ADD_VALUE) : given;
-            }
-            case HELMET -> perks.elements() ? with(armor, Attributes.OXYGEN_BONUS, 1024, Operation.ADD_VALUE) : armor;
+            case CHESTPLATE -> with(armor, Attributes.MAX_HEALTH, perks.life(), Operation.ADD_VALUE);
             default -> armor;
         };
     }
@@ -91,7 +87,7 @@ public final class RoyalArmor extends ArmorItem {
         ArmorPower surge = ArmorPower.surgeOf(metal);
         for (ArmorPower power : ArmorPower.values()) {
             if (!power.in(metal) || power.isSurge() && power != surge) continue;
-            lines.add(Component.literal(" ").append(Component.translatable("soberania.armadura.poder." + power.id).withStyle(power.isSurge() ? ChatFormatting.YELLOW : ChatFormatting.GRAY)));
+            lines.add(Component.literal(" ").append(power.tip().withStyle(power.isSurge() ? ChatFormatting.YELLOW : ChatFormatting.GRAY)));
         }
     }
 

@@ -19,7 +19,7 @@ public enum RoyalMetal {
         }
     }
 
-    /** Life from the chestplate and speed from the leggings; the elements are fire, lava and water; the last one never breaks and flies. */
+    /** Life from the chestplate and speed from the leggings; the elements are for whoever is at home in the water and on rough ground; the last one is the metal of kings. */
     public record Perks(double life, double speed, boolean elements, boolean sovereign) {}
 
     /** The tool of the Crown Alloy, all in one. */

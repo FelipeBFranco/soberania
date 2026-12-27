@@ -15,6 +15,15 @@ public final class ArmorConfig {
     static DoubleValue TRAMPLE_DAMAGE, TRAMPLE_THROW;
     static DoubleValue SHOCK_PER_BLOCK, SHOCK_MOST, SHOCK_RADIUS;
     static IntValue SHOCK_FALL;
+    static DoubleValue CHARGE_CAST;
+    static IntValue RESONANCE_SECONDS;
+    static DoubleValue MAGIC_POWER, MAGIC_COST;
+    static DoubleValue SHOT_DAMAGE, SHOT_REACH;
+    static IntValue SHOT_TICKS;
+    static IntValue SHIELD_REST;
+    static DoubleValue SHIELD_DAMAGE;
+    static DoubleValue STEP_REACH, STEP_DAMAGE, STEP_RADIUS;
+    static IntValue STEP_REST;
 
     private ArmorConfig() {}
 
@@ -35,6 +44,19 @@ public final class ArmorConfig {
         SHOCK_PER_BLOCK = real(builder, "onda_dano_por_bloco", "Dano da onda por bloco de queda. Sobe 50% a cada nível de metal.", 1.5, 0, 100);
         SHOCK_MOST = real(builder, "onda_dano_maximo", "O máximo dela, antes do nível.", 30, 0, 1000);
         SHOCK_RADIUS = real(builder, "onda_raio", "Até quantos blocos ela alcança, na queda mais alta.", 7, 1, 32);
+        CHARGE_CAST = real(builder, "medidor_ao_usar_magia", "Quanto o medidor enche a cada magia, da Velarita em diante.", 10, 0, 100);
+        RESONANCE_SECONDS = number(builder, "ressonancia_segundos", "Quanto dura a ressonância.", 10, 1, 120);
+        MAGIC_POWER = real(builder, "ressonancia_magia", "Quanto o dano de magia sobe nela: 0,5 é 50% a mais. Vale para Tensura, Ars Nouveau e Iron's Spells.", 0.5, 0, 5);
+        MAGIC_COST = real(builder, "ressonancia_custo", "Que parte do custo da magia se paga nela.", 0.5, 0, 1);
+        SHOT_DAMAGE = real(builder, "cristal_dano", "Dano de cada cristal que atira sozinho. Sobe 50% a cada nível de metal.", 6, 0, 1000);
+        SHOT_REACH = real(builder, "cristal_alcance", "Até quantos blocos eles alcançam.", 12, 2, 48);
+        SHOT_TICKS = number(builder, "cristal_intervalo", "De quantos em quantos tiques sai um. São 20 por segundo.", 10, 2, 200);
+        SHIELD_REST = number(builder, "escudo_espera_segundos", "Quanto o escudo de cristal demora para voltar.", 20, 1, 3600);
+        SHIELD_DAMAGE = real(builder, "escudo_estilhacos", "Dano dos estilhaços que ele devolve. Sobe 50% a cada nível de metal.", 8, 0, 1000);
+        STEP_REACH = real(builder, "passo_alcance", "Até quantos blocos leva o passo de cristal.", 12, 2, 64);
+        STEP_REST = number(builder, "passo_espera_segundos", "Quanto demora para poder dar outro.", 5, 0, 600);
+        STEP_DAMAGE = real(builder, "passo_dano", "Dano do cristal que fica para trás. Sobe 50% a cada nível de metal.", 10, 0, 1000);
+        STEP_RADIUS = real(builder, "passo_raio", "Até quantos blocos ele alcança.", 3, 1, 16);
     }
 
     private static IntValue number(ModConfigSpec.Builder builder, String name, String about, int normal, int least, int most) {

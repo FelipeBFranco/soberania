@@ -1,5 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.tiers;
 
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
 import net.neoforged.neoforge.common.ModConfigSpec;
 import org.jetbrains.annotations.Nullable;
 
@@ -9,7 +11,14 @@ public enum ArmorPower {
     STEADY(RoyalMetal.STIFLERITA, "firmeza", "Não é empurrado por golpe nem explosão."),
     EMBER(RoyalMetal.STIFLERITA, "brasa", "Quem bate de perto pega fogo."),
     BOILER(RoyalMetal.STIFLERITA, "caldeira", "Bater e apanhar enche a pressão; cheia, sobrecarga de força e velocidade."),
-    PISTONS(RoyalMetal.STIFLERITA, "pistoes", "Correndo, atropela os inimigos; a queda não machuca e solta uma onda de choque.");
+    PISTONS(RoyalMetal.STIFLERITA, "pistoes", "Correndo, atropela os inimigos; a queda não machuca e solta uma onda de choque."),
+    WATER(RoyalMetal.VELARITA, "respirar", "Respira debaixo da água."),
+    NIGHT(RoyalMetal.VELARITA, "visao", "Enxerga no escuro."),
+    RESONANCE(RoyalMetal.VELARITA, "ressonancia", "No lugar da caldeira: magia mais forte pela metade do custo, e os cristais atiram sozinhos. Usar magia também enche o medidor."),
+    SHIELD(RoyalMetal.VELARITA, "escudo", "De tempos em tempos um cristal segura um golpe e devolve estilhaços."),
+    STEP(RoyalMetal.VELARITA, "passo", "Teleporte curto para onde se olha; o cristal que fica explode sem quebrar bloco.");
+
+    public static final String STEP_KEY = "key.soberania_bridge.passo_de_cristal";
 
     public final RoyalMetal metal;
     public final String id;
@@ -37,12 +46,22 @@ public enum ArmorPower {
 
     /** Whether it is the kind that fills the gauge. */
     public boolean isSurge() {
-        return this == BOILER;
+        return this == BOILER || this == RESONANCE;
+    }
+
+    /** The line of the item's tooltip. */
+    MutableComponent tip() {
+        String key = "soberania.armadura.poder." + id;
+        return switch (this) {
+            case SHIELD -> Component.translatable(key, ArmorConfig.SHIELD_REST.get());
+            case STEP -> Component.translatable(key, Component.keybind(STEP_KEY));
+            default -> Component.translatable(key);
+        };
     }
 
     /** The one special state of a set: that of its own metal, or the best one below that is on. */
     @Nullable
     public static ArmorPower surgeOf(@Nullable RoyalMetal worn) {
-        return BOILER.in(worn) ? BOILER : null;
+        return RESONANCE.in(worn) ? RESONANCE : BOILER.in(worn) ? BOILER : null;
     }
 }

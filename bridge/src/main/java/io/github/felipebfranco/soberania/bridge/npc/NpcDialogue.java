@@ -7,6 +7,7 @@ import io.github.felipebfranco.soberania.bridge.nations.EnvoyTalk;
 import io.github.felipebfranco.soberania.bridge.nations.Governments;
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
+import io.github.felipebfranco.soberania.bridge.npc.shop.ShopCounter;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.trading.ItemCost;
@@ -104,7 +105,11 @@ public final class NpcDialogue {
         switch (action) {
             case SHOP -> {
                 close(player);
-                if (!npc.openShop(player)) say(player, npc, "Hoje não tenho nada para vender.");
+                if (!ShopCounter.open(player, npc, false) && !npc.openShop(player)) say(player, npc, "Hoje não tenho nada para vender.");
+            }
+            case SELL -> {
+                close(player);
+                if (!ShopCounter.open(player, npc, true)) say(player, npc, "Hoje não estou comprando nada.");
             }
             case MISSION -> definition.missions().ifPresent(chain -> MissionTalk.show(player, npc, chain));
             case ACCEPT_MISSION -> definition.missions().ifPresent(chain -> MissionTalk.accept(player, npc, chain));

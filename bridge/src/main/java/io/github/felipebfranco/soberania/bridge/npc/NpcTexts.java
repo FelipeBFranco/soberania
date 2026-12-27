@@ -14,7 +14,7 @@ public final class NpcTexts {
     }
 
     /** The name to send to a player: still a key when it is one, because the server only knows English. */
-    static String name(Component name) {
+    public static String name(Component name) {
         return name.getContents() instanceof TranslatableContents key && isKey(key.getKey()) ? key.getKey() : name.getString();
     }
 

@@ -257,7 +257,7 @@ public final class ShopScreen extends Screen {
         int after = textLeft + drawCoins(graphics, open ? line.now() : line.full(), textLeft, y + 15, priceColor) + 5;
         Component state = !open ? text(selling ? "cheio_por_hoje" : "volta_amanha") : selling ? text("voce_leva", owned) : text("restam", line.left());
         String shown = font.plainSubstrByWidth(state.getString(), Math.max(0, textLeft + room - after));
-        graphics.drawString(font, shown, after, y + 15, selling && owned >= lot ? GREEN : FAINT, false);
+        graphics.drawString(font, shown, after, y + 15, open && selling && owned >= lot ? GREEN : FAINT, false);
         if (!can && open) graphics.fill(x + 1, y + 1, x + 24, y + ROW - 3, 0x70100D17);
         return over && mouseX < x + 25 ? line : null;
     }
@@ -289,7 +289,8 @@ public final class ShopScreen extends Screen {
             boolean good = shop.note() == ShopPayload.Note.BOUGHT || shop.note() == ShopPayload.Note.SOLD;
             Component said = text("nota." + shop.note().name().toLowerCase(Locale.ROOT));
             graphics.drawString(font, said, x, y, good ? GREEN : RED, false);
-            if (good) drawCoins(graphics, shop.coins(), x + font.width(said) + 4, y, GREEN);
+            if (good) x += font.width(said) + 4 + drawCoins(graphics, shop.coins(), x + font.width(said) + 4, y, GREEN);
+            if (shop.spilled()) graphics.drawString(font, text("caiu"), x + 2, y, AMBER, false);
         } else if (selling) {
             Component pays = text("ainda_paga");
             graphics.drawString(font, pays, x, y, FAINT, false);

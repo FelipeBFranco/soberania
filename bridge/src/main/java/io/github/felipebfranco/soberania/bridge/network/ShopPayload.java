@@ -18,8 +18,9 @@ import java.util.List;
  *
  * @param selling the side to show: what the player sells, or what the player buys
  * @param coins   how much changed hands in the trade that {@code note} is about
+ * @param spilled whether part of it did not fit in the pockets and lies at the player's feet
  */
-public record ShopPayload(int entityId, String speaker, boolean selling, List<Line> sells, List<Line> buys, Till till, Note note, int coins) implements CustomPacketPayload {
+public record ShopPayload(int entityId, String speaker, boolean selling, List<Line> sells, List<Line> buys, Till till, Note note, int coins, boolean spilled) implements CustomPacketPayload {
     public static final Type<ShopPayload> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "shop"));
 
     /**
@@ -65,10 +66,11 @@ public record ShopPayload(int entityId, String speaker, boolean selling, List<Li
         Till.STREAM_CODEC.encode(out, shop.till);
         NOTE.encode(out, shop.note);
         out.writeVarInt(shop.coins);
+        out.writeBoolean(shop.spilled);
     }
 
     private static ShopPayload read(RegistryFriendlyByteBuf in) {
-        return new ShopPayload(in.readVarInt(), in.readUtf(), in.readBoolean(), LINES.decode(in), LINES.decode(in), Till.STREAM_CODEC.decode(in), NOTE.decode(in), in.readVarInt());
+        return new ShopPayload(in.readVarInt(), in.readUtf(), in.readBoolean(), LINES.decode(in), LINES.decode(in), Till.STREAM_CODEC.decode(in), NOTE.decode(in), in.readVarInt(), in.readBoolean());
     }
 
     public static void handleOnClient(ShopPayload payload, IPayloadContext context) {

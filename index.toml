@@ -278,7 +278,7 @@ hash = "3406ccfb210072041be3c49fa32760ce96135118b8a8ffd1346c386643c56cc8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poderes_raros.snbt"
-hash = "1839ce5e038c62d1696b8577e76eab225c32ca8c15dfd3f8fffe871ef4b0a003"
+hash = "a897041e9826eb1d9d983237d0ee41ef051e074500cd0e11103960bae6a1dcd5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/reliquias.snbt"
@@ -314,7 +314,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "a639a6e2bc23c85eb294998195df27007ce603faa4109f6d812d3a765537d5dc"
+hash = "05d6dd1fd0104607b7f81387fe88c916ada806f6ad90bae735f315bed779f319"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -6058,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "f45d9a3418f7e9555d50943f69ac1f36fc79194c487233d60a9b5970be850886"
+hash = "8a2f0802e1b449645ff228eecb1abf7ac0358b14b5a4dbcd8175b23d98701831"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "9270caf0d3298260fa0351f02242befd1a6f7fa19c8d32616a613f091c1eb09e"
+hash = "4502a4209b35b70fbad3c43ceed08952c4d9b87c349f08fcb39788fc1393dc76"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -6606,7 +6606,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "5c4a22468ac35bfc4ef0be846d3d493cdc3b16eab9bb7cf288423c731b125b4d"
+hash = "2f66e1d52a0e02a89e907dd6ce752d6cb47055c6f3f4d0e8013bfe51d21fa73b"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
@@ -9647,7 +9647,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "55360b16257dc2eeaa9cc3f0a6bfc5da8996b23dc5b41fc7b59ad2917ae6bf64"
+hash = "e68a914596524ace89b1b39b8ff682132f3062a08861f6cc1a450d29dfceb3b8"
 metafile = true
 
 [[files]]

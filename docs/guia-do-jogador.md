@@ -325,14 +325,14 @@ apaga tudo, e um dia do jogo sem aquele ataque também.
 
 ## Domador das Sombras
 
-Habilidade única, que pode sair no sorteio de quem reencarna. Toda criatura que você mata deixa a sombra para trás, e ela passa a ser sua,
-de qualquer mod. Da mesma criatura fica guardada a mais forte que você matou.
+Habilidade única, que pode sair no sorteio de quem reencarna. Toda criatura que você ou as suas sombras matam deixa a sombra para trás, e ela passa a ser sua,
+de qualquer mod. Da mesma criatura fica guardada a mais forte que caiu.
 
 - **Escolher:** agachado, aperte a tecla da habilidade. Abre a **Legião das Sombras**: clique num espaço e depois na criatura. Pode repetir.
 - **Invocar:** em pé, a mesma tecla faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. **Alt** troca o modo, como nas
   outras habilidades. Cada invocação gasta magículas, e criatura forte custa mais.
 - **Espaços:** são 5. Dominar a habilidade abre 7, e despertar abre 10. Só cabe um chefe por vez.
-- **Na luta:** as sombras seguem você e só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
+- **Na luta:** as sombras seguem você, correm atrás do inimigo e, se ficarem a mais de 100 blocos, reaparecem ao seu lado. Elas só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
 - **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
 - **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
   Esse tempo só corre com você no jogo.

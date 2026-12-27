@@ -30,8 +30,8 @@ import java.util.List;
 final class ShadowMind {
     private static final double FOLLOW_FROM = 7, FOLLOW_UNTIL = 3.5;
     private static final double SPEED = 1.25;
-    /** Too far to walk. In a fight it may go further. */
-    private static final double LOST = 24, LOST_FIGHTING = 40;
+    /** Too far to walk. Far on purpose: it has to be free to go after its foe. */
+    static final double LOST = 100;
     /** This long without hurting its foe, and it goes for the simple hit. */
     private static final int PATIENCE = 100;
     private static final int BLOW_EVERY = 20;
@@ -99,11 +99,28 @@ final class ShadowMind {
         if (wanted != null && !Legions.isFoe(raised.owner, wanted)) brain.eraseMemory(MemoryModuleType.ATTACK_TARGET);
     }
 
-    /** Brings it back next to its owner when it got lost, whatever way it moves. */
+    /** Brings it back next to its owner when it got lost, or when the world stands still around it and it could not walk back. */
     static void keepClose(RaisedShadow raised, ServerPlayer owner) {
         Mob mob = raised.mob;
-        double far = raised.foe == null ? LOST : LOST_FIGHTING;
-        if (mob.isPassenger() || mob.distanceToSqr(owner) <= far * far) return;
+        if (mob.isPassenger() || !isAwake(owner, owner.blockPosition()) || !isLost(mob, owner) && isAwake(owner, mob.blockPosition())) return;
+        bring(mob, owner);
+    }
+
+    /** Every tick: when its owner jumps across the map, the ground under it goes to sleep before it is time to think. */
+    static void catchUp(RaisedShadow raised, ServerPlayer owner) {
+        if (raised.mob.level() == owner.level() && !raised.mob.isPassenger() && isLost(raised.mob, owner) && isAwake(owner, owner.blockPosition())) bring(raised.mob, owner);
+    }
+
+    /** Creatures move there. Right after a long jump, not even the owner's own place is awake yet. */
+    static boolean isAwake(ServerPlayer owner, BlockPos pos) {
+        return owner.serverLevel().isPositionEntityTicking(pos);
+    }
+
+    private static boolean isLost(Mob mob, ServerPlayer owner) {
+        return mob.distanceToSqr(owner) > LOST * LOST;
+    }
+
+    private static void bring(Mob mob, ServerPlayer owner) {
         Vec3 spot = spotNear(owner, mob, mob.getRandom());
         mob.getNavigation().stop();
         mob.setDeltaMovement(Vec3.ZERO);

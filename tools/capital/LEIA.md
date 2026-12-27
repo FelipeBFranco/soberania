@@ -9,7 +9,7 @@ A sede da Tecnocracia Stifler: cidade murada de 257×337, montada só por este c
 - `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta] [--rei skin.png]`. Com `--skins` os moradores aparecem nos postos, parados, com as mesmas contas de pose do jogo; `--rei` é a skin de quem faz o imperador, que no jogo vem da conta escrita no `rei.json`. `fuzil` no lugar do schem desenha só o Fuzil Arcano. Precisa do Java 21.
 - `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
 - `luzes.txt`: luz de cada bloco. `comum.py`: NBT, giro, caminhada, luz. `skins_da_corte.py`: skins do conselheiro, do mago e do guarda imperial. `fuzil_arcano.py`: modelo e textura do fuzil dos guardas; lê a pose dos braços no `GuardPose.java`, então rode de novo se ela mudar.
-- `imperador.py`: pose, armadura, diadema e assento do imperador (`imperador.json`, `imperador.png` e `imperador_brilho.png`, em `assets/soberania_bridge`). Só a armadura tem textura daqui; corpo, rosto e cabelo são a skin da conta, com as duas camadas e braço largo ou fino.
+- `imperador.py`: pose, armadura, diadema e assento do imperador (`imperador.json`, `imperador.png` e `imperador_brilho.png`, em `assets/soberania_bridge`). Só a armadura tem textura daqui, com manoplas e botas; corpo, rosto e cabelo são a skin da conta, com as duas camadas e braço largo ou fino.
 
 Python 3 puro (testado no 3.12).
 

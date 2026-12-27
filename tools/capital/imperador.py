@@ -59,11 +59,10 @@ def parte(nome, o=(0, 0, 0), m=None, grupo='corpo'):
 def caixa(p, x0, x1, y0, y1, z0, z1, cor, friso='', det=None):
     w, h, d = x1 - x0, y1 - y0, z1 - z0; u, v = lugar(math.ceil(2 * (w + d)), math.ceil(h + d)); pintar(u, v, w, h, d, cor, friso, det)
     p['boxes'].append({'uv': [u, v], 'from': [round(x0, 3), round(y0, 3), round(z0, 3)], 'size': [round(w, 3), round(h, 3), round(d, 3)]})
-def pele(p, camadas, w, d, l0, l1, y, ate, braco=False):
-    """Fileiras l0 a l1 de um membro (0 em cima, 12 embaixo), a partir de y; com ate, fecha a ponta com a sola ou a palma."""
+def pele(p, camadas, w, d, l0, l1, y, braco=False):
+    """Fileiras l0 a l1 de um membro (0 em cima, 12 embaixo), a partir de y. Mãos e pés ficam dentro da armadura."""
     for (u, v), g in zip(camadas, (0, .25)):
         p['skin'].append({'uv': [u, v + l0], 'from': [-w / 2, round(y, 3), -d / 2], 'size': [w, l1 - l0, d], 'grow': g, 'arm': braco})
-        if ate: p['skin'].append({'uv': [u, v], 'from': [-w / 2, round(y + l1 - l0, 3), -d / 2], 'size': [w, .02, d], 'grow': g, 'arm': braco})
 def par(p, x0, x1, *a, **k): caixa(p, x0, x1, *a, **k); caixa(p, -x1, -x0, *a, **k)
 
 def fio(*lados):                                                      # linha de mana no meio, de cima a baixo
@@ -88,6 +87,12 @@ def nucleo(n, L, A, p):
             elif r <= 4.6: p(i, j, tom(LATAO, 1.1 if j < cy else .85))
             elif abs(abs(i - cx) - (cy - j) - 4) < .6 and j < cy - 1: p(i, j, CLARO, True)
             elif i in (int(cx), int(cx) + 1) and j > cy + 4: p(i, j, tom(LATAO, .95))
+def manopla(n, L, A, p):
+    """Quatro dedos separados por sulcos, com os nós de latão."""
+    for i in range(L):
+        for j in range(A):
+            if i in (L // 4, L // 2, L - 1 - L // 4): p(i, j, tom(GRAFITE, .7))
+            elif n not in ('topo', 'base') and j in (2, 3): p(i, j, tom(LATAO, 1.1 if j == 2 else .85))
 def roda(n, L, A, p):
     """Emblema da casa no pano: engrenagem com cristal no meio."""
     if n != 'frente': return
@@ -104,7 +109,7 @@ no_tronco = lambda x, y, z: levar(TRONCO, (x, y, z), QUADRIL)
 PESCOCO, CABECA = no_tronco(0, -14, -.4), vezes(rz(-9), vezes(ry(4), rx(17)))
 na_cabeca = lambda x, y, z: levar(CABECA, (x, y, z), PESCOCO)
 OMBRO_D, OMBRO_E = no_tronco(-6.1, -12, 0), no_tronco(6.1, -12, 0)
-COTOVELO_D, PULSO_D, QUEIXO = (-9.8, 9.4, -3), na_cabeca(-2.5, 3.3, -3.3), na_cabeca(-1.8, .15, -3.1)
+COTOVELO_D, PULSO_D, QUEIXO = (-9.8, 9.4, -3), na_cabeca(-2.6, 3.4, -2.8), na_cabeca(-1.9, .2, -2.5)
 COTOVELO_E, PULSO_E, PONTA_E = (10.2, 9.5, 5), (10.1, 9.5, -1.6), (10, 10.6, -4.4)
 ANCA_E, JOELHO_E, PE_E = (2.4, 14.9, 5), (3, 15, -2.2), (3.2, 21.6, -3)              # perna de apoio
 ANCA_D, JOELHO_D, PE_D = (-2.6, 14.2, 4.8), (2, 10.9, -4.6), (6.4, 17.6, -9)                  # perna cruzada por cima
@@ -122,7 +127,7 @@ def pano():
     p = parte('pano'); caixa(p, -6.5, 6.5, 16.9, 23.8, -.9, -.2, ROXO, 'bl', roda)          # frente do assento: fundo roxo para as pernas
     caixa(p, 12.5, 13.2, 11.3, 22, 2.5, 11.5, ROXO, 'b'); caixa(p, 7.4, 13.2, 11.1, 11.7, 7.8, 11.5, ROXO)   # manto que cai por fora do braço esquerdo
 def tronco():
-    t = parte('tronco', QUADRIL, TRONCO); pele(t, TORSO, 8, 4, 5, 12, -7, False); pele(t, TORSO, 8, 4, 0, 7, -14, False)
+    t = parte('tronco', QUADRIL, TRONCO); pele(t, TORSO, 8, 4, 5, 12, -7); pele(t, TORSO, 8, 4, 0, 7, -14)
     caixa(t, -4.6, 4.6, -1.8, .4, -2.6, 2.6, FERRO, 't'); caixa(t, -1.6, 1.6, -2.3, .8, -3.1, -2.6, LATAO)                       # cinto
     caixa(t, -4.7, 4.7, -10.6, -4.6, -3.2, 2.7, METAL, 'tb', nucleo)                        # couraça: a gola e a gravata da skin aparecem acima dela
     par(t, 2.5, 4.4, -14.3, -10.6, -2.8, 2.7, FERRO, 'l')                                   # alças
@@ -133,18 +138,19 @@ def tronco():
         caixa(t, *x(4.6, 10.2), -15.2, -12.8, -3.6, 3.6, METAL, 'b'); caixa(t, *x(5.4, 10.8), -12.8, -10.8, -3.2, 3.2, FERRO, 'b'); caixa(t, *x(5.2, 9.2), -16.4, -15.2, -2.4, 2.4, LATAO)
         caixa(t, *x(6.2, 8.2), -18.2, -16.4, -1, 1, CRISTAL); caixa(t, *x(9.4, 10.6), -17, -13, -1.4, 1.4, METAL, 't')
 def braco(lado, ombro, cotovelo, pulso, ponta):
-    m, n = rumo(ombro, cotovelo); b = parte('braco_' + lado, ombro, m); pele(b, BRACO[lado], 4, 4, 0, 9, -2, False, True)
+    m, n = rumo(ombro, cotovelo); b = parte('braco_' + lado, ombro, m); pele(b, BRACO[lado], 4, 4, 0, 9, -2, True)
     caixa(b, -2.5, 2.5, 2.6, 3.8, -2.5, 2.5, LATAO)
     c = parte('cotovelo_' + lado, cotovelo, m); caixa(c, -2.9, 2.9, -2, 2.7, -2.9, 2.9, LATAO)
-    m, n = rumo(cotovelo, pulso); a = parte('antebraco_' + lado, cotovelo, m); l = min(9, round(n + .6)); pele(a, BRACO[lado], 4, 4, 9 - l, 9, n + .6 - l, False, True)
+    m, n = rumo(cotovelo, pulso); a = parte('antebraco_' + lado, cotovelo, m); l = min(9, round(n + .6)); pele(a, BRACO[lado], 4, 4, 9 - l, 9, n + .6 - l, True)
     caixa(a, -2.6, 2.6, 1.8, n - 2.2, -2.6, 2.6, METAL, 'tb', fio('frente', 'tras', 'dir', 'esq'))
-    m, n = rumo(pulso, ponta); h = parte('mao_' + lado, pulso, m); pele(h, BRACO[lado], 4, 4, 9, 12, n - 3, True, True)
-def dedo():                                                           # indicador da mão direita, ao longo do rosto
-    d = parte('dedo', na_cabeca(-4.6, .3, -3.4), vezes(CABECA, rx(180))); d['skin'].append({'uv': [44, 28], 'from': [-.6, 0, -.5], 'size': [1, 3, 1], 'grow': .1, 'arm': False})
+    m, n = rumo(pulso, ponta); h = parte('mao_' + lado, pulso, m)
+    caixa(h, -2.4, 2.4, n - 3, n + .1, -2.4, 2.4, METAL, '', manopla); caixa(h, -2.6, 2.6, n - 3.6, n - 2.7, -2.6, 2.6, LATAO)      # manopla fechada, para a mão não se confundir com o rosto
+def dedo():                                                           # indicador da manopla direita, ao longo do rosto
+    d = parte('dedo', na_cabeca(-5.1, .8, -4), vezes(CABECA, rx(180))); caixa(d, -.6, .6, 0, 3.6, -.6, .6, METAL); caixa(d, -.7, .7, 1.4, 2, -.7, .7, LATAO)
 def perna(lado, anca, joelho, pe, giro_pe, torcer=0):
-    m, n = rumo(anca, joelho, torcer); c = parte('coxa_' + lado, anca, m); pele(c, PERNA[lado], 4, 4, 0, 9, n - 8.4, False)
+    m, n = rumo(anca, joelho, torcer); c = parte('coxa_' + lado, anca, m); pele(c, PERNA[lado], 4, 4, 0, 9, n - 8.4)
     caixa(c, -2, 2, n * .3, n - 1.8, -2.9, -2.3, METAL, 'tb', fio('frente'))
-    m, n = rumo(joelho, pe, torcer); j = parte('canela_' + lado, joelho, m); pele(j, PERNA[lado], 4, 4, 1, 9, n - 7.6, False)
+    m, n = rumo(joelho, pe, torcer); j = parte('canela_' + lado, joelho, m); pele(j, PERNA[lado], 4, 4, 1, 9, n - 7.6)
     caixa(j, -2.5, 2.5, -2.2, 1.6, -3, 2.4, LATAO); caixa(j, -.9, .9, -1.2, .8, -3.4, -3, CRISTAL)
     caixa(j, -2.1, 2.1, 2, n - .7, -3, -2.3, METAL, 'tb', fio('frente')); caixa(j, -2.5, 2.5, n * .62, n * .62 + 1, -2.6, 2.5, LATAO)
     b = parte('bota_' + lado, pe, giro_pe); caixa(b, -2.4, 2.4, -.8, 2.4, -4.6, 2.5, FERRO, 'b'); caixa(b, -1.8, 1.8, .4, 2.4, -6.2, -4.6, LATAO); caixa(b, -1.4, 1.4, -1.3, -.8, -3.6, -2.4, METAL)

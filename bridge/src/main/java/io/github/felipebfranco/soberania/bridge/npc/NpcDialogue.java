@@ -67,7 +67,7 @@ public final class NpcDialogue {
     public static void showChoices(ServerPlayer player, SoberaniaNpc npc, String text, List<Choice> choices) {
         List<Choice> shown = choices.isEmpty() ? List.of(BYE) : choices;
         TALKS.put(player.getUUID(), new Talk(npc.getId(), shown));
-        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), npc.getName().getString(),
+        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), NpcTexts.name(npc.getName()),
             text.replace("{player}", player.getGameProfile().getName()), shown.stream().map(Choice::text).toList()));
     }
 

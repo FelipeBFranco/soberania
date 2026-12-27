@@ -38,7 +38,11 @@ final class CapitalPlan {
     private final BlockState[] palette;
     private final int[] blocks;
 
-    record NpcSpot(String id, BlockPos pos) {}
+    /**
+     * Someone's place. {@code key} is unique in the city: the id for the first one, the id and the place for its equals, such as guards.
+     * With {@code yaw}, they stand guard looking that way; the others face the plaza.
+     */
+    record NpcSpot(String id, String key, BlockPos pos, @Nullable Float yaw) {}
 
     private CapitalPlan(CompoundTag tag, HolderLookup.Provider registries) {
         width = tag.getShort("Width") & 0xFFFF;
@@ -56,7 +60,7 @@ final class CapitalPlan {
             String id = entity.getString("Id");
             if (id.equals(MARKER)) {
                 if (entity.getString("npc").equals(CENTER)) plaza = pos;
-                else npcs.add(new NpcSpot(entity.getString("npc"), pos));
+                else npcs.add(spot(entity, pos));
                 continue;
             }
             entity.remove("Pos");
@@ -67,14 +71,21 @@ final class CapitalPlan {
         center = plaza != null ? plaza : new BlockPos(width / 2, 1, length / 2);
     }
 
+    private NpcSpot spot(CompoundTag marker, BlockPos pos) {
+        String id = marker.getString("npc");
+        boolean taken = npcs.stream().anyMatch(other -> other.id().equals(id));
+        String key = taken ? id + "@" + pos.getX() + "," + pos.getY() + "," + pos.getZ() : id;
+        return new NpcSpot(id, key, pos, marker.contains("yaw") ? (float) marker.getInt("yaw") : null);
+    }
+
     /** The city that new worlds get. */
     static CapitalPlan load(HolderLookup.Provider registries) throws IOException {
         return read(registries, FILE);
     }
 
-    /** The city this world already has: older ones keep the drawing they were built from, told apart by their width. */
+    /** The city this world already has: older ones keep the drawing they were built from, told apart by their ground size. */
     static CapitalPlan load(HolderLookup.Provider registries, @Nullable BlockPos size) throws IOException {
-        String old = size == null ? FILE : "/capital/capital-" + size.getX() + ".schem";
+        String old = size == null ? FILE : "/capital/capital-" + size.getX() + "x" + size.getZ() + ".schem";
         return read(registries, CapitalPlan.class.getResource(old) == null ? FILE : old);
     }
 

@@ -48,5 +48,10 @@
   "soberania_bridge.legenda.sombra.surgir": "A sombra se ergue",
   "soberania_bridge.legenda.sombra.surgir_todas": "A legião se ergue",
   "soberania_bridge.legenda.sombra.voltar": "A sombra volta",
-  "soberania_bridge.legenda.sombra.morta": "Uma sombra se desfaz"
+  "soberania_bridge.legenda.sombra.morta": "Uma sombra se desfaz",
+  "soberania_bridge.npc.guarda_imperial.nome": "Guarda Imperial",
+  "soberania_bridge.npc.guarda_imperial.fala": "Glória à Tecnocracia! O castelo do imperador Nero está aberto a quem vem em paz. Mãos longe das máquinas, cidadão.",
+  "soberania_bridge.npc.guarda_imperial.ordem": "O trono fica ao norte da praça, no fim do tapete roxo.",
+  "soberania_bridge.npc.guarda_imperial.onde": "Onde fica o imperador?",
+  "soberania_bridge.npc.guarda_imperial.tchau": "Bom trabalho, guarda."
 }

@@ -21,8 +21,10 @@ public final class CapitalSite {
 
     private CapitalSite() {}
 
-    /** Centre of the best spot; y is the height the streets should have. */
-    static BlockPos find(ServerLevel level, int size) {
+    /** Where the plaza should be; y is the height the streets should have. */
+    static BlockPos find(ServerLevel level, CapitalPlan plan) {
+        // Above this the castle would not fit under the ceiling of the world.
+        int highest = level.getMaxBuildHeight() - plan.height + plan.center.getY() - 1;
         BlockPos best = null;
         double bestScore = Double.MAX_VALUE;
         for (int ring = 0; ring <= RINGS; ring++) {
@@ -30,7 +32,8 @@ public final class CapitalSite {
                 for (int z = -ring; z <= ring; z++) {
                     if (Math.max(Math.abs(x), Math.abs(z)) != ring) continue;
                     int[] heights = new int[CITY_SAMPLES * CITY_SAMPLES];
-                    double score = rate(level, x * STEP, z * STEP, size, heights);
+                    double score = rate(level, x * STEP - plan.center.getX(), z * STEP - plan.center.getZ(), plan.width, plan.length, heights);
+                    if (heights[heights.length / 2] > highest) score += 1000;
                     if (score < bestScore) {
                         bestScore = score;
                         best = new BlockPos(x * STEP, heights[heights.length / 2], z * STEP);
@@ -52,7 +55,7 @@ public final class CapitalSite {
                 for (int z = -ring; z <= ring; z++) {
                     if (Math.max(Math.abs(x), Math.abs(z)) != ring) continue;
                     int[] heights = new int[SAMPLES * SAMPLES];
-                    double score = rate(level, centerX + x * size * 2, centerZ + z * size * 2, size, heights);
+                    double score = rate(level, centerX + x * size * 2 - size / 2, centerZ + z * size * 2 - size / 2, size, size, heights);
                     if (score >= bestScore) continue;
                     bestScore = score;
                     best = new BlockPos(centerX + x * size * 2, heights[heights.length / 2] - 1, centerZ + z * size * 2);
@@ -63,15 +66,15 @@ public final class CapitalSite {
         return best;
     }
 
-    private static double rate(ServerLevel level, int centerX, int centerZ, int size, int[] heights) {
+    private static double rate(ServerLevel level, int cornerX, int cornerZ, int width, int length, int[] heights) {
         ChunkGenerator generator = level.getChunkSource().getGenerator();
         RandomState random = level.getChunkSource().randomState();
         int sea = generator.getSeaLevel();
         int wet = 0;
         int side = (int) Math.round(Math.sqrt(heights.length));
         for (int i = 0; i < heights.length; i++) {
-            int x = centerX - size / 2 + (i % side) * size / (side - 1);
-            int z = centerZ - size / 2 + (i / side) * size / (side - 1);
+            int x = cornerX + (i % side) * width / (side - 1);
+            int z = cornerZ + (i / side) * length / (side - 1);
             heights[i] = generator.getBaseHeight(x, z, Heightmap.Types.OCEAN_FLOOR_WG, level, random);
             if (heights[i] < sea) wet++;
         }

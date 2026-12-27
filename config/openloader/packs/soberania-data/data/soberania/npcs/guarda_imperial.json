@@ -1,0 +1,30 @@
+{
+  "name": "soberania_bridge.npc.guarda_imperial.nome",
+  "skin": "guarda_imperial",
+  "hand": {
+    "id": "minecraft:trident",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "soberania_bridge.npc.guarda_imperial.fala",
+      "options": [
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.onde",
+          "next": "onde"
+        },
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.tchau"
+        }
+      ]
+    },
+    "onde": {
+      "text": "soberania_bridge.npc.guarda_imperial.ordem",
+      "options": [
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.tchau"
+        }
+      ]
+    }
+  }
+}

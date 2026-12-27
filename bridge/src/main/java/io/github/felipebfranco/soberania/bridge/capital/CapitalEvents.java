@@ -51,7 +51,7 @@ public final class CapitalEvents {
         try {
             CapitalPlan plan = CapitalPlan.load(level.registryAccess());
             long start = System.nanoTime();
-            BlockPos site = CapitalSite.find(level, Math.max(plan.width, plan.length));
+            BlockPos site = CapitalSite.find(level, plan);
             plan(level.getServer(), plan, site);
             SoberaniaBridge.LOG.info("Capital lot at {} chosen in {} ms", site.toShortString(), (System.nanoTime() - start) / 1_000_000);
             event.getSettings().setSpawn(CapitalData.of(level.getServer()).center(), NORTH);

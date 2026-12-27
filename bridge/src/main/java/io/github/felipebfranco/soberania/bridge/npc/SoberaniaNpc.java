@@ -1,5 +1,8 @@
 package io.github.felipebfranco.soberania.bridge.npc;
 
+import java.util.EnumSet;
+import net.minecraft.world.entity.ai.goal.Goal;
+import net.minecraft.util.Mth;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -37,12 +40,15 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final String TAG_NATION = "SoberaniaNation";
     private static final String TAG_HOST = "SoberaniaHost";
     private static final String TAG_TITLE = "SoberaniaTitle";
+    private static final String TAG_POST = "SoberaniaPost";
 
     private ResourceLocation npcId = ResourceLocation.fromNamespaceAndPath("soberania", "desconhecido");
     /** For an envoy: the nation it speaks for and the one it was sent to. Zero for everyone else. */
     private int nation;
     private int host;
     private String title = "";
+    /** Where a guard on duty looks when nobody is near. */
+    private @Nullable Float post;
     private @Nullable Player customer;
     private MerchantOffers offers = new MerchantOffers();
 
@@ -84,6 +90,10 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         become(id);
     }
 
+    public void standGuard(float yaw) {
+        post = yaw;
+    }
+
     public boolean isEnvoy() {
         return nation != 0;
     }
@@ -100,9 +110,10 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private void refresh() {
         NpcDefinition definition = definition();
         if (definition == null) return;
-        setCustomName(Component.literal(title.isEmpty() ? definition.name() : title));
+        String name = title.isEmpty() ? definition.name() : title;
+        setCustomName(NpcTexts.isKey(name) ? Component.translatable(name) : Component.literal(name));
         setCustomNameVisible(true);
-        entityData.set(SKIN, definition.skin() + definition.player().map(name -> "@" + name).orElse(""));
+        entityData.set(SKIN, definition.skin() + definition.player().map(player -> "@" + player).orElse(""));
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
         setDropChance(EquipmentSlot.MAINHAND, 0);
     }
@@ -116,13 +127,15 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     @Override
     protected void registerGoals() {
         goalSelector.addGoal(1, new LookAtPlayerGoal(this, Player.class, 8));
-        goalSelector.addGoal(2, new RandomLookAroundGoal(this));
+        goalSelector.addGoal(2, new KeepWatchGoal());
+        goalSelector.addGoal(3, new RandomLookAroundGoal(this));
     }
 
     @Override
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putString(TAG_NPC, npcId.toString());
+        if (post != null) tag.putFloat(TAG_POST, post);
         if (isEnvoy()) {
             tag.putInt(TAG_NATION, nation);
             tag.putInt(TAG_HOST, host);
@@ -138,6 +151,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         nation = tag.getInt(TAG_NATION);
         host = tag.getInt(TAG_HOST);
         title = tag.getString(TAG_TITLE);
+        post = tag.contains(TAG_POST) ? tag.getFloat(TAG_POST) : null;
         refresh();
     }
 
@@ -146,6 +160,25 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         if (hand != InteractionHand.MAIN_HAND) return InteractionResult.PASS;
         if (player instanceof ServerPlayer serverPlayer) NpcDialogue.open(serverPlayer, this);
         return InteractionResult.sidedSuccess(level().isClientSide);
+    }
+
+    /** A guard with nobody to look at faces the way of the post again. */
+    private final class KeepWatchGoal extends Goal {
+        KeepWatchGoal() {
+            setFlags(EnumSet.of(Flag.LOOK));
+        }
+
+        @Override
+        public boolean canUse() {
+            return post != null;
+        }
+
+        @Override
+        public void tick() {
+            if (post == null) return;
+            float angle = post * Mth.DEG_TO_RAD;
+            getLookControl().setLookAt(getX() - Mth.sin(angle) * 8, getEyeY(), getZ() + Mth.cos(angle) * 8);
+        }
     }
 
     // Nothing moves or hurts it; /kill and falling out of the world still work.

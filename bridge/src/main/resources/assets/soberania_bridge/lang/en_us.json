@@ -48,5 +48,10 @@
   "soberania_bridge.legenda.sombra.surgir": "A shadow rises",
   "soberania_bridge.legenda.sombra.surgir_todas": "The legion rises",
   "soberania_bridge.legenda.sombra.voltar": "A shadow returns",
-  "soberania_bridge.legenda.sombra.morta": "A shadow falls apart"
+  "soberania_bridge.legenda.sombra.morta": "A shadow falls apart",
+  "soberania_bridge.npc.guarda_imperial.nome": "Imperial Guard",
+  "soberania_bridge.npc.guarda_imperial.fala": "Glory to the Technocracy! Emperor Nero's castle is open to all who come in peace. Hands off the machines, citizen.",
+  "soberania_bridge.npc.guarda_imperial.ordem": "The throne is north of the plaza, at the end of the purple carpet.",
+  "soberania_bridge.npc.guarda_imperial.onde": "Where can I find the emperor?",
+  "soberania_bridge.npc.guarda_imperial.tchau": "Carry on, guard."
 }

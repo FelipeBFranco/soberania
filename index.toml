@@ -3001,6 +3001,10 @@ file = "config/openloader/packs/soberania-data/data/soberania/npcs/guarda_do_pos
 hash = "814fd8f7ada15192269fe3d0b11ca3c244b56f19fe68e5073388c0eda27432be"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/npcs/guarda_imperial.json"
+hash = "0def7e191eaeca8b66a3f23289c3a25fc9aec3ad98ec862c97363a22a16d602e"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/guilda.json"
 hash = "f4f0ed7253d0e714314e816e6f8f6bba08062bfb27f53470ea8ae71a5b5bf518"
 

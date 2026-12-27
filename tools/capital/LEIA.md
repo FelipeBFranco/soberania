@@ -3,8 +3,8 @@
 A sede da Tecnocracia Stifler: cidade murada de 257×337, montada só por este código, sem planta de terceiros. Ferro (latão, cobre, aço, engrenagens, trem suspenso) e mana (cristal, runas, torres, pontes de luz). A praça, onde o jogador nasce, olha de frente para a cidadela do imperador.
 
 ## Arquivos
-- `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais que flutuam de propósito.
-- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `edificios.py`: os outros prédios.
+- `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais e da Roda do Dharma, que flutuam de propósito.
+- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `estatua.py`: a estátua do Imperador Nero. `edificios.py`: os outros prédios.
 - `conferir_capital.py capital.schem --registro … --mods … [--cliente …]`: valida sem abrir o jogo; sai com código 1 se reprovar.
 - `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta] [--rei skin.png]`. Com `--skins` os moradores aparecem nos postos, parados, com as mesmas contas de pose do jogo; `--rei` é a skin de quem faz o imperador, que no jogo vem da conta escrita no `rei.json`. `fuzil` no lugar do schem desenha só o Fuzil Arcano, e `arma`, só a arma do imperador, de perfil; `--tique n` escolhe o momento da animação dela. Precisa do Java 21.
 - `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
@@ -20,6 +20,9 @@ Python 3 puro (testado no 3.12).
 - Cidadela: 205 de frente, terraço 10 acima da rua, ponta do cristal 150 acima da rua. A rua não pode passar de y 166, senão o castelo bate no teto do mundo; o `CapitalSite` recusa terreno mais alto.
 - **A coluna do centro da praça tem de ficar sem nada em cima:** o jogo põe quem renasce no bloco mais alto dela.
 - Da praça ao limite norte, com os 64 blocos de proteção, dá 272: aquém dos 300 que as missões pedem de distância.
+
+## Estátua do Imperador
+Em (128, 232), no sul da praça, de frente para o portão sul: 73 blocos da rua à ponta do dedo, sobre um pedestal de 13 × 13 no chão. Indicador da mão esquerda para o céu, punho direito no coração, pé direito no degrau, capa ao vento e a Roda do Dharma solta sobre a cabeça. A inscrição é em blocos, "NERO" na frente e "DIVO" nas costas, porque placa com texto tem block entity e o conferidor só aceita as dos marcadores. O braço erguido sobe na vertical, com o indicador à mostra: não trocar por braço reto à frente. As luzes que a acendem à noite são `minecraft:light`, em `FOCOS`.
 
 ## Como ela entra no mundo
 O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.

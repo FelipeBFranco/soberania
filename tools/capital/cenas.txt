@@ -39,3 +39,8 @@
 61-guarda-de-perto olho 122.5 18.5 113 122.5 17.8 108 60 1000 1000
 62-guardas-no-portao-sul olho 128.5 9 341 128.5 11 320 75 1600 1000
 63-praca-vista-do-castelo olho 128.5 30 105 128.5 14 220 85 1600 1000
+64-estatua-de-frente olho 128.5 9 300 128.5 37 232 58 1200 1300
+65-estatua-tres-quartos olho 104 30 270 128.5 42 232 76 1200 1300
+66-estatua-com-o-castelo olho 142 33 299 126 45 200 80 1600 1200
+67-estatua-a-noite olho 128.5 9 300 128.5 37 232 58 1200 1300 noite
+68-estatua-costas-e-capa olho 106 34 208 128.5 43 232 92 1200 1300

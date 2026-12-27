@@ -14,13 +14,29 @@ public final class CompanionConfig {
         .comment("Os companheiros nascem sozinhos no mundo. Desligado, só por ovo ou comando.")
         .define("nascimento.ligado", true);
 
+    public static final ModConfigSpec.BooleanValue MEETINGS = BUILDER
+        .comment("De tempos em tempos um companheiro selvagem aparece perto de quem está explorando os biomas dele, também em terreno já conhecido.")
+        .define("encontros.ligado", true);
+
+    public static final ModConfigSpec.IntValue MEETING_LEAST = BUILDER
+        .comment("Minutos andando pela superfície até o próximo encontro: o menor tempo. Parado, minerando ou voando alto não conta.")
+        .defineInRange("encontros.menor_espera", 15, 0, 10000);
+
+    public static final ModConfigSpec.IntValue MEETING_MOST = BUILDER
+        .comment("E o maior. O tempo de cada encontro é sorteado entre os dois.")
+        .defineInRange("encontros.maior_espera", 30, 0, 10000);
+
+    public static final ModConfigSpec.IntValue MEETING_SMALL = BUILDER
+        .comment("Quantas vezes um pequeno (Espeon, Umbreon, Litten) é mais comum que uma montaria, nos biomas que têm os dois.")
+        .defineInRange("encontros.pequenos_para_cada_montaria", 2, 1, 100);
+
     private static final Map<Species, ModConfigSpec.IntValue> ONE_IN = new EnumMap<>(Species.class);
 
     static {
         for (Species species : Species.wild()) {
             ONE_IN.put(species, BUILDER
-                .comment("Só um em cada tantos chunks dos biomas dele aceita " + species.id() + ". Maior é mais raro; 0 nunca nasce.",
-                    "Com " + species.oneIn() + ", dá em média um grupo a cada " + 225 * species.oneIn() + " chunks do bioma quando o terreno é gerado; o dobro aqui, metade dos bichos.")
+                .comment("Os que nascem com o terreno novo: só um em cada tantos chunks dos biomas dele aceita " + species.id() + ". Maior é mais raro; 0 nunca nasce.",
+                    "O pack tem perto de 110 de peso em animais por bioma e ele tem 2: com " + species.oneIn() + ", dá um grupo a cada " + 500 * species.oneIn() + " chunks. Quase todos os achados vêm de [encontros].")
                 .defineInRange("nascimento.um_em_cada." + species.id(), species.oneIn(), 0, 100000));
         }
     }
@@ -29,29 +45,59 @@ public final class CompanionConfig {
         .comment("Multiplica a velocidade das montarias.")
         .defineInRange("montaria.velocidade", 1.0, 0.1, 3.0);
 
-    public static final ModConfigSpec.IntValue BLADES = BUILDER
-        .comment("Quantas espadas o guardião solta por ataque.")
-        .defineInRange("guardiao.espadas", 4, 0, 8);
+    private static final Map<Species, ModConfigSpec.DoubleValue> LIFE = new EnumMap<>(Species.class), BITE = new EnumMap<>(Species.class), BLOW = new EnumMap<>(Species.class);
 
-    public static final ModConfigSpec.DoubleValue BLADE_DAMAGE = BUILDER
-        .comment("Dano de cada espada, em meios corações.")
-        .defineInRange("guardiao.dano_da_espada", 5.0, 0.0, 1000.0);
+    static {
+        for (Species species : Species.values()) {
+            LIFE.put(species, BUILDER.comment("Vida depois de domado, em meios corações.")
+                .defineInRange("domados." + species.id() + ".vida", species.might().health(), 1.0, 1000000.0));
+            BITE.put(species, BUILDER.comment("Dano da mordida, em meios corações.")
+                .defineInRange("domados." + species.id() + ".mordida", species.might().bite(), 0.0, 1000000.0));
+            BLOW.put(species, BUILDER.comment(species == Species.OKAMI ? "Dano de cada espada solar, em meios corações." : "Dano do golpe próprio, em meios corações.")
+                .defineInRange("domados." + species.id() + ".golpe", species.might().blow(), 0.0, 1000000.0));
+        }
+    }
+
+    public static final ModConfigSpec.DoubleValue MIGHT = BUILDER
+        .comment("Um número só para a força dos domados: multiplica a vida e o dano de todos eles.")
+        .defineInRange("domados.forca", 1.0, 0.05, 100.0);
+
+    public static final ModConfigSpec.DoubleValue REGENERATION = BUILDER
+        .comment("Parte da vida que recuperam por segundo depois de 10 segundos sem luta. 0.02 são 2%.")
+        .defineInRange("domados.regeneracao", 0.02, 0.0, 1.0);
+
+    public static final ModConfigSpec.IntValue FAINT = BUILDER
+        .comment("Domado, ele não morre: desmaia por tantos segundos e se levanta com 40% da vida. 0 faz com que morra como qualquer animal.",
+            "O vazio, o /kill e o próprio dono, agachado, ainda matam.")
+        .defineInRange("domados.desmaio", 120, 0, 86400);
+
+    public static final ModConfigSpec.DoubleValue GROWTH_STEP = BUILDER
+        .comment("Com o Tensura, quanto a vida e o dano crescem cada vez que o EP dele dobra. 0.1 são 10%. 0 desliga.")
+        .defineInRange("domados.crescimento.por_dobro", 0.1, 0.0, 10.0);
+
+    public static final ModConfigSpec.DoubleValue GROWTH_MOST = BUILDER
+        .comment("O máximo que crescem. 1.0 é o dobro da força de quando foi domado.")
+        .defineInRange("domados.crescimento.maximo", 1.0, 0.0, 100.0);
+
+    public static final ModConfigSpec.IntValue BLADES = BUILDER
+        .comment("Quantas espadas o Okami domado solta por ataque.")
+        .defineInRange("guardiao.espadas", 4, 0, 8);
 
     public static final ModConfigSpec.IntValue BLADE_COOLDOWN = BUILDER
         .comment("Recarga das espadas, em segundos.")
         .defineInRange("guardiao.recarga_das_espadas", 4, 1, 600);
 
     public static final ModConfigSpec.DoubleValue SHIELD_POOL = BUILDER
-        .comment("Quanto dano o escudo segura antes de quebrar, em meios corações. 0 desliga o escudo.")
-        .defineInRange("guardiao.forca_do_escudo", 20.0, 0.0, 10000.0);
+        .comment("Quanto dano o escudo que ele abre no dono segura antes de quebrar, em meios corações. 0 desliga o escudo.")
+        .defineInRange("guardiao.escudo.forca", 40.0, 0.0, 10000.0);
 
     public static final ModConfigSpec.IntValue SHIELD_SECONDS = BUILDER
         .comment("Quanto tempo o escudo dura, em segundos.")
-        .defineInRange("guardiao.duracao_do_escudo", 6, 1, 120);
+        .defineInRange("guardiao.escudo.duracao", 6, 1, 120);
 
     public static final ModConfigSpec.IntValue SHIELD_COOLDOWN = BUILDER
         .comment("Recarga do escudo, em segundos, contada a partir de quando ele abre.")
-        .defineInRange("guardiao.recarga_do_escudo", 30, 1, 3600);
+        .defineInRange("guardiao.escudo.recarga", 30, 1, 3600);
 
     public static final ModConfigSpec.DoubleValue DIFFICULTY = BUILDER
         .comment("O número da luta contra o Okami do templo. 1.0 é difícil de verdade; 0.7 é mais leve, 1.3 é cruel.",
@@ -185,6 +231,18 @@ public final class CompanionConfig {
     /** With the difficulty. The heat has its own count. */
     public static double share(Blow blow) {
         return blow == Blow.HEAT ? 0 : SHARES.get(blow).get() * difficulty();
+    }
+
+    public static double life(Species species) {
+        return LIFE.get(species).get() * MIGHT.get();
+    }
+
+    public static double bite(Species species) {
+        return BITE.get(species).get() * MIGHT.get();
+    }
+
+    public static double blow(Species species) {
+        return BLOW.get(species).get() * MIGHT.get();
     }
 
     public static int oneIn(Species species) {

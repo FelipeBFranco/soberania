@@ -1,0 +1,8 @@
+{
+  "type": "soberania_companheiros:okami",
+  "min_aura": 24000,
+  "max_aura": 30000,
+  "min_magicule": 24000,
+  "max_magicule": 30000,
+  "spiritualHealth": 1000
+}

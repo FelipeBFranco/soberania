@@ -17,15 +17,38 @@ MOD = 'soberania_companheiros'
 RES = os.path.join(HERE, '..', 'src', 'main', 'resources')
 WOLF_SCALE = 1.05
 
-# weight, most in a group, biome tags. The game's sheep have weight 12. How many chunks take each one is in Species.java and in the
-# config. The Okami is not here: it only comes from its temple.
+# weight, most in a group, homes: biome tags and, for the biomes of mods that no fitting tag has, their names. The game's sheep have
+# weight 12, and all the animals of the pack in one biome add up to about 110. How many chunks take each one is in Species.java and in
+# the config. These are the ones made with new land; in the wild one mostly meets those of Meetings.java, that live in the same homes.
+# The Okami is not here: it only comes from its temple.
+B, R, A, T, M = 'biomeswevegone:', 'regions_unexplored:', 'ars_elemental:', 'tensura:', 'mortal_cultivation:'
 SPAWNS = {
-    'lycanroc': (2, 2, ['#c:is_mountain/slope', '#c:is_windswept', '#minecraft:is_hill']),
-    'arcanine': (2, 2, ['#c:is_badlands', '#c:is_savanna', '#minecraft:is_badlands']),
-    'ninetales': (2, 2, ['#c:is_plains', '#c:is_savanna']),
-    'espeon': (2, 2, ['#c:is_floral', '#c:is_birch_forest', '#c:is_swamp']),
-    'umbreon': (2, 2, ['#c:is_taiga', '#c:is_snowy_plains', '#minecraft:is_taiga']),
-    'litten': (2, 2, ['#c:is_jungle', '#minecraft:is_jungle']),
+    'lycanroc': (2, 2, ['#c:is_mountain/slope', '#c:is_mountain/peak', '#c:is_windswept', '#minecraft:is_hill', '#minecraft:is_mountain',
+                        B + 'dacite_ridges', B + 'howling_peaks', B + 'canadian_shield', B + 'shattered_glacier', R + 'mountains', R + 'arid_mountains',
+                        R + 'spires', R + 'chalk_cliffs', R + 'towering_cliffs', R + 'pine_slopes', R + 'icy_heights', R + 'highland_fields']),
+    'arcanine': (2, 2, ['#c:is_badlands', '#c:is_savanna', '#c:is_desert', '#minecraft:is_badlands', '#minecraft:is_savanna', 'minecraft:desert',
+                        B + 'atacama_outback', B + 'mojave_desert', B + 'windswept_desert', R + 'joshua_desert', R + 'saguaro_desert', R + 'outback', A + 'blazing_forest']),
+    'ninetales': (2, 2, ['#c:is_plains', '#c:is_savanna', B + 'orchard', B + 'zelkova_forest', B + 'red_rock_valley', R + 'autumnal_maple_forest', R + 'maple_forest',
+                         R + 'deciduous_forest', R + 'orchard', R + 'temperate_grove', T + 'miasmic_plains']),
+    'espeon': (2, 2, ['#c:is_floral', '#c:is_birch_forest', '#c:is_swamp', 'minecraft:forest', 'minecraft:cherry_grove', B + 'skyris_vale', B + 'sakura_grove',
+                      B + 'temperate_grove', R + 'alpha_grove', R + 'magnolia_woodland', R + 'willow_forest', R + 'silver_birch_forest', R + 'mauve_hills',
+                      'ars_nouveau:archwood_forest', A + 'cascading_forest', A + 'flashing_forest', 'integrateddynamics:meneglin', 'hexerei:willow_swamp', M + 'spirit_forest']),
+    'umbreon': (2, 2, ['#c:is_taiga', '#c:is_snowy_plains', '#minecraft:is_taiga', '#c:is_dark_forest', 'minecraft:dark_forest', 'minecraft:ice_spikes', B + 'aspen_boreal',
+                       B + 'black_forest', B + 'cika_woods', B + 'coniferous_forest', B + 'frosted_coniferous_forest', B + 'ebony_woods', B + 'forgotten_forest',
+                       B + 'overgrowth_woodlands', B + 'redwood_thicket', B + 'weeping_witch_forest', R + 'cold_boreal_taiga', R + 'cold_deciduous_forest',
+                       R + 'frozen_pine_taiga', R + 'ashen_woodland', T + 'ancient_forest']),
+    'litten': (2, 2, ['#c:is_jungle', '#minecraft:is_jungle', R + 'bamboo_forest', R + 'tropics', R + 'eucalyptus_forest', A + 'flourishing_forest']),
+}
+# Power (EP) each one is born with, for Tensura: a direwolf has some 4,000 and a blade tiger some 11,000. The same as in Species.java.
+POWER = {'lycanroc': 9000, 'arcanine': 10000, 'ninetales': 9000, 'espeon': 6000, 'umbreon': 6000, 'litten': 6000, 'okami': 60000}
+# The own blow of each one, as a kind of damage: effect, tags, how the dead are told of.
+BLOWS = {
+    'pedras': ('hurt', (), '%1$s foi erguido pelas pedras de %2$s', '%1$s was thrown up by the stones of %2$s'),
+    'fogo': ('burning', ('is_fire',), '%1$s virou cinza no sopro de %2$s', '%1$s was burnt to ashes by the breath of %2$s'),
+    'fogo_azul': ('burning', ('is_fire',), '%1$s não escapou das nove chamas de %2$s', '%1$s did not escape the nine flames of %2$s'),
+    'psiquico': ('hurt', ('bypasses_armor',), '%1$s teve a mente quebrada por %2$s', '%1$s had their mind broken by %2$s'),
+    'luar': ('hurt', (), '%1$s se apagou no luar de %2$s', '%1$s faded in the moonlight of %2$s'),
+    'brasa': ('burning', ('is_fire',), '%1$s engoliu a brasa de %2$s', '%1$s swallowed the ember of %2$s'),
 }
 # The same in every language.
 NAMES = {'lycanroc': 'Lycanroc', 'arcanine': 'Arcanine', 'ninetales': 'Ninetales', 'espeon': 'Espeon', 'umbreon': 'Umbreon', 'litten': 'Litten', 'okami': 'Okami'}
@@ -107,6 +130,24 @@ def main():
         pt[key.format(MOD)], en[key.format(MOD)] = p, e
     altar.files(write, png, MOD)
     altar.hits(write, MOD)
+    pierce = []
+    for key, (effect, tags, p, e) in BLOWS.items():
+        name = 'companheiro_' + key
+        write('data/%s/damage_type/%s.json' % (MOD, name), {'message_id': '%s.%s' % (MOD, name), 'scaling': 'never', 'exhaustion': 0.1, 'effects': effect})
+        pt['death.attack.%s.%s' % (MOD, name)], en['death.attack.%s.%s' % (MOD, name)] = p, e
+        pierce += ['%s:%s' % (MOD, name)] if 'bypasses_armor' in tags else []
+    write('data/minecraft/tags/damage_type/is_fire.json', {'values': ['%s:companheiro_%s' % (MOD, k) for k, v in BLOWS.items() if 'is_fire' in v[1]]})
+    write('data/minecraft/tags/damage_type/bypasses_armor.json', {'values': ['%s:calor' % MOD] + pierce})
+    pt['mensagem.%s.desmaiou' % MOD], en['mensagem.%s.desmaiou' % MOD] = '%s caiu desmaiado e se levanta em %s s', '%s fainted and gets up in %s s'
+    for name, power in POWER.items():
+        write('data/%s/entity_existence/%s.json' % (MOD, name), {'type': '%s:%s' % (MOD, name), 'min_aura': power * 4 // 10, 'max_aura': power // 2,
+              'min_magicule': power * 4 // 10, 'max_magicule': power // 2, 'spiritualHealth': 1000 if name == 'okami' else 300})
+    # Killing one gives no power: nobody should breed them for that.
+    write('data/tensura/tags/entity_type/ep_drop_excluded.json', {'values': ['%s:%s' % (MOD, n) for n in POWER]})
+    maybe = lambda *ids: {'values': [{'id': i, 'required': False} for i in ids]}
+    write('data/%s/tags/entity_type/poupados.json' % MOD, maybe('minecraft:villager', 'minecraft:wandering_trader', 'minecolonies:citizen', 'minecolonies:visitor', 'soberania:npc'))
+    write('data/%s/tags/block/chao_de_encontro.json' % MOD, maybe('#minecraft:animals_spawnable_on', '#minecraft:dirt', '#minecraft:sand', '#minecraft:base_stone_overworld',
+          '#minecraft:terracotta', '#minecraft:badlands_terracotta', 'minecraft:gravel', 'minecraft:snow_block', 'minecraft:calcite', 'minecraft:sandstone', 'minecraft:red_sandstone'))
     write('assets/%s/lang/pt_br.json' % MOD, pt)
     write('assets/%s/lang/en_us.json' % MOD, en)
     write('data/%s/tags/item/comida_de_canino.json' % MOD, {'values': ['minecraft:bone', '#minecraft:meat']})

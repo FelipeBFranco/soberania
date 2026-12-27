@@ -1,6 +1,5 @@
 package io.github.felipebfranco.soberania.companheiros.entity;
 
-import io.github.felipebfranco.soberania.companheiros.CompanionConfig;
 import io.github.felipebfranco.soberania.companheiros.CompanionContent;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.syncher.SynchedEntityData;
@@ -140,7 +139,7 @@ public class LightBlade extends Projectile implements GeoEntity {
         if (hit != null) {
             // Blades come close together; without this only the first of them would hurt.
             hit.getEntity().invulnerableTime = 0;
-            hit.getEntity().hurt(damageSources().mobProjectile(this, guardian), CompanionConfig.BLADE_DAMAGE.get().floatValue());
+            hit.getEntity().hurt(damageSources().mobProjectile(this, guardian), guardian.blow());
             playSound(SoundEvents.AMETHYST_BLOCK_BREAK, 0.8F, 1.3F);
             fade(level);
         } else if (wall.getType() != HitResult.Type.MISS) {

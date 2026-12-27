@@ -5,14 +5,9 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.AgeableMob;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
-import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
-import net.minecraft.world.entity.ai.goal.target.OwnerHurtByTargetGoal;
-import net.minecraft.world.entity.ai.goal.target.OwnerHurtTargetGoal;
 import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
@@ -21,7 +16,6 @@ import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
 import software.bernie.geckolib.animation.AnimatableManager;
 import software.bernie.geckolib.animation.AnimationController;
-import software.bernie.geckolib.animation.PlayState;
 import software.bernie.geckolib.animation.RawAnimation;
 
 import java.util.Comparator;
@@ -37,15 +31,6 @@ public class Guardian extends Companion {
 
     public Guardian(EntityType<? extends Guardian> type, Level level, Species species) {
         super(type, level, species);
-    }
-
-    @Override
-    protected void registerGoals() {
-        super.registerGoals();
-        goalSelector.addGoal(3, new MeleeAttackGoal(this, 1.3, true));
-        targetSelector.addGoal(1, new OwnerHurtByTargetGoal(this));
-        targetSelector.addGoal(2, new OwnerHurtTargetGoal(this));
-        targetSelector.addGoal(3, new HurtByTargetGoal(this));
     }
 
     /** Only the sun ember wins it: see SunPact. */
@@ -92,42 +77,24 @@ public class Guardian extends Companion {
     }
 
     @Override
-    protected boolean fleesWhenHurt() {
-        return false;
-    }
-
-    @Override
-    public boolean canAttack(LivingEntity target) {
-        return super.canAttack(target) && !Allies.isFriend(getOwnerUUID(), getOwner(), target);
-    }
-
-    @Override
-    public boolean wantsToAttack(LivingEntity target, LivingEntity owner) {
-        return !Allies.isFriend(getOwnerUUID(), owner, target);
-    }
-
-    @Override
     protected void customServerAiStep() {
-        super.customServerAiStep();
         // The one way left in is the saved data.
         resetLove();
         if (bladeCooldown > 0) bladeCooldown--;
         if (shieldCooldown > 0) shieldCooldown--;
-        if (isOrderedToSit()) return;
-        LivingEntity target = getTarget();
-        if (target == null) {
-            if ((tickCount + getId()) % 20 == 0) watchOwner();
-        } else if (bladeCooldown == 0 && distanceToSqr(target) < REACH * REACH && hasLineOfSight(target)) {
-            throwBlades(target);
-        }
+        super.customServerAiStep();
     }
 
-    /** Once a second, goes for whoever is after the owner, before the first blow. */
-    private void watchOwner() {
-        LivingEntity owner = getOwner();
-        if (owner == null || distanceToSqr(owner) > REACH * REACH) return;
-        level().getEntitiesOfClass(Mob.class, owner.getBoundingBox().inflate(12, 6, 12), mob -> mob.getTarget() == owner && canAttack(mob)).stream()
-            .min(Comparator.comparingDouble(owner::distanceToSqr)).ifPresent(this::setTarget);
+    /** The swords are its own blow; it goes on biting while they fly. */
+    @Override
+    protected boolean strikes(LivingEntity target) {
+        if (bladeCooldown == 0 && distanceToSqr(target) < REACH * REACH && hasLineOfSight(target)) throwBlades(target);
+        return false;
+    }
+
+    @Override
+    public boolean strike(LivingEntity target) {
+        return throwBlades(target) > 0;
     }
 
     /** The nearest monster around, for the admin command. */
@@ -152,7 +119,7 @@ public class Guardian extends Companion {
 
     /** Close enough, awake to the danger and recharged. */
     public boolean canShield() {
-        return shieldCooldown == 0 && !isOrderedToSit() && isAlive() && CompanionConfig.SHIELD_POOL.get() > 0;
+        return shieldCooldown == 0 && !isOrderedToSit() && !isFainted() && isAlive() && CompanionConfig.SHIELD_POOL.get() > 0;
     }
 
     /** Null if the shield is turned off in the config. */
@@ -182,12 +149,6 @@ public class Guardian extends Companion {
     }
 
     @Override
-    public boolean doHurtTarget(Entity target) {
-        triggerAnim("acao", "ataque");
-        return super.doHurtTarget(target);
-    }
-
-    @Override
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putInt(BLADES_TAG, bladeCooldown);
@@ -207,7 +168,5 @@ public class Guardian extends Companion {
         RawAnimation turning = RawAnimation.begin().thenLoop("disco");
         controllers.add(new AnimationController<>(this, "disco", 4, state -> state.setAndContinue(turning))
             .triggerableAnim("dispara", RawAnimation.begin().thenPlay("disco_dispara")));
-        controllers.add(new AnimationController<>(this, "acao", 2, state -> PlayState.STOP)
-            .triggerableAnim("ataque", RawAnimation.begin().thenPlay("ataque")));
     }
 }

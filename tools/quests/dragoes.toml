@@ -22,7 +22,7 @@ texto = [
   "&7Dica: as espécies aparecem conforme os dias do mundo passam. As mais perigosas só vêm mais tarde.&r",
 ]
 tarefas = ["avanco bookofdragons:we_have_dragons"]
-premios = ["xp 200", "item minecraft:salmon 32"]
+premios = ["xp 100", "item minecraft:salmon 32"]
 opcional = true
 
 [[q]]
@@ -37,7 +37,7 @@ texto = [
 ]
 depende = ["avistamento"]
 tarefas = ["avanco bookofdragons:meet_hooligan"]
-premios = ["xp 200", "item minecraft:emerald 24"]
+premios = ["xp 100", "item minecraft:emerald 24"]
 opcional = true
 
 [[q]]
@@ -52,7 +52,7 @@ texto = [
 ]
 depende = ["mercador"]
 tarefas = ["avanco bookofdragons:root"]
-premios = ["xp 200", "item bookofdragons:dragon_whistle"]
+premios = ["xp 100", "item bookofdragons:dragon_whistle"]
 opcional = true
 
 [[q]]
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["avistamento"]
 tarefas = ["avanco bookofdragons:sworn_you_had_teeth"]
-premios = ["xp 200", "item minecraft:cod 48"]
+premios = ["xp 100", "item minecraft:cod 48"]
 opcional = true
 
 [[q]]
@@ -87,7 +87,7 @@ texto = [
 ]
 depende = ["o_que_ele_pede"]
 tarefas = ["avanco bookofdragons:dragon_tamer"]
-premios = ["xp 400", "ep 500", "item bookofdragons:gronckle_iron 6"]
+premios = ["xp 200", "ep 500", "item bookofdragons:gronckle_iron 6"]
 opcional = true
 
 [[q]]
@@ -102,7 +102,7 @@ texto = [
 ]
 depende = ["primeiro_dragao"]
 tarefas = ["avanco bookofdragons:i_alone_control"]
-premios = ["xp 200", "item minecraft:saddle"]
+premios = ["xp 100", "item minecraft:saddle"]
 opcional = true
 
 [[q]]
@@ -118,7 +118,7 @@ texto = [
 ]
 depende = ["primeiro_dragao"]
 tarefas = ["avanco bookofdragons:true_bond"]
-premios = ["xp 400", "ep 1000", "sorteio dragoes"]
+premios = ["xp 200", "ep 1000", "sorteio dragoes"]
 opcional = true
 
 [[q]]
@@ -134,7 +134,7 @@ texto = [
 ]
 depende = ["primeiro_dragao", "era_2_ferro:ferro"]
 tarefas = ["avanco bookofdragons:dragon_rider"]
-premios = ["xp 400", "item bookofdragons:gronckle_iron 8"]
+premios = ["xp 200", "item bookofdragons:gronckle_iron 8"]
 opcional = true
 
 [[q]]
@@ -149,7 +149,7 @@ texto = [
 ]
 depende = ["aguente_firme"]
 tarefas = ["avanco bookofdragons:nice_and_slow"]
-premios = ["xp 400", "opcoes ninhos"]
+premios = ["xp 200", "opcoes ninhos"]
 opcional = true
 
 [[q]]
@@ -164,7 +164,7 @@ texto = [
 ]
 depende = ["primeiro_voo"]
 tarefas = ["avanco bookofdragons:position_four"]
-premios = ["xp 200", "item minecraft:firework_rocket 64"]
+premios = ["xp 100", "item minecraft:firework_rocket 64"]
 opcional = true
 
 [[q]]
@@ -179,7 +179,7 @@ texto = [
 ]
 depende = ["avistamento"]
 tarefas = ["avanco bookofdragons:roost_discoverer"]
-premios = ["xp 400", "sorteio dragoes"]
+premios = ["xp 200", "sorteio dragoes"]
 opcional = true
 
 [[q]]
@@ -194,7 +194,7 @@ texto = [
 ]
 depende = ["ninho"]
 tarefas = ["avanco bookofdragons:scale_collector"]
-premios = ["xp 600", "sorteio dragoes"]
+premios = ["xp 300", "sorteio dragoes"]
 opcional = true
 
 [[q]]
@@ -212,5 +212,5 @@ texto = [
 ]
 depende = ["primeiro_dragao", "era_2_ferro:ferro"]
 tarefas = ["avanco bookofdragons:lightning_and_death"]
-premios = ["xp 800", "ep 3000", "sorteio dragoes"]
+premios = ["xp 400", "ep 3000", "sorteio dragoes"]
 opcional = true

@@ -28,7 +28,7 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item irons_spellbooks:scroll"]
 sem_receita = "baús de estruturas e magos"
-premios = ["xp 200", "item irons_spellbooks:common_ink 6"]
+premios = ["xp 100", "item irons_spellbooks:common_ink 6"]
 
 [[q]]
 nome = "mesa_de_inscricao"
@@ -42,7 +42,7 @@ texto = [
 ]
 depende = ["pergaminho"]
 tarefas = ["item irons_spellbooks:inscription_table"]
-premios = ["xp 200", "sorteio pergaminhos"]
+premios = ["xp 100", "sorteio pergaminhos"]
 
 [[q]]
 nome = "diario"
@@ -58,7 +58,7 @@ texto = [
 ]
 depende = ["mesa_de_inscricao"]
 tarefas = ["item irons_spellbooks:copper_spell_book", "avanco irons_spellbooks:irons_spellbooks/spell_book_equip | Equipar um livro de feitiços"]
-premios = ["xp 240", "item irons_spellbooks:arcane_essence 16"]
+premios = ["xp 120", "item irons_spellbooks:arcane_essence 16"]
 
 [[q]]
 nome = "cajado"
@@ -72,7 +72,7 @@ texto = [
 ]
 depende = ["diario"]
 tarefas = ["item irons_spellbooks:graybeard_staff"]
-premios = ["xp 200", "item irons_spellbooks:uncommon_ink 3"]
+premios = ["xp 100", "item irons_spellbooks:uncommon_ink 3"]
 
 [[q]]
 nome = "mago_errante"
@@ -87,7 +87,7 @@ texto = [
 ]
 depende = ["diario"]
 tarefas = ["item irons_spellbooks:wandering_magician_helmet", "item irons_spellbooks:wandering_magician_chestplate", "item irons_spellbooks:wandering_magician_leggings", "item irons_spellbooks:wandering_magician_boots"]
-premios = ["xp 300", "item irons_spellbooks:arcane_essence 24"]
+premios = ["xp 150", "item irons_spellbooks:arcane_essence 24"]
 
 [[q]]
 nome = "tomo_de_ferro"
@@ -101,7 +101,7 @@ texto = [
 ]
 depende = ["diario"]
 tarefas = ["item irons_spellbooks:iron_spell_book"]
-premios = ["xp 240", "sorteio pergaminhos"]
+premios = ["xp 120", "sorteio pergaminhos"]
 
 [[q]]
 nome = "torres"
@@ -118,7 +118,7 @@ texto = [
 ]
 depende = ["cajado"]
 tarefas = ["mata irons_spellbooks:pyromancer"]
-premios = ["xp 400", "item irons_spellbooks:fire_rune 2", "sorteio irons_1"]
+premios = ["xp 200", "item irons_spellbooks:fire_rune 2", "sorteio irons_1"]
 
 # ─── Ofício ──────────────────────────────────────────────────────────────────
 
@@ -134,7 +134,7 @@ texto = [
 ]
 depende = ["torres"]
 tarefas = ["item irons_spellbooks:magic_cloth 2"]
-premios = ["xp 240", "item irons_spellbooks:magic_cloth 4"]
+premios = ["xp 120", "item irons_spellbooks:magic_cloth 4"]
 
 [[q]]
 nome = "livro_de_aprendiz"
@@ -148,7 +148,7 @@ texto = [
 ]
 depende = ["tomo_de_ferro", "era1:nether"]
 tarefas = ["item irons_spellbooks:gold_spell_book"]
-premios = ["xp 300", "item irons_spellbooks:rare_ink 2"]
+premios = ["xp 150", "item irons_spellbooks:rare_ink 2"]
 
 [[q]]
 nome = "forja"
@@ -166,7 +166,7 @@ texto = [
 ]
 depende = ["torres", "era_2_ferro:sigilo"]
 tarefas = ["item irons_spellbooks:scroll_forge"]
-premios = ["xp 500", "item irons_spellbooks:blank_rune 4", "opcoes runas_magia"]
+premios = ["xp 250", "item irons_spellbooks:blank_rune 4", "opcoes runas_magia"]
 
 [[q]]
 nome = "essencia_de_cinzas"
@@ -184,7 +184,7 @@ texto = [
 depende = ["livro_de_aprendiz"]
 tarefas = ["item irons_spellbooks:cinder_essence 2"]
 sem_receita = "campos de batalha e Cidadela, no Nether"
-premios = ["xp 400", "item irons_spellbooks:cinder_essence 4"]
+premios = ["xp 200", "item irons_spellbooks:cinder_essence 4"]
 
 [[q]]
 nome = "caldeirao"
@@ -201,7 +201,7 @@ texto = [
 ]
 depende = ["essencia_de_cinzas", "forja"]
 tarefas = ["item irons_spellbooks:alchemist_cauldron", "avanco irons_spellbooks:irons_spellbooks/ink_root | Conseguir qualquer tinta"]
-premios = ["xp 400", "item irons_spellbooks:greater_healing_potion 4"]
+premios = ["xp 200", "item irons_spellbooks:greater_healing_potion 4"]
 
 [[q]]
 nome = "livro_encantado"
@@ -216,7 +216,7 @@ texto = [
 ]
 depende = ["tecido", "livro_de_aprendiz"]
 tarefas = ["item irons_spellbooks:diamond_spell_book"]
-premios = ["xp 500", "item irons_spellbooks:epic_ink 2", "sorteio irons_2"]
+premios = ["xp 250", "item irons_spellbooks:epic_ink 2", "sorteio irons_2"]
 
 [[q]]
 nome = "bigorna"
@@ -233,7 +233,7 @@ texto = [
 ]
 depende = ["torres"]
 tarefas = ["item irons_spellbooks:arcane_anvil"]
-premios = ["xp 400", "item irons_spellbooks:arcane_ingot 4", "sorteio irons_2"]
+premios = ["xp 200", "item irons_spellbooks:arcane_ingot 4", "sorteio irons_2"]
 
 # ─── Mestre ──────────────────────────────────────────────────────────────────
 
@@ -252,7 +252,7 @@ texto = [
 ]
 depende = ["tecido", "bigorna"]
 tarefas = ["item irons_spellbooks:wizard_chestplate"]
-premios = ["xp 400", "opcoes runas_magia"]
+premios = ["xp 200", "opcoes runas_magia"]
 
 [[q]]
 nome = "mithril"
@@ -267,7 +267,7 @@ texto = [
 ]
 depende = ["bigorna"]
 tarefas = ["item irons_spellbooks:mithril_ingot"]
-premios = ["xp 500", "item irons_spellbooks:mithril_scrap 3"]
+premios = ["xp 250", "item irons_spellbooks:mithril_scrap 3"]
 
 [[q]]
 nome = "orbe_de_melhoria"
@@ -282,7 +282,7 @@ texto = [
 ]
 depende = ["mithril", "essencia_de_cinzas"]
 tarefas = ["item irons_spellbooks:upgrade_orb"]
-premios = ["xp 600", "item irons_spellbooks:legendary_ink", "sorteio irons_2"]
+premios = ["xp 300", "item irons_spellbooks:legendary_ink", "sorteio irons_2"]
 
 [[q]]
 nome = "joalheria"
@@ -297,7 +297,7 @@ texto = [
 ]
 depende = ["mesa_de_inscricao"]
 tarefas = ["item irons_jewelry:jewelcrafting_station", "item irons_jewelry:jewelcrafting_guide"]
-premios = ["xp 240", "sorteio joias"]
+premios = ["xp 120", "sorteio joias"]
 
 # ─── Reis e almas ────────────────────────────────────────────────────────────
 
@@ -313,7 +313,7 @@ texto = [
 ]
 depende = ["torres"]
 tarefas = ["item irons_spellbooks:wayward_compass", "avanco irons_spellbooks:irons_spellbooks/enter_catacombs | Entrar nas Catacumbas"]
-premios = ["xp 400", "item irons_spellbooks:greater_healing_potion 6"]
+premios = ["xp 200", "item irons_spellbooks:greater_healing_potion 6"]
 
 [[q]]
 nome = "rei_morto"
@@ -332,7 +332,7 @@ texto = [
 ]
 depende = ["bussola"]
 tarefas = ["mata irons_spellbooks:dead_king"]
-premios = ["xp 1000", "item irons_spellbooks:legendary_ink", "sorteio irons_3"]
+premios = ["xp 500", "item irons_spellbooks:legendary_ink", "sorteio irons_3"]
 
 [[q]]
 nome = "convocador"
@@ -351,4 +351,4 @@ texto = [
 ]
 depende = ["rei_morto", "essencia_de_cinzas"]
 tarefas = ["item irons_spellbooks:cinderous_soulcaller", "mata irons_spellbooks:fire_boss"]
-premios = ["xp 1200", "item irons_spellbooks:upgrade_orb 2", "sorteio irons_3"]
+premios = ["xp 600", "item irons_spellbooks:upgrade_orb 2", "sorteio irons_3"]

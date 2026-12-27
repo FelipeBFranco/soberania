@@ -23,7 +23,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_a"]
 tarefas = ["marcar Pendurei na parede da Prefeitura"]
-premios = ["xp 100", "item tensura:medium_quality_magic_crystal 10"]
+premios = ["xp 50", "item tensura:medium_quality_magic_crystal 10"]
 
 [[q]]
 nome = "arsenal"
@@ -37,7 +37,7 @@ texto = [
 ]
 depende = ["quadro"]
 tarefas = ["item tensura:high_potion 8", "item minecraft:golden_apple 4"]
-premios = ["xp 240", "item tensura:full_potion 2", "sorteio tensura_1"]
+premios = ["xp 120", "item tensura:full_potion 2", "sorteio tensura_1"]
 sem_receita = "refino, alquimista anão ou baú"
 
 # ── A gosma ──
@@ -56,7 +56,7 @@ texto = [
 ]
 depende = ["arsenal"]
 tarefas = ["marcar Escolhi um campo bem longe da vila"]
-premios = ["xp 160", "item tensura_boss_structure:slime_king_summon"]
+premios = ["xp 80", "item tensura_boss_structure:slime_king_summon"]
 
 [[q]]
 nome = "slime"
@@ -72,7 +72,7 @@ texto = [
 ]
 depende = ["preparo_slime"]
 tarefas = ["mata tensura:supermassive_slime"]
-premios = ["xp 600", "item tensura:slime_core", "sorteio tensura_2"]
+premios = ["xp 300", "item tensura:slime_core", "sorteio tensura_2"]
 
 [[q]]
 nome = "gelatina"
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["slime"]
 tarefas = ["consome tensura:slime_chunk 32"]
-premios = ["xp 300", "item tensura:slime_core", "item tensura:slime_chunk 24"]
+premios = ["xp 150", "item tensura:slime_core", "item tensura:slime_chunk 24"]
 sem_receita = "cai de slimes"
 
 # ── A fome ──
@@ -104,7 +104,7 @@ texto = [
 ]
 depende = ["arsenal"]
 tarefas = ["mata tensura:orc_lord"]
-premios = ["xp 500", "item tensura:high_magisteel_ingot 8", "sorteio tensura_2"]
+premios = ["xp 250", "item tensura:high_magisteel_ingot 8", "sorteio tensura_2"]
 
 [[q]]
 nome = "preparo_orc"
@@ -118,7 +118,7 @@ texto = [
 ]
 depende = ["lorde"]
 tarefas = ["item tensura:pure_magisteel_ingot 4", "item tensura:high_potion 8"]
-premios = ["xp 300", "item tensura_boss_structure:orc_disaster_temple_map"]
+premios = ["xp 150", "item tensura_boss_structure:orc_disaster_temple_map"]
 era = 2
 sem_receita = "refino, alquimista anão ou baú"
 
@@ -135,7 +135,7 @@ texto = [
 ]
 depende = ["preparo_orc"]
 tarefas = ["avanco tensura:eat_or_be_eaten"]
-premios = ["xp 1000", "sorteio tensura_3", "grimorio"]
+premios = ["xp 500", "sorteio tensura_3", "grimorio"]
 
 [[q]]
 nome = "povo_orc"
@@ -149,7 +149,7 @@ texto = [
 ]
 depende = ["orc_desastre"]
 tarefas = ["consome minecraft:bread 128"]
-premios = ["xp 500", "item soberania:selo_de_vassalagem 4", "sorteio tensura_2"]
+premios = ["xp 250", "item soberania:selo_de_vassalagem 4", "sorteio tensura_2"]
 
 # ── O fogo ──
 [[q]]
@@ -164,7 +164,7 @@ texto = [
 ]
 depende = ["arsenal"]
 tarefas = ["habilidade tensura:heat_resistance"]
-premios = ["xp 240", "item tensura_boss_structure:shizhu_school_map", "item tensura:full_potion 2"]
+premios = ["xp 120", "item tensura_boss_structure:shizhu_school_map", "item tensura:full_potion 2"]
 icone = "minecraft:blaze_powder"
 
 [[q]]
@@ -181,7 +181,7 @@ texto = [
 ]
 depende = ["preparo_shizu"]
 tarefas = ["mata tensura:shizu"]
-premios = ["xp 600", "item tensura:pure_magisteel_ingot 4", "sorteio tensura_2"]
+premios = ["xp 300", "item tensura:pure_magisteel_ingot 4", "sorteio tensura_2"]
 
 [[q]]
 nome = "ifrit"
@@ -196,7 +196,7 @@ texto = [
 ]
 depende = ["shizu"]
 tarefas = ["avanco tensura:conqueror_of_flames"]
-premios = ["xp 1000", "sorteio tensura_3", "grimorio"]
+premios = ["xp 500", "sorteio tensura_3", "grimorio"]
 
 [[q]]
 nome = "memorial"
@@ -210,4 +210,4 @@ texto = [
 ]
 depende = ["ifrit"]
 tarefas = ["consome minecraft:bookshelf 16", "consome minecraft:lectern 2"]
-premios = ["xp 500", "item minecraft:experience_bottle 48", "sorteio tensura_2"]
+premios = ["xp 250", "item minecraft:experience_bottle 48", "sorteio tensura_2"]

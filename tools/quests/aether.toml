@@ -22,7 +22,7 @@ texto = [
 depende = ["era_2_ferro:alem_aether"]
 tarefas = ["item aether:skyroot_pickaxe", "item aether:holystone 32"]
 sem_receita = "pedra das ilhas do Aether"
-premios = ["xp 240", "item aether:ambrosium_shard 32"]
+premios = ["xp 120", "item aether:ambrosium_shard 32"]
 
 [[q]]
 nome = "paraquedas"
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["ilhas"]
 tarefas = ["item aether:cold_parachute", "avanco aether:blue_aercloud | Quicar numa Aernuvem azul"]
-premios = ["xp 240", "item aether:golden_parachute 2"]
+premios = ["xp 120", "item aether:golden_parachute 2"]
 
 [[q]]
 nome = "altar"
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["ilhas"]
 tarefas = ["avanco aether:zanite | Achar zanita", "avanco aether:craft_altar | Fazer o Altar"]
-premios = ["xp 300", "item aether:ambrosium_block 6", "sorteio aether_1"]
+premios = ["xp 150", "item aether:ambrosium_block 6", "sorteio aether_1"]
 icone = "aether:altar"
 
 [[q]]
@@ -66,7 +66,7 @@ texto = [
 ]
 depende = ["altar"]
 tarefas = ["avanco aether:icestone | Conseguir Pedra de gelo", "avanco aether:ice_accessory | Congelar um acessório"]
-premios = ["xp 300", "item aether:ice_pendant"]
+premios = ["xp 150", "item aether:ice_pendant"]
 icone = "aether:ice_ring"
 opcional = true
 
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["altar"]
 tarefas = ["avanco aether:enchanted_gravitite | Encantar gravitita", "avanco aether:gravitite_armor | Juntar a armadura completa"]
-premios = ["xp 700", "item aether:enchanted_gravitite 6", "sorteio aether_1"]
+premios = ["xp 350", "item aether:enchanted_gravitite 6", "sorteio aether_1"]
 icone = "aether:enchanted_gravitite"
 
 # ── Bichos ──
@@ -98,7 +98,7 @@ texto = [
 ]
 depende = ["ilhas"]
 tarefas = ["avanco aether:mount_phyg | Voar num Phyg"]
-premios = ["xp 240", "item aether:golden_feather"]
+premios = ["xp 120", "item aether:golden_feather"]
 icone = "minecraft:saddle"
 
 [[q]]
@@ -114,7 +114,7 @@ texto = [
 ]
 depende = ["phyg"]
 tarefas = ["avanco aether:obtain_petal | Colher uma Pétala de Aechor", "avanco aether:incubate_moa | Chocar um Moa"]
-premios = ["xp 500", "item aether:enchanted_berry 16", "sorteio aether_1"]
+premios = ["xp 250", "item aether:enchanted_berry 16", "sorteio aether_1"]
 icone = "aether:blue_moa_egg"
 
 [[q]]
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["moa"]
 tarefas = ["avanco aether:black_moa | Montar num Moa negro"]
-premios = ["xp 800", "item aether:golden_feather", "sorteio aether_1"]
+premios = ["xp 400", "item aether:golden_feather", "sorteio aether_1"]
 icone = "aether:black_moa_egg"
 opcional = true
 
@@ -145,7 +145,7 @@ texto = [
 ]
 depende = ["ilhas"]
 tarefas = ["avanco aether:read_lore | Ler o Livro de lore"]
-premios = ["xp 200", "item aether:zanite_gemstone 8"]
+premios = ["xp 100", "item aether:zanite_gemstone 8"]
 icone = "aether:book_of_lore"
 opcional = true
 
@@ -163,7 +163,7 @@ texto = [
 ]
 depende = ["altar"]
 tarefas = ["avanco aether:bronze_dungeon | Derrotar o Slider"]
-premios = ["xp 600", "item aether:zanite_block 2", "sorteio aether_1"]
+premios = ["xp 300", "item aether:zanite_block 2", "sorteio aether_1"]
 icone = "aether:bronze_dungeon_key"
 
 [[q]]
@@ -179,7 +179,7 @@ texto = [
 depende = ["bronze"]
 tarefas = ["item aether:victory_medal 10"]
 sem_receita = "Valquírias da masmorra de prata"
-premios = ["xp 600", "item aether:healing_stone 8", "sorteio aether_2"]
+premios = ["xp 300", "item aether:healing_stone 8", "sorteio aether_2"]
 
 [[q]]
 nome = "prata"
@@ -194,7 +194,7 @@ texto = [
 ]
 depende = ["medalhas"]
 tarefas = ["avanco aether:silver_dungeon | Derrotar a Rainha Valquíria"]
-premios = ["xp 1000", "item aether:golden_amber 32", "sorteio aether_2"]
+premios = ["xp 500", "item aether:golden_amber 32", "sorteio aether_2"]
 icone = "aether:silver_dungeon_key"
 
 [[q]]
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["prata"]
 tarefas = ["avanco aether:gold_dungeon | Derrotar o Espírito do Sol"]
-premios = ["xp 1600", "item aether:life_shard", "sorteio aether_2"]
+premios = ["xp 800", "item aether:life_shard", "sorteio aether_2"]
 icone = "aether:gold_dungeon_key"
 
 [[q]]
@@ -225,6 +225,6 @@ texto = [
 ]
 depende = ["ouro"]
 tarefas = ["avanco aether:aether_sleep | Dormir no Aether"]
-premios = ["xp 500", "item aether:enchanted_gravitite 4"]
+premios = ["xp 250", "item aether:enchanted_gravitite 4"]
 icone = "minecraft:white_bed"
 opcional = true

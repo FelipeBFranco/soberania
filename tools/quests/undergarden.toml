@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:alem_submundo"]
 tarefas = ["avanco undergarden:undergarden/slingshot | Fazer um Estilingue", "avanco undergarden:undergarden/shoot_slingshot | Acertar algo com um seixo"]
-premios = ["xp 240", "item undergarden:depthrock_pebble 64"]
+premios = ["xp 120", "item undergarden:depthrock_pebble 64"]
 icone = "undergarden:slingshot"
 
 [[q]]
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["avanco undergarden:undergarden/plant_gloomgourd | Plantar um Jerimum Deprimido"]
-premios = ["xp 200", "item undergarden:gloomgourd_pie 8"]
+premios = ["xp 100", "item undergarden:gloomgourd_pie 8"]
 icone = "undergarden:gloomgourd"
 
 [[q]]
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["avanco undergarden:undergarden/catch_gwibling | Pescar um Boixinho com balde"]
-premios = ["xp 200", "item undergarden:underbeans 24"]
+premios = ["xp 100", "item undergarden:underbeans 24"]
 icone = "undergarden:gwibling_bucket"
 opcional = true
 
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["avanco undergarden:undergarden/mine_ore | Tirar um minério do Undergarden", "avanco undergarden:undergarden/cloggrum_armor | Vestir a armadura completa de Obstrúmio"]
-premios = ["xp 400", "item undergarden:cloggrum_ingot 12", "sorteio subterraneo_1"]
+premios = ["xp 200", "item undergarden:cloggrum_ingot 12", "sorteio subterraneo_1"]
 icone = "undergarden:cloggrum_ingot"
 
 [[q]]
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["obstrumio"]
 tarefas = ["avanco undergarden:undergarden/stoneborn_trade | Fazer uma troca com um Pedrudo"]
-premios = ["xp 300", "item undergarden:regalium_crystal 12"]
+premios = ["xp 150", "item undergarden:regalium_crystal 12"]
 icone = "undergarden:regalium_crystal"
 
 [[q]]
@@ -99,7 +99,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["avanco undergarden:undergarden/kill_rotling | Matar um Podrito", "avanco undergarden:undergarden/shard_torch | Fazer a Tocha de Fragmento"]
-premios = ["xp 300", "item undergarden:utheric_shard 6"]
+premios = ["xp 150", "item undergarden:utheric_shard 6"]
 icone = "undergarden:shard_torch"
 
 # ── Esquecidos ──
@@ -116,7 +116,7 @@ texto = [
 ]
 depende = ["obstrumio"]
 tarefas = ["avanco undergarden:undergarden/catacombs | Entrar nas Catacumbas", "avanco undergarden:undergarden/cloggrum_battleaxe | Tomar um Machado de Batalha"]
-premios = ["xp 500", "item undergarden:froststeel_ingot 8", "sorteio subterraneo_1"]
+premios = ["xp 250", "item undergarden:froststeel_ingot 8", "sorteio subterraneo_1"]
 icone = "undergarden:cloggrum_battleaxe"
 
 [[q]]
@@ -132,7 +132,7 @@ texto = [
 ]
 depende = ["catacumbas"]
 tarefas = ["avanco undergarden:undergarden/kill_forgotten_guardian | Derrotar o Guardião Esquecido"]
-premios = ["xp 800", "item undergarden:forgotten_ingot 3", "sorteio subterraneo_2"]
+premios = ["xp 400", "item undergarden:forgotten_ingot 3", "sorteio subterraneo_2"]
 icone = "undergarden:forgotten_nugget"
 
 [[q]]
@@ -148,7 +148,7 @@ texto = [
 depende = ["guardiao"]
 tarefas = ["avanco undergarden:undergarden/forgotten_ingot | Forjar um Lingote Esquecido", "item undergarden:forgotten_pickaxe"]
 sem_receita = "molde nos baús das Catacumbas"
-premios = ["xp 800", "item undergarden:forgotten_ingot 4", "sorteio subterraneo_2"]
+premios = ["xp 400", "item undergarden:forgotten_ingot 4", "sorteio subterraneo_2"]
 icone = "undergarden:forgotten_pickaxe"
 
 [[q]]
@@ -163,7 +163,7 @@ texto = [
 ]
 depende = ["guardiao", "jerimum"]
 tarefas = ["avanco undergarden:undergarden/summon_minion | Montar uma Máquina Esquecida"]
-premios = ["xp 600", "item undergarden:regalium_crystal 12", "sorteio subterraneo_1"]
+premios = ["xp 300", "item undergarden:regalium_crystal 12", "sorteio subterraneo_1"]
 icone = "undergarden:carved_gloomgourd"
 opcional = true
 
@@ -181,7 +181,7 @@ texto = [
 ]
 depende = ["arsenal", "tocha"]
 tarefas = ["avanco undergarden:undergarden/enter_depths | Entrar nas Profundezas"]
-premios = ["xp 700", "item undergarden:utherium_crystal 6", "sorteio subterraneo_1"]
+premios = ["xp 350", "item undergarden:utherium_crystal 6", "sorteio subterraneo_1"]
 icone = "undergarden:dreadrock"
 
 [[q]]
@@ -196,7 +196,7 @@ texto = [
 ]
 depende = ["profundezas"]
 tarefas = ["avanco undergarden:undergarden/cure_utheric_infection | Curar a Infecção Utárica"]
-premios = ["xp 500", "item undergarden:utherium_crystal 8", "sorteio subterraneo_1"]
+premios = ["xp 250", "item undergarden:utherium_crystal 8", "sorteio subterraneo_1"]
 icone = "undergarden:rogdorium"
 
 [[q]]
@@ -211,7 +211,7 @@ texto = [
 ]
 depende = ["cura"]
 tarefas = ["avanco undergarden:undergarden/craft_infuser | Fazer o Infusor"]
-premios = ["xp 600", "item undergarden:rogdorium 4", "sorteio subterraneo_2"]
+premios = ["xp 300", "item undergarden:rogdorium 4", "sorteio subterraneo_2"]
 icone = "undergarden:infuser"
 
 [[q]]
@@ -227,5 +227,5 @@ texto = [
 ]
 depende = ["profundezas"]
 tarefas = ["avanco undergarden:undergarden/enter_denizen_camp | Encontrar um acampamento"]
-premios = ["xp 800", "item undergarden:forgotten_ingot 3", "sorteio subterraneo_2"]
+premios = ["xp 400", "item undergarden:forgotten_ingot 3", "sorteio subterraneo_2"]
 icone = "undergarden:denizen_mask"

@@ -25,7 +25,7 @@ texto = [
 ]
 depende = ["era0:despertar"]
 tarefas = ["marcar Entendi as regras da casa"]
-premios = ["xp 60", "item tensura:low_potion 4"]
+premios = ["xp 30", "item tensura:low_potion 4"]
 
 [[q]]
 nome = "tabela"
@@ -44,7 +44,7 @@ texto = [
 ]
 depende = ["livro_confere"]
 tarefas = ["marcar Decorei a escada"]
-premios = ["xp 60", "item tensura:high_potion 2"]
+premios = ["xp 30", "item tensura:high_potion 2"]
 
 [[q]]
 nome = "cristais"
@@ -60,7 +60,7 @@ texto = [
 ]
 depende = ["tabela"]
 tarefas = ["item tensura:medium_quality_magic_crystal"]
-premios = ["xp 100", "item tensura:medium_quality_magic_crystal 6"]
+premios = ["xp 50", "item tensura:medium_quality_magic_crystal 6"]
 sem_receita = "cai de monstro com 3.000 EP ou mais"
 
 [[q]]
@@ -79,7 +79,7 @@ texto = [
 ]
 depende = ["livro_confere"]
 tarefas = ["avanco tensura:fast_learner"]
-premios = ["xp 160", "item tensura:medium_quality_magic_crystal 4"]
+premios = ["xp 80", "item tensura:medium_quality_magic_crystal 4"]
 
 [[q]]
 nome = "resistencias"
@@ -98,7 +98,7 @@ texto = [
 ]
 depende = ["aprender"]
 tarefas = ["marcar Entendi. Vai doer."]
-premios = ["xp 80", "item tensura:high_potion 4"]
+premios = ["xp 40", "item tensura:high_potion 4"]
 
 [[q]]
 nome = "suditos_contam"
@@ -115,4 +115,4 @@ texto = [
 ]
 depende = ["cristais", "era0:um_nome"]
 tarefas = ["marcar Eles lutam, eu anoto"]
-premios = ["xp 80", "item tensura:monster_leather_c 6"]
+premios = ["xp 40", "item tensura:monster_leather_c 6"]

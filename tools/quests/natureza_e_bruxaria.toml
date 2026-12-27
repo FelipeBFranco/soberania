@@ -25,7 +25,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item hexerei:sage 8", "item hexerei:book_of_shadows"]
 sem_receita = "a sálvia vem da plantação"
-premios = ["xp 200", "item hexerei:sage_seed 12"]
+premios = ["xp 100", "item hexerei:sage_seed 12"]
 
 [[q]]
 nome = "pantano"
@@ -42,7 +42,7 @@ texto = [
 depende = ["salvia"]
 tarefas = ["item hexerei:willow_log 16", "item hexerei:mandrake_root 4"]
 sem_receita = "colha no pântano"
-premios = ["xp 240", "item hexerei:selenite_shard 6"]
+premios = ["xp 120", "item hexerei:selenite_shard 6"]
 
 [[q]]
 nome = "caldeirao"
@@ -59,7 +59,7 @@ texto = [
 ]
 depende = ["salvia"]
 tarefas = ["item hexerei:mixing_cauldron"]
-premios = ["xp 300", "item hexerei:infused_fabric 8", "item hexerei:tallow_bottle 6"]
+premios = ["xp 150", "item hexerei:infused_fabric 8", "item hexerei:tallow_bottle 6"]
 
 [[q]]
 nome = "casa_limpa"
@@ -75,7 +75,7 @@ texto = [
 ]
 depende = ["caldeirao"]
 tarefas = ["item hexerei:sage_burning_plate", "item hexerei:dried_sage_bundle"]
-premios = ["xp 400", "item hexerei:dried_sage_bundle 4", "sorteio bruxaria"]
+premios = ["xp 200", "item hexerei:dried_sage_bundle 4", "sorteio bruxaria"]
 
 [[q]]
 nome = "corvo"
@@ -91,7 +91,7 @@ texto = [
 ]
 depende = ["caldeirao"]
 tarefas = ["item hexerei:seed_mixture", "marcar Domestiquei um corvo"]
-premios = ["xp 300", "item hexerei:crow_flute", "item hexerei:seed_mixture 16"]
+premios = ["xp 150", "item hexerei:crow_flute", "item hexerei:seed_mixture 16"]
 
 [[q]]
 nome = "sangue_de_bruxa"
@@ -107,7 +107,7 @@ texto = [
 depende = ["caldeirao"]
 tarefas = ["item hexerei:blood_sigil", "item hexerei:blood_bottle"]
 sem_receita = "garrafa vazia no caldeirão com sangue"
-premios = ["xp 240", "item hexerei:blood_bottle 4"]
+premios = ["xp 120", "item hexerei:blood_bottle 4"]
 
 [[q]]
 nome = "vassoura"
@@ -125,7 +125,7 @@ texto = [
 depende = ["pantano", "sangue_de_bruxa", "era_2_ferro:sigilo"]
 tarefas = ["item hexerei:willow_broom", "item hexerei:broom_brush 2"]
 sem_receita = "caldeirão ou altar: veja no EMI"
-premios = ["xp 600", "item hexerei:herb_enhanced_broom_brush", "sorteio bruxaria"]
+premios = ["xp 300", "item hexerei:herb_enhanced_broom_brush", "sorteio bruxaria"]
 
 [[q]]
 nome = "bagageiro"
@@ -140,7 +140,7 @@ texto = [
 ]
 depende = ["vassoura"]
 tarefas = ["item hexerei:small_satchel"]
-premios = ["xp 300", "item hexerei:medium_satchel"]
+premios = ["xp 150", "item hexerei:medium_satchel"]
 
 # ─── Aura natural ────────────────────────────────────────────────────────────
 
@@ -160,7 +160,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item naturesaura:gold_leaf 16"]
 sem_receita = "cai das folhas da árvore brilhante"
-premios = ["xp 200", "item naturesaura:ancient_sapling 2"]
+premios = ["xp 100", "item naturesaura:ancient_sapling 2"]
 
 [[q]]
 nome = "ritual_da_floresta"
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["folha_de_ouro"]
 tarefas = ["item naturesaura:wood_stand 6", "item naturesaura:gold_powder 16"]
-premios = ["xp 240", "item naturesaura:infused_iron 12"]
+premios = ["xp 120", "item naturesaura:infused_iron 12"]
 
 [[q]]
 nome = "olho"
@@ -192,7 +192,7 @@ texto = [
 depende = ["ritual_da_floresta"]
 tarefas = ["item naturesaura:eye"]
 sem_receita = "Ritual da Floresta"
-premios = ["xp 240", "item naturesaura:eye_improved"]
+premios = ["xp 120", "item naturesaura:eye_improved"]
 
 [[q]]
 nome = "alegria"
@@ -207,7 +207,7 @@ texto = [
 depende = ["ritual_da_floresta"]
 tarefas = ["item naturesaura:token_joy"]
 sem_receita = "Ritual da Floresta"
-premios = ["xp 300", "item naturesaura:token_fear 2"]
+premios = ["xp 150", "item naturesaura:token_fear 2"]
 
 [[q]]
 nome = "altar_natural"
@@ -225,7 +225,7 @@ texto = [
 depende = ["alegria"]
 tarefas = ["item naturesaura:nature_altar", "item naturesaura:infused_iron 8"]
 sem_receita = "Ritual da Floresta e Altar natural"
-premios = ["xp 500", "item naturesaura:infused_iron 16", "sorteio aura"]
+premios = ["xp 250", "item naturesaura:infused_iron 16", "sorteio aura"]
 
 [[q]]
 nome = "muda_antiga"
@@ -242,7 +242,7 @@ texto = [
 depende = ["altar_natural"]
 tarefas = ["item naturesaura:ancient_sapling 2"]
 sem_receita = "Ritual da Floresta"
-premios = ["xp 300", "item naturesaura:aura_bloom 4", "sorteio aura"]
+premios = ["xp 150", "item naturesaura:aura_bloom 4", "sorteio aura"]
 
 [[q]]
 nome = "cache"
@@ -258,7 +258,7 @@ texto = [
 depende = ["altar_natural"]
 tarefas = ["item naturesaura:aura_cache"]
 sem_receita = "caldeirão ou altar: veja no EMI"
-premios = ["xp 300", "item naturesaura:calling_spirit 4"]
+premios = ["xp 150", "item naturesaura:calling_spirit 4"]
 
 [[q]]
 nome = "oferenda"
@@ -276,7 +276,7 @@ texto = [
 depende = ["altar_natural"]
 tarefas = ["item naturesaura:offering_table", "item naturesaura:sky_ingot"]
 sem_receita = "Oferenda aos deuses"
-premios = ["xp 600", "item naturesaura:sky_ingot 6", "sorteio aura"]
+premios = ["xp 300", "item naturesaura:sky_ingot 6", "sorteio aura"]
 
 # ─── Raízes (Roots Classic) ──────────────────────────────────────────────────
 
@@ -293,7 +293,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item rootsclassic:old_root 4", "item rootsclassic:runic_tablet"]
 sem_receita = "cai do mato alto"
-premios = ["xp 200", "item rootsclassic:old_root 12"]
+premios = ["xp 100", "item rootsclassic:old_root 12"]
 
 [[q]]
 nome = "almofariz"
@@ -307,7 +307,7 @@ texto = [
 ]
 depende = ["raiz_antiga"]
 tarefas = ["item rootsclassic:mortar", "item rootsclassic:pestle", "item rootsclassic:spell_powder"]
-premios = ["xp 240", "item rootsclassic:spell_powder 12"]
+premios = ["xp 120", "item rootsclassic:spell_powder 12"]
 
 [[q]]
 nome = "cajado"
@@ -325,7 +325,7 @@ texto = [
 depende = ["almofariz"]
 tarefas = ["item rootsclassic:imbuer", "item rootsclassic:staff"]
 sem_receita = "graveto e pó no Imbuidor"
-premios = ["xp 400", "item rootsclassic:runic_focus 2", "item rootsclassic:growth_powder 16"]
+premios = ["xp 200", "item rootsclassic:runic_focus 2", "item rootsclassic:growth_powder 16"]
 
 [[q]]
 nome = "altar_de_conjuracao"
@@ -342,4 +342,4 @@ texto = [
 ]
 depende = ["cajado"]
 tarefas = ["item rootsclassic:altar", "item rootsclassic:brazier 2", "item rootsclassic:mundane_standing_stone 4"]
-premios = ["xp 500", "item rootsclassic:charged_runic_focus", "sorteio raizes"]
+premios = ["xp 250", "item rootsclassic:charged_runic_focus", "sorteio raizes"]

@@ -36,7 +36,7 @@
 				{
 					id: "2600000003001001"
 					type: "xp"
-					xp: 120
+					xp: 60
 				}
 				{
 					id: "2600000003001002"
@@ -76,7 +76,7 @@
 				{
 					id: "2600000003002001"
 					type: "xp"
-					xp: 80
+					xp: 40
 				}
 				{
 					id: "2600000003002002"
@@ -109,7 +109,7 @@
 				{
 					id: "2600000003003001"
 					type: "xp"
-					xp: 80
+					xp: 40
 				}
 			]
 			subtitle: "A conta que o cambista faz"
@@ -140,7 +140,7 @@
 				{
 					id: "2600000003004001"
 					type: "xp"
-					xp: 120
+					xp: 60
 				}
 				{
 					id: "2600000003004002"
@@ -173,7 +173,7 @@
 				{
 					id: "2600000003005001"
 					type: "xp"
-					xp: 120
+					xp: 60
 				}
 			]
 			subtitle: "Quase sempre voltou"
@@ -207,7 +207,7 @@
 				{
 					id: "260000000300B001"
 					type: "xp"
-					xp: 80
+					xp: 40
 				}
 			]
 			subtitle: "O trono não gira mais"
@@ -240,7 +240,7 @@
 				{
 					id: "260000000300D001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Olhe com os olhos"
@@ -274,7 +274,7 @@
 				{
 					id: "260000000300F001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Não gira. Já reclamamos"
@@ -307,7 +307,7 @@
 				{
 					id: "260000000300E001"
 					type: "xp"
-					xp: 80
+					xp: 40
 				}
 			]
 			subtitle: "Era um zumbi"
@@ -340,7 +340,7 @@
 				{
 					id: "260000000300C001"
 					type: "xp"
-					xp: 120
+					xp: 60
 				}
 			]
 			subtitle: "O carimbo é por sua conta"
@@ -369,7 +369,7 @@
 				{
 					id: "2600000003006001"
 					type: "xp"
-					xp: 240
+					xp: 120
 				}
 			]
 			subtitle: "Dez a menos na noite"
@@ -397,7 +397,7 @@
 				{
 					id: "2600000003007001"
 					type: "xp"
-					xp: 240
+					xp: 120
 				}
 			]
 			subtitle: "Pão agora, telhado depois"
@@ -427,7 +427,7 @@
 				{
 					id: "2600000003008001"
 					type: "xp"
-					xp: 320
+					xp: 160
 				}
 			]
 			subtitle: "Siga o X"
@@ -455,7 +455,7 @@
 				{
 					id: "2600000003009001"
 					type: "xp"
-					xp: 400
+					xp: 200
 				}
 			]
 			subtitle: "Um vizinho, não um criado"
@@ -485,7 +485,7 @@
 				{
 					id: "260000000300A001"
 					type: "xp"
-					xp: 600
+					xp: 300
 				}
 				{
 					exclude_from_claim_all: true

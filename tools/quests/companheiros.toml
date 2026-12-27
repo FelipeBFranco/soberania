@@ -25,7 +25,7 @@ texto = [
   "&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r",
 ]
 tarefas = ["marcar Sei o que levar no bolso"]
-premios = ["xp 60", "item minecraft:golden_carrot 16", "item minecraft:name_tag"]
+premios = ["xp 30", "item minecraft:golden_carrot 16", "item minecraft:name_tag"]
 opcional = true
 
 [[q]]
@@ -42,7 +42,7 @@ texto = [
 ]
 depende = ["conhecer"]
 tarefas = ["marcar Tenho um companheiro"]
-premios = ["xp 100", "item minecraft:enchanted_golden_apple"]
+premios = ["xp 50", "item minecraft:enchanted_golden_apple"]
 icone = "minecraft:cooked_beef"
 opcional = true
 
@@ -58,7 +58,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["item minecraft:saddle"]
-premios = ["xp 120", "item minecraft:diamond_horse_armor"]
+premios = ["xp 60", "item minecraft:diamond_horse_armor"]
 icone = "minecraft:saddle"
 sem_receita = "baús de masmorra, pesca e troca"
 opcional = true
@@ -75,7 +75,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/lycanroc | Domar um Lycanroc"]
-premios = ["xp 180", "item minecraft:cooked_beef 64"]
+premios = ["xp 90", "item minecraft:cooked_beef 64"]
 icone = "soberania_companheiros:ovo_de_lycanroc"
 opcional = true
 
@@ -91,7 +91,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/arcanine | Domar um Arcanine"]
-premios = ["xp 240", "item minecraft:blaze_powder 16"]
+premios = ["xp 120", "item minecraft:blaze_powder 16"]
 icone = "soberania_companheiros:ovo_de_arcanine"
 opcional = true
 
@@ -107,7 +107,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/ninetales | Domar um Ninetales"]
-premios = ["xp 180", "item minecraft:golden_apple 8"]
+premios = ["xp 90", "item minecraft:golden_apple 8"]
 icone = "soberania_companheiros:ovo_de_ninetales"
 opcional = true
 
@@ -123,7 +123,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/espeon | Domar um Espeon"]
-premios = ["xp 180", "item minecraft:ender_pearl 16"]
+premios = ["xp 90", "item minecraft:ender_pearl 16"]
 icone = "soberania_companheiros:ovo_de_espeon"
 opcional = true
 
@@ -139,7 +139,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/umbreon | Domar um Umbreon"]
-premios = ["xp 180", "item minecraft:golden_carrot 32"]
+premios = ["xp 90", "item minecraft:golden_carrot 32"]
 icone = "soberania_companheiros:ovo_de_umbreon"
 opcional = true
 
@@ -155,7 +155,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/litten | Domar um Litten"]
-premios = ["xp 180", "item minecraft:magma_block 32"]
+premios = ["xp 90", "item minecraft:magma_block 32"]
 icone = "soberania_companheiros:ovo_de_litten"
 opcional = true
 
@@ -173,7 +173,7 @@ texto = [
 ]
 depende = ["conhecer", "era_2_ferro:alem_aether"]
 tarefas = ["dimensao aether:the_aether", "marcar Achei o templo"]
-premios = ["xp 240", "item tensura:full_potion 2"]
+premios = ["xp 120", "item tensura:full_potion 2"]
 icone = "minecraft:sunflower"
 era = 2
 opcional = true
@@ -191,7 +191,7 @@ texto = [
 ]
 depende = ["okami_preparo"]
 tarefas = ["avanco soberania_companheiros:vencer_okami | Vencer o Okami"]
-premios = ["xp 600", "sorteio aether_2"]
+premios = ["xp 300", "sorteio aether_2"]
 icone = "minecraft:blaze_powder"
 era = 2
 opcional = true
@@ -211,7 +211,7 @@ texto = [
 ]
 depende = ["okami_vencer"]
 tarefas = ["avanco soberania:companheiros/okami | Domesticar o Okami"]
-premios = ["xp 400", "item tensura:high_quality_magic_crystal 6"]
+premios = ["xp 200", "item tensura:high_quality_magic_crystal 6"]
 icone = "soberania_companheiros:ovo_de_okami"
 era = 2
 opcional = true

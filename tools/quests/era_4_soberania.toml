@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_3_mana:porta"]
 tarefas = ["marcar Que o reino dure"]
-premios = ["xp 800", "item minecraft:netherite_ingot 5"]
+premios = ["xp 400", "item minecraft:netherite_ingot 5"]
 
 [[q]]
 nome = "fonte_sem_fim"
@@ -39,7 +39,7 @@ texto = [
 depende = ["plantar_minerio", "simular", "escavadeira", "laser", "mineradora"]
 minimo = 2
 tarefas = ["marcar Os baús enchem sem mim"]
-premios = ["xp 1200", "item minecraft:diamond_block 6", "sorteio recursos"]
+premios = ["xp 600", "item minecraft:diamond_block 6", "sorteio recursos"]
 
 [[q]]
 nome = "sol_no_porao"
@@ -57,7 +57,7 @@ texto = [
 depende = ["fusao", "reator_reforcado"]
 minimo = 1
 tarefas = ["marcar O reator está ligado e a cidade também"]
-premios = ["xp 1200", "item mekanismgenerators:hohlraum 2", "sorteio coroa"]
+premios = ["xp 600", "item mekanismgenerators:hohlraum 2", "sorteio coroa"]
 
 [[q]]
 nome = "cem_almas"
@@ -73,7 +73,7 @@ texto = [
 ]
 depende = ["vila"]
 tarefas = ["marcar A Prefeitura conta 100 moradores"]
-premios = ["xp 1600", "ep 500", "sorteio reino_3"]
+premios = ["xp 800", "ep 500", "sorteio reino_3"]
 icone = "minecolonies:blockhuttownhall"
 
 [[q]]
@@ -93,7 +93,7 @@ texto = [
 ]
 depende = ["fonte_sem_fim", "sol_no_porao", "lua", "cem_almas"]
 tarefas = ["marcar O reino está de pé"]
-premios = ["xp 4000", "item minecraft:beacon", "sorteio coroa"]
+premios = ["xp 2000", "item minecraft:beacon", "sorteio coroa"]
 
 # ── Recursos: dois bastam ──
 [[q]]
@@ -108,7 +108,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item mysticalagriculture:infusion_altar", "item mysticalagriculture:infusion_pedestal 8"]
-premios = ["xp 800", "sorteio sementes", "item mysticalagriculture:prosperity_seed_base 8"]
+premios = ["xp 400", "sorteio sementes", "item mysticalagriculture:prosperity_seed_base 8"]
 opcional = true
 
 [[q]]
@@ -123,7 +123,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item hostilenetworks:deep_learner", "item hostilenetworks:sim_chamber"]
-premios = ["xp 800", "item hostilenetworks:prediction_matrix 48", "sorteio previsoes"]
+premios = ["xp 400", "item hostilenetworks:prediction_matrix 48", "sorteio previsoes"]
 opcional = true
 
 [[q]]
@@ -138,7 +138,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item quarryplus:quarry"]
-premios = ["xp 800", "item quarryplus:marker 4", "sorteio recursos"]
+premios = ["xp 400", "item quarryplus:marker 4", "sorteio recursos"]
 opcional = true
 
 [[q]]
@@ -154,7 +154,7 @@ texto = [
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item industrialforegoing:ore_laser_base", "item industrialforegoing:laser_drill 4"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 800", "item industrialforegoing:laser_drill 2", "sorteio recursos"]
+premios = ["xp 400", "item industrialforegoing:laser_drill 2", "sorteio recursos"]
 opcional = true
 
 [[q]]
@@ -170,7 +170,7 @@ texto = [
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item mekanism:digital_miner"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 800", "item mekanism:upgrade_speed 4", "sorteio melhoria_mek"]
+premios = ["xp 400", "item mekanism:upgrade_speed 4", "sorteio melhoria_mek"]
 opcional = true
 
 # ── Energia: um basta ──
@@ -189,7 +189,7 @@ texto = [
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item mekanismgenerators:fusion_reactor_controller"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 1200", "item mekanismgenerators:hohlraum", "sorteio mekanism_2"]
+premios = ["xp 600", "item mekanismgenerators:hohlraum", "sorteio mekanism_2"]
 opcional = true
 
 [[q]]
@@ -204,7 +204,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:coracao"]
 tarefas = ["item bigreactors:reinforced_reactorcontroller"]
-premios = ["xp 1200", "item bigreactors:yellorium_ingot 64", "sorteio powah_2"]
+premios = ["xp 600", "item bigreactors:yellorium_ingot 64", "sorteio powah_2"]
 opcional = true
 
 # ── Estrelas ──
@@ -220,7 +220,7 @@ texto = [
 ]
 depende = ["soberania"]
 tarefas = ["avanco ad_astra:tier_1_rocket", "avanco ad_astra:astronaut | Vestir o traje espacial"]
-premios = ["xp 800", "item ad_astra:steel_plate 32", "sorteio espaco_1"]
+premios = ["xp 400", "item ad_astra:steel_plate 32", "sorteio espaco_1"]
 icone = "ad_astra:tier_1_rocket"
 
 [[q]]
@@ -236,7 +236,7 @@ texto = [
 ]
 depende = ["foguete"]
 tarefas = ["avanco ad_astra:moon"]
-premios = ["xp 1200", "item ad_astra:desh_ingot 16", "sorteio espaco_1"]
+premios = ["xp 600", "item ad_astra:desh_ingot 16", "sorteio espaco_1"]
 icone = "ad_astra:launch_pad"
 
 [[q]]
@@ -251,7 +251,7 @@ texto = [
 ]
 depende = ["lua"]
 tarefas = ["avanco ad_astra:oxygen_distributor"]
-premios = ["xp 1000", "item ad_astra:etrionic_capacitor", "sorteio espaco_1"]
+premios = ["xp 500", "item ad_astra:etrionic_capacitor", "sorteio espaco_1"]
 icone = "ad_astra:oxygen_distributor"
 opcional = true
 
@@ -267,7 +267,7 @@ texto = [
 ]
 depende = ["ar_de_casa"]
 tarefas = ["avanco ad_astra:mars"]
-premios = ["xp 1200", "item ad_astra:ostrum_ingot 16", "sorteio espaco_2"]
+premios = ["xp 600", "item ad_astra:ostrum_ingot 16", "sorteio espaco_2"]
 icone = "minecraft:red_sandstone"
 opcional = true
 
@@ -284,7 +284,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:cidade"]
 tarefas = ["marcar A universidade terminou a Vila"]
-premios = ["xp 800", "item tensura:gold_coin 4"]
+premios = ["xp 400", "item tensura:gold_coin 4"]
 icone = "minecolonies:blockhutuniversity"
 
 [[q]]
@@ -299,7 +299,7 @@ texto = [
 ]
 depende = ["cem_almas"]
 tarefas = ["avanco minecolonies:military/army_80"]
-premios = ["xp 1600", "item minecolonies:ancienttome 12", "sorteio reino_3"]
+premios = ["xp 800", "item minecolonies:ancienttome 12", "sorteio reino_3"]
 icone = "minecolonies:banner_rally_guards"
 opcional = true
 
@@ -315,7 +315,7 @@ texto = [
 ]
 depende = ["cem_almas"]
 tarefas = ["marcar A universidade terminou a Cidade"]
-premios = ["xp 1200", "item tensura:gold_coin 8", "sorteio reino_3"]
+premios = ["xp 600", "item tensura:gold_coin 8", "sorteio reino_3"]
 icone = "minecolonies:blockhutuniversity"
 opcional = true
 
@@ -332,7 +332,7 @@ texto = [
 ]
 depende = ["soberania", "ars_nouveau:arquimago"]
 tarefas = ["item ars_nouveau:archmage_spell_book"]
-premios = ["xp 1200", "item ars_nouveau:source_gem_block 12", "sorteio ars_2"]
+premios = ["xp 600", "item ars_nouveau:source_gem_block 12", "sorteio ars_2"]
 opcional = true
 
 [[q]]
@@ -347,7 +347,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:dragao"]
 tarefas = ["item draconicevolution:crafting_core", "item draconicevolution:basic_crafting_injector 4"]
-premios = ["xp 1200", "item draconicevolution:draconium_ingot 16", "sorteio draconico"]
+premios = ["xp 600", "item draconicevolution:draconium_ingot 16", "sorteio draconico"]
 opcional = true
 
 [[q]]
@@ -362,7 +362,7 @@ texto = [
 ]
 depende = ["draconico"]
 tarefas = ["item draconicevolution:awakened_draconium_block"]
-premios = ["xp 1600", "item draconicevolution:dragon_heart", "sorteio draconico"]
+premios = ["xp 800", "item draconicevolution:dragon_heart", "sorteio draconico"]
 opcional = true
 
 [[q]]
@@ -378,7 +378,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:dois_gigantes"]
 tarefas = ["avanco cataclysm:kill_all_bosses | Derrotar todos os chefes do Cataclysm"]
-premios = ["xp 2400", "ep 1000", "sorteio cataclysm_2"]
+premios = ["xp 1200", "ep 1000", "sorteio cataclysm_2"]
 icone = "minecraft:netherite_sword"
 opcional = true
 
@@ -394,6 +394,6 @@ texto = [
 ]
 depende = ["soberania"]
 tarefas = ["avanco tensura:s_rank | Alcançar 400.000 EP"]
-premios = ["xp 2000", "item tensura:revival_elixir 2", "sorteio tensura_4"]
+premios = ["xp 1000", "item tensura:revival_elixir 2", "sorteio tensura_4"]
 icone = "minecraft:dragon_breath"
 opcional = true

@@ -24,7 +24,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item pneumaticcraft:ingot_iron_compressed 32"]
 sem_receita = "ferro no chão perto de uma explosão"
-premios = ["xp 200", "item pneumaticcraft:compressed_iron_block 6"]
+premios = ["xp 100", "item pneumaticcraft:compressed_iron_block 6"]
 
 [[q]]
 nome = "compressor"
@@ -41,7 +41,7 @@ texto = [
 depende = ["explosao"]
 tarefas = ["item pneumaticcraft:air_compressor", "item pneumaticcraft:pressure_tube 8", "item pneumaticcraft:safety_tube_module"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 240", "item pneumaticcraft:pressure_tube 16"]
+premios = ["xp 120", "item pneumaticcraft:pressure_tube 16"]
 
 [[q]]
 nome = "camara"
@@ -56,7 +56,7 @@ texto = [
 ]
 depende = ["compressor", "era_2_ferro:peca_de_mestre"]
 tarefas = ["avanco pneumaticcraft:pressure_chamber | Montar uma Câmara de Pressão"]
-premios = ["xp 500", "item pneumaticcraft:pressure_chamber_glass 16", "sorteio pneumatic_1"]
+premios = ["xp 250", "item pneumaticcraft:pressure_chamber_glass 16", "sorteio pneumatic_1"]
 icone = "pneumaticcraft:pressure_chamber_valve"
 
 [[q]]
@@ -72,7 +72,7 @@ texto = [
 depende = ["compressor"]
 tarefas = ["item pneumaticcraft:charging_station", "avanco pneumaticcraft:pneumatic_wrench_charged | Carregar a Chave Inglesa Pneumática"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 240", "item pneumaticcraft:air_canister 2"]
+premios = ["xp 120", "item pneumaticcraft:air_canister 2"]
 icone = "pneumaticcraft:pneumatic_wrench"
 
 [[q]]
@@ -88,7 +88,7 @@ texto = [
 depende = ["circuito"]
 tarefas = ["item pneumaticcraft:flux_compressor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item pneumaticcraft:volume_upgrade 4"]
+premios = ["xp 200", "item pneumaticcraft:volume_upgrade 4"]
 
 # ── Petróleo ──
 [[q]]
@@ -103,7 +103,7 @@ texto = [
 ]
 depende = ["compressor"]
 tarefas = ["avanco pneumaticcraft:oil_bucket | Encher um balde de petróleo"]
-premios = ["xp 240", "item pneumaticcraft:large_tank"]
+premios = ["xp 120", "item pneumaticcraft:large_tank"]
 icone = "pneumaticcraft:gas_lift"
 
 [[q]]
@@ -118,7 +118,7 @@ texto = [
 ]
 depende = ["petroleo"]
 tarefas = ["avanco pneumaticcraft:refinery | Montar uma Refinaria"]
-premios = ["xp 300", "item pneumaticcraft:refinery_output 2"]
+premios = ["xp 150", "item pneumaticcraft:refinery_output 2"]
 icone = "pneumaticcraft:refinery"
 
 [[q]]
@@ -134,7 +134,7 @@ texto = [
 depende = ["refinaria"]
 tarefas = ["item pneumaticcraft:thermopneumatic_processing_plant", "avanco pneumaticcraft:plastic | Fazer plástico"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 300", "item pneumaticcraft:plastic 32", "sorteio pneumatic_1"]
+premios = ["xp 150", "item pneumaticcraft:plastic 32", "sorteio pneumatic_1"]
 icone = "pneumaticcraft:plastic"
 
 [[q]]
@@ -149,7 +149,7 @@ texto = [
 ]
 depende = ["plastico"]
 tarefas = ["item pneumaticcraft:speed_upgrade 4"]
-premios = ["xp 300", "sorteio pneumatic_melhoria"]
+premios = ["xp 150", "sorteio pneumatic_melhoria"]
 opcional = true
 
 # ── Circuito ──
@@ -167,7 +167,7 @@ texto = [
 depende = ["plastico", "carga"]
 tarefas = ["item pneumaticcraft:amadron_tablet", "item pneumaticcraft:pcb_blueprint"]
 sem_receita = "comprado pelo Tablet Amadron"
-premios = ["xp 400", "item minecraft:emerald_block 3", "sorteio pneumatic_1"]
+premios = ["xp 200", "item minecraft:emerald_block 3", "sorteio pneumatic_1"]
 
 [[q]]
 nome = "luz_uv"
@@ -182,7 +182,7 @@ texto = [
 depende = ["amadron", "camara"]
 tarefas = ["item pneumaticcraft:uv_light_box", "item pneumaticcraft:etching_tank", "item pneumaticcraft:unassembled_pcb 4"]
 sem_receita = "PCI exposta à luz UV e corroída no ácido"
-premios = ["xp 400", "item pneumaticcraft:transistor 8"]
+premios = ["xp 200", "item pneumaticcraft:transistor 8"]
 
 [[q]]
 nome = "circuito"
@@ -197,7 +197,7 @@ texto = [
 ]
 depende = ["luz_uv"]
 tarefas = ["item pneumaticcraft:printed_circuit_board 4"]
-premios = ["xp 500", "item pneumaticcraft:capacitor 12", "sorteio pneumatic_1"]
+premios = ["xp 250", "item pneumaticcraft:capacitor 12", "sorteio pneumatic_1"]
 
 [[q]]
 nome = "montagem"
@@ -212,7 +212,7 @@ texto = [
 depende = ["circuito"]
 tarefas = ["avanco pneumaticcraft:assembly_controller", "item pneumaticcraft:advanced_pressure_tube 8"]
 sem_receita = "feito na linha de montagem"
-premios = ["xp 600", "item pneumaticcraft:assembly_program_drill_laser", "sorteio pneumatic_2"]
+premios = ["xp 300", "item pneumaticcraft:assembly_program_drill_laser", "sorteio pneumatic_2"]
 icone = "pneumaticcraft:assembly_controller"
 
 # ── Drones ──
@@ -230,7 +230,7 @@ texto = [
 depende = ["camara"]
 tarefas = ["item pneumaticcraft:harvesting_drone"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 300", "sorteio pneumatic_melhoria"]
+premios = ["xp 150", "sorteio pneumatic_melhoria"]
 
 [[q]]
 nome = "logistica"
@@ -245,7 +245,7 @@ texto = [
 depende = ["drones_prontos"]
 tarefas = ["item pneumaticcraft:logistics_drone", "item pneumaticcraft:logistics_frame_requester"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item pneumaticcraft:logistics_core 6"]
+premios = ["xp 200", "item pneumaticcraft:logistics_core 6"]
 
 [[q]]
 nome = "programar"
@@ -261,7 +261,7 @@ texto = [
 depende = ["circuito", "drones_prontos"]
 tarefas = ["item pneumaticcraft:programmer", "avanco pneumaticcraft:program_drone | Programar o primeiro drone"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 800", "item pneumaticcraft:programming_puzzle 64", "sorteio pneumatic_2"]
+premios = ["xp 400", "item pneumaticcraft:programming_puzzle 64", "sorteio pneumatic_2"]
 icone = "pneumaticcraft:programmer"
 
 # ── Em campo ──
@@ -278,7 +278,7 @@ texto = [
 depende = ["plastico", "carga"]
 tarefas = ["item pneumaticcraft:jackhammer"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 300", "item pneumaticcraft:drill_bit_diamond"]
+premios = ["xp 150", "item pneumaticcraft:drill_bit_diamond"]
 opcional = true
 
 [[q]]
@@ -294,7 +294,7 @@ texto = [
 depende = ["plastico"]
 tarefas = ["item pneumaticcraft:elevator_base 2", "item pneumaticcraft:elevator_caller"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 300", "item pneumaticcraft:elevator_base 6"]
+premios = ["xp 150", "item pneumaticcraft:elevator_base 6"]
 opcional = true
 
 [[q]]
@@ -310,7 +310,7 @@ texto = [
 ]
 depende = ["circuito"]
 tarefas = ["avanco pneumaticcraft:pneumatic_armor | Vestir a Armadura Pneumática completa"]
-premios = ["xp 800", "sorteio pneumatic_melhoria", "sorteio pneumatic_2"]
+premios = ["xp 400", "sorteio pneumatic_melhoria", "sorteio pneumatic_2"]
 icone = "pneumaticcraft:pneumatic_chestplate"
 
 [[q]]
@@ -326,5 +326,5 @@ texto = [
 depende = ["plastico"]
 tarefas = ["item pneumaticcraft:sentry_turret"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item pneumaticcraft:gun_ammo_explosive 2"]
+premios = ["xp 200", "item pneumaticcraft:gun_ammo_explosive 2"]
 opcional = true

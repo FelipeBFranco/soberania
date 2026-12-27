@@ -61,7 +61,7 @@
 				{
 					id: "2300000003001001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "2300000003001002"
@@ -103,7 +103,7 @@
 				{
 					id: "2300000003020001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Cada forma quer dizer uma coisa"
@@ -137,7 +137,7 @@
 				{
 					id: "2300000003002001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003002002"
@@ -176,7 +176,7 @@
 				{
 					id: "2300000003003001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Para não esquecer no meio do caminho"
@@ -208,7 +208,7 @@
 				{
 					id: "2300000003004001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "2300000003004002"
@@ -245,7 +245,7 @@
 				{
 					id: "2300000003005001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003005002"
@@ -286,7 +286,7 @@
 				{
 					id: "2300000003006001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003006002"
@@ -326,7 +326,7 @@
 				{
 					id: "2300000003007001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "2300000003007002"
@@ -365,7 +365,7 @@
 				{
 					id: "2300000003008001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003008002"
@@ -402,7 +402,7 @@
 				{
 					id: "2300000003009001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Provavelmente é verdade"
@@ -438,7 +438,7 @@
 				{
 					id: "230000000301C001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "230000000301C002"
@@ -475,7 +475,7 @@
 				{
 					id: "230000000301D001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Para o que não coube no teclado"
@@ -510,7 +510,7 @@
 				{
 					id: "230000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "230000000300A002"
@@ -547,7 +547,7 @@
 				{
 					id: "230000000300B001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Do lado esquerdo, onde a mão alcança"
@@ -581,7 +581,7 @@
 				{
 					id: "230000000300C001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "230000000300C002"
@@ -620,7 +620,7 @@
 				{
 					id: "230000000300D001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "230000000300D002"
@@ -657,7 +657,7 @@
 				{
 					id: "230000000301E001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Não é defeito, é política"
@@ -675,11 +675,9 @@
 		{
 			dependencies: ["2300000001001000"]
 			description: [
-				"Ao morrer, seus itens ficam numa &bLápide&r no lugar da morte. Volte e quebre-a: tudo retorna para você."
+				"Ao morrer, seus itens ficam numa &bTumba&r trancada, que só você abre, no lugar da morte. Clique nela com o botão direito e tudo volta para você."
 				""
-				"Você também recebe um &bObituário&r, com o lugar, a dimensão e a hora. É ele que diz para onde voltar."
-				""
-				"Qualquer jogador pode quebrar a lápide de outro. Entre amigos é resgate; combine antes que vire piada."
+				"Você renasce com a &bChave do Túmulo&r: na mão, ela mostra onde a tumba está. Junte a chave com uma &bPérola de Ender&r e segure o botão direito: ela leva você até a tumba."
 				""
 				"&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"
 			]
@@ -692,7 +690,7 @@
 				{
 					id: "230000000300E001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "230000000300E002"
@@ -700,7 +698,7 @@
 					type: "item"
 				}
 			]
-			subtitle: "Tem uma lápide com o seu nome"
+			subtitle: "Tem uma tumba com o seu nome"
 			tasks: [
 				{
 					id: "230000000200E001"
@@ -726,7 +724,7 @@
 				{
 					id: "230000000300F001"
 					type: "xp"
-					xp: 160
+					xp: 80
 				}
 				{
 					id: "230000000300F002"
@@ -767,7 +765,7 @@
 				{
 					id: "2300000003010001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "2300000003010002"
@@ -804,7 +802,7 @@
 				{
 					id: "2300000003011001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "2300000003011002"
@@ -844,7 +842,7 @@
 				{
 					id: "2300000003012001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003012002"
@@ -883,7 +881,7 @@
 				{
 					id: "2300000003013001"
 					type: "xp"
-					xp: 160
+					xp: 80
 				}
 				{
 					id: "2300000003013002"
@@ -922,7 +920,7 @@
 				{
 					id: "2300000003014001"
 					type: "xp"
-					xp: 160
+					xp: 80
 				}
 				{
 					id: "2300000003014002"
@@ -957,7 +955,7 @@
 				{
 					id: "2300000003015001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003015002"
@@ -991,7 +989,7 @@
 				{
 					id: "2300000003016001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003016002"
@@ -1033,7 +1031,7 @@
 				{
 					id: "2300000003017001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003017002"
@@ -1070,7 +1068,7 @@
 				{
 					id: "230000000301F001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "230000000301F002"
@@ -1110,7 +1108,7 @@
 				{
 					id: "2300000003018001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003018002"
@@ -1147,7 +1145,7 @@
 				{
 					id: "2300000003019001"
 					type: "xp"
-					xp: 100
+					xp: 50
 				}
 				{
 					id: "2300000003019002"
@@ -1187,7 +1185,7 @@
 				{
 					id: "230000000301A001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 			]
 			subtitle: "Ele deixou um bilhete"
@@ -1219,7 +1217,7 @@
 				{
 					id: "230000000301B001"
 					type: "xp"
-					xp: 60
+					xp: 30
 				}
 				{
 					id: "230000000301B002"

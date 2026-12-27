@@ -22,7 +22,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_b"]
 tarefas = ["avanco tensura:youre_a_wizard"]
-premios = ["xp 200", "item tensura:low_arcane_potion 4"]
+premios = ["xp 100", "item tensura:low_arcane_potion 4"]
 
 [[q]]
 nome = "cajado"
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["tomo"]
 tarefas = ["avanco tensura:wanderful"]
-premios = ["xp 160", "item tensura:medium_arcane_potion 3"]
+premios = ["xp 80", "item tensura:medium_arcane_potion 3"]
 
 [[q]]
 nome = "grimorio"
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["tomo"]
 tarefas = ["avanco tensura:booked_on_magic"]
-premios = ["xp 200", "item tensura:grimoire_b"]
+premios = ["xp 100", "item tensura:grimoire_b"]
 
 [[q]]
 nome = "grimorio_a"
@@ -64,7 +64,7 @@ texto = [
 ]
 depende = ["grimorio"]
 tarefas = ["item tensura:grimoire_a"]
-premios = ["xp 400", "item tensura:medium_arcane_potion 4", "sorteio grimorios"]
+premios = ["xp 200", "item tensura:medium_arcane_potion 4", "sorteio grimorios"]
 opcional = true
 sem_receita = "cresce do Grimório (B) com EP de abates"
 
@@ -80,7 +80,7 @@ texto = [
 ]
 depende = ["tomo"]
 tarefas = ["item tensura:spellbinding_table"]
-premios = ["xp 240", "opcoes grimorios_escolha"]
+premios = ["xp 120", "opcoes grimorios_escolha"]
 
 [[q]]
 nome = "explosao"
@@ -94,7 +94,7 @@ texto = [
 ]
 depende = ["cajado"]
 tarefas = ["avanco tensura:explosion"]
-premios = ["xp 500", "item tensura:high_arcane_potion 2"]
+premios = ["xp 250", "item tensura:high_arcane_potion 2"]
 opcional = true
 
 # ── Corpo ──
@@ -110,7 +110,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_b"]
 tarefas = ["avanco tensura:forbidden_manual"]
-premios = ["xp 200", "item tensura:high_potion 4"]
+premios = ["xp 100", "item tensura:high_potion 4"]
 
 [[q]]
 nome = "boneco"
@@ -124,7 +124,7 @@ texto = [
 ]
 depende = ["manual"]
 tarefas = ["consome tensura:training_dummy 4"]
-premios = ["xp 240", "item tensura:low_magisteel_ingot 8", "sorteio tensura_1"]
+premios = ["xp 120", "item tensura:low_magisteel_ingot 8", "sorteio tensura_1"]
 sem_receita = "o Colmo vem das casas de aldeia goblin"
 
 [[q]]
@@ -141,7 +141,7 @@ texto = [
 ]
 depende = ["manual"]
 tarefas = ["habilidade tensura:poison_resistance"]
-premios = ["xp 240", "item tensura:enchanted_silver_apple", "item tensura:high_potion 4"]
+premios = ["xp 120", "item tensura:enchanted_silver_apple", "item tensura:high_potion 4"]
 icone = "minecraft:spider_eye"
 
 [[q]]
@@ -158,7 +158,7 @@ texto = [
 ]
 depende = ["veneno"]
 tarefas = ["habilidade tensura:heat_resistance"]
-premios = ["xp 300", "item tensura:fire_elemental_shard 6"]
+premios = ["xp 150", "item tensura:fire_elemental_shard 6"]
 icone = "minecraft:magma_block"
 
 # ── Domínio ──
@@ -174,7 +174,7 @@ texto = [
 ]
 depende = ["tomo", "manual"]
 tarefas = ["avanco tensura:master_skill"]
-premios = ["xp 300", "item tensura:medium_quality_magic_crystal 10"]
+premios = ["xp 150", "item tensura:medium_quality_magic_crystal 10"]
 minimo = 1
 
 [[q]]
@@ -189,7 +189,7 @@ texto = [
 ]
 depende = ["dominar"]
 tarefas = ["habilidade tensura:magic_sense"]
-premios = ["xp 300", "item tensura:high_arcane_potion 2"]
+premios = ["xp 150", "item tensura:high_arcane_potion 2"]
 icone = "minecraft:ender_eye"
 
 [[q]]
@@ -207,7 +207,7 @@ texto = [
 ]
 depende = ["dominar"]
 tarefas = ["habilidade tensura:sage"]
-premios = ["xp 500", "item tensura:high_quality_magic_crystal 4", "dadiva"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 4", "dadiva"]
 icone = "minecraft:enchanted_book"
 
 [[q]]
@@ -223,7 +223,7 @@ texto = [
 ]
 depende = ["dominar"]
 tarefas = ["avanco tensura:master_unique_skill"]
-premios = ["xp 600", "item tensura:high_quality_magic_crystal 6", "sorteio tensura_3"]
+premios = ["xp 300", "item tensura:high_quality_magic_crystal 6", "sorteio tensura_3"]
 
 # ── A farmácia do reino ──
 [[q]]
@@ -240,7 +240,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_b"]
 tarefas = ["avanco tensura:magic_seedy_place"]
-premios = ["xp 120", "item tensura:hipokute_grass 8"]
+premios = ["xp 60", "item tensura:hipokute_grass 8"]
 
 [[q]]
 nome = "flor"
@@ -254,7 +254,7 @@ texto = [
 ]
 depende = ["hipokute"]
 tarefas = ["avanco tensura:hipokute_flower"]
-premios = ["xp 200", "item tensura:magic_bottle 8"]
+premios = ["xp 100", "item tensura:magic_bottle 8"]
 
 [[q]]
 nome = "pocao"
@@ -268,4 +268,4 @@ texto = [
 ]
 depende = ["flor"]
 tarefas = ["avanco tensura:good_as_new"]
-premios = ["xp 300", "item tensura:high_potion 6"]
+premios = ["xp 150", "item tensura:high_potion 6"]

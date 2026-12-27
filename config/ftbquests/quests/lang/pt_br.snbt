@@ -3085,15 +3085,13 @@
 	quest.230000000100D000.quest_subtitle: "Alguém escreveu isto para você"
 	quest.230000000100D000.title: "Os dois livros da mochila"
 	quest.230000000100E000.quest_desc: [
-		"Ao morrer, seus itens ficam numa &bLápide&r no lugar da morte. Volte e quebre-a: tudo retorna para você."
+		"Ao morrer, seus itens ficam numa &bTumba&r trancada, que só você abre, no lugar da morte. Clique nela com o botão direito e tudo volta para você."
 		""
-		"Você também recebe um &bObituário&r, com o lugar, a dimensão e a hora. É ele que diz para onde voltar."
-		""
-		"Qualquer jogador pode quebrar a lápide de outro. Entre amigos é resgate; combine antes que vire piada."
+		"Você renasce com a &bChave do Túmulo&r: na mão, ela mostra onde a tumba está. Junte a chave com uma &bPérola de Ender&r e segure o botão direito: ela leva você até a tumba."
 		""
 		"&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"
 	]
-	quest.230000000100E000.quest_subtitle: "Tem uma lápide com o seu nome"
+	quest.230000000100E000.quest_subtitle: "Tem uma tumba com o seu nome"
 	quest.230000000100E000.title: "Morreu? Calma"
 	quest.230000000100F000.quest_desc: [
 		"Com um &bÍmã&r no inventário, os itens do chão vêm até você. A tecla &e;&r liga e desliga; no teclado brasileiro, é o &eÇ&r."

@@ -26,7 +26,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item theurgy:divination_rod_t1"]
-premios = ["xp 200", "item theurgy:alchemical_salt_mineral 8"]
+premios = ["xp 100", "item theurgy:alchemical_salt_mineral 8"]
 
 [[q]]
 nome = "braseiro"
@@ -40,7 +40,7 @@ texto = [
 ]
 depende = ["varinha"]
 tarefas = ["item theurgy:pyromantic_brazier 4"]
-premios = ["xp 200", "item minecraft:coal_block 6"]
+premios = ["xp 100", "item minecraft:coal_block 6"]
 
 [[q]]
 nome = "sal"
@@ -54,7 +54,7 @@ texto = [
 ]
 depende = ["braseiro"]
 tarefas = ["item theurgy:calcination_oven", "item theurgy:alchemical_salt_mineral 3"]
-premios = ["xp 240", "item theurgy:alchemical_salt_strata 16"]
+premios = ["xp 120", "item theurgy:alchemical_salt_strata 16"]
 
 [[q]]
 nome = "mercurio"
@@ -68,7 +68,7 @@ texto = [
 ]
 depende = ["braseiro"]
 tarefas = ["item theurgy:distiller", "item theurgy:mercury_shard 3"]
-premios = ["xp 240", "item theurgy:mercury_crystal 4"]
+premios = ["xp 120", "item theurgy:mercury_crystal 4"]
 
 [[q]]
 nome = "solvente"
@@ -83,7 +83,7 @@ texto = [
 ]
 depende = ["braseiro"]
 tarefas = ["item theurgy:sal_ammoniac_accumulator", "item theurgy:sal_ammoniac_tank"]
-premios = ["xp 240", "item theurgy:sal_ammoniac_crystal 16"]
+premios = ["xp 120", "item theurgy:sal_ammoniac_crystal 16"]
 
 [[q]]
 nome = "enxofre"
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["solvente"]
 tarefas = ["item theurgy:liquefaction_cauldron", "item theurgy:alchemical_sulfur_iron 3"]
-premios = ["xp 300", "item theurgy:divination_rod_t2"]
+premios = ["xp 150", "item theurgy:divination_rod_t2"]
 
 [[q]]
 nome = "incubadora"
@@ -114,7 +114,7 @@ texto = [
 ]
 depende = ["sal", "mercurio", "enxofre"]
 tarefas = ["item theurgy:incubator", "item theurgy:incubator_salt_vessel", "item theurgy:incubator_mercury_vessel", "item theurgy:incubator_sulfur_vessel"]
-premios = ["xp 500", "item theurgy:mercury_crystal 8", "sorteio theurgy"]
+premios = ["xp 250", "item theurgy:mercury_crystal 8", "sorteio theurgy"]
 
 [[q]]
 nome = "reformacao"
@@ -132,7 +132,7 @@ texto = [
 ]
 depende = ["incubadora"]
 tarefas = ["item theurgy:sulfuric_flux_emitter", "item theurgy:reformation_source_pedestal", "item theurgy:reformation_target_pedestal", "item theurgy:reformation_result_pedestal"]
-premios = ["xp 600", "item theurgy:divination_rod_t4", "sorteio theurgy"]
+premios = ["xp 300", "item theurgy:divination_rod_t4", "sorteio theurgy"]
 
 # ─── Forbidden & Arcanus ─────────────────────────────────────────────────────
 
@@ -151,7 +151,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item forbidden_arcanus:arcane_crystal 8", "item forbidden_arcanus:darkstone 64"]
 sem_receita = "minere no fundo do mundo"
-premios = ["xp 240", "item forbidden_arcanus:arcane_crystal_dust 16"]
+premios = ["xp 120", "item forbidden_arcanus:arcane_crystal_dust 16"]
 
 [[q]]
 nome = "mundabitur"
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["cristal_arcano"]
 tarefas = ["item forbidden_arcanus:mundabitur_dust 2"]
-premios = ["xp 240", "item forbidden_arcanus:arcane_crystal 8"]
+premios = ["xp 120", "item forbidden_arcanus:arcane_crystal 8"]
 
 [[q]]
 nome = "deorum"
@@ -179,7 +179,7 @@ texto = [
 ]
 depende = ["mundabitur"]
 tarefas = ["item forbidden_arcanus:deorum_ingot 2"]
-premios = ["xp 300", "item forbidden_arcanus:deorum_ingot 6"]
+premios = ["xp 150", "item forbidden_arcanus:deorum_ingot 6"]
 
 [[q]]
 nome = "clibano"
@@ -194,7 +194,7 @@ texto = [
 ]
 depende = ["mundabitur"]
 tarefas = ["item forbidden_arcanus:clibano_core", "marcar Acordei o Clibano"]
-premios = ["xp 400", "item forbidden_arcanus:obsidiansteel_ingot 6"]
+premios = ["xp 200", "item forbidden_arcanus:obsidiansteel_ingot 6"]
 
 [[q]]
 nome = "forja_de_hefesto"
@@ -212,7 +212,7 @@ texto = [
 ]
 depende = ["deorum"]
 tarefas = ["item forbidden_arcanus:gilded_chiseled_polished_darkstone 9", "item forbidden_arcanus:chiseled_arcane_polished_darkstone 4", "marcar Acordei a Forja de Hefesto"]
-premios = ["xp 600", "item forbidden_arcanus:rune 6", "sorteio arcanus"]
+premios = ["xp 300", "item forbidden_arcanus:rune 6", "sorteio arcanus"]
 
 [[q]]
 nome = "martelo_e_pedestais"
@@ -228,7 +228,7 @@ texto = [
 ]
 depende = ["forja_de_hefesto"]
 tarefas = ["item forbidden_arcanus:darkstone_pedestal 4", "item forbidden_arcanus:iron_blacksmith_gavel"]
-premios = ["xp 500", "item forbidden_arcanus:darkstone_pedestal 4", "sorteio arcanus"]
+premios = ["xp 250", "item forbidden_arcanus:darkstone_pedestal 4", "sorteio arcanus"]
 
 # ─── Mahou Tsukai ────────────────────────────────────────────────────────────
 
@@ -247,7 +247,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["avanco mahoutsukai:root | Desenhar um círculo de sangue"]
-premios = ["xp 200", "item mahoutsukai:powdered_iron 8"]
+premios = ["xp 100", "item mahoutsukai:powdered_iron 8"]
 
 [[q]]
 nome = "compendio"
@@ -261,7 +261,7 @@ texto = [
 ]
 depende = ["circulo_de_sangue"]
 tarefas = ["item mahoutsukai:guidebook"]
-premios = ["xp 160", "item mahoutsukai:powdered_gold 8"]
+premios = ["xp 80", "item mahoutsukai:powdered_gold 8"]
 
 [[q]]
 nome = "catalisadores"
@@ -275,7 +275,7 @@ texto = [
 ]
 depende = ["compendio"]
 tarefas = ["item mahoutsukai:hammer", "item mahoutsukai:powdered_iron 3", "item mahoutsukai:spell_cloth"]
-premios = ["xp 240", "item mahoutsukai:powdered_diamond 4"]
+premios = ["xp 120", "item mahoutsukai:powdered_diamond 4"]
 
 [[q]]
 nome = "projecao"
@@ -290,7 +290,7 @@ texto = [
 depende = ["catalisadores"]
 tarefas = ["item mahoutsukai:scroll_projection"]
 sem_receita = "tecido, círculo e três catalisadores"
-premios = ["xp 400", "sorteio mahou"]
+premios = ["xp 200", "sorteio mahou"]
 
 [[q]]
 nome = "caliburn"
@@ -308,4 +308,4 @@ texto = [
 ]
 depende = ["projecao"]
 tarefas = ["avanco mahoutsukai:sword_in_the_lake | Tirar a Caliburn do lago"]
-premios = ["xp 800", "item mahoutsukai:attuned_diamond 6", "sorteio mahou"]
+premios = ["xp 400", "item mahoutsukai:attuned_diamond 6", "sorteio mahou"]

@@ -25,13 +25,28 @@ Prefere o Prism Launcher? Importe o mesmo `.zip` lá. Alguns mods só baixam pel
 
 | Pilar | Mods principais | No livro de missões |
 |---|---|---|
-| **Evolução** | Tensura: Reincarnated e addons, Grande Sábia | Tronco 【História】: Pontos de Existência, habilidades, nomear monstros |
-| **Reino** | MineColonies, estilos (Stylecolonies, Byzantine) | Ramo [Reino]: cabanas, cidadãos, Prefeitura |
-| **Ferro** | Create, Mekanism, Applied Energistics 2, Immersive Engineering, Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech, Ad Astra | Ramo [Ferro] |
-| **Mana** | Ars Nouveau, Iron's Spells 'n Spellbooks, Occultism, Hexerei, Nature's Aura, Astral Sorcery, EvilCraft, Forbidden Arcanus | Ramo [Mana] |
-| **Mundo** | Cataclysm, YUNG's, When Dungeons Arise, Floresta do Crepúsculo, BYG, Aether, Undergarden, Eternal Starlight, Ice and Fire | Ramo [Mundo] |
+| **Evolução** | Tensura: Reincarnated e addons, Grande Sábia | Parte **Evolução**: raça, rank, nomes, guilda, poderes e o despertar |
+| **Reino** | MineColonies, estilos (Stylecolonies, Byzantine) | Parte **Reino**: a Capital, ofícios, comida, vizinhos e guerra |
+| **Ferro** | Create, Mekanism, Applied Energistics 2, Immersive Engineering, Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech, Ad Astra | Parte **Ferro**: armazém, máquinas, energia e forja |
+| **Mana** | Ars Nouveau, Iron's Spells 'n Spellbooks, Occultism, Hexerei, Nature's Aura, Astral Sorcery, EvilCraft, Forbidden Arcanus | Parte **Mana**: um capítulo por escola de magia |
+| **Mundo** | Cataclysm, YUNG's, When Dungeons Arise, Floresta do Crepúsculo, BYG, Aether, Undergarden, Eternal Starlight, Ice and Fire | Parte **Mundo**: ruínas, bichos, dragões, dimensões e grandes caçadas |
 
-Missões com **(opcional)** no nome dão recompensa mas não trancam nada. As **【Marco】** dão recompensas maiores,
+## O livro de missões
+
+A tecla **L** abre o livro. À esquerda ficam sete partes, na ordem em que você vai precisar delas: **Comece aqui**, **Eras**,
+**Evolução**, **Reino**, **Ferro**, **Mana** e **Mundo**. Siga as **Eras**, uma por vez: elas são a história. As outras partes ensinam
+cada assunto, e você abre quando uma Era pedir ou quando der vontade. Pare o mouse num capítulo e ele diz o que tem dentro.
+
+Em cada página, um quadro é um assunto. Dentro dele, siga as linhas de cima para baixo; entre quadros, a ordem é sua.
+
+| Forma | O que é |
+|---|---|
+| Engrenagem | onde o capítulo começa; a maior é onde ele termina |
+| Hexágono | marco |
+| Círculo | um passo comum |
+| Losango | opcional |
+
+Missões em losango ou com **(opcional)** no nome dão recompensa mas não trancam nada. As **【Marco】** dão recompensas maiores,
 inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade (comum, extra ou, com sorte, única).
 
 Algumas receitas foram alteradas para os pilares dependerem uns dos outros (ex.: a Prensa Mecânica leva um Cristal

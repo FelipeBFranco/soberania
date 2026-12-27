@@ -67,7 +67,7 @@ public class Vistas {
 
     // ---------- jars ----------
     static final Map<String, List<ZipFile>> JARS = new HashMap<>();
-    static File cliente, mods;
+    static File cliente, mods; static final String BRIDGE = "bridge/src/main/";
     static List<ZipFile> jars(String ns) throws IOException {
         List<ZipFile> l = JARS.get(ns);
         if (l != null) return l;
@@ -83,6 +83,7 @@ public class Vistas {
     }
     static byte[] recurso(String id, String pasta, String fim) throws IOException {
         int c = id.indexOf(':'); String ns = c < 0 ? "minecraft" : id.substring(0, c), n = id.substring(c + 1);
+        File nosso = new File(BRIDGE, "resources/assets/" + ns + "/" + pasta + n + fim); if (ns.startsWith("soberania") && nosso.exists()) return Files.readAllBytes(nosso.toPath());
         for (ZipFile z : jars(ns)) { ZipEntry e = z.getEntry("assets/" + ns + "/" + pasta + n + fim); if (e != null) return z.getInputStream(e).readAllBytes(); }
         return null;
     }
@@ -119,8 +120,8 @@ public class Vistas {
     static final Set<String> FALTA = new TreeSet<>();
 
     // ---------- modelos ----------
-    static final class Face { double[] o, u, v, n; double u0, v0, uu, uv, vu, vv, uu2, vv2; Tex t; int tinta = 0xFFFFFF; int lado; }
-    static final class Bloco { String nome; Map<String, String> p = new HashMap<>(); Face[] faces = {}; Face[] cubo; boolean ar, opaco, agua; int luz; }
+    static final class Face { double[] o, u, v, n; double u0, v0, uu, uv, vu, vv, uu2, vv2; Tex t; int tinta = 0xFFFFFF; int lado; boolean acesa; }
+    static final class Bloco { String nome; Map<String, String> p = new HashMap<>(); Face[] faces = {}; Face[] cubo; boolean ar, opaco, agua, pessoa; int luz; }
     record Modelo(Map<String, String> tex, List<Object> elementos) {}
     static final Map<String, Modelo> MODELOS = new HashMap<>();
     static Modelo modelo(String id) throws IOException {
@@ -183,6 +184,7 @@ public class Vistas {
                 String t = (String) f.get("texture"); for (int i = 0; i < 9 && t != null && t.startsWith("#"); i++) t = m.tex.get(t.substring(1));
                 h.t = textura(t == null ? "minecraft:block/missing" : t.contains(":") ? t : "minecraft:" + t);
                 if (f.get("tintindex") != null && num(f.get("tintindex"), -1) >= 0) h.tinta = tinta(nome);
+                h.acesa = e.get("neoforge_data") != null && num(obj(e.get("neoforge_data")).get("block_light"), 0) > 6;
                 if (h.uu2 > 0 && h.vv2 > 0) saida.add(h);
             }
         }
@@ -284,28 +286,68 @@ public class Vistas {
         if (skins != null) for (Object o : lista(d.get("BlockEntities"))) {  // moradores: a skin em um boneco parado, no lugar do marcador
             Map<String, Object> t = obj(o); String id = String.valueOf(t.get("npc")); File f = new File(skins, id + ".png"); if (!f.exists()) continue;
             int[] c = (int[]) t.get("Pos"); int giro = t.get("yaw") instanceof Integer v ? v : (int) (Math.round(Math.toDegrees(Math.atan2(Z - X / 2 - .5 - c[2], X / 2 - c[0])) - 90 + 720) + 45) / 90 * 90 % 360;
-            for (int k = 0; k < 2; k++) { Bloco b = new Bloco(); b.nome = "vistas:" + id; b.faces = boneco(id, f, giro, k * 16, t.get("yaw") != null); G[i(c[0], c[1] + k, c[2])] = (short) l.size(); l.add(b); }
+            Face[] corpo = boneco(id, f, giro, t.get("yaw") != null);        // o corpo passa da célula do marcador: as vizinhas vazias também o mostram
+            for (int k = 0; k < 27; k++) {
+                int dx = k % 3 - 1, dy = k / 9, dz = k / 3 % 3 - 1, x = c[0] + dx, y = c[1] + dy, z = c[2] + dz; if (x < 0 || z < 0 || y >= Y || x >= X || z >= Z || !l.get(G[i(x, y, z)]).ar) continue;
+                Bloco b = new Bloco(); b.nome = "vistas:" + id; b.luz = l.get(G[i(x, y, z)]).luz; b.pessoa = true; b.faces = daCelula(corpo, -dx, -dy, -dz); if (b.faces.length == 0) continue;
+                G[i(x, y, z)] = (short) l.size(); l.add(b);
+            }
         }
         P = l.toArray(Bloco[]::new); luzes();
     }
     static File skins;
-    /** Corpo do jogador (caixas do modelo, escala 15/16) com as duas camadas da skin; baixo = quanto a célula está acima dos pés. */
-    static Face[] boneco(String id, File arq, int giro, int baixo, boolean arma) throws IOException {
+    /** O corpo do jogador com as duas camadas da skin, montado com as mesmas matrizes do jogo; os guardas, na pose do GuardPose e com o fuzil na mão. */
+    static Face[] boneco(String id, File arq, int giro, boolean guarda) throws IOException {
         String tex = "vistas:npc/" + id; if (!TEX.containsKey(tex)) { BufferedImage im = ImageIO.read(arq); Tex t = new Tex(); t.w = t.h = 64; t.px = im.getRGB(0, 0, 64, 64, null, 0, 64); t.furada = true; TEX.put(tex, t); }
-        List<Object> el = new ArrayList<>(); double q = .9375;               // u v largura altura fundo x y, e a camada de cima
-        int[][] cx = {{0, 0, 8, 8, 8, 4, 24, 0}, {32, 0, 8, 8, 8, 4, 24, 1}, {16, 16, 8, 12, 4, 4, 12, 0}, {16, 32, 8, 12, 4, 4, 12, 1}, {40, 16, 4, 12, 4, 0, 12, 0}, {40, 32, 4, 12, 4, 0, 12, 1}, {32, 48, 4, 12, 4, 12, 12, 0}, {48, 48, 4, 12, 4, 12, 12, 1}, {0, 16, 4, 12, 4, 4, 0, 0}, {0, 32, 4, 12, 4, 4, 0, 1}, {16, 48, 4, 12, 4, 8, 0, 0}, {0, 48, 4, 12, 4, 8, 0, 1}};
+        // u v largura altura fundo, canto x y na parte, pivô x y, camada de cima, braço (1 direito, 2 esquerdo)
+        int[][] cx = {{0, 0, 8, 8, 8, -4, -8, 0, 0, 0, 0}, {32, 0, 8, 8, 8, -4, -8, 0, 0, 1, 0}, {16, 16, 8, 12, 4, -4, 0, 0, 0, 0, 0}, {16, 32, 8, 12, 4, -4, 0, 0, 0, 1, 0}, {40, 16, 4, 12, 4, -3, -2, -5, 2, 0, 1}, {40, 32, 4, 12, 4, -3, -2, -5, 2, 1, 1},
+            {32, 48, 4, 12, 4, -1, -2, 5, 2, 0, 2}, {48, 48, 4, 12, 4, -1, -2, 5, 2, 1, 2}, {0, 16, 4, 12, 4, -2, 0, -2, 12, 0, 0}, {0, 32, 4, 12, 4, -2, 0, -2, 12, 1, 0}, {16, 48, 4, 12, 4, -2, 0, 2, 12, 0, 0}, {0, 48, 4, 12, 4, -2, 0, 2, 12, 1, 0}};
+        double[][] mundo = mul(giro('y', 180 - giro), new double[][]{{-1, 0, 0, 0}, {0, -1, 0, 24.016}, {0, 0, 1, 0}}), braco = mul(desl(-5, 2, 0), pose("RIGHT")); List<Face> l = new ArrayList<>();
         for (int[] b : cx) {
-            double g = b[7] == 1 ? .28 : 0, u = b[0], v = b[1], w = b[2], h = b[3], p = b[4]; Map<String, Object> f = new LinkedHashMap<>();
-            f.put("south", uv(u + p, v + p, w, h)); f.put("north", uv(u + 2 * p + w, v + p, w, h)); f.put("west", uv(u, v + p, p, h)); f.put("east", uv(u + p + w, v + p, p, h)); f.put("up", uv(u + p, v, w, p)); f.put("down", uv(u + p + w, v, w, p));
-            el.add(new HashMap<>(Map.of("from", List.of(8 + (b[5] - 8 - g) * q, (b[6] - g) * q - baixo, 8 - (p / 2 + g) * q), "to", List.of(8 + (b[5] + w - 8 + g) * q, (b[6] + h + g) * q - baixo, 8 + (p / 2 + g) * q), "faces", f)));
+            double g = b[9] == 1 ? b[1] == 0 ? .5 : .25 : 0, u = b[0], v = b[1], w = b[2], h = b[3], p = b[4]; Map<String, Object> f = new LinkedHashMap<>();   // y do modelo cresce para baixo: a face "up" do cubo é a sola
+            f.put("north", uv(u + p + w, v + p + h, -w, -h)); f.put("south", uv(u + 2 * p + 2 * w, v + p + h, -w, -h)); f.put("west", uv(u + p, v + p + h, -p, -h)); f.put("east", uv(u + 2 * p + w, v + p + h, -p, -h)); f.put("down", uv(u + p, v, w, p)); f.put("up", uv(u + p + w, v, w, p));
+            double z = -p / 2; List<Face> parte = new ArrayList<>();
+            MODELOS.put("vistas:b", new Modelo(Map.of("t", tex), List.of(new HashMap<>(Map.of("from", List.of(b[5] - g, b[6] - g, z - g), "to", List.of(b[5] + w + g, b[6] + h + g, z + p + g), "faces", f))))); montar(parte, "vistas:b", 0, 0, "");
+            double[][] m = desl(b[7], b[8], 0); if (guarda && b[10] > 0) m = mul(m, pose(b[10] == 1 ? "RIGHT" : "LEFT")); girar(parte, mul(mundo, m)); l.addAll(parte);
         }
-        List<Face> l = new ArrayList<>(); MODELOS.put("vistas:b", new Modelo(Map.of("t", tex), el)); montar(l, "vistas:b", 0, giro, "");
-        if (arma) {
-            List<Object> a = new ArrayList<>(); double[][] v = {{1.5, 4, 11, 2.3, 27, 11.8}, {.2, 27, 11, 3.6, 27.8, 11.8}, {.2, 27.8, 11, .9, 30.5, 11.8}, {1.5, 27.8, 11, 2.3, 31.8, 11.8}, {2.9, 27.8, 11, 3.6, 30.5, 11.8}};
-            for (double[] b : v) { Map<String, Object> f = new LinkedHashMap<>(); for (String n : LADOS) f.put(n, new HashMap<>(Map.of("texture", "#t", "uv", List.of(4., 4., 6., 12.)))); a.add(new HashMap<>(Map.of("from", List.of(b[0], b[1] - baixo, b[2]), "to", List.of(b[3], b[4] - baixo, b[5]), "faces", f))); }
-            MODELOS.put("vistas:b", new Modelo(Map.of("t", "minecraft:block/prismarine_bricks"), a)); montar(l, "vistas:b", 0, giro, "");
-        }
+        if (guarda) { List<Face> a = new ArrayList<>(); montar(a, FUZIL, 0, 0, ""); girar(a, mul(mul(mundo, mul(braco, mul(giro('x', -90), mul(giro('y', 180), desl(1, 2, -10))))), mostrar("thirdperson_righthand"))); l.addAll(a); }
+        for (Face f : l) { f.o = new double[]{f.o[0] + .5, f.o[1], f.o[2] + .5}; }
         return l.toArray(Face[]::new);
+    }
+    static boolean campo = true; static final String FUZIL = "soberania:item/fuzil_arcano";
+    static double[][] pose(String lado) throws IOException {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile(lado + "_ARM = \\{([^}]*)}").matcher(Files.readString(Path.of(BRIDGE, "java/io/github/felipebfranco/soberania/bridge/client/GuardPose.java"))); m.find();
+        String[] q = m.group(1).replace("F", "").split(","); return mul(giro('z', Double.parseDouble(q[2].trim())), mul(giro('y', Double.parseDouble(q[1].trim())), giro('x', Double.parseDouble(q[0].trim()))));
+    }
+    /** A transformação "display" do modelo, como o ItemTransform do jogo. */
+    static double[][] mostrar(String onde) throws IOException {
+        Map<String, Object> d = obj(obj(json(FUZIL, "models/").get("display")).get(onde)); double[] g = v3(d.get("rotation")), t = v3(d.get("translation")), e = v3(d.get("scale"));
+        return mul(desl(t[0], t[1], t[2]), mul(giro('x', g[0]), mul(giro('y', g[1]), mul(giro('z', g[2]), mul(new double[][]{{e[0], 0, 0, 0}, {0, e[1], 0, 0}, {0, 0, e[2], 0}}, desl(-8, -8, -8))))));
+    }
+    static double[][] desl(double x, double y, double z) { return new double[][]{{1, 0, 0, x}, {0, 1, 0, y}, {0, 0, 1, z}}; }
+    static double[][] giro(char e, double g) {
+        double s = Math.sin(Math.toRadians(g)), c = Math.cos(Math.toRadians(g)); return e == 'x' ? new double[][]{{1, 0, 0, 0}, {0, c, -s, 0}, {0, s, c, 0}} : e == 'y' ? new double[][]{{c, 0, s, 0}, {0, 1, 0, 0}, {-s, 0, c, 0}} : new double[][]{{c, -s, 0, 0}, {s, c, 0, 0}, {0, 0, 1, 0}};
+    }
+    static double[][] mul(double[][] a, double[][] b) { double[][] r = new double[3][4]; for (int i = 0; i < 3; i++) for (int j = 0; j < 4; j++) r[i][j] = a[i][0] * b[0][j] + a[i][1] * b[1][j] + a[i][2] * b[2][j] + (j == 3 ? a[i][3] : 0); return r; }
+    /** Leva as faces (em blocos) por uma matriz em pixels e refaz a normal, que aponta para fora do corpo. */
+    static void girar(List<Face> l, double[][] m) {
+        for (Face f : l) {
+            double[][] v = {f.o, f.u, f.v, f.n}, r = new double[4][3]; for (int k = 0; k < 4; k++) for (int i = 0; i < 3; i++) r[k][i] = m[i][0] * v[k][0] + m[i][1] * v[k][1] + m[i][2] * v[k][2] + (k == 0 ? m[i][3] / 16 : 0);
+            f.o = r[0]; f.u = r[1]; f.v = r[2]; f.n = norma(r[3]); f.uu2 = ponto(f.u, f.u); f.vv2 = ponto(f.v, f.v); f.lado = Math.abs(f.n[1]) > .7 ? f.n[1] > 0 ? 1 : 0 : Math.abs(f.n[2]) > Math.abs(f.n[0]) ? f.n[2] < 0 ? 2 : 3 : f.n[0] < 0 ? 4 : 5;
+        }
+    }
+    /** Um corpo maior que a célula é repartido: cada célula guarda só as faces que passam por ela. */
+    static Face[] daCelula(Face[] corpo, double x, double y, double z) {
+        return Arrays.stream(corpo).map(f -> mover(f, x, y, z)).filter(f -> { for (int k = 0; k < 3; k++) if (f.o[k] + Math.min(0, f.u[k]) + Math.min(0, f.v[k]) > 1.001 || f.o[k] + Math.max(0, f.u[k]) + Math.max(0, f.v[k]) < -.001) return false; return true; }).toArray(Face[]::new);
+    }
+    static Face mover(Face f, double x, double y, double z) {
+        Face n = new Face(); n.o = new double[]{f.o[0] + x, f.o[1] + y, f.o[2] + z}; n.u = f.u; n.v = f.v; n.n = f.n; n.u0 = f.u0; n.v0 = f.v0; n.uu = f.uu; n.uv = f.uv; n.vu = f.vu; n.vv = f.vv; n.uu2 = f.uu2; n.vv2 = f.vv2; n.t = f.t; n.tinta = f.tinta; n.lado = f.lado; n.acesa = f.acesa; return n;
+    }
+    /** Só o fuzil, parado no ar e no tamanho do modelo (3 blocos), para olhar de perto. */
+    static void soFuzil() throws IOException {
+        X = Y = Z = 9; chao = 0; campo = false; G = new short[X * Y * Z]; Bloco ar = new Bloco(); ar.nome = "minecraft:air"; ar.ar = true; List<Bloco> l = new ArrayList<>(List.of(ar)); List<Face> a = new ArrayList<>(); montar(a, FUZIL, 0, 0, "");
+        for (int x = 2; x < 7; x++) for (int y = 2; y < 7; y++) for (int z = 2; z < 7; z++) { Bloco b = new Bloco(); b.nome = "vistas:fuzil"; b.pessoa = true; b.faces = daCelula(a.toArray(Face[]::new), 4 - x, 4 - y, 4 - z); G[i(x, y, z)] = (short) l.size(); l.add(b); }
+        P = l.toArray(Bloco[]::new); luzes();
     }
     static Object uv(double u, double v, double w, double h) { return new HashMap<>(Map.of("texture", "#t", "uv", List.of(u / 4, v / 4, (u + w) / 4, (v + h) / 4))); }
     static void luzes() {
@@ -358,12 +400,12 @@ public class Vistas {
                         Face f = b.cubo[lado]; double hx = ox + dx * t, hy = oy + dy * t, hz = oz + dz * t; cor(c, b, f, x, y, z, hx, hy, hz, lado, cor);
                         s.r += cor[0] * passa; s.g += cor[1] * passa; s.b += cor[2] * passa; if (b.luz > 6) s.luz += passa * b.luz / 15; return;
                     }
-                    double feito = t - 1e-9;                              // dentro da célula, do mais perto ao mais longe
+                    double sai = Math.min(mx, Math.min(my, mz)) + 1e-9, feito = t - 1e-9;                              // dentro da célula, do mais perto ao mais longe
                     while (true) {
                         Face melhor = null; double mt = 1e18;
                         for (Face f : b.faces) {
                             double q = f.n[0] * dx + f.n[1] * dy + f.n[2] * dz; if (Math.abs(q) < 1e-9) continue;
-                            double h = (f.n[0] * (f.o[0] + x - ox) + f.n[1] * (f.o[1] + y - oy) + f.n[2] * (f.o[2] + z - oz)) / q; if (h <= feito || h >= mt) continue;
+                            double h = (f.n[0] * (f.o[0] + x - ox) + f.n[1] * (f.o[1] + y - oy) + f.n[2] * (f.o[2] + z - oz)) / q; if (h <= feito || h >= mt || b.pessoa && h > sai) continue;
                             double px = ox + dx * h - x - f.o[0], py = oy + dy * h - y - f.o[1], pz = oz + dz * h - z - f.o[2];
                             double u = (px * f.u[0] + py * f.u[1] + pz * f.u[2]) / f.uu2, v = (px * f.v[0] + py * f.v[1] + pz * f.v[2]) / f.vv2; if (u < -1e-6 || v < -1e-6 || u > 1 + 1e-6 || v > 1 + 1e-6) continue;
                             if (f.t.furada && (amostra(f, u, v) >>> 24) < 26) continue;
@@ -385,7 +427,7 @@ public class Vistas {
             }
         }
         double fr, fg, fb;
-        if (fundo && dy < 0 && oy > chao + 1) {                             // campo em volta da cidade
+        if (fundo && campo && dy < 0 && oy > chao + 1) {                             // campo em volta da cidade
             double t = (chao + .6 - oy) / dy, px = ox + dx * t, pz = oz + dz * t, n = c.perto ? Math.exp(-t / 420) : 1; int q = (int) Math.floor(px) * 73856093 ^ (int) Math.floor(pz) * 19349663; double r = .94 + ((q ^ q >>> 13) & 15) / 130.;
             fr = 104 * r; fg = 148 * r; fb = 70 * r; if (c.noite) { fr *= .12; fg *= .14; fb *= .22; }
             double[] ce = ceu(c, 0); fr = fr * n + ce[0] * (1 - n); fg = fg * n + ce[1] * (1 - n); fb = fb * n + ce[2] * (1 - n);
@@ -405,17 +447,18 @@ public class Vistas {
         double px = hx - x - f.o[0], py = hy - y - f.o[1], pz = hz - z - f.o[2]; double u = (px * f.u[0] + py * f.u[1] + pz * f.u[2]) / f.uu2, v = (px * f.v[0] + py * f.v[1] + pz * f.v[2]) / f.vv2;
         int q = amostra(f, u, v); s[3] = (q >>> 24) / 255.; double r = (q >> 16 & 255) * (f.tinta >> 16 & 255) / 255., g = (q >> 8 & 255) * (f.tinta >> 8 & 255) / 255., a = (q & 255) * (f.tinta & 255) / 255.;
         // célula iluminada: a da frente se a face encosta na borda, senão a própria
-        double fx = hx - x, fy = hy - y, fz = hz - z; boolean borda = switch (l) { case 0 -> fy < .02; case 1 -> fy > .98; case 2 -> fz < .02; case 3 -> fz > .98; case 4 -> fx < .02; default -> fx > .98; };
+        double fx = hx - x, fy = hy - y, fz = hz - z; if (b.pessoa) { fx = Math.max(0, Math.min(1, fx)); fy = Math.max(0, Math.min(1, fy)); fz = Math.max(0, Math.min(1, fz)); }
+        boolean borda = !b.pessoa && switch (l) { case 0 -> fy < .02; case 1 -> fy > .98; case 2 -> fz < .02; case 3 -> fz > .98; case 4 -> fx < .02; default -> fx > .98; };
         int cx = x, cy = y, cz = z; if (borda) { cx += VIZ[l][0]; cy += VIZ[l][1]; cz += VIZ[l][2]; }
         double[] L = new double[2]; suave(cx, cy, cz, l, fx, fy, fz, L); double lb = L[0], lc = L[1];
-        if (b.luz > 6) lb = Math.max(lb, b.luz / 15. * 1.1);
+        if (b.luz > 6 && !b.pessoa) lb = Math.max(lb, b.luz / 15. * 1.1); if (f.acesa) lb = 1.1;
         double sol = 1;
         if (!c.noite) { double nl = VIZ[l][0] * c.sol[0] + VIZ[l][1] * c.sol[1] + VIZ[l][2] * c.sol[2]; sol = nl > .05 && !sombra(c, hx + VIZ[l][0] * .003, hy + VIZ[l][1] * .003, hz + VIZ[l][2] * .003, x, y, z, borda) ? 1.0 : .64; }
         double k = SOMBRA[l], dia = c.noite ? .10 : lc * sol, n = c.noite ? lc : 0, bl = Math.pow(lb, 1.5);
         double er = Math.max(dia, 0) + n * .02 + bl * (c.noite ? 1.02 : .45) * 1.0, eg = dia + n * .03 + bl * (c.noite ? .88 : .40), eb = dia + n * .09 + bl * (c.noite ? .68 : .32);
         if (!c.noite) { double cv = lb / (4 - 3 * Math.min(1, lb)), resto = 1 - dia; er = dia + resto * cv; eg = dia + resto * cv * .93; eb = dia + resto * cv * .84; }   // curva de luz do jogo: dentro de casa a lâmpada clareia
         if (!c.noite) { double m = .13; er += m; eg += m; eb += m; } else { er += .015; eg += .02; eb += .05; }
-        if (b.luz > 6) k = 1;
+        if (b.luz > 6 && !b.pessoa || f.acesa) k = 1;
         s[0] = r * Math.min(1.15, er * k); s[1] = g * Math.min(1.15, eg * k); s[2] = a * Math.min(1.15, eb * k);
     }
     /** Luz suavizada pelos quatro cantos, como a do jogo; canto tapado escurece. */
@@ -506,7 +549,7 @@ public class Vistas {
         Map<String, String> op = new HashMap<>(); List<String> pos = new ArrayList<>(); for (int k = 0; k < a.length; k++) if (a[k].startsWith("--")) op.put(a[k].substring(2), a[++k]); else pos.add(a[k]);
         cliente = new File(op.getOrDefault("cliente", System.getProperty("user.home") + "/Documents/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar")); mods = new File(op.getOrDefault("mods", "tools/teste/servidor/mods"));
         for (String l : Files.readAllLines(Path.of(op.getOrDefault("luzes", "tools/capital/luzes.txt")))) { String[] q = l.trim().split("\\s+"); if (q.length == 2 && !l.startsWith("#")) LUZ.put(q[0], Integer.parseInt(q[1])); }
-        if (op.containsKey("skins")) skins = new File(op.get("skins")); chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
+        if (op.containsKey("skins")) skins = new File(op.get("skins")); chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); if (pos.get(0).equals("fuzil")) soFuzil(); else carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
         if (!FALTA.isEmpty()) System.out.println("sem desenho no jar: " + FALTA);
         Set<String> so = op.containsKey("so") ? new HashSet<>(Arrays.asList(op.get("so").split(","))) : null; new File(pos.get(1)).mkdirs();
         for (String l : Files.readAllLines(Path.of(pos.get(2)))) {

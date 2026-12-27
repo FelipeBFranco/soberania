@@ -26,9 +26,9 @@ public final class NpcRenderer extends HumanoidMobRenderer<SoberaniaNpc, PlayerM
     private final PlayerModel<SoberaniaNpc> slim;
 
     public NpcRenderer(EntityRendererProvider.Context context) {
-        super(context, new PlayerModel<>(context.bakeLayer(ModelLayers.PLAYER), false), 0.5F);
+        super(context, new GuardPose(context.bakeLayer(ModelLayers.PLAYER), false), 0.5F);
         wide = model;
-        slim = new PlayerModel<>(context.bakeLayer(ModelLayers.PLAYER_SLIM), true);
+        slim = new GuardPose(context.bakeLayer(ModelLayers.PLAYER_SLIM), true);
     }
 
     @Override

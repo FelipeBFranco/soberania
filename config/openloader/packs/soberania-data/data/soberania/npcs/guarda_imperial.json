@@ -2,7 +2,7 @@
   "name": "soberania_bridge.npc.guarda_imperial.nome",
   "skin": "guarda_imperial",
   "hand": {
-    "id": "minecraft:trident",
+    "id": "soberania:fuzil_arcano",
     "count": 1
   },
   "dialogue": {

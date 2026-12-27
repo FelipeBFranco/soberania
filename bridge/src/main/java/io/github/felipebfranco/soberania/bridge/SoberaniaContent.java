@@ -35,6 +35,10 @@ public final class SoberaniaContent {
     public static final DeferredHolder<Item, NationCoin.CoinItem> NATION_COIN = ITEMS.register("moeda_de_nacao",
         () -> new NationCoin.CoinItem(new Item.Properties()));
 
+    /** What the imperial guards carry. It does not shoot, and nobody can craft it, find it or see it in a creative tab. */
+    public static final DeferredHolder<Item, Item> ARCANE_RIFLE = ITEMS.register("fuzil_arcano",
+        () -> new Item(new Item.Properties().stacksTo(1)));
+
     private static final DeferredRegister<ManasSkill> SKILLS = DeferredRegister.create(SkillAPI.getSkillRegistryKey(), "soberania");
 
     public static final DeferredHolder<ManasSkill, ShadowTamerSkill> SHADOW_TAMER = SKILLS.register("domador_das_sombras", ShadowTamerSkill::new);

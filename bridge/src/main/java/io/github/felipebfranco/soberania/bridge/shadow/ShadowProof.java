@@ -111,6 +111,8 @@ final class ShadowProof {
     /** Nobody of the legion is in the way of anybody else of it, and everybody else still is. */
     private void asAir(Mob one, Mob two) {
         Mob cow = dummy(EntityType.COW), zombie = dummy(EntityType.ZOMBIE);
+        // Arrows and blocks only find who is really there.
+        level.addFreshEntity(zombie);
         check("sombra e portador não se empurram", () -> !shoves(one, bearer) && !shoves(bearer, one));
         check("sombra e sombra não se empurram", () -> !shoves(one, two) && !shoves(two, one));
         check("sombra e os outros continuam a se empurrar", () -> shoves(one, zombie) && shoves(zombie, one) && shoves(cow, one));

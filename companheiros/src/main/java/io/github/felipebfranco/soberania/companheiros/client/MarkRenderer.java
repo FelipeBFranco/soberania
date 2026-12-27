@@ -18,7 +18,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
     private static final ResourceLocation RIM = texture("circulo"), FILL = texture("cheio"), LANE = texture("faixa"), FLAME = texture("onda");
     private static final int DANGER = 0xFF6A1E, SAFE = 0xBDF2FF;
     /** The same two, deeper: a shader pack washes out the pale ones. */
-    private static final int DANGER_DEEP = 0xFF4A08, SAFE_DEEP = 0x1E8CFF;
+    private static final int DANGER_DEEP = 0xB82A00, SAFE_DEEP = 0x1E8CFF;
     private static final int PIECES = 48;
 
     MarkRenderer(EntityRendererProvider.Context context) {

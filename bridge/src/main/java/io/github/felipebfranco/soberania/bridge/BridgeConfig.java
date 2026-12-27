@@ -10,6 +10,26 @@ public final class BridgeConfig {
         .comment("Ergue a capital no ponto de nascimento dos mundos novos. Mundos planos nunca a recebem.")
         .define("capital.erguer_em_mundos_novos", true);
 
+    public static final ModConfigSpec.BooleanValue DOOR_PAIRS = BUILDER
+        .comment("Duas portas lado a lado, com as dobradiças nas pontas, abrem e fecham juntas com um clique. Vale no mundo inteiro.")
+        .define("portas.abrem_em_par", true);
+
+    public static final ModConfigSpec.BooleanValue SIGNS = BUILDER
+        .comment("Só na tela de quem joga: os letreiros que flutuam na capital e dizem o que fica em cada lugar.")
+        .define("letreiros.ligados", true);
+
+    public static final ModConfigSpec.DoubleValue SIGNS_REACH = BUILDER
+        .comment("Só na tela de quem joga: multiplica a distância de onde os letreiros aparecem.")
+        .defineInRange("letreiros.distancia", 1.0, 0.25, 3);
+
+    public static final ModConfigSpec.DoubleValue SIGNS_SIZE = BUILDER
+        .comment("Só na tela de quem joga: multiplica o tamanho dos letreiros.")
+        .defineInRange("letreiros.tamanho", 1.0, 0.5, 2);
+
+    public static final ModConfigSpec.BooleanValue SIGNS_IN_PHOTOS = BUILDER
+        .comment("Só na tela de quem joga: os letreiros continuam na tela quando a interface é escondida com F1, para saírem na foto.")
+        .define("letreiros.aparecem_com_f1", false);
+
     public static final ModConfigSpec.BooleanValue BARRIER = BUILDER
         .comment("Barreira em volta da capital: criatura maligna que encosta nela é vaporizada, sem deixar nada. As listas são as tags de criatura soberania_bridge:barreira_vaporiza e soberania_bridge:barreira_ignora.")
         .define("barreira.ligada", true);

@@ -279,7 +279,10 @@ def academia(m, por):
     for z in (4, 12, 20, 28, 35): o.por(6, 17, z, corrente()); o.por(6, 16, z, LANT_P)
     lance(o, 2, 30, 1, 6, 'south', 'ars_nouveau:archwood', base='ars_nouveau:archwood_planks'); o.ar(2, 7, 28, 3, 9, 36)
     porta(o, 1, 1, 19, 'west', 'ars_nouveau:archwood', True); o.caixa(1, 3, 18, 1, 3, 21, RUNA); o.caixa(0, 4, 17, 0, 4, 22, esc(FONTEP, 'east', 'top'))
-    for z in (19, 18): o.ar(0, 1, z, 0, 2, z)
+    for v in (1, 2, 3):                                                          # o pilar da parede caía diante de uma das folhas: vira batente, um de cada lado
+        for z in (19, 20): o.por(0, v, z, AR)
+        for z in (18, 21): o.por(0, v, z, e['base'] if v < 3 else e['pilar'])
+    for z in (18, 19, 20, 21): o.b.pop((0, 0, z), None)
     por('biblioteca', o, 67, 25, 0, 13, 40)
     # ----- observatório -----
     x0, z0, r = 34, 33, 8; an = set(anel(x0, z0, r)); H = 27
@@ -424,7 +427,11 @@ def guilda(m, por):
             dx = DIR[f][0]; o.caixa(min(x, x - dx * 3), y + 1, z - 1, max(x, x - dx * 3), y + 3, z + 1, PERGM); o.por(x, y + 2, z, JOURO)
             for k in range(-1, 5): o.por(x - dx * k, y + 4, z - 1, esc('deepslate_tile', 'south')); o.por(x - dx * k, y + 4, z + 1, esc('deepslate_tile', 'north')); o.por(x - dx * k, y + 4, z, 'deepslate_tiles'); o.por(x - dx * k, y + 5, z, laje(OCRE))
     xm = (a + b) // 2
-    porta(o, xm, 1, d, 'south', 'forbidden_arcanus:deorum', True); o.caixa(xm - 1, 3, d, xm + 2, 3, d, LATAO)
+    porta(o, xm, 1, d, 'south', 'create:brass', True); o.caixa(xm - 1, 3, d, xm + 2, 3, d, LATAO)
+    for v in range(1, 5):                                                        # idem: o pilar vira batente, um de cada lado do par
+        for x in (xm, xm + 1): o.por(x, v, d + 1, AR)
+        for x in (xm - 1, xm + 2): o.por(x, v, d + 1, e['base'] if v < 3 else e['pilar'])
+    for x in (xm - 1, xm, xm + 1, xm + 2): o.b.pop((x, 0, d + 1), None)
     for x in range(xm - 3, xm + 5): o.por(x, 5, d + 2, laje('dark_oak', 'bottom')); o.por(x, 5, d + 1, laje('dark_oak', 'bottom')); 
     for x in (xm - 3, xm + 4): 
         for v in range(1, 5): o.por(x, v, d + 2, 'stripped_dark_oak_log[axis=y]')
@@ -483,7 +490,7 @@ def taverna(m, por):
         for v in range(1, 6): o.por(x, v, d + 3, 'stripped_dark_oak_log[axis=y]')
         o.por(x, 5, d + 2, LANT_P)
     for v in (7, 8): o.por(17, v, d, AR)
-    porta(o, 17, 7, d, 'south', 'spruce')
+    porta(o, 17, 7, d, 'south', 'spruce'); o.ar(17, 8, d + 1, 17, 9, d + 1)     # o pilar de cima não desce até a cabeça de quem sai
     # salão: balcão, barris de cobre, lareira, mesas
     for z in range(4, 14): o.por(6, 1, z, 'dark_oak_planks' if z % 2 else 'stripped_spruce_log[axis=y]'); 
     for z in (5, 8, 11): o.por(6, 2, z, [vela('yellow', 2), 'potted_dandelion', LANT][z % 3])
@@ -557,7 +564,7 @@ def alquimista(m, por):
                 bd = x in (x0, x1) or z in (156, 165); m.por(x, 0, z, 'polished_deepslate' if bd else 'moss_block' if x not in (x0 + 5, x0 + 6) else PERGP); 
                 for y in (1, 2, 3): m.por(x, y, z, (PERGP if y == 1 else OCRE if (x - x0) % 11 == 0 and (z - 156) % 9 == 0 else 'create:framed_glass') if bd else AR)
                 if not bd and x not in (x0 + 5, x0 + 6): m.por(x, 1, z, mistura([('allium', 3), ('blue_orchid', 3), ('fern', 3), ('lily_of_the_valley', 2), ('red_mushroom', 0), ('pink_tulip', 2)], x, 1, z))
-        abobada(m, x0, 156, x1, 165, 4, 4, 'create:framed_glass', COBRE, 'z', 3); porta(m, x0 + 5, 1, 156, 'north', 'create:framed_glass', True); m.por(x0 + 5, 3, 156, OCRE); m.por(x0 + 4, 3, 156, OCRE); m.por(x0 + 5, 7, 160, LANT_P)
+        abobada(m, x0, 156, x1, 165, 4, 4, 'create:framed_glass', COBRE, 'z', 3); porta(m, x0 + 6, 1, 156, 'north', 'create:framed_glass', True); m.por(x0 + 6, 3, 156, OCRE); m.por(x0 + 5, 3, 156, OCRE); m.por(x0 + 5, 7, 160, LANT_P)
 def dirigivel(m):
     """Mastro de atracação e o dirigível do império."""
     cx, cz = 222, 158; T = 31
@@ -698,7 +705,7 @@ def casa(w, d, alt, est, telh, extra=(), seed=0, topo=None):
     o = Obra(); e = dict(CASAS[est]); a, b, c, dd = 2, w + 1, 2, d + 1; n = max(1, round((w - 1) / e['vao'])); n += 0 if n % 2 else -1; n = max(1, n); e['vao'] = (w - 1) / n; xm = (a + b) // 2
     mad = {'perg': 'spruce', 'tijolo': 'dark_oak', 'cal': 'birch', 'cobre': 'dark_oak', 'mago': 'ars_nouveau:archwood', 'ocre': 'spruce'}[est]; mt = mad if ':' not in mad else 'dark_oak'; cor = ['purple', 'orange', 'cyan', 'red', 'yellow', 'magenta', 'light_blue'][seed % 7]
     pl = 'ars_nouveau:archwood_planks' if est == 'mago' else mad + '_planks'; y = predio(o, a, c, b, dd, alt, e, pl, 1, pular={('south', 0): (n // 2,)}, soalho=pl)
-    pt = {'perg': 'spruce', 'tijolo': 'create:andesite', 'cal': 'create:copper', 'cobre': 'create:brass', 'mago': 'ars_nouveau:archwood', 'ocre': 'forbidden_arcanus:deorum'}[est]; porta(o, xm, 1, dd, 'south', pt); o.por(xm, 3, dd, OCRE)
+    pt = {'perg': 'spruce', 'tijolo': 'create:andesite', 'cal': 'create:copper', 'cobre': 'create:brass', 'mago': 'ars_nouveau:archwood', 'ocre': 'create:brass'}[est]; porta(o, xm, 1, dd, 'south', pt); o.por(xm, 3, dd, OCRE)
     for x in (xm - 1, xm, xm + 1): o.por(x, 4, dd + 1, laje(e['cornija'], 'bottom'))
     o.se(xm - 1, 3, dd + 1, LANT_P); mtel = topo or 'deepslate_tile'; ot = e['parede']; ye = y
     if telh == 'aguas': ye = duas_aguas(o, a, c, b, dd, y, mtel, 'x', 1, 1, ot, OCRE)
@@ -725,6 +732,7 @@ def casa(w, d, alt, est, telh, extra=(), seed=0, topo=None):
         v = alt[0]; 
         for x in range(xm - 2, xm + 3): o.por(x, v, dd + 1, 'polished_deepslate'); o.por(x, v, dd + 2, esc('polished_deepslate', 'north', 'top')); o.por(x, v + 1, dd + 2, GLATAO); o.por(x, 4, dd + 1, AR) if v != 4 else None
         for x in (xm - 2, xm + 2): o.por(x, v + 1, dd + 1, GLATAO)
+        o.ar(xm - 1, v + 1, dd + 1, xm + 1, v + 1, dd + 1)                       # sem o peitoril das janelas no chão da varanda
         [o.por(xm + k, v + q, dd, AR) for k in (0,) for q in (1, 2)]; porta(o, xm, v + 1, dd, 'south', pt); o.por(xm, v + 3, dd, ot); o.por(xm - 1, 3, dd + 1, AR); o.se(xm - 1, v - 1, dd + 1, LANT_P)
     if 'caldeira' in extra:                                                      # anexo com caldeira de cobre e canos
         x = a - 1; tubo(o, x, c + 3, 1, 1, 5, 'waxed_copper_block', False); o.por(x, 6, c + 3, COBRE); cano(o, [(x, 6, c + 3), (x, y + 1, c + 3)]); o.por(x, y + 2, c + 3, laje(eCOBRE)); o.por(x - 1, 3, c + 3, LATAO)

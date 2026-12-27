@@ -63,6 +63,8 @@ import io.github.felipebfranco.soberania.bridge.tiers.ArmorPowers;
 import io.github.felipebfranco.soberania.bridge.tiers.MagicLink;
 import io.github.felipebfranco.soberania.bridge.tiers.OreSeeding;
 import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
+import io.github.felipebfranco.soberania.bridge.tiers.MiningPowers;
+import io.github.felipebfranco.soberania.bridge.tiers.SwordPowers;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.IEventBus;
@@ -115,6 +117,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ChestCleaner.class);
         NeoForge.EVENT_BUS.register(FateCommand.class);
         NeoForge.EVENT_BUS.register(FateTome.class);
+        NeoForge.EVENT_BUS.register(MiningPowers.class);
+        NeoForge.EVENT_BUS.register(SwordPowers.class);
         NeoForge.EVENT_BUS.register(ArmorPowers.class);
         MagicLink.register();
         NeoForge.EVENT_BUS.register(OreSeeding.class);

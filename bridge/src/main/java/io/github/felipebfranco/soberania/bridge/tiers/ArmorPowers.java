@@ -289,6 +289,10 @@ public final class ArmorPowers {
         if (ArmorPower.STEADY.in(wornBy(event.getAffectedEntity()))) event.setKnockbackVelocity(Vec3.ZERO);
     }
 
+    static boolean isOwnBlow() {
+        return ours;
+    }
+
     /** A blow of a power, in the name of the player, that answers to the armor and the limits of whoever takes it. */
     static boolean strike(ServerPlayer player, LivingEntity foe, DamageSource source, float amount) {
         boolean before = ours;

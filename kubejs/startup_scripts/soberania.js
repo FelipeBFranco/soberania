@@ -40,7 +40,7 @@ StartupEvents.registry('item', event => {
 
 // Os metais do reino, do soberania_bridge (tools/gerar_niveis.py), e as fornalhas que eles abrem.
 global.metaisDoReino = [['stiflerita', 'bruta', 'allthemodium'], ['velarita', 'bruta', 'vibranium'], ['soberanio', 'bruto', 'unobtainium']].reduce((tudo, m) => tudo.concat(
-  ['minerio_de_' + m[0], m[0] + '_' + m[1], 'lingote_de_' + m[0], 'bloco_de_' + m[0], 'decreto_de_' + m[0]].concat(['espada', 'picareta', 'machado', 'pa', 'enxada', 'elmo', 'peitoral', 'calca', 'botas'].map(p => p + '_de_' + m[0])).map(i => 'soberania:' + i),
+  ['minerio_de_' + m[0], m[0] + '_' + m[1], 'lingote_de_' + m[0], 'bloco_de_' + m[0], 'decreto_de_' + m[0]].concat(['espada', 'picareta', 'machado', 'pa', 'enxada', 'paxel', 'elmo', 'peitoral', 'calca', 'botas'].map(p => p + '_de_' + m[0])).map(i => 'soberania:' + i),
   ['ironfurnaces:' + m[2] + '_furnace', 'ironfurnaces:upgrade_' + m[2]]), []).concat(['soberania:liga_da_coroa', 'soberania:cetro_da_coroa'])
 
 // Aba própria no criativo, na ordem em que os itens aparecem numa partida.

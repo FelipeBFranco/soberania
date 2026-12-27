@@ -2,14 +2,20 @@ package io.github.felipebfranco.soberania.bridge.tiers;
 
 import com.mojang.serialization.Codec;
 import java.util.EnumMap;
+import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
+import javax.annotation.Nullable;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.AxeItem;
@@ -24,6 +30,7 @@ import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.component.Unbreakable;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -46,6 +53,18 @@ public final class TierContent {
     /** Saved with the chunk: the last round of veins it was given. */
     static final DeferredHolder<AttachmentType<?>, AttachmentType<Integer>> VEINS = ATTACHMENTS.register("veios", () -> AttachmentType.builder(() -> 0).serialize(Codec.INT).build());
 
+    private static final DeferredRegister<DataComponentType<?>> COMPONENTS = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, NAMESPACE);
+    /** On a tool, one bit for each power its owner turned off: see {@link ToolMode}. */
+    static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> OFF = COMPONENTS.register("poderes_desligados", () -> DataComponentType.<Integer>builder().persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT).build());
+
+    private static final DeferredRegister<RecipeSerializer<?>> RECIPES = DeferredRegister.create(Registries.RECIPE_SERIALIZER, NAMESPACE);
+    static final DeferredHolder<RecipeSerializer<?>, PaxelRecipe.Serializer> PAXEL_RECIPE = RECIPES.register("paxel", PaxelRecipe.Serializer::new);
+
+    private static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, NAMESPACE);
+    public static final DeferredHolder<EntityType<?>, EntityType<MetalEffect>> EFFECT = ENTITIES.register("efeito_de_metal",
+        () -> EntityType.Builder.<MetalEffect>of(MetalEffect::new, MobCategory.MISC).sized(0.5F, 0.5F).clientTrackingRange(4).updateInterval(20).noSave().noSummon().fireImmune().build("soberania:efeito_de_metal"));
+
+    private static final Map<Item, RoyalMetal> TOOLS = new IdentityHashMap<>();
     /** Saved with the player: the gauge of the armor and how long each power still rests. */
     static final DeferredHolder<AttachmentType<?>, AttachmentType<PowerState>> POWERS = ATTACHMENTS.register("poderes_dos_metais", () -> AttachmentType.builder(() -> new PowerState()).serialize(PowerState.CODEC).copyOnDeath().build());
 
@@ -57,8 +76,8 @@ public final class TierContent {
         DeferredHolder<Item, Item> alloy = ITEMS.register("liga_da_coroa", () -> new Item(precious()));
         ITEMS.register("cetro_da_coroa", () -> {
             Tier tier = tier(RoyalMetal.CROWN, "liga_da_coroa", alloy);
-            Item.Properties properties = precious().component(DataComponents.UNBREAKABLE, new Unbreakable(true)).attributes(DiggerItem.createAttributes(tier, 3, -2.2F));
-            return new CrownTool(tier, TagKey.create(Registries.BLOCK, id("mineable/cetro_da_coroa")), properties);
+            Item.Properties properties = everlasting().attributes(DiggerItem.createAttributes(tier, 3, -2.2F));
+            return known(RoyalMetal.SOBERANIO, new ManyTool(true, tier, TagKey.create(Registries.BLOCK, id("mineable/cetro_da_coroa")), properties));
         });
     }
 
@@ -69,6 +88,9 @@ public final class TierContent {
         ITEMS.register(modBus);
         MATERIALS.register(modBus);
         ATTACHMENTS.register(modBus);
+        COMPONENTS.register(modBus);
+        RECIPES.register(modBus);
+        ENTITIES.register(modBus);
     }
 
     private static void add(RoyalMetal metal) {
@@ -85,12 +107,15 @@ public final class TierContent {
         INGOTS.put(metal, ingot);
         ITEMS.register("decreto_de_" + name, () -> new Item(precious().stacksTo(16)));
 
-        tool("espada_de_" + name, metal, (tier, item) -> new SwordItem(tier, item.attributes(SwordItem.createAttributes(tier, 3, -2.4F))));
+        tool("espada_de_" + name, metal, (tier, item) -> new RoyalSword(tier, item.attributes(SwordItem.createAttributes(tier, 3, -2.4F))));
         tool("picareta_de_" + name, metal, (tier, item) -> new PickaxeItem(tier, item.attributes(PickaxeItem.createAttributes(tier, 1, -2.8F))));
         tool("machado_de_" + name, metal, (tier, item) -> new AxeItem(tier, item.attributes(AxeItem.createAttributes(tier, 5, -3.0F))));
         tool("pa_de_" + name, metal, (tier, item) -> new ShovelItem(tier, item.attributes(ShovelItem.createAttributes(tier, 1.5F, -3.0F))));
         // A hoe hits for one, whatever it is made of.
         tool("enxada_de_" + name, metal, (tier, item) -> new HoeItem(tier, item.attributes(HoeItem.createAttributes(tier, -metal.tool.damage(), 0))));
+
+        // As strong as the axe, which is the strongest of the three it is made of.
+        tool("paxel_de_" + name, metal, (tier, item) -> new ManyTool(false, tier, TagKey.create(Registries.BLOCK, id("mineable/paxel")), item.attributes(AxeItem.createAttributes(tier, 5, -3.0F))));
 
         RoyalMetal.Armor armor = metal.armor;
         DeferredHolder<ArmorMaterial, ArmorMaterial> material = MATERIALS.register(name, () -> {
@@ -114,7 +139,18 @@ public final class TierContent {
     }
 
     private static void tool(String name, RoyalMetal metal, ToolMaker maker) {
-        ITEMS.register(name, () -> maker.make(tier(metal.tool, metal.id, INGOTS.get(metal)), lasting(metal)));
+        ITEMS.register(name, () -> known(metal, maker.make(tier(metal.tool, metal.id, INGOTS.get(metal)), everlasting())));
+    }
+
+    private static Item known(RoyalMetal metal, Item tool) {
+        TOOLS.put(tool, metal);
+        return tool;
+    }
+
+    /** The metal of a tool, or null for any other item. The Crown Scepter counts as the last one. */
+    @Nullable
+    static RoyalMetal metalOf(Item tool) {
+        return TOOLS.get(tool);
     }
 
     private static void piece(String name, RoyalMetal metal, DeferredHolder<ArmorMaterial, ArmorMaterial> material, ArmorItem.Type type) {
@@ -135,6 +171,11 @@ public final class TierContent {
     /** Lava and fire do not take it: too much work to lose. */
     private static Item.Properties precious() {
         return new Item.Properties().fireResistant().rarity(Rarity.EPIC);
+    }
+
+    /** For the tools: nothing wears them, and two of them are never melted into one. */
+    private static Item.Properties everlasting() {
+        return precious().component(DataComponents.UNBREAKABLE, new Unbreakable(true)).setNoRepair();
     }
 
     private static Item.Properties lasting(RoyalMetal metal) {

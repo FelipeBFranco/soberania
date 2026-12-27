@@ -81,7 +81,7 @@ public final class FateTome extends Item {
     /** @return the id of the skill that was given, or null when nothing was and the book is still whole */
     static String open(ServerPlayer player, ItemStack stack) {
         List<String> turnedDown = turnedDown(stack);
-        String drawn = FateDraw.draw(Fate.candidates(player, turnedDown), player.getRandom()::nextInt);
+        String drawn = FateDraw.draw(Fate.payable(player, Fate.candidates(player, turnedDown)), player.getRandom()::nextInt);
         if (drawn == null) {
             player.displayClientMessage(Component.translatable("item.soberania.grimorio_do_destino.nada").withStyle(ChatFormatting.GRAY), true);
             return null;

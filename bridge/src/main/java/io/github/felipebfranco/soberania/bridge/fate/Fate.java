@@ -99,6 +99,16 @@ final class Fate {
         return Outcome.GIVEN;
     }
 
+    /** Of the candidates, those this player can pay for right now. All of them when none can be paid, so that the refusal says what is missing. */
+    static List<String> payable(ServerPlayer player, List<String> candidates) {
+        if (!BridgeConfig.FATE_CHARGES.get()) return candidates;
+        List<String> paid = candidates.stream().filter(id -> {
+            ManasSkill skill = skill(id);
+            return skill != null && missingSoulEnergy(player, skill, new TensuraSkillInstance(skill)) == null;
+        }).toList();
+        return paid.isEmpty() ? candidates : paid;
+    }
+
     /** Mysticism asks soul energy for a unique skill. It has no API jar here, so it is read by name; null when that was not the reason or cannot be known. */
     @Nullable
     private static Component missingSoulEnergy(ServerPlayer player, ManasSkill skill, TensuraSkillInstance instance) {

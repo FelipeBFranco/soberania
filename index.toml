@@ -3106,7 +3106,7 @@ hash = "cf6220080708298e205e4ef6e6d4601cfd624d6075c3cf66cfdcd6b15bf31f1e"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/adaptabilidade.json"
-hash = "d95889b1200de4314ddfb7ef1efde82122626aa2e8d5528c9532c033f494e352"
+hash = "f62a65e3ac30747d68a037345d7e282f06cf71df0ebf37df61536877adbbc9a5"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/antigas.json"
@@ -6054,11 +6054,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "b7544605a69356acfb139f5f15aae3e5d456688454fc96ead403ad10d35814f2"
+hash = "d7c3260682cd4e5e7ee065329a53a232f44c29c7ba151ab77961fa6adcbb67a6"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "cc8b1f9f90745704aacc602b2a3eb67ab9ef2520752e9828a586654d7cee3cbf"
+hash = "53cc895de10f6f92abdbb968ae394dfb26e280e5036c8db0e7f0a7365efbba87"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"

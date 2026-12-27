@@ -133,6 +133,17 @@ def velarita():
     b = j.peca('pe', 'right_leg', B); b.caixa(-3, 2, 11, 12.5, -3.5, 3, escura, so('ftd', fpB)); b.caixa(-2, 1, 11, 12.5, -5.5, -3.5, chapa, so('fc', fp)); b.caixa(-1, 0, 10.5, 12, -7, -5.5, prata)
     c = j.peca('calcanhar', 'right_leg', B, o=(-2.5, 10, 2), g=(-46, 0, -22), fase=.8, mov='brilho', roda=45); bico(c, 1, -6, 1.5, pedra)
     j.espelhar(a, b, c)
+    # máscara do elmo: o rosto inteiro em cristal lapidado, em quilha, com moldura de prata e os olhos acesos. Fica por último para não mudar a pintura do resto
+    vidro, vidro2, fundo = lapidado(ROXO, 1.3), lapidado(ROXO, 1.3, True), lapidado(NOITE, -1.2); deita = lambda z: graus(vezes(giro(0, 15, 0), giro(0, 0, z)))   # deita: gira a peça sem sair do plano da máscara
+    a = j.peca('mascara', 'head', E, o=(0, -3, -5.9), g=(0, 15, 0))
+    a.caixa(-4.5, 0, -3.5, 3, .5, 1.5, fundo); a.caixa(-4, 0, -3.5, -1.5, -.5, 1, vidro2)                      # fundo e testa
+    a.caixa(-4, 0, .5, 3, -.5, 1, vidro); a.caixa(-3, 0, 3, 4, -.5, 1, vidro2); a.caixa(-1.5, 0, 4, 5, -.5, 1, vidro)   # do osso do rosto ao queixo
+    b = j.peca('moldura', 'head', E, o=(0, -3, -5.9), g=(0, 15, 0)); b.caixa(-5, -4, -3.5, 2.5, -1, 1.5, prata)
+    c = j.peca('queixo', 'head', E, o=(-4.3, -.9, -4.8), g=deita(-54)); c.caixa(-.5, .5, 0, 5.5, -1, 1, prata)
+    d = j.peca('faceta', 'head', E, o=(-2.3, -1.4, -5.5), g=deita(45)); d.caixa(-1, 1, -1, 1, -.5, .5, lapidado(ROXO, 2.4, True))
+    e = j.peca('olho', 'head', E, o=(-2.3, -3.6, -5.2), g=deita(14)); e.caixa(-1.5, 1.5, -.5, .5, -.5, .5, aceso(MANA))
+    j.espelhar(a, b, c, d, e)
+    p = j.peca('nariz', 'head', E, o=(0, -3, -6)); p.caixa(-.5, .5, -1.5, 5, -1, .5, prata)
     return j
 
 

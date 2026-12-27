@@ -116,6 +116,16 @@ def cristal(r, luz):
                 if v > .75 and q.A > 5: cor = tuple(round(a * .7 + b * .3) for a, b in zip(cor, tom(r, 1.5)))
                 q.brilha(i, j, cor)
     return f
+def lapidado(r, base=0, vira=False):
+    """Cristal fosco, sem luz própria: duas facetas lisas por face, partidas na diagonal, com o fio claro na quina entre elas."""
+    def f(q):
+        for j in range(q.A):
+            for i in range(q.L):
+                a = i / max(1, q.L - 1); e = (1 - a if vira else a) + j / max(1, q.A - 1) - 1; t = LUZ_DA_FACE[q.nome] + base + (.6 if e < 0 else -.9)
+                if q.L > 3 and q.A > 3 and abs(e) * min(q.L, q.A) < .6: t += 1.2
+                if j == 0: t += .7
+                q.p(i, j, tom(r, t))
+    return f
 def aceso(luz):
     """Luz pura: o fio claro ao longo do comprimento e a cor quente em volta."""
     def f(q):

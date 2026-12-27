@@ -9,8 +9,6 @@
   "abilities": [
     "tensura:cold_nullification",
     "tensura:pain_nullification",
-    "tensura:physical_attack_resistance",
-    "tensura:magic_resistance",
     "tensura:abnormal_condition_nullification"
   ],
   "spiritualHealth": 1100,

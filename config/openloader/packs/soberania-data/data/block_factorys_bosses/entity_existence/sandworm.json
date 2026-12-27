@@ -8,8 +8,6 @@
   "type": "block_factorys_bosses:sandworm",
   "abilities": [
     "tensura:heat_nullification",
-    "tensura:physical_attack_resistance",
-    "tensura:magic_resistance",
     "tensura:abnormal_condition_nullification"
   ],
   "spiritualHealth": 900,

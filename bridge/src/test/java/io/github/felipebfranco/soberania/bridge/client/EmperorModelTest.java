@@ -28,6 +28,7 @@ public final class EmperorModelTest {
 
         ModelPart armour = EmperorModel.armour().bakeRoot();
         check(armour.hasChild("corpo") && armour.getChild("cabeca").hasChild("diadema"), "the diadem follows the head");
+        check(armour.getChild("pulso").hasChild("nucleo_da_arma"), "the core of the weapon beats on its own");
         check(width(EmperorModel.person(false).bakeRoot().getChild("antebraco_d")) == 4, "wide arm");
         check(width(EmperorModel.person(true).bakeRoot().getChild("antebraco_d")) == 3, "slim arm");
         check(width(EmperorModel.person(true).bakeRoot().getChild("coxa_d")) == 4, "legs are the same on both");
@@ -47,11 +48,34 @@ public final class EmperorModelTest {
             }
         }
 
+        wheelNeverStopsNorJumps();
         NpcDefinition emperor = NpcDefinition.CODEC.parse(JsonOps.INSTANCE, JsonParser.parseString(Files.readString(Path.of(args[0])))).getOrThrow();
         check(emperor.pose() == NpcDefinition.Posture.ENTHRONED, "he sits");
         check(emperor.hand().isEmpty(), "empty hands");
         check(emperor.player().isPresent(), "he wears a player's skin");
         System.out.println("Imperador: " + checks + " verificações, todas certas.");
+    }
+
+    /** Frame by frame, over the end of a round and with a clock that has been running for weeks. */
+    private static void wheelNeverStopsNorJumps() {
+        boolean forward = true, smooth = true;
+        float most = 0;
+        for (int start : new int[]{0, WheelIdle.ROUND * 50_000}) {
+            float before = WheelIdle.angle(start, 0), glowBefore = WheelIdle.glow(start, 0);
+            for (int frame = 1; frame <= WheelIdle.ROUND * 8 + 80; frame++) {
+                int tick = start + frame / 8;
+                float angle = WheelIdle.angle(tick, frame % 8 / 8F), glow = WheelIdle.glow(tick, frame % 8 / 8F);
+                float moved = net.minecraft.util.Mth.wrapDegrees(angle - before);
+                forward &= moved > 0;
+                smooth &= moved < 0.4F && Math.abs(glow - glowBefore) < 0.02F;
+                most = Math.max(most, glow);
+                before = angle;
+                glowBefore = glow;
+            }
+        }
+        check(forward, "the wheel never stops nor turns back");
+        check(smooth, "the wheel never jumps");
+        check(most > 0.2F && most < 0.5F, "a faint glow, not " + most);
     }
 
     private static float width(ModelPart part) {

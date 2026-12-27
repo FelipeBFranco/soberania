@@ -33,6 +33,7 @@ import net.minecraft.world.item.trading.Merchant;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
 
@@ -171,6 +172,12 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     @Override
     protected EntityDimensions getDefaultDimensions(Pose pose) {
         return isEnthroned() ? SEATED : super.getDefaultDimensions(pose);
+    }
+
+    /** The seat and the weapon by its side reach farther than what can be clicked. */
+    @Override
+    public AABB getBoundingBoxForCulling() {
+        return isEnthroned() ? super.getBoundingBoxForCulling().inflate(2, 0.5, 2) : super.getBoundingBoxForCulling();
     }
 
     @Override

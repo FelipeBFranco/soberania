@@ -23,6 +23,7 @@ import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.FastColor;
 import net.minecraft.util.Mth;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 
@@ -35,7 +36,7 @@ import java.util.Objects;
 
 /**
  * The emperor on his seat: legs crossed, chin on one hand. The person is whatever skin he wears, both layers, wide or slim; the armour is only
- * laid over it, and the wheel of the dharma rests above. Shape, pose and textures come from {@code tools/capital/imperador.py}.
+ * laid over it, his weapon leans on the throne, and the wheel of the dharma turns slowly above. Shape, pose and textures come from {@code tools/capital/imperador.py}.
  * Only the head moves, and very little: the hand holds it.
  */
 final class EmperorModel {
@@ -48,13 +49,19 @@ final class EmperorModel {
     private static final ResourceLocation GLOW = texture("imperador_brilho");
     private static final String BODY = "corpo";
     private static final String HEAD = "cabeca";
+    /** The core of the weapon, whose light swells and fades. */
+    private static final String CORE = "pulso";
     private static final int SKIN_SIZE = 64;
     /** How much of a turn towards someone the head follows, and at most how far, in degrees. */
     private static final float FOLLOW = 0.12F;
     private static final float FOLLOW_MOST = 5;
+    /** One beat of the core, in ticks, and how dark it gets between beats. */
+    private static final int BEAT = 70;
+    private static final float DIMMEST = 0.25F;
 
     private final float scale = read().get("scale").getAsFloat();
     private final ModelPart armour;
+    private final ModelPart core;
     private final ModelPart wide;
     private final ModelPart slim;
     private final ModelPart head;
@@ -66,6 +73,7 @@ final class EmperorModel {
     EmperorModel(EntityRendererProvider.Context context) {
         ModelPart root = context.bakeLayer(ARMOUR);
         armour = root.getChild(BODY);
+        core = root.getChild(CORE);
         head = root.getChild(HEAD);
         headAtRest = head.storePose();
         wide = context.bakeLayer(WIDE);
@@ -94,11 +102,16 @@ final class EmperorModel {
         JsonObject file = read();
         MeshDefinition mesh = new MeshDefinition();
         PartDefinition body = mesh.getRoot().addOrReplaceChild(BODY, CubeListBuilder.create(), PartPose.ZERO);
+        PartDefinition core = mesh.getRoot().addOrReplaceChild(CORE, CubeListBuilder.create(), PartPose.ZERO);
         PartDefinition head = mesh.getRoot().addOrReplaceChild(HEAD, CubeListBuilder.create(), pose(file.getAsJsonObject("head")));
         for (JsonElement element : file.getAsJsonArray("parts")) {
             JsonObject part = element.getAsJsonObject();
-            boolean worn = part.get("group").getAsString().equals(HEAD);
-            (worn ? head : body).addOrReplaceChild(part.get("name").getAsString(), cubes(part, "boxes", false), pose(part));
+            PartDefinition group = switch (part.get("group").getAsString()) {
+                case HEAD -> head;
+                case CORE -> core;
+                default -> body;
+            };
+            group.addOrReplaceChild(part.get("name").getAsString(), cubes(part, "boxes", false), pose(part));
         }
         JsonArray size = file.getAsJsonArray("texture");
         return LayerDefinition.create(mesh, size.get(0).getAsInt(), size.get(1).getAsInt());
@@ -171,10 +184,24 @@ final class EmperorModel {
 
         wear(pose, buffers, RenderType.entityCutoutNoCull(TEXTURE), light);
         wear(pose, buffers, RenderType.eyes(GLOW), LightTexture.FULL_BRIGHT);
+        core.render(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(TEXTURE)), light, OverlayTexture.NO_OVERLAY);
+        float beat = 0.5F + 0.5F * Mth.sin(Mth.TWO_PI * (npc.tickCount % BEAT + partialTick) / BEAT);
+        // Added light is as strong as its color.
+        int strength = FastColor.as8BitChannel(DIMMEST + (1 - DIMMEST) * beat);
+        core.render(pose, buffers.getBuffer(RenderType.eyes(GLOW)), LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY,
+            FastColor.ARGB32.color(strength, strength, strength));
 
         DharmaWheelLayer.hover(pose, head, npc.tickCount + partialTick);
-        DharmaWheels.draw(wheel, pose, buffers, npc.getId(), partialTick, light, DharmaWheelLayer.LIT);
+        turnWheel(npc.tickCount, partialTick, pose, buffers, light);
         pose.popPose();
+    }
+
+    /** Only this wheel turns by itself. Those of the players are at rest until they adapt. */
+    private void turnWheel(int ticks, float partialTick, PoseStack pose, MultiBufferSource buffers, int light) {
+        float angle = WheelIdle.angle(ticks, partialTick);
+        wheel.render(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(DharmaWheels.TEXTURE)), angle, light, DharmaWheelLayer.LIT);
+        float glow = WheelIdle.glow(ticks, partialTick);
+        if (glow > 0) wheel.render(pose, buffers.getBuffer(RenderType.eyes(DharmaWheels.TEXTURE)), angle, LightTexture.FULL_BRIGHT, DharmaWheels.gold(glow));
     }
 
     private void wear(PoseStack pose, MultiBufferSource buffers, RenderType type, int light) {

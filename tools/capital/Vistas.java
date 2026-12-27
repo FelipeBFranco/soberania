@@ -288,11 +288,11 @@ public class Vistas {
             Map<String, Object> t = obj(o); String id = String.valueOf(t.get("npc")); File f = new File(skins, id + ".png"); if (!f.exists()) continue;
             int[] c = (int[]) t.get("Pos"); int giro = t.get("yaw") instanceof Integer v ? v : (int) (Math.round(Math.toDegrees(Math.atan2(Z - X / 2 - .5 - c[2], X / 2 - c[0])) - 90 + 720) + 45) / 90 * 90 % 360;
             boolean sentado = id.equals("rei"); Face[] corpo = sentado ? imperador(rei == null ? f : rei, giro) : boneco(id, f, giro, t.get("yaw") != null);
-            for (int k = 0; k < 125; k++) {                                   // o corpo passa da célula do marcador: as vizinhas também o mostram
-                int dx = k % 5 - 2, dy = k / 25, dz = k / 5 % 5 - 2, x = c[0] + dx, y = c[1] + dy, z = c[2] + dz; if (x < 0 || z < 0 || y >= Y || x >= X || z >= Z) continue;
+            for (int k = 0; k < 175; k++) {                                   // o corpo passa da célula do marcador: as vizinhas também o mostram
+                int dx = k % 7 - 3, dy = k / 35, dz = k / 7 % 5 - 2, x = c[0] + dx, y = c[1] + dy, z = c[2] + dz; if (x < 0 || z < 0 || y >= Y || x >= X || z >= Z) continue;
                 Bloco a = l.get(G[i(x, y, z)]); if (!a.ar && (!sentado || a.cubo != null || a.opaco)) continue;
                 Bloco b = new Bloco(); b.nome = "vistas:" + id; b.luz = a.luz; b.pessoa = true; b.faces = daCelula(corpo, -dx, -dy, -dz); if (b.faces.length == 0) continue;
-                if (!a.ar) { Face[] q = Arrays.copyOf(b.faces, b.faces.length + a.faces.length); System.arraycopy(a.faces, 0, q, b.faces.length, a.faces.length); b.faces = q; }
+                if (!a.ar) { if (a.luz > 7) for (Face q : a.faces) q.acesa = true; Face[] q = Arrays.copyOf(b.faces, b.faces.length + a.faces.length); System.arraycopy(a.faces, 0, q, b.faces.length, a.faces.length); b.faces = q; }
                 G[i(x, y, z)] = (short) l.size(); l.add(b);
             }
         }

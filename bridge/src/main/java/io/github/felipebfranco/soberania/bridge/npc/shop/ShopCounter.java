@@ -1,5 +1,6 @@
 package io.github.felipebfranco.soberania.bridge.npc.shop;
 
+import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.network.ShopPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcTexts;
 import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
@@ -81,7 +82,7 @@ public final class ShopCounter {
 
     private static Prices.Deal sell(ServerPlayer player, Shop shop, Shop.Good good, ShopLedger.Account account, String stall, int lots) {
         int owned = count(player, good.stack()) / good.stack().getCount();
-        Prices.Deal deal = Prices.sell(good.price(), account.sold(good.key()), good.quota(), Math.min(lots, owned), shop.purse() - account.received(stall));
+        Prices.Deal deal = Prices.sell(good.price(), account.sold(good.key()), good.quota(), Math.min(lots, owned), purse(shop) - account.received(stall));
         if (deal.lots() == 0) return deal;
         take(player, good.stack(), deal.lots() * good.stack().getCount());
         account.addSold(good.key(), deal.lots(), stall, deal.coins());
@@ -109,7 +110,12 @@ public final class ShopCounter {
         }
         int left = ShopLedger.DAY - (int) Math.floorMod(player.server.overworld().getDayTime(), (long) ShopLedger.DAY);
         PacketDistributor.sendToPlayer(player, new ShopPayload(npc.getId(), NpcTexts.name(npc.getName()), selling, sells, buys,
-            new ShopPayload.Till(shop.purse(), Math.max(0, shop.purse() - account.received(stall)), left), note, coins));
+            new ShopPayload.Till(purse(shop), Math.max(0, purse(shop) - account.received(stall)), left), note, coins));
+    }
+
+    /** What the stall pays to each player in a day, as this server set it. */
+    private static int purse(Shop shop) {
+        return (int) Math.min(Integer.MAX_VALUE, (long) shop.purse() * BridgeConfig.SHOP_PURSE.get() / 100);
     }
 
     private static long today(ServerPlayer player) {

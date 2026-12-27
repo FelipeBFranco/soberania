@@ -30,6 +30,10 @@ public final class BridgeConfig {
         .comment("Conta no chat, uma vez por dia de jogo, o que aconteceu no mundo.")
         .define("nacoes.noticias_no_chat", true);
 
+    public static final ModConfigSpec.IntValue SHOP_PURSE = BUILDER
+        .comment("Quanto os compradores da capital pagam por dia a cada jogador, em porcentagem da bolsa de cada um. Com 100, os cinco juntos pagam até 940 bronzes. 50 é a metade, 200 o dobro, 0 ninguém compra.")
+        .defineInRange("lojas.bolsa_por_cento", 100, 0, 10000);
+
     public static final ModConfigSpec.BooleanValue ADAPTATION = BUILDER
         .comment("A Adaptabilidade aprende cada tipo de ataque: o mesmo golpe repetido gira a roda e machuca cada vez menos. Desligada, vale só a regra original do mod dela.")
         .define("adaptabilidade.aprende_cada_ataque", true);

@@ -31,11 +31,14 @@ public enum Strike {
             ServerLevel level = (ServerLevel) pet.level();
             Vec3 from = pet.position(), way = target.position().subtract(from);
             ParticleOptions stone = new BlockParticleOption(ParticleTypes.BLOCK, Blocks.STONE.defaultBlockState());
+            ParticleOptions pillar = new BlockParticleOption(ParticleTypes.DUST_PILLAR, Blocks.STONE.defaultBlockState());
             int steps = Mth.clamp((int) way.length(), 2, 10);
             for (int i = 1; i <= steps; i++) {
                 Vec3 at = from.add(way.scale((double) i / steps));
                 level.sendParticles(stone, at.x, at.y + 0.4, at.z, 14, 0.2, 0.5, 0.2, 0.15);
+                level.sendParticles(pillar, at.x, at.y + 0.1, at.z, 24, 0.3, 0.05, 0.3, 0.4);
             }
+            level.sendParticles(pillar, target.getX(), target.getY() + 0.1, target.getZ(), 90, 0.9, 0.05, 0.9, 0.7);
             level.sendParticles(stone, target.getX(), target.getY() + 0.8, target.getZ(), 60, 0.9, 0.9, 0.9, 0.2);
             for (LivingEntity each : pet.foesAround(target.position(), 2.5, target)) {
                 if (hit(pet, each, 1)) each.push(0, 0.45, 0);
@@ -51,7 +54,7 @@ public enum Strike {
             for (int i = 0; i < 36; i++) {
                 Vec3 to = way.add(pet.getRandom().nextGaussian() * 0.17, pet.getRandom().nextGaussian() * 0.12, pet.getRandom().nextGaussian() * 0.17);
                 // With a count of 0 the game takes the spread as a speed.
-                level.sendParticles(ParticleTypes.FLAME, mouth.x, mouth.y, mouth.z, 0, to.x, to.y, to.z, 0.35 + pet.getRandom().nextDouble() * 0.25);
+                level.sendParticles(ParticleTypes.FLAME, mouth.x, mouth.y, mouth.z, 0, to.x, to.y, to.z, 0.7 + pet.getRandom().nextDouble() * 0.35);
             }
             for (LivingEntity each : pet.foesAround(pet.position(), reach + 1, target)) {
                 if (each != target && each.getBoundingBox().getCenter().subtract(mouth).normalize().dot(way) < 0.8) continue;
@@ -67,8 +70,9 @@ public enum Strike {
             foes.sort(Comparator.comparingDouble(each -> each == target ? -1 : each.distanceToSqr(pet)));
             if (foes.isEmpty()) return;
             LivingEntity foe = foes.get(pulse % Math.min(3, foes.size()));
-            double turn = Math.toRadians(pet.yBodyRot) + (pulse - 4) * 0.3;
-            Vec3 tail = pet.position().add(Math.sin(turn) * 1.1, 1.6, -Math.cos(turn) * 1.1);
+            // The tails open like a fan behind and above it.
+            double turn = Math.toRadians(pet.yBodyRot), fan = (pulse - 4) * 0.32, side = Math.sin(fan) * 1.3;
+            Vec3 tail = pet.position().add(Math.sin(turn) * 0.9 + Math.cos(turn) * side, 1.5 + Math.cos(fan) * 0.9, -Math.cos(turn) * 0.9 + Math.sin(turn) * side);
             line(pet, tail, foe.getBoundingBox().getCenter(), ParticleTypes.SOUL_FIRE_FLAME, 0.35);
             if (hit(pet, foe, 1F / 9)) foe.igniteForSeconds(4);
         }

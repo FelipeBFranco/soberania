@@ -17,19 +17,19 @@ import java.util.Set;
  */
 public enum Species {
     LYCANROC("lycanroc", Voice.DOG, 0.95F, 3, 8, 1.0F, 1.7F, 1.2F, 50, 4, 0.27, new Ride(0.28F, 0.92F, 1.49F, -0.13F), 1.33F, 6.21F, false, 0xD9B99B, 0x4A443E,
-        new Might(160, 12, 4, 13, 24, 9000)),
+        new Might(160, 12, 4, 18, 24, 9000)),
     ARCANINE("arcanine", Voice.DOG, 0.7F, 4, 8, 1.2F, 1.95F, 1.05F, 70, 8, 0.26, new Ride(0.26F, 0.68F, 1.54F, 0.01F), 1.18F, 6.26F, false, 0xE86F2C, 0xF6D9A8,
-        new Might(220, 16, 6, 12, 28, 10000)),
+        new Might(220, 16, 6, 16, 28, 10000)),
     NINETALES("ninetales", Voice.FOX, 0.8F, 3, 8, 0.95F, 1.95F, 1.2F, 40, 2, 0.28, new Ride(0.32F, 0.76F, 1.5F, -0.14F), 1.27F, 5.62F, false, 0xF3E27A, 0xD9602B,
-        new Might(140, 10, 4, 10, 30, 9000)),
+        new Might(140, 10, 4, 15, 30, 9000)),
     ESPEON("espeon", Voice.CAT, 1.0F, 3, 4, 0.5F, 0.9F, 0.62F, 20, 0, 0.28, null, 0.68F, 3.2F, true, 0xDB96D3, 0x2A3468,
-        new Might(100, 8, 2, 8, 22, 6000)),
+        new Might(100, 8, 2, 11, 22, 6000)),
     UMBREON("umbreon", Voice.FOX, 1.1F, 3, 4, 0.5F, 0.9F, 0.66F, 20, 0, 0.3, null, 0.72F, 3.41F, true, 0x2B2F36, 0xF7E03A,
-        new Might(130, 14, 4, 8, 16, 6000)),
+        new Might(130, 14, 4, 12, 16, 6000)),
     LITTEN("litten", Voice.CAT, 1.25F, 3, 4, 0.5F, 0.9F, 0.8F, 20, 0, 0.29, null, 0.45F, 2.27F, false, 0x2C2F38, 0xDE3B2B,
-        new Might(100, 8, 2, 8, 20, 6000)),
+        new Might(100, 8, 2, 12, 20, 6000)),
     OKAMI("okami", Voice.DOG, 0.85F, 0, 0, 0.9F, 1.7F, 1.05F, 80, 8, 0.3, null, 1.06F, 6.84F, true, 0xFBF8F1, 0xD42A1E,
-        new Might(400, 18, 8, 18, 10, 60000));
+        new Might(400, 18, 8, 24, 10, 60000));
 
     /** Movement speed (an average horse has 0.225), jump strength (an average horse has 0.7) and the seat: how high and how far forward. */
     public record Ride(float speed, float jump, float seat, float seatForward) {}

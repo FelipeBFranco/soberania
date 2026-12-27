@@ -52,6 +52,12 @@ public record BarrierBox(double minX, double minZ, double maxX, double maxZ) {
         return new Contact(fromX + dx * enter, fromY + (toY - fromY) * enter, fromZ + dz * enter, side);
     }
 
+    /** Where a shot met the barrier on its way from one point to another: on the wall, or where it is if it was fired from the inside. Null if it did not. */
+    Contact pierced(double fromX, double fromY, double fromZ, double toX, double toY, double toZ) {
+        Contact crossed = crossing(fromX, fromY, fromZ, toX, toY, toZ);
+        return crossed != null || !contains(toX, toZ) ? crossed : new Contact(toX, toY, toZ, Side.NONE);
+    }
+
     /** The closest point of the closest wall. */
     public Contact nearestWall(double x, double y, double z) {
         double inX = Math.clamp(x, minX, maxX), inZ = Math.clamp(z, minZ, maxZ);

@@ -36,6 +36,16 @@ final class HexCells {
         }
     }
 
+    /** How far the wave of a creature goes: always past its own ends. */
+    static double radius(double span) {
+        return Math.clamp(1.6 + span * 1.05, 3, 26);
+    }
+
+    /** How much bigger than at rest the cells of a wave are, so that there are never too many. */
+    static double scale(double radius) {
+        return Math.max(1, radius / 7);
+    }
+
     /** How lit a cell is while a wave spreads: a crest that runs outwards with a tail behind it, and dies on the way. From 0 to 1. */
     static float wave(double distance, double age, double lasts, double radius) {
         if (age < 0 || age >= lasts || distance >= radius) return 0;

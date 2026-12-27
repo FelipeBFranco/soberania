@@ -44,16 +44,16 @@ import java.util.List;
 public final class BarrierScenes {
     private static final int PURPLE = 0x9B3DFF, LILAC = 0xD9A6FF, GOLD = 0xFFD36B;
     /** The dissolving starts after a flash, and is over a little before the server takes the creature away. */
-    private static final float EATEN_FROM = 3, EATEN_UNTIL = BarrierTouchPayload.LASTS - 2;
-    private static final int WAVE = 26, RING = 14, SHOT_WAVE = 12;
+    private static final float EATEN_FROM = 4, EATEN_UNTIL = BarrierTouchPayload.LASTS - 2;
+    private static final int WAVE = 34, RING = 18, SHOT_WAVE = 12;
     /** If the server never takes it away, it goes back to normal. */
     private static final int LET_GO = BarrierTouchPayload.LASTS + 20;
     private static final int MAX = 24, MAX_WAVES = 12;
     private static final int RING_SIDES = 32;
     private static final double IDLE_FROM = 12, IDLE_RADIUS = 6;
     private static final int SOUND_EVERY = 3;
-    /** The game's own, the one that crawls over a charged creeper. */
-    private static final ResourceLocation ENERGY = ResourceLocation.withDefaultNamespace("textures/entity/creeper/creeper_armor.png");
+    /** In shades of gray: the purple is all ours. Made by arte/gerar_barreira.py. */
+    private static final ResourceLocation ENERGY = ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/brilho_da_barreira.png");
     private static final ParticleOptions DUST = new DustColorTransitionOptions(new Vector3f(0.61F, 0.24F, 1), new Vector3f(1, 0.83F, 0.42F), 1.1F);
     private static final ParticleOptions SPARK = new DustColorTransitionOptions(new Vector3f(1, 0.83F, 0.42F), new Vector3f(0.61F, 0.24F, 1), 0.7F);
     private static final MultiBufferSource NOTHING = type -> DissolvingBuffers.Nothing.HERE;
@@ -68,11 +68,13 @@ public final class BarrierScenes {
         final BarrierTouchPayload what;
         final int start = clock;
         @Nullable Entity body;
+        final DissolvingBuffers.Size size;
         /** Its mod did not like to be drawn twice. */
         boolean plain;
 
         Scene(BarrierTouchPayload what) {
             this.what = what;
+            size = new DissolvingBuffers.Size(what.height(), what.width() / 2);
         }
 
         float age(float partialTick) {
@@ -85,7 +87,12 @@ public final class BarrierScenes {
         }
 
         float cut(float partialTick) {
-            return eaten(partialTick) * (what.height() * 1.1F + 0.1F);
+            return Mth.lerp(eaten(partialTick), size.bottom, size.top + 0.05F);
+        }
+
+        /** The longest it is, to any side. */
+        float span() {
+            return Math.max(size.top - size.bottom, size.reach * 2);
         }
     }
 
@@ -108,7 +115,7 @@ public final class BarrierScenes {
         if (clock - lastSound < SOUND_EVERY) return;
         lastSound = clock;
         Vec3 at = payload.contact();
-        float size = Mth.clamp(payload.width() / 3, 0, 1);
+        float size = Mth.clamp(Math.max(payload.width(), payload.height()) / 6, 0, 1);
         if (payload.creature()) level.playLocalSound(at.x, at.y, at.z, SoundEvents.RESPAWN_ANCHOR_DEPLETE.value(), SoundSource.HOSTILE, 0.6F + size * 0.4F, 1.7F - size * 0.5F, false);
         level.playLocalSound(at.x, at.y, at.z, SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.HOSTILE, 0.8F, 1.3F, false);
     }
@@ -144,7 +151,16 @@ public final class BarrierScenes {
     /** Frozen here too, or it would keep walking in place. */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onTurn(EntityTickEvent.Pre event) {
-        if (!SCENES.isEmpty() && event.getEntity().level().isClientSide() && of(event.getEntity()) != null) event.setCanceled(true);
+        if (SCENES.isEmpty() || !event.getEntity().level().isClientSide()) return;
+        Scene scene = of(event.getEntity());
+        if (scene == null) return;
+        event.setCanceled(true);
+        // What is seen comes a few steps behind the server: it still has to get to where it was caught.
+        scene.body.setPos(scene.body.position().lerp(scene.what.spot(), 0.5));
+    }
+
+    public static boolean isDissolving(Entity entity) {
+        return !SCENES.isEmpty() && of(entity) != null;
     }
 
     @Nullable
@@ -163,8 +179,8 @@ public final class BarrierScenes {
         }
         if (age > EATEN_UNTIL + 1) return;
         // Off the edge that is being eaten.
-        float cut = scene.cut(0), wide = what.width();
-        int count = Mth.clamp(Math.round(4 + wide * wide * 3), 5, 22);
+        float cut = scene.cut(0), wide = Math.max(what.width(), scene.size.reach);
+        int count = Mth.clamp(Math.round(3 + wide * wide * 2), 4, 26);
         for (int i = 0; i < count; i++) {
             double x = what.spot().x + (random.nextFloat() - 0.5) * wide, z = what.spot().z + (random.nextFloat() - 0.5) * wide;
             level.addParticle(random.nextInt(3) == 0 ? SPARK : DUST, x, what.spot().y + cut + random.nextFloat() * 0.25, z, spread(random), 0.6 + random.nextFloat(), spread(random));
@@ -181,13 +197,14 @@ public final class BarrierScenes {
     public static MultiBufferSource dissolving(Entity entity, MultiBufferSource buffers, PoseStack pose, double x, double y, double z, float partialTick) {
         if (SCENES.isEmpty()) return buffers;
         Scene scene = of(entity);
-        if (scene == null || scene.age(0) > LET_GO) return buffers;
+        if (scene == null) return buffers;
         float eaten = scene.eaten(partialTick);
         if (eaten >= 1) return NOTHING;
         float tint = Mth.clamp(scene.age(partialTick) / EATEN_FROM, 0, 1);
-        float edge = Mth.clamp(scene.what.height() * 0.12F, 0.08F, 0.6F);
+        float rim = Mth.clamp(scene.span() * 0.07F, 0.08F, 0.9F);
         RenderType glow = glowing ? RenderType.energySwirl(ENERGY, scene.age(partialTick) * 0.01F % 1, scene.age(partialTick) * 0.01F % 1) : null;
-        return new DissolvingBuffers(buffers, pose.last(), x, y, z, scene.cut(partialTick), tint * 0.75F, edge, glow);
+        // Whole until the cut starts to climb, and that is when it is measured.
+        return new DissolvingBuffers(buffers, pose.last(), x, y, z, eaten > 0 ? scene.cut(partialTick) : -1000, tint, rim, glow, eaten > 0 || glowing ? null : scene.size);
     }
 
     @SubscribeEvent
@@ -209,7 +226,7 @@ public final class BarrierScenes {
             Vec3 at = body.getPosition(partialTick).subtract(camera);
             glowing = true;
             try {
-                minecraft.getEntityRenderDispatcher().render(body, at.x, at.y, at.z, body.getViewYRot(partialTick), partialTick, new PoseStack(), buffers, LightTexture.FULL_BRIGHT);
+                minecraft.getEntityRenderDispatcher().render(body, at.x, at.y, at.z, Mth.lerp(partialTick, body.yRotO, body.getYRot()), partialTick, new PoseStack(), buffers, LightTexture.FULL_BRIGHT);
             } catch (RuntimeException e) {
                 scene.plain = true;
                 SoberaniaBridge.LOG.warn("Não deu para desenhar o brilho de {} na barreira", body.getType(), e);
@@ -229,11 +246,11 @@ public final class BarrierScenes {
         if (near == null && SCENES.isEmpty()) return;
         float partialTick = event.getPartialTick().getGameTimeDeltaPartialTick(false);
         MultiBufferSource.BufferSource buffers = Minecraft.getInstance().renderBuffers().bufferSource();
-        VertexConsumer light = buffers.getBuffer(RenderType.debugQuads());
+        VertexConsumer light = buffers.getBuffer(BarrierLight.TYPE);
         if (near != null) drawIdle(light, near, camera, clock + partialTick);
         int first = Math.max(0, SCENES.size() - MAX_WAVES);
         for (Scene scene : SCENES.subList(first, SCENES.size())) drawTouch(light, scene, camera, scene.age(partialTick));
-        buffers.endBatch(RenderType.debugQuads());
+        buffers.endBatch(BarrierLight.TYPE);
     }
 
     /** Barely there, breathing, around the point of the wall closest to the eyes. */
@@ -245,7 +262,7 @@ public final class BarrierScenes {
         HexCells.around(wall.u, wall.v, IDLE_RADIUS, (u, v, away, row, column) -> {
             // Each cell at its own pace.
             double breath = 0.55 + 0.45 * Math.sin(time * 0.05 + row * 1.7 + column * 2.3);
-            wall.rim(light, u, v, 0.05, PURPLE, strength * breath * (1 - away / IDLE_RADIUS));
+            wall.rim(light, u, v, 1, 0.05, PURPLE, strength * breath * (1 - away / IDLE_RADIUS));
         });
     }
 
@@ -253,21 +270,23 @@ public final class BarrierScenes {
         BarrierTouchPayload what = scene.what;
         boolean born = what.side() == BarrierBox.Side.NONE;
         // A creature crosses with its feet at the contact, and the light comes from its middle.
-        double raise = what.creature() ? born ? 0.05 : what.height() / 2 : 0;
+        double raise = what.creature() ? born ? 0.05 : (scene.size.top + scene.size.bottom) / 2 : 0;
         Wall wall = new Wall(what.contact().add(0, raise, 0), what.side(), camera);
-        double radius = what.creature() ? Mth.clamp(3 + what.width() * 1.2, 3.5, 9) : 1.8;
+        double radius = what.creature() ? HexCells.radius(scene.span()) : 1.8;
         int lasts = what.creature() ? WAVE : SHOT_WAVE;
         if (age < lasts) {
-            HexCells.around(wall.u, wall.v, radius, (u, v, away, row, column) -> {
-                float lit = HexCells.wave(away, age, lasts, radius);
+            // A big one lights up big cells, and not a thousand small ones.
+            double scale = HexCells.scale(radius);
+            HexCells.around(wall.u / scale, wall.v / scale, radius / scale, (u, v, away, row, column) -> {
+                float lit = HexCells.wave(away, age, lasts, radius / scale);
                 if (lit <= 0.01F) return;
-                wall.fill(light, u, v, PURPLE, lit * 0.38);
-                wall.rim(light, u, v, 0.09, lit > 0.6F ? GOLD : LILAC, lit * 0.85);
+                wall.fill(light, u * scale, v * scale, scale, PURPLE, lit * 0.38);
+                wall.rim(light, u * scale, v * scale, scale, 0.09, lit > 0.6F ? GOLD : LILAC, lit * 0.85);
             });
         }
         if (what.creature() && age < RING) {
             double part = age / RING;
-            wall.ring(light, Mth.lerp(1 - (1 - part) * (1 - part), 0.2, Mth.clamp(what.width() * 0.9 + 0.8, 1.2, 5)), 0.16 * (1 - part) + 0.04, 1 - part);
+            wall.ring(light, Mth.lerp(1 - (1 - part) * (1 - part), 0.2, Mth.clamp(scene.span() * 0.65, 1.2, 14)), (0.16 * (1 - part) + 0.04) * HexCells.scale(radius), 1 - part);
         }
     }
 
@@ -302,15 +321,16 @@ public final class BarrierScenes {
                 .setColor(Mth.clamp((int) (strength * 255), 0, 255) << 24 | color);
         }
 
-        void fill(VertexConsumer light, double u, double v, int color, double strength) {
-            // Two quads make a hexagon.
+        void fill(VertexConsumer light, double u, double v, double scale, int color, double strength) {
+            double size = HexCells.SIZE * 0.97 * scale - 0.09 * scale;
+            // Two quads make a hexagon, up to the rim.
             for (int[] quad : new int[][] {{0, 1, 2, 3}, {3, 4, 5, 0}})
-                for (int i : quad) corner(light, u + HexCells.CORNERS[i][0] * HexCells.SIZE * 0.9, v + HexCells.CORNERS[i][1] * HexCells.SIZE * 0.9, color, strength);
+                for (int i : quad) corner(light, u + HexCells.CORNERS[i][0] * size, v + HexCells.CORNERS[i][1] * size, color, strength);
         }
 
-        void rim(VertexConsumer light, double u, double v, double thick, int color, double strength) {
+        void rim(VertexConsumer light, double u, double v, double scale, double thick, int color, double strength) {
             if (strength * 255 < 1) return;
-            double outer = HexCells.SIZE * 0.97, inner = outer - thick;
+            double outer = HexCells.SIZE * 0.97 * scale, inner = outer - thick * scale;
             for (int i = 0; i < 6; i++) {
                 double[] a = HexCells.CORNERS[i], b = HexCells.CORNERS[(i + 1) % 6];
                 corner(light, u + a[0] * outer, v + a[1] * outer, color, strength);

@@ -20,7 +20,7 @@ import net.neoforged.neoforge.network.handling.IPayloadContext;
  */
 public record BarrierTouchPayload(int body, boolean creature, Vec3 spot, float width, float height, Vec3 contact, BarrierBox.Side side) implements CustomPacketPayload {
     /** From the touch until the server takes the creature away, in ticks. */
-    public static final int LASTS = 20;
+    public static final int LASTS = 40;
 
     public static final Type<BarrierTouchPayload> TYPE = new Type<>(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "barrier_touch"));
     public static final StreamCodec<RegistryFriendlyByteBuf, BarrierTouchPayload> STREAM_CODEC = StreamCodec.of(

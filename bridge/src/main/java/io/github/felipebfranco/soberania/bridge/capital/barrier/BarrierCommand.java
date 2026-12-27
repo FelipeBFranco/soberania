@@ -12,6 +12,7 @@ import net.minecraft.commands.synchronization.SuggestionProviders;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
@@ -20,7 +21,7 @@ import org.jetbrains.annotations.Nullable;
 import java.util.Map;
 import java.util.stream.Collectors;
 
-/** {@code /soberania barreira estado | testar <type> [dentro | meu] | flecha | julgar <who>}, for operators and the console. */
+/** {@code /soberania barreira estado | testar <type> [dentro | meu] | flecha [rapida | orfa] | disparo <type> | julgar <who>}, for operators and the console. */
 public final class BarrierCommand {
     private static final int MOST_LISTED = 8;
 
@@ -31,7 +32,12 @@ public final class BarrierCommand {
         CommandBuildContext registries = event.getBuildContext();
         event.getDispatcher().register(Commands.literal("soberania").then(Commands.literal("barreira").requires(s -> s.hasPermission(2))
             .then(Commands.literal("estado").executes(BarrierCommand::state))
-            .then(Commands.literal("flecha").executes(context -> begun(context, BarrierTrial.shoot(context.getSource()))))
+            .then(Commands.literal("flecha").executes(context -> shoot(context, EntityType.ARROW, 1.2F, false))
+                .then(Commands.literal("rapida").executes(context -> shoot(context, EntityType.ARROW, 3, false)))
+                .then(Commands.literal("orfa").executes(context -> shoot(context, EntityType.ARROW, 1.2F, true))))
+            .then(Commands.literal("disparo").then(Commands.argument("tipo", ResourceArgument.resource(registries, Registries.ENTITY_TYPE))
+                .suggests(SuggestionProviders.SUMMONABLE_ENTITIES)
+                .executes(context -> shoot(context, ResourceArgument.getEntityType(context, "tipo").value(), 3, false))))
             .then(Commands.literal("julgar").then(Commands.argument("quem", EntityArgument.entity()).executes(BarrierCommand::judge)))
             .then(Commands.literal("testar").then(Commands.argument("tipo", ResourceArgument.resource(registries, Registries.ENTITY_TYPE))
                 .suggests(SuggestionProviders.SUMMONABLE_ENTITIES)
@@ -55,8 +61,12 @@ public final class BarrierCommand {
         return begun(context, BarrierTrial.start(context.getSource(), ResourceArgument.getEntityType(context, "tipo").value(), way));
     }
 
+    private static int shoot(CommandContext<CommandSourceStack> context, EntityType<?> type, float speed, boolean orphan) {
+        return begun(context, BarrierTrial.shoot(context.getSource(), type, speed, orphan));
+    }
+
     private static int begun(CommandContext<CommandSourceStack> context, @Nullable String wrong) {
-        return wrong != null ? fail(context, wrong) : say(context, "A caminho da barreira. O resultado sai em até 5 segundos.");
+        return wrong != null ? fail(context, wrong) : say(context, "A caminho da barreira. O resultado sai em até 7 segundos.");
     }
 
     private static int judge(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {

@@ -59,12 +59,40 @@ public final class BarrierTest {
         check(box.nearestWall(-20, 70, 400).side() != Side.NONE, "a quina tem dono");
         hit(box.nearestWall(100, 64, 330), 100, 64, 345, Side.SOUTH, "a parede mais próxima por dentro");
 
+        shots(box);
+
         check(box.reachesChunk(0, 0, 24) && box.reachesChunk(8, 10, 24) && box.reachesChunk(-2, 0, 24), "pedaços vigiados");
         check(!box.reachesChunk(-5, 0, 24) && !box.reachesChunk(0, 24, 24), "pedaços longe demais");
         // Whoever comes from a chunk that is not watched still has a wall ahead when it enters one that is.
         for (int chunk = -40; chunk < 40; chunk++) {
             if (box.reachesChunk(chunk, 5, Barrier.BAND)) continue;
             check(!box.contains(chunk * 16, 80) && !box.contains(chunk * 16 + 15.99, 80), "ninguém entra sem passar por um pedaço vigiado");
+        }
+    }
+
+    /** The way of a shot, tick by tick, from many places outside and at many speeds: it always goes out on the wall, never past it. */
+    private static void shots(BarrierBox box) {
+        check(box.pierced(100, 70, 350, 100, 70, 346) == null, "disparo ainda do lado de fora");
+        hit(box.pierced(100, 70, 346, 100, 70, 343), 100, 70, 345, Side.SOUTH, "flecha a 3 blocos por tique");
+        check(box.pierced(-9, 70, -7, -7, 70, -9) != null, "raspando a quina");
+        hit(box.pierced(-10, 70, 341, 0, 70, 351), -8, 70, 343, Side.WEST, "entra e sai pelo canto no mesmo tique");
+        hit(box.pierced(100, 70, 100, 103, 70, 100), 103, 70, 100, Side.NONE, "disparado de dentro");
+        for (double speed : new double[] {0.2, 1.2, 3, 7.5, 60, 400}) {
+            for (int angle = -80; angle <= 80; angle += 5) {
+                for (double start = 0.01; start < 9; start += 0.37) {
+                    double dx = Math.sin(Math.toRadians(angle)) * speed, dz = -Math.cos(Math.toRadians(angle)) * speed;
+                    double x = 128, z = 345 + start;
+                    Contact met = null;
+                    for (int tick = 0; tick < 500 && met == null && x > -8 && x < 265; tick++) {
+                        met = box.pierced(x, 70, z, x + dx, 70, z + dz);
+                        check(met != null || !box.contains(x + dx, z + dz), "um disparo passou a " + speed + " por tique");
+                        x += dx;
+                        z += dz;
+                    }
+                    if (met != null) check(Math.abs(box.gap(met.x(), met.z())) < 1.0E-6 && met.side() != Side.NONE, "apagou fora da parede: " + met);
+                    else check(x <= -8 || x >= 265, "o disparo sumiu do teste");
+                }
+            }
         }
     }
 

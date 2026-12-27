@@ -7,108 +7,145 @@ import com.mojang.blaze3d.vertex.VertexFormat;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
-import net.minecraft.util.Mth;
+import net.minecraft.client.renderer.texture.OverlayTexture;
 import org.jetbrains.annotations.Nullable;
 import org.joml.Matrix4f;
 import org.joml.Vector3f;
 
 /**
- * Between a creature of any mod and the screen: what is below a height is pressed flat against it, so that the creature is eaten from the
- * feet up, and what is left turns purple, golden at the edge. It only touches corners and colors on their way, so it works with whatever
- * draws the creature and with the shaders.
+ * Between a creature of any mod and the screen: what is below a height is left out, so that the creature is eaten from the feet up, and
+ * what is left turns purple, golden at the edge. It only touches faces on their way, so it works with whatever draws the creature and
+ * with the shaders.
  */
 final class DissolvingBuffers implements MultiBufferSource {
-    private static final int PURPLE = 0xB45CFF, GOLD = 0xFFD36B;
+    /** How big a creature is really drawn, whatever its box says: what it is measured with goes along with it from frame to frame. */
+    static final class Size {
+        float bottom, top, reach;
+
+        Size(float height, float reach) {
+            top = height;
+            this.reach = reach;
+        }
+    }
 
     private final MultiBufferSource target;
     /** Draws this over the creature instead of the creature itself. */
     @Nullable private final RenderType glow;
-    private final Vector3f up = new Vector3f(), cut = new Vector3f();
-    private final float tint, edge;
+    /** Filled in as the creature goes by, or null when it is not to be measured. */
+    @Nullable private final Size size;
+    private final Vector3f up = new Vector3f(), base = new Vector3f();
+    private final float height, tint, rim;
+    /** Only one layer shines. The others lie right on top of it, and all their light together would be white. */
+    @Nullable private RenderType shining;
 
     /**
-     * @param base the pose the creature is about to be drawn with: where the ground is in it, and which way is up
-     * @param height of the cut, above the middle of this pose
+     * @param pose the pose the creature is about to be drawn with: where the ground is in it, and which way is up
+     * @param height of the cut, above the creature's feet
      * @param tint how purple, from 0 to 1
-     * @param edge how tall the golden rim is
+     * @param rim how tall the golden edge is
      */
-    DissolvingBuffers(MultiBufferSource target, PoseStack.Pose base, double x, double y, double z, float height, float tint, float edge, @Nullable RenderType glow) {
+    DissolvingBuffers(MultiBufferSource target, PoseStack.Pose pose, double x, double y, double z, float height, float tint, float rim, @Nullable RenderType glow, @Nullable Size size) {
         this.target = target;
         this.glow = glow;
+        this.size = size;
+        this.height = height;
         this.tint = tint;
-        this.edge = edge;
-        Matrix4f pose = base.pose();
-        pose.transformDirection(0, 1, 0, up).normalize();
-        pose.transformPosition((float) x, (float) y + height, (float) z, cut);
+        this.rim = rim;
+        Matrix4f matrix = pose.pose();
+        matrix.transformDirection(0, 1, 0, up).normalize();
+        matrix.transformPosition((float) x, (float) y, (float) z, base);
     }
 
     @Override
     public VertexConsumer getBuffer(RenderType type) {
-        boolean body = type.format() == DefaultVertexFormat.NEW_ENTITY && type.mode() == VertexFormat.Mode.QUADS;
-        // The round shadow on the ground would be carried up with the feet.
+        // The round shadow on the ground belongs to one who stands on it.
         if (type.toString().contains("entity_shadow")) return Nothing.HERE;
-        if (glow != null) return body ? new Corner(target.getBuffer(glow)) : Nothing.HERE;
-        return body ? new Corner(target.getBuffer(type)) : target.getBuffer(type);
+        boolean body = type.format() == DefaultVertexFormat.NEW_ENTITY && type.mode() == VertexFormat.Mode.QUADS;
+        if (glow == null) return body ? new Faces(target.getBuffer(type)) : target.getBuffer(type);
+        if (!body || shining != null && shining != type) return Nothing.HERE;
+        shining = type;
+        return new Faces(target.getBuffer(glow));
     }
 
-    private final class Corner implements VertexConsumer {
+    /** Waits for the four corners of a face, and lets through what is left of it. */
+    private final class Faces implements VertexConsumer {
+        private static final int COLOR = 1, UV = 2, OVERLAY = 4, LIGHT = 8, NORMAL = 16, ALL = 31;
         private final VertexConsumer out;
-        /** How close to the cut the corner being written is, from 0 to 1. */
-        private float near;
+        private final Dissolve.Corner[] face = new Dissolve.Corner[4];
+        private int count, has;
+        private float x, y, z, u, v, nx, ny, nz;
+        private int color, light, overlay;
 
-        Corner(VertexConsumer out) {
+        Faces(VertexConsumer out) {
             this.out = out;
         }
 
         @Override
         public VertexConsumer addVertex(float x, float y, float z) {
-            float above = (x - cut.x) * up.x + (y - cut.y) * up.y + (z - cut.z) * up.z;
-            float lift = Math.max(0, -above);
-            near = Mth.clamp(1 - above / edge, 0, 1);
-            out.addVertex(x + up.x * lift, y + up.y * lift, z + up.z * lift);
+            this.x = x;
+            this.y = y;
+            this.z = z;
+            has = 0;
             return this;
+        }
+
+        private VertexConsumer got(int what) {
+            has |= what;
+            if (has != ALL) return this;
+            has = 0;
+            float dx = x - base.x, dy = y - base.y, dz = z - base.z;
+            float tall = dx * up.x + dy * up.y + dz * up.z;
+            if (size != null) {
+                size.bottom = Math.min(size.bottom, tall);
+                size.top = Math.max(size.top, tall);
+                size.reach = Math.max(size.reach, (float) Math.sqrt(Math.max(0, dx * dx + dy * dy + dz * dz - tall * tall)));
+            }
+            face[count++] = new Dissolve.Corner(x, y, z, tall - height, color, u, v, light, overlay, nx, ny, nz);
+            if (count < 4) return this;
+            count = 0;
+            Dissolve.cut(face, rim, this::write);
+            return this;
+        }
+
+        private void write(Dissolve.Corner corner) {
+            int own = glow == null ? Dissolve.body(corner.color(), corner.height(), rim, tint) : Dissolve.glow(corner.height(), rim, tint);
+            // It shines by itself, and no longer blushes from the last blow.
+            int block = Math.max(corner.light() & 0xFFFF, (int) (LightTexture.FULL_BLOCK * tint));
+            out.addVertex(corner.x(), corner.y(), corner.z(), own, corner.u(), corner.v(), OverlayTexture.NO_OVERLAY, block | corner.light() & 0xFFFF0000,
+                corner.nx(), corner.ny(), corner.nz());
         }
 
         @Override
         public VertexConsumer setColor(int red, int green, int blue, int alpha) {
-            int to = near > 0.5F ? GOLD : PURPLE;
-            if (glow != null) {
-                // Light added over it: how strong it is is in the color itself.
-                out.setColor(mix(0, to >> 16 & 255, tint), mix(0, to >> 8 & 255, tint), mix(0, to & 255, tint), 255);
-                return this;
-            }
-            float much = Math.max(tint, near);
-            out.setColor(mix(red, to >> 16 & 255, much), mix(green, to >> 8 & 255, much), mix(blue, to & 255, much), alpha);
-            return this;
-        }
-
-        private static int mix(int from, int to, float much) {
-            return Mth.clamp(Math.round(Mth.lerp(much, from, to)), 0, 255);
+            color = (alpha & 255) << 24 | (red & 255) << 16 | (green & 255) << 8 | blue & 255;
+            return got(COLOR);
         }
 
         @Override
         public VertexConsumer setUv(float u, float v) {
-            out.setUv(u, v);
-            return this;
+            this.u = u;
+            this.v = v;
+            return got(UV);
         }
 
         @Override
         public VertexConsumer setUv1(int u, int v) {
-            out.setUv1(u, v);
-            return this;
+            overlay = u & 0xFFFF | v << 16;
+            return got(OVERLAY);
         }
 
-        /** It shines by itself. */
         @Override
         public VertexConsumer setUv2(int u, int v) {
-            out.setUv2(LightTexture.FULL_BLOCK, Math.max(v, (int) (LightTexture.FULL_BLOCK * tint)));
-            return this;
+            light = u & 0xFFFF | v << 16;
+            return got(LIGHT);
         }
 
         @Override
         public VertexConsumer setNormal(float x, float y, float z) {
-            out.setNormal(x, y, z);
-            return this;
+            nx = x;
+            ny = y;
+            nz = z;
+            return got(NORMAL);
         }
     }
 

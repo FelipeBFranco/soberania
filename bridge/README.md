@@ -36,9 +36,9 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 ### Barreira do reino (`capital/barrier/`)
 - Quatro paredes em volta da planta da capital, do fundo do mundo ao céu, 8 blocos para fora da muralha. Só existe no mundo principal e com a capital
   de pé; cidade antiga usa o próprio tamanho. Config em `soberania_bridge-common.toml`: `barreira.ligada`, `barreira.folga`, `barreira.efeitos`.
-- **Quem encosta e é maligno é vaporizado**: trava, brilha em roxo, desfaz-se dos pés para cima em roxo e dourado e some em 1 segundo. É retirado do
+- **Quem encosta e é maligno é vaporizado**: trava, brilha em roxo, desfaz-se dos pés para cima em roxo e dourado e some em 2 segundos. É retirado do
   mundo, não morto: sem saque, XP, EP nem crédito, sem slime se dividindo nem segunda fase de chefe. Disparo de maligno que venha de fora apaga na
-  parede, e dano de maligno lá fora não alcança quem está dentro. Sem ninguém a 72 blocos, ou com 24 se desfazendo, a criatura some sem espetáculo.
+  parede, pelo caminho inteiro que fez no tick e antes de acertar alguém atrás dela, mesmo que o dono já tenha sumido; e dano de maligno lá fora não alcança quem está dentro. Sem ninguém a 72 blocos, ou com 24 se desfazendo, a criatura some sem espetáculo.
 - **Quem é maligno** (`MalignRule`, com o que `BarrierJudge` lê de cada mod): tudo que o jogo marca como inimigo; categoria de monstro que não seja
   neutra; e a tag `soberania_bridge:barreira_vaporiza`. Neutra ou bicho só quando chega atacando gente. Quase tudo do Tensura é "monstro" neutro,
   por isso goblin e lagarto em paz passam e os da lista `tensura:hostile_monster` não.
@@ -50,7 +50,8 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Custo**: nada varre o mundo. A criatura entra na vigia ao nascer ou mudar de seção perto da parede (24 blocos), e só as vigiadas têm a posição
   comparada a cada tick; dono e alvo só são consultados quando ela entra. Há uma única passada geral, quando a barreira sobe ou muda de lugar.
 - **Comando** (nível 2, também pelo console): `/soberania barreira estado`; `testar <tipo>` leva a criatura até a parede e conta o que houve,
-  `testar <tipo> dentro` a põe do lado de dentro e `testar <tipo> meu` a dá para você antes; `flecha` atira de fora; `julgar <quem>` explica o veredito.
+  `testar <tipo> dentro` a põe do lado de dentro e `testar <tipo> meu` a dá para você antes; `flecha`, `flecha rapida` (3 blocos por tick),
+  `flecha orfa` (o esqueleto some antes) e `disparo <tipo>` (projétil de qualquer mod) atiram de fora numa vaca logo atrás da parede; `julgar <quem>` explica o veredito.
 
 ### Nações, emissários e moedas
 - **Simulação** (`nations/core/`): Java puro, um passo por dia do jogo, sem criatura nem chunk. `tools/nacoes/simular.sh` roda centenas de mundos

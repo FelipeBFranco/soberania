@@ -29,6 +29,11 @@ public final class HexCellsTest {
             check(HexCells.wave(away, 26, 26, 8) == 0, "a onda acaba");
             check(away < 7 == before > 0.02 || away >= 7, "a onda chega a " + away);
         }
+        for (double span = 0.3; span < 60; span += 0.3) {
+            double wide = HexCells.radius(span), scale = HexCells.scale(wide);
+            check(wide * 2 > Math.min(span, 40), "a onda passa das pontas de quem tem " + span);
+            check(cells(10 / scale, 70 / scale, wide / scale).size() < 220, "favos demais para " + span);
+        }
         System.out.println("Favos da barreira: " + checks + " verificações, todas certas.");
     }
 

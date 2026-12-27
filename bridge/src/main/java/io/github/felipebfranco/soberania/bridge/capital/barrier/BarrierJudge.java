@@ -28,6 +28,9 @@ final class BarrierJudge {
     static final TagKey<EntityType<?>> BURNS = tag("barreira_vaporiza");
     static final TagKey<EntityType<?>> IGNORES = tag("barreira_ignora");
 
+    /** On a shot fired by somebody evil. */
+    private static final String HOSTILE = "soberania_disparo_maligno";
+
     private record Creature(LivingEntity body) implements MalignRule.Suspect {
         @Override
         public boolean isPlayer() {
@@ -116,9 +119,16 @@ final class BarrierJudge {
         return (type.getCategory() == MobCategory.MONSTER || type.is(BURNS)) && !type.is(IGNORES);
     }
 
-    /** Whoever is behind it is a danger to the city. What nobody sent, or a player did, goes through. */
+    /**
+     * Whoever is behind it is a danger to the city. What nobody sent, or a player did, goes through. The answer stays with the shot, since
+     * whoever fired it may die, leave or be far away by the time it gets here, and a shot that lost its owner looks like nobody's.
+     */
     static boolean isHostileShot(Entity shot) {
-        Entity owner = ((TraceableEntity) shot).getOwner();
-        return owner instanceof LivingEntity shooter && judge(shooter, true).malign;
+        if (!(((TraceableEntity) shot).getOwner() instanceof LivingEntity shooter)) return shot.getPersistentData().getBoolean(HOSTILE);
+        boolean hostile = judge(shooter, true).malign;
+        if (hostile) shot.getPersistentData().putBoolean(HOSTILE, true);
+        // Sent back by a player, it is the player's.
+        else shot.getPersistentData().remove(HOSTILE);
+        return hostile;
     }
 }

@@ -18,6 +18,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.TraceableEntity;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.phys.Vec3;
@@ -48,6 +49,8 @@ public final class Barrier {
     static final double SEEN_FROM = 72;
     /** A creature this wide or more touches the wall before its middle gets there, but no more than this. */
     private static final double MOST_HALF_WIDTH = 4;
+    /** The shots fired up to this far from a wall have their owner looked at while there still is one. */
+    private static final double SHOT_RANGE = 160;
     /** Further than this from the wall, it did not walk in: it appeared inside. */
     private static final double LEAP = 8;
 
@@ -61,6 +64,8 @@ public final class Barrier {
         boolean guest;
         /** Not to be judged before this. */
         int judgeAt;
+        /** Of a shot: the last owner it was seen with. */
+        @Nullable Entity shooter;
     }
 
     /** One that is coming apart. It does nothing more in the world. */
@@ -76,6 +81,9 @@ public final class Barrier {
     private static final Map<Entity, Vanishing> VANISHING = new HashMap<>();
     static final Map<ResourceLocation, Integer> BURNT = new HashMap<>();
     static int shotsStopped;
+    /** The last shot that was stopped, and where, for the test command. */
+    @Nullable static Entity lastShot;
+    @Nullable static BarrierBox.Contact lastStop;
 
     private Barrier() {}
 
@@ -111,6 +119,8 @@ public final class Barrier {
         VANISHING.clear();
         BURNT.clear();
         shotsStopped = 0;
+        lastShot = null;
+        lastStop = null;
         Masters.clear();
     }
 
@@ -154,13 +164,36 @@ public final class Barrier {
         WATCHED.put(entity, seen);
     }
 
+    /** A shot that has just been fired, near or not so near: it may get here after whoever fired it is gone. */
+    static void fired(Entity shot) {
+        BarrierBox walls = in(shot.level());
+        if (walls != null && walls.gap(shot.getX(), shot.getZ()) <= SHOT_RANGE) BarrierJudge.isHostileShot(shot);
+    }
+
+    /**
+     * A shot about to hit something, which happens halfway through its move and before anybody looks at where it is.
+     *
+     * @return whether the wall was in the way, and the shot is no more
+     */
+    static boolean intercept(Entity shot, Vec3 hit) {
+        BarrierBox walls = in(shot.level());
+        if (walls == null) return false;
+        BarrierBox.Contact contact = walls.crossing(shot.getX(), shot.getY(), shot.getZ(), hit.x, hit.y, hit.z);
+        if (contact == null || !BarrierJudge.isHostileShot(shot)) return false;
+        stop(shot, contact);
+        return true;
+    }
+
     static void tick(MinecraftServer server) {
         clock++;
         if (clock % 20 == 1) raise(server);
         finishVanishing();
-        BarrierBox walls = box;
+        if (box != null && !WATCHED.isEmpty()) lookAround(box);
+        // Last, or it would see where things got to before the barrier did.
         BarrierTrial.tick();
-        if (walls == null || WATCHED.isEmpty()) return;
+    }
+
+    private static void lookAround(BarrierBox walls) {
         List<Caught> caught = new ArrayList<>();
         for (Iterator<Map.Entry<Entity, Watched>> each = WATCHED.entrySet().iterator(); each.hasNext(); ) {
             Map.Entry<Entity, Watched> entry = each.next();
@@ -179,10 +212,10 @@ public final class Barrier {
         if (entity.isRemoved() || entity.level() != level) return false;
         // One that something else kept from joining the world after all.
         if (clock >= seen.judgeAt && !entity.isAddedToLevel()) return false;
+        if (!(entity instanceof LivingEntity)) return followShot(walls, entity, seen, caught);
         double gap = walls.gap(entity.getX(), entity.getZ());
         if (gap > BAND + 16) return false;
-        boolean shot = !(entity instanceof LivingEntity);
-        double half = shot ? 0 : Math.min(MOST_HALF_WIDTH, entity.getBbWidth() / 2);
+        double half = Math.min(MOST_HALF_WIDTH, entity.getBbWidth() / 2);
         boolean isIn = gap <= half, comingIn = isIn && !seen.wasIn;
         // Out and back in: asked again, and right away.
         if (comingIn && seen.settled) {
@@ -190,19 +223,15 @@ public final class Barrier {
             seen.judgeAt = clock;
         }
         if (isIn && (!seen.settled || seen.guest) && clock >= seen.judgeAt) {
-            boolean malign;
-            if (shot) {
-                malign = BarrierJudge.isHostileShot(entity);
-            } else {
-                LivingEntity creature = (LivingEntity) entity;
-                // One already dying was beaten by somebody, who keeps what it leaves.
-                MalignRule.Verdict verdict = creature.isDeadOrDying() ? MalignRule.Verdict.PEACEFUL : BarrierJudge.judge(creature, comingIn);
-                malign = verdict.malign;
-                seen.guest = verdict.isGuest();
-                seen.judgeAt = clock + GUEST_CHECK;
+            LivingEntity creature = (LivingEntity) entity;
+            // One already dying was beaten by somebody, who keeps what it leaves.
+            MalignRule.Verdict verdict = creature.isDeadOrDying() ? MalignRule.Verdict.PEACEFUL : BarrierJudge.judge(creature, comingIn);
+            if (verdict.malign) {
+                caught.add(new Caught(entity, touch(walls, entity, seen, half)));
+                return false;
             }
-            if (malign) caught.add(new Caught(entity, touch(walls, entity, seen, half)));
-            if (malign || shot) return false;
+            seen.guest = verdict.isGuest();
+            seen.judgeAt = clock + GUEST_CHECK;
             seen.settled = true;
         }
         // Until it can be judged it has not come in, wherever it is.
@@ -213,6 +242,25 @@ public final class Barrier {
         seen.wasIn = isIn;
         // Deep inside, with nothing to fear from it: the next section it enters brings it back.
         return gap > -BAND || seen.guest;
+    }
+
+    /** A shot is judged by the whole way it made since the last tick. A fast one is outside in one and deep inside, or out again, in the next. */
+    private static boolean followShot(BarrierBox walls, Entity shot, Watched seen, List<Caught> caught) {
+        Entity owner = ((TraceableEntity) shot).getOwner();
+        if (owner != null && owner != seen.shooter) {
+            seen.shooter = owner;
+            BarrierJudge.isHostileShot(shot);
+        }
+        BarrierBox.Contact contact = walls.pierced(seen.x, seen.y, seen.z, shot.getX(), shot.getY(), shot.getZ());
+        if (contact != null) {
+            if (BarrierJudge.isHostileShot(shot)) caught.add(new Caught(shot, contact));
+            // What was let in is not asked again.
+            return false;
+        }
+        seen.x = shot.getX();
+        seen.y = shot.getY();
+        seen.z = shot.getZ();
+        return walls.gap(seen.x, seen.z) <= BAND + 16;
     }
 
     private static BarrierBox.Contact touch(BarrierBox walls, Entity entity, Watched seen, double half) {
@@ -253,6 +301,8 @@ public final class Barrier {
 
     private static void stop(Entity shot, BarrierBox.Contact contact) {
         shotsStopped++;
+        lastShot = shot;
+        lastStop = contact;
         tell(shot, contact);
         remove(shot);
     }

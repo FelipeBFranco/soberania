@@ -11,6 +11,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.EntityEvent;
 import net.neoforged.neoforge.event.entity.EntityInvulnerabilityCheckEvent;
 import net.neoforged.neoforge.event.entity.EntityJoinLevelEvent;
+import net.neoforged.neoforge.event.entity.ProjectileImpactEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.entity.living.LivingDeathEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
@@ -35,7 +36,16 @@ public final class BarrierEvents {
     /** Born, summoned, changed into something else or back from the disk. */
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onJoin(EntityJoinLevelEvent event) {
-        if (Barrier.in(event.getLevel()) != null) Barrier.watch(event.getEntity(), true);
+        if (Barrier.in(event.getLevel()) == null) return;
+        if (BarrierJudge.isShot(event.getEntity())) Barrier.fired(event.getEntity());
+        Barrier.watch(event.getEntity(), true);
+    }
+
+    /** A fast shot can reach somebody behind the wall in the same move that takes it through. */
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onImpact(ProjectileImpactEvent event) {
+        if (event.getProjectile().isRemoved() || !Barrier.intercept(event.getProjectile(), event.getRayTraceResult().getLocation())) return;
+        event.setCanceled(true);
     }
 
     @SubscribeEvent
@@ -104,6 +114,13 @@ public final class BarrierEvents {
         if (walls == null) return;
         Entity source = event.getSource().getEntity();
         if (Barrier.isVanishing(victim) || source != null && Barrier.isVanishing(source)) {
+            event.setCanceled(true);
+            return;
+        }
+        // Of a mod that does its own aiming, and says nothing before it hits.
+        Entity shot = event.getSource().getDirectEntity();
+        if (shot != null && BarrierJudge.isShot(shot) && shot.level() == victim.level() && walls.contains(victim.getX(), victim.getZ())
+            && !walls.contains(shot.getX(), shot.getZ()) && BarrierJudge.isHostileShot(shot)) {
             event.setCanceled(true);
             return;
         }

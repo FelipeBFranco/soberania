@@ -16,9 +16,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.TamableAnimal;
 import net.minecraft.world.entity.item.ItemEntity;
-import net.minecraft.world.entity.projectile.Arrow;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
+import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.levelgen.Heightmap;
 import net.minecraft.world.phys.Vec3;
@@ -37,7 +35,10 @@ final class BarrierTrial {
     private static final double START = 6, PACE = 0.3;
     /** How far past the wall before it counts as let in. Still short of the city's own wall. */
     private static final double THROUGH = 5;
-    private static final int PATIENCE = 80;
+    /** To get to the wall and through it. Coming apart takes the time it takes. */
+    private static final int PATIENCE = 90;
+    /** How far behind the wall the one that is shot at stands. */
+    private static final double BEHIND = 1.2;
     private static final int MOST = 8;
 
     private static final List<Trial> TRIALS = new ArrayList<>();
@@ -49,8 +50,10 @@ final class BarrierTrial {
         @Nullable final Entity shooter;
         final Vec3 inwards;
         final boolean walks;
-        final int shotsBefore = Barrier.shotsStopped;
         final int burntBefore;
+        /** The one it was shot at, and how fast. */
+        LivingEntity target;
+        float speed;
         int age;
 
         Trial(CommandSourceStack who, Entity body, @Nullable Entity shooter, Vec3 inwards, boolean walks) {
@@ -93,24 +96,48 @@ final class BarrierTrial {
         return null;
     }
 
-    /** A skeleton outside shoots at the city. */
+    /**
+     * A skeleton outside shoots at a cow right behind the wall.
+     *
+     * @param type what it shoots
+     * @param speed in blocks per tick
+     * @param orphan whether the skeleton is gone before the shot gets there
+     */
     @Nullable
-    static String shoot(CommandSourceStack who) {
+    static String shoot(CommandSourceStack who, EntityType<?> type, float speed, boolean orphan) {
         ServerLevel level = Barrier.level();
         BarrierBox walls = level == null ? null : Barrier.in(level);
         if (walls == null) return "A barreira não está de pé.";
-        Mob skeleton = EntityType.SKELETON.create(level);
-        if (skeleton == null || TRIALS.size() >= MOST) return "Já há testes demais andando. Espere um pouco.";
+        if (TRIALS.size() >= MOST) return "Já há testes demais andando. Espere um pouco.";
+        if (!(type.create(level) instanceof Projectile shot)) return "Isso não é um disparo.";
+        Mob skeleton = EntityType.SKELETON.create(level), cow = EntityType.COW.create(level);
+        if (skeleton == null || cow == null) return "O jogo não fez o esqueleto ou a vaca.";
         BarrierBox.Contact gate = gate(who, walls);
-        Vec3 inwards = inwards(gate.side());
-        place(level, skeleton, new Vec3(gate.x(), 0, gate.z()).subtract(inwards.scale(START)));
-        skeleton.setNoAi(true);
-        if (!level.addFreshEntity(skeleton)) return "O jogo não deixou a criatura entrar no mundo.";
-        Arrow arrow = new Arrow(level, skeleton, new ItemStack(Items.ARROW), null);
-        arrow.setPos(skeleton.position().add(inwards).add(0, 2.5, 0));
-        arrow.shoot(inwards.x, 0.1, inwards.z, 1.2F, 0);
-        level.addFreshEntity(arrow);
-        TRIALS.add(new Trial(who, arrow, skeleton, inwards, false));
+        Vec3 inwards = inwards(gate.side()), wall = new Vec3(gate.x(), 0, gate.z());
+        place(level, skeleton, wall.subtract(inwards.scale(START)));
+        place(level, cow, wall.add(inwards.scale(BEHIND)));
+        for (Mob mob : new Mob[] {skeleton, cow}) {
+            mob.setNoAi(true);
+            // With nobody near, the game takes the skeleton away at once, and its arrow is left without an owner.
+            mob.setPersistenceRequired();
+            if (!level.addFreshEntity(mob)) return "O jogo não deixou a criatura entrar no mundo.";
+        }
+        Vec3 from = skeleton.position().add(inwards).add(0, 1.4, 0), way = cow.position().add(0, cow.getBbHeight() / 2, 0).subtract(from);
+        double ticks = way.length() / speed;
+        shot.setOwner(skeleton);
+        shot.setPos(from);
+        // A little higher, for what it falls on the way.
+        shot.shoot(way.x, way.y + shot.getGravity() * ticks * ticks / 2, way.z, speed, 0);
+        if (!level.addFreshEntity(shot)) {
+            skeleton.discard();
+            cow.discard();
+            return "O jogo não deixou o disparo entrar no mundo.";
+        }
+        if (orphan) skeleton.discard();
+        Trial trial = new Trial(who, shot, skeleton, inwards, false);
+        trial.target = cow;
+        trial.speed = speed;
+        TRIALS.add(trial);
         return null;
     }
 
@@ -121,16 +148,7 @@ final class BarrierTrial {
     private static boolean isOver(Trial trial) {
         Entity body = trial.body;
         trial.age++;
-        if (trial.shooter != null) {
-            BarrierBox walls = Barrier.in(body.level());
-            boolean stopped = Barrier.shotsStopped > trial.shotsBefore && body.isRemoved();
-            boolean through = !body.isRemoved() && walls != null && walls.gap(body.getX(), body.getZ()) < -1;
-            if (!stopped && !through && trial.age < PATIENCE) return false;
-            tell(trial, stopped ? "A flecha apagou ao encostar na barreira." : through ? "A flecha PASSOU pela barreira." : "A flecha não chegou à barreira.", stopped);
-            trial.shooter.discard();
-            if (!body.isRemoved()) body.discard();
-            return true;
-        }
+        if (trial.shooter != null) return isShotOver(trial);
         if (Barrier.isVanishing(body)) return false;
         String name = body.getType().getDescription().getString();
         if (body.isRemoved()) {
@@ -151,6 +169,23 @@ final class BarrierTrial {
         if (trial.age < PATIENCE) return false;
         tell(trial, name + ": passou, porque " + BarrierJudge.judge((LivingEntity) body, true).why + ".", true);
         body.discard();
+        return true;
+    }
+
+    private static boolean isShotOver(Trial trial) {
+        Entity body = trial.body;
+        BarrierBox walls = Barrier.in(body.level());
+        boolean hurt = trial.target.isRemoved() || trial.target.getHealth() < trial.target.getMaxHealth();
+        boolean stopped = Barrier.lastShot == body, through = !stopped && walls != null && walls.contains(body.getX(), body.getZ());
+        if (!stopped && !through && !hurt && !body.isRemoved() && trial.age < PATIENCE) return false;
+        String what = body.getType().getDescription().getString() + " a " + trial.speed + " blocos por tique" + (trial.shooter.isRemoved() ? ", sem dono" : "") + ": ";
+        BarrierBox.Contact at = Barrier.lastStop;
+        String end = hurt ? "ACERTOU a vaca atrás da parede." : through ? "PASSOU pela barreira." : !stopped ? "não chegou à barreira."
+            : String.format("apagou em %.2f %.2f %.2f, %s, sem tocar na vaca %.1f blocos atrás.", at.x(), at.y(), at.z(), Math.abs(walls == null ? 1 : walls.gap(at.x(), at.z())) < 0.01 ? "NA parede" : "FORA da parede", BEHIND);
+        tell(trial, what + end, stopped && !hurt);
+        trial.shooter.discard();
+        trial.target.discard();
+        if (!body.isRemoved()) body.discard();
         return true;
     }
 

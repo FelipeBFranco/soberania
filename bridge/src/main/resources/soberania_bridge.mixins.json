@@ -8,8 +8,13 @@
     "ArchitecturyEventFactoryMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",
+    "EnergyHelperMixin",
     "EntityMixin",
     "MobMixin",
+    "PowderSnowBlockMixin",
+    "ResetScrollItemMixin",
+    "SurroundingsEntityMixin",
+    "SurroundingsLivingMixin",
     "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"

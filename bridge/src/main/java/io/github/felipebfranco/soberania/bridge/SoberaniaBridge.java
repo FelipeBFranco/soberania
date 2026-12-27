@@ -1,6 +1,9 @@
 package io.github.felipebfranco.soberania.bridge;
 
 import com.mojang.logging.LogUtils;
+import io.github.felipebfranco.soberania.bridge.adaptability.Absorption;
+import io.github.felipebfranco.soberania.bridge.adaptability.AdaptabilityCommand;
+import io.github.felipebfranco.soberania.bridge.adaptability.Surroundings;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
 import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierCommand;
@@ -33,6 +36,7 @@ import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
+import io.github.felipebfranco.soberania.bridge.network.SurroundingsPayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
 import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinition;
@@ -91,6 +95,9 @@ public final class SoberaniaBridge {
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
             AdaptabilityWatch.register();
             Adaptation.register();
+            Surroundings.register();
+            Absorption.register();
+            AdaptabilityCommand.register();
         }
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);
@@ -111,6 +118,7 @@ public final class SoberaniaBridge {
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
+        registrar.playToClient(SurroundingsPayload.TYPE, SurroundingsPayload.STREAM_CODEC, SurroundingsPayload::handleOnClient);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

@@ -2,6 +2,8 @@ package io.github.felipebfranco.soberania.bridge;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
+import java.util.List;
+
 /** {@code config/soberania_bridge-common.toml}. */
 public final class BridgeConfig {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
@@ -61,6 +63,35 @@ public final class BridgeConfig {
     public static final ModConfigSpec.IntValue GUARDS_PAUSE = BUILDER
         .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
         .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
+
+    public static final ModConfigSpec.BooleanValue ABSORB = BUILDER
+        .comment("A Adaptabilidade absorve para sempre parte da vida, do EP, da magícula e dos outros atributos de quem o portador mata: 75%, e 125% com ela dominada; e 75% ou 100% das habilidades. Desligada, o que já foi absorvido para de valer, mas continua guardado.")
+        .define("adaptabilidade.absorve_ao_matar", true);
+
+    public static final ModConfigSpec.BooleanValue ABSORB_ONCE = BUILDER
+        .comment("Cada espécie dá os atributos uma vez só, como na Gula do Tensura. Desligado, cada morte dá de novo, sem fim.")
+        .define("adaptabilidade.uma_vez_por_especie", true);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_NOT = BUILDER
+        .comment("Atributos que nunca são absorvidos: ou mudam o corpo do portador, ou o número da criatura não quer dizer o mesmo num jogador.")
+        .defineListAllowEmpty("adaptabilidade.atributos_de_fora", List.of(
+            "minecraft:generic.scale", "minecraft:generic.gravity", "minecraft:generic.follow_range", "minecraft:generic.movement_speed",
+            "minecraft:generic.flying_speed", "minecraft:generic.step_height", "minecraft:generic.jump_strength", "minecraft:generic.attack_speed",
+            "minecraft:generic.fall_damage_multiplier", "minecraft:generic.burning_time", "neoforge:nametag_distance",
+            "tensura:height_multiplier", "tensura:width_multiplier", "tensura:limited_spiritual_max_aura", "tensura:limited_spiritual_max_magicule"),
+            () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_LIMITS = BUILDER
+        .comment("Teto do total absorvido de cada atributo. Vazio, não há teto. Exemplo: [\"minecraft:generic.max_health=2000\", \"minecraft:generic.attack_damage=200\"]")
+        .defineListAllowEmpty("adaptabilidade.tetos", List.of(), () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> PLACES_OFF = BUILDER
+        .comment("Ambientes a que a Adaptabilidade não se adapta: agua, fogo, minecraft:freeze, minecraft:drown, preso, escuro, vazio.")
+        .defineListAllowEmpty("adaptabilidade.ambientes_desligados", List.of(), () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.IntValue VOID_FLIGHT = BUILDER
+        .comment("Por quantos segundos quem se adaptou ao vazio voa para sair dele. O tempo volta quando pisa em chão firme.")
+        .defineInRange("adaptabilidade.voo_no_vazio_segundos", 30, 0, 600);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

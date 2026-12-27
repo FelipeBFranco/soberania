@@ -1,7 +1,8 @@
-titulo = "Mekanism"
-grupo = "pilares"
+titulo = "Mekanism — minério e átomo"
+dica = "Multiplicar minério, ligas, teletransporte, fissão e MekaSuit."
+grupo = "ferro"
 icone = "mekanism:elite_control_circuit"
-ordem = 26
+ordem = 5
 prefixo = "44"
 era = 2
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["era_2_ferro:peca_de_mestre"]
 tarefas = ["item mekanism:metallurgic_infuser"]
 premios = ["xp 75", "item mekanism:ingot_osmium 16"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "aco"
@@ -136,6 +135,7 @@ opcional = true
 [[q]]
 nome = "dobrar"
 ramo = "Minério"
+papel = "marco"
 titulo = "Dois de um"
 sub = "O mineiro não precisa saber"
 texto = [
@@ -147,7 +147,6 @@ depende = ["carcaca"]
 tarefas = ["item mekanism:enrichment_chamber", "item mekanism:energized_smelter", "item mekanism:crusher"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 75", "item minecraft:raw_iron_block 4", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "separador"
@@ -198,6 +197,7 @@ premios = ["xp 150", "item minecraft:raw_gold_block 4", "bolsa"]
 [[q]]
 nome = "quintuplicar"
 ramo = "Minério"
+papel = "marco"
 titulo = "Cinco de um"
 sub = "O máximo que a pedra confessa"
 era = 3
@@ -214,8 +214,6 @@ tarefas = [
 ]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 200", "item minecraft:raw_iron_block 16", "bolsa"]
-forma = "pentagon"
-tamanho = 1.4
 opcional = true
 
 # ── Ligas ──
@@ -252,6 +250,7 @@ premios = ["xp 100", "item minecraft:obsidian 32", "trouxa"]
 [[q]]
 nome = "liga_atomica"
 ramo = "Ligas"
+papel = "marco"
 titulo = "Liga Atômica"
 sub = "Não pergunte o que tem dentro"
 texto = [
@@ -263,7 +262,6 @@ depende = ["obsidiana_refinada"]
 tarefas = ["item mekanism:alloy_atomic 4", "item mekanism:ultimate_control_circuit"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 125", "item minecraft:diamond 8", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "desintegrador"
@@ -285,6 +283,7 @@ opcional = true
 [[q]]
 nome = "teleportador"
 ramo = "Longe"
+papel = "marco"
 titulo = "Teletransportador"
 sub = "A estrada mais curta é nenhuma"
 texto = [
@@ -296,7 +295,6 @@ depende = ["obsidiana_refinada", "era_2_ferro:sigilo"]
 tarefas = ["item mekanism:teleporter 2", "item mekanism:teleporter_frame 18"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
-forma = "hexagon"
 
 [[q]]
 nome = "jetpack"
@@ -336,6 +334,7 @@ opcional = true
 [[q]]
 nome = "fissao"
 ramo = "Átomo"
+papel = "marco"
 titulo = "Reator de Fissão"
 sub = "Leia o manual. Desta vez é sério."
 era = 3
@@ -354,8 +353,6 @@ tarefas = [
 ]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 200", "item minecraft:water_bucket", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "traje_amarelo"
@@ -397,6 +394,7 @@ premios = ["xp 200", "item minecraft:copper_block 16", "bolsa"]
 [[q]]
 nome = "polonio"
 ramo = "Átomo"
+papel = "marco"
 titulo = "Polônio"
 sub = "O lixo mais caro do reino"
 era = 3
@@ -409,11 +407,11 @@ depende = ["traje_amarelo"]
 tarefas = ["avanco mekanism:polonium | Refinar uma Pastilha de Polônio"]
 premios = ["xp 200", "item minecraft:glowstone 32", "bolsa"]
 icone = "mekanism:pellet_polonium"
-forma = "hexagon"
 
 [[q]]
 nome = "mekasuit"
 ramo = "Átomo"
+papel = "fim"
 titulo = "MekaSuit"
 sub = "O rei veste a fábrica"
 era = 3
@@ -426,8 +424,6 @@ depende = ["polonio"]
 tarefas = ["item mekanism:modification_station", "item mekanism:mekasuit_bodyarmor"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 300", "item minecraft:netherite_scrap 4", "dadiva"]
-forma = "gear"
-tamanho = 1.6
 
 [[q]]
 nome = "antimateria"

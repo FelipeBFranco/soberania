@@ -1,5 +1,6 @@
-titulo = "A Capital"
-grupo = "eras"
+titulo = "A Capital — Nero e a cidade"
+dica = "A cidade onde tudo começa, a corte de Nero e os serviços do Imperador."
+grupo = "reino"
 icone = "tensura:gold_coin"
 ordem = 0
 prefixo = "26"
@@ -23,12 +24,12 @@ texto = [
 tarefas = ["avanco soberania:capital/chegada | Entrar na capital"]
 premios = ["xp 30", "item tensura:bronze_coin 10"]
 opcional = true
-forma = "gear"
 
 [[q]]
 nome = "gente"
 ramo = "A cidade"
 titulo = "Doze rostos"
+icone = "minecraft:player_head"
 sub = "Bom dia não custa moeda"
 texto = [
   "Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado.",
@@ -59,6 +60,7 @@ opcional = true
 nome = "contratos"
 ramo = "A cidade"
 titulo = "Papel no quadro"
+icone = "minecraft:paper"
 sub = "Rank F, com orgulho"
 texto = [
   "No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda.",
@@ -230,6 +232,7 @@ opcional = true
 [[q]]
 nome = "estandarte"
 ramo = "A serviço do Imperador"
+papel = "fim"
 titulo = "O estandarte cinza"
 sub = "Dois governos nesta estrada"
 texto = [
@@ -241,4 +244,3 @@ depende = ["terra"]
 tarefas = ["avanco soberania:rei/5_estandarte | Cumprir a missão do Imperador"]
 premios = ["xp 150", "trouxa"]
 opcional = true
-forma = "gear"

@@ -1,4 +1,5 @@
 titulo = "Era II — Ferro"
+dica = "O reino vira fábrica. Seis metas, na ordem que você quiser, abrem a Porta."
 grupo = "eras"
 icone = "soberania:peca_de_mestre"
 ordem = 2
@@ -9,8 +10,9 @@ laterais = "texto"
 # ── Fio principal ──
 [[q]]
 nome = "ferro"
-ramo = "Fio principal"
+ramo = "História"
 titulo = "【História】 Ferro"
+icone = "minecraft:iron_block"
 sub = "O reino cresce. O que o alimenta agora é máquina."
 texto = [
   "A vila tem muro, e muro pede pedra, aço, comida e gente. Braço não dá conta. A Era II é quando o seu reino aprende a trabalhar enquanto dorme.",
@@ -20,12 +22,10 @@ texto = [
 depende = ["era1:porta"]
 tarefas = ["marcar Que o ferro cante"]
 premios = ["xp 50", "item minecraft:iron_ingot 32"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "peca_de_mestre"
-ramo = "Fio principal"
+ramo = "História"
 titulo = "【História】 Peça de Mestre"
 sub = "Toda fábrica começa numa bigorna"
 texto = [
@@ -42,23 +42,24 @@ premios = ["xp 50", "item create:andesite_alloy 32"]
 [[q]]
 nome = "duas_familias"
 ramo = "Fábrica"
+papel = "marco"
 titulo = "【Marco】 Duas famílias"
+icone = "minecraft:blast_furnace"
 sub = "Fábrica é teimosia com telhado"
 texto = [
   "Existem muitas famílias de máquina neste mundo, e cada uma resolve quase tudo do seu jeito. Você não precisa de todas. Precisa de &eduas&r que se completem.",
   "",
-  "Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé.",
+  "Entre em duas das cinco famílias do quadro Fábrica. Esta quest abre quando a segunda estiver de pé.",
 ]
 depende = ["fam_mekanism", "fam_engenharia", "fam_enderio", "fam_pressao", "fam_quimica"]
 minimo = 2
 tarefas = ["marcar O reino tem fábrica"]
 premios = ["xp 100", "item soberania:peca_de_mestre", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "energia"
 ramo = "Energia"
+papel = "marco"
 titulo = "【Marco】 Energia do reino"
 sub = "Haja luz, e que ela não caia no meio do jantar"
 texto = [
@@ -70,12 +71,11 @@ depende = ["ger_calor", "ger_alternador", "ger_direto", "ger_dinamo"]
 minimo = 1
 tarefas = ["item pipez:energy_pipe 8 | Oito Tubos de Energia"]
 premios = ["xp 75", "item minecraft:redstone_block 8", "trouxa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "sigilo"
 ramo = "Magia"
+papel = "marco"
 titulo = "【Marco】 Sigilo Arcano"
 sub = "O ferro abre a porta. Isto abre a outra"
 texto = [
@@ -88,27 +88,26 @@ texto = [
 depende = ["ferro"]
 tarefas = ["item soberania:sigilo_arcano"]
 premios = ["xp 75", "item irons_spellbooks:arcane_essence 8", "trouxa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "dimensao"
 ramo = "Além"
+papel = "marco"
 titulo = "【Marco】 Outro céu"
+icone = "minecraft:ender_pearl"
 sub = "O reino tem fronteira. Você, não"
 texto = [
-  "Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história.",
+  "Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do quadro &bAlém&r e volte com história.",
 ]
 depende = ["alem_aether", "alem_submundo", "alem_colmeia", "alem_estrelas"]
 minimo = 1
 tarefas = ["marcar Eu vi com meus olhos"]
 premios = ["xp 75", "item minecraft:ender_pearl 8", "trouxa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "prefeitura_4"
 ramo = "Reino"
+papel = "marco"
 titulo = "【Marco】 Prefeitura 4"
 sub = "Agora com sala de espera"
 texto = [
@@ -121,33 +120,34 @@ texto = [
 depende = ["vinte_cinco"]
 tarefas = ["avanco soberania:era2/prefeitura_4 | Prefeitura no nível 4"]
 premios = ["xp 150", "item minecraft:diamond 6", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "dois_chefes"
 ramo = "Caçada"
+papel = "marco"
 titulo = "【Marco】 Dois a menos"
+icone = "minecraft:wither_skeleton_skull"
 sub = "O bairro ficou mais calmo"
 texto = [
-  "Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver.",
+  "Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do quadro Caçada e pendure os troféus onde visita possa ver.",
 ]
 depende = ["naga", "lich", "wroughtnaut", "frostmaw", "monstruosidade"]
 minimo = 2
 tarefas = ["marcar Dois troféus na parede"]
 premios = ["xp 125", "item minecraft:golden_apple 4", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "porta"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "A Porta"
+papel = "fim"
 titulo = "【Marco】 O Portão"
+icone = "minecraft:iron_door"
 sub = "Do outro lado não tem parafuso"
 texto = [
   "Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada.",
   "",
-  "Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:",
+  "Feche as seis metas, cada uma no fim do seu quadro, e a &6Era III: Mana&r se abre:",
   "- duas famílias de máquinas e uma fonte de energia",
   "- o &bSigilo Arcano&r e a &bPrefeitura 4&r",
   "- um pé em outra dimensão e dois chefes no chão",
@@ -159,10 +159,6 @@ texto = [
 depende = ["duas_familias", "energia", "sigilo", "dimensao", "prefeitura_4", "dois_chefes"]
 tarefas = ["marcar Abrir o Portão"]
 premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
-forma = "gear"
-tamanho = 2.0
-x = 13.0
-y = 14.5
 
 # ── Reino ──
 [[q]]
@@ -196,6 +192,7 @@ premios = ["xp 50", "item minecraft:coal_block 8"]
 [[q]]
 nome = "vinte_cinco"
 ramo = "Reino"
+papel = "marco"
 titulo = "[Reino] Vinte e cinco almas"
 sub = "Alguém abriu uma padaria sem te avisar"
 texto = [
@@ -206,7 +203,6 @@ texto = [
 depende = ["mineiro"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_25"]
 premios = ["xp 75", "item minecraft:white_bed 4", "trouxa"]
-forma = "diamond"
 
 [[q]]
 nome = "quartel"
@@ -421,6 +417,7 @@ opcional = true
 nome = "alem_aether"
 ramo = "Além"
 titulo = "[Mundo] Aether"
+icone = "minecraft:glowstone"
 sub = "Olhe para baixo só uma vez"
 texto = [
   "Moldura de &bpedra luminosa&r, igual à do Nether, e um &ebalde de água&r no meio. Do outro lado, ilhas no céu, bichos alados e masmorras de três metais.",
@@ -436,6 +433,7 @@ opcional = true
 nome = "alem_submundo"
 ramo = "Além"
 titulo = "[Mundo] Undergarden"
+icone = "minecraft:deepslate"
 sub = "O porão tem porão"
 texto = [
   "Faça uma moldura de &btijolos de pedra&r e use nela o &bCatalisador&r, que leva cobre, pedra e uma pérola do End.",
@@ -451,6 +449,7 @@ opcional = true
 nome = "alem_colmeia"
 ramo = "Além"
 titulo = "[Mundo] Bumblezone"
+icone = "minecraft:honeycomb_block"
 sub = "Tire os sapatos, o chão é mel"
 texto = [
   "Jogue uma &bPérola do End&r numa &bcolmeia&r. É isso. Você entra numa terra inteira de abelhas, mel e boas maneiras.",
@@ -466,6 +465,7 @@ opcional = true
 nome = "alem_estrelas"
 ramo = "Além"
 titulo = "[Mundo] Eternal Starlight"
+icone = "minecraft:amethyst_cluster"
 sub = "Onde a noite não pede licença"
 texto = [
   "Uma terra de luz de estrela, com chefes próprios e caminho mais longo que os outros: a passagem usa &bPedra do Vazio Cinzelada&r e o &bOrbe da Profecia&r.",

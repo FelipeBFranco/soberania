@@ -1,7 +1,8 @@
-titulo = "Campo e cozinha"
-grupo = "pilares"
+titulo = "Campo e cozinha — comida"
+dica = "Farmer's Delight, vasos, pesca e cozinha para alimentar a colônia."
+grupo = "reino"
 icone = "farmersdelight:cooking_pot"
-ordem = 7
+ordem = 2
 prefixo = "4F"
 era = 1
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era1:po"]
 tarefas = ["avanco farmersdelight:main/craft_knife | Fazer uma faca", "avanco farmersdelight:main/harvest_straw | Colher palha com ela"]
 premios = ["xp 50", "item minecraft:bread 16"]
 icone = "farmersdelight:flint_knife"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "selvagens"
@@ -58,6 +57,7 @@ icone = "farmersdelight:rich_soil"
 [[q]]
 nome = "vasos"
 ramo = "Horta"
+papel = "marco"
 titulo = "Vasos de Botânica"
 sub = "Uma horta em cima da estante"
 texto = [
@@ -68,7 +68,6 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item botanypots:terracotta_hopper_botany_pot 4"]
 premios = ["xp 60", "item minecraft:wheat_seeds 16", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "pomar"
@@ -88,6 +87,7 @@ premios = ["xp 75", "item minecraft:beehive", "item minecraft:oak_sapling 8"]
 [[q]]
 nome = "panela"
 ramo = "Cozinha"
+papel = "marco"
 titulo = "Panela no fogo"
 sub = "O cheiro já faz metade do serviço"
 texto = [
@@ -99,8 +99,6 @@ depende = ["faca"]
 tarefas = ["avanco farmersdelight:main/place_cooking_pot | Pôr a Panela no lugar", "avanco farmersdelight:main/eat_nourishing_food | Comer algo que dê Nutrição"]
 premios = ["xp 75", "item minecraft:bowl 8", "trouxa"]
 icone = "farmersdelight:cooking_pot"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "tabua"
@@ -136,6 +134,7 @@ opcional = true
 [[q]]
 nome = "banquete"
 ramo = "Cozinha"
+papel = "fim"
 titulo = "Banquete"
 sub = "Para o reino inteiro, ou só para você"
 texto = [
@@ -147,8 +146,6 @@ depende = ["panela", "tabua"]
 tarefas = ["avanco farmersdelight:main/place_feast | Pôr um banquete na mesa"]
 premios = ["xp 125", "item minecraft:golden_carrot 16", "bolsa"]
 icone = "farmersdelight:roast_chicken_block"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "utensilios"
@@ -197,6 +194,7 @@ premios = ["xp 50", "item minecraft:book 3"]
 [[q]]
 nome = "cozinha_planejada"
 ramo = "Cozinha planejada"
+papel = "marco"
 titulo = "Cozinha planejada"
 sub = "Tudo encostado, tudo conversando"
 texto = [
@@ -207,8 +205,6 @@ texto = [
 depende = ["livro_de_receitas"]
 tarefas = ["item cookingforblockheads:cooking_table", "item cookingforblockheads:white_fridge", "item cookingforblockheads:white_oven", "item cookingforblockheads:sink"]
 premios = ["xp 125", "item minecraft:terracotta 32", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "vaca_na_jarra"
@@ -230,6 +226,7 @@ opcional = true
 [[q]]
 nome = "tralha"
 ramo = "Pesca"
+papel = "marco"
 titulo = "Tralha de pesca"
 sub = "Quem mente sobre peixe começa aqui"
 texto = [
@@ -240,7 +237,6 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item aquaculture:iron_fishing_rod", "item aquaculture:tackle_box"]
 premios = ["xp 60", "item minecraft:string 16"]
-forma = "hexagon"
 
 [[q]]
 nome = "minhocario"

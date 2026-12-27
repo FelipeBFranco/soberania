@@ -1,7 +1,8 @@
-titulo = "O Caminho da Raça"
-grupo = "tensura"
+titulo = "O caminho da raça — evoluir"
+dica = "As raças do Tensura e como cada uma evolui. O resto do caminho só aparece na sua."
+grupo = "evolucao"
 icone = "tensura:royal_blood"
-ordem = 30
+ordem = 0
 prefixo = "32"
 era = 0
 modo = "flexible"
@@ -11,6 +12,7 @@ modo = "flexible"
 nome = "espelho"
 ramo = "Quem você é"
 titulo = "O espelho"
+icone = "minecraft:glass_pane"
 sub = "Ninguém reencarna igual"
 texto = [
   "Cada raça cresce de um jeito. Umas mudam cedo e barato. Outras passam muito tempo iguais e depois assustam todo mundo.",
@@ -26,6 +28,7 @@ premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
 [[q]]
 nome = "evoluir"
 ramo = "Quem você é"
+papel = "marco"
 titulo = "&6Primeira evolução&r"
 sub = "O espelho não te reconhece"
 texto = [
@@ -36,8 +39,6 @@ texto = [
 depende = ["espelho"]
 tarefas = ["avanco tensura:grow_spurt"]
 premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.5
 
 # ── Goblin ──
 [[q]]

@@ -1,7 +1,8 @@
-titulo = "Semente e Ovo"
-grupo = "tensura"
+titulo = "Semente e ovo — o despertar"
+dica = "De Especial A a Verdadeiro Lorde Demônio ou Verdadeiro Herói."
+grupo = "evolucao"
 icone = "tensura:royal_blood"
-ordem = 90
+ordem = 8
 prefixo = "39"
 era = 3
 modo = "flexible"
@@ -22,13 +23,12 @@ texto = [
 depende = ["era_2_ferro:porta", "caca_e_rank:rank_a"]
 tarefas = ["avanco tensura:sa_rank"]
 premios = ["xp 200", "item tensura:high_quality_magic_crystal 6", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "encruzilhada"
 ramo = "A encruzilhada"
 titulo = "De que lado você está"
+icone = "minecraft:compass"
 sub = "Pergunta ruim, resposta boa"
 texto = [
   "Toda alma tem um &balinhamento&r, e ele veio com a sua raça. &bMajin&r carrega a &6Semente&r de Lorde Demônio. &bPadrão&r e &bSagrado&r podem chocar o &6Ovo&r do Herói. &bCaos&r tem as duas portas abertas e um problema de identidade.",
@@ -81,7 +81,7 @@ sub = "Você já não conta em voz alta"
 texto = [
   "Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta.",
   "",
-  "O Inferno abre no capítulo seguinte e tem fila de voluntários.",
+  "O Inferno abre em Grandes caçadas II e tem fila de voluntários.",
 ]
 depende = ["almas_mil"]
 tarefas = ["existencia SOUL 500 | Cinco mil almas recolhidas"]
@@ -93,6 +93,7 @@ escondida = true
 nome = "corte"
 ramo = "A Semente"
 titulo = "A corte reunida"
+icone = "minecraft:golden_helmet"
 sub = "Quem estiver perto muda junto"
 texto = [
   "O despertar vem com a &bFesta da Colheita&r: três minutos em que você fica &ecego e parado&r, e em que os seus &bsúditos nomeados&r a até trinta blocos evoluem com você.",
@@ -125,6 +126,7 @@ escondida = true
 [[q]]
 nome = "lorde_demonio"
 ramo = "A Semente"
+papel = "fim"
 titulo = "&6Verdadeiro Lorde Demônio&r"
 sub = "A festa era sua"
 texto = [
@@ -136,8 +138,6 @@ depende = ["almas_todas"]
 tarefas = ["desperta DEMON_LORD | Despertar como Lorde Demônio"]
 premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
 icone = "minecraft:nether_star"
-forma = "gear"
-tamanho = 1.8
 escondida = true
 
 # ── O Ovo ──
@@ -149,7 +149,7 @@ sub = "Reza que alguém escuta"
 texto = [
   "O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns.",
   "",
-  "Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro.",
+  "Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e labirinto tem o caminho inteiro.",
 ]
 depende = ["encruzilhada"]
 tarefas = ["espirito EARTH GREATER | Espírito Maior da terra", "espirito FLAME GREATER | Espírito Maior do fogo", "espirito WATER GREATER | Espírito Maior da água", "espirito WIND GREATER | Espírito Maior do vento", "espirito SPACE GREATER | Espírito Maior do espaço"]
@@ -193,6 +193,7 @@ sem_receita = "refino ou alquimista anão"
 [[q]]
 nome = "heroi"
 ramo = "O Ovo"
+papel = "fim"
 titulo = "&6Verdadeiro Herói&r"
 sub = "Chocou no pior momento, como sempre"
 texto = [
@@ -204,8 +205,6 @@ depende = ["rival"]
 tarefas = ["desperta HERO | Despertar como Herói"]
 premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
 icone = "minecraft:nether_star"
-forma = "gear"
-tamanho = 1.8
 escondida = true
 
 # ── O reino acorda ──
@@ -223,8 +222,6 @@ depende = ["lorde_demonio", "heroi"]
 tarefas = ["avanco tensura:higher_form"]
 premios = ["xp 250", "item tensura:gold_coin 8", "dadiva"]
 minimo = 1
-forma = "gear"
-tamanho = 1.6
 
 [[q]]
 nome = "feriado"

@@ -7,6 +7,29 @@
 		id: "minecraft:nether_star"
 	}
 	id: "4100000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.77d, x: 1.62d, y: 2.13d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.77d, x: 1.62d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_historia.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 10.19d, x: 8.0d, y: 2.13d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 10.19d, x: 8.0d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_recursos.png", order: 2, rotation: 0.0d, width: 2.0d, x: 4.79d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.94d, x: 14.88d, y: 2.13d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.94d, x: 14.88d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_energia.png", order: 2, rotation: 0.0d, width: 1.67d, x: 13.78d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.17d, x: 1.79d, y: 8.36d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.17d, x: 1.79d, y: 5.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_cidade.png", order: 2, rotation: 0.0d, width: 1.42d, x: 0.91d, y: 5.03d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.9d, x: 5.21d, y: 8.36d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.9d, x: 5.21d, y: 5.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_estrelas.png", order: 2, rotation: 0.0d, width: 2.0d, x: 5.13d, y: 5.03d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.02d, x: 10.29d, y: 8.36d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.02d, x: 10.29d, y: 5.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_prestigio.png", order: 2, rotation: 0.0d, width: 2.08d, x: 8.05d, y: 5.03d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.35d, x: 15.56d, y: 8.36d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.35d, x: 15.56d, y: 5.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_porta.png", order: 2, rotation: 0.0d, width: 1.67d, x: 15.14d, y: 5.03d }
+	]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -18,6 +41,9 @@
 				"Quatro obras dizem que o reino vai durar mais que você: uma &bfonte que não seca&r, um &bsol no porão&r, um &bpé nas estrelas&r e uma &bcidade de verdade&r. Faça na ordem que quiser."
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
 			id: "4100000001001000"
 			rewards: [
 				{
@@ -31,7 +57,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Ninguém acima de você. E agora?"
 			tasks: [
@@ -42,17 +68,19 @@
 				}
 			]
 			title: "【História】 Soberania"
-			x: 0.0d
-			y: 0.0d
+			x: 1.62d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4100000001006000" "4100000001007000" "4100000001008000" "4100000001009000" "410000000100A000"]
 			description: [
-				"Ponha &edois&r dos ofícios do ramo Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre."
+				"Ponha &edois&r dos ofícios do quadro Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre."
 				""
 				"&7Dica: replicador de matéria não existe aqui, de propósito. Riqueza neste reino tem que vir de algum lugar.&r"
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:water_bucket"
+			}
 			id: "4100000001002000"
 			min_required_dependencies: 2
 			rewards: [
@@ -84,17 +112,19 @@
 				}
 			]
 			title: "【Marco】 A fonte que não seca"
-			x: 1.5d
-			y: 0.0d
+			x: 8.0d
+			y: 3.22d
 		}
 		{
 			dependencies: ["410000000100B000" "410000000100C000"]
 			description: [
-				"Ligue &eum&r dos reatores do ramo Energia. A conta de luz do reino acaba, e a de juízo aumenta."
+				"Ligue &eum&r dos reatores do quadro Energia. A conta de luz do reino acaba, e a de juízo aumenta."
 				""
 				"&7Dica: longe da praça. Longe da escola. Longe do seu quarto também.&r"
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sunflower"
+			}
 			id: "4100000001003000"
 			min_required_dependencies: 1
 			rewards: [
@@ -126,8 +156,8 @@
 				}
 			]
 			title: "【Marco】 Um sol no porão"
-			x: 3.0d
-			y: 0.0d
+			x: 14.88d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4100000001011000"]
@@ -136,7 +166,6 @@
 				""
 				"São cem camas, cem pratos e cem opiniões sobre o seu governo. Nenhum chefe deste pack foi tão difícil."
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "minecolonies:blockhuttownhall"
 			}
@@ -161,7 +190,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Os vizinhos chamam de capital"
 			tasks: [
 				{
@@ -171,8 +200,8 @@
 				}
 			]
 			title: "【Marco】 Cem moradores"
-			x: 4.5d
-			y: 0.0d
+			x: 1.79d
+			y: 7.89d
 		}
 		{
 			dependencies: ["4100000001002000" "4100000001003000" "4100000001004000"]
@@ -185,6 +214,10 @@
 				""
 				"&7Veja antes: 【Marco】 Bandeira na Lua.&r"
 			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:netherite_block"
+			}
 			id: "4100000001005000"
 			rewards: [
 				{
@@ -205,7 +238,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Só falta o peso na cabeça"
 			tasks: [
 				{
@@ -215,8 +248,8 @@
 				}
 			]
 			title: "【Marco】 O alicerce"
-			x: 1.5d
-			y: 1.75d
+			x: 15.56d
+			y: 6.64d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -226,6 +259,7 @@
 				"Comece juntando &bInferium&r: ele é a base de toda essência maior. Depois plante, colha e devolva parte da colheita ao altar."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001006000"
 			optional: true
 			rewards: [
@@ -246,6 +280,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O fazendeiro pediu aumento, e merece"
 			tasks: [
 				{
@@ -261,8 +297,8 @@
 				}
 			]
 			title: "[Reino] Plantar minério"
-			x: 7.5d
-			y: 0.0d
+			x: 5.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -272,6 +308,7 @@
 				"&7Dica: chefes e as criaturas do Tensura ficam de fora. EP continua sendo coisa de quem suja a mão.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001007000"
 			optional: true
 			rewards: [
@@ -292,6 +329,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Eles nem precisam existir"
 			tasks: [
 				{
@@ -306,8 +345,8 @@
 				}
 			]
 			title: "[Mana] Monstros por correspondência"
-			x: 9.0d
-			y: 0.0d
+			x: 6.5d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -317,6 +356,7 @@
 				"&7Dica: num chunk longe da vila. O Construtor não sabe tapar um buraco desse tamanho, e você também não.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001008000"
 			optional: true
 			rewards: [
@@ -337,6 +377,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um buraco com vista para a rocha-mãe"
 			tasks: [
 				{
@@ -346,8 +388,8 @@
 				}
 			]
 			title: "[Ferro] Escavadeira"
-			x: 10.5d
-			y: 0.0d
+			x: 8.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -357,6 +399,7 @@
 				"Sem buraco e sem monstro. Só energia, e bastante."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001009000"
 			optional: true
 			rewards: [
@@ -377,6 +420,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O chão devolve se você insistir"
 			tasks: [
 				{
@@ -392,8 +437,8 @@
 				}
 			]
 			title: "[Ferro] Laser de minério"
-			x: 12.0d
-			y: 0.0d
+			x: 9.5d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -403,6 +448,7 @@
 				"Peça só o que falta. Ela obedece, e o terreno agradece."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "410000000100A000"
 			optional: true
 			rewards: [
@@ -423,6 +469,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Era o seu melhor amigo. Agora é uma máquina."
 			tasks: [
 				{
@@ -432,8 +480,8 @@
 				}
 			]
 			title: "[Ferro] Mineradora Digital"
-			x: 13.5d
-			y: 0.0d
+			x: 11.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -445,6 +493,7 @@
 				"&7Dica: comece pelo capítulo do Mekanism. Fusão é o fim daquela estrada, não o atalho.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "410000000100B000"
 			optional: true
 			rewards: [
@@ -465,6 +514,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Prender uma estrela, com garantia"
 			tasks: [
 				{
@@ -474,8 +525,8 @@
 				}
 			]
 			title: "[Ferro] Reator de Fusão"
-			x: 16.5d
-			y: 0.0d
+			x: 14.13d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001002000"]
@@ -485,6 +536,7 @@
 				"Mais barras de combustível rendem mais, e esquentam mais. Refrigerante no meio não é enfeite."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "410000000100C000"
 			optional: true
 			rewards: [
@@ -505,6 +557,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Maior, mais quente, mesma ideia ruim"
 			tasks: [
 				{
@@ -514,8 +568,8 @@
 				}
 			]
 			title: "[Ferro] Reator Reforçado"
-			x: 18.0d
-			y: 0.0d
+			x: 15.63d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4100000001001000"]
@@ -564,8 +618,8 @@
 				}
 			]
 			title: "[Ferro] O primeiro foguete"
-			x: 21.0d
-			y: 0.0d
+			x: 5.21d
+			y: 6.24d
 		}
 		{
 			dependencies: ["410000000100D000"]
@@ -608,8 +662,8 @@
 				}
 			]
 			title: "【Marco】 Bandeira na Lua"
-			x: 21.0d
-			y: 1.75d
+			x: 5.21d
+			y: 7.89d
 		}
 		{
 			dependencies: ["410000000100E000"]
@@ -618,6 +672,7 @@
 				""
 				"Leva &bdesh&r, um metal que só existe por lá. Primeiro se sofre, depois se mora."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ad_astra:oxygen_distributor"
 			}
@@ -641,6 +696,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tire o capacete. Agora sim."
 			tasks: [
 				{
@@ -651,8 +708,8 @@
 				}
 			]
 			title: "[Ferro] Ar de casa"
-			x: 21.0d
-			y: 3.5d
+			x: 5.21d
+			y: 9.54d
 		}
 		{
 			dependencies: ["410000000100F000"]
@@ -661,6 +718,7 @@
 				""
 				"Vênus e Mercúrio vêm depois. O sistema solar é grande e, até prova em contrário, está sem dono."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:red_sandstone"
 			}
@@ -684,6 +742,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Segunda província, mesmo rei"
 			tasks: [
 				{
@@ -694,8 +754,8 @@
 				}
 			]
 			title: "[Mundo] Marte"
-			x: 21.0d
-			y: 5.25d
+			x: 5.21d
+			y: 11.14d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001019000"]
@@ -730,8 +790,8 @@
 				}
 			]
 			title: "[Reino] A pesquisa Vila"
-			x: 24.0d
-			y: 0.0d
+			x: 1.79d
+			y: 6.24d
 		}
 		{
 			dependencies: ["4100000001004000"]
@@ -740,7 +800,7 @@
 				""
 				"O maior ataque que um reino sofre aqui traz oitenta invasores. A conta fecha de propósito."
 			]
-			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecolonies:banner_rally_guards"
 			}
@@ -764,6 +824,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Paz se escreve com exército"
 			tasks: [
 				{
@@ -774,8 +836,8 @@
 				}
 			]
 			title: "[Reino] Oitenta espadas"
-			x: 25.5d
-			y: 0.0d
+			x: 1.04d
+			y: 9.54d
 		}
 		{
 			dependencies: ["4100000001004000"]
@@ -784,7 +846,7 @@
 				""
 				"Não é meta, é horizonte. Mas é bom saber que ele existe."
 			]
-			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecolonies:blockhutuniversity"
 			}
@@ -808,6 +870,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quinhentos bifes e doze a mais, por garantia"
 			tasks: [
 				{
@@ -817,8 +881,8 @@
 				}
 			]
 			title: "[Reino] A pesquisa Cidade"
-			x: 27.0d
-			y: 0.0d
+			x: 2.54d
+			y: 9.54d
 		}
 		{
 			dependencies: ["4100000001001000" "2100000001027000"]
@@ -828,6 +892,7 @@
 				"Todo reino tem um mago. Poucos têm o último."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001014000"
 			optional: true
 			rewards: [
@@ -848,6 +913,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O título vem com torre"
 			tasks: [
 				{
@@ -857,8 +924,8 @@
 				}
 			]
 			title: "[Mana] Arquimago do reino"
-			x: 0.0d
-			y: 8.5d
+			x: 7.89d
+			y: 6.24d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001013000"]
@@ -868,6 +935,7 @@
 				"O metal vem do End. O passo seguinte é o &bdraconium despertado&r, e esse cobra o coração de um dragão."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4100000001015000"
 			optional: true
 			rewards: [
@@ -888,6 +956,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quatro injetores e um pedido de desculpas"
 			tasks: [
 				{
@@ -903,8 +973,8 @@
 				}
 			]
 			title: "[Ferro] Fusão dracônica"
-			x: 1.5d
-			y: 8.5d
+			x: 9.39d
+			y: 6.24d
 		}
 		{
 			dependencies: ["4100000001015000"]
@@ -913,6 +983,7 @@
 				""
 				"Peça licença ao povo antes de ligar qualquer coisa feita disto."
 			]
+			icon_scale: 0.8d
 			id: "4100000001016000"
 			optional: true
 			rewards: [
@@ -933,6 +1004,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Agora o metal olha de volta"
 			tasks: [
 				{
@@ -942,8 +1015,8 @@
 				}
 			]
 			title: "[Ferro] Draconium despertado"
-			x: 1.5d
-			y: 10.25d
+			x: 9.39d
+			y: 7.84d
 		}
 		{
 			dependencies: ["4100000001001000" "4000000001007000"]
@@ -977,8 +1050,8 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O salão de troféus precisou de reforma"
 			tasks: [
 				{
@@ -990,8 +1063,8 @@
 				}
 			]
 			title: "[Caçada] Nenhum gigante de pé"
-			x: 3.0d
-			y: 8.5d
+			x: 11.04d
+			y: 6.39d
 		}
 		{
 			dependencies: ["4100000001001000"]
@@ -1001,6 +1074,7 @@
 				"Existe um degrau depois deste. Ninguém que chegou lá quis explicar."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:dragon_breath"
 			}
@@ -1024,6 +1098,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não há mais nada acima na tabela"
 			tasks: [
 				{
@@ -1035,9 +1111,12 @@
 				}
 			]
 			title: "[Mana] Classe Catástrofe"
-			x: 4.5d
-			y: 8.5d
+			x: 12.69d
+			y: 6.24d
 		}
+	]
+	subtitle: [
+		"Reator, foguete, cem moradores. O último trecho antes da Coroa."
 	]
 	title: "Era IV — Soberania"
 }

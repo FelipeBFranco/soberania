@@ -1,7 +1,8 @@
-titulo = "Floresta do Crepúsculo"
-grupo = "pilares"
+titulo = "Crepúsculo — Twilight Forest"
+dica = "A Floresta do Crepúsculo e os chefes dela, na ordem certa."
+grupo = "mundo"
 icone = "twilightforest:twilight_portal_miniature_structure"
-ordem = 51
+ordem = 3
 prefixo = "54"
 era = 2
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era1:crepusculo"]
 tarefas = ["avanco twilightforest:magic_map | Fazer o Mapa Mágico"]
 premios = ["xp 60", "item minecraft:paper 16"]
 icone = "twilightforest:magic_map"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "madeira_ferro"
@@ -74,6 +73,7 @@ opcional = true
 [[q]]
 nome = "naga"
 ramo = "Chefes"
+papel = "marco"
 titulo = "Escama de Naga"
 sub = "O couro que abriu a porta"
 texto = [
@@ -85,11 +85,11 @@ depende = ["mapa", "era_2_ferro:naga"]
 tarefas = ["avanco twilightforest:naga_armors | Fazer a túnica e as calças de Naga"]
 premios = ["xp 100", "item minecraft:leather 16"]
 icone = "twilightforest:naga_scale"
-forma = "hexagon"
 
 [[q]]
 nome = "cetro"
 ramo = "Chefes"
+papel = "marco"
 titulo = "Quatro cetros"
 sub = "Herança de quem não morreu direito"
 texto = [
@@ -101,7 +101,6 @@ depende = ["naga", "era_2_ferro:lich"]
 tarefas = ["avanco twilightforest:progress_lich | Derrotar o Lich"]
 premios = ["xp 125", "item minecraft:ender_pearl 8", "trouxa"]
 icone = "twilightforest:lifedrain_scepter"
-forma = "hexagon"
 
 [[q]]
 nome = "labirinto"
@@ -137,6 +136,7 @@ opcional = true
 [[q]]
 nome = "hidra"
 ramo = "Pântano"
+papel = "marco"
 titulo = "Hidra"
 sub = "Corte uma. Não, não corte."
 texto = [
@@ -148,8 +148,6 @@ depende = ["labirinto"]
 tarefas = ["avanco twilightforest:progress_hydra | Derrotar a Hidra"]
 premios = ["xp 250", "item minecraft:fire_charge 16", "bolsa"]
 icone = "twilightforest:hydra_trophy"
-forma = "diamond"
-tamanho = 1.4
 
 [[q]]
 nome = "cavaleiros"
@@ -169,6 +167,7 @@ icone = "twilightforest:knight_phantom_trophy"
 [[q]]
 nome = "ur_ghast"
 ramo = "Floresta Sombria"
+papel = "marco"
 titulo = "Ur-Ghast"
 sub = "Chora. Desvie das lágrimas."
 texto = [
@@ -180,8 +179,6 @@ depende = ["cavaleiros"]
 tarefas = ["avanco twilightforest:progress_ur_ghast | Derrotar a Ur-Ghast"]
 premios = ["xp 250", "item minecraft:ghast_tear 4", "bolsa"]
 icone = "twilightforest:ur_ghast_trophy"
-forma = "diamond"
-tamanho = 1.4
 
 [[q]]
 nome = "ieti"
@@ -201,6 +198,7 @@ icone = "twilightforest:alpha_yeti_trophy"
 [[q]]
 nome = "rainha"
 ramo = "Neve"
+papel = "marco"
 titulo = "Palácio Aurora"
 sub = "Todos os andares são o errado"
 texto = [
@@ -212,8 +210,6 @@ depende = ["ieti"]
 tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]
 premios = ["xp 250", "item minecraft:blue_ice 16", "bolsa"]
 icone = "twilightforest:snow_queen_trophy"
-forma = "diamond"
-tamanho = 1.4
 
 # ── Planalto ──
 [[q]]
@@ -230,8 +226,6 @@ depende = ["hidra", "ur_ghast", "rainha"]
 tarefas = ["avanco twilightforest:progress_merge | Derrotar os três grandes"]
 premios = ["xp 300", "item minecraft:diamond_block", "dadiva"]
 icone = "twilightforest:uberous_soil"
-forma = "gear"
-tamanho = 1.7
 
 [[q]]
 nome = "feijao"
@@ -251,6 +245,7 @@ icone = "twilightforest:magic_beans"
 [[q]]
 nome = "cinzas"
 ramo = "Planalto"
+papel = "fim"
 titulo = "Lâmpada de Cinzas"
 sub = "Jardinagem definitiva"
 texto = [
@@ -262,5 +257,3 @@ depende = ["feijao"]
 tarefas = ["avanco twilightforest:progress_troll | Achar a Lâmpada de Cinzas", "avanco twilightforest:progression_end | Chegar ao Platô Final"]
 premios = ["xp 400", "item minecraft:diamond_block 2", "dadiva"]
 icone = "twilightforest:lamp_of_cinders"
-forma = "gear"
-tamanho = 1.6

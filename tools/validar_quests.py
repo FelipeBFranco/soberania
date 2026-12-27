@@ -7,7 +7,7 @@
 Os dois despejos saem de tools/sonda_registro.js e tools/sonda_travas.js num servidor de teste.
 Item sem receita pode ser natural, saque ou troca: vira aviso, e some com `sem_receita = "de onde vem"` na quest.
 """
-import collections, glob, json, os, re, subprocess, sys
+import collections, copy, glob, json, os, re, subprocess, sys
 sys.stdout.reconfigure(encoding='utf-8'); sys.dont_write_bytecode = True
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 import gerar_quests as G
@@ -21,16 +21,18 @@ E = lambda o, m: erros.append(f'{o}: {m}'); A = lambda o, m: avisos.append(f'{o}
 # estrutura
 for c in caps:
     cap = c['_nome']
-    for k in ('titulo', 'grupo', 'icone', 'ordem', 'prefixo', 'era'):
+    for k in ('titulo', 'dica', 'grupo', 'icone', 'ordem', 'prefixo', 'era'):
         if k not in c: E(cap, f'falta {k}')
-    try: G.posicionar(c)
-    except SystemExit as e: E(cap, str(e)); continue
+    if c.get('grupo') not in G.GRUPOS: E(cap, f"grupo desconhecido {c.get('grupo')}"); continue
+    if len(c['titulo']) > 31: E(cap, f"título com {len(c['titulo'])} letras, o limite é 31: alarga a barra lateral")
+    if ruim := {q['papel'] for q in c['q'] if 'papel' in q} - set(G.quadros.PAPEIS): E(cap, f'papel desconhecido {ruim}'); continue
+    pagina = copy.deepcopy(c); G.enxugar(pagina); G.posicionar(pagina); onde = {q['nome']: (q['_x'], q['_y'], G.tamanho(q)) for q in pagina['q']}
     lugar = {}
     for q in c['q']:
         o = f"{cap}:{q.get('nome')}"
         for k in ('nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios'):
             if not q.get(k): E(o, f'falta {k}')
-        if sobra := set(q) - {'nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios', 'depende', 'minimo', 'ramo', 'x', 'y', '_x', '_y', 'icone', 'forma', 'tamanho', 'opcional', 'escondida', 'so_quando_abrir', 'sem_receita', 'era'}: E(o, f'campo desconhecido {sobra}')
+        if sobra := set(q) - {'nome', 'titulo', 'sub', 'texto', 'tarefas', 'premios', 'depende', 'minimo', 'ramo', 'cartao', 'papel', 'icone', 'opcional', 'escondida', 'so_quando_abrir', 'sem_receita', 'era'}: E(o, f'campo desconhecido {sobra}')
         txt = '\n'.join(q.get('texto', []))
         if len(txt) < 90: E(o, 'texto curto demais')
         if len(txt) > 1100: A(o, f'texto longo ({len(txt)})')
@@ -39,10 +41,10 @@ for c in caps:
         for d in q.get('depende', []):
             cd, _, qd = d.partition(':')
             if d not in nomes[cap] and d not in externas and not (cd in nomes and qd in nomes[cd]): E(o, f'dependência inexistente "{d}"')
-        p = (round(q['_x'], 1), round(q['_y'], 1))
-        for r, n in lugar.items():
-            if abs(r[0] - p[0]) < 1.2 and abs(r[1] - p[1]) < 1.2: E(o, f'em cima de {n}')
-        lugar[p] = q['nome']
+        p = onde[q['nome']]
+        for n, r in lugar.items():
+            if (r[0] - p[0]) ** 2 + (r[1] - p[1]) ** 2 < ((r[2] + p[2]) / 2) ** 2: E(o, f'em cima de {n}')
+        lugar[q['nome']] = p
         for i, t in enumerate(q.get('tarefas', [])):
             try: G.tarefa(t, '0', o)
             except (SystemExit, IndexError, ValueError) as e: E(o, f'tarefa "{t}": {e}')

@@ -1,5 +1,6 @@
-titulo = "Manual do reencarnado"
-grupo = "ajuda"
+titulo = "Manual do reencarnado — ajuda"
+dica = "Como ler este livro, as teclas, as receitas e o que fazer quando algo dá errado."
+grupo = "comeco"
 icone = "minecraft:knowledge_book"
 ordem = 0
 prefixo = "23"
@@ -12,20 +13,53 @@ modo = "flexible"
 nome = "livro"
 ramo = "O livro"
 titulo = "Comece por aqui"
+icone = "minecraft:knowledge_book"
 sub = "Morrer foi a parte fácil"
-forma = "gear"
-tamanho = 1.5
-texto = ["A tecla &eL&r abre este livro. À esquerda ficam os capítulos; no meio, as missões, ligadas por linhas.", "", "As &6Eras&r são a estrada principal. Os &6Pilares&r (máquinas, magia, armazém) são os ramais: entre quando precisar. Este manual é para consultar quando algo não fizer sentido.", "", "Leia uma missão, marque a caixa embaixo, pegue o prêmio e siga a linha.", "", "&7Dica: não existe ordem errada neste capítulo. Vá direto ao ramo da sua dúvida.&r"]
+texto = [
+  "A tecla &eL&r abre este livro. À esquerda ficam os capítulos, em sete partes:",
+  "",
+  "- &eComece aqui&r: este manual e as regras do jogo.",
+  "- &6Eras&r: a história. É a estrada principal.",
+  "- &aEvolução&r: a sua raça, o seu rank e os seus poderes.",
+  "- &cReino&r: a Capital, a sua colônia e os vizinhos.",
+  "- &fFerro&r: armazém, máquinas, energia e forja.",
+  "- &dMana&r: as escolas de magia.",
+  "- &bMundo&r: lugares, bichos e chefes.",
+  "",
+  "&6Siga as Eras, uma por vez.&r Quando uma delas pedir algo que você não conhece, abra a parte com aquele nome. Pare o mouse em cima de um capítulo e ele diz o que tem dentro.",
+  "",
+  "Marque a caixa embaixo, pegue o prêmio e vá para a &6Era 0 — Despertar&r. Este manual fica aqui para quando algo não fizer sentido.",
+]
 tarefas = ["marcar Entendi, próxima"]
 premios = ["xp 15", "item minecraft:bread 8"]
 
 [[q]]
+nome = "formas"
+ramo = "O livro"
+titulo = "Como ler uma página"
+icone = "minecraft:map"
+sub = "Cada forma quer dizer uma coisa"
+texto = [
+  "Cada quadro é um assunto, com o nome em cima. Dentro dele, siga as linhas de cima para baixo. Entre quadros, comece pelo que quiser.",
+  "",
+  "- &eEngrenagem&r: onde o capítulo começa. A maior é onde ele termina.",
+  "- &eHexágono&r: marco, uma conquista que vale parar para fazer.",
+  "- &eCírculo&r: um passo comum.",
+  "- &eLosango&r: opcional. Dá prêmio e não tranca nada.",
+  "",
+  "&7Dica: há missão que espera algo de outro quadro, e aí a linha não aparece. Pare o mouse em cima dela para ver de onde vem.&r",
+]
+depende = ["livro"]
+tarefas = ["marcar Sei ler uma página"]
+premios = ["xp 15"]
+
+[[q]]
 nome = "equipe"
 ramo = "O livro"
+papel = "marco"
 titulo = "O reino joga junto"
+icone = "minecraft:white_banner"
 sub = "Façam isto antes de qualquer outra coisa"
-forma = "hexagon"
-tamanho = 1.4
 texto = ["Joga com amigos? Montem a &6equipe&r agora. Abra o inventário, clique em &eMinha Equipe&r na barra de botões e escolha &eCriar um Grupo&r. Só uma pessoa cria; ela convida as outras pela mesma tela.", "", "Também dá pelo chat: &e/ftbteams party create&r, depois &e/ftbteams party invite&r com o nome do amigo. Ele entra com &e/ftbteams party join&r.", "", "Na equipe, o &bprogresso é de todos&r: um faz, conta para o reino. O &bprêmio é de cada um&r: cada jogador abre a missão e pega o seu.", "", "&7Dica: joga sozinho? Marque e siga. Nada aqui exige companhia.&r"]
 depende = ["livro"]
 tarefas = ["marcar Minha equipe está formada, ou jogo sozinho"]
@@ -35,6 +69,7 @@ premios = ["xp 25", "item minecraft:white_banner"]
 nome = "fixar"
 ramo = "O livro"
 titulo = "Um bilhete na tela"
+icone = "minecraft:item_frame"
 sub = "Para não esquecer no meio do caminho"
 texto = ["Abra uma missão e clique em &eFixar&r. Ela fica no canto da tela enquanto você joga, com o que falta.", "", "Saiu para buscar ferro e voltou com três flores e um lobo? É para isso que serve.", "", "&7Dica: há também o Auto-fixar, que mostra sozinho as missões disponíveis. Se a tela ficar cheia, desligue e fixe só uma.&r"]
 depende = ["livro"]
@@ -45,6 +80,7 @@ premios = ["xp 15"]
 nome = "ver_receita"
 ramo = "O livro"
 titulo = "Clique no item"
+icone = "minecraft:crafting_table"
 sub = "O livro sabe a receita"
 texto = ["Quando uma missão pede um item, &eclique nele&r dentro da missão: a receita abre na hora. Clique nos ingredientes para ver a receita deles também.", "", "Assim você nunca precisa decorar nada, nem sair do jogo para pesquisar. Muitas receitas deste pack são diferentes das que você viu por aí: confie na tela, e não na memória.", "", "&7Dica: as missões que pedem item só conferem se você tem. O item continua seu.&r"]
 depende = ["livro"]
@@ -55,6 +91,7 @@ premios = ["xp 15", "item minecraft:crafting_table"]
 nome = "premios"
 ramo = "O livro"
 titulo = "O que é seu"
+icone = "minecraft:chest"
 sub = "Prêmio parado não alimenta colono"
 texto = ["Missão completa não entrega sozinha: abra-a e clique no prêmio. Há um botão que &epega todas as recompensas&r de uma vez.", "", "As &btrouxas&r e &bbolsas&r são sorteio e ficam de fora desse botão. Pegue-as uma a uma, na própria missão.", "", "&7Dica: um prêmio que não sai costuma sair depois de fechar e abrir o jogo. Se teimar, avise quem cuida do pack e diga o nome da missão.&r"]
 depende = ["fixar"]
@@ -67,6 +104,7 @@ premios = ["xp 25", "trouxa"]
 nome = "teclas_combate"
 ramo = "Teclas"
 titulo = "Mãos na luta"
+icone = "minecraft:iron_sword"
 sub = "Decore quatro, o resto vem"
 texto = ["As teclas de combate não dividem função com nenhum mod:", "", "- &eZ&r, &eX&r e &eC&r: suas três habilidades. &eAlt&r troca o modo.", "- &eV&r: esquiva. &eR&r: habilidade de raça.", "- &eG&r: lançar magia do grimório. &eH&r: escolher qual.", "- &eN&r: nomear uma criatura. &eK&r: painel com raça, EP e habilidades.", "", "&7Dica: comece com Z e V. Atacar e sair da frente resolve a primeira semana.&r"]
 depende = ["livro"]
@@ -77,6 +115,7 @@ premios = ["xp 25", "item minecraft:cooked_beef 8"]
 nome = "teclas_bolso"
 ramo = "Teclas"
 titulo = "O que você carrega"
+icone = "sophisticatedbackpacks:backpack"
 sub = "Sem abrir metade dos menus"
 texto = ["- &eB&r: abre a mochila. &eShift + B&r, com um baú à frente, guarda ou pega.", "- &eCtrl + I&r: terminal de armazenamento sem fio, quando você tiver um.", "- &eO&r: livro do Ars Nouveau.", "- &eI&r: troca o modo da ferramenta do Mekanism.", "", "Não precisa de todas hoje. Volte aqui quando ganhar o aparelho.", "", "&7Dica: no Mac, o Ctrl das combinações é a tecla Command.&r"]
 depende = ["teclas_combate"]
@@ -87,6 +126,7 @@ premios = ["xp 15", "item minecraft:torch 16"]
 nome = "teclas_veio"
 ramo = "Teclas"
 titulo = "O veio inteiro"
+icone = "minecraft:iron_pickaxe"
 sub = "Uma picaretada, vinte minérios"
 texto = ["Segure a &ecrase&r (a tecla do acento grave) e quebre um bloco: os iguais que estão encostados vão junto, até 64. Serve para veio, árvore e areia.", "", "Com a crase segurada, &eShift e a roda do mouse&r trocam a forma: túnel, escada e outras.", "", "Na lavoura, &eclique direito&r na planta madura colhe sem arrancar. Não precisa replantar.", "", "&7Dica: minerar em veio gasta fome. Leve pão, ou volte de barriga vazia e mochila cheia.&r"]
 depende = ["teclas_combate"]
@@ -97,6 +137,7 @@ premios = ["xp 25", "item minecraft:iron_pickaxe"]
 nome = "sem_tecla"
 ramo = "Teclas"
 titulo = "Essa tecla não faz nada"
+icone = "minecraft:lever"
 sub = "Provavelmente é verdade"
 texto = ["Jatos, varinhas e outros aparelhos raros vêm &esem tecla&r, para não atrapalhar o resto. Quando for usar um, abra &eOpções, Controles&r, procure o nome do mod na busca e escolha a sua.", "", "Se uma tecla deste manual faz outra coisa, ela foi trocada na sua instalação. Na mesma tela, &eRedefinir teclas&r devolve o padrão do pack, e apaga os ajustes que você fez.", "", "&7Dica: dentro de Controles, vermelho quer dizer que duas funções brigam pela mesma tecla.&r"]
 depende = ["teclas_bolso"]
@@ -107,6 +148,7 @@ premios = ["xp 15"]
 nome = "baus_proximos"
 ramo = "Teclas"
 titulo = "Guardar sem abrir"
+icone = "minecraft:barrel"
 sub = "O baú está logo ali, não precisa ir"
 texto = [
   "Vale para baús, barris e mochilas a até &e10 blocos&r:",
@@ -127,6 +169,7 @@ premios = ["xp 25", "item minecraft:chest 4"]
 nome = "roda_atalhos"
 ramo = "Teclas"
 titulo = "A roda"
+icone = "minecraft:compass"
 sub = "Para o que não coube no teclado"
 texto = [
   "Segure &e=&r, aponte e clique. A roda tem o que ficou sem tecla: acessórios, terminal sem fio, jato, lista de chefes, equipe e territórios.",
@@ -145,6 +188,7 @@ premios = ["xp 15"]
 nome = "emi"
 ramo = "Achar receita"
 titulo = "A lista da direita"
+icone = "minecraft:spyglass"
 sub = "Quase quinhentos mods, uma busca"
 texto = ["Com o inventário aberto, a lista à direita é o &bEMI&r: tudo o que existe no pack. Escreva o nome na barra de busca, embaixo.", "", "Com o mouse sobre um item: &eR&r mostra como se faz, &eU&r mostra para que serve. Funciona no inventário, no baú e na própria receita.", "", "&eU&r é a tecla mais subestimada do jogo. Achou uma coisa estranha? Pergunte para que serve antes de jogar fora.", "", "&7Dica: a lista sumiu? Ctrl + O esconde e mostra.&r"]
 depende = ["livro"]
@@ -155,6 +199,7 @@ premios = ["xp 15", "item minecraft:book 2"]
 nome = "favoritos"
 ramo = "Achar receita"
 titulo = "Lista de compras"
+icone = "minecraft:nether_star"
 sub = "Do lado esquerdo, onde a mão alcança"
 texto = ["Com o mouse sobre um item, &eA&r guarda-o nos &bfavoritos&r, à esquerda da tela. Dá para favoritar uma receita inteira, e não só o item.", "", "Vai construir algo grande? Favorite as três ou quatro peças principais e trabalhe só com elas à vista.", "", "&7Dica: A de novo tira da lista. Favorito velho é bagunça com outro nome.&r"]
 depende = ["emi"]
@@ -165,6 +210,7 @@ premios = ["xp 15"]
 nome = "arvore"
 ramo = "Achar receita"
 titulo = "A conta fechada"
+icone = "minecraft:oak_sapling"
 sub = "Quanto ferro, afinal?"
 texto = ["Na tela de uma receita há o botão &eVer Árvore de Receitas&r. Ele abre a peça até a matéria-prima, etapa por etapa.", "", "É o jeito de descobrir, antes de sair de casa, que o item de uma linha pede uma tarde de mina.", "", "Ao lado, &eFabricar Receita&r põe os ingredientes na bancada para você, se estiverem no inventário.", "", "&7Dica: metal de vários mods parece igual na lista. Neste pack eles foram unificados, então qualquer um serve.&r"]
 depende = ["emi"]
@@ -175,6 +221,7 @@ premios = ["xp 15", "item minecraft:iron_ingot 4"]
 nome = "guias"
 ramo = "Achar receita"
 titulo = "Os dois livros da mochila"
+icone = "minecraft:book"
 sub = "Alguém escreveu isto para você"
 texto = ["Você nasceu com dois livros. O &6Livro da Soberania&r explica este pack: a primeira hora, a colônia, as máquinas, a magia e o que vem depois.", "", "O &6Tomo dos Guias&r reúne os manuais de dezenas de mods. Abra o de um mod só quando for mexer nele, ou você passa o fim de semana lendo.", "", "Perdeu o Livro da Soberania? Livro, lingote de ferro e um Cristal Mágico de Baixa Qualidade fazem outro.", "", "&7Dica: receita diz o que juntar. Guia diz o que fazer depois. Se travou, é o guia que falta.&r"]
 depende = ["emi"]
@@ -185,6 +232,7 @@ premios = ["xp 15", "item tensura:low_quality_magic_crystal"]
 nome = "receita_trocada"
 ramo = "Achar receita"
 titulo = "Receita alterada"
+icone = "soberania:peca_de_mestre"
 sub = "Não é defeito, é política"
 texto = [
   "Viu &bSoberania: receita alterada&r embaixo do nome de um item? Ele pede peça de outro pilar: a máquina quer um artesão, o livro de magia quer um papel assinado.",
@@ -203,6 +251,7 @@ premios = ["xp 15"]
 nome = "tumulo"
 ramo = "O pack já faz"
 titulo = "Morreu? Calma"
+icone = "minecraft:skeleton_skull"
 sub = "Tem uma lápide com o seu nome"
 texto = ["Ao morrer, seus itens ficam numa &bLápide&r no lugar da morte. Volte e quebre-a: tudo retorna para você.", "", "Você também recebe um &bObituário&r, com o lugar, a dimensão e a hora. É ele que diz para onde voltar.", "", "Qualquer jogador pode quebrar a lápide de outro. Entre amigos é resgate; combine antes que vire piada.", "", "&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"]
 depende = ["livro"]
@@ -223,6 +272,7 @@ premios = ["xp 40", "item create:andesite_alloy 8"]
 nome = "arrumacao"
 ramo = "O pack já faz"
 titulo = "Arrumado sem você"
+icone = "minecraft:hopper"
 sub = "Pequenas gentilezas"
 texto = ["Três coisas que já funcionam:", "", "- &eBotão do meio&r do mouse organiza o baú ou o inventário sob o cursor.", "- Os dois botões no canto do baú &eguardam&r o que ele já tem ou &etrazem&r o que você já tem.", "- Quebrou a ferramenta? Outra igual sai do inventário para a sua mão. Sem igual, vem uma do mesmo tipo.", "", "O capítulo &6Armazém e logística&r continua daqui.", "", "&7Dica: ande com duas picaretas. A segunda só aparece quando a primeira acaba.&r"]
 depende = ["tumulo"]
@@ -233,6 +283,7 @@ premios = ["xp 15", "item minecraft:chest 2"]
 nome = "unificado"
 ramo = "O pack já faz"
 titulo = "Estanho é estanho"
+icone = "minecraft:iron_ingot"
 sub = "Um metal, uma versão"
 texto = ["Vários mods trazem o mesmo metal: aço, estanho, prata. Aqui eles foram &bunificados&r: o de um serve na receita de todos.", "", "Então não monte cinco baús de cobre, nem procure o minério do mod certo. Achou, serve.", "", "&7Dica: se dois itens de mesmo nome não se empilham, veja com U para que serve cada um antes de descartar.&r"]
 depende = ["arrumacao"]
@@ -245,6 +296,7 @@ premios = ["xp 15", "item minecraft:copper_ingot 8"]
 nome = "mapa"
 ramo = "Mapa e viagem"
 titulo = "Marque a casa"
+icone = "minecraft:filled_map"
 sub = "Antes de se perder, de preferência"
 texto = ["&eM&r abre o mapa-múndi. &eJ&r marca o lugar onde você está: dê um nome e uma cor. &eShift + J&r marca na hora, sem perguntar.", "", "Marque primeiro a casa. Depois, tudo que for longe e bom: vila, masmorra, montanha de minério, lugar onde você jurou voltar com armadura.", "", "&eP&r aproxima a visão, para olhar um chefe de longe e decidir que hoje não.", "", "&7Dica: Ctrl + J abre a lista de marcas. Apague as velhas de vez em quando.&r"]
 depende = ["livro"]
@@ -255,6 +307,7 @@ premios = ["xp 25", "item minecraft:compass"]
 nome = "viagem"
 ramo = "Mapa e viagem"
 titulo = "O preço da pressa"
+icone = "waystones:waystone"
 sub = "Teleporte cobra por bloco"
 texto = ["&bObeliscos&r ligam lugares distantes. Clique num para ativá-lo e ele entra na sua lista. A &bPedra de Teletransporte&r leva você a qualquer um da lista, de onde estiver.", "", "A viagem custa &eexperiência&r, e o preço cresce com a distância. Trocar de dimensão é o mais caro.", "", "Achou um obelisco perdido no mato? Ative, mesmo sem precisar. Um dia precisa.", "", "&7Dica: gaste a experiência em encantamento antes de viajar, ou viaje antes de juntar demais.&r"]
 depende = ["mapa"]
@@ -265,6 +318,7 @@ premios = ["xp 40", "item waystones:warp_scroll"]
 nome = "territorio"
 ramo = "Mapa e viagem"
 titulo = "Esta terra tem dono"
+icone = "minecraft:oak_fence"
 sub = "Reivindicar e manter acordada"
 texto = ["&eShift + M&r abre o mapa de territórios. Nele, &eC&r abre a tela de reivindicação: arraste com o &ebotão esquerdo&r para tomar os chunks, com o &edireito&r para soltar.", "", "&eShift e esquerdo&r deixa o chunk &bcarregado&r: as máquinas dali seguem trabalhando com você longe, enquanto alguém da equipe estiver no jogo.", "", "São 500 chunks para reivindicar e 25 para manter carregados. Use os 25 na fábrica.", "", "&7Dica: a colônia já mantém carregada a própria área. Não gaste os seus nela.&r"]
 depende = ["mapa"]
@@ -297,6 +351,7 @@ premios = ["xp 25", "item minecraft:stone_bricks 32"]
 nome = "colono_parado"
 ramo = "Reino"
 titulo = "Por que ele está parado?"
+icone = "minecraft:clock"
 sub = "Nem sempre é preguiça"
 texto = ["Confira nesta ordem:", "", "- &eA hora&r: de noite e em invasão ninguém trabalha. Chuva não é desculpa: aqui eles trabalham molhados.", "- &eO ícone&r sobre a cabeça dele, que diz o que falta.", "- &eA Prancheta&r: pedido em aberto quer dizer falta de item.", "- &eO caminho&r: ligue as cabanas com estrada de caminho de terra, cascalho, tijolos de pedra ou tábuas. Pedregulho não conta.", "", "Pontes com 3 blocos de largura e portas comuns. Porta de garagem e portão duplo, para um colono, são parede.", "", "&7Dica: trava sempre no mesmo ponto? Troque aquele bloco. O problema costuma ser o chão, não o colono.&r"]
 depende = ["prancheta"]
@@ -307,13 +362,14 @@ premios = ["xp 25", "item minecraft:gravel 32"]
 nome = "vigia"
 ramo = "Reino"
 titulo = "A lista de reclamações"
+icone = "minecraft:bell"
 sub = "Agora em ordem e com endereço"
 texto = [
   "Digite &e/soberania colonos&r. A lista mostra o que cada colono espera de você, por que cada parado está parado e onde alguém fica preso no caminho, com as coordenadas.",
   "",
   "Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r.",
   "",
-  "&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r",
+  "&7Dica: comece sempre por aqui. A outra missão deste quadro é para quando a lista não bastar.&r",
 ]
 depende = ["prancheta"]
 tarefas = ["marcar Li a lista da minha colônia"]
@@ -325,6 +381,7 @@ premios = ["xp 25", "item minecraft:paper 8"]
 nome = "lan"
 ramo = "Com amigos"
 titulo = "Abrir a casa"
+icone = "minecraft:oak_door"
 sub = "Quem tem o PC mais forte hospeda"
 texto = ["Quem tem o computador mais forte abre o mundo, aperta Esc e escolhe &eAbrir para LAN&r. Os outros entram pela lista de Multijogador.", "", "Todos precisam da &6mesma versão do pack&r. A mensagem de &eregistros com chaves desconhecidas&r quer dizer exatamente isso: alguém não atualizou.", "", "Quem hospeda ajusta em Opções de Vídeo: &edistância de simulação 8&r, renderização 10 e shaders desligados.", "", "&7Dica: o mundo só existe enquanto quem hospeda está nele. Combinem o horário.&r"]
 depende = ["livro"]
@@ -335,6 +392,7 @@ premios = ["xp 25", "item minecraft:cake"]
 nome = "travando"
 ramo = "Com amigos"
 titulo = "Voltando no tempo"
+icone = "minecraft:repeater"
 sub = "Quebrou o bloco e ele voltou"
 texto = ["Quem hospeda digita &e/spark tps&r. O normal é 20. &eAbaixo de 18&r, o computador não está dando conta: diminua a distância de simulação. Em 20, o problema é a rede, e cabo ganha de Wi-Fi.", "", "O que mais pesa é &bterreno novo&r. Antes da primeira sessão, quem hospeda pode gerar o mapa sozinho: &e/chunky radius 2000&r e &e/chunky start&r. Leva perto de 40 minutos.", "", "&7Dica: /chunky progress mostra o andamento. Nunca use /chunky trim: ele apaga terreno.&r"]
 depende = ["lan"]
@@ -347,6 +405,7 @@ premios = ["xp 25", "item minecraft:clock"]
 nome = "jogo_fechou"
 ramo = "Deu errado"
 titulo = "O jogo fechou sozinho"
+icone = "minecraft:barrier"
 sub = "Ele deixou um bilhete"
 texto = ["Na pasta da instância, procure &ecrash-reports&r e o arquivo &elatest.log&r, dentro de &elogs&r. Mande os dois para quem cuida do pack, com uma frase sobre o que você fazia.", "", "Demora ou trava para abrir? Confira a memória do perfil: &e10 GB&r, ou 12 para quem hospeda e tem 32 no computador.", "", "Uns 20 segundos parado ao entrar no mundo é normal: é a lista de receitas carregando. Respire.", "", "&7Dica: abra o jogo de novo antes de se desesperar. O mundo salva sozinho de tempos em tempos.&r"]
 depende = ["livro"]
@@ -357,6 +416,7 @@ premios = ["xp 15"]
 nome = "escolhi_errado"
 ramo = "Deu errado"
 titulo = "Escolhi errado"
+icone = "soberania:ampulheta_do_renascimento"
 sub = "Reencarnar de novo, com hora marcada"
 texto = ["Não gostou da raça ou da habilidade? A &6Ampulheta do Renascimento&r veio com você: segure o &ebotão direito&r por 3 segundos e escolha outra vez.", "", "São &eduas vezes por jogador&r em cada mundo. Você perde raça, habilidades, EP, magia e o ponto de retorno da cama. Itens, construções e colônia ficam.", "", "&7Dica: use cedo ou não use. Com 200 de EP dói pouco; com 20 mil, você vai querer conversar com alguém antes.&r"]
 depende = ["jogo_fechou"]

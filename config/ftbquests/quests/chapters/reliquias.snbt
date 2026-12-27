@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "reliquias"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "artifacts:crystal_heart"
 	}
 	id: "5200000000000000"
-	order_index: 46
+	images: [
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.08d, x: 1.75d, y: 3.29d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.08d, x: 1.75d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_achados.png", order: 2, rotation: 0.0d, width: 1.75d, x: 1.05d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.23d, x: 5.71d, y: 3.29d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.23d, x: 5.71d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reliquias_vivas.png", order: 2, rotation: 0.0d, width: 3.42d, x: 5.66d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 9.33d, y: 3.29d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 9.33d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_coracoes.png", order: 2, rotation: 0.0d, width: 2.0d, x: 9.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.76d, x: 14.45d, y: 3.29d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.76d, x: 14.45d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_relicario.png", order: 2, rotation: 0.0d, width: 2.08d, x: 12.32d, y: 0.36d }
+	]
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,7 +49,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Tesouro com manual em branco"
 			tasks: [
@@ -48,8 +62,8 @@
 				}
 			]
 			title: "Primeiro artefato"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5200000001001000"]
@@ -91,8 +105,8 @@
 				}
 			]
 			title: "Mímico"
-			x: 0.0d
-			y: 1.75d
+			x: 1.0d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5200000001001000"]
@@ -101,6 +115,7 @@
 				""
 				"Coma um. O museu entende."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "artifacts:everlasting_beef"
 			}
@@ -118,6 +133,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não está escrito que não pode"
 			tasks: [
 				{
@@ -129,8 +146,8 @@
 				}
 			]
 			title: "Paladar ousado"
-			x: 1.5d
-			y: 1.75d
+			x: 2.5d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5200000001001000"]
@@ -163,6 +180,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ligue os pontos, literalmente"
 			tasks: [
 				{
@@ -172,8 +190,8 @@
 				}
 			]
 			title: "Constelação"
-			x: 4.5d
-			y: 0.0d
+			x: 5.71d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5200000001004000"]
@@ -213,8 +231,8 @@
 				}
 			]
 			title: "Relíquia bem tratada"
-			x: 4.5d
-			y: 1.75d
+			x: 5.71d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5200000001001000" "0B00000000000116"]
@@ -244,6 +262,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Mais uma fileira para estragar"
 			tasks: [
 				{
@@ -258,8 +277,8 @@
 				}
 			]
 			title: "Coração Vermelho"
-			x: 7.5d
-			y: 0.0d
+			x: 9.33d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5200000001006000"]
@@ -296,8 +315,8 @@
 				}
 			]
 			title: "Coração Amarelo"
-			x: 7.5d
-			y: 1.75d
+			x: 9.33d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5200000001007000"]
@@ -326,7 +345,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Um é do dragão. O outro ouviu você."
 			tasks: [
 				{
@@ -341,15 +360,15 @@
 				}
 			]
 			title: "Verde, depois azul"
-			x: 7.5d
-			y: 3.5d
+			x: 9.33d
+			y: 5.27d
 		}
 		{
 			dependencies: ["0B00000000000101"]
 			description: [
 				"Com o &bReliquary&r, cada monstro larga uma peça só sua: &bCoração Nebuloso&r do Enderman, &bPérola de Slime&r, &bNúcleo Fundido&r do Blaze."
 				""
-				"Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste ramo se faz com essas partes."
+				"Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste quadro se faz com essas partes."
 			]
 			hide_dependency_lines: true
 			id: "5200000001009000"
@@ -366,6 +385,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Agora o Enderman também tem coração"
 			tasks: [
 				{
@@ -387,8 +407,8 @@
 				}
 			]
 			title: "Partes de monstro"
-			x: 12.75d
-			y: 0.0d
+			x: 14.38d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5200000001009000"]
@@ -419,8 +439,8 @@
 				}
 			]
 			title: "Moeda da Fortuna"
-			x: 10.5d
-			y: 1.75d
+			x: 12.13d
+			y: 3.52d
 		}
 		{
 			dependencies: ["5200000001009000" "0B00000000000116"]
@@ -457,8 +477,8 @@
 				}
 			]
 			title: "Lágrima do Vazio"
-			x: 12.0d
-			y: 1.75d
+			x: 13.63d
+			y: 3.52d
 		}
 		{
 			dependencies: ["520000000100B000"]
@@ -500,8 +520,8 @@
 				}
 			]
 			title: "Cajado do Ender"
-			x: 10.5d
-			y: 3.5d
+			x: 12.13d
+			y: 5.17d
 		}
 		{
 			dependencies: ["5200000001009000" "0B00000000000116"]
@@ -533,8 +553,8 @@
 				}
 			]
 			title: "Tocha de Interdição"
-			x: 13.5d
-			y: 1.75d
+			x: 15.13d
+			y: 3.52d
 		}
 		{
 			dependencies: ["5200000001009000"]
@@ -563,6 +583,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Morrer, mas só um pouco"
 			tasks: [
 				{
@@ -573,8 +594,8 @@
 				}
 			]
 			title: "Coração de Anjo"
-			x: 15.0d
-			y: 1.75d
+			x: 16.63d
+			y: 3.52d
 		}
 		{
 			dependencies: ["520000000100B000"]
@@ -583,6 +604,7 @@
 				""
 				"Clique atira, segurar recarrega. O Cavaleiro finge que não viu."
 			]
+			icon_scale: 0.8d
 			id: "520000000100F000"
 			optional: true
 			rewards: [
@@ -603,6 +625,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Era medieval, mais ou menos"
 			tasks: [
 				{
@@ -612,8 +636,8 @@
 				}
 			]
 			title: "Pistola do Caçador"
-			x: 12.0d
-			y: 3.5d
+			x: 13.63d
+			y: 5.17d
 		}
 		{
 			dependencies: ["520000000100B000"]
@@ -650,9 +674,12 @@
 				}
 			]
 			title: "Pedra de Toque de Midas"
-			x: 13.5d
-			y: 3.5d
+			x: 15.13d
+			y: 5.17d
 		}
 	]
-	title: "Relíquias"
+	subtitle: [
+		"Artefatos de baú, relíquias que sobem de nível e corações extras."
+	]
+	title: "Relíquias — artefatos"
 }

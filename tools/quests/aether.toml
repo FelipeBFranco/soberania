@@ -1,7 +1,8 @@
-titulo = "Aether"
-grupo = "pilares"
+titulo = "Aether — ilhas no céu"
+dica = "Ilhas flutuantes, moas e três masmorras."
+grupo = "mundo"
 icone = "aether:aether_grass_block"
-ordem = 52
+ordem = 4
 prefixo = "55"
 era = 2
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era_2_ferro:alem_aether"]
 tarefas = ["item aether:skyroot_pickaxe", "item aether:holystone 32"]
 sem_receita = "pedra das ilhas do Aether"
 premios = ["xp 60", "item minecraft:feather 8"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "paraquedas"
@@ -42,6 +41,7 @@ premios = ["xp 60", "item minecraft:string 16"]
 [[q]]
 nome = "altar"
 ramo = "Ilhas"
+papel = "marco"
 titulo = "Altar"
 sub = "Reza com combustível"
 texto = [
@@ -53,7 +53,6 @@ depende = ["ilhas"]
 tarefas = ["avanco aether:zanite | Achar zanita", "avanco aether:craft_altar | Fazer o Altar"]
 premios = ["xp 75", "item minecraft:glowstone_dust 16", "trouxa"]
 icone = "aether:altar"
-forma = "hexagon"
 
 [[q]]
 nome = "congelador"
@@ -105,6 +104,7 @@ icone = "minecraft:saddle"
 [[q]]
 nome = "moa"
 ramo = "Bichos"
+papel = "marco"
 titulo = "Ovo de Moa"
 sub = "Paciência em casca"
 texto = [
@@ -116,7 +116,6 @@ depende = ["phyg"]
 tarefas = ["avanco aether:obtain_petal | Colher uma Pétala de Aechor", "avanco aether:incubate_moa | Chocar um Moa"]
 premios = ["xp 125", "item minecraft:hay_block 4", "trouxa"]
 icone = "aether:blue_moa_egg"
-forma = "hexagon"
 
 [[q]]
 nome = "moa_negro"
@@ -154,6 +153,7 @@ opcional = true
 [[q]]
 nome = "bronze"
 ramo = "Masmorras"
+papel = "marco"
 titulo = "Masmorra de Bronze"
 sub = "Bata na parede. Ela bate de volta."
 texto = [
@@ -165,8 +165,6 @@ depende = ["altar"]
 tarefas = ["avanco aether:bronze_dungeon | Derrotar o Slider"]
 premios = ["xp 150", "item minecraft:golden_apple 4", "bolsa"]
 icone = "aether:bronze_dungeon_key"
-forma = "diamond"
-tamanho = 1.4
 
 [[q]]
 nome = "medalhas"
@@ -186,6 +184,7 @@ premios = ["xp 150", "item minecraft:golden_carrot 16", "trouxa"]
 [[q]]
 nome = "prata"
 ramo = "Masmorras"
+papel = "marco"
 titulo = "Rainha Valquíria"
 sub = "Ela avisou que não pegaria leve"
 texto = [
@@ -197,12 +196,11 @@ depende = ["medalhas"]
 tarefas = ["avanco aether:silver_dungeon | Derrotar a Rainha Valquíria"]
 premios = ["xp 250", "item minecraft:diamond 6", "bolsa"]
 icone = "aether:silver_dungeon_key"
-forma = "diamond"
-tamanho = 1.5
 
 [[q]]
 nome = "ouro"
 ramo = "Masmorras"
+papel = "fim"
 titulo = "Espírito do Sol"
 sub = "O problema de brigar com o meio-dia"
 texto = [
@@ -214,8 +212,6 @@ depende = ["prata"]
 tarefas = ["avanco aether:gold_dungeon | Derrotar o Espírito do Sol"]
 premios = ["xp 400", "item minecraft:diamond_block 2", "dadiva"]
 icone = "aether:gold_dungeon_key"
-forma = "gear"
-tamanho = 1.7
 
 [[q]]
 nome = "sono"

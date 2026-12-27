@@ -1,13 +1,43 @@
 {
+	autofocus_id: "220000000100C000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "armazem"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "toms_storage:storage_terminal"
 	}
 	id: "2200000000000000"
-	order_index: 15
+	images: [
+		{ alpha: 80, color: 0, height: 12.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.85d, x: 2.51d, y: 5.29d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.85d, x: 2.51d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mochila_e_baus.png", order: 2, rotation: 0.0d, width: 3.25d, x: 1.69d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.03d, x: 8.0d, y: 5.29d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.03d, x: 8.0d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_organizar.png", order: 2, rotation: 0.0d, width: 2.17d, x: 6.65d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.85d, x: 13.49d, y: 5.29d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.85d, x: 13.49d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_um_terminal_so.png", order: 2, rotation: 0.0d, width: 3.25d, x: 12.68d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.33d, x: 3.14d, y: 14.71d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.33d, x: 3.14d, y: 11.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_canos.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 11.33d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.82d, x: 8.75d, y: 14.71d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.82d, x: 8.75d, y: 11.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_distancia.png", order: 2, rotation: 0.0d, width: 2.5d, x: 8.06d, y: 11.33d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.58d, x: 13.61d, y: 14.71d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.58d, x: 13.61d, y: 11.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_roteadores.png", order: 2, rotation: 0.0d, width: 2.5d, x: 12.59d, y: 11.33d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.02d, x: 3.01d, y: 22.53d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.02d, x: 3.01d, y: 19.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_redes_finas.png", order: 2, rotation: 0.0d, width: 2.58d, x: 1.41d, y: 19.2d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.44d, x: 8.75d, y: 22.53d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.44d, x: 8.75d, y: 19.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reino.png", order: 2, rotation: 0.0d, width: 1.17d, x: 7.22d, y: 19.2d }
+		{ alpha: 80, color: 0, height: 8.6d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.27d, x: 13.74d, y: 22.53d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.27d, x: 13.74d, y: 19.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_proximo_passo.png", order: 2, rotation: 0.0d, width: 3.08d, x: 13.1d, y: 19.2d }
+	]
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -48,8 +78,8 @@
 				}
 			]
 			title: "Não acho nada"
-			x: 1.88d
-			y: 0.0d
+			x: 2.76d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2200000001001000"]
@@ -82,8 +112,8 @@
 				}
 			]
 			title: "Costura reforçada"
-			x: 0.75d
-			y: 1.75d
+			x: 2.01d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2200000001002000"]
@@ -118,8 +148,8 @@
 				}
 			]
 			title: "Direto para a mochila"
-			x: 0.0d
-			y: 3.5d
+			x: 1.01d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2200000001002000"]
@@ -152,8 +182,8 @@
 				}
 			]
 			title: "Mão sempre cheia"
-			x: 1.5d
-			y: 3.5d
+			x: 2.51d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2200000001003000"]
@@ -186,8 +216,8 @@
 				}
 			]
 			title: "Chegar e largar"
-			x: 0.0d
-			y: 5.25d
+			x: 1.01d
+			y: 6.77d
 		}
 		{
 			dependencies: ["2200000001005000"]
@@ -220,8 +250,8 @@
 				}
 			]
 			title: "Dobra e guarda"
-			x: 0.0d
-			y: 7.0d
+			x: 1.01d
+			y: 8.37d
 		}
 		{
 			dependencies: ["2200000001001000"]
@@ -256,8 +286,8 @@
 				}
 			]
 			title: "Baú que cresce"
-			x: 3.0d
-			y: 1.75d
+			x: 3.51d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2200000001007000"]
@@ -290,8 +320,8 @@
 				}
 			]
 			title: "Reforma sem mudança"
-			x: 3.0d
-			y: 3.5d
+			x: 4.01d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2200000001008000"]
@@ -324,8 +354,8 @@
 				}
 			]
 			title: "Dia de mudança"
-			x: 3.0d
-			y: 5.25d
+			x: 4.01d
+			y: 6.77d
 		}
 		{
 			dependencies: ["2200000001001000"]
@@ -337,6 +367,9 @@
 				"&7Dica: mochilas e baús sofisticados não respondem ao botão do meio. Eles têm um botão de organizar na própria tela.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:hopper"
+			}
 			id: "220000000100A000"
 			rewards: [
 				{
@@ -354,8 +387,8 @@
 				}
 			]
 			title: "O botão do meio"
-			x: 7.5d
-			y: 0.0d
+			x: 7.93d
+			y: 1.57d
 		}
 		{
 			dependencies: ["220000000100A000"]
@@ -366,6 +399,9 @@
 				""
 				"&7Dica: com Shift, os botões movem tudo, e não só o que combina.&r"
 			]
+			icon: {
+				id: "minecraft:chest"
+			}
 			id: "220000000100B000"
 			rewards: [
 				{
@@ -388,8 +424,8 @@
 				}
 			]
 			title: "Dois botõezinhos"
-			x: 7.5d
-			y: 1.75d
+			x: 7.93d
+			y: 3.17d
 		}
 		{
 			dependencies: ["220000000100B000"]
@@ -424,8 +460,8 @@
 				}
 			]
 			title: "Uma gaveta, um item"
-			x: 7.5d
-			y: 3.5d
+			x: 7.93d
+			y: 4.77d
 		}
 		{
 			dependencies: ["220000000100C000"]
@@ -459,8 +495,8 @@
 				}
 			]
 			title: "Quatro assuntos"
-			x: 7.5d
-			y: 5.25d
+			x: 7.93d
+			y: 6.37d
 		}
 		{
 			dependencies: ["220000000100D000"]
@@ -493,8 +529,8 @@
 				}
 			]
 			title: "Fundo falso"
-			x: 6.0d
-			y: 7.0d
+			x: 6.43d
+			y: 8.02d
 		}
 		{
 			dependencies: ["220000000100D000"]
@@ -527,8 +563,8 @@
 				}
 			]
 			title: "Pepita, lingote, bloco"
-			x: 7.5d
-			y: 7.0d
+			x: 7.93d
+			y: 8.02d
 		}
 		{
 			dependencies: ["220000000100D000"]
@@ -566,8 +602,8 @@
 				}
 			]
 			title: "A parede inteira"
-			x: 9.0d
-			y: 7.0d
+			x: 9.43d
+			y: 8.02d
 		}
 		{
 			dependencies: ["2200000001010000"]
@@ -605,8 +641,8 @@
 				}
 			]
 			title: "Apresentações"
-			x: 9.0d
-			y: 8.75d
+			x: 9.43d
+			y: 9.67d
 		}
 		{
 			dependencies: ["2200000001007000"]
@@ -642,8 +678,8 @@
 				}
 			]
 			title: "De mãos dadas"
-			x: 13.5d
-			y: 0.0d
+			x: 13.49d
+			y: 1.57d
 		}
 		{
 			dependencies: ["2200000001012000"]
@@ -671,7 +707,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Digite o nome. Acabou a procura."
 			tasks: [
 				{
@@ -681,8 +717,8 @@
 				}
 			]
 			title: "Uma tela para tudo"
-			x: 13.5d
-			y: 1.75d
+			x: 13.49d
+			y: 3.22d
 		}
 		{
 			dependencies: ["2200000001013000"]
@@ -722,8 +758,8 @@
 				}
 			]
 			title: "Fio de madeira"
-			x: 12.0d
-			y: 3.5d
+			x: 11.99d
+			y: 4.87d
 		}
 		{
 			dependencies: ["2200000001014000"]
@@ -756,8 +792,8 @@
 				}
 			]
 			title: "A rede tem boca"
-			x: 12.0d
-			y: 5.25d
+			x: 11.99d
+			y: 6.47d
 		}
 		{
 			dependencies: ["2200000001013000"]
@@ -790,8 +826,8 @@
 				}
 			]
 			title: "Do outro lado da sala"
-			x: 13.5d
-			y: 3.5d
+			x: 13.49d
+			y: 4.87d
 		}
 		{
 			dependencies: ["2200000001013000"]
@@ -802,6 +838,7 @@
 				""
 				"&7Dica: enquanto isso, uma bancada ao lado do terminal faz quase o mesmo serviço.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001017000"
 			optional: true
 			rewards: [
@@ -816,6 +853,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Coisa da Era II"
 			tasks: [
 				{
@@ -825,8 +864,8 @@
 				}
 			]
 			title: "A bancada que sabe tudo"
-			x: 15.0d
-			y: 3.5d
+			x: 14.99d
+			y: 4.87d
 		}
 		{
 			dependencies: ["2200000001013000"]
@@ -865,8 +904,8 @@
 				}
 			]
 			title: "O primeiro cano"
-			x: 19.5d
-			y: 0.0d
+			x: 3.14d
+			y: 12.69d
 		}
 		{
 			dependencies: ["2200000001018000"]
@@ -904,8 +943,8 @@
 				}
 			]
 			title: "De que lado sai"
-			x: 19.5d
-			y: 1.75d
+			x: 3.14d
+			y: 14.34d
 		}
 		{
 			dependencies: ["2200000001019000"]
@@ -939,8 +978,8 @@
 				}
 			]
 			title: "Mais depressa"
-			x: 18.0d
-			y: 3.5d
+			x: 1.64d
+			y: 15.94d
 		}
 		{
 			dependencies: ["220000000101A000"]
@@ -973,8 +1012,8 @@
 				}
 			]
 			title: "Só o que interessa"
-			x: 18.0d
-			y: 5.25d
+			x: 1.64d
+			y: 17.54d
 		}
 		{
 			dependencies: ["2200000001019000"]
@@ -1008,8 +1047,8 @@
 				}
 			]
 			title: "Encanamento"
-			x: 19.5d
-			y: 3.5d
+			x: 3.14d
+			y: 15.94d
 		}
 		{
 			dependencies: ["2200000001019000"]
@@ -1043,8 +1082,8 @@
 				}
 			]
 			title: "Fio de alta"
-			x: 21.0d
-			y: 3.5d
+			x: 4.64d
+			y: 15.94d
 		}
 		{
 			dependencies: ["0B00000000000116"]
@@ -1072,7 +1111,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.2d
+			size: 1.3d
 			subtitle: "A distância é um detalhe"
 			tasks: [
 				{
@@ -1083,8 +1122,8 @@
 				}
 			]
 			title: "Dois baús, um fundo"
-			x: 24.0d
-			y: 0.0d
+			x: 8.75d
+			y: 12.69d
 		}
 		{
 			dependencies: ["220000000101E000"]
@@ -1097,6 +1136,9 @@
 				""
 				"&7Dica: anote as combinações do reino numa placa. A de comida e a de minério não devem ser a mesma.&r"
 			]
+			icon: {
+				id: "minecraft:lime_dye"
+			}
 			id: "220000000101F000"
 			rewards: [
 				{
@@ -1119,8 +1161,8 @@
 				}
 			]
 			title: "Três cores, um endereço"
-			x: 24.0d
-			y: 1.75d
+			x: 8.75d
+			y: 14.34d
 		}
 		{
 			dependencies: ["220000000101F000"]
@@ -1153,8 +1195,8 @@
 				}
 			]
 			title: "O armazém no bolso"
-			x: 24.0d
-			y: 3.5d
+			x: 8.75d
+			y: 15.94d
 		}
 		{
 			dependencies: ["2200000001018000"]
@@ -1182,7 +1224,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.2d
+			size: 1.3d
 			subtitle: "O faz-tudo da oficina"
 			tasks: [
 				{
@@ -1192,8 +1234,8 @@
 				}
 			]
 			title: "Um bloco, nove empregos"
-			x: 0.75d
-			y: 12.0d
+			x: 13.61d
+			y: 12.69d
 		}
 		{
 			dependencies: ["2200000001021000"]
@@ -1226,8 +1268,8 @@
 				}
 			]
 			title: "O que traz"
-			x: 0.75d
-			y: 13.75d
+			x: 13.61d
+			y: 14.34d
 		}
 		{
 			dependencies: ["2200000001022000"]
@@ -1265,8 +1307,8 @@
 				}
 			]
 			title: "O que leva"
-			x: 0.75d
-			y: 15.5d
+			x: 13.61d
+			y: 15.94d
 		}
 		{
 			dependencies: ["2200000001023000"]
@@ -1299,8 +1341,8 @@
 				}
 			]
 			title: "Vassoura automática"
-			x: 0.0d
-			y: 17.25d
+			x: 12.86d
+			y: 17.54d
 		}
 		{
 			dependencies: ["2200000001023000"]
@@ -1333,8 +1375,8 @@
 				}
 			]
 			title: "Picareta sem dono"
-			x: 1.5d
-			y: 17.25d
+			x: 14.36d
+			y: 17.54d
 		}
 		{
 			dependencies: ["220000000101B000"]
@@ -1350,6 +1392,9 @@
 				"&7Dica: misturar as três na mesma sala é a receita para não entender mais nada em duas semanas.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:comparator"
+			}
 			id: "2200000001026000"
 			rewards: [
 				{
@@ -1367,8 +1412,8 @@
 				}
 			]
 			title: "Você precisa disto?"
-			x: 6.0d
-			y: 12.0d
+			x: 3.01d
+			y: 20.41d
 		}
 		{
 			dependencies: ["2200000001026000"]
@@ -1381,6 +1426,7 @@
 				""
 				"&7Dica: o modo Estoque mantém uma quantidade fixa na máquina. Ele exige filtro.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001027000"
 			optional: true
 			rewards: [
@@ -1395,6 +1441,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "LaserIO: a sala sem canos"
 			tasks: [
 				{
@@ -1416,8 +1464,8 @@
 				}
 			]
 			title: "Luz que carrega ferro"
-			x: 4.5d
-			y: 13.75d
+			x: 1.51d
+			y: 22.01d
 		}
 		{
 			dependencies: ["2200000001026000"]
@@ -1430,6 +1478,7 @@
 				""
 				"&7Dica: dê nome aos conectores assim que colocar. Dez linhas iguais na tela não ajudam ninguém.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001028000"
 			optional: true
 			rewards: [
@@ -1444,6 +1493,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "XNet: uma tela para a fábrica"
 			tasks: [
 				{
@@ -1465,8 +1516,8 @@
 				}
 			]
 			title: "A central"
-			x: 6.0d
-			y: 13.75d
+			x: 3.01d
+			y: 22.01d
 		}
 		{
 			dependencies: ["2200000001026000"]
@@ -1479,6 +1530,7 @@
 				""
 				"&7Dica: os filtros são criados na própria tela do nó. Não procure item de filtro para fabricar.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001029000"
 			optional: true
 			rewards: [
@@ -1493,6 +1545,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Logistics Networks: rede sem bloco"
 			tasks: [
 				{
@@ -1508,8 +1562,8 @@
 				}
 			]
 			title: "Grudado na parede"
-			x: 7.5d
-			y: 13.75d
+			x: 4.51d
+			y: 22.01d
 		}
 		{
 			dependencies: ["0B0000000000010B"]
@@ -1544,8 +1598,8 @@
 				}
 			]
 			title: "Quem carrega o reino"
-			x: 11.25d
-			y: 12.0d
+			x: 8.68d
+			y: 20.41d
 		}
 		{
 			dependencies: ["220000000102A000"]
@@ -1558,6 +1612,9 @@
 				""
 				"&7Dica: a tela do Armazém lista tudo o que há nele e tem um botão de ordenar em nível mais alto.&r"
 			]
+			icon: {
+				id: "minecraft:bookshelf"
+			}
 			id: "220000000102B000"
 			rewards: [
 				{
@@ -1580,8 +1637,8 @@
 				}
 			]
 			title: "As prateleiras da casa"
-			x: 11.25d
-			y: 13.75d
+			x: 8.68d
+			y: 22.01d
 		}
 		{
 			dependencies: ["220000000102B000"]
@@ -1592,6 +1649,9 @@
 				""
 				"&7Dica: o número de itens da lista tem limite. Escolha o que dói quando falta.&r"
 			]
+			icon: {
+				id: "minecraft:paper"
+			}
 			id: "220000000102C000"
 			rewards: [
 				{
@@ -1614,8 +1674,8 @@
 				}
 			]
 			title: "Nunca menos que isto"
-			x: 10.5d
-			y: 15.5d
+			x: 7.92d
+			y: 23.66d
 		}
 		{
 			dependencies: ["220000000102B000"]
@@ -1643,7 +1703,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Onde a sua fábrica encontra a colônia"
 			tasks: [
 				{
@@ -1658,8 +1718,8 @@
 				}
 			]
 			title: "A porta dos fundos"
-			x: 12.0d
-			y: 15.5d
+			x: 9.43d
+			y: 23.66d
 		}
 		{
 			dependencies: ["220000000102D000"]
@@ -1698,8 +1758,8 @@
 				}
 			]
 			title: "Entregam em casa"
-			x: 12.0d
-			y: 17.25d
+			x: 9.43d
+			y: 25.31d
 		}
 		{
 			dependencies: ["220000000101B000"]
@@ -1714,6 +1774,9 @@
 				"&7Dica: escolha um. Ter os dois é ter duas metades de um armazém.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:quartz"
+			}
 			id: "220000000102F000"
 			rewards: [
 				{
@@ -1733,8 +1796,8 @@
 				}
 			]
 			title: "O armazém digital"
-			x: 15.75d
-			y: 12.0d
+			x: 13.74d
+			y: 20.56d
 		}
 		{
 			dependencies: ["220000000102F000"]
@@ -1747,6 +1810,7 @@
 				""
 				"&7Dica: vá juntando quartzo certus desde já. Nunca é bastante.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001030000"
 			optional: true
 			rewards: [
@@ -1761,6 +1825,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Primeiro, carregar um cristal"
 			tasks: [
 				{
@@ -1770,8 +1836,8 @@
 				}
 			]
 			title: "Rumo ao AE2"
-			x: 15.0d
-			y: 13.75d
+			x: 12.99d
+			y: 22.21d
 		}
 		{
 			dependencies: ["220000000102F000"]
@@ -1782,6 +1848,7 @@
 				""
 				"&7Dica: ferro e quartzo são também o que a colônia mais gasta em obra fina. Aumente a mina antes de aumentar o sonho.&r"
 			]
+			icon_scale: 0.8d
 			id: "2200000001031000"
 			optional: true
 			rewards: [
@@ -1796,6 +1863,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ferro com um toque de quartzo"
 			tasks: [
 				{
@@ -1806,9 +1875,12 @@
 				}
 			]
 			title: "Rumo ao Refined Storage"
-			x: 16.5d
-			y: 13.75d
+			x: 14.49d
+			y: 22.21d
 		}
 	]
-	title: "Armazém e logística"
+	subtitle: [
+		"Mochila, gavetas, terminal, canos e roteadores. Serve desde o primeiro dia."
+	]
+	title: "Armazém — baús, canos e redes"
 }

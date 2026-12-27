@@ -2,12 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "espiritos_e_labirinto"
-	group: "0A000000000000E4"
+	group: "0A000000000000E8"
 	icon: {
 		id: "tensura:element_core_empty"
 	}
 	id: "3700000000000000"
-	order_index: 70
+	images: [
+		{ alpha: 80, color: 0, height: 13.5d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.67d, x: 2.0d, y: 5.79d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.67d, x: 2.0d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_floresta.png", order: 2, rotation: 0.0d, width: 2.42d, x: 1.34d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.5d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.55d, x: 6.35d, y: 5.79d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.55d, x: 6.35d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_labirinto.png", order: 2, rotation: 0.0d, width: 2.5d, x: 5.77d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.5d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.57d, x: 10.66d, y: 5.79d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.57d, x: 10.66d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_reino_agradece.png", order: 2, rotation: 0.0d, width: 3.75d, x: 10.61d, y: 0.36d }
+	]
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -39,6 +50,8 @@
 					type: "random"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "O cartógrafo pediu demissão"
 			tasks: [
 				{
@@ -49,8 +62,8 @@
 				}
 			]
 			title: "Terras de outro mapa"
-			x: 0.0d
-			y: 0.0d
+			x: 1.25d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3000000001008000"]
@@ -60,6 +73,9 @@
 				"&7Dica: bússola de biomas ajuda. O mapa do cartógrafo anão, se a sorte for boa, leva direto à árvore certa.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dark_oak_sapling"
+			}
 			id: "3700000001002000"
 			rewards: [
 				{
@@ -82,8 +98,8 @@
 				}
 			]
 			title: "A Floresta Anciã"
-			x: 1.5d
-			y: 0.0d
+			x: 3.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3700000001002000"]
@@ -117,15 +133,15 @@
 				}
 			]
 			title: "O que mora na copa"
-			x: 1.5d
-			y: 1.75d
+			x: 3.0d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3700000001003000"]
 			description: [
 				"Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço."
 				""
-				"Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
+				"Oito iguais acordam um Núcleo Vazio na Forja mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
 			]
 			id: "3700000001004000"
 			rewards: [
@@ -180,8 +196,8 @@
 				}
 			]
 			title: "Um de cada"
-			x: 1.5d
-			y: 3.5d
+			x: 3.0d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3700000001002000"]
@@ -219,8 +235,8 @@
 				}
 			]
 			title: "&6O Labirinto&r"
-			x: 5.25d
-			y: 0.0d
+			x: 6.55d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3700000001005000"]
@@ -260,8 +276,8 @@
 				}
 			]
 			title: "O caminho de oração"
-			x: 4.5d
-			y: 1.75d
+			x: 5.8d
+			y: 3.37d
 		}
 		{
 			dependencies: ["3700000001006000"]
@@ -297,8 +313,8 @@
 				}
 			]
 			title: "Um espírito que se preze"
-			x: 4.5d
-			y: 3.5d
+			x: 5.8d
+			y: 4.97d
 		}
 		{
 			dependencies: ["3700000001005000"]
@@ -308,6 +324,7 @@
 				"Se já aconteceu com você, aqui está a sua recompensa por sinceridade."
 			]
 			hide_until_deps_complete: true
+			icon_scale: 0.8d
 			id: "3700000001008000"
 			optional: true
 			rewards: [
@@ -322,6 +339,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Você não foi reprovado. Foi esmagado."
 			tasks: [
 				{
@@ -332,8 +351,8 @@
 				}
 			]
 			title: "Só um teste"
-			x: 6.0d
-			y: 1.75d
+			x: 7.3d
+			y: 3.37d
 		}
 		{
 			dependencies: ["3700000001007000" "3600000001011000" "3400000001004000"]
@@ -374,8 +393,8 @@
 				}
 			]
 			title: "Antes do Colosso"
-			x: 4.5d
-			y: 5.25d
+			x: 5.8d
+			y: 6.57d
 		}
 		{
 			dependencies: ["3700000001009000"]
@@ -406,7 +425,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.7d
+			size: 1.8d
 			subtitle: "Cinco elementos e um único mau humor"
 			tasks: [
 				{
@@ -417,15 +436,15 @@
 				}
 			]
 			title: "&6O Colosso Elemental&r"
-			x: 4.5d
-			y: 7.0d
+			x: 5.8d
+			y: 8.47d
 		}
 		{
 			dependencies: ["370000000100A000"]
 			description: [
 				"Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto."
 				""
-				"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto."
+				"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e ovo conta o resto."
 			]
 			id: "370000000100B000"
 			rewards: [
@@ -447,7 +466,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Vieram todos, e ficou apertado"
 			tasks: [
 				{
@@ -458,8 +477,8 @@
 				}
 			]
 			title: "&6Abençoado&r"
-			x: 4.5d
-			y: 8.75d
+			x: 5.8d
+			y: 10.52d
 		}
 		{
 			dependencies: ["3700000001004000"]
@@ -506,9 +525,12 @@
 				}
 			]
 			title: "Jardim elemental"
-			x: 9.0d
-			y: 0.0d
+			x: 10.66d
+			y: 1.57d
 		}
 	]
-	title: "Espíritos e Labirinto"
+	subtitle: [
+		"A Floresta Anciã, os espíritos e o Colosso Elemental."
+	]
+	title: "Espíritos e labirinto — Tensura"
 }

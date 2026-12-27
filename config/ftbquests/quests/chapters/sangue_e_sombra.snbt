@@ -1,13 +1,31 @@
 {
+	autofocus_id: "4B0000000100C000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "sangue_e_sombra"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "neovitae:ara_vitae"
 	}
 	id: "4B00000000000000"
-	order_index: 42
+	images: [
+		{ alpha: 80, color: 0, height: 15.13d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.22d, x: 2.24d, y: 6.49d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.22d, x: 2.24d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_altar_da_vida.png", order: 2, rotation: 0.0d, width: 3.0d, x: 1.59d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 15.13d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.49d, x: 6.8d, y: 6.49d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.49d, x: 6.8d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_selos_e_bancada.png", order: 2, rotation: 0.0d, width: 3.58d, x: 6.71d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 15.13d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.77d, x: 10.31d, y: 6.49d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.77d, x: 10.31d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_espirito.png", order: 2, rotation: 0.0d, width: 1.83d, x: 10.21d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.57d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.27d, x: 2.26d, y: 18.76d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.27d, x: 2.26d, y: 13.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_rituais.png", order: 2, rotation: 0.0d, width: 1.58d, x: 0.98d, y: 13.73d }
+		{ alpha: 80, color: 0, height: 12.57d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.68d, x: 8.21d, y: 18.76d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.68d, x: 8.21d, y: 13.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_gemas_sombrias.png", order: 2, rotation: 0.0d, width: 3.33d, x: 6.65d, y: 13.73d }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -45,8 +63,8 @@
 				}
 			]
 			title: "Altar da Vida"
-			x: 0.75d
-			y: 0.0d
+			x: 1.79d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4B00000001001000"]
@@ -71,7 +89,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Um diamante e um pouco de tontura"
 			tasks: [
 				{
@@ -81,8 +99,8 @@
 				}
 			]
 			title: "O primeiro corte"
-			x: 0.75d
-			y: 1.75d
+			x: 1.79d
+			y: 3.72d
 		}
 		{
 			dependencies: ["4B00000001002000"]
@@ -118,8 +136,8 @@
 				}
 			]
 			title: "Encher a bacia"
-			x: 0.0d
-			y: 3.5d
+			x: 1.04d
+			y: 5.37d
 		}
 		{
 			dependencies: ["4B00000001002000"]
@@ -153,8 +171,8 @@
 				}
 			]
 			title: "Tábula Rasa"
-			x: 1.5d
-			y: 3.5d
+			x: 2.54d
+			y: 5.37d
 		}
 		{
 			dependencies: ["4B00000001004000"]
@@ -185,7 +203,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Altar de nível 1"
 			tasks: [
 				{
@@ -196,8 +214,8 @@
 				}
 			]
 			title: "Oito runas em roda"
-			x: 1.5d
-			y: 5.25d
+			x: 2.54d
+			y: 7.02d
 		}
 		{
 			dependencies: ["4B00000001008000"]
@@ -208,6 +226,7 @@
 				""
 				"&7Dica: runa de velocidade também acelera a perda. Altar que seca no meio do trabalho desfaz tudo mais depressa.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "neovitae:rune_speed"
 			}
@@ -225,6 +244,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Velocidade e autossacrifício"
 			tasks: [
 				{
@@ -239,8 +260,8 @@
 				}
 			]
 			title: "Mais rápido, mais farto"
-			x: 0.75d
-			y: 10.5d
+			x: 1.79d
+			y: 11.92d
 		}
 		{
 			dependencies: ["4B00000001005000"]
@@ -273,8 +294,8 @@
 				}
 			]
 			title: "Orbe Discípulo"
-			x: 1.5d
-			y: 7.0d
+			x: 2.54d
+			y: 8.67d
 		}
 		{
 			dependencies: ["4B00000001007000"]
@@ -306,8 +327,8 @@
 				}
 			]
 			title: "Tábula Robusta"
-			x: 1.5d
-			y: 8.75d
+			x: 2.54d
+			y: 10.27d
 		}
 		{
 			dependencies: ["4B00000001008000"]
@@ -338,7 +359,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "O anel de fora"
 			tasks: [
 				{
@@ -348,8 +369,8 @@
 				}
 			]
 			title: "Orbe Feiticeiro"
-			x: 2.25d
-			y: 10.5d
+			x: 3.29d
+			y: 11.92d
 		}
 		{
 			dependencies: ["4B00000001004000"]
@@ -383,8 +404,8 @@
 				}
 			]
 			title: "Tábula da Vida"
-			x: 5.25d
-			y: 0.0d
+			x: 6.8d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4B0000000100A000"]
@@ -417,8 +438,8 @@
 				}
 			]
 			title: "Ferramenta de Escriba"
-			x: 5.25d
-			y: 1.75d
+			x: 6.8d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4B0000000100B000"]
@@ -449,8 +470,8 @@
 				}
 			]
 			title: "Selo de Divinação"
-			x: 5.25d
-			y: 3.5d
+			x: 6.8d
+			y: 4.77d
 		}
 		{
 			dependencies: ["4B0000000100C000"]
@@ -461,6 +482,7 @@
 				""
 				"&7Dica: se a Alma secar, o selo cobra direto da sua vida. Sede tem preço.&r"
 			]
+			icon_scale: 0.8d
 			id: "4B0000000100D000"
 			optional: true
 			rewards: [
@@ -475,6 +497,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Balde é coisa de quem tem as mãos livres"
 			tasks: [
 				{
@@ -484,8 +508,8 @@
 				}
 			]
 			title: "Selo de Água"
-			x: 5.25d
-			y: 5.25d
+			x: 6.8d
+			y: 6.37d
 		}
 		{
 			dependencies: ["4B0000000100A000"]
@@ -524,8 +548,8 @@
 				}
 			]
 			title: "Adaga de Arremesso"
-			x: 8.25d
-			y: 0.0d
+			x: 10.31d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4B0000000100E000"]
@@ -548,7 +572,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "O ferreiro pediu demissão"
 			tasks: [
 				{
@@ -558,8 +582,8 @@
 				}
 			]
 			title: "Forja do Fogo do Inferno"
-			x: 8.25d
-			y: 1.75d
+			x: 10.31d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4B0000000100F000"]
@@ -590,8 +614,8 @@
 				}
 			]
 			title: "Gema de Espírito"
-			x: 8.25d
-			y: 3.5d
+			x: 10.31d
+			y: 4.87d
 		}
 		{
 			dependencies: ["4B00000001010000"]
@@ -630,8 +654,8 @@
 				}
 			]
 			title: "Espada Senciente"
-			x: 8.25d
-			y: 5.25d
+			x: 10.31d
+			y: 6.47d
 		}
 		{
 			dependencies: ["4B00000001009000"]
@@ -669,8 +693,8 @@
 				}
 			]
 			title: "Pedras de Ritual"
-			x: 11.25d
-			y: 0.0d
+			x: 3.01d
+			y: 14.94d
 		}
 		{
 			dependencies: ["4B00000001009000"]
@@ -702,8 +726,8 @@
 				}
 			]
 			title: "A faísca"
-			x: 12.75d
-			y: 0.0d
+			x: 1.51d
+			y: 16.54d
 		}
 		{
 			dependencies: ["4B00000001012000"]
@@ -736,8 +760,8 @@
 				}
 			]
 			title: "Adivinhador de Ritual"
-			x: 11.25d
-			y: 1.75d
+			x: 3.01d
+			y: 16.54d
 		}
 		{
 			dependencies: ["4B00000001013000" "4B00000001014000"]
@@ -772,8 +796,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Primeiro ritual"
 			tasks: [
 				{
@@ -785,8 +809,8 @@
 				}
 			]
 			title: "O círculo acorda"
-			x: 11.25d
-			y: 3.5d
+			x: 2.26d
+			y: 18.19d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -811,8 +835,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Brilha pouco e observa muito"
 			tasks: [
 				{
@@ -823,8 +847,8 @@
 				}
 			]
 			title: "Gema Sombria"
-			x: 17.25d
-			y: 0.0d
+			x: 7.93d
+			y: 15.09d
 		}
 		{
 			dependencies: ["4B00000001016000"]
@@ -835,6 +859,7 @@
 				""
 				"&7Dica: não coma a maçã. Está escrito no livro, mas aí já é tarde.&r"
 			]
+			icon_scale: 0.8d
 			id: "4B00000001017000"
 			optional: true
 			rewards: [
@@ -849,6 +874,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O bibliotecário não recomenda"
 			tasks: [
 				{
@@ -860,8 +887,8 @@
 				}
 			]
 			title: "Origens da Escuridão"
-			x: 15.75d
-			y: 1.75d
+			x: 6.43d
+			y: 16.74d
 		}
 		{
 			dependencies: ["4B00000001016000"]
@@ -894,8 +921,8 @@
 				}
 			]
 			title: "Extrator de Sangue"
-			x: 17.25d
-			y: 1.75d
+			x: 7.93d
+			y: 16.74d
 		}
 		{
 			dependencies: ["4B00000001018000"]
@@ -927,8 +954,8 @@
 				}
 			]
 			title: "Tanque Sombrio"
-			x: 16.5d
-			y: 3.5d
+			x: 7.08d
+			y: 18.34d
 		}
 		{
 			dependencies: ["4B00000001018000"]
@@ -961,8 +988,8 @@
 				}
 			]
 			title: "Banho de sangue, no bom sentido"
-			x: 18.0d
-			y: 3.5d
+			x: 8.58d
+			y: 18.34d
 		}
 		{
 			dependencies: ["4B0000000101A000"]
@@ -996,8 +1023,8 @@
 				}
 			]
 			title: "Sangue Endurecido"
-			x: 18.0d
-			y: 5.25d
+			x: 8.58d
+			y: 19.94d
 		}
 		{
 			dependencies: ["4B0000000101B000"]
@@ -1028,7 +1055,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Mergulhe e espere"
 			tasks: [
 				{
@@ -1038,8 +1065,8 @@
 				}
 			]
 			title: "Infusor de Sangue"
-			x: 18.0d
-			y: 7.0d
+			x: 8.55d
+			y: 21.59d
 		}
 		{
 			dependencies: ["4B0000000101C000"]
@@ -1048,6 +1075,7 @@
 				""
 				"As tábuas com uma Gema Sombria dão &bGravetos Sombrios&r, cabo das ferramentas desta escola. Dizem que, jogados no chão, eles sempre apontam para algum lugar."
 			]
+			icon_scale: 0.8d
 			id: "4B0000000101D000"
 			optional: true
 			rewards: [
@@ -1062,6 +1090,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Muda de Morto-Vivo"
 			tasks: [
 				{
@@ -1077,8 +1107,8 @@
 				}
 			]
 			title: "Jardinagem póstuma"
-			x: 16.5d
-			y: 8.75d
+			x: 8.49d
+			y: 23.24d
 		}
 		{
 			dependencies: ["4B0000000101C000" "4B00000001019000"]
@@ -1089,6 +1119,7 @@
 				""
 				"&7Dica: monstro que morre sem a sua mão não dá EP. Isto é para sangue, não para poder.&r"
 			]
+			icon_scale: 0.8d
 			id: "4B0000000101E000"
 			optional: true
 			rewards: [
@@ -1103,6 +1134,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O ralo mais útil do reino"
 			tasks: [
 				{
@@ -1117,8 +1150,8 @@
 				}
 			]
 			title: "Pedestal Sanguinário"
-			x: 18.0d
-			y: 8.75d
+			x: 6.99d
+			y: 23.24d
 		}
 		{
 			dependencies: ["4B00000001016000"]
@@ -1127,6 +1160,7 @@
 				""
 				"Com mais ferro e gema o anel vira o &bFoco da Vingança&r, que congela um espírito para guardá-lo numa &bCaixa de Confinamento Eterno&r."
 			]
+			icon_scale: 0.8d
 			id: "4B0000000101F000"
 			optional: true
 			rewards: [
@@ -1141,6 +1175,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Eles também estão vendo você"
 			tasks: [
 				{
@@ -1150,8 +1186,8 @@
 				}
 			]
 			title: "Anel da Vingança"
-			x: 18.75d
-			y: 1.75d
+			x: 9.43d
+			y: 16.74d
 		}
 		{
 			dependencies: ["4B0000000101F000" "4B0000000101C000"]
@@ -1160,6 +1196,7 @@
 				""
 				"Espírito preso serve de molde para a &bFornalha Espiritual&r, uma máquina grande que revive a criatura só pelo espólio, e que bebe sangue como se fosse água."
 			]
+			icon_scale: 0.8d
 			id: "4B00000001020000"
 			optional: true
 			rewards: [
@@ -1181,6 +1218,7 @@
 				}
 			]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Despejo ao contrário"
 			tasks: [
 				{
@@ -1192,9 +1230,12 @@
 				}
 			]
 			title: "Confinamento Eterno"
-			x: 19.5d
-			y: 8.75d
+			x: 9.99d
+			y: 23.24d
 		}
 	]
-	title: "Sangue e sombra"
+	subtitle: [
+		"Neo Vitae e EvilCraft: altar, runas, rituais e gemas sombrias."
+	]
+	title: "Sangue e sombra — Neo Vitae"
 }

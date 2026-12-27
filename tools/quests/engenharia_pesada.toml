@@ -1,7 +1,8 @@
-titulo = "Engenharia pesada"
-grupo = "pilares"
+titulo = "Engenharia pesada — Immersive"
+dica = "Immersive Engineering, Railcraft e Steve's Carts: máquinas grandes e ferrovia."
+grupo = "ferro"
 icone = "immersiveengineering:heavy_engineering"
-ordem = 27
+ordem = 6
 prefixo = "43"
 era = 2
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item immersiveengineering:hammer", "item immersiveengineering:manual"]
 premios = ["xp 50", "item minecraft:iron_ingot 16"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "coque"
@@ -73,6 +72,7 @@ icone = "immersiveengineering:blastbrick"
 [[q]]
 nome = "bancada"
 ramo = "Oficina"
+papel = "marco"
 titulo = "Bancada do Engenheiro"
 sub = "Plantas, moldes e um pouco de graxa"
 texto = [
@@ -83,8 +83,6 @@ texto = [
 depende = ["madeira_tratada", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item immersiveengineering:workbench", "item immersiveengineering:component_iron 4"]
 premios = ["xp 100", "item minecraft:paper 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 # ── Rede ──
 [[q]]
@@ -135,6 +133,7 @@ opcional = true
 [[q]]
 nome = "diesel"
 ramo = "Rede"
+papel = "marco"
 titulo = "Gerador de Diesel"
 sub = "Faz barulho de progresso"
 texto = [
@@ -146,7 +145,6 @@ depende = ["fios", "bancada"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_refinery | Formar a Refinaria", "avanco immersiveengineering:multiblocks/mb_dieselgen | Formar o Gerador de Diesel"]
 premios = ["xp 150", "item minecraft:wheat_seeds 64", "bolsa"]
 icone = "immersiveengineering:diesel_generator"
-forma = "hexagon"
 
 # ── Máquinas grandes ──
 [[q]]
@@ -168,6 +166,7 @@ icone = "immersiveengineering:metal_press"
 [[q]]
 nome = "trituradora"
 ramo = "Máquinas"
+papel = "marco"
 titulo = "Trituradora"
 sub = "Não use gravata perto"
 texto = [
@@ -179,7 +178,6 @@ depende = ["prensa"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_crusher | Formar a Trituradora"]
 premios = ["xp 125", "item minecraft:raw_iron_block 4", "trouxa"]
 icone = "immersiveengineering:crusher"
-forma = "hexagon"
 
 [[q]]
 nome = "estufa"
@@ -214,6 +212,7 @@ icone = "immersiveengineering:arc_furnace"
 [[q]]
 nome = "escavadora"
 ramo = "Máquinas"
+papel = "fim"
 titulo = "Escavadora"
 sub = "A roda que come montanha"
 texto = [
@@ -226,8 +225,6 @@ tarefas = ["item immersiveengineering:survey_tools", "avanco immersiveengineerin
 sem_receita = "receita do mod: veja no EMI"
 premios = ["xp 250", "item minecraft:diamond 8", "dadiva"]
 icone = "immersiveengineering:excavator"
-forma = "gear"
-tamanho = 1.6
 
 [[q]]
 nome = "broca"
@@ -296,6 +293,7 @@ opcional = true
 [[q]]
 nome = "trilho"
 ramo = "Ferrovia"
+papel = "marco"
 titulo = "Trilhos do Railcraft"
 sub = "Ferro no chão, reino maior"
 texto = [
@@ -306,8 +304,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item railcraft:manual_rolling_machine", "item railcraft:standard_rail 32"]
 premios = ["xp 60", "item minecraft:rail 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "pe_de_cabra"
@@ -327,6 +323,7 @@ icone = "railcraft:iron_crowbar"
 [[q]]
 nome = "locomotiva"
 ramo = "Ferrovia"
+papel = "marco"
 titulo = "Locomotiva a vapor"
 sub = "Piuí é linguagem técnica"
 texto = [
@@ -337,7 +334,6 @@ texto = [
 depende = ["pe_de_cabra"]
 tarefas = ["item railcraft:steam_locomotive"]
 premios = ["xp 125", "item minecraft:coal_block 16", "bolsa"]
-forma = "hexagon"
 
 [[q]]
 nome = "estacao"
@@ -387,6 +383,7 @@ opcional = true
 [[q]]
 nome = "montador"
 ramo = "Carrinhos"
+papel = "marco"
 titulo = "Montador de carrinhos"
 sub = "Peças de Steve, projeto seu"
 texto = [
@@ -397,8 +394,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item stevescarts:blockcartassembler", "item stevescarts:module_wooden_hull", "item stevescarts:module_tiny_coal_engine"]
 premios = ["xp 60", "item minecraft:rail 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "carro_mineiro"

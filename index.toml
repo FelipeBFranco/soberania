@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "README.md"
-hash = "bd8cf25d059850466e21b14b73fdc8b1cbcf726a8741260e2c6569fbf619ffd4"
+hash = "365204c293ffea59c0c4bdd3b99ac0715ff26e5b0d64911eb0a515f50e1b8838"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -102,211 +102,211 @@ hash = "da2781797e0beb23ed9cc79a033c1fba2b0bd4f5aa5c43f9aa05c3f4e436ec11"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "41a33ad595cc2c92ee46bdd59bf8ca91a87528d11bc6c352add118e929d0131c"
+hash = "bdc54608158607f56ac4063d2f9be6de63d8c6d805ecff0c93881611a72c9ca0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_coroa.snbt"
-hash = "2aa4279a117ca3acc11c0ca6c0b341032cc0c68f3b26150d5fdc381a8937a3cb"
+hash = "f56bb9d6206bbb0a1e823ec31f370f328671bccf5a44be5e30266d9b6c5a27e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_guilda.snbt"
-hash = "e387ce9cdaedd586d875e3fca16c563bee929a4c029e90048d2d0d3b16351d16"
+hash = "3b3062997c05e2ffa527ed9fff2596d66e468b81ab633c2915590734200599b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "cab894908dcfa1fdf443d3f012119dffac33b86f4562fa695788ad2b9cb09749"
+hash = "a39549994acad85628539894dff943a990e197697d96f2bbfc69c0829cff6cb0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/alquimia_e_arcanos.snbt"
-hash = "e463b40d2752b02a729981d21ba138f977ee1818203792970877a7a1bdc5a934"
+hash = "665ce0365cad83ea337a30ef0b5b8d419d40958398f869a8dac2c2c9b671be5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
-hash = "43a2a67ef8628ca537fbd2f70a515e1ef3aebbdbd6b08479b08cc80295f1c7df"
+hash = "b73e3c2fb6fb25c2039341f832a13fa674dac7105b14d5ae1b5ee3f7ab9a90e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazem.snbt"
-hash = "8b67e1bdcbdd1edf68287082b4e6d9b47b86b998d6586bd9a45e86009a25487b"
+hash = "eff5cecd734a201bc67767b1ed3755bd0858bb3d942532dbd30110f56a125a78"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "3783ea69d61ad94022a5e5489c8846abf3e9b309a8a987bc0435e0daf75fc5ea"
+hash = "bf29804f60dfbfc3ebabed0522047426075c26328cb7f7c096b4d52c3417046b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caca_e_rank.snbt"
-hash = "d62a5a61a40f3d229a76bcd1342b9b7dcabf95cf787e084a33154e11ba563944"
+hash = "5e72692fb71d15d41346b3d804d8bc680eb236067ed5d68d0629dcf25a26ebf3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caminho_da_raca.snbt"
-hash = "6b7490dcdbc0a2663a4e7c876719fdc6067fe01e9463ef64540060aaa5b09e6d"
+hash = "0784b218a0089c29ca341923de99e88f21e22eb9ea65bf932b438b8dbca6a40c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/campo_e_cozinha.snbt"
-hash = "8655a46f7aaaf1e6bebffb079937da7760244f6f212a47713e7808df5131781b"
+hash = "0c309990836c0f6a2afdf0c17a3f27c4c822cb8e22c32eb167379613ae765150"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/capital.snbt"
-hash = "c707d921d81fd9cf51e7933cb7cdbc252332235aec82ad66f07071512ef37f81"
+hash = "9ed1d5b07ebf498f92143d441e76f44cc021ef72a8ae36ade55cc1c3c1c72b7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/como_funciona.snbt"
-hash = "ffaf916426f3d762fa0dd202e4302389900be2acd3a009d01c5ed25ae109d6ce"
+hash = "44ac2ff13a55a8ebb83b35ec3b57408a9b8cbe9e6c08855b205b468bf61a3c71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/companheiros.snbt"
-hash = "897a91339b153f049cbe47a64fda64b0f2cde73fc0101bd37174a8df8b9f1267"
+hash = "48c947c5481240bc466ffa1d4b839ebdc103cd0d4382f0875ba14aa2edc4518a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "9258e7871c06e9ebc2120f399caa6c254cfc56054d687c920d1420d24de52988"
+hash = "5d0fc2516ec1ebacd71bf36b3e8989db0d64579700c641b2353eda3b57724d5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragoes.snbt"
-hash = "940f7985bf1acafe5e949de0b26b5105b47ab407e445e2b64584904687c7ebd6"
+hash = "6a1785efa6d6bcdd769f03b60d1f79383739398c8d1ec95e8b02669566b128d2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ender_io.snbt"
-hash = "9129b2268088282ecee097c928dda714ce3ee078ec720536af20067e274a8bd2"
+hash = "856959b843e53f0e3a3763112e0931cd73b23b8b0c6a20dd12dd6529224341bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energia_do_reino.snbt"
-hash = "14130d7099b31fd5c23a0face6d4073739d22a983ec9ddd48b7824ca1de1bc74"
+hash = "519b7db079a4b98ce2a31dcbf125c1e1b547a69bda0aa525268461e44a672827"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/engenharia_pesada.snbt"
-hash = "fc3f3db1a5a8393f27b3a4ffbc7193c5ca61ed99e88fda00dbc3ca8efbd56f27"
+hash = "9fbf436dbd5578c6c19c9b08f9572028d532b570de53bb8089a3cc48017ce71e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
-hash = "ca7759cc49b5bb0388f14ea3e2271785fbd42d4cd0beae5f90a2cdc61ffb7369"
+hash = "1ea3adb2e7efa468456752f68108a904b4326c52049e8269178a4194930e891a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
-hash = "ffe2d0108c9b69bf1471bc0f547c75ffbbc858058744571fa085816e959ef52c"
+hash = "049ea1a1dce6a99b00a1015498c22ba148a5acd5cdc1715e3a1ba768af091743"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_2_ferro.snbt"
-hash = "8a499ce4af1c957bc7bf7bd90d9676890b1c08328d69ffbf968a90898b3b0ea3"
+hash = "bf34a0ccd9d63b04fc840145f482bce384eb65cb244cbfc33bedd5e3c0436a12"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_3_mana.snbt"
-hash = "0580248db13561a59682b1b3c92c6ca85d231e13f4e06483657126d6100b4417"
+hash = "6031860668b69c0844749f03394b79b2e8104ee3236240a6c93455793fbf1ad2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_4_soberania.snbt"
-hash = "370473572f165bea35ccd02add19c1660d5eb7a9fe86fbb99c76efb9b41224cf"
+hash = "7f474a48ca7346d64da14d0404347083467f138fe246da01b0a3ecb227386109"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/escola_de_habilidades.snbt"
-hash = "4cec47b965537c29939cec381008116cc23dd31620102a67dfec2f0753ddc8b7"
+hash = "64ee30898cde77fd8d031a3498f40368af0022a2d268a207ca1c5c492c40e6ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/espiritos_e_labirinto.snbt"
-hash = "e2eb7aac7c5b8dd2003460566a4f94048ec6484c3c579f26e610ba50428487d9"
+hash = "2f489b11183c4bee2e23ec6032e4906f18de1ed3cfc33c8b16619740bcf94429"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ferramentas_e_forja.snbt"
-hash = "e7a58860df899768ff9607771a7cabc7f46e1f04b913add907e417d4c047ae29"
+hash = "da220ed01b79adfac847b1c04d71f8195016fc39e8f0e82598dd1e26cee5d23a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forja_magica.snbt"
-hash = "9040347bc7f7d52209b6dcf815b0dcf5b60453ec6e6512fcfc1b46139ac8b6bd"
+hash = "857d9f6ddb42f305a7c9c17e5d04552817d5c833c5325df7c29e8510d6a35111"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grande_sabia.snbt"
-hash = "bc1cc523697685f5e06e95c6311a8891c65584e3854ddcd919ce68bd92581e74"
+hash = "0ee7f7a78d5eb4aaeeb47b809fc81ef212f1e5fc12388e306d7e2924be9d1c6c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grandes_cacadas_1.snbt"
-hash = "d2995bcbcc86de858e77763c10160e3e929282b66d1e8d769beca3cd898da1ab"
+hash = "bdfaf46c0e96c5ea7bb30be935e9b58816f090019d2a2e1f7fcdec5c2fde0f97"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/guerra_e_muralhas.snbt"
-hash = "c25665be5522b24ed78d8c162f629c133f4fa6a5c94a338c13c20f739458e155"
+hash = "d9e4bbbdd5077b6fbb189f1f6ddbd9ff851f901226185112bc71193e7eba75c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/industrial_foregoing.snbt"
-hash = "6374bcdb6771aff1092035cf5d8a63ccc06ac5640804ef86f562fa0da0d767fa"
+hash = "8bb1a255b35444e876e1e10e6588746742f04756bf52c612f07bd739d38e6b54"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/inferno_e_cacadas_2.snbt"
-hash = "37234fd57c2bdeb05dfce1b7561d6cf33ba9eff7a0592dc134197302af0751f6"
+hash = "6a2d58218006be4eb72e522bccd5ca29f65d50b8d773e3ccb30bea65896723a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "b0d7d0a1bb51a92f30e911e052e2db69982369e9e2789582f161a3163568ce39"
+hash = "a83276697482f3a5e2ed9cd57d4ddaf317bd5e526091c9268457cda8e04b040e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/manual.snbt"
-hash = "778c089b388b2fdfe0583953885eaceedc19a4967901017b13818e0e1419a126"
+hash = "6c053999c1477967b8ca19f4eda8dff53b3fed072df93ae21aa2b443027f3d4b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "287c4bedb4609c1f560a14316b58bdada83a17bad3b9249bb7766b21346c954f"
+hash = "bcbc326a41884d3df07b02608546308ca776e29a5e5a0a0c591283aa6135646a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nacoes_e_reinos.snbt"
-hash = "e8c1321c64ba66dfdbe17e212564e2a5c782a60f130eb8387b3e7b68eca4f949"
+hash = "ae0c4c1546b470c9643069de0b41f8a1677ecfb5b717cb4a2fbe6cf030803979"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/natureza_e_bruxaria.snbt"
-hash = "ed0e580faf2e0514e0689b4665c8f9dfe58ac56fc27188715cdeb09b49ef68f9"
+hash = "d97c47a2094e79ba6659fc92cd671c291d5971e321453e587cfa6d7b50f9e8e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nomes_e_suditos.snbt"
-hash = "acb51caa1128b42832628b62a4e102ff752b9e8ece7bffb9331160fd675cb2b7"
+hash = "ba3f5ea0942b0e76407936c7736e7bf497b33ad430b75bb8d4d2b91e2034700c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "c018473ba91202a76ff70d3524a67929e8da694cd743fa91d6d25c0a95330132"
+hash = "5005622c445cd8d757e7ee523cf16be387abd75b3e99cc4c4a362670daa6f2be"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficios_da_colonia.snbt"
-hash = "9c80e7245fc787e1baacad6b4fa1ba45267e88152434f4fc89daae6a4ef97cf2"
+hash = "1da0cf6a8b6122a3231d3904aeae976099135447f38f00580970187de02947e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "ad098bc129417e72375b68a24c08296f2e9b796eb2205e1acea17f0aa50c5e50"
+hash = "3c5fc2f995954efb527e613f5b506d0c538436df8fef4ae90d8b18dcc0b7e25d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/outras_vidas.snbt"
-hash = "29e589b095956ac8d3359b3758b4acfe252a62120d000bcd2ee3130b00d20973"
+hash = "44a792768df59485e5eb176a72d606be639c76c948de00cf4e9cd5540dfd30fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
-hash = "c83c9973cc853d1cc2e12c1f23eca3256ce041175a95ad22a1e0bc5c18f7f0e7"
+hash = "3406ccfb210072041be3c49fa32760ce96135118b8a8ffd1346c386643c56cc8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poderes_raros.snbt"
-hash = "6ee159a452728dadb2341620283b7c750692e69f37c5d383704f1bfc4fb7997b"
+hash = "1839ce5e038c62d1696b8577e76eab225c32ca8c15dfd3f8fffe871ef4b0a003"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/reliquias.snbt"
-hash = "7e0a37f02f5e8066cc96c3d32dbff9013a5e4e7fecea8847c7e9ea42b129f667"
+hash = "6006e4ed59555ddec8aea012c8a2a341d72114076080240fbc29cf2668700ff7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ruinas_da_superficie.snbt"
-hash = "00cf110fd5aa922ca9a077948914b18841d10559c51f00453c59d1942f6f8d9e"
+hash = "18af48cab6f8f77caa5ccb9e6c22379de8abacaed8a0aca0506dfc470f4ffe53"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sangue_e_sombra.snbt"
-hash = "eb697e75c186b238e1c5ea6f35b62b064866f0dfa2cc4dd3bdc1f184382cf295"
+hash = "5842e0b3ec4838c9a00c6e4b30db39523ee3ad2c85548ccf18b1a8f999dd0e66"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/semente_e_ovo.snbt"
-hash = "1c25eb4828a899615658be6a1f8d2e85605ece1899cf0c581842115688e12522"
+hash = "81fd6fef18717f44acb98a481e8f75fd8749d9369cf9b5d7bb51f9f18923219c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/soberano.snbt"
-hash = "b3eb85d23d9320e869c36f09da475d8c826076226ecec1d0dcf887ca577bc138"
+hash = "d772b2d5c92b1af169109b6d91ed65a929c63bf3b7ab59c2f019858ae5cabd93"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight_forest.snbt"
-hash = "ff38fec6dfa49a0252b5d04e5f9f71460e0996a53660064b491b737d5180c709"
+hash = "deeed9720cdab9c9c1bf7436b3c41d45447a3bd5bd4287c3c79c3ae53c924a96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "3a8a7d5952d34492a1fa45c4711a2b95c3f090c0217ad62e9e4bd7a406932c06"
+hash = "924ab45adcd97615fbcfa7c96f6e03da59189ac87f71ca892afdcbd173614f15"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -314,7 +314,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "97ac2e3d9545437cfdb4085eca972ad0587b7bd5025b394e9627c0aab15a13f6"
+hash = "a639a6e2bc23c85eb294998195df27007ce603faa4109f6d812d3a765537d5dc"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -6058,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "cc1578b3d3dc6de8909c6d22d6474fcadddc13b8f22c623d87a03c3e3382a808"
+hash = "f45d9a3418f7e9555d50943f69ac1f36fc79194c487233d60a9b5970be850886"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "82886f5eb56b98767741be34c0799bcd468248842a04c0c9a1391a36ed79c5d1"
+hash = "9270caf0d3298260fa0351f02242befd1a6f7fa19c8d32616a613f091c1eb09e"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -6606,11 +6606,11 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "656ae9cce06e327db8596138a010b5faddfe313d7f68bf232de984c87cecc0e0"
+hash = "5c4a22468ac35bfc4ef0be846d3d493cdc3b16eab9bb7cf288423c731b125b4d"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "1923e65e9561f33ae471756879af613778936b61f0c4ae2a45806fa4cab7ecaf"
+hash = "f69eb89e2f4c176786939e1d52794ee730aa3100ae68ea1f393f175cf1626dc1"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"
@@ -6687,6 +6687,978 @@ hash = "a6b9c6764ede223dff17cc40f55105c0fd3c9d83b89c0412c4f3951a2a2e1647"
 [[files]]
 file = "kubejs/assets/soberania/textures/gui/livro/receitas.png"
 hash = "8c7ad386539cad220e308f0a60eee1fe3065197c3fb3196518c876c472b8b14d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_bancada.png"
+hash = "d99867977bde4012e6a26d9af27ac18098236c5c659198a4d00dd05df6f7417a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_cidade.png"
+hash = "8834d27766aa2d34e8d051e508d22f74401ad10e5c68e7010248511976429b9c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_coroacao.png"
+hash = "f24334be7aad29813682d9f55b11959d2f8241a48eb205356a4469b16c6b1f35"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_corte.png"
+hash = "037f411ea7c214dbb1a1bc7585ef776e4489e349b9d5d8571eac13bc7cb787e5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_distancia.png"
+hash = "13433d4fcc51f16a91f2f8a56a83e82a5a823068f043dfd5403130aed4ae0a06"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_encruzilhada.png"
+hash = "f260f9975d939a117cd8347aad31a0c0c24b2b1822e6524208a1325216cbd284"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_escada.png"
+hash = "18ac2eb713c30ead63376c590a96226dbf5b011bb58980af0927bd2f50fa7839"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_farmacia_do_reino.png"
+hash = "3e924246e9b4ff70ba1009b5b853eef65d3fe9962121de166a858e1a4e0845a8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_floresta.png"
+hash = "d791e8b8142d048f38d6fa0345274afa11b02eb75aeec0ab0dd9bf00b5519ea3"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_fome.png"
+hash = "3b6fc2500893fd214e559af87355ca64cb2e17b90963347acdf8fcd20b2b5050"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_gosma.png"
+hash = "3e2d13d8f3a2355da04944c18a4da9ab7879dc077905deca171a6e7c9a838f85"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_porta.png"
+hash = "a72649cbef9f8853fa364b3b7d959ed4d0983f9d83d71ffcd4e24efd70414f4e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_semente.png"
+hash = "6e603f6b1874e3ac0c5146b7d9209d9bf7fb256ae3cd2f0821ba15a4f89b1e9a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_servico_do_imperador.png"
+hash = "755159a404789e1bf5f4e2d8f17567b1fe8362a453a532a8723b9558d24a0890"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_servico_do_reino.png"
+hash = "a05c64693c9592d7a0f295b8b6663e06441c1787b7a78bbd41547a0eb12bfe24"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_ultima_prova.png"
+hash = "e770d1b14263a36ebe37c2adbe3fad267eb7e7f0d0dd1b046f1cf579ebf815f8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_vitrine.png"
+hash = "9c85113295bc289a45b83881e9183badf1109ae7dc3b980ba7a53c401298b2a1"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_a_voz.png"
+hash = "23ff5f9061385397c35c5aebee92781122074d4280b672ee5236e74a1892ee2f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_achados.png"
+hash = "6b30a1bc8341306a57ea88f1e7773516d02d1da296366631305fb6d6c49479bb"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_achar_receita.png"
+hash = "501a175d10b616369f5bda9bf06aff18c9f0c0e0452004418bfb00e7707f1c1f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_adaptabilidade.png"
+hash = "360a6a77926292a189e359a744365ba6acbc27c5defcafc9132eaa97a5be0086"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_addons_do_pack.png"
+hash = "d79299cfaf99f164757b1a363593163123cfd2571027df6def56a3be1da59baa"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ajudantes.png"
+hash = "2a1165ab5623ba9e4fc8f4a0f718e6f744e3ede8c4c30b838b55bf247f0264f2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_alem.png"
+hash = "f8c8247cc22f1a8fc60d62594d4cbb627936e732fac55640f98458fa276498a0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_alem_do_portal.png"
+hash = "2ae109c0a026cd439f01f1b49f31bdd18e4bbea4ef290344696ba034e656909c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_almas.png"
+hash = "f045d44477275bfaf741f35ff29ba6ae15a1ffc1c8c18daabee604018a671ffa"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_altar_da_vida.png"
+hash = "8a5dbeb381613839ccc247ee392542e99581dd6e76a133d282f87ba231a67c53"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_anao_da_forja_antiga.png"
+hash = "4f4664ca0a35edb6a1bfa3fc05eb6969d230b9bda80c8ec77e878136fab38539"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_anjo_menor.png"
+hash = "124437765be0fbb8a5a7422e50f84cf94530e8074ae5294b33cf641f3ea1e743"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_antes_da_cacada.png"
+hash = "8f47945de8a63500c1676e021d78902a99c23116e71a5c0bad8ac002007e36b3"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_antes_de_sair.png"
+hash = "01fcee57d916195cb53ff3c8c50f56241edef0fdfca5bb40b08dd09c6c5557af"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_aparato_de_encantamento.png"
+hash = "e5541e2adea1a6829033625c245262a6d1a46bf835bd64c9aa1b1e93ecd54647"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_aprendiz.png"
+hash = "7abdbd974b3506aadbc47f2bf97bea1b8493a6a3d4fb2d46501f3834161c5f75"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ar.png"
+hash = "f8e000e0a9a52409d8daeec57aa6205f4d5966eb6280181a8fd86b117229de7d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_arcano_proibido.png"
+hash = "96b4a5574d60ff7bb0830227b98dea3b615ad57c3e598bb39cc0eb29b55a81a5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_armazem_digital.png"
+hash = "142329c5402371790f2adcfc79a3c6882f8969ce1af3c7f586af55f7a4fde54c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_armazem_e_mina.png"
+hash = "d4e01e7b65d3dd64c6388aef3475e7194b25e959ac729006b25b359146ffa946"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_as_regras_da_casa.png"
+hash = "8dba3d5e584ccc989435167f311216fa0fb7d71bdc3ab0a42ca15a4b6c643243"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_atomo.png"
+hash = "ffc5d61e2862f95a9e5a7ed23eb8ab354021fb316911ed9b0cb9b20d18977be7"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_aura_natural.png"
+hash = "18f1b4f134d1a051b5afe2addd2541f4c3ecdd32c5d4c2c3a0a1b74d42afe87e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_automacao_arcana.png"
+hash = "ea0eaa420cb710690f67c0704b8c9862ea55ec810f0e66529a3156e6074a337b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_bichos.png"
+hash = "b99f179b46d6b695cdbc7feb0142677bb486f279d1ee3b388bdb39dcda4816e7"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_bruxaria.png"
+hash = "dafa4e4b6c99759bf330d29e2b2efa5fe98fd8675eda1a34ad28288b620b46e2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_cacada.png"
+hash = "f82223a270120c4e474307753cc12f2107d638f8b75b40158f6077e64c61283e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_caminho_longo.png"
+hash = "d3b42e8ca82392910391f3446503b8988ba9f649ff68c835172beffc824d126f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_campanha.png"
+hash = "cd4956bac8bc7da3229940515aed8c913754a79479c5439f0461f525e53fc2e6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_campo.png"
+hash = "633bbd3c607dcc48cbbce530082050e448cd6592ac3bc2248fcfd8995d6ba509"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_campo_de_forca.png"
+hash = "eefbf0deb29c8f784af16eb9293c84b8753092e5521f9b349da8ee6c0fdff89e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_canos.png"
+hash = "621a959e1b1caf37a3a08f9e90741aa10c5411aa14cd21166a3380927dac75d4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_carrinhos.png"
+hash = "9c641bdf26f41b1ee9138af8b27d79429a78b95deb6df73a3bd9a8c596459de4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_chefes.png"
+hash = "795cb5a4e02e3ca0039c5e610ed84cd99d3619035034b35897b36ff39839c0e5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_cidade.png"
+hash = "2c0c28b7ecb80952919269f543bd6e04bc37906fffa1c9ae71a1f29345ca8ce8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_circuito.png"
+hash = "c7dedac8f3f4acd35796c65630ad154c1fa5b21290f517438640411723ce80d3"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_circulos_de_sangue.png"
+hash = "d4904ca3f65a10aef6784779ba386e3f23594c58c71f470e5db1754ec8539981"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_colonia.png"
+hash = "5121b7cbbded89010234e4d6e2acff285e523797e3b3607d8e772fb2807983ab"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_com_amigos.png"
+hash = "a2881f5b8fc6e1c3993635dc6d172a97d266f147b66822c81b50304a9607b588"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_como_funciona.png"
+hash = "4faa11be9afa532ccb5829e1a76f86e95b1476990e2883fcbc9fdbe3902d3cee"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_companhia.png"
+hash = "0729193cd78f0f1a8a1dc1b42fb5d75840f4a1cb757a45e586cacb72784082f8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_condutores.png"
+hash = "b2230641fdc1f0d38088f0e9fb48ad83f4259798884891dbd57bbff84f162580"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_confianca.png"
+hash = "c7f8f8512476bf4651c43004f31b33bdfab25e7b675be2f741ac5e4825a05544"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_conforto.png"
+hash = "880cb079fd912bd9a09f85e8ba494ce99e185c98bf009737a383fabeaf1ab6e4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_coracoes.png"
+hash = "ee6703cbb83935d5e65b6eb48775be561ef6e994c8925d289afa12c4f421e0f5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_corpo.png"
+hash = "3dd1679e37a62bbf4d2ba68c058e1a3357ab9d03540db214bc9906338d3a6876"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_cozinha.png"
+hash = "1bbd34ecb2bb85d8b74c7b3a9765dcc761305354baa52bfa9515b927e8a4beed"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_cozinha_planejada.png"
+hash = "6455100cadc95c1e39b92034de65819aa5eef470273dba9ce722c692875ef81d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_defesa.png"
+hash = "6d262c00fcf304e54d68c5c40089adcbc78b203efb67d3906dfcfc078bc10c1f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_demonio.png"
+hash = "93ecad839342b3cef64af92855d59200894a46e3be31e48c718c2aa1e8224aec"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_deu_errado.png"
+hash = "1d408ed03dda366c6db894ec1fad9d2abdfe47fa2f93d3ca26e695aeff811c1a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_do_monstro_ao_cidadao.png"
+hash = "df445053521b20340f6c01f8175f87f128cfcd170b6d4c8b350016a061ae61a1"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_domador_das_sombras.png"
+hash = "598ce79b7bc038a149a8ea111b22177042c0f92ce86a28778e9ce30f3343af9b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_dominio.png"
+hash = "26339cf0b98a923d806010d1508f7d1158c7fa85b007524ee5ce0523a43320ed"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_dragonia_menor.png"
+hash = "b518cf0298d93a1b062a901866b3a16df2b3f67d4266c7bfbc16c42bf56f764e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_dragonoide.png"
+hash = "9bcc40571a301dc5d8ba15367cdbdc73b960de42b38a444b67726e76fe74f681"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_drones.png"
+hash = "a89aab68e106eb3a2917f23ff931f87c936a4a34fca29a51b6cec8a703f185f2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_elemental_menor.png"
+hash = "98f5322038e331da20d7d7fb8f11780451741177d53205eda2cbee8640a896cd"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_em_campo.png"
+hash = "4adfdda7549f0d80d704760e2082fb9df1c2b4233c018d8b90c21751883f2e67"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_energia.png"
+hash = "581cfd6ae952a04fe98da9f8b30011dd9382c907b315282275015204664ac379"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_engenhocas.png"
+hash = "aa190ab9397b29d2752f8c82f965e1ecaf9ccf16aee372d0a5041149f2ac135e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_entre_jogadores.png"
+hash = "e8d39479d69c56c32c7bbd20038a67f68b0ed62dde2cd652983ddd21f367b56f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_equipamento.png"
+hash = "84fd744d9e5eccb17869e562264a031158ee44f6037704ee86942d253948af84"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_errante.png"
+hash = "6f36ed41215f1e95ca5c62d33985db4aa42ab14253ea4decfa1e5c96eaf69682"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_escolas.png"
+hash = "6868c558aaccdf59b8be8b9388c64d1806e104fa4dffaf0579cb4a61cb04d255"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_espagiria.png"
+hash = "3a47abfafdc1ae240ee0358c2fc0f4fee388e2a9f992958d97a2af280a5f20d5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_espectro.png"
+hash = "736d97a22494896fecbab064c829973124ac4e4cc72846ef2681be22ac4d1e27"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_espirito.png"
+hash = "530c9be9a5423b5d5317c41651a18d31cd818b2a69390c057c7fff5b8064b403"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_esquecido.png"
+hash = "d12e636b981c8520805a6f0eebbd86d3bf290b708ab19e7b5cc77ee9ffca659c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_esquecidos.png"
+hash = "2ab5edb168fe703ecf6758a847af089f0fbbbf90c31a6c4ca9604450e6bdf150"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_estantes.png"
+hash = "ddb6b2ad0f9222e911087f8bc4381328d17f2247a359e57e5161ddb9f9968736"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_estrelas.png"
+hash = "0881052f47c3c873f6a1fec5ee191e7297bb0c0514630d2953273726cbd6f2cf"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fabrica.png"
+hash = "680981b8bd2bb4fe6d0b5aa892f51e4cb403252dc86077c95f958e1b79c3c7b4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fabricas_do_reino.png"
+hash = "22256cf2406c654c3d4dcd070deb668591ab2666f87aa7afa9cdd95b296b2ae2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fada_menor.png"
+hash = "c68f04d82dcba1ab500ce21a4fba44b34701b7312606e1a6c3df0b9f0192312a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fantasma.png"
+hash = "3d516b57615861c4bd4cc75ccdd499096addb474d88e9ab947d426b3b59ae925"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fazer_suditos.png"
+hash = "681164976f4f870c55b44438f64f66bc2f718dea22a9b5ee9b55fe8898dbf458"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ferro.png"
+hash = "e87c3cf5c7a945f42bc71ffeaf4139b1ae952b857ec0ad40c81855b25bd871ef"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ferrovia.png"
+hash = "bc35cfe436b62c708ca263715a2cc9bae05f7171871858234ca3262bc544477b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_floresta_sombria.png"
+hash = "7146b35f77fa3784339ae77cc1c819c7d9683477394f16a1a31568160e7409ce"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_flugel.png"
+hash = "5cdf0ff6505c8423b0e08d17301a8fdb44ba8a2396300f6e8770cc5c17d8dda5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fluidos.png"
+hash = "5b39bc5de1dbcbf7803ba9f16c7224488312044f805babb477c515217369f390"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fonte.png"
+hash = "8af4d538ad600c9ce174133f83f4bdffe2293affe2eef2411eed3b99580fc3ed"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_forca_e_estresse.png"
+hash = "4453a0061ac797293fb67712c226c8b272af48209ac56631a47504871c6e5442"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fornalhas.png"
+hash = "9a72e0d28c730f86ed0cb297302c64c255198452c83e100911d523e3c6d08e02"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fronteiras.png"
+hash = "112106df9dac9b5e38bf63c6ef5530af7979a7a93dde34382b3ebfed887e29e1"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_fundicao.png"
+hash = "2890f57f5950b16b1a66544ff41e5f72c4907ab198228c3d0203d6a503664a7d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_gemas_sombrias.png"
+hash = "03a6035629e791624e3688cfe8ceb8e6ce2c0f96d4dbc44a640b08645f45dacd"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_genasi.png"
+hash = "f28ecad4fdf023de15878b2bd7984c48610491ecd8ebc5c57b77afac6c0aed6d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_gente.png"
+hash = "09a2774be9da5d516354d50f1819b12f37884f4dc64529cb8e9e8bb31beeb01a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_geradores.png"
+hash = "b5d3f75460fbdf68a11333d290d1f1eff2828ad06656f8e145bf96e94340747f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ghoul.png"
+hash = "d8073050510f21fbfd95894b43606befd7fbcd555062ca981e5fa2d7e182513a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_gigante.png"
+hash = "f674bfd2eb5db628e00550ba4347473186f8876b305c14e1c9018c37add962e6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_gigantes.png"
+hash = "e18534a6ba5c556c7ec315d38abf5c7fa602fee8e0638f60a22314b623e8ff26"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_glifos_uteis.png"
+hash = "db87673f790da3c95fcb4bfcb82c9e724f7a646ae8aee1270374de1440130f35"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_goblin.png"
+hash = "3db5a864e388f8edc3de3fcfac62fdfd73bf2f44b7be2cd0cca7166d22cccf4f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_guia_de_construcao.png"
+hash = "c187a4ad49625f417d70a084f257f90c6a0949945e1994d3355b2db0013a5459"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_harpia.png"
+hash = "edd86d2a022cf9328b13d9c0aba51655202284045b15b9db99d695689b979ef2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_historia.png"
+hash = "182d1570faac2dc75fe36d08566f9df6f23016ffa628b4de3e1c6932f0cc7ade"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_homem_lagarto.png"
+hash = "0bb2f9b33700d8bbd47be4b2a6124388129d7a9f699e22a776be90085f3c0730"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_horta.png"
+hash = "ec7a8ec748271cdea02b51b186054ff5f8254181c7f4cef7fe6c1bf435996dd6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_humano_restrito.png"
+hash = "a0aa9f8a852703790cab9c951beaeb9b6d22e9f89bf242c66271f2da83fcb91c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ilhas.png"
+hash = "84a9c1d92ccd5ab08c68208aeeaa4650161330190a1a7990b3dfa2aa254ba270"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_imbuicao_e_essencias.png"
+hash = "6f6c6b2e5017a6cf726e2937923b55a45a0b802e15cfd3b94014457979c485a6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_industria.png"
+hash = "d434f9858fc1361bb736ad391aa90ac46549af18b3829d031b73ace92cb50734"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_inseto_do_trono.png"
+hash = "21b08e1112eadf5163a0edb71655bed442994f30b4cb5156200e808917e6000f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_inseto_mistico.png"
+hash = "7a9d0da74ee6422bd3fbf9a9058ef4489e838b79c541707a3ffc00ded290996c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_kobold.png"
+hash = "111a56a599a68d46eb7f47c7b40b6153c2e2c07c8a10a1f2dcd4a4bbec76e3d0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_laser.png"
+hash = "e702f20e614f44cb8136ea2933e1a95b199622d917d2a7e639e31ad7906b10ef"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_latao_e_precisao.png"
+hash = "8bc3cea3de7f9f8110dc46f0ebf418ab8d4614ca3d7578f72a9809c21b78c4c4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_latex.png"
+hash = "41e47726fe6d316469b501a1d5764c18ee718aaf36e0e44a76676b7032c7dcda"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_lavoura.png"
+hash = "56d14776ea4fa3527ec6f41eaa6a7b0024c5b2eeb9d3739f150230972f35b436"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ligas.png"
+hash = "04dfe2d0374a852da43e0da21624393c0a3815ab0e0812ffec9cccbc22505219"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_livros_maiores.png"
+hash = "6c45607b58b422d55b9a57d178adcb9b91b45e6d1e8a939050036ccc45057164"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_lobo_terrivel.png"
+hash = "989e97aa20b8719dd4f3de9260302eb02688a85b8b5cd6762327f63dec2bf2e5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_logistica.png"
+hash = "9b6e13bc39ba3f6d404bfd1974e2a8119d1e7f5c7bf16e7b6953f3eafe751ecd"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_longe.png"
+hash = "419983d25d8610d8d2d64ea46826c0cd33add0385ba3f220e7ced091c8ebdfa4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_longe_demais.png"
+hash = "c6b7e152b4112cbc5fd5a3260eb8df0262054a28f7799ad0c50811ea08b9a293"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_macaco.png"
+hash = "db932c424f83fb0adde0747037abcfe13af106b77524b693a6f47bf3bad6e315"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_magia.png"
+hash = "bb888a00deaff09dc82994ee734b60f69b97c41883f120acf9d2f3139873bdc0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mana.png"
+hash = "067fcbf93fda2405ac1c6c8df09625fe86949af0238b9a503e4aab3d978b847a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mao_pesada.png"
+hash = "1e1be77572232ddacf2c55c1d3bde9d4d920f5ef05ebe080b4150c88a03c287e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mapa_e_viagem.png"
+hash = "8a4fb792f33e57ca512e8dd1bb0761387d967015847fa8c8764a0e8d4f35e505"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_maquina.png"
+hash = "738ce070a37ee23c1d2cefb69a6852df7ccf0b0ed4612d135cd6438e51930eae"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_maquinas.png"
+hash = "f1181641217a154e572c0473fb2e98e820851a29679ff510a4361704abb12875"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_masmorras.png"
+hash = "4499f721c618cdc6ba573499ae93d766eea064e4cd75b977b2cf9d210a244444"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mateiro.png"
+hash = "9e5cce3b610037bab717e4c8dfdbfa681c83fd1fa9d93d1796141d81e1d4628a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_materia_prima.png"
+hash = "2c67379959df5ee0b4f73734b84374fcbe075d4504f96da7684c37cee4f40e0d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mestre.png"
+hash = "8b7f2972d7d88c536dc6e78f62dcd65ac7321e21ad233446128e22c7d2b47917"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_metal.png"
+hash = "2128513c10a79424556e098ca25ec2cd358c21988a0f785d2dd2133b8477acca"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_minerio.png"
+hash = "0408ebf4aa3c37ad3576ea84b2b4519ab6b55acc2a10966e13c611494b0416c6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mochila_e_baus.png"
+hash = "db45be5e47ef1bd04f55ad2a9fb57222f4734f26242c1e35fe004770798fdaa6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_montarias.png"
+hash = "d2dc907fac93230b14469149ead9f40ee23325a60d13c8479cf424fdacdc0eed"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_mundo.png"
+hash = "5e805b6c99f6fe3c635f9a230d33dfd6d1ca5feceb610ca9254d73af0ea73fa9"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_neve.png"
+hash = "f2c47e6d5f544e7fe029ebf38e2ad4e37458e3bfcae6699e86292f99eca8faec"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_niveis_de_mundo.png"
+hash = "c09199d8a627e811e7e97820e8860371c788a99fea5b654999c78aec77207a50"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_nomes_que_pesam.png"
+hash = "792a4c6a3b4b7f8c6e330714a14bfccd124e18daef5b2b97f0257ae4c739a744"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_nos_ares.png"
+hash = "bb3cb9880f3ff089049c295c84f7700bb100d118f1de93630731504204f1f443"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_caminho_do_trono.png"
+hash = "dc500d4025ce142a6ab8b631e71866d07689d5104ed1dd918cfb4b9c885d6de8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_chamado.png"
+hash = "3ed59317cf5d5af961c5a70eed14787cad79b2c0414b593957a1e8cf10094097"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_construtor_sem_travar.png"
+hash = "6ccf8cc02cd424406fae2b432e7c77e8356ec980a6c2eda654fc81c3f181d021"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_fogo.png"
+hash = "b21fb14da1f05f222a50b30b651970aed604434cd5d917d20ba97fba4d9ea61e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_labirinto.png"
+hash = "c2013e5adf1ce101204649ab1545db60563a85d082caaf4ac84b2511d79b5dcd"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_livro.png"
+hash = "3ff824bfba8c1c7912eee5a7061a29da21024819cc78067d7244e658f230a581"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_livro_da_guilda.png"
+hash = "3f9896210d144378a303757ff6dfe3b4b246e75e8f6300f4f17382fc0bf94505"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_ovo.png"
+hash = "edbfd6ee413bcad38a5dc11b168cf5d06db1d22353fdc385972d13f5e338fb0a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_pack_ja_faz.png"
+hash = "bb61740a593f8e5c42dae524b3e59415c2c0fcc305366b10c33f94c0138d8e1b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_portao_de_baixo.png"
+hash = "6de393db716e72c4f87b5e967469f09a486b8d2b6bed212018445b2f45aea789"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_que_o_metal_faz_pelo_reino.png"
+hash = "a7562e51a1184402f84ad343608f40a92a542eaa7eb52a95073fc9e7415e10f0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_reino_acorda.png"
+hash = "8a899f652fba1e66b85c8a044b48b500f11222f38232e9dc27fa2d86a567579b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_reino_agradece.png"
+hash = "f2392447e72b4d3015ee0ed50aefcacfd5ef333c4d625d2ad324ea929f66f2f2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_ultimo_degrau.png"
+hash = "af12b89afebd6dd43b3851320fbca3536c194f87ff028fbc64c1909139f63ab6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_o_veu.png"
+hash = "743a1bee55fb5b3769f3ce2f53d0ce7e2bba5fec7c20addd1a7c933d7b7da2e8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_obras.png"
+hash = "4a210969ced092e890c990a48d258107970be49df63b558332fa4ebc49fcd4ad"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_oficina.png"
+hash = "9ba958fc93f30e604d1379f2d6c4968654434b44a687a9c21ba10dc3349cdae4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_oficio.png"
+hash = "2ba390c4e8c1528a20276ae4dbf68aff4b75774c2ad7c333947e2bd09aeca2aa"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_ogro.png"
+hash = "1781578a80b9c9603bc0eab5b256b2f28d48298a4c81dc08423fa6635f8be975"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_okami.png"
+hash = "175c6d43cf89c02552dcf3906b363777c8cdd280988751929e73f2b3db75103b"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_orc.png"
+hash = "15d1d2a43d1ef15d87f5a7ca36bbdd6a8078895024f49fa66826a6371754196f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_organizar.png"
+hash = "109073709ad9bad89b0974b3a0109087a3c071e567a405aadb81593995312ea5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_os_anoes.png"
+hash = "24ebbc8b6e3f8b7d5d08e4eb01e5034e822039e22a2acdc50874e5d5072e7a54"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_pantano.png"
+hash = "3f264009fa293a0d1bd3adcf8771eb5a47ace376dc6c2ee49dceb7dc73c9c195"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_pequena_taratect.png"
+hash = "ee953f640bfb45c459998be26e44d90be5127b6931ad37e72f1b3ae27ad6eac5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_pesca.png"
+hash = "f73c19a58283090f82519b9b6f6b24b62b7df172ee70f9c7cfaddecbb188db9a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_petroleo.png"
+hash = "daff40052e5e9ddf8d93e30ed5f193c5eefba11b178e70ef70cb6a52efaf19f5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_pixie.png"
+hash = "e7b46cde1f867dc12de42bd648eeeafbc6a634775477d116e0175182fb7477f9"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_planalto.png"
+hash = "c623b203872fe92b16b6712e54f9c86004ea7d72b4de53c78a306425e33e0368"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_populacao_e_marcos.png"
+hash = "fbb40584cb0135d59b1f2b85c7510976023c3a4b3a29be9022acbd25f4669e20"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_povo_fatuo.png"
+hash = "3bc801a87ddb63fd29f5baae7abfc1d64ddd9e83ea3bcea6686b129c3f7ece81"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_powah.png"
+hash = "f9f896457fc84cfc4a3e60e170cd5d0dcbc7957734a7eecf55dec0ceba67c1b8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_presas_do_rank_b.png"
+hash = "0703f1d5d5c2f19d68334d20b1110853acf88ff38a878a78d2d9e86d17e8df1c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_presas_do_rank_c.png"
+hash = "69f37dab6e7805765b9979f2e1be12dd524f295715799358d2536d0fb391b82d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_presas_do_rank_d.png"
+hash = "a667c600a2e81adec7b6b9d9e6909452d6edf402bac065b5e26f942fd89cb363"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_prestigio.png"
+hash = "d58756843cb1be3ab24412644284400deacd760e9c4becc85975d135dd798abf"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primeira_sala.png"
+hash = "11ffdaeef3d7f5015a9b29b2dfe03d03b7a49dfd388bdc9c1d4826dbf0215ce8"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primeiras_letras.png"
+hash = "b4e900ca734ca1e94776cc1a3f5748f783d67145d54d421f3f99f0bf62a090fe"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primeiro_bicho.png"
+hash = "faa6f779d2976d5a4d296e66ae80785144c7f48c19d59d58d856d275151a80d6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primeiros_encontros.png"
+hash = "5738700872ad05f66cbb2bb99a1170b7cace24641d8cc8422c45e1481074ccf6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primeiros_passos.png"
+hash = "80733489fa987977542beafe06f23af900639f01cda93241692a2606585a2e4a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_primos_do_ars.png"
+hash = "18727aecadbcd0e34d41fe18422ae96204ba6a0abb25a866dc5e006570475697"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_processar.png"
+hash = "871ba60e4cb0dfd489d29729f87cde2b5c3c78ba2f4dbf358b8477feaf810f24"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_profundezas.png"
+hash = "e9d8790a19bb23b984dcc6236d248164e53640b3870c78be810ae7ebe3300d37"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_proximo_passo.png"
+hash = "b2fd908b6cc488f0e07c0ea1c6b51220f03eb60b4c8862b7ac463153d659bc1e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_quem_voce_e.png"
+hash = "b6039099260969a1974aaf863d2b6231bdaedac5c4b9bfece65713f697c178e9"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_racas_do_reino.png"
+hash = "ccbeee8414a30e9a48d4aaf3457e4d2d9276be0930149b43d1b042abb42c2e1c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_raizes.png"
+hash = "395f0cac1b4330e1fef3f6297a46d100ced4f6269ba4ebe5e832d7830deae849"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_raposa_mistica.png"
+hash = "c25f2cfb0dff7f4ada534d29f94e13b4fdef8d1d157dc948b70eefbc17a50b0e"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_reator.png"
+hash = "ffcb3b5b9ced7e3fdf6ef94d4387ea9e21b8359e4c1e391a99bcabf1dd524aad"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_rebanho.png"
+hash = "09a7ee13235059ad5215d424b0a635d6e65c39ca6c069742010f8ba49770e17c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_recursos.png"
+hash = "c7f9565727875d43734521b273812a58d99f67a8fb17b7b44aa1ea8d13169cb3"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_rede.png"
+hash = "e46a0a15a6419ee2059cb01322fefa9fa7de4b1924c681f4937cf385c14265f5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_redes_finas.png"
+hash = "7110710fd99d92b0394b7d35870218c785db87a718804a760212629a16c4ae49"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_regalias_de_ferro.png"
+hash = "f584c38585d826f5a31f254268382c009f9ee312cb0bb0f26ada537051261f74"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_regalias_de_mana.png"
+hash = "72f8f990373bda1e4a4951c4e9db9b559e56ee7d96d0346edaf19a4ca591400c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_regalias_do_reino.png"
+hash = "4d2d9eb6914ca9ce8bfdfc747b5882b949d4687ba6a7d3d6f1db87a96a69e9b7"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_regalias_dos_mundos.png"
+hash = "b53588c755e481262f8de106c3eeab4ca2b88b217f025182e0aecfcb7a78829d"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_reino.png"
+hash = "8ad29102fc85aa44532ef92e4360eb34ee43af167b5219f6244aae52ed7e0e3a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_reis_e_almas.png"
+hash = "aaf8e4f7a8320d8e04efb6728b074b9cd7bc21995924b2d43a09cc47191a33a6"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_relicario.png"
+hash = "4cbc4bc8f0b3fe0354780898a631ddc7c4d1d705e67215c3ae3115e7c97c3519"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_reliquias_vivas.png"
+hash = "032099a2b26f30db93c5dae0a8664e8ce067aff3c685de65cf958603c9049ab0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_rituais.png"
+hash = "2e18bf2071bc263f226e646d757eeeb86f72dac683609f2e52bc5121f940028a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_roteadores.png"
+hash = "5d74e42d0d35219ebbc09bd82d33baeceec89eb49338ad8a3702a625f70f1ae5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_rumo.png"
+hash = "7a53ecb50e7c448c5ca442e0922ea1ba9ffb43d82d8d31ce6da007a39eca41ea"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_saber.png"
+hash = "6c93e831f5b9137323d76c95750929408076b753c6df077693cdfc6b3c448d5a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_saque_com_nome.png"
+hash = "29a51165901b586659dfcb72dffc940d4a1434caa13c2c6bf07fb3ddc91a1f01"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_selos_e_bancada.png"
+hash = "2375e075bcc41fc38476c37474e3b9c4a683de45301228ba5260054ddae9cc11"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_servicais.png"
+hash = "a19e19ce9e7e90ea7c8397a95c8a92dfb7bafc2abcbc0edd5b35f1017d91f6e0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_slime.png"
+hash = "72858ef003d73288bb1dbbc8be7c07e26a5406cdbd793fad229afeec86643853"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_subsolo.png"
+hash = "b0d38dcca065d5ea594d16a6e35be5e5b4c097720a9a5079f0ebf117061aa9d7"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_superficie.png"
+hash = "5ceb3055e8e4d2d757f6ab891fa9d5bd0426e9766d06c6622b530e29796c300f"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_teclas.png"
+hash = "cbe88cddedaf722a0cd8a256a796bf51e18adc6799a8178d5a418070401e9546"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_tiefling.png"
+hash = "c21e2fb7e5de4c9a622c014546ece753a2e894ce6e9b6ab0a3b08f07be2af4b2"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_trancas.png"
+hash = "b401e6b925ec51357b4be25da9d31d62ebe9632da3c25137d6c3bbf660d12c76"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_transporte.png"
+hash = "2bb5ee1a2c3b812f6ba0da8474379271306e3466d692ea4304be104540ce23e0"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_trens.png"
+hash = "c05f83aac29048efaf9e890122f292d352393a2e444b1acfe957fc59de5468a5"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_tropa.png"
+hash = "f26de0d21260bea2fb3cc880fa37f33bb1ec981ee0f749c419173631548df21a"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_um_terminal_so.png"
+hash = "b68b74a69734d5c85e5e34ed83469a17e1141a33cc0e1755db4eaac6f2549e7c"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_vassalos_na_colonia.png"
+hash = "259a564eb374c5e5f114de804e82af1c994a5646deb98b3000af5ccae420cf63"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_verme_de_sculk.png"
+hash = "3b1ca4aaafda720db6eaf70f570ae1f68596a6b0f10b6b40521db3aaf39b4af3"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_viagem.png"
+hash = "ea0aed9af291f82fe0faeb220d555e61616c4fd7fb7e45e0495af3dfba4f6edf"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_vinculos.png"
+hash = "db6433b9bc5c41f6ff5eea9d27b9d8122532b32d7ba43b7cd8795ff89cc5a438"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_vizinhos.png"
+hash = "7ecebf7ceec2bb00734bb22e82b188081f675322c2bf8cf18ae0dba95ffd12d4"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_voce.png"
+hash = "cd7e2a0b053b007f21629f06f8e882ef64966b9166efc645e93b8a40957fc772"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_wilden.png"
+hash = "2ab35b299b847096f3716fbfe6b0ee9355f60614d7c13ba27cb8665f98dd5153"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/faixa_wyrm_sintonizado.png"
+hash = "fa28118ed4886f6c00a07d0942c15d3125c280ebd6bdbd1a44c9807671e69aab"
+
+[[files]]
+file = "kubejs/assets/soberania/textures/gui/missoes/quadro.png"
+hash = "033363320406e259c9dbeeac58907310aca2bd2fb64bcc9510abb302c40dff1f"
 
 [[files]]
 file = "kubejs/assets/soberania/textures/item/ampulheta_do_renascimento.png"

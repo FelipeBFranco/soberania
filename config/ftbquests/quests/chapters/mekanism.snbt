@@ -1,13 +1,31 @@
 {
+	autofocus_id: "440000000100B000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mekanism"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "mekanism:elite_control_circuit"
 	}
 	id: "4400000000000000"
-	order_index: 26
+	images: [
+		{ alpha: 80, color: 0, height: 10.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.87d, x: 2.52d, y: 4.64d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.87d, x: 2.52d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_oficina.png", order: 2, rotation: 0.0d, width: 1.58d, x: 0.98d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.72d, x: 6.6d, y: 4.64d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.72d, x: 6.6d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_minerio.png", order: 2, rotation: 0.0d, width: 1.58d, x: 6.41d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.72d, x: 9.33d, y: 4.64d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.72d, x: 9.33d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ligas.png", order: 2, rotation: 0.0d, width: 1.17d, x: 8.97d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.21d, x: 2.66d, y: 13.86d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.21d, x: 2.66d, y: 10.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_longe.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 10.03d }
+		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.57d, x: 8.11d, y: 13.86d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.57d, x: 8.11d, y: 10.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_atomo.png", order: 2, rotation: 0.0d, width: 1.25d, x: 6.56d, y: 10.03d }
+	]
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,7 +50,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Ferro com recheio"
 			tasks: [
@@ -43,8 +61,8 @@
 				}
 			]
 			title: "Infusor Metalúrgico"
-			x: 1.5d
-			y: 0.0d
+			x: 2.52d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4400000001001000"]
@@ -84,8 +102,8 @@
 				}
 			]
 			title: "Aço e liga"
-			x: 1.5d
-			y: 1.75d
+			x: 2.52d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4400000001002000"]
@@ -123,8 +141,8 @@
 				}
 			]
 			title: "Circuito e carcaça"
-			x: 1.5d
-			y: 3.5d
+			x: 2.52d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4400000001003000"]
@@ -155,8 +173,8 @@
 				}
 			]
 			title: "Configurador"
-			x: 0.0d
-			y: 5.25d
+			x: 1.02d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4400000001003000"]
@@ -198,8 +216,8 @@
 				}
 			]
 			title: "Fábricas"
-			x: 1.5d
-			y: 5.25d
+			x: 2.52d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4400000001005000"]
@@ -208,6 +226,7 @@
 				""
 				"Ponha as duas juntas, em pares, e o gerador agradece."
 			]
+			icon_scale: 0.8d
 			id: "4400000001006000"
 			optional: true
 			rewards: [
@@ -222,6 +241,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Mais rápido custa mais. Surpresa."
 			tasks: [
 				{
@@ -238,8 +259,8 @@
 				}
 			]
 			title: "Velocidade e energia"
-			x: 1.5d
-			y: 7.0d
+			x: 2.52d
+			y: 8.37d
 		}
 		{
 			dependencies: ["4400000001008000"]
@@ -248,6 +269,7 @@
 				""
 				"Ponha no lugar novo e desembrulhe. O armazém do reino já mudou de endereço assim, numa tarde."
 			]
+			icon_scale: 0.8d
 			id: "4400000001007000"
 			optional: true
 			rewards: [
@@ -262,6 +284,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O caminhão de mudança cabe no bolso"
 			tasks: [
 				{
@@ -272,8 +296,8 @@
 				}
 			]
 			title: "Caixa de papelão"
-			x: 3.0d
-			y: 7.0d
+			x: 4.02d
+			y: 8.37d
 		}
 		{
 			dependencies: ["4400000001003000"]
@@ -282,6 +306,7 @@
 				""
 				"O Construtor consome madeira como quem respira. Esta máquina é um lenhador a mais, que não almoça."
 			]
+			icon_scale: 0.8d
 			id: "4400000001008000"
 			optional: true
 			rewards: [
@@ -296,6 +321,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Seis tábuas de cada tronco"
 			tasks: [
 				{
@@ -305,8 +332,8 @@
 				}
 			]
 			title: "Serraria de Precisão"
-			x: 3.0d
-			y: 5.25d
+			x: 4.02d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4400000001003000"]
@@ -336,6 +363,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O mineiro não precisa saber"
 			tasks: [
 				{
@@ -355,8 +383,8 @@
 				}
 			]
 			title: "Dois de um"
-			x: 6.0d
-			y: 0.0d
+			x: 6.6d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4400000001009000"]
@@ -387,8 +415,8 @@
 				}
 			]
 			title: "Separador Eletrolítico"
-			x: 6.0d
-			y: 1.75d
+			x: 6.6d
+			y: 3.37d
 		}
 		{
 			dependencies: ["440000000100A000"]
@@ -427,8 +455,8 @@
 				}
 			]
 			title: "Três de um"
-			x: 6.0d
-			y: 3.5d
+			x: 6.6d
+			y: 4.97d
 		}
 		{
 			dependencies: ["440000000100B000"]
@@ -470,8 +498,8 @@
 				}
 			]
 			title: "Quatro de um"
-			x: 6.0d
-			y: 5.25d
+			x: 6.6d
+			y: 6.57d
 		}
 		{
 			dependencies: ["440000000100C000"]
@@ -500,8 +528,8 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O máximo que a pedra confessa"
 			tasks: [
 				{
@@ -521,8 +549,8 @@
 				}
 			]
 			title: "Cinco de um"
-			x: 6.0d
-			y: 7.0d
+			x: 6.6d
+			y: 8.22d
 		}
 		{
 			dependencies: ["4400000001002000"]
@@ -560,8 +588,8 @@
 				}
 			]
 			title: "Liga Reforçada"
-			x: 9.0d
-			y: 0.0d
+			x: 9.33d
+			y: 1.57d
 		}
 		{
 			dependencies: ["440000000100E000"]
@@ -604,8 +632,8 @@
 				}
 			]
 			title: "Obsidiana Refinada"
-			x: 9.0d
-			y: 1.75d
+			x: 9.33d
+			y: 3.17d
 		}
 		{
 			dependencies: ["440000000100F000"]
@@ -634,6 +662,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Não pergunte o que tem dentro"
 			tasks: [
 				{
@@ -649,8 +678,8 @@
 				}
 			]
 			title: "Liga Atômica"
-			x: 9.0d
-			y: 3.5d
+			x: 9.33d
+			y: 4.82d
 		}
 		{
 			dependencies: ["4400000001010000"]
@@ -659,6 +688,7 @@
 				""
 				"Carregue no &bCarregador&r, no chão da oficina, ou num Cubo de Energia."
 			]
+			icon_scale: 0.8d
 			id: "4400000001011000"
 			optional: true
 			rewards: [
@@ -673,6 +703,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Picareta, machado, pá e argumento"
 			tasks: [
 				{
@@ -682,8 +714,8 @@
 				}
 			]
 			title: "Desintegrador Atômico"
-			x: 9.0d
-			y: 5.25d
+			x: 9.33d
+			y: 6.47d
 		}
 		{
 			dependencies: ["440000000100F000" "0C00000001005000"]
@@ -713,6 +745,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A estrada mais curta é nenhuma"
 			tasks: [
 				{
@@ -729,8 +762,8 @@
 				}
 			]
 			title: "Teletransportador"
-			x: 12.0d
-			y: 0.0d
+			x: 1.16d
+			y: 11.39d
 		}
 		{
 			dependencies: ["440000000100A000" "440000000100E000"]
@@ -740,6 +773,7 @@
 				"&7Dica: os Corredores, nos pés, seguram a queda quando o tanque acaba. Ele sempre acaba.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4400000001013000"
 			optional: true
 			rewards: [
@@ -754,6 +788,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Movido a hidrogênio e coragem"
 			tasks: [
 				{
@@ -763,8 +799,8 @@
 				}
 			]
 			title: "Jetpack"
-			x: 13.5d
-			y: 0.0d
+			x: 2.81d
+			y: 11.24d
 		}
 		{
 			dependencies: ["4400000001010000"]
@@ -776,6 +812,7 @@
 				"&7Dica: só o disco leva quatro circuitos Ultimate. Deixe uma fábrica de circuitos rodando antes.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4400000001014000"
 			optional: true
 			rewards: [
@@ -796,6 +833,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Onde ficam os itens? Sim."
 			tasks: [
 				{
@@ -815,8 +854,8 @@
 				}
 			]
 			title: "Organizador Quântico"
-			x: 15.0d
-			y: 0.0d
+			x: 4.31d
+			y: 11.24d
 		}
 		{
 			dependencies: ["4400000001010000"]
@@ -848,7 +887,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Leia o manual. Desta vez é sério."
 			tasks: [
 				{
@@ -870,8 +909,8 @@
 				}
 			]
 			title: "Reator de Fissão"
-			x: 19.5d
-			y: 0.0d
+			x: 8.74d
+			y: 11.39d
 		}
 		{
 			dependencies: ["4400000001015000"]
@@ -912,8 +951,8 @@
 				}
 			]
 			title: "Roupa de domingo atômico"
-			x: 18.75d
-			y: 1.75d
+			x: 7.99d
+			y: 13.04d
 		}
 		{
 			dependencies: ["4400000001015000"]
@@ -962,8 +1001,8 @@
 				}
 			]
 			title: "Turbina Industrial"
-			x: 20.25d
-			y: 1.75d
+			x: 9.49d
+			y: 13.04d
 		}
 		{
 			dependencies: ["4400000001016000"]
@@ -995,6 +1034,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O lixo mais caro do reino"
 			tasks: [
 				{
@@ -1006,8 +1046,8 @@
 				}
 			]
 			title: "Polônio"
-			x: 18.75d
-			y: 3.5d
+			x: 7.99d
+			y: 14.69d
 		}
 		{
 			dependencies: ["4400000001018000"]
@@ -1036,7 +1076,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "O rei veste a fábrica"
 			tasks: [
 				{
@@ -1051,8 +1091,8 @@
 				}
 			]
 			title: "MekaSuit"
-			x: 18.0d
-			y: 5.25d
+			x: 7.14d
+			y: 16.74d
 		}
 		{
 			dependencies: ["4400000001018000" "410000000100B000"]
@@ -1061,6 +1101,7 @@
 				""
 				"Fica além da fusão. Quem chega aqui não está mais construindo uma fábrica, e sim um argumento."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "mekanism:pellet_antimatter"
 			}
@@ -1084,6 +1125,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não derrube"
 			tasks: [
 				{
@@ -1095,9 +1138,12 @@
 				}
 			]
 			title: "Antimatéria"
-			x: 19.5d
-			y: 5.25d
+			x: 8.84d
+			y: 16.74d
 		}
 	]
-	title: "Mekanism"
+	subtitle: [
+		"Multiplicar minério, ligas, teletransporte, fissão e MekaSuit."
+	]
+	title: "Mekanism — minério e átomo"
 }

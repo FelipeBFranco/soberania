@@ -2,12 +2,29 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "oritech"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "oritech:machine_core_4"
 	}
 	id: "4800000000000000"
-	order_index: 31
+	images: [
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.56d, x: 1.95d, y: 3.19d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.56d, x: 1.95d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primeira_sala.png", order: 2, rotation: 0.0d, width: 3.0d, x: 1.59d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.87d, x: 6.82d, y: 3.19d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.87d, x: 6.82d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_metal.png", order: 2, rotation: 0.0d, width: 1.25d, x: 5.14d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.87d, x: 12.25d, y: 3.19d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.87d, x: 12.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_campo.png", order: 2, rotation: 0.0d, width: 1.25d, x: 10.57d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.72d, x: 16.33d, y: 3.19d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.72d, x: 16.33d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_laser.png", order: 2, rotation: 0.0d, width: 1.25d, x: 16.0d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 20.42d, x: 8.75d, y: 9.16d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 20.42d, x: 8.75d, y: 7.13d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_longe_demais.png", order: 2, rotation: 0.0d, width: 2.83d, x: 1.51d, y: 7.13d }
+	]
+	order_index: 10
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,8 +49,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Gira. Já é um começo."
 			tasks: [
 				{
@@ -50,8 +67,8 @@
 				}
 			]
 			title: "Motor e bobina"
-			x: 0.75d
-			y: 0.0d
+			x: 2.14d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4800000001001000"]
@@ -82,8 +99,8 @@
 				}
 			]
 			title: "Gerador Básico"
-			x: 0.0d
-			y: 1.75d
+			x: 1.39d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4800000001002000"]
@@ -114,8 +131,8 @@
 				}
 			]
 			title: "Pulverizador"
-			x: 0.0d
-			y: 3.5d
+			x: 1.02d
+			y: 5.22d
 		}
 		{
 			dependencies: ["4800000001001000"]
@@ -147,8 +164,8 @@
 				}
 			]
 			title: "Núcleo de Máquina"
-			x: 1.5d
-			y: 1.75d
+			x: 2.89d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4800000001004000" "4800000001002000"]
@@ -177,7 +194,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Quatro espaços e nenhuma opinião"
 			tasks: [
 				{
@@ -187,8 +204,8 @@
 				}
 			]
 			title: "Montadora"
-			x: 1.5d
-			y: 3.5d
+			x: 2.52d
+			y: 5.22d
 		}
 		{
 			dependencies: ["4800000001005000"]
@@ -226,8 +243,8 @@
 				}
 			]
 			title: "Fundição"
-			x: 4.5d
-			y: 0.0d
+			x: 5.32d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4800000001005000" "4800000001003000"]
@@ -265,8 +282,8 @@
 				}
 			]
 			title: "Centrífuga"
-			x: 6.0d
-			y: 0.0d
+			x: 6.82d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4800000001007000" "4800000001006000"]
@@ -295,6 +312,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Quebrar com educação"
 			tasks: [
 				{
@@ -304,8 +322,8 @@
 				}
 			]
 			title: "Forja de Fragmentos"
-			x: 6.0d
-			y: 1.75d
+			x: 6.07d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4800000001005000"]
@@ -343,8 +361,8 @@
 				}
 			]
 			title: "Complementos"
-			x: 7.5d
-			y: 0.0d
+			x: 8.32d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4800000001006000"]
@@ -354,6 +372,7 @@
 				"Com o &bExo-Peitoral&r vestido, a carga das ferramentas se repõe sozinha."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "480000000100A000"
 			optional: true
 			rewards: [
@@ -368,6 +387,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Sente-se um cavaleiro. Um cavaleiro lenhador."
 			tasks: [
 				{
@@ -382,8 +403,8 @@
 				}
 			]
 			title: "Broca e motosserra"
-			x: 10.5d
-			y: 0.0d
+			x: 10.75d
+			y: 1.57d
 		}
 		{
 			dependencies: ["480000000100A000"]
@@ -392,6 +413,7 @@
 				""
 				"Aceita encantamento como qualquer armadura. É o uniforme ideal para fiscal de obra."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "oritech:exo_helmet"
 			}
@@ -415,6 +437,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quatro peças, quatro manias"
 			tasks: [
 				{
@@ -439,8 +463,8 @@
 				}
 			]
 			title: "Exotraje"
-			x: 10.5d
-			y: 1.75d
+			x: 10.75d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4800000001005000"]
@@ -450,6 +474,7 @@
 				"Ponha um &bBloco Colocador&r replantando e a serraria da colônia nunca mais fica sem fila."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "480000000100C000"
 			optional: true
 			rewards: [
@@ -464,6 +489,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Oito mil blocos de tronco? Pode vir."
 			tasks: [
 				{
@@ -473,8 +500,8 @@
 				}
 			]
 			title: "Cortador de Árvores"
-			x: 12.0d
-			y: 0.0d
+			x: 12.25d
+			y: 1.57d
 		}
 		{
 			dependencies: ["480000000100E000"]
@@ -484,6 +511,7 @@
 				"Com complementos de &bpedreira&r, desce. Cada um multiplica a profundidade por oito."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "480000000100D000"
 			optional: true
 			rewards: [
@@ -498,6 +526,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O nome não deixa dúvida"
 			tasks: [
 				{
@@ -513,8 +543,8 @@
 				}
 			]
 			title: "Destruidor"
-			x: 13.5d
-			y: 0.0d
+			x: 13.75d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4800000001006000"]
@@ -546,7 +576,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Aponte para longe da creche"
 			tasks: [
 				{
@@ -561,8 +591,8 @@
 				}
 			]
 			title: "Laser Endérico"
-			x: 16.5d
-			y: 0.0d
+			x: 16.33d
+			y: 1.72d
 		}
 		{
 			dependencies: ["480000000100E000"]
@@ -593,6 +623,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Alimentada a raio, de colher"
 			tasks: [
 				{
@@ -607,8 +638,8 @@
 				}
 			]
 			title: "Forja Atômica"
-			x: 16.5d
-			y: 1.75d
+			x: 16.33d
+			y: 3.52d
 		}
 		{
 			dependencies: ["480000000100F000"]
@@ -636,8 +667,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Encoste no fundo e insista"
 			tasks: [
 				{
@@ -647,8 +678,8 @@
 				}
 			]
 			title: "Extrator de Rocha Matriz"
-			x: 16.5d
-			y: 3.5d
+			x: 16.33d
+			y: 5.32d
 		}
 		{
 			dependencies: ["480000000100F000"]
@@ -691,8 +722,8 @@
 				}
 			]
 			title: "Centro de Aumentação"
-			x: 19.5d
-			y: 0.0d
+			x: 6.85d
+			y: 8.34d
 		}
 		{
 			dependencies: ["480000000100F000"]
@@ -702,6 +733,7 @@
 				"O chunk da chegada precisa estar carregado. Carta para terra adormecida não chega."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4800000001012000"
 			optional: true
 			rewards: [
@@ -722,6 +754,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Correio aéreo do reino"
 			tasks: [
 				{
@@ -732,8 +766,8 @@
 				}
 			]
 			title: "Porto de Drones"
-			x: 21.0d
-			y: 0.0d
+			x: 8.35d
+			y: 8.34d
 		}
 		{
 			dependencies: ["480000000100F000"]
@@ -783,8 +817,8 @@
 				}
 			]
 			title: "Reator Nuclear"
-			x: 22.5d
-			y: 0.0d
+			x: 10.25d
+			y: 8.34d
 		}
 		{
 			dependencies: ["4800000001013000"]
@@ -815,8 +849,8 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
-			size: 1.5d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "Bater duas coisas, com ciência"
 			tasks: [
 				{
@@ -838,9 +872,12 @@
 				}
 			]
 			title: "Acelerador de Partículas"
-			x: 22.5d
-			y: 1.75d
+			x: 10.25d
+			y: 10.24d
 		}
 	]
-	title: "Oritech"
+	subtitle: [
+		"Máquinas de laser, exotraje, melhorias no corpo e acelerador."
+	]
+	title: "Oritech — lasers e aumentos"
 }

@@ -1,7 +1,8 @@
-titulo = "Forja Mágica"
-grupo = "tensura"
+titulo = "Forja mágica — Tensura"
+dica = "Magipedra, armas que crescem com você e o Motor Mágico."
+grupo = "ferro"
 icone = "tensura:kiln"
-ordem = 40
+ordem = 3
 prefixo = "34"
 era = 2
 modo = "flexible"
@@ -25,8 +26,6 @@ texto = [
 depende = ["era1:porta"]
 tarefas = ["avanco tensura:better_smelter"]
 premios = ["xp 100", "item tensura:magic_ore_shard 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.3
 icone = "tensura:kiln"
 
 [[q]]
@@ -76,6 +75,7 @@ premios = ["xp 75", "item tensura:magic_ore_shard 24"]
 [[q]]
 nome = "magipedra_pura"
 ramo = "O fogo"
+papel = "marco"
 titulo = "&6Magipedra Pura&r"
 sub = "Nenhum ferro foi convidado"
 texto = [
@@ -86,8 +86,6 @@ texto = [
 depende = ["magipedra_superior"]
 tarefas = ["avanco tensura:pure_magisteel"]
 premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "prata"
@@ -251,6 +249,7 @@ opcional = true
 [[q]]
 nome = "motor"
 ramo = "O que o metal faz pelo reino"
+papel = "fim"
 titulo = "&6O Motor Mágico&r"
 sub = "A muralha que você não vê"
 texto = [
@@ -263,8 +262,6 @@ texto = [
 depende = ["magipedra_pura"]
 tarefas = ["avanco tensura:no_no_square"]
 premios = ["xp 125", "item minecraft:stone_bricks 64", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "tensura:stone_bricks_magic_engine"
 
 [[q]]
@@ -275,7 +272,7 @@ sub = "O estábulo ficou pequeno"
 texto = [
   "Couro de Monstro (C), pepitas de Magipedra Pura e Fio de Aço viram uma &bSela de Monstro&r, na Bancada de Ferraria. É ela que aguenta as feras elementais, Serpente Emplumada, Gato Alado e companhia, depois que uma delas aceitar você.",
   "",
-  "&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e Labirinto.&r",
+  "&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e labirinto.&r",
 ]
 depende = ["magipedra_pura", "bancada"]
 tarefas = ["avanco tensura:monster_rider"]
@@ -291,7 +288,7 @@ texto = [
   "",
   "Núcleo se encaixa em arma mágica. O de fogo também atiça o Forno.",
   "",
-  "&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e Labirinto mostra onde eles moram.&r",
+  "&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e labirinto mostra onde eles moram.&r",
 ]
 depende = ["pedra_magica"]
 tarefas = ["item tensura:element_core_empty"]

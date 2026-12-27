@@ -1,7 +1,8 @@
-titulo = "Relíquias"
-grupo = "pilares"
+titulo = "Relíquias — artefatos"
+dica = "Artefatos de baú, relíquias que sobem de nível e corações extras."
+grupo = "mana"
 icone = "artifacts:crystal_heart"
-ordem = 46
+ordem = 2
 prefixo = "52"
 era = 1
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era1:po"]
 tarefas = ["avanco artifacts:amateur_archaeologist | Achar um artefato"]
 premios = ["xp 50", "item minecraft:torch 32"]
 icone = "artifacts:umbrella"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "mimico"
@@ -60,6 +59,7 @@ opcional = true
 [[q]]
 nome = "constelacao"
 ramo = "Relíquias vivas"
+papel = "marco"
 titulo = "Constelação"
 sub = "Ligue os pontos, literalmente"
 texto = [
@@ -71,7 +71,6 @@ depende = ["artefato"]
 tarefas = ["marcar Pesquisei uma habilidade de relíquia"]
 premios = ["xp 75", "item minecraft:experience_bottle 8", "trouxa"]
 icone = "relics:reflective_necklace"
-forma = "hexagon"
 
 [[q]]
 nome = "subir_reliquia"
@@ -92,6 +91,7 @@ icone = "relics:relic_experience_bottle"
 [[q]]
 nome = "recipiente"
 ramo = "Corações"
+papel = "marco"
 titulo = "Coração Vermelho"
 sub = "Mais uma fileira para estragar"
 texto = [
@@ -104,7 +104,6 @@ tarefas = ["item bhc:red_heart_canister", "item bhc:heart_amulet"]
 sem_receita = "corações caem de monstros; o recipiente é de bancada"
 premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
 era = 2
-forma = "hexagon"
 
 [[q]]
 nome = "coracao_amarelo"
@@ -125,6 +124,7 @@ era = 2
 [[q]]
 nome = "coracao_azul"
 ramo = "Corações"
+papel = "fim"
 titulo = "Verde, depois azul"
 sub = "Um é do dragão. O outro ouviu você."
 texto = [
@@ -137,25 +137,23 @@ tarefas = ["item bhc:green_heart_canister", "item bhc:blue_heart_canister"]
 sem_receita = "corações caem de monstros; o recipiente é de bancada"
 premios = ["xp 350", "item minecraft:enchanted_golden_apple", "dadiva"]
 era = 3
-forma = "gear"
-tamanho = 1.6
 
 # ── Relicário ──
 [[q]]
 nome = "partes"
 ramo = "Relicário"
+papel = "marco"
 titulo = "Partes de monstro"
 sub = "Agora o Enderman também tem coração"
 texto = [
   "Com o &bReliquary&r, cada monstro larga uma peça só sua: &bCoração Nebuloso&r do Enderman, &bPérola de Slime&r, &bNúcleo Fundido&r do Blaze.",
   "",
-  "Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste ramo se faz com essas partes.",
+  "Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste quadro se faz com essas partes.",
 ]
 depende = ["era1:po"]
 tarefas = ["item reliquary:nebulous_heart 2", "item reliquary:bat_wing 2", "item reliquary:slime_pearl"]
 sem_receita = "cai de Enderman, morcego e slime"
 premios = ["xp 60", "item minecraft:ender_pearl 4"]
-forma = "hexagon"
 
 [[q]]
 nome = "moeda"
@@ -217,6 +215,7 @@ premios = ["xp 75", "item minecraft:blaze_rod 4"]
 [[q]]
 nome = "anjo"
 ramo = "Relicário"
+papel = "marco"
 titulo = "Coração de Anjo"
 sub = "Morrer, mas só um pouco"
 texto = [
@@ -227,7 +226,6 @@ texto = [
 depende = ["partes"]
 tarefas = ["item reliquary:angelheart_vial 2"]
 premios = ["xp 100", "item minecraft:glass_pane 16", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "pistola"

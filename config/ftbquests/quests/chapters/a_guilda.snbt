@@ -1,4 +1,5 @@
 {
+	autofocus_id: "350000000100F000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "a_guilda"
@@ -7,7 +8,15 @@
 		id: "tensura:silver_coin"
 	}
 	id: "3500000000000000"
-	order_index: 50
+	images: [
+		{ alpha: 80, color: 0, height: 15.25d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.65d, x: 1.99d, y: 6.54d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.65d, x: 1.99d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_livro_da_guilda.png", order: 2, rotation: 0.0d, width: 3.83d, x: 1.94d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 15.25d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 6.89d, y: 6.54d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 6.89d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_os_anoes.png", order: 2, rotation: 0.0d, width: 1.92d, x: 5.51d, y: 0.36d }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -19,6 +28,9 @@
 				"EP diz o quanto você assusta. O rank da guilda diz o quanto confiam em você."
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
 			id: "3500000001001000"
 			rewards: [
 				{
@@ -32,6 +44,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Profissão: resolver o problema dos outros"
 			tasks: [
 				{
@@ -40,8 +54,8 @@
 				}
 			]
 			title: "Assine aqui"
-			x: 0.75d
-			y: 0.0d
+			x: 2.19d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3500000001001000"]
@@ -73,8 +87,8 @@
 				}
 			]
 			title: "Primeiro contrato"
-			x: 0.75d
-			y: 1.75d
+			x: 2.19d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3500000001002000"]
@@ -83,6 +97,9 @@
 				""
 				"Rank maior abre contrato maior e prateleira melhor na loja."
 			]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 			id: "3500000001003000"
 			rewards: [
 				{
@@ -105,8 +122,8 @@
 				}
 			]
 			title: "Rank E"
-			x: 0.0d
-			y: 3.5d
+			x: 1.44d
+			y: 5.17d
 		}
 		{
 			dependencies: ["3500000001003000"]
@@ -115,6 +132,9 @@
 				""
 				"Pão, pedra, latão, ensopado: muito papel do quadro pede o que a sua gente faz todo dia. Usar isso se chama governar."
 			]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
 			id: "3500000001004000"
 			rewards: [
 				{
@@ -143,8 +163,8 @@
 				}
 			]
 			title: "Rank C da guilda"
-			x: 0.0d
-			y: 5.25d
+			x: 1.44d
+			y: 6.77d
 		}
 		{
 			dependencies: ["3500000001004000"]
@@ -153,6 +173,9 @@
 				""
 				"&7Dica: contrato de grupo existe. Um esquadrão divide o trabalho e o susto.&r"
 			]
+			icon: {
+				id: "minecraft:red_dye"
+			}
 			id: "3500000001005000"
 			rewards: [
 				{
@@ -175,8 +198,8 @@
 				}
 			]
 			title: "Papel vermelho"
-			x: 0.0d
-			y: 7.0d
+			x: 1.44d
+			y: 8.37d
 		}
 		{
 			dependencies: ["3500000001005000"]
@@ -185,6 +208,9 @@
 				""
 				"O reino ganha com isso: agora, quando a Tecnocracia tem um problema grande, é na sua porta que ela bate."
 			]
+			icon: {
+				id: "minecraft:diamond"
+			}
 			id: "3500000001006000"
 			rewards: [
 				{
@@ -204,8 +230,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "O quadro inteiro olha para você"
 			tasks: [
 				{
@@ -215,14 +241,18 @@
 				}
 			]
 			title: "&6Rank A da guilda&r"
-			x: 0.0d
-			y: 8.75d
+			x: 1.44d
+			y: 10.27d
 		}
 		{
 			dependencies: ["3500000001006000"]
 			description: [
 				"Passe de &e2.000&r. É o topo do livro: dali para cima não há letra, só lenda e uma cadeira melhor. Dizem que o balconista passa a servir chá."
 			]
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:nether_star"
+			}
 			id: "3500000001007000"
 			optional: true
 			rewards: [
@@ -243,6 +273,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não sobrou letra"
 			tasks: [
 				{
@@ -252,8 +284,8 @@
 				}
 			]
 			title: "Rank S da guilda"
-			x: 0.0d
-			y: 10.5d
+			x: 1.44d
+			y: 12.17d
 		}
 		{
 			dependencies: ["3500000001002000"]
@@ -262,6 +294,10 @@
 				""
 				"Escolham o nome antes de escolher o líder. É a briga menor."
 			]
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:white_banner"
+			}
 			id: "3500000001008000"
 			optional: true
 			rewards: [
@@ -276,6 +312,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pagar a conta também é trabalho em grupo"
 			tasks: [
 				{
@@ -285,8 +323,8 @@
 				}
 			]
 			title: "Esquadrão"
-			x: 1.5d
-			y: 3.5d
+			x: 2.94d
+			y: 5.17d
 		}
 		{
 			dependencies: ["3500000001001000"]
@@ -321,14 +359,17 @@
 				}
 			]
 			title: "O pedido do artesão"
-			x: 5.62d
-			y: 0.0d
+			x: 6.64d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3500000001009000"]
 			description: [
 				"Cumpra &emais uma encomenda&r. Além das moedas, depois de algumas o artesão costuma soltar um &bmapa da Guilda Livre&r, a sede verdadeira, longe dos olhos do Imperador."
 			]
+			icon: {
+				id: "minecraft:bundle"
+			}
 			id: "350000000100A000"
 			rewards: [
 				{
@@ -350,8 +391,8 @@
 				}
 			]
 			title: "Freguês da casa"
-			x: 4.5d
-			y: 1.75d
+			x: 5.89d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3500000001009000"]
@@ -381,8 +422,8 @@
 				}
 			]
 			title: "Bom negócio"
-			x: 6.75d
-			y: 1.75d
+			x: 7.39d
+			y: 3.17d
 		}
 		{
 			dependencies: ["350000000100B000"]
@@ -414,8 +455,8 @@
 				}
 			]
 			title: "Moeda de Ouro"
-			x: 6.0d
-			y: 3.5d
+			x: 6.89d
+			y: 4.77d
 		}
 		{
 			dependencies: ["350000000100B000"]
@@ -453,8 +494,8 @@
 				}
 			]
 			title: "Amigo do povo da montanha"
-			x: 7.5d
-			y: 3.5d
+			x: 8.39d
+			y: 4.77d
 		}
 		{
 			dependencies: ["350000000100C000"]
@@ -465,6 +506,9 @@
 				""
 				"&7Dica: os primeiros mapas dele são de outras aldeias. Continue comprando que ele sobe de nível.&r"
 			]
+			icon: {
+				id: "minecraft:filled_map"
+			}
 			id: "350000000100E000"
 			rewards: [
 				{
@@ -487,8 +531,8 @@
 				}
 			]
 			title: "O cartógrafo que já viu demais"
-			x: 5.25d
-			y: 5.25d
+			x: 6.14d
+			y: 6.37d
 		}
 		{
 			dependencies: ["350000000100A000"]
@@ -499,6 +543,7 @@
 				""
 				"&7Dica: não provoque ninguém lá dentro por enquanto.&r"
 			]
+			icon_scale: 0.8d
 			id: "350000000100F000"
 			optional: true
 			rewards: [
@@ -519,6 +564,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O prédio não consta no imposto"
 			tasks: [
 				{
@@ -529,14 +576,15 @@
 				}
 			]
 			title: "A Guilda Livre"
-			x: 4.5d
-			y: 3.5d
+			x: 5.39d
+			y: 4.77d
 		}
 		{
 			dependencies: ["350000000100C000"]
 			description: [
 				"A &bMoeda de Ouro Estelar&r é a maior que existe. Só o mercador mais experiente troca por uma. Ter essa moeda é ter um tesouro nacional sem precisar da nação. Você tem as duas."
 			]
+			icon_scale: 0.8d
 			id: "3500000001010000"
 			optional: true
 			rewards: [
@@ -552,6 +600,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um país cabe no bolso"
 			tasks: [
 				{
@@ -562,9 +612,12 @@
 				}
 			]
 			title: "Moeda Estelar"
-			x: 6.75d
-			y: 5.25d
+			x: 7.64d
+			y: 6.37d
 		}
 	]
-	title: "A Guilda"
+	subtitle: [
+		"Contratos da guilda de aventureiros e encomendas dos anões. Rende moeda."
+	]
+	title: "A guilda — contratos e anões"
 }

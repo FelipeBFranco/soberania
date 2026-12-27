@@ -1,7 +1,8 @@
-titulo = "Ferramentas e forja"
-grupo = "pilares"
+titulo = "Ferramentas — Silent Gear"
+dica = "Ferramentas do seu jeito, ligas, fundição e ajuda para construir."
+grupo = "ferro"
 icone = "silentgear:blueprint_paper"
-ordem = 17
+ordem = 2
 prefixo = "4E"
 era = 1
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era1:po"]
 tarefas = ["avanco silentgear:stone_anvil | Fazer a Bigorna de Pedra", "avanco silentgear:template_board | Cortar Placas de Molde"]
 premios = ["xp 50", "item minecraft:oak_log 16"]
 icone = "silentgear:stone_anvil"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "projeto"
@@ -44,6 +43,7 @@ icone = "silentgear:blueprint_book"
 [[q]]
 nome = "primeira_ferramenta"
 ramo = "Oficina"
+papel = "marco"
 titulo = "Ferramentas do seu jeito"
 sub = "Cabeça, vara e um pouco de vaidade"
 texto = [
@@ -55,7 +55,6 @@ depende = ["projeto"]
 tarefas = ["avanco silentgear:standard_tools | Picareta, pá e machado do Silent Gear"]
 premios = ["xp 75", "item minecraft:iron_ingot 16", "trouxa"]
 icone = "silentgear:pickaxe_blueprint"
-forma = "hexagon"
 
 [[q]]
 nome = "grandes"
@@ -91,6 +90,7 @@ icone = "silentgear:crude_repair_kit"
 [[q]]
 nome = "carmesim"
 ramo = "Ligas"
+papel = "marco"
 titulo = "Ferro Carmesim"
 sub = "O Nether também tem ferreiro"
 texto = [
@@ -102,7 +102,6 @@ depende = ["primeira_ferramenta", "era1:nether"]
 tarefas = ["avanco silentgear:crimson_iron | Fundir Ferro Carmesim", "avanco silentgear:blaze_gold | Fazer Ouro de Blaze", "avanco silentgear:crimson_steel | Fazer Aço Carmesim"]
 premios = ["xp 100", "item minecraft:blaze_powder 8", "trouxa"]
 icone = "silentgear:crimson_steel_ingot"
-forma = "hexagon"
 
 [[q]]
 nome = "classificador"
@@ -138,6 +137,7 @@ opcional = true
 [[q]]
 nome = "azure"
 ramo = "Ligas"
+papel = "fim"
 titulo = "Prata Azure"
 sub = "Mineração com vista para o nada"
 texto = [
@@ -150,8 +150,6 @@ tarefas = ["avanco silentgear:azure_silver | Fundir Prata Azure", "avanco silent
 premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
 icone = "silentgear:azure_electrum_ingot"
 era = 2
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "gemas"
@@ -187,6 +185,7 @@ premios = ["xp 50", "item minecraft:clay 16"]
 [[q]]
 nome = "fundicao"
 ramo = "Fundição"
+papel = "marco"
 titulo = "Fundição"
 sub = "Três por três de péssimas ideias quentes"
 texto = [
@@ -199,8 +198,6 @@ texto = [
 depende = ["refratario"]
 tarefas = ["item productivemetalworks:black_foundry_controller", "item productivemetalworks:black_foundry_tank", "item productivemetalworks:black_foundry_drain", "item productivemetalworks:liquid_heating_coil"]
 premios = ["xp 100", "item minecraft:lava_bucket", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "moldes"
@@ -238,6 +235,7 @@ opcional = true
 [[q]]
 nome = "vara"
 ramo = "Obras"
+papel = "marco"
 titulo = "Vara de Construção"
 sub = "A parede cresce sozinha, quase"
 texto = [
@@ -249,7 +247,6 @@ depende = ["era1:po"]
 tarefas = ["avanco constructionstick:iron_stick | Fazer uma Vara de Construção"]
 premios = ["xp 50", "item minecraft:stone_bricks 64"]
 icone = "constructionstick:iron_stick"
-forma = "hexagon"
 
 [[q]]
 nome = "acessorios"
@@ -269,6 +266,7 @@ era = 2
 [[q]]
 nome = "minerador_portatil"
 ramo = "Obras"
+papel = "marco"
 titulo = "Dispositivo de Mineração"
 sub = "Um laser. Na mão. Que alegria."
 texto = [
@@ -280,7 +278,6 @@ depende = ["era_2_ferro:energia"]
 tarefas = ["item mininggadgets:mininggadget_simple", "item mininggadgets:modificationtable"]
 premios = ["xp 125", "item minecraft:diamond 3", "trouxa"]
 era = 2
-forma = "hexagon"
 
 [[q]]
 nome = "jetpack"

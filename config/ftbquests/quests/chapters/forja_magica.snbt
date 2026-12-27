@@ -1,13 +1,25 @@
 {
+	autofocus_id: "340000000100E000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "forja_magica"
-	group: "0A000000000000E4"
+	group: "0A000000000000E6"
 	icon: {
 		id: "tensura:kiln"
 	}
 	id: "3400000000000000"
-	order_index: 40
+	images: [
+		{ alpha: 80, color: 0, height: 16.53d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.7d, x: 2.01d, y: 7.08d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.7d, x: 2.01d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_fogo.png", order: 2, rotation: 0.0d, width: 1.42d, x: 0.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 16.53d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.96d, x: 6.55d, y: 7.08d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.96d, x: 6.55d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_bancada.png", order: 2, rotation: 0.0d, width: 2.17d, x: 5.65d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 16.53d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.52d, x: 12.73d, y: 7.08d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.52d, x: 12.73d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_que_o_metal_faz_pelo_reino.png", order: 2, rotation: 0.0d, width: 6.42d, x: 12.13d, y: 0.36d }
+	]
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -45,8 +57,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Mais quente que discussão de sucessão"
 			tasks: [
 				{
@@ -57,8 +69,8 @@
 				}
 			]
 			title: "&6O Forno de fusão&r"
-			x: 1.5d
-			y: 0.0d
+			x: 2.28d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3400000001001000"]
@@ -90,8 +102,8 @@
 				}
 			]
 			title: "Pedra que brilha de volta"
-			x: 0.75d
-			y: 1.75d
+			x: 1.53d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3400000001002000"]
@@ -125,8 +137,8 @@
 				}
 			]
 			title: "Magipedra Inferior"
-			x: 0.75d
-			y: 3.5d
+			x: 1.53d
+			y: 5.17d
 		}
 		{
 			dependencies: ["3400000001003000"]
@@ -158,8 +170,8 @@
 				}
 			]
 			title: "Magipedra Superior"
-			x: 0.75d
-			y: 5.25d
+			x: 1.53d
+			y: 6.77d
 		}
 		{
 			dependencies: ["3400000001004000"]
@@ -199,8 +211,8 @@
 				}
 			]
 			title: "&6Magipedra Pura&r"
-			x: 0.0d
-			y: 7.0d
+			x: 1.15d
+			y: 8.42d
 		}
 		{
 			dependencies: ["3400000001001000"]
@@ -230,8 +242,8 @@
 				}
 			]
 			title: "Talher de lobisomem"
-			x: 2.25d
-			y: 1.75d
+			x: 3.03d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3400000001006000" "3400000001004000"]
@@ -263,8 +275,8 @@
 				}
 			]
 			title: "Mithril"
-			x: 1.5d
-			y: 7.0d
+			x: 2.65d
+			y: 8.42d
 		}
 		{
 			dependencies: ["3400000001007000"]
@@ -296,8 +308,8 @@
 				}
 			]
 			title: "Forno de Mithril"
-			x: 1.5d
-			y: 8.75d
+			x: 2.65d
+			y: 10.07d
 		}
 		{
 			dependencies: ["3400000001008000"]
@@ -327,8 +339,8 @@
 				}
 			]
 			title: "Oricalco"
-			x: 1.5d
-			y: 10.5d
+			x: 2.65d
+			y: 11.67d
 		}
 		{
 			dependencies: ["3400000001009000"]
@@ -366,8 +378,8 @@
 				}
 			]
 			title: "Forno de Oricalco"
-			x: 1.5d
-			y: 12.25d
+			x: 2.65d
+			y: 13.27d
 		}
 		{
 			dependencies: ["3400000001001000"]
@@ -399,8 +411,8 @@
 				}
 			]
 			title: "Bancada de Ferraria"
-			x: 6.0d
-			y: 0.0d
+			x: 6.18d
+			y: 1.57d
 		}
 		{
 			dependencies: ["340000000100B000"]
@@ -432,8 +444,8 @@
 				}
 			]
 			title: "O primeiro esquema"
-			x: 6.0d
-			y: 1.75d
+			x: 6.18d
+			y: 3.17d
 		}
 		{
 			dependencies: ["340000000100C000"]
@@ -467,8 +479,8 @@
 				}
 			]
 			title: "Pedra Mágica"
-			x: 5.25d
-			y: 3.5d
+			x: 5.43d
+			y: 4.77d
 		}
 		{
 			dependencies: ["340000000100C000"]
@@ -503,8 +515,8 @@
 				}
 			]
 			title: "Aço que tem fome"
-			x: 6.75d
-			y: 3.5d
+			x: 6.93d
+			y: 4.77d
 		}
 		{
 			dependencies: ["340000000100E000"]
@@ -517,6 +529,7 @@
 				""
 				"&7Dica: o Oricalco pula este degrau e cresce direto para o Metal Divino, lá no capítulo Soberano.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "tensura:adamantite_long_sword"
 			}
@@ -540,6 +553,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não se forja. Se merece."
 			tasks: [
 				{
@@ -550,8 +565,8 @@
 				}
 			]
 			title: "Adamantita"
-			x: 6.0d
-			y: 5.25d
+			x: 6.18d
+			y: 6.37d
 		}
 		{
 			dependencies: ["340000000100E000"]
@@ -560,6 +575,7 @@
 				""
 				"Alguns só caem de gente que não quer ser incomodada."
 			]
+			icon_scale: 0.8d
 			id: "3400000001010000"
 			optional: true
 			rewards: [
@@ -580,6 +596,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A estante não fecha mais"
 			tasks: [
 				{
@@ -590,8 +608,8 @@
 				}
 			]
 			title: "Mestre ferreiro"
-			x: 7.5d
-			y: 5.25d
+			x: 7.68d
+			y: 6.37d
 		}
 		{
 			dependencies: ["3400000001005000"]
@@ -625,8 +643,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "A muralha que você não vê"
 			tasks: [
 				{
@@ -637,15 +655,15 @@
 				}
 			]
 			title: "&6O Motor Mágico&r"
-			x: 10.5d
-			y: 0.0d
+			x: 10.48d
+			y: 1.97d
 		}
 		{
 			dependencies: ["3400000001005000" "340000000100B000"]
 			description: [
 				"Couro de Monstro (C), pepitas de Magipedra Pura e Fio de Aço viram uma &bSela de Monstro&r, na Bancada de Ferraria. É ela que aguenta as feras elementais, Serpente Emplumada, Gato Alado e companhia, depois que uma delas aceitar você."
 				""
-				"&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e Labirinto.&r"
+				"&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e labirinto.&r"
 			]
 			hide_dependency_lines: true
 			id: "3400000001012000"
@@ -671,8 +689,8 @@
 				}
 			]
 			title: "Sela de Monstro"
-			x: 12.0d
-			y: 0.0d
+			x: 12.38d
+			y: 1.57d
 		}
 		{
 			dependencies: ["340000000100D000"]
@@ -681,7 +699,7 @@
 				""
 				"Núcleo se encaixa em arma mágica. O de fogo também atiça o Forno."
 				""
-				"&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e Labirinto mostra onde eles moram.&r"
+				"&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e labirinto mostra onde eles moram.&r"
 			]
 			hide_dependency_lines: true
 			id: "3400000001013000"
@@ -706,14 +724,15 @@
 				}
 			]
 			title: "Núcleo Elementar"
-			x: 13.5d
-			y: 0.0d
+			x: 13.88d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3400000001013000"]
 			description: [
 				"Encaixe &etrês núcleos elementares&r na mesma arma e use-a. Cada núcleo soma o seu elemento ao golpe, e o conjunto faz um barulho que os vizinhos comentam."
 			]
+			icon_scale: 0.8d
 			id: "3400000001014000"
 			optional: true
 			rewards: [
@@ -729,6 +748,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Três cores e nenhum bom senso"
 			tasks: [
 				{
@@ -739,8 +760,8 @@
 				}
 			]
 			title: "Núcleos infinitos"
-			x: 13.5d
-			y: 1.75d
+			x: 13.88d
+			y: 3.17d
 		}
 		{
 			dependencies: ["340000000100D000"]
@@ -748,6 +769,7 @@
 				"Couro de Monstro (C), penas de Pavão-Dragão e uma Pedra Mágica. Os &bSapatos Alados&r são o jeito mais elegante de descobrir a altura da sua muralha."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3400000001015000"
 			optional: true
 			rewards: [
@@ -762,6 +784,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O chão virou sugestão"
 			tasks: [
 				{
@@ -772,9 +796,12 @@
 				}
 			]
 			title: "Sapatos Alados"
-			x: 15.0d
-			y: 0.0d
+			x: 15.38d
+			y: 1.57d
 		}
 	]
-	title: "Forja Mágica"
+	subtitle: [
+		"Magipedra, armas que crescem com você e o Motor Mágico."
+	]
+	title: "Forja mágica — Tensura"
 }

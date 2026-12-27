@@ -1,7 +1,8 @@
-titulo = "Energia do reino"
-grupo = "pilares"
+titulo = "Energia — Powah e Flux"
+dica = "Geradores, baterias, rede sem fio e o primeiro reator."
+grupo = "ferro"
 icone = "powah:crystal_niotic"
-ordem = 25
+ordem = 4
 prefixo = "42"
 era = 2
 modo = "flexible"
@@ -23,8 +24,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item generatorgalore:copper_generator"]
 premios = ["xp 50", "item minecraft:coal 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "ferro_e_ouro"
@@ -105,6 +104,7 @@ opcional = true
 [[q]]
 nome = "pasta"
 ramo = "Powah"
+papel = "marco"
 titulo = "Pasta Dielétrica"
 sub = "Barro, carvão e um balde de coragem"
 texto = [
@@ -115,8 +115,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item powah:dielectric_paste 16", "item powah:dielectric_casing"]
 premios = ["xp 50", "item minecraft:clay_ball 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "termo"
@@ -166,6 +164,7 @@ premios = ["xp 60", "item minecraft:redstone_block 4"]
 [[q]]
 nome = "orbe"
 ramo = "Powah"
+papel = "marco"
 titulo = "Orbe Energizante"
 sub = "O raio aprendeu a ter pontaria"
 texto = [
@@ -178,8 +177,6 @@ texto = [
 depende = ["celula", "era_2_ferro:sigilo"]
 tarefas = ["item powah:energizing_orb", "item powah:energizing_rod_starter 2"]
 premios = ["xp 125", "item minecraft:quartz 32", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "aco_energizado"
@@ -226,6 +223,7 @@ premios = ["xp 60", "item minecraft:iron_pickaxe"]
 [[q]]
 nome = "reator_powah"
 ramo = "Powah"
+papel = "marco"
 titulo = "Reator do Powah"
 sub = "Trinta e seis blocos e nenhuma planta baixa"
 texto = [
@@ -236,8 +234,6 @@ texto = [
 depende = ["uraninita", "aco_energizado"]
 tarefas = ["item powah:reactor_starter 36"]
 premios = ["xp 150", "item minecraft:blue_ice 16", "bolsa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "nitro"
@@ -274,6 +270,7 @@ opcional = true
 [[q]]
 nome = "flux"
 ramo = "Rede"
+papel = "marco"
 titulo = "Flux"
 sub = "Redstone prensada contra o fundo do mundo"
 texto = [
@@ -287,11 +284,11 @@ depende = ["era_2_ferro:energia"]
 tarefas = ["item fluxnetworks:flux_dust 32"]
 sem_receita = "redstone prensada entre a rocha-mãe e a obsidiana"
 premios = ["xp 75", "item minecraft:obsidian 8"]
-forma = "hexagon"
 
 [[q]]
 nome = "plugue_e_ponto"
 ramo = "Rede"
+papel = "marco"
 titulo = "Plugue e Ponto"
 sub = "Cabo é coisa de quem não tem Flux"
 texto = [
@@ -302,7 +299,6 @@ texto = [
 depende = ["flux"]
 tarefas = ["item fluxnetworks:flux_plug", "item fluxnetworks:flux_point"]
 premios = ["xp 100", "item minecraft:ender_eye 4", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "controlador_flux"
@@ -352,6 +348,7 @@ premios = ["xp 60", "item minecraft:iron_ingot 32"]
 [[q]]
 nome = "reator_basico"
 ramo = "Reator"
+papel = "fim"
 titulo = "O primeiro reator"
 sub = "Três por três por três, e um pouco de fé"
 texto = [
@@ -371,5 +368,3 @@ tarefas = [
   "item bigreactors:basic_reactorpowertapfe_active",
 ]
 premios = ["xp 200", "item mekanism:ingot_uranium 8", "bolsa"]
-forma = "gear"
-tamanho = 1.6

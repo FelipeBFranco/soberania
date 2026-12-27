@@ -1,7 +1,8 @@
-titulo = "Soberano"
-grupo = "tensura"
+titulo = "Soberano — o último degrau"
+dica = "O fim da estrada do Tensura: Especial S, Metal Divino e o trono."
+grupo = "evolucao"
 icone = "tensura:hihiirokane_long_sword"
-ordem = 110
+ordem = 9
 prefixo = "3B"
 era = 4
 modo = "flexible"
@@ -22,12 +23,11 @@ texto = [
 depende = ["semente_e_ovo:rank_s"]
 tarefas = ["avanco tensura:ss_rank"]
 premios = ["xp 400", "item tensura:high_quality_magic_crystal 16", "dadiva"]
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "forma_final"
 ramo = "O último degrau"
+papel = "marco"
 titulo = "Forma final"
 sub = "O espelho desistiu de adivinhar"
 texto = [
@@ -41,16 +41,15 @@ depende = ["calamidade"]
 tarefas = ["desperta FINAL_RACE | Chegar à última forma da raça"]
 premios = ["xp 500", "item minecraft:nether_star", "dadiva"]
 icone = "tensura:labyrinth_crystal"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "metal_divino"
 ramo = "O último degrau"
+papel = "marco"
 titulo = "Metal Divino"
 sub = "A espada sobreviveu a você três vezes"
 texto = [
-  "Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo.",
+  "Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja mágica, se teve juízo.",
   "",
   "A partir daí ela é sua, de um jeito que ninguém rouba.",
   "",
@@ -60,13 +59,12 @@ depende = ["calamidade"]
 tarefas = ["avanco tensura:hihiirokane"]
 premios = ["xp 400", "item tensura:pure_magisteel_ingot 8", "dadiva"]
 icone = "tensura:hihiirokane_long_sword"
-forma = "hexagon"
-tamanho = 1.4
 
 # ── A última vizinhança ──
 [[q]]
 nome = "diretor"
 ramo = "A última vizinhança"
+cartao = "O caminho do trono"
 titulo = "O diretor simpático"
 sub = "Ele nunca parou de sorrir"
 texto = [
@@ -79,13 +77,12 @@ texto = [
 depende = ["calamidade", "a_guilda:guilda_livre"]
 tarefas = ["avanco tensura_guild:false_alliance"]
 premios = ["xp 500", "item tensura:stellar_gold_coin", "dadiva"]
-forma = "gear"
-tamanho = 1.6
 icone = "tensura:gold_coin"
 
 [[q]]
 nome = "preparo_noite"
 ramo = "A última vizinhança"
+cartao = "O caminho do trono"
 titulo = "A rosa noturna"
 sub = "Traje de gala, sangue opcional"
 texto = [
@@ -102,6 +99,8 @@ sem_receita = "refino ou alquimista anão"
 [[q]]
 nome = "rainha"
 ramo = "A última vizinhança"
+cartao = "O caminho do trono"
+papel = "marco"
 titulo = "&6A Rainha dos Pesadelos&r"
 sub = "Cinco milhões, e boceja"
 texto = [
@@ -112,13 +111,13 @@ texto = [
 depende = ["preparo_noite"]
 tarefas = ["avanco tensura_neb:queen_of_nightmares"]
 premios = ["xp 1000", "item tensura:high_quality_magic_crystal 32", "dadiva"]
-forma = "gear"
-tamanho = 1.9
 icone = "tensura_neb:night_rose"
 
 [[q]]
 nome = "mordomo"
 ramo = "A última vizinhança"
+cartao = "O caminho do trono"
+papel = "marco"
 titulo = "O mordomo de preto"
 sub = "Já estava esperando na porta"
 texto = [
@@ -130,14 +129,13 @@ depende = ["calamidade", "inferno_e_cacadas_2:arquidemonio"]
 tarefas = ["mata tno_tensura_extras:diablo"]
 premios = ["xp 1000", "item tensura:daemon_core 4", "dadiva"]
 opcional = true
-forma = "gear"
-tamanho = 1.5
 icone = "tensura:daemon_core"
 
 # ── O trono ──
 [[q]]
 nome = "trono"
 ramo = "O trono"
+cartao = "O caminho do trono"
 titulo = "O trono"
 sub = "Desconfortável de propósito"
 texto = [
@@ -154,7 +152,10 @@ sem_receita = "bloco de nove lingotes"
 [[q]]
 nome = "soberano"
 ramo = "O trono"
+cartao = "O caminho do trono"
+papel = "fim"
 titulo = "&6Soberano&r"
+icone = "soberania:coroa_de_ferro_e_mana"
 sub = "De poça a país"
 texto = [
   "Você chegou aqui sem nome, sem raça e sem teto. Agora dá nome aos outros, inventa raça nova no espelho e abriga mais gente do que consegue cumprimentar.",
@@ -165,5 +166,3 @@ depende = ["trono", "rainha", "diretor"]
 tarefas = ["marcar Este mundo sabe quem eu sou"]
 premios = ["xp 1000", "dadiva"]
 minimo = 2
-forma = "gear"
-tamanho = 2.0

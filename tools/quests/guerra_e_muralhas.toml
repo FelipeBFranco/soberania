@@ -1,7 +1,8 @@
-titulo = "Guerra e muralhas"
-grupo = "pilares"
+titulo = "Guerra e muralhas — defesa"
+dica = "Tropa, trancas, campo de força e campanha para proteger o reino."
+grupo = "reino"
 icone = "minecolonies:banner_rally_guards"
-ordem = 8
+ordem = 4
 prefixo = "50"
 era = 2
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["oficios_da_colonia:patrulha", "oficios_da_colonia:invasao"]
 tarefas = ["item minecolonies:banner_rally_guards"]
 premios = ["xp 75", "item minecraft:arrow 64", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "espolio"
@@ -87,6 +86,7 @@ icone = "minecolonies:blockhutarchery"
 [[q]]
 nome = "guarnicao"
 ramo = "Tropa"
+papel = "fim"
 titulo = "Guarnição completa"
 sub = "Os vizinhos passaram a dar bom-dia"
 texto = [
@@ -98,13 +98,12 @@ depende = ["academia", "arquearia"]
 tarefas = ["avanco minecolonies:military/build_all_barracks_towers | Quartel e quatro torres no máximo"]
 premios = ["xp 300", "item minecraft:diamond_block", "dadiva"]
 icone = "minecolonies:blockhutbarracks"
-forma = "gear"
-tamanho = 1.7
 
 # ── Tranca ──
 [[q]]
 nome = "reforcar"
 ramo = "Trancas"
+papel = "marco"
 titulo = "Bloco reforçado"
 sub = "Picareta nenhuma discute"
 texto = [
@@ -115,7 +114,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item securitycraft:universal_block_reinforcer_lvl1"]
 premios = ["xp 60", "item minecraft:stone_bricks 64"]
-forma = "hexagon"
 
 [[q]]
 nome = "senha"
@@ -163,6 +161,7 @@ premios = ["xp 100", "item minecraft:redstone_block 4", "trouxa"]
 [[q]]
 nome = "fortron"
 ramo = "Campo de força"
+papel = "marco"
 titulo = "Fortron"
 sub = "Muralha que se liga na tomada"
 texto = [
@@ -173,11 +172,11 @@ texto = [
 depende = ["era_2_ferro:energia"]
 tarefas = ["item mffs:coercion_deriver", "item mffs:fortron_capacitor"]
 premios = ["xp 100", "item minecraft:diamond 2"]
-forma = "hexagon"
 
 [[q]]
 nome = "campo"
 ramo = "Campo de força"
+papel = "marco"
 titulo = "Projetor de Campo de Força"
 sub = "Uma bolha com opiniões fortes"
 texto = [
@@ -188,8 +187,6 @@ texto = [
 depende = ["fortron"]
 tarefas = ["item mffs:projector", "item mffs:sphere_mode", "item mffs:scale_module 4"]
 premios = ["xp 150", "item minecraft:diamond 4", "bolsa"]
-forma = "gear"
-tamanho = 1.6
 
 [[q]]
 nome = "cracha"
@@ -209,6 +206,7 @@ premios = ["xp 100", "item minecraft:paper 32"]
 [[q]]
 nome = "forja_das_almas"
 ramo = "Campanha"
+papel = "marco"
 titulo = "Forja das Almas"
 sub = "Reconhecimento, não turismo"
 texto = [
@@ -220,7 +218,6 @@ depende = ["era1:nether", "oficios_da_colonia:invasao"]
 tarefas = ["avanco cataclysm:find_soul_black_smith | Encontrar a Forja das Almas"]
 premios = ["xp 100", "item minecraft:ender_pearl 4"]
 icone = "minecraft:soul_campfire"
-forma = "hexagon"
 
 [[q]]
 nome = "prisao"
@@ -240,6 +237,7 @@ icone = "minecraft:blue_ice"
 [[q]]
 nome = "golem"
 ramo = "Campanha"
+papel = "marco"
 titulo = "Golem do End"
 sub = "Bate como quem fecha porta"
 texto = [
@@ -251,4 +249,3 @@ depende = ["prisao"]
 tarefas = ["avanco cataclysm:kill_ender_golem | Destruir um Golem do End"]
 premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
 icone = "minecraft:end_stone_bricks"
-forma = "diamond"

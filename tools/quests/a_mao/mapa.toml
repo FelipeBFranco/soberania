@@ -1,0 +1,47 @@
+# Capítulos ainda escritos direto em SNBT (config/ftbquests/quests/chapters). O texto, as tarefas e os prêmios ficam lá;
+# aqui ficam o grupo, a ordem, o título, os quadros e a forma. tools/gerar_quests.py aplica as duas coisas.
+# As missões são citadas pelos três últimos algarismos do id.
+
+[era_0_despertar]
+grupo = "eras"
+ordem = 0
+titulo = "Era 0 — Despertar"
+dica = "Os primeiros dias: raça, abrigo, o primeiro súdito e a primeira casa. Comece por aqui."
+papel = { marco = ["106", "107", "11A"], fim = ["11B"] }
+icone = { 113 = "minecraft:cracked_stone_bricks", 114 = "minecraft:dark_oak_sapling", 115 = "minecraft:painting", 116 = "minecraft:book", 117 = "minecraft:experience_bottle", 119 = "minecraft:bell" }
+ramo = [
+  { nome = "História", missoes = ["101", "102", "103", "105", "106", "107"] },
+  { nome = "Reino", missoes = ["108", "109", "10A", "10B"] },
+  { nome = "Ferro", missoes = ["10C", "10D", "10E"] },
+  { nome = "Mana", missoes = ["10F", "110", "111"] },
+  { nome = "Mundo", missoes = ["112", "113", "114"] },
+  { nome = "Como funciona", missoes = ["115", "116", "117", "119", "11A"] },
+  { nome = "A Porta", missoes = ["11B"] },
+]
+
+[era_1_po]
+grupo = "eras"
+ordem = 1
+titulo = "Era I — Pó"
+dica = "A colônia nasce: Construtor, taverna, dez moradores e a primeira muralha."
+papel = { marco = ["105", "107"], fim = ["119"] }
+icone = { 117 = "minecraft:nether_bricks", 118 = "twilightforest:twilight_portal_miniature_structure" }
+ramo = [
+  { nome = "História", missoes = ["101", "102", "103", "104", "105", "106", "107"] },
+  { nome = "Reino", missoes = ["108", "109", "10A", "10B", "10C", "10D"] },
+  { nome = "Ferro", missoes = ["10E", "10F", "110", "111"] },
+  { nome = "Mana", missoes = ["112", "113", "114", "115"] },
+  { nome = "Mundo", missoes = ["116", "117", "118"] },
+  { nome = "A Porta", missoes = ["119"] },
+]
+
+[grande_sabia]
+grupo = "evolucao"
+ordem = 6
+titulo = "A Grande Sábia — a voz"
+dica = "Só para quem tem a habilidade única Grande Sábio: o console, a leitura e a conversa por voz."
+papel = { marco = ["905"] }
+icone = { 902 = "minecraft:knowledge_book", 903 = "minecraft:spyglass", 904 = "minecraft:note_block" }
+ramo = [
+  { nome = "A voz", missoes = ["901", "902", "903", "904", "905"] },
+]

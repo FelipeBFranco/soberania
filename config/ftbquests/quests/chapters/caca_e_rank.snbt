@@ -1,4 +1,5 @@
 {
+	autofocus_id: "3000000001006000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "caca_e_rank"
@@ -7,7 +8,24 @@
 		id: "tensura:monster_leather_c"
 	}
 	id: "3000000000000000"
-	order_index: 10
+	images: [
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.48d, x: 1.92d, y: 4.79d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.48d, x: 1.92d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_antes_da_cacada.png", order: 2, rotation: 0.0d, width: 3.58d, x: 1.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.35d, x: 5.68d, y: 4.79d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.35d, x: 5.68d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_escada.png", order: 2, rotation: 0.0d, width: 1.92d, x: 5.36d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.65d, x: 9.51d, y: 4.79d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.65d, x: 9.51d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_presas_do_rank_d.png", order: 2, rotation: 0.0d, width: 3.75d, x: 9.42d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 3.23d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.37d, x: 2.73d, y: 11.36d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.37d, x: 2.73d, y: 10.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_presas_do_rank_c.png", order: 2, rotation: 0.0d, width: 3.75d, x: 1.91d, y: 10.33d }
+		{ alpha: 80, color: 0, height: 3.23d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.58d, x: 8.68d, y: 11.36d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.58d, x: 8.68d, y: 10.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_presas_do_rank_b.png", order: 2, rotation: 0.0d, width: 3.75d, x: 7.76d, y: 10.33d }
+	]
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -21,6 +39,9 @@
 				"&7Dica: o painel da tecla K mostra as duas barras. Recue antes do fim, não depois.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "tensura:magic_bottle"
+			}
 			id: "3000000001001000"
 			rewards: [
 				{
@@ -34,6 +55,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Dois tanques, um EP"
 			tasks: [
 				{
@@ -43,8 +66,8 @@
 				}
 			]
 			title: "Magicules e Aura"
-			x: 0.0d
-			y: 0.0d
+			x: 1.92d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3000000001001000"]
@@ -55,6 +78,9 @@
 				""
 				"&7Dica: antes de um chefe, deixe um Obelisco ativado por perto. Voltar rápido vale mais que uma espada nova.&r"
 			]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
 			id: "3000000001002000"
 			rewards: [
 				{
@@ -77,8 +103,8 @@
 				}
 			]
 			title: "Morrer custa"
-			x: 0.0d
-			y: 1.75d
+			x: 1.92d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3000000001002000"]
@@ -87,6 +113,9 @@
 				""
 				"Quem quer EP caça lá fora, e caça coisa maior que na semana passada."
 			]
+			icon: {
+				id: "minecraft:spawner"
+			}
 			id: "3000000001003000"
 			rewards: [
 				{
@@ -109,8 +138,8 @@
 				}
 			]
 			title: "Gaiola não dá poder"
-			x: 0.0d
-			y: 3.5d
+			x: 1.92d
+			y: 5.17d
 		}
 		{
 			dependencies: ["0A00000000000103"]
@@ -143,8 +172,8 @@
 				}
 			]
 			title: "Primeiro abate"
-			x: 3.0d
-			y: 0.0d
+			x: 5.68d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3000000001004000"]
@@ -176,8 +205,8 @@
 				}
 			]
 			title: "Rank D"
-			x: 3.0d
-			y: 1.75d
+			x: 5.68d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3000000001005000"]
@@ -209,8 +238,8 @@
 				}
 			]
 			title: "Rank C, de novo"
-			x: 3.0d
-			y: 3.5d
+			x: 5.68d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3000000001006000"]
@@ -250,8 +279,8 @@
 				}
 			]
 			title: "Rank B"
-			x: 3.0d
-			y: 5.25d
+			x: 5.68d
+			y: 6.37d
 		}
 		{
 			dependencies: ["3000000001007000"]
@@ -279,8 +308,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.5d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "Uma pessoa, um exército pequeno"
 			tasks: [
 				{
@@ -291,8 +320,8 @@
 				}
 			]
 			title: "&6Rank A&r"
-			x: 3.0d
-			y: 7.0d
+			x: 5.68d
+			y: 8.27d
 		}
 		{
 			dependencies: ["3000000001004000"]
@@ -325,8 +354,8 @@
 				}
 			]
 			title: "Couro que presta"
-			x: 8.25d
-			y: 0.0d
+			x: 9.51d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3000000001009000" "3000000001005000"]
@@ -337,6 +366,10 @@
 				""
 				"&7Dica: ele investe em linha reta. Fique com uma árvore nas costas e saia da frente.&r"
 			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rabbit_foot"
+			}
 			id: "300000000100A000"
 			rewards: [
 				{
@@ -360,8 +393,8 @@
 				}
 			]
 			title: "O coelho com chifre"
-			x: 6.0d
-			y: 1.75d
+			x: 8.76d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3000000001009000" "3000000001005000"]
@@ -370,6 +403,7 @@
 				""
 				"Traga uma &bAsa de Morcego&r."
 			]
+			hide_dependency_lines: true
 			id: "300000000100B000"
 			rewards: [
 				{
@@ -393,8 +427,8 @@
 				}
 			]
 			title: "Asas emprestadas"
-			x: 7.5d
-			y: 1.75d
+			x: 10.26d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3000000001006000" "3000000001009000"]
@@ -405,6 +439,7 @@
 				""
 				"&7Dica: ninho perto da colônia não espera convite. Limpe antes que os cidadãos descubram.&r"
 			]
+			hide_dependency_lines: true
 			id: "300000000100C000"
 			rewards: [
 				{
@@ -428,8 +463,8 @@
 				}
 			]
 			title: "Problema no formigueiro"
-			x: 9.0d
-			y: 1.75d
+			x: 1.98d
+			y: 11.54d
 		}
 		{
 			dependencies: ["3000000001006000" "3000000001009000"]
@@ -438,6 +473,7 @@
 				""
 				"Vença uma. Leve algo contra veneno."
 			]
+			hide_dependency_lines: true
 			id: "300000000100D000"
 			rewards: [
 				{
@@ -461,8 +497,8 @@
 				}
 			]
 			title: "Fio negro"
-			x: 10.5d
-			y: 1.75d
+			x: 3.48d
+			y: 11.54d
 		}
 		{
 			dependencies: ["3000000001007000" "300000000100D000"]
@@ -471,6 +507,7 @@
 				""
 				"Derrote uma e fique com a &bcarapaça&r. É armadura digna do capitão da sua guarda."
 			]
+			hide_dependency_lines: true
 			id: "300000000100E000"
 			rewards: [
 				{
@@ -490,7 +527,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Esta usa armadura"
 			tasks: [
 				{
@@ -501,8 +539,8 @@
 				}
 			]
 			title: "Boa noite, Cavaleira"
-			x: 10.5d
-			y: 3.5d
+			x: 7.78d
+			y: 11.69d
 		}
 		{
 			dependencies: ["3000000001007000" "300000000100A000"]
@@ -511,6 +549,10 @@
 				""
 				"Mate um. Depois conte que foi fácil."
 			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
 			id: "300000000100F000"
 			rewards: [
 				{
@@ -530,7 +572,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ele ataca pelos dois lados"
 			tasks: [
 				{
@@ -541,9 +584,12 @@
 				}
 			]
 			title: "O rabo que corta"
-			x: 6.0d
-			y: 3.5d
+			x: 9.58d
+			y: 11.69d
 		}
 	]
-	title: "Caça e Rank"
+	subtitle: [
+		"O que caçar em cada degrau, do primeiro abate ao Rank A."
+	]
+	title: "Caça e rank — juntar EP"
 }

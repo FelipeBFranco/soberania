@@ -1,4 +1,5 @@
 {
+	autofocus_id: "230000000101C000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "manual"
@@ -7,20 +8,55 @@
 		id: "minecraft:knowledge_book"
 	}
 	id: "2300000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 8.48d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.15d, x: 3.49d, y: 3.64d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.15d, x: 3.49d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_livro.png", order: 2, rotation: 0.0d, width: 1.58d, x: 0.98d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.48d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.52d, x: 9.75d, y: 3.64d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.52d, x: 9.75d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_teclas.png", order: 2, rotation: 0.0d, width: 1.5d, x: 8.33d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.48d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.15d, x: 16.01d, y: 3.64d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.15d, x: 16.01d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_achar_receita.png", order: 2, rotation: 0.0d, width: 3.08d, x: 14.14d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.18d, x: 1.79d, y: 10.51d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.18d, x: 1.79d, y: 8.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_pack_ja_faz.png", order: 2, rotation: 0.0d, width: 3.0d, x: 1.59d, y: 8.03d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.18d, x: 5.78d, y: 10.51d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.18d, x: 5.78d, y: 8.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mapa_e_viagem.png", order: 2, rotation: 0.0d, width: 3.0d, x: 5.57d, y: 8.03d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.93d, x: 10.51d, y: 10.51d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.93d, x: 10.51d, y: 8.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reino.png", order: 2, rotation: 0.0d, width: 1.17d, x: 8.77d, y: 8.03d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.25d, x: 14.85d, y: 10.51d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.25d, x: 14.85d, y: 8.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_com_amigos.png", order: 2, rotation: 0.0d, width: 2.33d, x: 14.76d, y: 8.03d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.33d, x: 18.07d, y: 10.51d }
+		{ alpha: 70, color: 16769126, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.33d, x: 18.07d, y: 8.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_deu_errado.png", order: 2, rotation: 0.0d, width: 2.42d, x: 17.98d, y: 8.03d }
+	]
 	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"A tecla &eL&r abre este livro. À esquerda ficam os capítulos; no meio, as missões, ligadas por linhas."
+				"A tecla &eL&r abre este livro. À esquerda ficam os capítulos, em sete partes:"
 				""
-				"As &6Eras&r são a estrada principal. Os &6Pilares&r (máquinas, magia, armazém) são os ramais: entre quando precisar. Este manual é para consultar quando algo não fizer sentido."
+				"- &eComece aqui&r: este manual e as regras do jogo."
+				"- &6Eras&r: a história. É a estrada principal."
+				"- &aEvolução&r: a sua raça, o seu rank e os seus poderes."
+				"- &cReino&r: a Capital, a sua colônia e os vizinhos."
+				"- &fFerro&r: armazém, máquinas, energia e forja."
+				"- &dMana&r: as escolas de magia."
+				"- &bMundo&r: lugares, bichos e chefes."
 				""
-				"Leia uma missão, marque a caixa embaixo, pegue o prêmio e siga a linha."
+				"&6Siga as Eras, uma por vez.&r Quando uma delas pedir algo que você não conhece, abra a parte com aquele nome. Pare o mouse em cima de um capítulo e ele diz o que tem dentro."
 				""
-				"&7Dica: não existe ordem errada neste capítulo. Vá direto ao ramo da sua dúvida.&r"
+				"Marque a caixa embaixo, pegue o prêmio e vá para a &6Era 0 — Despertar&r. Este manual fica aqui para quando algo não fizer sentido."
 			]
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
 			id: "2300000001001000"
 			rewards: [
 				{
@@ -45,8 +81,43 @@
 				}
 			]
 			title: "Comece por aqui"
-			x: 1.5d
-			y: 0.0d
+			x: 3.49d
+			y: 1.82d
+		}
+		{
+			dependencies: ["2300000001001000"]
+			description: [
+				"Cada quadro é um assunto, com o nome em cima. Dentro dele, siga as linhas de cima para baixo. Entre quadros, comece pelo que quiser."
+				""
+				"- &eEngrenagem&r: onde o capítulo começa. A maior é onde ele termina."
+				"- &eHexágono&r: marco, uma conquista que vale parar para fazer."
+				"- &eCírculo&r: um passo comum."
+				"- &eLosango&r: opcional. Dá prêmio e não tranca nada."
+				""
+				"&7Dica: há missão que espera algo de outro quadro, e aí a linha não aparece. Pare o mouse em cima dela para ver de onde vem.&r"
+			]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "2300000001020000"
+			rewards: [
+				{
+					id: "2300000003020001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Cada forma quer dizer uma coisa"
+			tasks: [
+				{
+					id: "2300000002020001"
+					title: "Sei ler uma página"
+					type: "checkmark"
+				}
+			]
+			title: "Como ler uma página"
+			x: 1.24d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -59,6 +130,9 @@
 				""
 				"&7Dica: joga sozinho? Marque e siga. Nada aqui exige companhia.&r"
 			]
+			icon: {
+				id: "minecraft:white_banner"
+			}
 			id: "2300000001002000"
 			rewards: [
 				{
@@ -73,7 +147,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Façam isto antes de qualquer outra coisa"
 			tasks: [
 				{
@@ -83,8 +157,8 @@
 				}
 			]
 			title: "O reino joga junto"
-			x: 0.0d
-			y: 1.75d
+			x: 2.74d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -95,6 +169,9 @@
 				""
 				"&7Dica: há também o Auto-fixar, que mostra sozinho as missões disponíveis. Se a tela ficar cheia, desligue e fixe só uma.&r"
 			]
+			icon: {
+				id: "minecraft:item_frame"
+			}
 			id: "2300000001003000"
 			rewards: [
 				{
@@ -112,8 +189,8 @@
 				}
 			]
 			title: "Um bilhete na tela"
-			x: 1.5d
-			y: 1.75d
+			x: 4.24d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -124,6 +201,9 @@
 				""
 				"&7Dica: as missões que pedem item só conferem se você tem. O item continua seu.&r"
 			]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
 			id: "2300000001004000"
 			rewards: [
 				{
@@ -146,8 +226,8 @@
 				}
 			]
 			title: "Clique no item"
-			x: 3.0d
-			y: 1.75d
+			x: 5.74d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2300000001003000"]
@@ -158,6 +238,9 @@
 				""
 				"&7Dica: um prêmio que não sai costuma sair depois de fechar e abrir o jogo. Se teimar, avise quem cuida do pack e diga o nome da missão.&r"
 			]
+			icon: {
+				id: "minecraft:chest"
+			}
 			id: "2300000001005000"
 			rewards: [
 				{
@@ -181,8 +264,8 @@
 				}
 			]
 			title: "O que é seu"
-			x: 1.5d
-			y: 3.5d
+			x: 4.24d
+			y: 5.37d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -197,6 +280,9 @@
 				"&7Dica: comece com Z e V. Atacar e sair da frente resolve a primeira semana.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_sword"
+			}
 			id: "2300000001006000"
 			rewards: [
 				{
@@ -219,8 +305,8 @@
 				}
 			]
 			title: "Mãos na luta"
-			x: 7.5d
-			y: 0.0d
+			x: 10.12d
+			y: 1.57d
 		}
 		{
 			dependencies: ["2300000001006000"]
@@ -234,6 +320,9 @@
 				""
 				"&7Dica: no Mac, o Ctrl das combinações é a tecla Command.&r"
 			]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
 			id: "2300000001007000"
 			rewards: [
 				{
@@ -256,8 +345,8 @@
 				}
 			]
 			title: "O que você carrega"
-			x: 6.75d
-			y: 1.75d
+			x: 9.38d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2300000001006000"]
@@ -270,6 +359,9 @@
 				""
 				"&7Dica: minerar em veio gasta fome. Leve pão, ou volte de barriga vazia e mochila cheia.&r"
 			]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
 			id: "2300000001008000"
 			rewards: [
 				{
@@ -292,8 +384,8 @@
 				}
 			]
 			title: "O veio inteiro"
-			x: 8.25d
-			y: 1.75d
+			x: 10.88d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2300000001007000"]
@@ -304,6 +396,9 @@
 				""
 				"&7Dica: dentro de Controles, vermelho quer dizer que duas funções brigam pela mesma tecla.&r"
 			]
+			icon: {
+				id: "minecraft:lever"
+			}
 			id: "2300000001009000"
 			rewards: [
 				{
@@ -321,8 +416,8 @@
 				}
 			]
 			title: "Essa tecla não faz nada"
-			x: 6.0d
-			y: 3.5d
+			x: 8.62d
+			y: 4.77d
 		}
 		{
 			dependencies: ["2300000001007000"]
@@ -337,6 +432,9 @@
 				""
 				"&7Dica: em colônia dos outros não funciona. Eles também pensaram nisso.&r"
 			]
+			icon: {
+				id: "minecraft:barrel"
+			}
 			id: "230000000101C000"
 			rewards: [
 				{
@@ -359,8 +457,8 @@
 				}
 			]
 			title: "Guardar sem abrir"
-			x: 7.5d
-			y: 3.5d
+			x: 10.12d
+			y: 4.77d
 		}
 		{
 			dependencies: ["230000000101C000"]
@@ -371,6 +469,9 @@
 				""
 				"&7Dica: para ver a roda de novo, segure Alt direito e aperte =. Para mudar a lista, procure KeyBind Bundles nos Controles.&r"
 			]
+			icon: {
+				id: "minecraft:compass"
+			}
 			id: "230000000101D000"
 			rewards: [
 				{
@@ -388,8 +489,8 @@
 				}
 			]
 			title: "A roda"
-			x: 7.5d
-			y: 5.25d
+			x: 10.12d
+			y: 6.37d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -403,6 +504,9 @@
 				"&7Dica: a lista sumiu? Ctrl + O esconde e mostra.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
 			id: "230000000100A000"
 			rewards: [
 				{
@@ -425,8 +529,8 @@
 				}
 			]
 			title: "A lista da direita"
-			x: 13.5d
-			y: 0.0d
+			x: 16.01d
+			y: 1.57d
 		}
 		{
 			dependencies: ["230000000100A000"]
@@ -437,6 +541,9 @@
 				""
 				"&7Dica: A de novo tira da lista. Favorito velho é bagunça com outro nome.&r"
 			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
 			id: "230000000100B000"
 			rewards: [
 				{
@@ -454,8 +561,8 @@
 				}
 			]
 			title: "Lista de compras"
-			x: 11.25d
-			y: 1.75d
+			x: 13.76d
+			y: 3.17d
 		}
 		{
 			dependencies: ["230000000100A000"]
@@ -468,6 +575,9 @@
 				""
 				"&7Dica: metal de vários mods parece igual na lista. Neste pack eles foram unificados, então qualquer um serve.&r"
 			]
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
 			id: "230000000100C000"
 			rewards: [
 				{
@@ -490,8 +600,8 @@
 				}
 			]
 			title: "A conta fechada"
-			x: 12.75d
-			y: 1.75d
+			x: 15.26d
+			y: 3.17d
 		}
 		{
 			dependencies: ["230000000100A000"]
@@ -504,6 +614,9 @@
 				""
 				"&7Dica: receita diz o que juntar. Guia diz o que fazer depois. Se travou, é o guia que falta.&r"
 			]
+			icon: {
+				id: "minecraft:book"
+			}
 			id: "230000000100D000"
 			rewards: [
 				{
@@ -526,8 +639,8 @@
 				}
 			]
 			title: "Os dois livros da mochila"
-			x: 14.25d
-			y: 1.75d
+			x: 16.76d
+			y: 3.17d
 		}
 		{
 			dependencies: ["230000000100A000"]
@@ -538,6 +651,9 @@
 				""
 				"&7Dica: a lista completa está no Livro da Soberania, em A Coroa, Receitas trocadas.&r"
 			]
+			icon: {
+				id: "soberania:peca_de_mestre"
+			}
 			id: "230000000101E000"
 			rewards: [
 				{
@@ -555,8 +671,8 @@
 				}
 			]
 			title: "Receita alterada"
-			x: 15.75d
-			y: 1.75d
+			x: 18.26d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -570,6 +686,9 @@
 				"&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
 			id: "230000000100E000"
 			rewards: [
 				{
@@ -592,8 +711,8 @@
 				}
 			]
 			title: "Morreu? Calma"
-			x: 19.5d
-			y: 0.0d
+			x: 1.79d
+			y: 9.24d
 		}
 		{
 			dependencies: ["230000000100E000"]
@@ -626,8 +745,8 @@
 				}
 			]
 			title: "Venha a mim"
-			x: 18.75d
-			y: 1.75d
+			x: 1.04d
+			y: 10.84d
 		}
 		{
 			dependencies: ["230000000100E000"]
@@ -642,6 +761,9 @@
 				""
 				"&7Dica: ande com duas picaretas. A segunda só aparece quando a primeira acaba.&r"
 			]
+			icon: {
+				id: "minecraft:hopper"
+			}
 			id: "2300000001010000"
 			rewards: [
 				{
@@ -664,8 +786,8 @@
 				}
 			]
 			title: "Arrumado sem você"
-			x: 20.25d
-			y: 1.75d
+			x: 2.54d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001010000"]
@@ -676,6 +798,9 @@
 				""
 				"&7Dica: se dois itens de mesmo nome não se empilham, veja com U para que serve cada um antes de descartar.&r"
 			]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
 			id: "2300000001011000"
 			rewards: [
 				{
@@ -698,8 +823,8 @@
 				}
 			]
 			title: "Estanho é estanho"
-			x: 20.25d
-			y: 3.5d
+			x: 2.54d
+			y: 12.44d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -713,6 +838,9 @@
 				"&7Dica: Ctrl + J abre a lista de marcas. Apague as velhas de vez em quando.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
 			id: "2300000001012000"
 			rewards: [
 				{
@@ -735,8 +863,8 @@
 				}
 			]
 			title: "Marque a casa"
-			x: 24.0d
-			y: 0.0d
+			x: 5.78d
+			y: 9.24d
 		}
 		{
 			dependencies: ["2300000001012000"]
@@ -749,6 +877,9 @@
 				""
 				"&7Dica: gaste a experiência em encantamento antes de viajar, ou viaje antes de juntar demais.&r"
 			]
+			icon: {
+				id: "waystones:waystone"
+			}
 			id: "2300000001013000"
 			rewards: [
 				{
@@ -771,8 +902,8 @@
 				}
 			]
 			title: "O preço da pressa"
-			x: 23.25d
-			y: 1.75d
+			x: 5.03d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001012000"]
@@ -785,6 +916,9 @@
 				""
 				"&7Dica: a colônia já mantém carregada a própria área. Não gaste os seus nela.&r"
 			]
+			icon: {
+				id: "minecraft:oak_fence"
+			}
 			id: "2300000001014000"
 			rewards: [
 				{
@@ -807,8 +941,8 @@
 				}
 			]
 			title: "Esta terra tem dono"
-			x: 24.75d
-			y: 1.75d
+			x: 6.53d
+			y: 10.84d
 		}
 		{
 			dependencies: ["0A0000000000011B"]
@@ -842,8 +976,8 @@
 				}
 			]
 			title: "O que eles querem agora"
-			x: 1.5d
-			y: 8.5d
+			x: 10.51d
+			y: 9.24d
 		}
 		{
 			dependencies: ["2300000001015000"]
@@ -876,8 +1010,8 @@
 				}
 			]
 			title: "Ver antes de existir"
-			x: 0.0d
-			y: 10.25d
+			x: 9.01d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001015000"]
@@ -893,6 +1027,9 @@
 				""
 				"&7Dica: trava sempre no mesmo ponto? Troque aquele bloco. O problema costuma ser o chão, não o colono.&r"
 			]
+			icon: {
+				id: "minecraft:clock"
+			}
 			id: "2300000001017000"
 			rewards: [
 				{
@@ -915,8 +1052,8 @@
 				}
 			]
 			title: "Por que ele está parado?"
-			x: 1.5d
-			y: 10.25d
+			x: 10.51d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001015000"]
@@ -925,8 +1062,11 @@
 				""
 				"Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r."
 				""
-				"&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r"
+				"&7Dica: comece sempre por aqui. A outra missão deste quadro é para quando a lista não bastar.&r"
 			]
+			icon: {
+				id: "minecraft:bell"
+			}
 			id: "230000000101F000"
 			rewards: [
 				{
@@ -949,8 +1089,8 @@
 				}
 			]
 			title: "A lista de reclamações"
-			x: 3.0d
-			y: 10.25d
+			x: 12.01d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -964,6 +1104,9 @@
 				"&7Dica: o mundo só existe enquanto quem hospeda está nele. Combinem o horário.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:oak_door"
+			}
 			id: "2300000001018000"
 			rewards: [
 				{
@@ -986,8 +1129,8 @@
 				}
 			]
 			title: "Abrir a casa"
-			x: 6.0d
-			y: 8.5d
+			x: 14.85d
+			y: 9.24d
 		}
 		{
 			dependencies: ["2300000001018000"]
@@ -998,6 +1141,9 @@
 				""
 				"&7Dica: /chunky progress mostra o andamento. Nunca use /chunky trim: ele apaga terreno.&r"
 			]
+			icon: {
+				id: "minecraft:repeater"
+			}
 			id: "2300000001019000"
 			rewards: [
 				{
@@ -1020,8 +1166,8 @@
 				}
 			]
 			title: "Voltando no tempo"
-			x: 6.0d
-			y: 10.25d
+			x: 14.85d
+			y: 10.84d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -1035,6 +1181,9 @@
 				"&7Dica: abra o jogo de novo antes de se desesperar. O mundo salva sozinho de tempos em tempos.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:barrier"
+			}
 			id: "230000000101A000"
 			rewards: [
 				{
@@ -1052,8 +1201,8 @@
 				}
 			]
 			title: "O jogo fechou sozinho"
-			x: 9.0d
-			y: 8.5d
+			x: 18.07d
+			y: 9.24d
 		}
 		{
 			dependencies: ["230000000101A000"]
@@ -1064,6 +1213,9 @@
 				""
 				"&7Dica: use cedo ou não use. Com 200 de EP dói pouco; com 20 mil, você vai querer conversar com alguém antes.&r"
 			]
+			icon: {
+				id: "soberania:ampulheta_do_renascimento"
+			}
 			id: "230000000101B000"
 			rewards: [
 				{
@@ -1086,9 +1238,12 @@
 				}
 			]
 			title: "Escolhi errado"
-			x: 9.0d
-			y: 10.25d
+			x: 18.07d
+			y: 10.84d
 		}
 	]
-	title: "Manual do reencarnado"
+	subtitle: [
+		"Como ler este livro, as teclas, as receitas e o que fazer quando algo dá errado."
+	]
+	title: "Manual do reencarnado — ajuda"
 }

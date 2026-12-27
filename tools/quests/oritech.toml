@@ -1,7 +1,8 @@
-titulo = "Oritech"
-grupo = "pilares"
+titulo = "Oritech — lasers e aumentos"
+dica = "Máquinas de laser, exotraje, melhorias no corpo e acelerador."
+grupo = "ferro"
 icone = "oritech:machine_core_4"
-ordem = 31
+ordem = 10
 prefixo = "48"
 era = 2
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item oritech:motor 2", "item oritech:magnetic_coil 2"]
 premios = ["xp 50", "item minecraft:copper_ingot 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "gerador"
@@ -69,6 +68,7 @@ premios = ["xp 50", "item minecraft:oak_planks 64"]
 [[q]]
 nome = "montadora"
 ramo = "Primeira sala"
+papel = "marco"
 titulo = "Montadora"
 sub = "Quatro espaços e nenhuma opinião"
 texto = [
@@ -79,8 +79,6 @@ texto = [
 depende = ["nucleo", "gerador"]
 tarefas = ["item oritech:assembler_block"]
 premios = ["xp 100", "item minecraft:redstone 32", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 # ── Metal ──
 [[q]]
@@ -115,6 +113,7 @@ premios = ["xp 75", "item minecraft:coal_block 8"]
 [[q]]
 nome = "fragmentos"
 ramo = "Metal"
+papel = "marco"
 titulo = "Forja de Fragmentos"
 sub = "Quebrar com educação"
 texto = [
@@ -125,7 +124,6 @@ texto = [
 depende = ["centrifuga", "fundicao"]
 tarefas = ["item oritech:fragment_forge_block"]
 premios = ["xp 125", "item minecraft:raw_gold 32", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "complementos"
@@ -207,6 +205,7 @@ opcional = true
 [[q]]
 nome = "laser"
 ramo = "Laser"
+papel = "marco"
 titulo = "Laser Endérico"
 sub = "Aponte para longe da creche"
 texto = [
@@ -219,12 +218,11 @@ texto = [
 depende = ["fundicao"]
 tarefas = ["item oritech:laser_arm_block", "item oritech:target_designator"]
 premios = ["xp 125", "item minecraft:amethyst_block 8", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "forja_atomica"
 ramo = "Laser"
+papel = "marco"
 titulo = "Forja Atômica"
 sub = "Alimentada a raio, de colher"
 texto = [
@@ -236,11 +234,11 @@ depende = ["laser", "fragmentos"]
 tarefas = ["item oritech:atomic_forge_block", "item oritech:processing_unit"]
 sem_receita = "Forja Atômica"
 premios = ["xp 150", "item minecraft:gold_block 2", "bolsa"]
-forma = "hexagon"
 
 [[q]]
 nome = "extrator"
 ramo = "Laser"
+papel = "marco"
 titulo = "Extrator de Rocha Matriz"
 sub = "Encoste no fundo e insista"
 era = 3
@@ -252,8 +250,6 @@ texto = [
 depende = ["forja_atomica"]
 tarefas = ["item oritech:deep_drill_block"]
 premios = ["xp 250", "item minecraft:raw_iron_block 16", "dadiva"]
-forma = "gear"
-tamanho = 1.6
 
 # ── Longe demais ──
 [[q]]
@@ -306,6 +302,7 @@ premios = ["xp 250", "item minecraft:water_bucket", "bolsa"]
 [[q]]
 nome = "acelerador"
 ramo = "Longe demais"
+papel = "fim"
 titulo = "Acelerador de Partículas"
 sub = "Bater duas coisas, com ciência"
 era = 4
@@ -318,6 +315,4 @@ depende = ["reator", "extrator"]
 tarefas = ["item oritech:accelerator_controller", "item oritech:accelerator_ring 16", "item oritech:accelerator_motor 4"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 400", "item minecraft:nether_star", "dadiva"]
-forma = "pentagon"
-tamanho = 1.5
 opcional = true

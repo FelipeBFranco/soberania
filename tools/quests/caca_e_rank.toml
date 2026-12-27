@@ -1,7 +1,8 @@
-titulo = "Caça e Rank"
-grupo = "tensura"
+titulo = "Caça e rank — juntar EP"
+dica = "O que caçar em cada degrau, do primeiro abate ao Rank A."
+grupo = "evolucao"
 icone = "tensura:monster_leather_c"
-ordem = 10
+ordem = 2
 prefixo = "30"
 era = 0
 modo = "flexible"
@@ -11,6 +12,7 @@ modo = "flexible"
 nome = "duas_energias"
 ramo = "Antes da caçada"
 titulo = "Magicules e Aura"
+icone = "tensura:magic_bottle"
 sub = "Dois tanques, um EP"
 texto = [
   "Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo.",
@@ -27,6 +29,7 @@ premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
 nome = "morrer_custa"
 ramo = "Antes da caçada"
 titulo = "Morrer custa"
+icone = "minecraft:skeleton_skull"
 sub = "Cinco por cento, sem parcelar"
 texto = [
   "Cada morte leva &e5%&r do seu EP. Com mil pontos é troco. Com cem mil, é uma tarde inteira de caçada.",
@@ -43,6 +46,7 @@ premios = ["xp 15", "item minecraft:golden_apple"]
 nome = "poco_vazio"
 ramo = "Antes da caçada"
 titulo = "Gaiola não dá poder"
+icone = "minecraft:spawner"
 sub = "O mundo sabe quando você trapaceia"
 texto = [
   "Monstro nascido de &bgerador&r vale só um décimo do EP. Fazenda de monstro serve para osso, linha e pólvora, não para subir de rank.",
@@ -115,6 +119,7 @@ premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6", "trouxa"]
 [[q]]
 nome = "rank_a"
 ramo = "A escada"
+papel = "fim"
 titulo = "&6Rank A&r"
 sub = "Uma pessoa, um exército pequeno"
 texto = [
@@ -125,13 +130,12 @@ texto = [
 depende = ["rank_b"]
 tarefas = ["avanco tensura:a_rank"]
 premios = ["xp 100", "item tensura:high_quality_magic_crystal 3", "bolsa"]
-forma = "hexagon"
-tamanho = 1.5
 
 # ── Presas, da mais mansa à menos ──
 [[q]]
 nome = "couro"
 ramo = "O que se caça"
+cartao = "Presas do Rank D"
 titulo = "Couro que presta"
 sub = "Vaca não resolve mais"
 texto = [
@@ -146,7 +150,9 @@ premios = ["xp 25", "item minecraft:leather 8"]
 [[q]]
 nome = "coelho"
 ramo = "O que se caça"
+cartao = "Presas do Rank D"
 titulo = "O coelho com chifre"
+icone = "minecraft:rabbit_foot"
 sub = "Não é fofo. Repito: não é fofo"
 texto = [
   "O &bCoelho com Chifres&r mora na taiga e tem EP de sobra para furar um novato. O couro dele já é de rank C.",
@@ -162,6 +168,7 @@ premios = ["xp 30", "item tensura:monster_leather_c 2"]
 [[q]]
 nome = "morcego"
 ramo = "O que se caça"
+cartao = "Presas do Rank D"
 titulo = "Asas emprestadas"
 sub = "O morcego não vai precisar delas"
 texto = [
@@ -176,6 +183,7 @@ premios = ["xp 30", "item tensura:monster_leather_c"]
 [[q]]
 nome = "formiga"
 ramo = "O que se caça"
+cartao = "Presas do Rank C"
 titulo = "Problema no formigueiro"
 sub = "Elas também têm rainha e também querem o seu terreno"
 texto = [
@@ -192,6 +200,7 @@ premios = ["xp 40", "item tensura:medium_quality_magic_crystal 2"]
 [[q]]
 nome = "aranha"
 ramo = "O que se caça"
+cartao = "Presas do Rank C"
 titulo = "Fio negro"
 sub = "Oito pernas, zero paciência"
 texto = [
@@ -206,6 +215,8 @@ premios = ["xp 40", "item minecraft:milk_bucket"]
 [[q]]
 nome = "cavaleira"
 ramo = "O que se caça"
+cartao = "Presas do Rank B"
+papel = "marco"
 titulo = "Boa noite, Cavaleira"
 sub = "Esta usa armadura"
 texto = [
@@ -216,12 +227,14 @@ texto = [
 depende = ["rank_b", "aranha"]
 tarefas = ["avanco tensura:goodnight_spider"]
 premios = ["xp 75", "item tensura:high_quality_magic_crystal", "trouxa"]
-forma = "diamond"
 
 [[q]]
 nome = "tigre"
 ramo = "O que se caça"
+cartao = "Presas do Rank B"
+papel = "marco"
 titulo = "O rabo que corta"
+icone = "minecraft:iron_sword"
 sub = "Ele ataca pelos dois lados"
 texto = [
   "O &bTigre Lâmina&r ronda florestas, e a cauda dele é uma espada com opinião própria. O couro é &bRank A&r, o melhor que se tira de um bicho hoje.",
@@ -231,4 +244,3 @@ texto = [
 depende = ["rank_b", "coelho"]
 tarefas = ["mata tensura:blade_tiger"]
 premios = ["xp 75", "item tensura:monster_leather_a", "trouxa"]
-forma = "diamond"

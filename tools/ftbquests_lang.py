@@ -1,5 +1,6 @@
 """Gera config/ftbquests/quests/lang/pt_br.snbt a partir dos textos escritos
 inline nos capítulos (title, subtitle, description, task.title, reward.title).
+O subtitle do capítulo é a frase que aparece ao passar o mouse na barra lateral.
 
 O FTB Quests 2101 ignora texto inline nos capítulos e lê tudo do arquivo de
 idioma. Escrever inline continua mais confortável, então este script faz a
@@ -59,9 +60,15 @@ for chapter in sorted((ROOT / "chapters").glob("*.snbt")):
     ctitle = re.search(r'\n\ttitle: "((?:[^"\\]|\\.)*)"', text)
     if ctitle:
         out[f"chapter.{cid}.title"] = ctitle.group(1)
+    csub, _ = read_list(text[text.rfind("\n\t]\n\tsubtitle: ["):], "subtitle", 0)
+    if csub:
+        out[f"chapter.{cid}.chapter_subtitle"] = csub
     for s, e in blocks(text, r"\n\t\t\{"):
         q = text[s:e]
-        qid = re.search(r'\n\t\t\tid: "([0-9A-F]+)"', q).group(1)
+        qid = re.search(r'\n\t\t\tid: "([0-9A-F]+)"', q)
+        if not qid:  # imagem de fundo, não missão
+            continue
+        qid = qid.group(1)
         t = re.search(r'\n\t\t\ttitle: "((?:[^"\\]|\\.)*)"', q)
         st = re.search(r'\n\t\t\tsubtitle: "((?:[^"\\]|\\.)*)"', q)
         desc, _ = read_list(q, "description", 0)

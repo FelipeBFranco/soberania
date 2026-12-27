@@ -1,7 +1,8 @@
-titulo = "Companheiros"
-grupo = "pilares"
+titulo = "Companheiros — bichos amigos"
+dica = "Bichos para domar, montar e levar junto. E o Okami, no templo do céu."
+grupo = "mundo"
 icone = "minecraft:bone"
-ordem = 61
+ordem = 1
 prefixo = "57"
 era = 1
 modo = "flexible"
@@ -14,6 +15,7 @@ laterais = "texto"
 nome = "conhecer"
 ramo = "Primeiro bicho"
 titulo = "Alguém para andar junto"
+icone = "minecraft:lead"
 sub = "E que não reclame do salário"
 texto = [
   "Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo.",
@@ -24,7 +26,6 @@ texto = [
 ]
 tarefas = ["marcar Sei o que levar no bolso"]
 premios = ["xp 15", "item minecraft:bone 6", "item minecraft:cod 6"]
-forma = "gear"
 opcional = true
 
 [[q]]
@@ -180,6 +181,7 @@ opcional = true
 [[q]]
 nome = "okami_vencer"
 ramo = "Okami"
+papel = "marco"
 titulo = "&6Vencer o Okami&r"
 sub = "O sol também cai"
 texto = [
@@ -191,14 +193,13 @@ depende = ["okami_preparo"]
 tarefas = ["avanco soberania_companheiros:vencer_okami | Vencer o Okami"]
 premios = ["xp 150", "trouxa"]
 icone = "minecraft:blaze_powder"
-forma = "hexagon"
-tamanho = 1.4
 era = 2
 opcional = true
 
 [[q]]
 nome = "okami_amigo"
 ramo = "Okami"
+papel = "fim"
 titulo = "&6O guardião&r"
 sub = "Ele escolheu você, depois de perder"
 texto = [
@@ -212,6 +213,5 @@ depende = ["okami_vencer"]
 tarefas = ["avanco soberania:companheiros/okami | Domesticar o Okami"]
 premios = ["xp 100", "item minecraft:golden_apple 2"]
 icone = "soberania_companheiros:ovo_de_okami"
-forma = "gear"
 era = 2
 opcional = true

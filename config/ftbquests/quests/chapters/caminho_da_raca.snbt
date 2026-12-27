@@ -7,7 +7,36 @@
 		id: "tensura:royal_blood"
 	}
 	id: "3200000000000000"
-	order_index: 30
+	images: [
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.76d, x: 1.61d, y: 2.83d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.76d, x: 1.61d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_quem_voce_e.png", order: 2, rotation: 0.0d, width: 2.58d, x: 1.41d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.69d, x: 4.78d, y: 2.83d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.69d, x: 4.78d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_goblin.png", order: 2, rotation: 0.0d, width: 1.42d, x: 4.53d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.69d, x: 7.48d, y: 2.83d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.69d, x: 7.48d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_orc.png", order: 2, rotation: 0.0d, width: 0.75d, x: 6.95d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.69d, x: 10.19d, y: 2.83d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.69d, x: 10.19d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_slime.png", order: 2, rotation: 0.0d, width: 1.17d, x: 9.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.38d, x: 13.62d, y: 2.83d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.38d, x: 13.62d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_homem_lagarto.png", order: 2, rotation: 0.0d, width: 3.21d, x: 13.42d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.38d, x: 1.02d, y: 8.11d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.38d, x: 1.02d, y: 6.43d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ogro.png", order: 2, rotation: 0.0d, width: 1.0d, x: 0.73d, y: 6.43d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.38d, x: 3.46d, y: 8.11d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.38d, x: 3.46d, y: 6.43d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ghoul.png", order: 2, rotation: 0.0d, width: 1.25d, x: 3.28d, y: 6.43d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.53d, x: 5.97d, y: 8.11d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.53d, x: 5.97d, y: 6.43d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_demonio.png", order: 2, rotation: 0.0d, width: 1.67d, x: 5.9d, y: 6.43d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.38d, x: 11.48d, y: 8.11d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.38d, x: 11.48d, y: 6.43d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_caminho_longo.png", order: 2, rotation: 0.0d, width: 3.08d, x: 9.08d, y: 6.43d }
+	]
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -21,6 +50,9 @@
 				"&7Dica: a opção Acompanhar deixa o requisito à vista enquanto você joga.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glass_pane"
+			}
 			id: "3200000001001000"
 			rewards: [
 				{
@@ -34,6 +66,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Ninguém reencarna igual"
 			tasks: [
 				{
@@ -43,8 +77,8 @@
 				}
 			]
 			title: "O espelho"
-			x: 0.0d
-			y: 0.0d
+			x: 1.61d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -73,7 +107,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "O espelho não te reconhece"
 			tasks: [
 				{
@@ -84,8 +118,8 @@
 				}
 			]
 			title: "&6Primeira evolução&r"
-			x: 0.0d
-			y: 1.75d
+			x: 1.61d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -120,8 +154,8 @@
 				}
 			]
 			title: "Goblin"
-			x: 3.0d
-			y: 0.0d
+			x: 4.78d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3200000001003000"]
@@ -153,8 +187,8 @@
 				}
 			]
 			title: "Hobgoblin"
-			x: 3.0d
-			y: 1.75d
+			x: 4.78d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -187,8 +221,8 @@
 				}
 			]
 			title: "Orc"
-			x: 6.0d
-			y: 0.0d
+			x: 7.48d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3200000001005000"]
@@ -220,8 +254,8 @@
 				}
 			]
 			title: "Alto Orc"
-			x: 6.0d
-			y: 1.75d
+			x: 7.48d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3200000001006000"]
@@ -231,6 +265,7 @@
 				"&7Dica: esta estrada continua até o Orc do Desastre. Pergunte-se se o seu reino quer isso no trono.&r"
 			]
 			hide_until_deps_complete: true
+			icon_scale: 0.8d
 			id: "3200000001007000"
 			optional: true
 			rewards: [
@@ -246,6 +281,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Dez goles de realeza"
 			tasks: [
 				{
@@ -255,8 +292,8 @@
 				}
 			]
 			title: "Lorde Orc"
-			x: 6.0d
-			y: 3.5d
+			x: 7.48d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -291,8 +328,8 @@
 				}
 			]
 			title: "Slime"
-			x: 9.0d
-			y: 0.0d
+			x: 10.19d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3200000001008000"]
@@ -327,8 +364,8 @@
 				}
 			]
 			title: "Dieta de pedra"
-			x: 9.0d
-			y: 1.75d
+			x: 10.19d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3200000001009000"]
@@ -361,8 +398,8 @@
 				}
 			]
 			title: "Slime Metálico"
-			x: 9.0d
-			y: 3.5d
+			x: 10.19d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -395,8 +432,8 @@
 				}
 			]
 			title: "Homem-Lagarto"
-			x: 12.0d
-			y: 0.0d
+			x: 13.62d
+			y: 1.57d
 		}
 		{
 			dependencies: ["320000000100B000"]
@@ -429,8 +466,8 @@
 				}
 			]
 			title: "Dragonewt"
-			x: 12.0d
-			y: 1.75d
+			x: 13.62d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -463,8 +500,8 @@
 				}
 			]
 			title: "Ogro"
-			x: 15.0d
-			y: 0.0d
+			x: 1.02d
+			y: 7.64d
 		}
 		{
 			dependencies: ["320000000100D000"]
@@ -497,8 +534,8 @@
 				}
 			]
 			title: "Kijin"
-			x: 15.0d
-			y: 1.75d
+			x: 1.02d
+			y: 9.24d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -533,8 +570,8 @@
 				}
 			]
 			title: "Ghoul"
-			x: 18.0d
-			y: 0.0d
+			x: 3.46d
+			y: 7.64d
 		}
 		{
 			dependencies: ["320000000100F000"]
@@ -569,8 +606,8 @@
 				}
 			]
 			title: "Vampiro"
-			x: 18.0d
-			y: 1.75d
+			x: 3.46d
+			y: 9.24d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -603,8 +640,8 @@
 				}
 			]
 			title: "Demônio Inferior"
-			x: 21.0d
-			y: 0.0d
+			x: 5.97d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3200000001011000"]
@@ -637,8 +674,8 @@
 				}
 			]
 			title: "Demônio Maior"
-			x: 21.0d
-			y: 1.75d
+			x: 5.97d
+			y: 9.24d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -673,8 +710,8 @@
 				}
 			]
 			title: "Humano"
-			x: 0.0d
-			y: 6.75d
+			x: 8.48d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3200000001013000"]
@@ -684,6 +721,7 @@
 				"&7Dica: existe um atalho com cinco Sangues de Zane. Ele leva a Vampiro, e não tem volta barata.&r"
 			]
 			hide_until_deps_complete: true
+			icon_scale: 0.8d
 			id: "3200000001014000"
 			optional: true
 			rewards: [
@@ -699,6 +737,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Cem mil passos"
 			tasks: [
 				{
@@ -708,8 +748,8 @@
 				}
 			]
 			title: "Humano Iluminado"
-			x: 0.0d
-			y: 8.5d
+			x: 8.48d
+			y: 9.24d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -742,8 +782,8 @@
 				}
 			]
 			title: "Elfo"
-			x: 1.5d
-			y: 6.75d
+			x: 9.98d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -776,8 +816,8 @@
 				}
 			]
 			title: "Anão"
-			x: 3.0d
-			y: 6.75d
+			x: 11.48d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -810,8 +850,8 @@
 				}
 			]
 			title: "Tritão"
-			x: 4.5d
-			y: 6.75d
+			x: 12.98d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3200000001001000"]
@@ -846,9 +886,12 @@
 				}
 			]
 			title: "Homem-Fera"
-			x: 6.0d
-			y: 6.75d
+			x: 14.48d
+			y: 7.64d
 		}
 	]
-	title: "O Caminho da Raça"
+	subtitle: [
+		"As raças do Tensura e como cada uma evolui. O resto do caminho só aparece na sua."
+	]
+	title: "O caminho da raça — evoluir"
 }

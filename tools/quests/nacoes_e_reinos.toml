@@ -1,7 +1,8 @@
-titulo = "Nações e Reinos"
-grupo = "pilares"
+titulo = "Nações e reinos — diplomacia"
+dica = "Emissários, comércio, ultimatos e guerra com as nações vizinhas."
+grupo = "reino"
 icone = "minecraft:red_banner"
-ordem = 9
+ordem = 3
 prefixo = "58"
 era = 1
 modo = "flexible"
@@ -14,6 +15,7 @@ laterais = "texto"
 nome = "bandeiras"
 ramo = "Vizinhos"
 titulo = "Três bandeiras"
+icone = "minecraft:red_banner"
 sub = "Nenhuma delas perguntou se você queria vizinho"
 texto = [
   "Além da Tecnocracia, três nações dividem este mundo: o &bConcílio de Velaris&r, de magos; os &bClãs de Drakmor&r, de bárbaros; e a &bLiga de Ouro de Sarvessa&r, de mercadores.",
@@ -25,7 +27,6 @@ texto = [
 depende = ["era0:porta"]
 tarefas = ["marcar Vi as nações"]
 premios = ["xp 25", "item minecraft:paper 8"]
-forma = "gear"
 opcional = true
 
 [[q]]
@@ -155,6 +156,7 @@ opcional = true
 [[q]]
 nome = "guerra"
 ramo = "Entre jogadores"
+papel = "fim"
 titulo = "Guerra de cavalheiros"
 sub = "Com aposta e hora para acabar"
 texto = [
@@ -170,5 +172,4 @@ depende = ["oficial"]
 tarefas = ["marcar Lutei uma guerra combinada"]
 premios = ["xp 45", "item minecraft:golden_apple"]
 icone = "minecraft:netherite_sword"
-forma = "gear"
 opcional = true

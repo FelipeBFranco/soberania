@@ -1,4 +1,5 @@
 {
+	autofocus_id: "4000000001015000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "era_3_mana"
@@ -7,6 +8,32 @@
 		id: "soberania:coracao_do_reino"
 	}
 	id: "4000000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.18d, x: 2.65d, y: 2.38d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.18d, x: 2.65d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_historia.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 14.35d, x: 11.85d, y: 2.38d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 14.35d, x: 11.85d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_escolas.png", order: 2, rotation: 0.0d, width: 1.75d, x: 6.75d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.61d, x: 1.97d, y: 8.21d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.61d, x: 1.97d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_armazem_digital.png", order: 2, rotation: 0.0d, width: 3.5d, x: 1.8d, y: 5.53d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.39d, x: 8.38d, y: 8.21d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.39d, x: 8.38d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fronteiras.png", order: 2, rotation: 0.0d, width: 2.42d, x: 5.69d, y: 5.53d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.07d, x: 15.4d, y: 8.21d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.07d, x: 15.4d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_colonia.png", order: 2, rotation: 0.0d, width: 1.67d, x: 13.81d, y: 5.53d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 10.93d, x: 4.68d, y: 14.58d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 10.93d, x: 4.68d, y: 12.0d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_gigantes.png", order: 2, rotation: 0.0d, width: 1.92d, x: 1.12d, y: 12.0d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.28d, x: 11.6d, y: 14.58d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.28d, x: 11.6d, y: 12.0d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_voce.png", order: 2, rotation: 0.0d, width: 1.0d, x: 10.5d, y: 12.0d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.86d, x: 15.92d, y: 14.58d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.86d, x: 15.92d, y: 12.0d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_porta.png", order: 2, rotation: 0.0d, width: 1.67d, x: 14.85d, y: 12.0d }
+	]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -18,6 +45,9 @@
 				"São sete metas, na ordem que você quiser: o &bCoração do Reino&r, &bduas escolas de magia&r, &bum armazém que pensa&r, &bduas fronteiras&r, a &bPrefeitura 5&r, &bdois gigantes&r e o seu próprio &bdespertar&r."
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
 			id: "4000000001001000"
 			rewards: [
 				{
@@ -31,8 +61,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "O que o ferro empurra, a mana convence"
 			tasks: [
 				{
@@ -42,8 +72,8 @@
 				}
 			]
 			title: "【História】 Mana"
-			x: 0.0d
-			y: 0.0d
+			x: 2.65d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -74,7 +104,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Agora ele bate sozinho"
 			tasks: [
 				{
@@ -84,17 +114,19 @@
 				}
 			]
 			title: "【História】 Coração do Reino"
-			x: 0.0d
-			y: 1.75d
+			x: 2.65d
+			y: 3.72d
 		}
 		{
 			dependencies: ["400000000100A000" "400000000100B000" "400000000100C000" "400000000100D000" "400000000100E000" "400000000100F000"]
 			description: [
-				"Leve &eduas escolas de magia&r até a meta delas, no ramo Escolas. Uma dá poder, duas dão escolha."
+				"Leve &eduas escolas de magia&r até a meta delas, no quadro Escolas. Uma dá poder, duas dão escolha."
 				""
 				"Chame alguém do grupo para cuidar de cada uma. Reino em que só o rei faz magia para quando o rei dorme."
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
 			id: "4000000001003000"
 			min_required_dependencies: 2
 			rewards: [
@@ -126,8 +158,8 @@
 				}
 			]
 			title: "【Marco】 Duas escolas"
-			x: 1.5d
-			y: 0.0d
+			x: 11.85d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4000000001011000" "4000000001012000"]
@@ -136,7 +168,9 @@
 				""
 				"Ligue a rede ao Armazém da colônia e o Mensageiro para de pedir tijolo a você às três da manhã."
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ender_chest"
+			}
 			id: "4000000001004000"
 			min_required_dependencies: 1
 			rewards: [
@@ -168,17 +202,19 @@
 				}
 			]
 			title: "【Marco】 O armazém que pensa"
-			x: 3.0d
-			y: 0.0d
+			x: 1.97d
+			y: 10.19d
 		}
 		{
 			dependencies: ["4000000001013000" "4000000001014000" "4000000001015000" "4000000001016000" "4000000001017000"]
 			description: [
-				"Complete &eduas fronteiras&r do ramo Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa."
+				"Complete &eduas fronteiras&r do quadro Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa."
 				""
 				"Leve um &bAtlas&r e uma Pedra de Warp. Voltar também é uma habilidade."
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
 			id: "4000000001005000"
 			min_required_dependencies: 2
 			rewards: [
@@ -210,8 +246,8 @@
 				}
 			]
 			title: "【Marco】 Duas fronteiras"
-			x: 4.5d
-			y: 0.0d
+			x: 8.38d
+			y: 8.39d
 		}
 		{
 			dependencies: ["4000000001019000"]
@@ -220,7 +256,6 @@
 				""
 				"É a maior obra do reino. Comece cedo e deixe o Construtor trabalhar enquanto você apanha de gigante."
 			]
-			hide_dependency_lines: true
 			id: "4000000001006000"
 			rewards: [
 				{
@@ -253,17 +288,19 @@
 				}
 			]
 			title: "【Marco】 Prefeitura 5"
-			x: 6.0d
-			y: 0.0d
+			x: 13.97d
+			y: 9.99d
 		}
 		{
 			dependencies: ["400000000101C000" "400000000101D000" "400000000101E000" "400000000101F000" "4000000001020000"]
 			description: [
-				"Derrote &edois gigantes&r do ramo Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali."
+				"Derrote &edois gigantes&r do quadro Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali."
 				""
 				"&7Dica: nenhum deles pode ser duplicado nem chamado por máquina. Cada vitória é uma viagem.&r"
 			]
-			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
 			id: "4000000001007000"
 			min_required_dependencies: 2
 			rewards: [
@@ -295,19 +332,18 @@
 				}
 			]
 			title: "【Marco】 Dois gigantes"
-			x: 7.5d
-			y: 0.0d
+			x: 4.68d
+			y: 14.86d
 		}
 		{
 			dependencies: ["4000000001022000"]
 			description: [
-				"Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão nos capítulos de Tensura."
+				"Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão na parte Evolução, no capítulo Semente e ovo."
 				""
 				"Quando acontecer, o reino sente junto. Quem estiver ao seu lado, e sob o seu nome, cresce com você."
 				""
 				"&7Dica: não faça isso sozinho num buraco. Desperte em casa, com os súditos por perto.&r"
 			]
-			hide_dependency_lines: true
 			icon: {
 				id: "tensura:high_quality_magic_crystal"
 			}
@@ -332,7 +368,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Todo mundo percebeu antes de você"
 			tasks: [
 				{
@@ -344,21 +380,25 @@
 				}
 			]
 			title: "【Marco】 Despertar"
-			x: 9.0d
-			y: 0.0d
+			x: 11.6d
+			y: 16.46d
 		}
 		{
 			dependencies: ["4000000001002000" "4000000001003000" "4000000001004000" "4000000001005000" "4000000001006000" "4000000001007000" "4000000001008000"]
 			description: [
 				"Duas escolas, um armazém que responde, a cidade cheia, gigantes no chão e um nome que os espíritos repetem baixo."
 				""
-				"Feche as sete metas, cada uma no pé do seu ramo, e a &6Era IV: Soberania&r se abre:"
+				"Feche as sete metas, cada uma no fim do seu quadro, e a &6Era IV: Soberania&r se abre:"
 				"- o &bCoração do Reino&r e &bduas escolas&r"
 				"- o &barmazém digital&r e &bduas fronteiras&r"
 				"- a &bPrefeitura 5&r, &bdois gigantes&r e o &bdespertar&r"
 				""
 				"Daqui para a frente ninguém manda em você. Aproveite, e lembre que alguém vai precisar mandar."
 			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
 			id: "4000000001009000"
 			rewards: [
 				{
@@ -379,7 +419,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Do outro lado só tem céu"
 			tasks: [
 				{
@@ -389,8 +429,8 @@
 				}
 			]
 			title: "【Marco】 Ninguém acima"
-			x: 0.0d
-			y: 3.5d
+			x: 15.92d
+			y: 13.61d
 		}
 		{
 			dependencies: ["4000000001001000" "2100000001035000"]
@@ -428,8 +468,8 @@
 				}
 			]
 			title: "[Mana] Ars Nouveau: a Quimera"
-			x: 12.0d
-			y: 0.0d
+			x: 8.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "4900000001013000"]
@@ -471,8 +511,8 @@
 				}
 			]
 			title: "[Mana] Iron's Spells: o Rei Morto"
-			x: 13.5d
-			y: 0.0d
+			x: 9.6d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "4A00000001011000"]
@@ -508,8 +548,8 @@
 				}
 			]
 			title: "[Mana] Occultism: um Djinni no armazém"
-			x: 15.0d
-			y: 0.0d
+			x: 11.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "4B00000001009000"]
@@ -550,8 +590,8 @@
 				}
 			]
 			title: "[Mana] Neo Vitae: o círculo aceso"
-			x: 16.5d
-			y: 0.0d
+			x: 12.6d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "4C00000001003000"]
@@ -587,8 +627,8 @@
 				}
 			]
 			title: "[Mana] Bruxaria: voo próprio"
-			x: 18.0d
-			y: 0.0d
+			x: 14.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "4D00000001007000"]
@@ -631,8 +671,8 @@
 				}
 			]
 			title: "[Mana] Alquimia: o que sobra vira o que falta"
-			x: 19.5d
-			y: 0.0d
+			x: 15.6d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4000000001001000" "2200000001030000"]
@@ -672,8 +712,8 @@
 				}
 			]
 			title: "[Ferro] O que caiu do céu"
-			x: 22.5d
-			y: 0.0d
+			x: 1.17d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001010000"]
@@ -706,6 +746,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O cérebro cabe num bloco"
 			tasks: [
 				{
@@ -715,8 +756,8 @@
 				}
 			]
 			title: "[Ferro] Controlador ME"
-			x: 22.5d
-			y: 1.75d
+			x: 1.17d
+			y: 8.39d
 		}
 		{
 			dependencies: ["2200000001031000" "4000000001002000"]
@@ -746,6 +787,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A mesma ideia, sem canais"
 			tasks: [
 				{
@@ -755,8 +797,8 @@
 				}
 			]
 			title: "[Ferro] Controladora do Refined Storage"
-			x: 24.0d
-			y: 0.0d
+			x: 2.77d
+			y: 8.39d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -766,6 +808,7 @@
 				"Além do ovo, ele deixa o que outros ofícios cobram: o &bCoração de Dragão&r das fusões dracônicas e a pele dos livros de feitiço mais caros."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:dragon_head"
 			}
@@ -789,6 +832,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Doze olhos e uma dona de casa irritada"
 			tasks: [
 				{
@@ -799,8 +844,8 @@
 				}
 			]
 			title: "[Mundo] O Fim"
-			x: 0.0d
-			y: 6.75d
+			x: 5.37d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -810,6 +855,7 @@
 				"Do outro lado é tudo sculk e silêncio. Ande agachado, leve lã e não discuta com nada que não tenha olhos."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "deeperdarker:heart_of_the_deep"
 			}
@@ -833,6 +879,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Abaixo da rocha-mãe tem gente"
 			tasks: [
 				{
@@ -844,8 +892,8 @@
 				}
 			]
 			title: "[Mundo] O Outro Lado"
-			x: 1.5d
-			y: 6.75d
+			x: 6.87d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001001000" "0C0000000101E000"]
@@ -855,6 +903,7 @@
 				"Ele é duro enquanto os blocos de energia em volta estiverem ligados. Desligue antes de bater."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "eternal_starlight:seeking_eye"
 			}
@@ -878,6 +927,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Bata onde brilha"
 			tasks: [
 				{
@@ -889,17 +940,18 @@
 				}
 			]
 			title: "[Mundo] O Golem da Luz Estelar"
-			x: 3.0d
-			y: 6.75d
+			x: 8.38d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001001000" "0C00000001020000"]
 			description: [
 				"Na &bGeleira&r da Floresta do Crepúsculo há um palácio de gelo com cor de aurora. No topo dele, a &6Rainha da Neve&r."
 				""
-				"A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo da Floresta do Crepúsculo conta a ordem."
+				"A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo Crepúsculo, na parte Mundo, conta a ordem."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:blue_ice"
 			}
@@ -923,6 +975,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O palácio é lindo. A anfitriã, nem tanto."
 			tasks: [
 				{
@@ -934,8 +988,8 @@
 				}
 			]
 			title: "[Mundo] A Rainha da Neve"
-			x: 4.5d
-			y: 6.75d
+			x: 9.88d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001001000" "0C0000000101B000"]
@@ -945,6 +999,7 @@
 				"Vença e o céu do Aether, que vive num dia eterno, passa a ter noite. É raro um chefe entregar a chave do horário."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "aether:gold_dungeon_key"
 			}
@@ -968,6 +1023,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quem manda no dia de lá"
 			tasks: [
 				{
@@ -979,8 +1036,8 @@
 				}
 			]
 			title: "[Mundo] O Espírito do Sol"
-			x: 6.0d
-			y: 6.75d
+			x: 11.38d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001001000" "2400000001038000"]
@@ -1015,8 +1072,8 @@
 				}
 			]
 			title: "[Reino] A pesquisa que abre a porta"
-			x: 9.0d
-			y: 6.75d
+			x: 14.72d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001018000"]
@@ -1057,8 +1114,8 @@
 				}
 			]
 			title: "[Reino] Setenta e cinco moradores"
-			x: 9.0d
-			y: 8.5d
+			x: 14.72d
+			y: 8.34d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1068,6 +1125,7 @@
 				"É como se equipa um exército inteiro sem passar a semana numa Mesa de Encantamentos."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecolonies:blockhutenchanter"
 			}
@@ -1085,6 +1143,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Mago com salário"
 			tasks: [
 				{
@@ -1095,8 +1155,8 @@
 				}
 			]
 			title: "[Reino] A Torre do Feiticeiro"
-			x: 10.5d
-			y: 6.75d
+			x: 16.97d
+			y: 6.74d
 		}
 		{
 			dependencies: ["4000000001019000" "2400000001030000"]
@@ -1105,6 +1165,7 @@
 				""
 				"&7Dica: o reino também precisa enterrar quem cai. Um Cemitério bem cuidado às vezes devolve um soldado.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecolonies:banner_rally_guards"
 			}
@@ -1128,6 +1189,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Agora é um exército, sem aspas"
 			tasks: [
 				{
@@ -1138,8 +1201,8 @@
 				}
 			]
 			title: "[Reino] Trinta espadas"
-			x: 9.0d
-			y: 10.25d
+			x: 15.47d
+			y: 9.99d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1149,6 +1212,7 @@
 				"Os golens do caminho são o aperitivo. Se já doeu, volte outro dia."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "cataclysm:void_eye"
 			}
@@ -1172,6 +1236,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O Encerrador de Jornadas, no cartão de visita"
 			tasks: [
 				{
@@ -1182,8 +1248,8 @@
 				}
 			]
 			title: "[Caçada] Guardião Ender"
-			x: 13.5d
-			y: 6.75d
+			x: 1.68d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1193,6 +1259,7 @@
 				"Ponha as cinzas no &bAltar de Fogo&r e saia da frente. O escudo dele quebra, o seu também."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "cataclysm:flame_eye"
 			}
@@ -1216,6 +1283,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Campeão do Nether, invicto até ontem"
 			tasks: [
 				{
@@ -1226,8 +1295,8 @@
 				}
 			]
 			title: "[Caçada] Ignis"
-			x: 15.0d
-			y: 6.75d
+			x: 3.18d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1237,6 +1306,7 @@
 				"Sim, você vai gastar um Wither para brigar com outro. Este tem mísseis."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "cataclysm:mech_eye"
 			}
@@ -1260,6 +1330,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Alguém deixou ligado"
 			tasks: [
 				{
@@ -1270,8 +1342,8 @@
 				}
 			]
 			title: "[Caçada] A Máquina das Cavernas"
-			x: 16.5d
-			y: 6.75d
+			x: 4.68d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1281,6 +1353,7 @@
 				"Ele é grande, é velho e acorda de mau humor."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "cataclysm:desert_eye"
 			}
@@ -1304,6 +1377,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Arqueologia de contato"
 			tasks: [
 				{
@@ -1314,8 +1389,8 @@
 				}
 			]
 			title: "[Caçada] O Fóssil Ancestral"
-			x: 18.0d
-			y: 6.75d
+			x: 6.18d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1325,6 +1400,7 @@
 				"&7Dica: respiração e velocidade na água valem mais que armadura aqui. Quem luta parado vira petisco.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "cataclysm:abyss_eye"
 			}
@@ -1348,6 +1424,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O oceano tem dono"
 			tasks: [
 				{
@@ -1358,8 +1436,8 @@
 				}
 			]
 			title: "[Caçada] Leviatã"
-			x: 19.5d
-			y: 6.75d
+			x: 7.68d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001001000"]
@@ -1402,8 +1480,8 @@
 				}
 			]
 			title: "[Mana] Classe A"
-			x: 22.5d
-			y: 6.75d
+			x: 11.6d
+			y: 13.21d
 		}
 		{
 			dependencies: ["4000000001021000"]
@@ -1445,9 +1523,12 @@
 				}
 			]
 			title: "[Mana] Classe Calamidade"
-			x: 22.5d
-			y: 8.5d
+			x: 11.6d
+			y: 14.81d
 		}
+	]
+	subtitle: [
+		"Magia de gente grande, mundos distantes e o seu despertar."
 	]
 	title: "Era III — Mana"
 }

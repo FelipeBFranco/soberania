@@ -1,7 +1,8 @@
-titulo = "Ars Nouveau"
-grupo = "pilares"
+titulo = "Ars Nouveau — feitiços e Fonte"
+dica = "Monte os seus feitiços, encha as jarras de Fonte e ponha ajudantes para trabalhar."
+grupo = "mana"
 icone = "ars_nouveau:novice_spell_book"
-ordem = 20
+ordem = 0
 prefixo = "21"
 era = 1
 laterais = "texto"
@@ -14,15 +15,13 @@ nome = "montar_feitico"
 ramo = "Primeiras letras"
 titulo = "A primeira frase"
 sub = "Forma, efeito, ponto final"
-forma = "gear"
-tamanho = 1.5
 icone = "ars_nouveau:novice_spell_book"
 texto = [
   "Todo feitiço é uma frase: primeiro uma &bForma&r (como a magia chega lá), depois um &bEfeito&r (o que ela faz). Seu livro já vem sabendo cinco palavras: Projétil, Toque, Si Mesmo, Quebrar e Dano.",
   "",
   "Segure o Livro de Feitiços de Novato e aperte &eO&r. Clique em &eToque&r, depois em &eQuebrar&r, dê um nome e clique em &eCriar&r. Feche, mire numa pedra e use o &ebotão direito&r. A pedra discorda, mas perde.",
   "",
-  "Daqui saem todos os ramos deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia.",
+  "Daqui saem todos os quadros deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia.",
   "",
   "&7Dica: falhou? Ou falta mana, ou o feitiço não começa com uma Forma, ou não tem nenhum Efeito.&r",
 ]
@@ -67,10 +66,9 @@ premios = ["xp 25", "item minecraft:bread 8"]
 [[q]]
 nome = "amplificar"
 ramo = "Primeiras letras"
+papel = "marco"
 titulo = "O adjetivo"
 sub = "Mais forte, por favor"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "A terceira categoria são os &bAprimoramentos&r. Eles mudam o glifo que está à esquerda deles: Toque + Quebrar + &bAmplificar&r quebra blocos mais duros, Projétil + Dano + Amplificar dói mais.",
   "",
@@ -107,10 +105,9 @@ premios = ["xp 50", "item minecraft:bone_meal 16"]
 [[q]]
 nome = "jarra"
 ramo = "Fonte"
+papel = "marco"
 titulo = "Jarra de Fonte"
 sub = "Não é água, não beba"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Mana é sua; &bFonte&r (que outros capítulos chamam de Source) é das máquinas. A &bJarra de Fonte&r guarda, e tudo o que precisa bebe da jarra mais próxima, sem cano nenhum.",
   "",
@@ -295,7 +292,7 @@ texto = [
   "&bFogo&r: isqueiro, tocha e pólvora.",
   "&bÁgua&r: balde de água, bloco de neve e alga.",
   "",
-  "Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden.",
+  "Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no quadro Wilden.",
 ]
 depende = ["pedestais", "jarra"]
 tarefas = ["item ars_nouveau:earth_essence", "item ars_nouveau:fire_essence", "item ars_nouveau:water_essence"]
@@ -355,10 +352,9 @@ premios = ["xp 50", "item minecraft:gold_nugget 9"]
 [[q]]
 nome = "aparato"
 ramo = "Aparato de Encantamento"
+papel = "marco"
 titulo = "Aparato de Encantamento"
 sub = "Onde a magia vira oficina"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Neste reino a receita leva &bplacas de ouro&r: passe dois lingotes na sua Prensa Mecânica. Magia de respeito tem ferreiro por trás.",
   "",
@@ -407,10 +403,9 @@ premios = ["xp 50", "item minecraft:paper 16"]
 [[q]]
 nome = "varinha"
 ramo = "Aparato de Encantamento"
+papel = "marco"
 titulo = "Varinha do Domínio"
 sub = "Isto aqui, para lá"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Graveto no centro; duas gemas e um lingote de ouro nos pedestais. A &bVarinha do Domínio&r não lança nada: ela &eliga&r. Relé com jarra, ajudante com baú, difusor com poção.",
   "",
@@ -500,7 +495,7 @@ icone = "ars_nouveau:glyph_fell"
 texto = [
   "Uma Essência de Terra e um machado de diamante ensinam a derrubar a árvore toda com um toque.",
   "",
-  "O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (ramo Equipamento).",
+  "O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (quadro Equipamento).",
   "",
   "&7Dica: se o feitiço só faz um chiado triste, é falta de mana, não de talento.&r",
 ]
@@ -534,7 +529,7 @@ icone = "ars_nouveau:glyph_dispel"
 texto = [
   "Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais.",
   "",
-  "Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes.",
+  "Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao quadro Ajudantes.",
 ]
 depende = ["incendiar", "abjuracao"]
 tarefas = ["item ars_nouveau:glyph_dispel | Glifo de Dissipar"]
@@ -615,11 +610,10 @@ premios = ["xp 75", "item minecraft:quartz 16"]
 [[q]]
 nome = "livro_mago"
 ramo = "Livros maiores"
+papel = "marco"
 titulo = "Livro de Feitiços de Mago"
 sub = "Nível II destrancado"
 opcional = true
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "O livro de aprendiz se chama aqui &bLivro de Feitiços de Mago&r. Leva o seu Livro de Novato, um &6Sigilo Arcano&r (Era II), obsidiana, dois diamantes, dois blocos de quartzo e duas varas de blaze, tudo na bancada.",
   "",
@@ -691,11 +685,10 @@ premios = ["xp 75", "item minecraft:raw_iron 16"]
 [[q]]
 nome = "arquimago"
 ramo = "Livros maiores"
+papel = "marco"
 titulo = "Livro de Arquimago"
 sub = "Nível III, e um reino inteiro por trás"
 opcional = true
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Coisa de &6Era III&r. Leva um &6Coração do Reino&r, que junta o ferreiro, o feiticeiro e um cristal de monstro de 9.000 EP, mais uma Estrela do Nether, um Totem da Imortalidade, pérolas, esmeraldas, o seu Livro de Mago e o &bTributo de Wilden&r que a Quimera deixa.",
   "",
@@ -730,10 +723,9 @@ premios = ["xp 50", "item minecraft:gold_nugget 16"]
 [[q]]
 nome = "carregador"
 ramo = "Ajudantes"
+papel = "marco"
 titulo = "O carregador"
 sub = "Um funil com orelhas"
-forma = "hexagon"
-tamanho = 1.25
 icone = "ars_nouveau:starbuncle_charm"
 texto = [
   "Símbolo no centro do Aparato, quatro lingotes de ouro nos pedestais: sai o &bAmuleto&r. Use-o no chão e o Starbuncle volta, agora com emprego.",
@@ -794,7 +786,7 @@ texto = [
   "",
   "Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto.",
   "",
-  "Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria.",
+  "Ela fabrica itens comuns e prepara poções inteiras. No quadro A serviço do reino, é ela quem abastece a enfermaria.",
 ]
 depende = ["starbuncle", "dissipar", "aparato"]
 tarefas = ["item ars_nouveau:wixie_charm"]
@@ -841,10 +833,9 @@ premios = ["xp 100", "item minecolonies:scroll_highlight 2"]
 [[q]]
 nome = "braseiro"
 ramo = "Rituais"
+papel = "marco"
 titulo = "O primeiro ritual"
 sub = "Fogo, tábua e paciência"
-forma = "hexagon"
-tamanho = 1.25
 icone = "ars_nouveau:ritual_brazier"
 texto = [
   "Rituais agem numa área inteira. Você precisa de um &bBraseiro Ritualístico&r (pedestal, Bloco de Gema de Fonte e ouro) e de uma &bTábua&r, que é gasta no uso.",
@@ -915,10 +906,9 @@ premios = ["xp 100", "item minecraft:feather 16"]
 [[q]]
 nome = "wilden"
 ramo = "Wilden"
+papel = "marco"
 titulo = "Os Wilden"
 sub = "Chifre, asa e má vontade"
-forma = "hexagon"
-tamanho = 1.25
 icone = "ars_nouveau:wilden_horn"
 texto = [
   "&bWilden&r são o que a magia faz quando ninguém está olhando. Vivem em tocas nas florestas, longe de vilas, e saem à noite.",
@@ -954,11 +944,10 @@ premios = ["xp 75", "item minecraft:shield"]
 [[q]]
 nome = "quimera"
 ramo = "Wilden"
+papel = "marco"
 titulo = "A Quimera"
 sub = "Os três, costurados"
 opcional = true
-forma = "hexagon"
-tamanho = 1.5
 icone = "ars_nouveau:wilden_tribute"
 texto = [
   "Use a Tábua de Invocar Wilden e, antes de ativar, jogue no braseiro um &eEspinho&r, um &eChifre&r e uma &eAsa&r. O que aparece é um chefe, e o ritual destrói os blocos em volta. Escolha um campo que você não ame.",
@@ -995,10 +984,9 @@ premios = ["xp 50", "item minecraft:paper 8"]
 [[q]]
 nome = "torreta"
 ramo = "Automação arcana"
+papel = "marco"
 titulo = "Torreta de Feitiços"
 sub = "Um ejetor que estudou"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Gemas, ouro e um bloco de redstone. A &bTorreta de Feitiços Básica&r lança o que estiver no pergaminho que você usar nela, a cada sinal de redstone, gastando Fonte de uma jarra próxima em vez da sua mana.",
   "",
@@ -1081,10 +1069,9 @@ premios = ["xp 50", "item minecolonies:scroll_tp 2"]
 [[q]]
 nome = "portal"
 ramo = "Automação arcana"
+papel = "marco"
 titulo = "Portal de Teletransporte"
 sub = "A estrada que ninguém precisa varrer"
-forma = "hexagon"
-tamanho = 1.25
 icone = "ars_nouveau:sourcestone"
 texto = [
   "Monte uma moldura de &bPedra de Fonte&r, de 1x1 até 21x21 por dentro, em pé ou deitada. Com uma jarra &echeia&r por perto, jogue nela um Pergaminho de Teletransporte já gravado.",
@@ -1380,10 +1367,9 @@ premios = ["xp 75", "item minecolonies:blockhutfisherman"]
 [[q]]
 nome = "santuario"
 ramo = "A serviço do reino"
+papel = "marco"
 titulo = "Noite sem visitas"
 sub = "Ritual do Santuário"
-forma = "hexagon"
-tamanho = 1.25
 icone = "ars_nouveau:ritual_sanctuary"
 texto = [
   "Tronco Cascata, Essência de Água e uma lanterna do mar. O &bSantuário&r impede que monstros apareçam naturalmente num raio de 32 blocos do braseiro.",
@@ -1433,15 +1419,14 @@ premios = ["xp 75", "item minecraft:bone_meal 16"]
 [[q]]
 nome = "mago_da_corte"
 ramo = "A serviço do reino"
+papel = "fim"
 titulo = "Mago da corte"
 sub = "O cargo não tem salário"
-forma = "gear"
-tamanho = 1.5
 icone = "ars_nouveau:arcanist_hood"
 texto = [
   "Luz na rua, remédio na jarra, itens no Armazém, noites calmas, sentinelas no portão. Com três dessas obras prontas, a colônia já não te chama de sujeito do livro: chama de &6mago da corte&r.",
   "",
-  "Volte aos ramos abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome.",
+  "Volte aos quadros abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome.",
   "",
   "O reino agradece. Em silêncio, mas agradece.",
 ]

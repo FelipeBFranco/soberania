@@ -1,13 +1,28 @@
 {
+	autofocus_id: "490000000100C000"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "irons_spells"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "irons_spellbooks:diamond_spell_book"
 	}
 	id: "4900000000000000"
-	order_index: 40
+	images: [
+		{ alpha: 80, color: 0, height: 10.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.92d, x: 2.54d, y: 4.64d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.92d, x: 2.54d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_aprendiz.png", order: 2, rotation: 0.0d, width: 1.92d, x: 1.12d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.2d, x: 8.99d, y: 4.64d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.2d, x: 8.99d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_oficio.png", order: 2, rotation: 0.0d, width: 1.33d, x: 6.35d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.19d, x: 3.51d, y: 12.96d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.19d, x: 3.51d, y: 10.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mestre.png", order: 2, rotation: 0.0d, width: 1.5d, x: 0.94d, y: 10.03d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.92d, x: 9.96d, y: 12.96d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.92d, x: 9.96d, y: 10.03d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reis_e_almas.png", order: 2, rotation: 0.0d, width: 2.75d, x: 8.9d, y: 10.03d }
+	]
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -48,8 +63,8 @@
 				}
 			]
 			title: "Magia de segunda mão"
-			x: 1.5d
-			y: 0.0d
+			x: 2.54d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4900000001001000"]
@@ -80,8 +95,8 @@
 				}
 			]
 			title: "Mesa de Inscrição"
-			x: 1.5d
-			y: 1.75d
+			x: 2.54d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4900000001002000"]
@@ -121,8 +136,8 @@
 				}
 			]
 			title: "Diário Frágil"
-			x: 1.5d
-			y: 3.5d
+			x: 2.54d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4900000001003000"]
@@ -153,8 +168,8 @@
 				}
 			]
 			title: "Cajado do Barba-Cinzenta"
-			x: 0.0d
-			y: 5.25d
+			x: 1.04d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4900000001003000"]
@@ -163,6 +178,7 @@
 				""
 				"É o uniforme ideal para o curandeiro da expedição, que não devia mesmo estar na frente."
 			]
+			icon_scale: 0.8d
 			id: "4900000001005000"
 			optional: true
 			rewards: [
@@ -177,6 +193,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Couro com autoestima"
 			tasks: [
 				{
@@ -201,8 +219,8 @@
 				}
 			]
 			title: "Traje de Mago Errante"
-			x: 1.5d
-			y: 5.25d
+			x: 2.54d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4900000001003000"]
@@ -233,8 +251,8 @@
 				}
 			]
 			title: "Tomo Encadernado em Ferro"
-			x: 3.0d
-			y: 5.25d
+			x: 4.04d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4900000001004000"]
@@ -245,6 +263,9 @@
 				""
 				"&7Dica: quebre a linha de visão. Mago no aberto ganha de guerreiro no aberto.&r"
 			]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
 			id: "4900000001007000"
 			rewards: [
 				{
@@ -274,8 +295,8 @@
 				}
 			]
 			title: "Visita ao mago"
-			x: 0.0d
-			y: 7.0d
+			x: 1.04d
+			y: 8.37d
 		}
 		{
 			dependencies: ["4900000001007000"]
@@ -308,8 +329,8 @@
 				}
 			]
 			title: "Tecido Arcano"
-			x: 6.0d
-			y: 0.0d
+			x: 7.79d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4900000001006000" "0B00000000000116"]
@@ -341,8 +362,8 @@
 				}
 			]
 			title: "Livro de Feitiços de Aprendiz"
-			x: 7.5d
-			y: 0.0d
+			x: 9.29d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4900000001007000" "0C00000001005000"]
@@ -373,7 +394,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Chega de garimpar baú"
 			tasks: [
 				{
@@ -383,8 +404,8 @@
 				}
 			]
 			title: "Forja de Pergaminhos"
-			x: 9.0d
-			y: 0.0d
+			x: 6.66d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4900000001009000"]
@@ -418,8 +439,8 @@
 				}
 			]
 			title: "Campo de batalha antigo"
-			x: 7.5d
-			y: 1.75d
+			x: 9.66d
+			y: 3.22d
 		}
 		{
 			dependencies: ["490000000100B000" "490000000100A000"]
@@ -459,8 +480,8 @@
 				}
 			]
 			title: "Caldeirão de Alquimista"
-			x: 7.5d
-			y: 3.5d
+			x: 8.16d
+			y: 4.87d
 		}
 		{
 			dependencies: ["4900000001008000" "4900000001009000"]
@@ -497,8 +518,8 @@
 				}
 			]
 			title: "Livro de Feitiços Encantado"
-			x: 6.0d
-			y: 1.75d
+			x: 8.16d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4900000001007000"]
@@ -530,7 +551,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Bater em papel até ele melhorar"
 			tasks: [
 				{
@@ -540,8 +561,8 @@
 				}
 			]
 			title: "Bigorna Arcana"
-			x: 10.5d
-			y: 0.0d
+			x: 11.31d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4900000001008000" "490000000100E000"]
@@ -578,8 +599,8 @@
 				}
 			]
 			title: "Vestir a camisa"
-			x: 13.5d
-			y: 0.0d
+			x: 2.01d
+			y: 11.24d
 		}
 		{
 			dependencies: ["490000000100E000"]
@@ -611,8 +632,8 @@
 				}
 			]
 			title: "Mithril"
-			x: 15.0d
-			y: 0.0d
+			x: 3.51d
+			y: 11.24d
 		}
 		{
 			dependencies: ["4900000001010000"]
@@ -651,8 +672,8 @@
 				}
 			]
 			title: "Orbe de Melhoria"
-			x: 15.0d
-			y: 1.75d
+			x: 3.51d
+			y: 12.84d
 		}
 		{
 			dependencies: ["4900000001002000"]
@@ -662,6 +683,7 @@
 				"Padrões bons estão em baús e com aldeões. Metal arcano, mithril e pérola divina também servem de material, com bônus para magos."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4900000001012000"
 			optional: true
 			rewards: [
@@ -676,6 +698,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Autoajuda com pedras"
 			tasks: [
 				{
@@ -690,8 +714,8 @@
 				}
 			]
 			title: "Joalheria e Você"
-			x: 16.5d
-			y: 0.0d
+			x: 5.01d
+			y: 11.24d
 		}
 		{
 			dependencies: ["4900000001007000"]
@@ -730,8 +754,8 @@
 				}
 			]
 			title: "Bússola Desviada"
-			x: 19.5d
-			y: 0.0d
+			x: 9.96d
+			y: 11.24d
 		}
 		{
 			dependencies: ["4900000001013000"]
@@ -764,8 +788,8 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
-			size: 1.75d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Longa morte ao rei"
 			tasks: [
 				{
@@ -776,8 +800,8 @@
 				}
 			]
 			title: "O Rei Morto"
-			x: 19.5d
-			y: 1.75d
+			x: 9.96d
+			y: 12.89d
 		}
 		{
 			dependencies: ["4900000001014000"]
@@ -812,8 +836,8 @@
 					type: "random"
 				}
 			]
-			shape: "pentagon"
-			size: 1.75d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "Chame, e ele responde"
 			tasks: [
 				{
@@ -829,9 +853,12 @@
 				}
 			]
 			title: "Um eco na Cidadela"
-			x: 19.5d
-			y: 3.5d
+			x: 9.96d
+			y: 14.94d
 		}
 	]
-	title: "Iron's Spells"
+	subtitle: [
+		"Pergaminhos, livros de feitiço, bigorna arcana e o Rei Morto."
+	]
+	title: "Iron's Spells — pergaminhos"
 }

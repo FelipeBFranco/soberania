@@ -7,6 +7,29 @@
 		id: "minecraft:soul_lantern"
 	}
 	id: "0A00000000000100"
+	images: [
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.55d, x: 1.95d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.55d, x: 1.95d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_historia.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.33d, x: 5.3d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.33d, x: 5.3d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reino.png", order: 2, rotation: 0.0d, width: 1.17d, x: 5.1d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.33d, x: 7.7d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.33d, x: 7.7d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ferro.png", order: 2, rotation: 0.0d, width: 1.25d, x: 7.54d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.33d, x: 10.1d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.33d, x: 10.1d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mana.png", order: 2, rotation: 0.0d, width: 1.0d, x: 9.83d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.33d, x: 12.5d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.33d, x: 12.5d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mundo.png", order: 2, rotation: 0.0d, width: 1.25d, x: 12.34d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.9d, x: 15.57d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.9d, x: 15.57d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_como_funciona.png", order: 2, rotation: 0.0d, width: 3.08d, x: 15.52d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.05d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 19.04d, y: 4.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 19.04d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_porta.png", order: 2, rotation: 0.0d, width: 1.67d, x: 18.66d, y: 0.36d }
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -16,7 +39,7 @@
 				""
 				"Este livro é o seu mapa. Ele está dividido em &eEras&r: cada uma termina numa &6Porta&r, uma missão grande que abre a próxima. A Era 0 termina quando você tiver um súdito, dois mil pontos de existência e um lugar para chamar de casa."
 				""
-				"Os ramos &e[Reino]&r, &e[Ferro]&r, &e[Mana]&r e &e[Mundo]&r são as quatro coisas que este pack é. Comece por onde der vontade: as missões marcadas como &e(opcional)&r dão recompensa, mas não trancam nada."
+				"Os quadros &cReino&r, &fFerro&r, &dMana&r e &bMundo&r são as quatro coisas que este pack é. Comece por onde der vontade: as missões marcadas como &e(opcional)&r dão recompensa, mas não trancam nada."
 				""
 				"Dentro desta mochila tem pão, tochas e uma Pedra de Teletransporte. É pouco. Era para ser."
 			]
@@ -40,8 +63,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Despertar"
-			x: 0.0d
-			y: 0.0d
+			x: 1.95d
+			y: 1.82d
 		}
 		{
 			dependencies: ["0A00000000000101"]
@@ -65,8 +88,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Sinta o mundo"
-			x: 0.0d
-			y: 2.0d
+			x: 1.95d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0A00000000000102"]
@@ -90,8 +113,8 @@
 				value: 500L
 			}]
 			title: "【História】 O primeiro poder"
-			x: 0.0d
-			y: 4.0d
+			x: 1.95d
+			y: 5.17d
 		}
 		{
 			dependencies: ["0A00000000000103"]
@@ -115,8 +138,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Primeira maestria"
-			x: 0.0d
-			y: 6.0d
+			x: 1.95d
+			y: 6.77d
 		}
 		{
 			dependencies: ["0A00000000000105"]
@@ -137,7 +160,7 @@
 				{ exclude_from_claim_all: true, id: "0A00000000000606", table_id: 720575940379279602L, type: "random" }
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Um nome é um presente caro"
 			tasks: [{
 				advancement: "tensura:name_a_mob"
@@ -146,8 +169,8 @@
 				type: "advancement"
 			}]
 			title: "【Marco】 Um nome"
-			x: 0.0d
-			y: 8.5d
+			x: 1.15d
+			y: 8.42d
 		}
 		{
 			dependencies: ["0A00000000000105"]
@@ -165,7 +188,7 @@
 				{ id: "0A00000000000507", type: "xp", xp: 40 }
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "De lanche a problema"
 			tasks: [{
 				existence: "MAX_EP"
@@ -174,8 +197,8 @@
 				value: 2000L
 			}]
 			title: "【Marco】 Dois mil"
-			x: 3.0d
-			y: 8.5d
+			x: 2.75d
+			y: 8.42d
 		}
 		{
 			dependencies: ["0A00000000000101"]
@@ -186,6 +209,7 @@
 				""
 				"&7Dica: a receita está no EMI. Obeliscos também aparecem soltos pelo mundo; ativar os que encontrar não custa nada."
 			]
+			hide_dependency_lines: true
 			id: "0A00000000000108"
 			rewards: [
 				{ id: "0A00000000000408", item: { count: 1, id: "waystones:warp_stone" }, type: "item" }
@@ -198,8 +222,8 @@
 				type: "item"
 			}]
 			title: "[Reino] Obelisco"
-			x: -4.0d
-			y: 2.0d
+			x: 5.3d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0A00000000000108"]
@@ -221,8 +245,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Um teto"
-			x: -4.0d
-			y: 4.0d
+			x: 5.3d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0A00000000000109"]
@@ -245,8 +269,8 @@
 				type: "item"
 			}]
 			title: "[Reino] Acampamento de Suprimentos"
-			x: -4.0d
-			y: 6.0d
+			x: 5.3d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0A0000000000010A"]
@@ -269,8 +293,8 @@
 				type: "item"
 			}]
 			title: "[Reino] Ferramenta de Construção"
-			x: -4.0d
-			y: 8.0d
+			x: 5.3d
+			y: 6.37d
 		}
 		{
 			dependencies: ["0A00000000000102"]
@@ -281,12 +305,16 @@
 				""
 				"&7Dica: na bancada, ferro + andesito. Depois, bem depois, uma máquina faz isso sozinha."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0A0000000000010C"
 			optional: true
 			rewards: [
 				{ id: "0A0000000000040C", item: { count: 8, id: "create:andesite_alloy" }, type: "item" }
 				{ id: "0A0000000000050C", type: "xp", xp: 15 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Nem tudo que brilha é ferro"
 			tasks: [{
 				count: 4L
@@ -295,8 +323,8 @@
 				type: "item"
 			}]
 			title: "[Ferro] Liga de Andesito (opcional)"
-			x: 4.0d
-			y: 2.0d
+			x: 7.7d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0A0000000000010C"]
@@ -307,12 +335,15 @@
 				""
 				"&7Dica: segure a roda na mão e ela mostra a direção. Quer mais força? Ponha outra roda no mesmo eixo."
 			]
+			icon_scale: 0.8d
 			id: "0A0000000000010D"
 			optional: true
 			rewards: [
 				{ id: "0A0000000000040D", item: { count: 2, id: "create:cogwheel" }, type: "item" }
 				{ id: "0A0000000000050D", type: "xp", xp: 20 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Força de graça"
 			tasks: [
 				{
@@ -328,8 +359,8 @@
 				}
 			]
 			title: "[Ferro] Roda d'Água (opcional)"
-			x: 4.0d
-			y: 4.0d
+			x: 7.7d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0A0000000000010D"]
@@ -340,12 +371,15 @@
 				""
 				"&7Dica: neste reino a prensa leva um Cristal Mágico de baixa qualidade na receita. Sim, o Minério Mágico serve para mais coisa do que brilhar."
 			]
+			icon_scale: 0.8d
 			id: "0A0000000000010E"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A0000000000040E", table_id: 720575940379279601L, type: "random" }
 				{ id: "0A0000000000050E", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O primeiro braço do reino"
 			tasks: [{
 				id: "0A0000000000020E"
@@ -353,8 +387,8 @@
 				type: "item"
 			}]
 			title: "[Ferro] Prensa Mecânica (opcional)"
-			x: 4.0d
-			y: 6.0d
+			x: 7.7d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0A00000000000102"]
@@ -365,11 +399,15 @@
 				""
 				"&7Dica: um livro e uma Gema de Source. Gemas aparecem em geodos de ametista e em blocos de Source espalhados por ruínas."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0A0000000000010F"
 			optional: true
 			rewards: [
 				{ id: "0A0000000000040F", type: "xp", xp: 15 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não leia tudo ainda"
 			tasks: [{
 				id: "0A0000000000020F"
@@ -377,8 +415,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Tomo Esfarrapado (opcional)"
-			x: 7.5d
-			y: 2.0d
+			x: 10.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0A0000000000010F"]
@@ -389,12 +427,15 @@
 				""
 				"&7Dica: Frutas de Source dão em arbustos roxos, e plantadas viram uma fonte infinita. As recompensas desta missão são justamente isso."
 			]
+			icon_scale: 0.8d
 			id: "0A00000000000110"
 			optional: true
 			rewards: [
 				{ id: "0A00000000000410", item: { count: 4, id: "ars_nouveau:sourceberry_bush" }, type: "item" }
 				{ id: "0A00000000000510", type: "xp", xp: 20 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A magia tem um preço"
 			tasks: [{
 				count: 4L
@@ -403,8 +444,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Gema de Source (opcional)"
-			x: 7.5d
-			y: 4.0d
+			x: 10.1d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0A00000000000110"]
@@ -415,12 +456,15 @@
 				""
 				"&7Dica: os glifos se aprendem na Mesa de Escriba. O Tomo explica; agora sim, leia."
 			]
+			icon_scale: 0.8d
 			id: "0A00000000000111"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000411", table_id: 720575940379279601L, type: "random" }
 				{ id: "0A00000000000511", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um livro, um gesto"
 			tasks: [{
 				id: "0A00000000000211"
@@ -428,8 +472,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Primeiro feitiço (opcional)"
-			x: 7.5d
-			y: 6.0d
+			x: 10.1d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0A00000000000101"]
@@ -440,11 +484,15 @@
 				""
 				"&7Dica: clique com o botão direito segurando a bússola para escolher o alvo."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0A00000000000112"
 			optional: true
 			rewards: [
 				{ id: "0A00000000000412", type: "xp", xp: 15 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Maior do que a clareira"
 			tasks: [{
 				id: "0A00000000000212"
@@ -452,8 +500,8 @@
 				type: "item"
 			}]
 			title: "[Mundo] Bússola do Explorador (opcional)"
-			x: -7.5d
-			y: 2.0d
+			x: 12.5d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0A00000000000112"]
@@ -464,12 +512,18 @@
 				""
 				"&7Dica: as masmorras de esqueletos, aranhas e zumbis contam como irmãs desta; qualquer uma serve para o treino."
 			]
+			icon: {
+				id: "minecraft:cracked_stone_bricks"
+			}
+			icon_scale: 0.8d
 			id: "0A00000000000113"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000413", table_id: 720575940379279601L, type: "random" }
 				{ id: "0A00000000000513", type: "xp", xp: 20 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não terminou bem para eles"
 			tasks: [
 				{
@@ -479,8 +533,8 @@
 				}
 			]
 			title: "[Mundo] Ruínas (opcional)"
-			x: -7.5d
-			y: 4.0d
+			x: 12.5d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0A00000000000113"]
@@ -491,12 +545,18 @@
 				""
 				"&7Dica: a Bússola da Natureza acha biomas. Vá de dia, vá rápido, e deixe um Obelisco ativado por perto para voltar depois, quando tiver EP para isso."
 			]
+			icon: {
+				id: "minecraft:dark_oak_sapling"
+			}
+			icon_scale: 0.8d
 			id: "0A00000000000114"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0A00000000000414", table_id: 720575940379279602L, type: "random" }
 				{ id: "0A00000000000514", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Onde os elfos não querem visita"
 			tasks: [{
 				biome: "tensura:ancient_forest"
@@ -504,8 +564,8 @@
 				type: "biome"
 			}]
 			title: "[Mundo] Floresta Antiga (opcional)"
-			x: -7.5d
-			y: 6.0d
+			x: 12.5d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0A00000000000101"]
@@ -514,15 +574,21 @@
 				""
 				"É o seu espelho. Tudo o que você é está nessa tela, e tudo o que você vai ser passa por ela. Abra, olhe em volta e marque esta missão."
 			]
+			icon: {
+				id: "minecraft:painting"
+			}
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0A00000000000115"
 			optional: true
 			rewards: [{ id: "0A00000000000415", type: "xp", xp: 10 }]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tecla K"
 			tasks: [{ id: "0A00000000000215", title: "Abri o painel", type: "checkmark" }]
 			title: "[Como funciona] O painel"
-			x: 10.5d
-			y: 9.0d
+			x: 15.57d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0A00000000000115"]
@@ -531,15 +597,20 @@
 				""
 				"Também há &eResistências&r (ganhas apanhando) e &eIntrínsecas&r (vêm com a raça). Tudo aparece no painel, aba de habilidades, com a barra de cada uma."
 			]
+			icon: {
+				id: "minecraft:book"
+			}
+			icon_scale: 0.8d
 			id: "0A00000000000116"
 			optional: true
 			rewards: [{ id: "0A00000000000416", type: "xp", xp: 10 }]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Comuns, Únicas, Supremas"
 			tasks: [{ id: "0A00000000000216", title: "Entendi as habilidades", type: "checkmark" }]
 			title: "[Como funciona] Habilidades"
-			x: 10.5d
-			y: 10.5d
+			x: 15.57d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0A00000000000116"]
@@ -550,15 +621,20 @@
 				""
 				"&7Dica: o Tensura mostra o EP de uma criatura quando você olha para ela com Percepção Mágica aprendida. Até lá, chute alto."
 			]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			icon_scale: 0.8d
 			id: "0A00000000000117"
 			optional: true
 			rewards: [{ id: "0A00000000000417", type: "xp", xp: 10 }]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quanto você existe"
 			tasks: [{ id: "0A00000000000217", title: "Entendi EP e ranks", type: "checkmark" }]
 			title: "[Como funciona] EP e ranks"
-			x: 10.5d
-			y: 12.0d
+			x: 15.57d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0A00000000000117"]
@@ -569,15 +645,20 @@
 				""
 				"&7Dica: a Prancheta mostra os pedidos dos cidadãos. Se alguém pede ferramenta, dê a ferramenta. Cidadão com fome não constrói."
 			]
+			icon: {
+				id: "minecraft:bell"
+			}
+			icon_scale: 0.8d
 			id: "0A00000000000119"
 			optional: true
 			rewards: [{ id: "0A00000000000419", type: "xp", xp: 10 }]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Cidadãos têm fome"
 			tasks: [{ id: "0A00000000000219", title: "Entendi a colônia", type: "checkmark" }]
 			title: "[Como funciona] A colônia"
-			x: 10.5d
-			y: 13.5d
+			x: 15.57d
+			y: 6.37d
 		}
 		{
 			dependencies: ["0A00000000000115", "0A00000000000116", "0A00000000000117", "0A00000000000119"]
@@ -597,13 +678,13 @@
 				{ existence: "MAX_EP", id: "0A0000000000051A", type: "tensura_ftb:existence_value", value: 300 }
 				{ id: "0A0000000000061A", type: "xp_levels", xp_levels: 30 }
 			]
-			shape: "pentagon"
-			size: 1.25d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Poucos chegam aqui"
 			tasks: [{ id: "0A0000000000021A", title: "Li tudo", type: "checkmark" }]
 			title: "[Como funciona] Você leu tudo"
-			x: 10.5d
-			y: 15.5d
+			x: 15.57d
+			y: 8.02d
 		}
 		{
 			dependencies: ["0A00000000000106", "0A00000000000107", "0A0000000000010A"]
@@ -617,6 +698,7 @@
 			icon: {
 				id: "minecolonies:blockhuttownhall"
 			}
+			hide_dependency_lines: true
 			id: "0A0000000000011B"
 			rewards: [
 				{ id: "0A0000000000041B", table_id: 720575940379279603L, type: "choice" }
@@ -625,7 +707,7 @@
 				{ id: "0A0000000000071B", type: "xp", xp: 50 }
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Declare"
 			tasks: [{
 				icon: {
@@ -636,9 +718,12 @@
 				type: "item"
 			}]
 			title: "【Marco】 O Primeiro Súdito e a Primeira Casa"
-			x: 0.0d
-			y: 12.0d
+			x: 19.04d
+			y: 1.97d
 		}
+	]
+	subtitle: [
+		"Os primeiros dias: raça, abrigo, o primeiro súdito e a primeira casa. Comece por aqui."
 	]
 	title: "Era 0 — Despertar"
 }

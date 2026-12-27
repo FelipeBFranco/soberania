@@ -7,7 +7,18 @@
 		id: "minecraft:name_tag"
 	}
 	id: "3100000000000000"
-	order_index: 20
+	images: [
+		{ alpha: 80, color: 0, height: 5.92d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.26d, x: 1.83d, y: 2.54d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.26d, x: 1.83d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fazer_suditos.png", order: 2, rotation: 0.0d, width: 3.08d, x: 1.62d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.92d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.33d, x: 8.05d, y: 2.54d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.33d, x: 8.05d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_racas_do_reino.png", order: 2, rotation: 0.0d, width: 3.25d, x: 5.74d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.92d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.73d, x: 14.91d, y: 2.54d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.73d, x: 14.91d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_do_monstro_ao_cidadao.png", order: 2, rotation: 0.0d, width: 4.92d, x: 14.86d, y: 0.36d }
+	]
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -21,6 +32,9 @@
 				"&7Dica: bata com arma fraca no fim da luta. Súdito morto não assina nada.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:name_tag"
+			}
 			id: "3100000001001000"
 			rewards: [
 				{
@@ -34,6 +48,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Existe etiqueta para isso"
 			tasks: [
 				{
@@ -43,8 +59,8 @@
 				}
 			]
 			title: "Quem se curva"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3100000001001000"]
@@ -55,6 +71,9 @@
 				""
 				"&7Dica: comece por Subjugar. Guarde o Dotar para quem vai ficar com você até o fim.&r"
 			]
+			icon: {
+				id: "minecraft:lead"
+			}
 			id: "3100000001002000"
 			rewards: [
 				{
@@ -77,8 +96,8 @@
 				}
 			]
 			title: "Subjugar, Evoluir ou Dotar"
-			x: 0.0d
-			y: 1.75d
+			x: 1.0d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3100000001001000"]
@@ -101,6 +120,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O primeiro da fila"
 			tasks: [
 				{
@@ -111,8 +131,8 @@
 				}
 			]
 			title: "Domador de Monstros"
-			x: 1.5d
-			y: 1.75d
+			x: 2.5d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3100000001003000"]
@@ -145,8 +165,8 @@
 				}
 			]
 			title: "Ele não é um slime mau"
-			x: 5.25d
-			y: 0.0d
+			x: 5.05d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3100000001004000"]
@@ -155,6 +175,7 @@
 				""
 				"O dono do núcleo tem mais de cinquenta mil EP e pula em cima de quem discorda. Volte aqui quando tiver exército."
 			]
+			icon_scale: 0.8d
 			id: "3100000001005000"
 			optional: true
 			rewards: [
@@ -175,6 +196,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Aumente o teto do estábulo"
 			tasks: [
 				{
@@ -185,8 +208,8 @@
 				}
 			]
 			title: "Cresça, meu filho"
-			x: 4.5d
-			y: 1.75d
+			x: 5.05d
+			y: 3.77d
 		}
 		{
 			dependencies: ["3100000001003000"]
@@ -217,7 +240,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Convença o líder e leve a alcateia"
 			tasks: [
 				{
@@ -228,8 +252,8 @@
 				}
 			]
 			title: "Ouçam-me, Lobos Temíveis"
-			x: 7.5d
-			y: 0.0d
+			x: 6.55d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3100000001003000"]
@@ -264,8 +288,8 @@
 				}
 			]
 			title: "A aldeia goblin"
-			x: 9.0d
-			y: 0.0d
+			x: 8.05d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3100000001003000"]
@@ -298,8 +322,8 @@
 				}
 			]
 			title: "Fome de deserto"
-			x: 10.5d
-			y: 0.0d
+			x: 9.55d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3100000001003000"]
@@ -332,8 +356,8 @@
 				}
 			]
 			title: "Orgulho de pântano"
-			x: 12.0d
-			y: 0.0d
+			x: 11.05d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3100000001004000" "3100000001006000" "3100000001007000" "3100000001008000" "3100000001009000"]
@@ -361,8 +385,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.5d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "Cinco povos, uma bandeira"
 			tasks: [
 				{
@@ -373,8 +397,8 @@
 				}
 			]
 			title: "&6Soberano dos Monstros&r"
-			x: 6.0d
-			y: 1.75d
+			x: 8.05d
+			y: 3.77d
 		}
 		{
 			dependencies: ["3100000001003000" "0B00000000000103"]
@@ -406,8 +430,8 @@
 				}
 			]
 			title: "Selo de Vassalagem"
-			x: 15.0d
-			y: 0.0d
+			x: 14.91d
+			y: 1.57d
 		}
 		{
 			dependencies: ["310000000100B000"]
@@ -449,9 +473,12 @@
 				}
 			]
 			title: "&6O juramento&r"
-			x: 15.0d
-			y: 1.75d
+			x: 14.91d
+			y: 3.22d
 		}
 	]
-	title: "Nomes e Súditos"
+	subtitle: [
+		"Nomear monstros, criar um séquito e levar gente para a colônia."
+	]
+	title: "Nomes e súditos — seu séquito"
 }

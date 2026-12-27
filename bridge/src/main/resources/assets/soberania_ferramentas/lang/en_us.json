@@ -1,4 +1,7 @@
 {
+  "item.soberania.paxel_de_stiflerita": "Stiflerite Paxel",
+  "item.soberania.paxel_de_velarita": "Velarite Paxel",
+  "item.soberania.paxel_de_soberanio": "Sovereignium Paxel",
   "soberania.poder.ligado": "on",
   "soberania.poder.desligado": "off",
   "soberania.poder.como_troca": "Sneak and right-click to change",

@@ -28,6 +28,7 @@ import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.component.Unbreakable;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -54,6 +55,9 @@ public final class TierContent {
     /** On a tool, one bit for each power its owner turned off: see {@link ToolMode}. */
     static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> OFF = COMPONENTS.register("poderes_desligados", () -> DataComponentType.<Integer>builder().persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT).build());
 
+    private static final DeferredRegister<RecipeSerializer<?>> RECIPES = DeferredRegister.create(Registries.RECIPE_SERIALIZER, NAMESPACE);
+    static final DeferredHolder<RecipeSerializer<?>, PaxelRecipe.Serializer> PAXEL_RECIPE = RECIPES.register("paxel", PaxelRecipe.Serializer::new);
+
     private static final Map<Item, RoyalMetal> TOOLS = new IdentityHashMap<>();
     static final Map<RoyalMetal, DeferredHolder<Block, Block>> ORES = new EnumMap<>(RoyalMetal.class);
     private static final Map<RoyalMetal, DeferredHolder<Item, Item>> INGOTS = new EnumMap<>(RoyalMetal.class);
@@ -76,6 +80,7 @@ public final class TierContent {
         MATERIALS.register(modBus);
         ATTACHMENTS.register(modBus);
         COMPONENTS.register(modBus);
+        RECIPES.register(modBus);
     }
 
     private static void add(RoyalMetal metal) {
@@ -98,6 +103,9 @@ public final class TierContent {
         tool("pa_de_" + name, metal, (tier, item) -> new ShovelItem(tier, item.attributes(ShovelItem.createAttributes(tier, 1.5F, -3.0F))));
         // A hoe hits for one, whatever it is made of.
         tool("enxada_de_" + name, metal, (tier, item) -> new HoeItem(tier, item.attributes(HoeItem.createAttributes(tier, -metal.tool.damage(), 0))));
+
+        // As strong as the axe, which is the strongest of the three it is made of.
+        tool("paxel_de_" + name, metal, (tier, item) -> new ManyTool(false, tier, TagKey.create(Registries.BLOCK, id("mineable/paxel")), item.attributes(AxeItem.createAttributes(tier, 5, -3.0F))));
 
         RoyalMetal.Armor armor = metal.armor;
         DeferredHolder<ArmorMaterial, ArmorMaterial> material = MATERIALS.register(name, () -> {

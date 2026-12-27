@@ -26,14 +26,14 @@ def malha(nome, partes, tam):
 
 def vistas(nome):
     """A origem da malha é a mão. O punho fica no mesmo lugar e no mesmo ângulo da espada comum, só o tamanho muda."""
-    espada = nome.startswith('espada'); meio = 12.5 if espada else 9.5
+    espada = nome.startswith('espada'); meio = 12.5 if espada else 11.5 if nome.startswith('paxel') else 9.5
     def mao(gira, desloca, comum, escala, meu_giro):
         # onde o punho da espada comum (3, 3 no desenho) cai depois do giro dela
         R = rot('x', gira[0]) @ rot('y', gira[1]) @ rot('z', gira[2]); punho = R @ (np.array([-5, -5, 0.]) * comum)
         return {'rotation': meu_giro, 'translation': [round(float(a), 3) for a in np.array(desloca) + punho], 'scale': [escala] * 3}
     def centro(giro, desloca, escala):
         R = rot('x', giro[0]) @ rot('y', giro[1]) @ rot('z', giro[2]); return {'rotation': giro, 'translation': [round(float(a), 3) for a in np.array(desloca) - R @ (np.array([0, meio, 0.]) * escala)], 'scale': [escala] * 3}
-    t, p = (.70, .44) if espada else (.72, .47)
+    t, p = (.70, .44) if espada else (.70, .42) if nome.startswith('paxel') else (.72, .47)
     # A vista da esquerda é espelhada pelo jogo: vale o deslocamento já no lado direito.
     return {'thirdperson_righthand': mao((0, -90, 55), (0, 4, .5), .85, t, [0, -90, 10]), 'thirdperson_lefthand': mao((0, -90, 55), (0, 4, .5), .85, t, [0, 90, -10]),
             'firstperson_righthand': mao((0, -90, 25), (1.6, 3.6, -.6), .68, p, [0, -90, -20]), 'firstperson_lefthand': mao((0, -90, 25), (1.6, 3.6, -.6), .68, p, [0, 90, 20]),

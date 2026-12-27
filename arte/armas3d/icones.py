@@ -106,6 +106,22 @@ def _pa(C, metal, x, y):
     return _cabo(C, s, d, 3)
 
 
+def _paxel(C, metal, x, y):
+    s, d = x - y, x + y - 15; r = abs(d); q = abs(s - 1); meia = 1.6 - .8 * (d + 2)
+    if 7 <= s <= 13 and r <= (2 if 8 <= s <= 10 else 1 if s in (7, 11, 12) else 0): return C[6] if d == 0 and s < 12 else C[0] if d < 0 or s == 13 else C[2] if metal != 'stiflerita' else C[1]
+    if -7 <= d <= -2 and q <= meia:
+        if metal == 'velarita' and q == 2 and d > -6: return C[3]
+        if d <= -6 or q + 2 > meia and d <= -4: return C[0] if s >= 1 else C[1]
+        if metal == 'stiflerita' and d == -2: return C[4] if s > 1 else C[5]
+        if q == 0 or metal == 'stiflerita' and q == 2 and d == -4: return C[6] if d < -3 else C[7]
+        return C[4] if metal == 'soberanio' and d == -3 else C[2] if s > 1 else C[3]
+    if -1 <= s <= 5 and r <= 1: return (C[6] if d <= 0 else C[7]) if 1 <= s <= 3 else C[4] if d < 0 else C[5]
+    # o bico desce para a direita
+    alto = {2: 3, 3: 3, 4: 3, 5: 2, 6: 1, 7: 0, 8: -2}.get(d)
+    if alto is not None and alto - (2 if d < 7 else 1) <= s <= alto: return C[4] if metal == 'soberanio' and s == alto else C[5] if metal == 'stiflerita' and d == 4 else C[0] if s == alto else C[6] if s == alto - 1 and d < 7 else C[3]
+    return _cabo(C, s, d, 1)
+
+
 def _cetro(C, metal, x, y):
     s, d = x - y, x + y - 15; r = abs(d)
     if 4 <= s <= 13 and r <= (1 if 6 <= s <= 11 else 0): return 'f8ecff' if d < 0 or s >= 12 else C[6] if d == 0 else C[7]
@@ -115,7 +131,7 @@ def _cetro(C, metal, x, y):
     return _cabo(C, s, d, 1)
 
 
-DESENHO = {'picareta': _picareta, 'machado': _machado, 'pa': _pa, 'enxada': _enxada, 'cetro': _cetro}
+DESENHO = {'picareta': _picareta, 'machado': _machado, 'pa': _pa, 'enxada': _enxada, 'paxel': _paxel, 'cetro': _cetro}
 
 
 def icone(nome):

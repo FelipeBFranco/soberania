@@ -17,7 +17,7 @@ import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 
-/** Hands the sixteen weapons and tools of the kingdom's metals over to {@link ToolRenderer}. */
+/** Hands the weapons and tools of the kingdom's metals over to {@link ToolRenderer}. */
 @EventBusSubscriber(modid = SoberaniaBridge.MOD_ID, value = Dist.CLIENT)
 public final class ToolSetup {
     private static final String NAMESPACE = "soberania";
@@ -28,7 +28,7 @@ public final class ToolSetup {
     private static List<String> names() {
         List<String> names = new ArrayList<>(List.of("cetro_da_coroa"));
         for (String metal : List.of("stiflerita", "velarita", "soberanio"))
-            for (String tool : List.of("espada", "picareta", "machado", "pa", "enxada")) names.add(tool + "_de_" + metal);
+            for (String tool : List.of("espada", "picareta", "machado", "pa", "enxada", "paxel")) names.add(tool + "_de_" + metal);
         return names;
     }
 

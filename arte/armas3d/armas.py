@@ -28,7 +28,7 @@ MATERIAIS = {
     'couro': M.couro, 'brasa': M.fogo(B, .48, forca=.7, luz_=.7), 'brasa_viva': M.fogo(B, .58, forca=.4, luz_=.6),
     **{f'chapa_{n}': M.rachado(M.metal(G, .40, veio=(.9, .22, .9), forca=.2, risco=.07, semente=21), q) for n, q in (('machado', FENDAS_MACHADO), ('pa', FENDAS_PA), ('pico', FENDAS_PICO))},
     # Velarita
-    'veia_machado': M.cristal(veia=VEIAS_MACHADO), 'veia_pico': M.cristal(veia=VEIAS_PICO),
+    'veia_machado': M.cristal(veia=VEIAS_MACHADO), 'veia_pico': M.cristal(veia=VEIAS_PICO), 'veia_reta': M.cristal(veia=[((0, 18), (0, 30), .3, .02)]),
     'cristal': M.cristal(), 'cristal_veia': M.cristal(veia=VEIAS), 'cristal_claro': M.cristal(claro=.13, luz_=.2), 'fratura': M.gema(M.CIANO, .7), 'energia': M.fogo(M.CIANO, .7, forca=.4, luz_=.6, semente=17),
     'prata': M.metal(M.PRATA, .55, semente=41), 'prata_escura': M.metal(M.PRATA, .28, semente=41), 'cabo_indigo': M.enrolado(M.INDIGO, M.PRATA), 'ciano': M.gema(M.CIANO),
     # Soberânio
@@ -374,6 +374,63 @@ def enxada_de_soberanio():
     return [c, a, b, halo(9.6, 3.0)]
 
 
+# --- paxel: uma alabarda. O machado de um lado, o bico da picareta do outro e a pá na ponta, em volta do mesmo miolo. ---
+def ponta_de_pa(y, w, alto, t=.95):
+    """Metade esquerda da pá que coroa o paxel, da base para a ponta."""
+    return [(y, -w * .62, -w * .45, -.6, -.4, t), (y + alto * .22, -w, -w * .66, -.55, -.35, t), (y + alto * .58, -w * .92, -w * .6, -.7, -.5, t * .9), (y + alto, -.3, -.22, -.1, -.05, .2)]
+
+
+def paxel_de_stiflerita():
+    c = base_stiflerita(); bloco_da_forja(c, 16.5, 4.2, 5.6)
+    m = lambda l, t: {1: 'gume', 2: 'gume', 3: 'gume', 5: 'grafite_escuro', -1: 'grafite_escuro', -2: 'grafite_escuro'}.get(l, 'chapa_machado')
+    miolo = Parte('miolo'); chapa(miolo, [(1.8, 16.0, 17.0, .8), (6, 15.9, 17.1, .7), (10.0, 16.0, 17.0, .4)], 'brasa')
+    barra(miolo, [(1.9, 17.0, .7, .75), (5.2, 16.8, .8, .75), (8.4, 15.2, .65, .75), (11.2, 12.2, .2, .75)], 'brasa')
+    miolo.lamina([(19.4, -.8, -.6, .6, .8, .42), (25.6, -.7, -.5, .5, .7, .42), (28, -.2, -.1, .1, .2, .2)], 'brasa')
+    cima = Parte('cima', (0, 16.5, 0), abre=(-.2, .5, 0)); crescente(cima, [(17.1, 1.9, 7.8, 10.4, 1.35), (19.0, 2.6, 7.7, 10.2, 1.3), (21.2, 4.9, 7.4, 9.2, 1.0), (23.6, 6.5, 6.8, 7.1, .3)], m)
+    baixo = Parte('baixo', (0, 16.5, 0), abre=(-.2, -.5, 0)); crescente(baixo, [(8.2, 6.2, 6.5, 6.8, .3), (11.0, 4.6, 7.4, 9.2, 1.0), (13.8, 2.3, 7.7, 10.3, 1.3), (15.9, 1.9, 7.8, 10.4, 1.35)], m)
+    c.caixa((-3.9, 16.5, 0), (1.4, 8.4, 3.4), 'ouro_velho')
+    arco_ = lambda d: [(1.9, 17.0 + d), (5.2, 16.8 + d), (8.4, 15.2 + d * .9), (11.2, 12.2 + d * .5)]
+    a = Parte('bico', (2, 17, 0), abre=(.1, .4, 0)); barra(a, [(x, y, h, e) for (x, y), h, e in zip(arco_(1.35), (.95, 1.0, .85, .3), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 or l == 0 else 'chapa_pico')
+    b = Parte('bico_baixo', (2, 17, 0), abre=(.1, -.3, 0)); barra(b, [(x, y, h, e) for (x, y), h, e in zip(arco_(-1.35), (.8, .85, .7, .25), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 else 'chapa_pico')
+    barra(c, [(5.1, 14.0, .8, 1.75), (5.5, 19.2, .8, 1.75)], 'ouro_velho')
+    lado = lambda l, t: {0: 'gume', 4: 'gume', 7: 'gume', 1: 'chapa_pa', 5: 'chapa_pa', -1: 'grafite', -2: 'gume'}.get(l, 'grafite_escuro')
+    e = Parte('pa_esquerda', (0, 19, 0), abre=(-.35, .2, 0)); e.lamina(ponta_de_pa(19.4, 3.3, 10.4), lado, fio=.15)
+    for s in (-1, 1): c.caixa((0, 21.0, s * 1.05), (5.4, 1.1, .5), 'ouro_velho')
+    return [c, miolo, cima, baixo, a, b, e, e.espelho('pa_direita', abre=(.35, .2, 0))]
+
+
+def paxel_de_velarita():
+    f = base_velarita(); garra(f[0], 14.8); f.append(nucleo(16.2))
+    m = lambda l, t: {1: 'cristal_claro', 2: 'cristal_claro', 3: 'cristal_claro', 5: 'fratura', -1: 'fratura', -2: 'fratura'}.get(l, 'veia_machado')
+    for i, (c, ab) in enumerate((([(7.6, 6.2, 6.5, 6.8, .2), (10.4, 4.4, 7.2, 9.2, .9), (13.6, 2.8, 7.6, 10.4, 1.2, .1)], (-.8, -.8, 0)), ([(14.6, 2.7, 7.7, 10.7, 1.2, .1), (17.6, 2.7, 7.7, 10.7, 1.2, -.1)], (-1.5, 0, 0)), ([(18.6, 2.8, 7.6, 10.4, 1.2, -.1), (21.4, 4.6, 7.2, 9.2, .9), (24.2, 6.2, 6.5, 6.8, .2)], (-.8, .8, 0)))):
+        p = Parte(f'gume{i}', (-6, 16, 0), boia=((-.16, 0, 0), 90, .2 * i), abre=ab); crescente(p, c, m); f.append(p)
+    pts = [(x, y - .6, h, e) for (x, y), h, e in zip(ARCO_PICO, (1.4, 1.75, 1.85, 1.6, 1.1, .04), (1.0, 1.25, 1.3, 1.1, .8, .04))]
+    for i, (a, b, c0, c1) in enumerate(((0, .45, 0, .035), (.5, 1, .035, 0))): f.append(arco(f'bico{i}', pts, a, b, c0, c1, FACES_ARCO, boia=((0, .14 * i + .04, 0), 90, -.12 * i), abre=(.2 + .8 * i, .1 - .3 * i, 0)))
+    face = lambda l, t: {-1: 'fratura', -2: 'fratura', 1: 'veia_reta', 5: 'veia_reta', 2: 'cristal', 6: 'cristal'}.get(l, 'cristal_claro')
+    p = Parte('pa', (0, 21, 0), boia=((0, .25, 0), 90, .5), abre=(0, 1.3, 0)); p.lamina([(20.0, -.9, -.4, .4, .9, .7, 0), (22.0, -2.9, -1.1, 1.1, 2.9, 1.1, 0), (25.2, -2.7, -1.0, 1.0, 2.7, 1.0, 0), (30.4, -.08, -.03, .03, .08, .08, 0)], face); f.append(p)
+    return f
+
+
+def paxel_de_soberanio():
+    c = base_soberanio(); sol(c, 16.4)
+    a = Parte('lamina', (-1.8, 16.4, 0), abre=(-.6, 0, 0))
+    crescente(a, [(7.2, 5.8, 6.0, 6.2, .15), (9.8, 5.2, 7.2, 9.0, .8), (12.4, 3.6, 7.7, 10.1, .95), (15.0, 1.6, 7.9, 10.6, 1.0), (16.4, 1.6, 8.0, 10.8, 1.0), (17.8, 1.6, 7.9, 10.6, 1.0), (20.4, 3.6, 7.7, 10.1, .95), (23.0, 5.2, 7.2, 9.0, .8), (25.6, 5.8, 6.0, 6.2, .15)],
+              lambda l, t: {1: 'marfim_fio', 2: 'marfim_fio', 3: 'marfim_fio', 5: 'ouro_claro'}.get(l, 'marfim_lamina'))
+    for s in (1, -1):
+        a.liga([[(-x, y0, s * z), (-x, y1, s * z), (-x, y1, s * .4), (-x, y0, s * .4)] for x, y0, y1, z in ((2, 15.8, 17.0, 1.45), (6.0, 15.9, 16.9, 1.4), (7.9, 16.35, 16.45, 1.1))], 'luz_violeta')
+        for u in (1, -1): a.liga([[(-x, 16.4 + u * y0, s * z), (-x, 16.4 + u * y1, s * z), (-x, 16.4 + u * y1, s * .4), (-x, 16.4 + u * y0, s * .4)] for x, y0, y1, z in ((2, 1.2, 2.1, 1.35), (4.3, 2.2, 3.2, 1.3), (6.1, 4.6, 5.7, 1.2), (6.4, 7.6, 7.8, .9))], 'ouro')
+    b = Parte('asa_d', (1.8, 16.4, 0), vira=('z', 1.0, 8, 110))
+    barra(b, [(1.6, 16.8, 1.3, .95), (5.2, 17.1, 1.2, .85), (8.8, 15.5, .9, .65), (12.2, 11.6, .06, .06)], lambda l, t: 'marfim_gume' if t == 2 else 'marfim')
+    barra(b, [(1.6, 18.2, .5, 1.3), (5.5, 18.5, .5, 1.2), (9.5, 16.6, .45, .95), (12.8, 11.7, .06, .06)], 'ouro_claro')
+    for z in (1, -1): b.liga([[(x, y - h, z * e), (x, y + h, z * e), (x, y + h, z * .3), (x, y - h, z * .3)] for x, y, h, e in ((2.2, 16.8, .4, 1.2), (5.4, 17.0, .38, 1.1), (8.8, 15.4, .25, .85), (10.4, 13.7, .05, .5))], 'luz_violeta')
+    pena(b, 1, (1.8, 15.0), (6.6, 12.6), 1.2, .55)
+    coroa(c, 18.2, 1.6, 6, 2.2)
+    l = Parte('pa', (0, 19, 0), abre=(0, .8, 0)); face = lambda q, t: {1: 'marfim_lamina', 5: 'marfim_lamina', -1: 'ouro', 3: 'ouro', 7: 'ouro'}.get(q, 'marfim_fio')
+    l.lamina(fatia([(18.8, -1.3, -.7, .7, 1.3, .8), (21.4, -3.0, -1.7, 1.7, 3.0, .85), (25.4, -2.9, -1.6, 1.6, 2.9, .75), (30.6, -.1, -.05, .05, .1, .08)], 2.4), face, fio=.3)
+    for s in (1, -1): l.liga([[(-w, y, s * z), (w, y, s * z), (w, y, s * .4), (-w, y, s * .4)] for y, w, z in ((19.4, .45, 1.15), (25.0, .38, 1.05), (28.4, .05, .7))], 'luz_violeta')
+    return [c, a, b, l, halo(9.2, 3.0)]
+
+
 def cetro_da_coroa():
     """Uma coroa na ponta de um cetro: cinco pontas, cinco ferramentas, em volta do cristal da liga, que flutua no meio."""
     c = Parte('cabo'); haste(c, 14.0, 'marfim', 'cabo_real', 'ouro', base=-6.5, nos=(8.2,)); c.torno([(-9.4, .2), (-8.3, 1.1), (-7.0, 1.1)], 8, 'violeta')
@@ -403,4 +460,4 @@ def _clareia(faz):
 
 
 # As três espadas foram aprovadas pelo Felipe em 27/12: forma e cor não mudam.
-ARMAS = {n: globals()[n] if n.startswith('espada') else _clareia(globals()[n]) for n in [f'{f}_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio') for f in FERRAMENTAS] + ['cetro_da_coroa']}
+ARMAS = {n: globals()[n] if n.startswith('espada') else _clareia(globals()[n]) for n in [f'{f}_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio') for f in FERRAMENTAS] + [f'paxel_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio')] + ['cetro_da_coroa']}

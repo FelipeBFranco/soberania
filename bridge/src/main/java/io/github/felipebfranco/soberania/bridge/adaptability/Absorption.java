@@ -304,8 +304,18 @@ public final class Absorption {
     }
 
     /** The cut Tensura gives to every creature does not hold for whoever absorbed. To have one, use the limits in the config. */
-    public static double pastTheCut(AttributeInstance instance, double value, double cut) {
-        return CUT_BY_TENSURA.contains(instance.getAttribute()) && instance.hasModifier(MODIFIER) ? AbsorbRules.past(value, cut) : cut;
+    public static double pastTheCut(AttributeInstance instance, double value) {
+        if (!CUT_BY_TENSURA.contains(instance.getAttribute()) || !instance.hasModifier(MODIFIER)
+            || value < instance.getAttribute().value().sanitizeValue(Double.MAX_VALUE)) return value;
+        double added = instance.getBaseValue(), share = 1, times = 1;
+        for (AttributeModifier modifier : instance.getModifiers()) {
+            switch (modifier.operation()) {
+                case ADD_VALUE -> added += modifier.amount();
+                case ADD_MULTIPLIED_BASE -> share += modifier.amount();
+                case ADD_MULTIPLIED_TOTAL -> times *= 1 + modifier.amount();
+            }
+        }
+        return AbsorbRules.past(added * share * times, value);
     }
 
     private static double absorbed(LivingEntity entity, Holder<Attribute> attribute) {

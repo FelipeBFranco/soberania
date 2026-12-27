@@ -29,6 +29,7 @@
     "BarrierDispatcherMixin",
     "EntityRenderDispatcherMixin",
     "GameRendererMixin",
+    "LearnCatalogueMixin",
     "MapUploadMixin",
     "OverlayHandlerAccessor",
     "PlayerRendererMixin",

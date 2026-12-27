@@ -39,3 +39,8 @@
 61-guarda-de-perto olho 122.5 18.5 113 122.5 17.8 108 60 1000 1000
 62-guardas-no-portao-sul olho 128.5 9 341 128.5 11 320 75 1600 1000
 63-praca-vista-do-castelo olho 128.5 30 105 128.5 14 220 85 1600 1000
+64-engrenagem-de-frente olho 128.5 8.9 249.5 128.5 13.6 229 74 1200 1100
+65-engrenagem-de-perto olho 124.5 9.3 241.5 129 13 229 86 1300 1050
+66-engrenagem-da-avenida-sul olho 128.5 8.7 286 128.5 23 200 72 1400 900
+67-engrenagem-a-noite olho 128.5 8.9 249.5 128.5 13.6 229 78 1200 1100 noite
+68-engrenagem-de-onde-se-nasce olho 128.5 8.7 208.5 128.5 13 232 80 1300 900

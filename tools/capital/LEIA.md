@@ -4,7 +4,7 @@ A sede da Tecnocracia Stifler: cidade murada de 257×337, montada só por este c
 
 ## Arquivos
 - `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais que flutuam de propósito.
-- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `edificios.py`: os outros prédios.
+- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `monumento.py`: a Engrenagem das Duas Metades, no sul da praça. `edificios.py`: os outros prédios.
 - `conferir_capital.py capital.schem --registro … --mods … [--cliente …]`: valida sem abrir o jogo; sai com código 1 se reprovar.
 - `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta] [--rei skin.png]`. Com `--skins` os moradores aparecem nos postos, parados, com as mesmas contas de pose do jogo; `--rei` é a skin de quem faz o imperador, que no jogo vem da conta escrita no `rei.json`. `fuzil` no lugar do schem desenha só o Fuzil Arcano, e `arma`, só a arma do imperador, de perfil; `--tique n` escolhe o momento da animação dela. Precisa do Java 21.
 - `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
@@ -20,6 +20,9 @@ Python 3 puro (testado no 3.12).
 - Cidadela: 205 de frente, terraço 10 acima da rua, ponta do cristal 150 acima da rua. A rua não pode passar de y 166, senão o castelo bate no teto do mundo; o `CapitalSite` recusa terreno mais alto.
 - **A coluna do centro da praça tem de ficar sem nada em cima:** o jogo põe quem renasce no bloco mais alto dela.
 - Da praça ao limite norte, com os 64 blocos de proteção, dá 272: aquém dos 300 que as missões pedem de distância.
+
+## Engrenagem das Duas Metades
+No sul da praça, sobre a avenida (eixo em x 128, z 229): uma roda dentada em pé, meio enterrada, com 25 de largura, 18 acima da rua (contando os brotos de cristal) e passagem de 9 livres por dentro. Metade oeste de cobre e latão, metade leste de cristal, como as alas da cidadela. No alto, a costura acesa e a engrenagem da casa; no vão, as luzes nos raios da Roda do Dharma. Sem letras e sem figura humana. As medidas estão no começo do `monumento.py`: a roda é vazada, baixa e com um vão entre dentes no alto para deixar ver o portal, o relógio e as torres do castelo. Aumentar `EIXO` ou pôr um dente no alto tapa o relógio.
 
 ## Como ela entra no mundo
 O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.

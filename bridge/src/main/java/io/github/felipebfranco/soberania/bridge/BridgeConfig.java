@@ -78,6 +78,10 @@ public final class BridgeConfig {
         .comment("Quantos chunks por tique recebem os veios. Os outros esperam a vez.")
         .defineInRange("metais.chunks_por_tique", 4, 1, 64);
 
+    public static final ModConfigSpec.BooleanValue METAL_MOTION = BUILDER
+        .comment("Só na tela de quem joga: as armas e as armaduras dos metais do reino se mexem e a luz delas pulsa. Desligado, ficam paradas, com a luz acesa.")
+        .define("metais.animacoes", true);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private BridgeConfig() {}

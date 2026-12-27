@@ -29,6 +29,14 @@ public final class FreeLearning {
         return BridgeConfig.LEARN_FOR_FREE.get();
     }
 
+    /**
+     * An endless price is how a mod says that an ability cannot be had this way. Endless times nothing is not a number, which no comparison
+     * refuses, and it would be written over the magicules of whoever learned it.
+     */
+    public static double price(double worked) {
+        return Double.isNaN(worked) ? Double.POSITIVE_INFINITY : worked;
+    }
+
     /** The rules are saved with the world, so the worlds that already exist need it too. */
     @SubscribeEvent
     public static void onServerStarted(ServerStartedEvent event) {

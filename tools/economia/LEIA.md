@@ -27,7 +27,7 @@ Item barato: junte unidades até o preço dar moeda inteira (trigo a 0,04 vira 6
 
 # Baús das masmorras
 
-O pack **soma** recompensa ao que cada mod já põe no baú; nada foi tirado, menos a enxurrada de sementes do Herbs and Harvest. Tudo é dado (`data/soberania/loot_table/baus` e `loot_modifiers/baus` do datapack `soberania-data`), gerado de `baus.toml`: não edite os JSON à mão.
+O pack **soma** recompensa ao que cada mod já põe no baú; e tira só o lixo (abaixo). Tudo é dado (`data/soberania/loot_table/baus` e `loot_modifiers/baus` do datapack `soberania-data`), gerado de `baus.toml`: não edite os JSON à mão.
 
 | Faixa | Lugares | Soma média por baú |
 |---|---|---|
@@ -42,3 +42,15 @@ O pack **soma** recompensa ao que cada mod já põe no baú; nada foi tirado, me
 - **Fora de propósito**: cofres de provação (o pack os deixa repetir e virariam fazenda), geradores, vasos, casas de vila e o Templo do Okami.
 - **Medir**: `economia simular 2000` no servidor de teste, antes e depois, e `comparar.py`.
 - **Baú que transborda**: o jogo joga fora o que passa de 27 pilhas. Os que já vinham quase cheios estão em `[enxutos]` e ganham menos pilhas, mais valiosas. Os de `[herda]` já copiam o baú do jogo base (Repurposed Structures) e não recebem de novo. A coluna `transborda` da medição mostra quem precisa entrar nessas listas.
+
+# Lixo dos baús
+
+Carne podre, sementes e mudas comuns, folha, flor, pedra, graveto, tigela, garrafa vazia e equipamento fraco sem encanto **não saem mais de baú nenhum**, de mod nenhum. A régua: alguém guardaria isto no baú de casa? Na dúvida, fica (teia, linha, osso, pólvora, pérola, papel e livro ficam).
+
+- **A lista** está em `[lixo]` de `baus.toml` e aceita `#etiqueta`. Por causa de `#c:seeds`, `#minecraft:saplings` e parecidas, mod novo já entra filtrado. Semente ou muda que serve a magia, máquina ou missão: ponha em `guarda`.
+- **Colheita crua** (trigo, batata, cenoura) fica em despensa e casa, e sai da faixa 2 em diante (`da_faixa_2`).
+- **Como funciona**: o bridge (`loot/ChestCleaner`) age quando um recipiente é enchido por uma tabela, depois de todos os modificadores de saque. Bicho, pesca, bloco quebrado, ejetor e vaso não passam por ali. O baú com itens escritos no arquivo da estrutura é limpo uma vez, quando o arquivo é lido.
+- **O que entra no lugar**: uma pilha do tema e da faixa (`soberania:baus/troca/*`), até `trocas` por baú, cada uma valendo `troca_vale` da faixa. O resto do lixo só sai, o que dá folga a baú que transborda. Baú sem faixa usa o tema `geral`.
+- **Semente que só existia em baú** (48 do Herbs and Harvest): o Mercado do Farming for Blockheads vende, a 1 esmeralda (`so_no_mercado`).
+- **Desligar**: apague `data/soberania/limpeza_de_baus/padrao.json`.
+- **Ver de verdade**: `economia gerar <estruturas>` ergue estruturas num mundo plano de teste; `economia abrir 6` abre até 6 baús de cada uma pelo Lootr e escreve o que veio em `abertos.jsonl`.

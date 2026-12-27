@@ -11,6 +11,20 @@ for n in (1, 2, 3, 4): print(linha(f'faixa {n}', [i for i in ok if F[i][1] == n]
 g = collections.defaultdict(list)
 for i in ok: g[(F[i][0], F[i][1])].append(i)
 for k in sorted(g): print(linha(f'{k[0]} {k[1]}', g[k]))
+# Lixo: que parte das pilhas não presta. Baú sem faixa = vila, casa e o que ainda não tem linha em baus.toml
+if all('lixo_pilhas' in B[i] for i in ok):
+    grupos = {**{f'faixa {n}': [i for i in ok if F[i][1] == n] for n in (1, 2, 3, 4)}, 'sem faixa': [i for i in A if i in B and i not in F and 'erro' not in A[i] and 'erro' not in B[i]]}
+    grupos['todos'] = sum(grupos.values(), [])
+    print('\n| | baús | pilhas que são lixo | baús com algum lixo | pilhas por baú | baú vazio | passam de 27 pilhas |\n|---|---|---|---|---|---|---|')
+    for nome, ids in grupos.items():
+        if not ids: continue
+        parte = lambda S: sum(S[i].get('lixo_pilhas', 0) for i in ids) / max(1e-9, sum(S[i]['pilhas'] for i in ids)); med = lambda S, k: st.mean(S[i].get(k, 0) for i in ids)
+        print(f'| {nome} | {len(ids)} | ' + ' | '.join(f'{f(A)} → {f(B)}' for f in (lambda S: f'{parte(S):.1%}', lambda S: f"{med(S, 'lixo_baus'):.0%}", lambda S: f"{med(S, 'pilhas'):.1f}", lambda S: f"{med(S, 'vazios'):.2%}", lambda S: f"{med(S, 'transborda'):.1%}")) + ' |')
+    todos = grupos['todos']
+    print('ainda com lixo:', [(i, B[i]['lixo_pilhas']) for i in todos if B[i]['lixo_pilhas'] > 0][:20])
+    print('mais vazios que antes:', [(i, A[i]['vazios'], B[i]['vazios']) for i in todos if B[i]['vazios'] > A[i]['vazios'] + .005][:20])
+    print('mais sujos antes:', [(i, f"{A[i]['lixo_pilhas'] / A[i]['pilhas']:.0%}") for i in sorted((i for i in todos if A[i]['pilhas'] > 1), key=lambda i: -A[i]['lixo_pilhas'] / A[i]['pilhas'])[:15]])
+    print('mediana fora de 10%:', [(i, A[i]['mediana'], B[i]['mediana']) for i in ok if abs(B[i]['mediana'] - A[i]['mediana']) > .1 * max(A[i]['mediana'], 20)][:40])
 print('\ntransbordam (mais de 27 pilhas) em mais de 1 a cada 10:', [(i, A[i].get('transborda'), B[i]['transborda']) for i in ok if B[i].get('transborda', 0) > .1])
 tem = lambda S, i, r: 1 - math.prod(1 - a[0] for x, a in S[i]['itens'].items() if re.search(r, x))
 for nome, r in (('relíquia (Artifacts, Relics, Reliquary)', '^(artifacts|relics|reliquary):'), ('ósmio', 'osmium'), ('minério ou metal de mod', '^(?!minecraft:).*(ingot|raw_|_ore)'), ('item do Tensura', '^tensura:'), ('equipamento com afixo', '#(common|uncommon|rare|epic|mythic)')):

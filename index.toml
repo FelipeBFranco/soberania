@@ -8679,6 +8679,11 @@ hash = "0dff5fd8c8190c5ad5ea4e587459bf1a8de270098dc8d27d4265c94208af64d4"
 metafile = true
 
 [[files]]
+file = "mods/soberania-companheiros.pw.toml"
+hash = "d9b2d1ca0390a6a4cf767c58e1d0f184cc35f5def219e063f9403cc299d38073"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "6ab228a1fa98348b7444c0715e4db592414d2102e441671ac5e79066596a912c"
 metafile = true

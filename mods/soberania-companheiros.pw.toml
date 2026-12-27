@@ -1,0 +1,8 @@
+name = "Soberania Companheiros"
+filename = "soberania_companheiros-0.5.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/FelipeBFranco/soberania/releases/download/companheiros-v0.5.2/soberania_companheiros-0.5.2.jar"
+hash-format = "sha256"
+hash = "d0611e6b7f10071b94fb6eb57bb09d2f23888570c21fd58f5d7fd7d597eb68f2"

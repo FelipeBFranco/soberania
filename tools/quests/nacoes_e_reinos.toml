@@ -1,0 +1,174 @@
+titulo = "Nações e Reinos"
+grupo = "pilares"
+icone = "minecraft:red_banner"
+ordem = 9
+prefixo = "58"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# Tudo opcional: o mundo das nações anda sozinho. O jogo não avisa o livro quando um tratado é assinado, por isso quase tudo aqui é de marcar.
+# As regras completas estão no Livro da Soberania, em Império e nações (tools/gerar_livro.py).
+
+[[q]]
+nome = "bandeiras"
+ramo = "Vizinhos"
+titulo = "Três bandeiras"
+sub = "Nenhuma delas perguntou se você queria vizinho"
+texto = [
+  "Além da Tecnocracia, três nações dividem este mundo: o &bConcílio de Velaris&r, de magos; os &bClãs de Drakmor&r, de bárbaros; e a &bLiga de Ouro de Sarvessa&r, de mercadores.",
+  "",
+  "Digite &e/soberania mundo&r. A tela mostra o humor de cada uma com você, o que produz, o que falta e quanto vale a moeda dela. As notícias chegam no chat como &b[Mundo]&r.",
+  "",
+  "&7Dica: elas brigam e enriquecem com você ou sem você. Leia a crônica antes de escolher um lado.&r",
+]
+depende = ["era0:porta"]
+tarefas = ["marcar Vi as nações"]
+premios = ["xp 25", "item minecraft:paper 8"]
+forma = "gear"
+opcional = true
+
+[[q]]
+nome = "emissario"
+ramo = "Vizinhos"
+titulo = "Visita na Prefeitura"
+sub = "Três dias, e ele conta"
+texto = [
+  "No dia seguinte à fundação da colônia, a nação mais próxima manda um &bemissário&r até a Prefeitura. Ele propõe comércio, aliança, tributo ou paz.",
+  "",
+  "Clique nele e responda. Só o &edono&r e os &eoficiais&r podem. Sem resposta em três dias ele vai embora, e a corte dele fica ofendida.",
+  "",
+  "&7Dica: cabem duas alianças, e aliar-se a uma nação incomoda as inimigas dela.&r",
+]
+depende = ["bandeiras"]
+tarefas = ["marcar Respondi a um emissário"]
+premios = ["xp 30", "item tensura:bronze_coin 6"]
+icone = "minecraft:writable_book"
+opcional = true
+
+[[q]]
+nome = "carga"
+ramo = "Vizinhos"
+titulo = "Primeira carga"
+sub = "Sessenta e quatro de boa vontade"
+texto = [
+  "Com tratado de comércio, o emissário fica. Mande &e64&r do que falta na terra dele e receba na &bmoeda de lá&r. Ou encomende 64 do que eles fazem.",
+  "",
+  "Um caravaneiro com duas lhamas vem buscar na Prefeitura. A viagem leva dias, e às vezes há bandidos no caminho, que ficam com metade.",
+  "",
+  "&7Dica: moeda estrangeira só compra de quem a fez. O cambista da Capital troca o resto.&r",
+]
+depende = ["emissario"]
+tarefas = ["item soberania:moeda_de_nacao"]
+premios = ["xp 45", "item minecraft:lead 2"]
+icone = "minecraft:lead"
+sem_receita = "pagamento de uma nação"
+opcional = true
+
+[[q]]
+nome = "posto"
+ramo = "Vizinhos"
+titulo = "A porta deles"
+sub = "Sem lhama, sem bandido"
+texto = [
+  "Cada nação tem um &bposto de fronteira&r, nas coordenadas de &e/soberania mundo&r. Ele aparece quando alguém chega perto pela primeira vez.",
+  "",
+  "Com tratado, a carga entregue ali em pessoa paga &eum quarto a mais&r e não encontra bandido.",
+]
+depende = ["carga"]
+tarefas = ["marcar Visitei um posto de fronteira"]
+premios = ["xp 45", "item minecraft:bread 16"]
+icone = "minecraft:campfire"
+opcional = true
+
+[[q]]
+nome = "trabalho"
+ramo = "Vizinhos"
+titulo = "Serviço de estrada"
+sub = "Pago na moeda da casa"
+texto = [
+  "Emissários e guardas de posto dão &btrabalho&r: caçar o que assombra as estradas deles, por moeda de lá. Um por jogador, com &ecinco dias&r de prazo.",
+  "",
+  "O que um amigo caçar a até 32 blocos de você também conta.",
+]
+depende = ["emissario"]
+tarefas = ["marcar Terminei um trabalho"]
+premios = ["xp 45", "item minecraft:arrow 32"]
+icone = "minecraft:iron_sword"
+opcional = true
+
+[[q]]
+nome = "ultimato"
+ramo = "Mão pesada"
+titulo = "A conta chegou"
+sub = "Com juros e um prazo"
+texto = [
+  "Ninguém ataca sem avisar. A nação com rancor manda um emissário com um preço em &bpratas&r e &etrês dias&r de prazo. Você tem quatro saídas:",
+  "",
+  "- &ePagar&r: duas semanas de trégua.",
+  "- &eRegatear&r: uma vez só, e nem todos cedem.",
+  "- &eJurar lealdade&r: tributo pequeno por semana, com comércio e proteção.",
+  "- &eRecusar&r: suba no muro.",
+  "",
+  "&7Dica: quem vê que você tem aliados cede no preço com mais facilidade.&r",
+]
+depende = ["bandeiras"]
+tarefas = ["marcar Li as quatro saídas"]
+premios = ["xp 25"]
+icone = "minecraft:paper"
+opcional = true
+
+[[q]]
+nome = "cerco"
+ramo = "Mão pesada"
+titulo = "Ao cair da noite"
+sub = "Eles têm hora marcada"
+texto = [
+  "Recusou? O exército chega ao &ecair da noite&r do dia seguinte. Só colônia já crescida é atacada, no máximo uma vez a cada duas semanas do jogo, e nunca com todo mundo fora.",
+  "",
+  "Os invasores arrombam portas, mas não quebram a construção. Cada aliado corta o caminho de parte da tropa.",
+  "",
+  "&7Dica: colônia que ainda não está pronta deixa o exército esperando. Depois de algumas noites, ele desiste.&r",
+]
+depende = ["ultimato"]
+tarefas = ["marcar O muro está pronto"]
+premios = ["xp 45", "item minecraft:arrow 32"]
+icone = "minecraft:crossbow"
+opcional = true
+
+[[q]]
+nome = "oficial"
+ramo = "Entre jogadores"
+titulo = "Duas assinaturas"
+sub = "Reino dividido, no bom sentido"
+texto = [
+  "Prefere governar junto? O dono faz do amigo um &boficial&r, na Prefeitura. Ele constrói, abre baús e responde aos emissários.",
+  "",
+  "Cada um quer o seu? Cabem vários reinos no mesmo mundo. Na sua terra, quem é de fora não constrói, não quebra, não abre baú e não fere você.",
+]
+depende = ["bandeiras"]
+tarefas = ["marcar Combinamos quem manda em quê"]
+premios = ["xp 15", "item minecraft:cake"]
+icone = "minecraft:golden_helmet"
+opcional = true
+
+[[q]]
+nome = "guerra"
+ramo = "Entre jogadores"
+titulo = "Guerra de cavalheiros"
+sub = "Com aposta e hora para acabar"
+texto = [
+  "Reino só briga com reino se os dois aceitarem: &e/soberania guerra desafiar&r, a aposta em pratas (de 0 a 500) e o nome do reino. O outro responde &eaceitar&r ou &erecusar&r em cinco minutos.",
+  "",
+  "Cada adversário derrotado vale um ponto. Vence quem fizer &6sete&r, ou quem estiver na frente em quinze minutos, e leva as duas apostas.",
+  "",
+  "Ninguém perde item, nada se quebra, e quem cai acorda na própria Prefeitura.",
+  "",
+  "&7Dica: comecem com aposta zero. A honra já é bastante coisa para perder.&r",
+]
+depende = ["oficial"]
+tarefas = ["marcar Lutei uma guerra combinada"]
+premios = ["xp 45", "item minecraft:golden_apple"]
+icone = "minecraft:netherite_sword"
+forma = "gear"
+opcional = true

@@ -219,7 +219,7 @@
 				}
 			]
 			title: "Mãos na luta"
-			x: 6.75d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -256,7 +256,7 @@
 				}
 			]
 			title: "O que você carrega"
-			x: 6.0d
+			x: 6.75d
 			y: 1.75d
 		}
 		{
@@ -292,7 +292,7 @@
 				}
 			]
 			title: "O veio inteiro"
-			x: 7.5d
+			x: 8.25d
 			y: 1.75d
 		}
 		{
@@ -323,6 +323,73 @@
 			title: "Essa tecla não faz nada"
 			x: 6.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["2300000001007000"]
+			description: [
+				"Vale para baús, barris e mochilas a até &e10 blocos&r:"
+				""
+				"- &e[&r guarda o item da mão onde já há um igual. Com &eShift&r, guarda tudo que tem par."
+				"- &e]&r completa a pilha da mão. Com &eShift&r, as do inventário."
+				"- &eF12&r acende o baú que tem o item da mão, a até 32 blocos."
+				""
+				"No teclado brasileiro, são as teclas do &e´&r e do &e[&r, ao lado do P."
+				""
+				"&7Dica: em colônia dos outros não funciona. Eles também pensaram nisso.&r"
+			]
+			id: "230000000101C000"
+			rewards: [
+				{
+					id: "230000000301C001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "230000000301C002"
+					item: { count: 4, id: "minecraft:chest" }
+					type: "item"
+				}
+			]
+			subtitle: "O baú está logo ali, não precisa ir"
+			tasks: [
+				{
+					id: "230000000201C001"
+					title: "Guardei tudo sem abrir um baú"
+					type: "checkmark"
+				}
+			]
+			title: "Guardar sem abrir"
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["230000000101C000"]
+			description: [
+				"Segure &e=&r, aponte e clique. A roda tem o que ficou sem tecla: acessórios, terminal sem fio, jato, lista de chefes, equipe e territórios."
+				""
+				"Clicar com o &ebotão direito&r numa ação faz dela a favorita, e &e=&r passa a dispará-la direto."
+				""
+				"&7Dica: para ver a roda de novo, segure Alt direito e aperte =. Para mudar a lista, procure KeyBind Bundles nos Controles.&r"
+			]
+			id: "230000000101D000"
+			rewards: [
+				{
+					id: "230000000301D001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Para o que não coube no teclado"
+			tasks: [
+				{
+					id: "230000000201D001"
+					title: "Abri a roda"
+					type: "checkmark"
+				}
+			]
+			title: "A roda"
+			x: 7.5d
+			y: 5.25d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -358,7 +425,7 @@
 				}
 			]
 			title: "A lista da direita"
-			x: 12.0d
+			x: 13.5d
 			y: 0.0d
 		}
 		{
@@ -387,7 +454,7 @@
 				}
 			]
 			title: "Lista de compras"
-			x: 10.5d
+			x: 11.25d
 			y: 1.75d
 		}
 		{
@@ -423,7 +490,7 @@
 				}
 			]
 			title: "A conta fechada"
-			x: 12.0d
+			x: 12.75d
 			y: 1.75d
 		}
 		{
@@ -459,7 +526,36 @@
 				}
 			]
 			title: "Os dois livros da mochila"
-			x: 13.5d
+			x: 14.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["230000000100A000"]
+			description: [
+				"Viu &bSoberania: receita alterada&r embaixo do nome de um item? Ele pede peça de outro pilar: a máquina quer um artesão, o livro de magia quer um papel assinado."
+				""
+				"Quase tudo gira em torno de três peças: &6Peça de Mestre&r, &6Sigilo Arcano&r e &6Coração do Reino&r. As duas primeiras saem baratas na colônia."
+				""
+				"&7Dica: a lista completa está no Livro da Soberania, em A Coroa, Receitas trocadas.&r"
+			]
+			id: "230000000101E000"
+			rewards: [
+				{
+					id: "230000000301E001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Não é defeito, é política"
+			tasks: [
+				{
+					id: "230000000201E001"
+					title: "Sei onde está a lista"
+					type: "checkmark"
+				}
+			]
+			title: "Receita alterada"
+			x: 15.75d
 			y: 1.75d
 		}
 		{
@@ -496,7 +592,7 @@
 				}
 			]
 			title: "Morreu? Calma"
-			x: 17.25d
+			x: 19.5d
 			y: 0.0d
 		}
 		{
@@ -530,7 +626,7 @@
 				}
 			]
 			title: "Venha a mim"
-			x: 16.5d
+			x: 18.75d
 			y: 1.75d
 		}
 		{
@@ -568,7 +664,7 @@
 				}
 			]
 			title: "Arrumado sem você"
-			x: 18.0d
+			x: 20.25d
 			y: 1.75d
 		}
 		{
@@ -602,7 +698,7 @@
 				}
 			]
 			title: "Estanho é estanho"
-			x: 18.0d
+			x: 20.25d
 			y: 3.5d
 		}
 		{
@@ -639,7 +735,7 @@
 				}
 			]
 			title: "Marque a casa"
-			x: 21.75d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -675,7 +771,7 @@
 				}
 			]
 			title: "O preço da pressa"
-			x: 21.0d
+			x: 23.25d
 			y: 1.75d
 		}
 		{
@@ -711,7 +807,7 @@
 				}
 			]
 			title: "Esta terra tem dono"
-			x: 22.5d
+			x: 24.75d
 			y: 1.75d
 		}
 		{
@@ -746,8 +842,8 @@
 				}
 			]
 			title: "O que eles querem agora"
-			x: 26.25d
-			y: 0.0d
+			x: 1.5d
+			y: 8.5d
 		}
 		{
 			dependencies: ["2300000001015000"]
@@ -780,8 +876,8 @@
 				}
 			]
 			title: "Ver antes de existir"
-			x: 25.5d
-			y: 1.75d
+			x: 0.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["2300000001015000"]
@@ -819,8 +915,42 @@
 				}
 			]
 			title: "Por que ele está parado?"
-			x: 27.0d
-			y: 1.75d
+			x: 1.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2300000001015000"]
+			description: [
+				"Digite &e/soberania colonos&r. A lista mostra o que cada colono espera de você, por que cada parado está parado e onde alguém fica preso no caminho, com as coordenadas."
+				""
+				"Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r."
+				""
+				"&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r"
+			]
+			id: "230000000101F000"
+			rewards: [
+				{
+					id: "230000000301F001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "230000000301F002"
+					item: { count: 8, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			subtitle: "Agora em ordem e com endereço"
+			tasks: [
+				{
+					id: "230000000201F001"
+					title: "Li a lista da minha colônia"
+					type: "checkmark"
+				}
+			]
+			title: "A lista de reclamações"
+			x: 3.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -856,8 +986,8 @@
 				}
 			]
 			title: "Abrir a casa"
-			x: 0.0d
-			y: 6.75d
+			x: 6.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["2300000001018000"]
@@ -890,8 +1020,8 @@
 				}
 			]
 			title: "Voltando no tempo"
-			x: 0.0d
-			y: 8.5d
+			x: 6.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["2300000001001000"]
@@ -922,8 +1052,8 @@
 				}
 			]
 			title: "O jogo fechou sozinho"
-			x: 3.0d
-			y: 6.75d
+			x: 9.0d
+			y: 8.5d
 		}
 		{
 			dependencies: ["230000000101A000"]
@@ -956,8 +1086,8 @@
 				}
 			]
 			title: "Escolhi errado"
-			x: 3.0d
-			y: 8.5d
+			x: 9.0d
+			y: 10.25d
 		}
 	]
 	title: "Manual do reencarnado"

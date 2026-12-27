@@ -173,7 +173,7 @@
 		{
 			dependencies: ["2600000001001000"]
 			description: [
-				"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
+				"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, na cidadela ao norte da praça. Ele recebe sentado no trono, de armadura tecnológica, com uma &bRoda do Dharma&r sobre a cabeça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
 				""
 				"A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente."
 				""
@@ -201,8 +201,41 @@
 				}
 			]
 			title: "A corte de Nero"
-			x: 7.5d
+			x: 8.25d
 			y: 0.0d
+		}
+		{
+			dependencies: ["260000000100B000"]
+			description: [
+				"A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana."
+				""
+				"Os guardas não atiram: a cidade já não deixa ninguém ferir nem quebrar nada. O fuzil não tem receita e não está à venda."
+				""
+				"&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "260000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "260000000300D001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Olhe com os olhos"
+			tasks: [
+				{
+					id: "260000000200D001"
+					title: "Cumprimentei um guarda"
+					type: "checkmark"
+				}
+			]
+			title: "O Fuzil Arcano"
+			x: 7.5d
+			y: 1.75d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -234,7 +267,7 @@
 				}
 			]
 			title: "O nome na porta"
-			x: 7.5d
+			x: 9.0d
 			y: 1.75d
 		}
 		{
@@ -265,7 +298,7 @@
 				}
 			]
 			title: "A estrada é de todos"
-			x: 10.5d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -293,7 +326,7 @@
 				}
 			]
 			title: "Celeiro vazio"
-			x: 10.5d
+			x: 12.0d
 			y: 1.75d
 		}
 		{
@@ -323,7 +356,7 @@
 				}
 			]
 			title: "Os vizinhos"
-			x: 10.5d
+			x: 12.0d
 			y: 3.5d
 		}
 		{
@@ -351,7 +384,7 @@
 				}
 			]
 			title: "Terra própria"
-			x: 10.5d
+			x: 12.0d
 			y: 5.25d
 		}
 		{
@@ -388,7 +421,7 @@
 				}
 			]
 			title: "O estandarte cinza"
-			x: 10.5d
+			x: 12.0d
 			y: 7.0d
 		}
 	]

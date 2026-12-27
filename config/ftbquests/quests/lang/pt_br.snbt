@@ -48,6 +48,9 @@
 	chapter.5400000000000000.title: "Floresta do Crepúsculo"
 	chapter.5500000000000000.title: "Aether"
 	chapter.5600000000000000.title: "Undergarden"
+	chapter.5700000000000000.title: "Companheiros"
+	chapter.5800000000000000.title: "Nações e Reinos"
+	chapter.5900000000000000.title: "Poderes Raros"
 	chapter_group.0A000000000000E1.title: "Eras"
 	chapter_group.0A000000000000E2.title: "Pilares"
 	chapter_group.0A000000000000E3.title: "Ajuda"
@@ -3062,6 +3065,46 @@
 	]
 	quest.230000000101B000.quest_subtitle: "Reencarnar de novo, com hora marcada"
 	quest.230000000101B000.title: "Escolhi errado"
+	quest.230000000101C000.quest_desc: [
+		"Vale para baús, barris e mochilas a até &e10 blocos&r:"
+		""
+		"- &e[&r guarda o item da mão onde já há um igual. Com &eShift&r, guarda tudo que tem par."
+		"- &e]&r completa a pilha da mão. Com &eShift&r, as do inventário."
+		"- &eF12&r acende o baú que tem o item da mão, a até 32 blocos."
+		""
+		"No teclado brasileiro, são as teclas do &e´&r e do &e[&r, ao lado do P."
+		""
+		"&7Dica: em colônia dos outros não funciona. Eles também pensaram nisso.&r"
+	]
+	quest.230000000101C000.quest_subtitle: "O baú está logo ali, não precisa ir"
+	quest.230000000101C000.title: "Guardar sem abrir"
+	quest.230000000101D000.quest_desc: [
+		"Segure &e=&r, aponte e clique. A roda tem o que ficou sem tecla: acessórios, terminal sem fio, jato, lista de chefes, equipe e territórios."
+		""
+		"Clicar com o &ebotão direito&r numa ação faz dela a favorita, e &e=&r passa a dispará-la direto."
+		""
+		"&7Dica: para ver a roda de novo, segure Alt direito e aperte =. Para mudar a lista, procure KeyBind Bundles nos Controles.&r"
+	]
+	quest.230000000101D000.quest_subtitle: "Para o que não coube no teclado"
+	quest.230000000101D000.title: "A roda"
+	quest.230000000101E000.quest_desc: [
+		"Viu &bSoberania: receita alterada&r embaixo do nome de um item? Ele pede peça de outro pilar: a máquina quer um artesão, o livro de magia quer um papel assinado."
+		""
+		"Quase tudo gira em torno de três peças: &6Peça de Mestre&r, &6Sigilo Arcano&r e &6Coração do Reino&r. As duas primeiras saem baratas na colônia."
+		""
+		"&7Dica: a lista completa está no Livro da Soberania, em A Coroa, Receitas trocadas.&r"
+	]
+	quest.230000000101E000.quest_subtitle: "Não é defeito, é política"
+	quest.230000000101E000.title: "Receita alterada"
+	quest.230000000101F000.quest_desc: [
+		"Digite &e/soberania colonos&r. A lista mostra o que cada colono espera de você, por que cada parado está parado e onde alguém fica preso no caminho, com as coordenadas."
+		""
+		"Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r."
+		""
+		"&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r"
+	]
+	quest.230000000101F000.quest_subtitle: "Agora em ordem e com endereço"
+	quest.230000000101F000.title: "A lista de reclamações"
 	quest.2400000001001000.quest_desc: [
 		"Procure um lugar &bplano&r, com água e árvores por perto. A Prefeitura fica no meio: a colônia nasce com 4 chunks para cada lado dela, e nada pode ser construído fora da fronteira."
 		""
@@ -3783,7 +3826,7 @@
 	quest.260000000100A000.quest_subtitle: "Dois governos nesta estrada"
 	quest.260000000100A000.title: "O estandarte cinza"
 	quest.260000000100B000.quest_desc: [
-		"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
+		"Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, na cidadela ao norte da praça. Ele recebe sentado no trono, de armadura tecnológica, com uma &bRoda do Dharma&r sobre a cabeça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo."
 		""
 		"A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente."
 		""
@@ -3800,6 +3843,15 @@
 	]
 	quest.260000000100C000.quest_subtitle: "O carimbo é por sua conta"
 	quest.260000000100C000.title: "O nome na porta"
+	quest.260000000100D000.quest_desc: [
+		"A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana."
+		""
+		"Os guardas não atiram: a cidade já não deixa ninguém ferir nem quebrar nada. O fuzil não tem receita e não está à venda."
+		""
+		"&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r"
+	]
+	quest.260000000100D000.quest_subtitle: "Olhe com os olhos"
+	quest.260000000100D000.title: "O Fuzil Arcano"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""
@@ -9277,6 +9329,244 @@
 	]
 	quest.560000000100E000.quest_subtitle: "Eles chegaram primeiro"
 	quest.560000000100E000.title: "Acampamento dos Cidadãos"
+	quest.5700000001001000.quest_desc: [
+		"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo."
+		""
+		"São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
+		""
+		"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
+	]
+	quest.5700000001001000.quest_subtitle: "E que não reclame do salário"
+	quest.5700000001001000.title: "Alguém para andar junto"
+	quest.5700000001002000.quest_desc: [
+		"Clique nele com a comida certa. Cada tentativa gasta uma, e costuma dar certo em &eumas três&r. O Arcanine é mais difícil: uma em quatro."
+		""
+		"Aceitou, ele senta. &eClique&r com a mão vazia para levantar ou sentar. Comida cura, &ecorante&r pinta a coleira, e dois da mesma espécie dão filhote."
+		""
+		"&7Dica: companheiro não é súdito. Ele não trabalha na colônia, e não adianta explicar.&r"
+	]
+	quest.5700000001002000.quest_subtitle: "Ele está pensando no assunto"
+	quest.5700000001002000.title: "Insista"
+	quest.5700000001003000.quest_desc: [
+		"Lycanroc, Arcanine e Ninetales aceitam &bsela&r. Com ela, clique para montar; &eagachado&r, o clique faz sentar. A &etesoura&r devolve a sela."
+		""
+		"Segure o &epulo&r e solte para saltar. Eles sobem um bloco andando, sofrem metade do dano de queda e nadam com a cabeça para fora."
+	]
+	quest.5700000001003000.quest_subtitle: "Segure firme, solte no ar"
+	quest.5700000001003000.title: "Sela e pulo"
+	quest.5700000001004000.quest_desc: [
+		"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca."
+		""
+		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001004000.quest_subtitle: "Pula primeiro, olha depois"
+	quest.5700000001004000.title: "Lycanroc"
+	quest.5700000001005000.quest_desc: [
+		"O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro."
+		""
+		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001005000.quest_subtitle: "Quatro patas e nenhuma pressa de morrer"
+	quest.5700000001005000.title: "Arcanine"
+	quest.5700000001006000.quest_desc: [
+		"O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo."
+		""
+		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001006000.quest_subtitle: "Nove caudas, nenhum freio"
+	quest.5700000001006000.title: "Ninetales"
+	quest.5700000001007000.quest_desc: [
+		"Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo."
+		""
+		"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001007000.quest_subtitle: "Julga você em silêncio"
+	quest.5700000001007000.title: "Espeon"
+	quest.5700000001008000.quest_desc: [
+		"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia."
+		""
+		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001008000.quest_subtitle: "O abajur mais bonito do reino"
+	quest.5700000001008000.title: "Umbreon"
+	quest.5700000001009000.quest_desc: [
+		"Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa."
+		""
+		"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+	]
+	quest.5700000001009000.quest_subtitle: "Pequeno, preto e sempre com razão"
+	quest.5700000001009000.title: "Litten"
+	quest.570000000100A000.quest_desc: [
+		"O &6Okami&r não anda solto. Ele dorme num &btemplo&r no &bAether&r, e só acorda no altar. É um chefe, com luta longa e em fases."
+		""
+		"É desafio de &emeio de jogo&r. Prepare armadura boa, comida, poções e, se puder, amigos. Depois atravesse o portal e procure o templo."
+		""
+		"&7Dica: o caminho e o altar estão no Livro da Soberania, em Companheiros, Okami.&r"
+	]
+	quest.570000000100A000.quest_subtitle: "Limpe os pés antes de entrar"
+	quest.570000000100A000.title: "O templo no céu"
+	quest.570000000100B000.quest_desc: [
+		"Acorde-o no &baltar&r e lute. Ele tem bastante vida, e a luta muda conforme ela desce: repare no que ele faz antes de cada golpe."
+		""
+		"A vitória é o que abre a porta para domesticá-lo. Osso nenhum resolve isso."
+	]
+	quest.570000000100B000.quest_subtitle: "O sol também cai"
+	quest.570000000100B000.title: "&6Vencer o Okami&r"
+	quest.570000000100C000.quest_desc: [
+		"Só quem &evenceu&r o Okami pode &bdomesticá-lo&r. O modo está no Livro da Soberania, em Companheiros, Domesticar o Okami."
+		""
+		"Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe."
+		""
+		"&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r"
+	]
+	quest.570000000100C000.quest_subtitle: "Ele escolheu você, depois de perder"
+	quest.570000000100C000.title: "&6O guardião&r"
+	quest.5800000001001000.quest_desc: [
+		"Além da Tecnocracia, três nações dividem este mundo: o &bConcílio de Velaris&r, de magos; os &bClãs de Drakmor&r, de bárbaros; e a &bLiga de Ouro de Sarvessa&r, de mercadores."
+		""
+		"Digite &e/soberania mundo&r. A tela mostra o humor de cada uma com você, o que produz, o que falta e quanto vale a moeda dela. As notícias chegam no chat como &b[Mundo]&r."
+		""
+		"&7Dica: elas brigam e enriquecem com você ou sem você. Leia a crônica antes de escolher um lado.&r"
+	]
+	quest.5800000001001000.quest_subtitle: "Nenhuma delas perguntou se você queria vizinho"
+	quest.5800000001001000.title: "Três bandeiras"
+	quest.5800000001002000.quest_desc: [
+		"No dia seguinte à fundação da colônia, a nação mais próxima manda um &bemissário&r até a Prefeitura. Ele propõe comércio, aliança, tributo ou paz."
+		""
+		"Clique nele e responda. Só o &edono&r e os &eoficiais&r podem. Sem resposta em três dias ele vai embora, e a corte dele fica ofendida."
+		""
+		"&7Dica: cabem duas alianças, e aliar-se a uma nação incomoda as inimigas dela.&r"
+	]
+	quest.5800000001002000.quest_subtitle: "Três dias, e ele conta"
+	quest.5800000001002000.title: "Visita na Prefeitura"
+	quest.5800000001003000.quest_desc: [
+		"Com tratado de comércio, o emissário fica. Mande &e64&r do que falta na terra dele e receba na &bmoeda de lá&r. Ou encomende 64 do que eles fazem."
+		""
+		"Um caravaneiro com duas lhamas vem buscar na Prefeitura. A viagem leva dias, e às vezes há bandidos no caminho, que ficam com metade."
+		""
+		"&7Dica: moeda estrangeira só compra de quem a fez. O cambista da Capital troca o resto.&r"
+	]
+	quest.5800000001003000.quest_subtitle: "Sessenta e quatro de boa vontade"
+	quest.5800000001003000.title: "Primeira carga"
+	quest.5800000001004000.quest_desc: [
+		"Cada nação tem um &bposto de fronteira&r, nas coordenadas de &e/soberania mundo&r. Ele aparece quando alguém chega perto pela primeira vez."
+		""
+		"Com tratado, a carga entregue ali em pessoa paga &eum quarto a mais&r e não encontra bandido."
+	]
+	quest.5800000001004000.quest_subtitle: "Sem lhama, sem bandido"
+	quest.5800000001004000.title: "A porta deles"
+	quest.5800000001005000.quest_desc: [
+		"Emissários e guardas de posto dão &btrabalho&r: caçar o que assombra as estradas deles, por moeda de lá. Um por jogador, com &ecinco dias&r de prazo."
+		""
+		"O que um amigo caçar a até 32 blocos de você também conta."
+	]
+	quest.5800000001005000.quest_subtitle: "Pago na moeda da casa"
+	quest.5800000001005000.title: "Serviço de estrada"
+	quest.5800000001006000.quest_desc: [
+		"Ninguém ataca sem avisar. A nação com rancor manda um emissário com um preço em &bpratas&r e &etrês dias&r de prazo. Você tem quatro saídas:"
+		""
+		"- &ePagar&r: duas semanas de trégua."
+		"- &eRegatear&r: uma vez só, e nem todos cedem."
+		"- &eJurar lealdade&r: tributo pequeno por semana, com comércio e proteção."
+		"- &eRecusar&r: suba no muro."
+		""
+		"&7Dica: quem vê que você tem aliados cede no preço com mais facilidade.&r"
+	]
+	quest.5800000001006000.quest_subtitle: "Com juros e um prazo"
+	quest.5800000001006000.title: "A conta chegou"
+	quest.5800000001007000.quest_desc: [
+		"Recusou? O exército chega ao &ecair da noite&r do dia seguinte. Só colônia já crescida é atacada, no máximo uma vez a cada duas semanas do jogo, e nunca com todo mundo fora."
+		""
+		"Os invasores arrombam portas, mas não quebram a construção. Cada aliado corta o caminho de parte da tropa."
+		""
+		"&7Dica: colônia que ainda não está pronta deixa o exército esperando. Depois de algumas noites, ele desiste.&r"
+	]
+	quest.5800000001007000.quest_subtitle: "Eles têm hora marcada"
+	quest.5800000001007000.title: "Ao cair da noite"
+	quest.5800000001008000.quest_desc: [
+		"Prefere governar junto? O dono faz do amigo um &boficial&r, na Prefeitura. Ele constrói, abre baús e responde aos emissários."
+		""
+		"Cada um quer o seu? Cabem vários reinos no mesmo mundo. Na sua terra, quem é de fora não constrói, não quebra, não abre baú e não fere você."
+	]
+	quest.5800000001008000.quest_subtitle: "Reino dividido, no bom sentido"
+	quest.5800000001008000.title: "Duas assinaturas"
+	quest.5800000001009000.quest_desc: [
+		"Reino só briga com reino se os dois aceitarem: &e/soberania guerra desafiar&r, a aposta em pratas (de 0 a 500) e o nome do reino. O outro responde &eaceitar&r ou &erecusar&r em cinco minutos."
+		""
+		"Cada adversário derrotado vale um ponto. Vence quem fizer &6sete&r, ou quem estiver na frente em quinze minutos, e leva as duas apostas."
+		""
+		"Ninguém perde item, nada se quebra, e quem cai acorda na própria Prefeitura."
+		""
+		"&7Dica: comecem com aposta zero. A honra já é bastante coisa para perder.&r"
+	]
+	quest.5800000001009000.quest_subtitle: "Com aposta e hora para acabar"
+	quest.5800000001009000.title: "Guerra de cavalheiros"
+	quest.5900000001001000.quest_desc: [
+		"Entre as &bhabilidades únicas&r, duas mudam o jeito de jogar: a &bAdaptabilidade&r, com a Roda do Dharma, e o &bDomador das Sombras&r. Este capítulo explica as duas."
+		""
+		"Não veio com nenhuma? Você não perdeu nada: a história não pede. Veio com uma? Siga a linha dela."
+		""
+		"&7Dica: o painel K mostra as suas habilidades. As regras completas estão no Livro da Soberania, no capítulo Mana.&r"
+	]
+	quest.5900000001001000.quest_subtitle: "Algumas vidas vêm com brinde"
+	quest.5900000001001000.title: "A sorte do berço"
+	quest.5900000001002000.quest_desc: [
+		"Com a &bAdaptabilidade&r, uma roda gira sobre a sua cabeça. Deixe a habilidade &eligada&r: apagada, ela não aprende."
+		""
+		"Cada tipo de ataque é aprendido separado. A cada golpe repetido a roda gira: o próximo machuca &eum quarto a menos&r, e um pouco da vida volta."
+	]
+	quest.5900000001002000.quest_subtitle: "Oito raios e nenhuma pressa"
+	quest.5900000001002000.title: "A Roda do Dharma"
+	quest.5900000001003000.quest_desc: [
+		"No &equarto giro&r, aquele ataque não fere mais você, e volta quase um terço da vida. Lava, fogo, afogamento e veneno também não matam antes de a roda terminar."
+		""
+		"Queda grande, explosão e raio &enão esperam&r."
+		""
+		"&7Dica: com menos de metade da vida, a roda gira em dobro. É um incentivo discutível.&r"
+	]
+	quest.5900000001003000.quest_subtitle: "O quinto golpe perdeu o emprego"
+	quest.5900000001003000.title: "Quatro giros"
+	quest.5900000001004000.quest_desc: [
+		"Cabem &equatro&r adaptações completas de cada lado: as que defendem e as que furam a defesa dos outros. Dominar a habilidade abre &eseis&r."
+		""
+		"Morrer apaga todas. Passar um dia do jogo sem aquele ataque também."
+		""
+		"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte quantos lugares ele tem.&r"
+	]
+	quest.5900000001004000.quest_subtitle: "Memória de elefante, por um dia"
+	quest.5900000001004000.title: "Seis lugares"
+	quest.5900000001005000.quest_desc: [
+		"Com o &bDomador das Sombras&r, toda criatura que você mata deixa a sombra na sua coleção, de qualquer mod. De cada tipo fica guardada a mais forte."
+		""
+		"&eAgachado&r, aperte a tecla da habilidade: abre a &bLegião das Sombras&r. Clique num espaço, em cima, e depois na criatura."
+	]
+	quest.5900000001005000.quest_subtitle: "Do seu lado, desta vez"
+	quest.5900000001005000.title: "Quem cai, levanta"
+	quest.5900000001006000.quest_desc: [
+		"&eEm pé&r, a tecla da habilidade faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. &eAlt&r troca o modo."
+		""
+		"Só a invocação gasta magículas; mantê-las em campo não custa nada. Cabe &eum chefe&r por vez."
+		""
+		"&7Dica: a barra na borda direita mostra a vida delas e quanto falta para as caídas voltarem.&r"
+	]
+	quest.5900000001006000.quest_subtitle: "Uma tecla, três modos"
+	quest.5900000001006000.title: "Levantem-se"
+	quest.5900000001007000.quest_desc: [
+		"Metade do dano que você sofre é dividida entre as sombras dos &bespaços&r, em campo ou não. Encha todos, mesmo com criatura simples."
+		""
+		"Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto."
+		""
+		"Elas só atacam quem você ataca, ou quem ataca vocês. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas."
+	]
+	quest.5900000001007000.quest_subtitle: "Divisão justa de prejuízo"
+	quest.5900000001007000.title: "Metade para cada lado"
+	quest.5900000001008000.quest_desc: [
+		"Você começa com &ecinco&r espaços. Dominar a habilidade abre &esete&r; despertar como Herói ou Lorde Demônio Verdadeiro abre &6dez&r."
+		""
+		"Invocar e deixar as sombras matarem rende maestria, e a maestria deixa todas até uma vez e meia mais fortes."
+	]
+	quest.5900000001008000.quest_subtitle: "E dez para quem despertar"
+	quest.5900000001008000.title: "Sete lugares na fila"
 	reward.0A0000000000F301.title: "Kit do Construtor: picareta, machado e pá de ferro, 64 tábuas, 64 pedregulho, 32 tochas, 16 pães"
 	reward.0A0000000000F302.title: "Kit do Engenheiro: 24 liga de andesito, 6 engrenagens, 2 engrenagens grandes, 16 eixos, roda d'água, chave inglesa, 16 ferro"
 	reward.0A0000000000F303.title: "Kit Arcano: livro de novato, Tomo Esfarrapado, 12 gemas de Source, 8 arbustos de Source, 16 lápis-lazúli, 8 ametistas"
@@ -9516,6 +9806,10 @@
 	reward.2300000002019001.title: "Sei medir de quem é a culpa"
 	reward.230000000201A001.title: "Sei onde ficam os registros"
 	reward.230000000201B001.title: "Entendi o que se perde"
+	reward.230000000201C001.title: "Guardei tudo sem abrir um baú"
+	reward.230000000201D001.title: "Abri a roda"
+	reward.230000000201E001.title: "Sei onde está a lista"
+	reward.230000000201F001.title: "Li a lista da minha colônia"
 	reward.2400000002001001.title: "Escolhi o lugar do reino"
 	reward.2400000002002001.title: "Marquei os lotes no chão"
 	reward.2400000002003001.title: "Escolhi o estilo da colônia"
@@ -9537,6 +9831,7 @@
 	reward.260000000200A001.title: "Cumprir a missão do Imperador"
 	reward.260000000200B001.title: "Fui apresentado à corte"
 	reward.260000000200C001.title: "Escolhi o meu governo"
+	reward.260000000200D001.title: "Cumprimentei um guarda"
 	reward.3000000002001001.title: "Vou olhar as barras"
 	reward.3000000002002001.title: "Entendi o preço"
 	reward.3000000002003001.title: "Certo, lá fora então"
@@ -9764,6 +10059,29 @@
 	reward.560000000200C001.title: "Curar a Infecção Utárica"
 	reward.560000000200D001.title: "Fazer o Infusor"
 	reward.560000000200E001.title: "Encontrar um acampamento"
+	reward.5700000002001001.title: "Sei o que levar no bolso"
+	reward.5700000002002001.title: "Tenho um companheiro"
+	reward.5700000002004001.title: "Domar um Lycanroc"
+	reward.5700000002005001.title: "Domar um Arcanine"
+	reward.5700000002006001.title: "Domar um Ninetales"
+	reward.5700000002007001.title: "Domar um Espeon"
+	reward.5700000002008001.title: "Domar um Umbreon"
+	reward.5700000002009001.title: "Domar um Litten"
+	reward.570000000200A002.title: "Achei o templo"
+	reward.570000000200B001.title: "Venci o Okami"
+	reward.570000000200C001.title: "Domesticar o Okami"
+	reward.5800000002001001.title: "Vi as nações"
+	reward.5800000002002001.title: "Respondi a um emissário"
+	reward.5800000002004001.title: "Visitei um posto de fronteira"
+	reward.5800000002005001.title: "Terminei um trabalho"
+	reward.5800000002006001.title: "Li as quatro saídas"
+	reward.5800000002007001.title: "O muro está pronto"
+	reward.5800000002008001.title: "Combinamos quem manda em quê"
+	reward.5800000002009001.title: "Lutei uma guerra combinada"
+	reward.5900000002001001.title: "Olhei as minhas habilidades"
+	reward.5900000002003001.title: "Completei uma adaptação"
+	reward.5900000002006001.title: "Invoquei a minha legião"
+	reward.5900000002007001.title: "Enchi os meus espaços"
 	reward_table.0A000000000000F1.title: "Trouxa do Reencarnado"
 	reward_table.0A000000000000F2.title: "Bolsa da Grande Sábia"
 	reward_table.0A000000000000F3.title: "Escolha do Fundador"
@@ -9880,6 +10198,10 @@
 	task.2300000002019001.title: "Sei medir de quem é a culpa"
 	task.230000000201A001.title: "Sei onde ficam os registros"
 	task.230000000201B001.title: "Entendi o que se perde"
+	task.230000000201C001.title: "Guardei tudo sem abrir um baú"
+	task.230000000201D001.title: "Abri a roda"
+	task.230000000201E001.title: "Sei onde está a lista"
+	task.230000000201F001.title: "Li a lista da minha colônia"
 	task.2400000002001001.title: "Escolhi o lugar do reino"
 	task.2400000002002001.title: "Marquei os lotes no chão"
 	task.2400000002003001.title: "Escolhi o estilo da colônia"
@@ -9901,6 +10223,7 @@
 	task.260000000200A001.title: "Cumprir a missão do Imperador"
 	task.260000000200B001.title: "Fui apresentado à corte"
 	task.260000000200C001.title: "Escolhi o meu governo"
+	task.260000000200D001.title: "Cumprimentei um guarda"
 	task.3000000002001001.title: "Vou olhar as barras"
 	task.3000000002002001.title: "Entendi o preço"
 	task.3000000002003001.title: "Certo, lá fora então"
@@ -10128,4 +10451,27 @@
 	task.560000000200C001.title: "Curar a Infecção Utárica"
 	task.560000000200D001.title: "Fazer o Infusor"
 	task.560000000200E001.title: "Encontrar um acampamento"
+	task.5700000002001001.title: "Sei o que levar no bolso"
+	task.5700000002002001.title: "Tenho um companheiro"
+	task.5700000002004001.title: "Domar um Lycanroc"
+	task.5700000002005001.title: "Domar um Arcanine"
+	task.5700000002006001.title: "Domar um Ninetales"
+	task.5700000002007001.title: "Domar um Espeon"
+	task.5700000002008001.title: "Domar um Umbreon"
+	task.5700000002009001.title: "Domar um Litten"
+	task.570000000200A002.title: "Achei o templo"
+	task.570000000200B001.title: "Venci o Okami"
+	task.570000000200C001.title: "Domesticar o Okami"
+	task.5800000002001001.title: "Vi as nações"
+	task.5800000002002001.title: "Respondi a um emissário"
+	task.5800000002004001.title: "Visitei um posto de fronteira"
+	task.5800000002005001.title: "Terminei um trabalho"
+	task.5800000002006001.title: "Li as quatro saídas"
+	task.5800000002007001.title: "O muro está pronto"
+	task.5800000002008001.title: "Combinamos quem manda em quê"
+	task.5800000002009001.title: "Lutei uma guerra combinada"
+	task.5900000002001001.title: "Olhei as minhas habilidades"
+	task.5900000002003001.title: "Completei uma adaptação"
+	task.5900000002006001.title: "Invoquei a minha legião"
+	task.5900000002007001.title: "Enchi os meus espaços"
 }

@@ -1,0 +1,317 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "poderes_raros"
+	group: "0A000000000000E4"
+	icon: {
+		id: "minecraft:wither_skeleton_skull"
+	}
+	id: "5900000000000000"
+	order_index: 65
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Entre as &bhabilidades únicas&r, duas mudam o jeito de jogar: a &bAdaptabilidade&r, com a Roda do Dharma, e o &bDomador das Sombras&r. Este capítulo explica as duas."
+				""
+				"Não veio com nenhuma? Você não perdeu nada: a história não pede. Veio com uma? Siga a linha dela."
+				""
+				"&7Dica: o painel K mostra as suas habilidades. As regras completas estão no Livro da Soberania, no capítulo Mana.&r"
+			]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5900000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003001001"
+					type: "xp"
+					xp: 15
+				}
+			]
+			subtitle: "Algumas vidas vêm com brinde"
+			tasks: [
+				{
+					id: "5900000002001001"
+					title: "Olhei as minhas habilidades"
+					type: "checkmark"
+				}
+			]
+			title: "A sorte do berço"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5900000001001000"]
+			description: [
+				"Com a &bAdaptabilidade&r, uma roda gira sobre a sua cabeça. Deixe a habilidade &eligada&r: apagada, ela não aprende."
+				""
+				"Cada tipo de ataque é aprendido separado. A cada golpe repetido a roda gira: o próximo machuca &eum quarto a menos&r, e um pouco da vida volta."
+			]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "5900000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003002001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5900000003002002"
+					item: { count: 8, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Oito raios e nenhuma pressa"
+			tasks: [
+				{
+					ability: "tensuramoreskills:adaptability"
+					id: "5900000002002001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "A Roda do Dharma"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5900000001002000"]
+			description: [
+				"No &equarto giro&r, aquele ataque não fere mais você, e volta quase um terço da vida. Lava, fogo, afogamento e veneno também não matam antes de a roda terminar."
+				""
+				"Queda grande, explosão e raio &enão esperam&r."
+				""
+				"&7Dica: com menos de metade da vida, a roda gira em dobro. É um incentivo discutível.&r"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "5900000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003003001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5900000003003002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "O quinto golpe perdeu o emprego"
+			tasks: [
+				{
+					id: "5900000002003001"
+					title: "Completei uma adaptação"
+					type: "checkmark"
+				}
+			]
+			title: "Quatro giros"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5900000001003000"]
+			description: [
+				"Cabem &equatro&r adaptações completas de cada lado: as que defendem e as que furam a defesa dos outros. Dominar a habilidade abre &eseis&r."
+				""
+				"Morrer apaga todas. Passar um dia do jogo sem aquele ataque também."
+				""
+				"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte quantos lugares ele tem.&r"
+			]
+			icon: {
+				id: "minecraft:netherite_chestplate"
+			}
+			id: "5900000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5900000003004002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Memória de elefante, por um dia"
+			tasks: [
+				{
+					ability: "tensuramoreskills:adaptability"
+					id: "5900000002004001"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Seis lugares"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5900000001001000"]
+			description: [
+				"Com o &bDomador das Sombras&r, toda criatura que você mata deixa a sombra na sua coleção, de qualquer mod. De cada tipo fica guardada a mais forte."
+				""
+				"&eAgachado&r, aperte a tecla da habilidade: abre a &bLegião das Sombras&r. Clique num espaço, em cima, e depois na criatura."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "5900000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003005001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5900000003005002"
+					item: { count: 16, id: "minecraft:bone" }
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Do seu lado, desta vez"
+			tasks: [
+				{
+					ability: "soberania:domador_das_sombras"
+					id: "5900000002005001"
+					status: "LEARNT"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Quem cai, levanta"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5900000001005000"]
+			description: [
+				"&eEm pé&r, a tecla da habilidade faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. &eAlt&r troca o modo."
+				""
+				"Só a invocação gasta magículas; mantê-las em campo não custa nada. Cabe &eum chefe&r por vez."
+				""
+				"&7Dica: a barra na borda direita mostra a vida delas e quanto falta para as caídas voltarem.&r"
+			]
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "5900000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003006001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5900000003006002"
+					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma tecla, três modos"
+			tasks: [
+				{
+					id: "5900000002006001"
+					title: "Invoquei a minha legião"
+					type: "checkmark"
+				}
+			]
+			title: "Levantem-se"
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5900000001006000"]
+			description: [
+				"Metade do dano que você sofre é dividida entre as sombras dos &bespaços&r, em campo ou não. Encha todos, mesmo com criatura simples."
+				""
+				"Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto."
+				""
+				"Elas só atacam quem você ataca, ou quem ataca vocês. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas."
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "5900000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003007001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5900000003007002"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			subtitle: "Divisão justa de prejuízo"
+			tasks: [
+				{
+					id: "5900000002007001"
+					title: "Enchi os meus espaços"
+					type: "checkmark"
+				}
+			]
+			title: "Metade para cada lado"
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5900000001007000"]
+			description: [
+				"Você começa com &ecinco&r espaços. Dominar a habilidade abre &esete&r; despertar como Herói ou Lorde Demônio Verdadeiro abre &6dez&r."
+				""
+				"Invocar e deixar as sombras matarem rende maestria, e a maestria deixa todas até uma vez e meia mais fortes."
+			]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "5900000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003008001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5900000003008002"
+					item: { count: 16, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "E dez para quem despertar"
+			tasks: [
+				{
+					ability: "soberania:domador_das_sombras"
+					id: "5900000002008001"
+					status: "MASTERED"
+					type: "tensura_ftb:ability"
+				}
+			]
+			title: "Sete lugares na fila"
+			x: 3.0d
+			y: 5.25d
+		}
+	]
+	title: "Poderes Raros"
+}

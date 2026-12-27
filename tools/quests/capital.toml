@@ -91,7 +91,7 @@ ramo = "A corte"
 titulo = "A corte de Nero"
 sub = "O trono não gira mais"
 texto = [
-  "Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo.",
+  "Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, na cidadela ao norte da praça. Ele recebe sentado no trono, de armadura tecnológica, com uma &bRoda do Dharma&r sobre a cabeça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo.",
   "",
   "A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente.",
   "",
@@ -102,6 +102,24 @@ tarefas = ["marcar Fui apresentado à corte"]
 premios = ["xp 20"]
 opcional = true
 icone = "create:wrench"
+
+[[q]]
+nome = "guarda"
+ramo = "A corte"
+titulo = "O Fuzil Arcano"
+sub = "Olhe com os olhos"
+texto = [
+  "A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana.",
+  "",
+  "Os guardas não atiram: a cidade já não deixa ninguém ferir nem quebrar nada. O fuzil não tem receita e não está à venda.",
+  "",
+  "&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r",
+]
+depende = ["corte"]
+tarefas = ["marcar Cumprimentei um guarda"]
+premios = ["xp 15"]
+icone = "minecraft:shield"
+opcional = true
 
 [[q]]
 nome = "governo"

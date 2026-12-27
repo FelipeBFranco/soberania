@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["coracao", "duas_escolas", "armazem_que_pensa", "duas_fronteiras", "prefeitura_5", "dois_gigantes", "despertar"]
 tarefas = ["marcar Abrir a última porta"]
-premios = ["xp 1000", "sorteio tensura_4", "grimorio"]
+premios = ["xp 1000", "sorteio tensura_4", "dadiva", "grimorio"]
 
 # ── Escolas: duas bastam ──
 [[q]]

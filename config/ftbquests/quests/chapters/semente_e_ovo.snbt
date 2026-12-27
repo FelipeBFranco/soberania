@@ -575,7 +575,7 @@
 				}
 				{
 					id: "390000000300D002"
-					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					item: { count: 8, id: "tensura:gold_coin" }
 					type: "item"
 				}
 				{
@@ -583,6 +583,11 @@
 					id: "390000000300D003"
 					table_id: 8791026472632188928L
 					type: "random"
+				}
+				{
+					id: "390000000300D004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			subtitle: "Os dois caminhos davam aqui"

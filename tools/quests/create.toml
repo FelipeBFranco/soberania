@@ -1381,5 +1381,5 @@ texto = [
 depende = ["pao", "pedra", "madeira", "ferreiro", "arsenal", "mecanico"]
 minimo = 4
 tarefas = ["marcar O reino trabalha sem mim"]
-premios = ["xp 250", "sorteio create_2", "grimorio"]
+premios = ["xp 250", "sorteio create_2", "ep 100", "grimorio"]
 icone = "create:flywheel"

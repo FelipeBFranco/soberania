@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["preparo"]
 tarefas = ["avanco tensura:spirit_protector"]
-premios = ["xp 500", "grimorio", "sorteio tensura_3"]
+premios = ["xp 500", "item tensura:pure_magisteel_ingot 6", "sorteio tensura_3", "grimorio"]
 
 [[q]]
 nome = "bencao"

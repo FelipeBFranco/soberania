@@ -351,4 +351,4 @@ texto = [
 ]
 depende = ["rei_morto", "essencia_de_cinzas"]
 tarefas = ["item irons_spellbooks:cinderous_soulcaller", "mata irons_spellbooks:fire_boss"]
-premios = ["xp 600", "grimorio", "sorteio irons_3"]
+premios = ["xp 600", "item irons_spellbooks:upgrade_orb 2", "sorteio irons_3", "grimorio"]

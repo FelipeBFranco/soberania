@@ -336,7 +336,13 @@
 					type: "random"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3800000003008003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+				{
+					id: "3800000003008004"
 					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
@@ -503,7 +509,13 @@
 					type: "random"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "380000000300C003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+				{
+					id: "380000000300C004"
 					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}

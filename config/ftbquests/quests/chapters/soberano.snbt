@@ -263,7 +263,13 @@
 					type: "random"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3B00000003006003"
+					table_id: 720575940379279604L
+					type: "random"
+				}
+				{
+					id: "3B00000003006004"
 					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}

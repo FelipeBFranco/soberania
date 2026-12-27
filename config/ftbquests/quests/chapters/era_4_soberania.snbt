@@ -227,7 +227,7 @@
 				}
 				{
 					id: "4100000003005002"
-					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					item: { count: 1, id: "minecraft:beacon" }
 					type: "item"
 				}
 				{
@@ -235,6 +235,11 @@
 					id: "4100000003005003"
 					table_id: 8791026472634417152L
 					type: "random"
+				}
+				{
+					id: "4100000003005004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"
@@ -1038,15 +1043,21 @@
 					xp: 1200
 				}
 				{
+					existence: "MAX_EP"
 					id: "4100000003017002"
-					item: { count: 1, id: "soberania:grimorio_do_destino" }
-					type: "item"
+					type: "tensura_ftb:existence_value"
+					value: 1000
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4100000003017003"
 					table_id: 8791026472632778752L
 					type: "random"
+				}
+				{
+					id: "4100000003017004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "hexagon"

@@ -110,7 +110,7 @@ texto = [
 ]
 depende = ["preparo_noite"]
 tarefas = ["avanco tensura_neb:queen_of_nightmares"]
-premios = ["xp 2000", "sorteio tensura_4", "grimorio"]
+premios = ["xp 2000", "sorteio tensura_4", "dadiva", "grimorio"]
 icone = "tensura_neb:night_rose"
 
 [[q]]

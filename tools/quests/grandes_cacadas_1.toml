@@ -135,7 +135,7 @@ texto = [
 ]
 depende = ["preparo_orc"]
 tarefas = ["avanco tensura:eat_or_be_eaten"]
-premios = ["xp 500", "sorteio tensura_3", "grimorio"]
+premios = ["xp 500", "sorteio tensura_3", "dadiva", "grimorio"]
 
 [[q]]
 nome = "povo_orc"
@@ -196,7 +196,7 @@ texto = [
 ]
 depende = ["shizu"]
 tarefas = ["avanco tensura:conqueror_of_flames"]
-premios = ["xp 500", "sorteio tensura_3", "grimorio"]
+premios = ["xp 500", "sorteio tensura_3", "dadiva", "grimorio"]
 
 [[q]]
 nome = "memorial"

@@ -2841,7 +2841,8 @@
   "coroacao": {
    "n": 43,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio coroa": 2,
     "xp": 1
    },
@@ -4944,7 +4945,8 @@
   "mago_da_corte": {
    "n": 80,
    "p": {
-    "grimorio": 2,
+    "ep": 2,
+    "grimorio": 4,
     "sorteio ars_2": 3,
     "xp": 1
    },
@@ -5386,7 +5388,8 @@
   "rank_a": {
    "n": 8,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item tensura:full_potion": 2,
     "sorteio tensura_2": 3,
     "xp": 1
    },
@@ -6913,7 +6916,8 @@
   "reino_a_vapor": {
    "n": 79,
    "p": {
-    "grimorio": 3,
+    "ep": 3,
+    "grimorio": 4,
     "sorteio create_2": 2,
     "xp": 1
    },
@@ -8330,7 +8334,8 @@
   "porta": {
    "n": 9,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio maquinas": 2,
     "xp": 1
    },
@@ -8715,7 +8720,8 @@
   "porta": {
    "n": 9,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_4": 2,
     "xp": 1
    },
@@ -8772,7 +8778,8 @@
   "alicerce": {
    "n": 5,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item minecraft:beacon": 2,
     "sorteio coroa": 3,
     "xp": 1
    },
@@ -9018,7 +9025,8 @@
   "todos_os_gigantes": {
    "n": 23,
    "p": {
-    "grimorio": 2,
+    "ep": 2,
+    "grimorio": 4,
     "sorteio cataclysm_2": 3,
     "xp": 1
    },
@@ -9240,7 +9248,8 @@
   "colosso": {
    "n": 10,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item tensura:pure_magisteel_ingot": 2,
     "sorteio tensura_3": 3,
     "xp": 1
    },
@@ -9797,7 +9806,8 @@
   "ifrit": {
    "n": 12,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_3": 2,
     "xp": 1
    },
@@ -9831,7 +9841,8 @@
   "orc_desastre": {
    "n": 8,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_3": 2,
     "xp": 1
    },
@@ -10364,7 +10375,8 @@
   "carrion": {
    "n": 12,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item tensura:monster_leather_special_a": 2,
     "sorteio tensura_4": 3,
     "xp": 1
    },
@@ -10375,7 +10387,8 @@
   "charybdis": {
    "n": 18,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_4": 2,
     "xp": 1
    },
@@ -10441,7 +10454,8 @@
   "hinata": {
    "n": 14,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_4": 2,
     "xp": 1
    },
@@ -10573,7 +10587,8 @@
   "convocador": {
    "n": 21,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item irons_spellbooks:upgrade_orb": 2,
     "sorteio irons_3": 3,
     "xp": 1
    },
@@ -11392,7 +11407,8 @@
   "mekasuit": {
    "n": 25,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item mekanism:module_energy_unit": 2,
     "sorteio modulo_mek": 3,
     "xp": 1
    },
@@ -12653,7 +12669,8 @@
   "prefeitura_cinco": {
    "n": 58,
    "p": {
-    "grimorio": 2,
+    "ep": 2,
+    "grimorio": 4,
     "item tensura:gold_coin": 3,
     "xp": 1
    },
@@ -14708,7 +14725,8 @@
   "desperto": {
    "n": 13,
    "p": {
-    "grimorio": 2,
+    "grimorio": 4,
+    "item tensura:gold_coin": 2,
     "sorteio tensura_4": 3,
     "xp": 1
    },
@@ -14875,7 +14893,8 @@
   "rainha": {
    "n": 6,
    "p": {
-    "grimorio": 3,
+    "dadiva": 3,
+    "grimorio": 4,
     "sorteio tensura_4": 2,
     "xp": 1
    },

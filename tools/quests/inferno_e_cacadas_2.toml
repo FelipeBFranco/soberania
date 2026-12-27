@@ -192,7 +192,7 @@ texto = [
 ]
 depende = ["preparo_feras"]
 tarefas = ["avanco tensura_neb:lion_king"]
-premios = ["xp 700", "grimorio", "sorteio tensura_4"]
+premios = ["xp 700", "item tensura:monster_leather_special_a 4", "sorteio tensura_4", "grimorio"]
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 
 [[q]]
@@ -223,7 +223,7 @@ texto = [
 ]
 depende = ["preparo_hinata"]
 tarefas = ["avanco tensura:great_saint_of_the_west"]
-premios = ["xp 700", "sorteio tensura_4", "grimorio"]
+premios = ["xp 700", "sorteio tensura_4", "dadiva", "grimorio"]
 icone = "minecraft:golden_sword"
 
 [[q]]
@@ -291,7 +291,7 @@ texto = [
 ]
 depende = ["preparo_charybdis"]
 tarefas = ["avanco tensura:ruler_of_the_skies"]
-premios = ["xp 1000", "sorteio tensura_4", "grimorio"]
+premios = ["xp 1000", "sorteio tensura_4", "dadiva", "grimorio"]
 icone = "tensura:charybdis_scale"
 
 [[q]]

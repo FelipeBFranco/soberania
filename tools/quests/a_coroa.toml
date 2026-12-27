@@ -663,7 +663,7 @@ texto = [
 ]
 depende = ["coroa"]
 tarefas = ["consome minecraft:cake 32", "consome minecraft:firework_rocket 64", "marcar O reino tem nome, e eu tenho título"]
-premios = ["xp 2000", "sorteio coroa", "grimorio"]
+premios = ["xp 2000", "sorteio coroa", "dadiva", "grimorio"]
 icone = "minecraft:firework_rocket"
 
 [[q]]

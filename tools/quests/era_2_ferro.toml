@@ -158,7 +158,7 @@ texto = [
 ]
 depende = ["duas_familias", "energia", "sigilo", "dimensao", "prefeitura_4", "dois_chefes"]
 tarefas = ["marcar Abrir o Portão"]
-premios = ["xp 500", "sorteio maquinas", "grimorio"]
+premios = ["xp 500", "sorteio maquinas", "dadiva", "grimorio"]
 
 # ── Reino ──
 [[q]]

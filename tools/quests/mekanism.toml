@@ -423,7 +423,7 @@ texto = [
 depende = ["polonio"]
 tarefas = ["item mekanism:modification_station", "item mekanism:mekasuit_bodyarmor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 600", "grimorio", "sorteio modulo_mek"]
+premios = ["xp 600", "item mekanism:module_energy_unit 4", "sorteio modulo_mek", "grimorio"]
 
 [[q]]
 nome = "antimateria"

@@ -3432,7 +3432,13 @@
 					type: "random"
 				}
 				{
+					existence: "MAX_EP"
 					id: "200000000304F003"
+					type: "tensura_ftb:existence_value"
+					value: 100
+				}
+				{
+					id: "200000000304F004"
 					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}

@@ -45,7 +45,7 @@ Como se escolhe um prêmio:
 - É do mesmo mod ou assunto da missão, e serve no próximo passo da mesma linha. Nunca o próprio item que a missão seguinte manda fazer, nem algo que o reino trava (`soberania:trava/…`). O validador acusa os dois.
 - Missão comum: XP e um item. Marco: XP, um item bom e um `sorteio` do degrau certo (`create_1` no começo, `create_2` no fim). O Grimório é de porta de Era, fim de capítulo grande e chefe forte: 20 missões ao todo, uma vez por jogador em cada uma.
 - Regalia, Selo de Vassalagem e mapa de chefe são parte do caminho: não troque.
-- **Trocar prêmio não muda o id dele**: o novo fica no lugar do antigo, então quem já resgatou não ganha de novo e quem não resgatou recebe o novo. Não aumente o número de prêmios de uma missão publicada: o prêmio a mais apareceria para quem já tinha pego tudo.
+- **Trocar prêmio não muda o id dele**: o novo fica no lugar do antigo, então quem já resgatou não ganha de novo e quem não resgatou recebe o novo. Não aumente o número de prêmios de uma missão publicada: o prêmio a mais apareceria para quem já tinha pego tudo. A exceção é de propósito: o `grimorio` entrou como quarto prêmio, com id novo, para quem já tinha resgatado a missão também ganhar o seu.
 
 Tabelas: `tabelas.toml`, uma seção por tabela, com `"id quantidade peso"` por linha. O gerador grava em `config/ftbquests/quests/reward_tables/sorteio_<nome>.snbt`. A tabela `sementes` traz todas as sementes do Mystical Agriculture que têm receita neste pack, com peso menor nas de nível alto; se uma semente entrar ou sair do jogo, refaça a lista.
 

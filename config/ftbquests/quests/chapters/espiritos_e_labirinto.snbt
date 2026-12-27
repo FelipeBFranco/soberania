@@ -415,7 +415,7 @@
 				}
 				{
 					id: "370000000300A002"
-					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					item: { count: 6, id: "tensura:pure_magisteel_ingot" }
 					type: "item"
 				}
 				{
@@ -423,6 +423,11 @@
 					id: "370000000300A003"
 					table_id: 8791026472632123392L
 					type: "random"
+				}
+				{
+					id: "370000000300A004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"

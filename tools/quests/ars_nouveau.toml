@@ -1433,4 +1433,4 @@ texto = [
 depende = ["luz_da_vila", "difusor", "entrega_no_armazem", "santuario", "muralha", "andarilho"]
 minimo = 3
 tarefas = ["marcar Aceito o cargo"]
-premios = ["xp 250", "grimorio", "sorteio ars_2"]
+premios = ["xp 250", "ep 100", "sorteio ars_2", "grimorio"]

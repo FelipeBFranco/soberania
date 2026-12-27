@@ -1030,5 +1030,5 @@ texto = [
 ]
 depende = ["prefeitura_quatro"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
-premios = ["xp 250", "grimorio", "item tensura:gold_coin 8"]
+premios = ["xp 250", "ep 200", "item tensura:gold_coin 8", "grimorio"]
 icone = "minecolonies:blockhuttownhall"

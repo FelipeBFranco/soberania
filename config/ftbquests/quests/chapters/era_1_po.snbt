@@ -672,7 +672,8 @@
 			rewards: [
 				{ id: "0B00000000000419", item: { count: 1, id: "minecolonies:blockhutbarracks" }, type: "item" }
 				{ exclude_from_claim_all: true, id: "0B00000000000519", table_id: 720575940379279604L, type: "random" }
-				{ id: "0B00000000000619", item: { count: 1, id: "soberania:grimorio_do_destino" }, type: "item" }
+				{ exclude_from_claim_all: true, id: "0B00000000000619", table_id: 8791026472634220544L, type: "random" }
+				{ id: "0B00000000000819", item: { count: 1, id: "soberania:grimorio_do_destino" }, type: "item" }
 				{ id: "0B00000000000719", type: "xp", xp: 200 }
 			]
 			shape: "gear"

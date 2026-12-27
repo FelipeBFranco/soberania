@@ -297,7 +297,7 @@
 				}
 				{
 					id: "3000000003008002"
-					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
@@ -305,6 +305,11 @@
 					id: "3000000003008003"
 					table_id: 8791026472632057856L
 					type: "random"
+				}
+				{
+					id: "3000000003008004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"

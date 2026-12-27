@@ -156,6 +156,12 @@ final class CapitalBuilder {
         return plan.npcs.stream().filter(spot -> !data.people().contains(spot.key())).map(spot -> origin.offset(spot.pos())).toList();
     }
 
+    /** After a crash the land may remember somebody the list forgot: the game writes them at different moments. */
+    private boolean isHome(CapitalPlan.NpcSpot spot) {
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath("soberania", spot.id());
+        return !level.getEntitiesOfClass(SoberaniaNpc.class, new AABB(origin.offset(spot.pos())).inflate(1.5), npc -> npc.npcId().equals(id)).isEmpty();
+    }
+
     /** Brings whoever the plan has and the city still lacks. */
     int settle() {
         int count = 0;
@@ -163,6 +169,11 @@ final class CapitalBuilder {
         BlockPos plaza = origin.offset(plan.center);
         for (CapitalPlan.NpcSpot spot : plan.npcs) {
             if (data.people().contains(spot.key())) continue;
+            if (isHome(spot)) {
+                data.people().add(spot.key());
+                data.setDirty();
+                continue;
+            }
             SoberaniaNpc npc = SoberaniaContent.NPC.get().create(level);
             if (npc == null) continue;
             BlockPos pos = origin.offset(spot.pos());

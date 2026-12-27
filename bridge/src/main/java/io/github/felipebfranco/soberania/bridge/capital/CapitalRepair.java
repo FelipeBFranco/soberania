@@ -107,7 +107,7 @@ final class CapitalRepair {
     }
 
     private boolean landIsReady() {
-        for (ChunkPos chunk : land) if (level.getChunkSource().getChunkNow(chunk.x, chunk.z) == null) return false;
+        for (ChunkPos chunk : land) if (level.getChunkSource().getChunkNow(chunk.x, chunk.z) == null || !level.areEntitiesLoaded(chunk.toLong())) return false;
         return true;
     }
 

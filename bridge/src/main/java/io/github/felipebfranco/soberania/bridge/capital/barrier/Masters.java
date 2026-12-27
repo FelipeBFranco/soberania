@@ -26,7 +26,7 @@ import java.util.Set;
 import java.util.UUID;
 
 /** Whether a player is behind a creature: tamed, named, summoned, raised as a shadow, or belonging to one that is. The player may be away. */
-final class Masters {
+public final class Masters {
     private static final int MOST = 12;
     /** How the mods that follow none of the game's ways call it. */
     private static final String[] NAMES = {"getOwnerUUID", "getSummonerUUID", "getLeaderUUID", "getOwner", "getSummoner", "getLeader"};
@@ -56,7 +56,7 @@ final class Masters {
         PLAYERS.clear();
     }
 
-    static boolean leadToPlayer(Entity entity) {
+    public static boolean leadToPlayer(Entity entity) {
         if (!(entity.level() instanceof ServerLevel level)) return false;
         Set<UUID> seen = new HashSet<>();
         Deque<Entity> open = new ArrayDeque<>();

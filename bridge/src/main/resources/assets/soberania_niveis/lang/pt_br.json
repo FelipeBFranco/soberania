@@ -42,5 +42,11 @@
   "item.soberania.calca_de_soberanio": "Calça de Soberânio",
   "item.soberania.botas_de_soberanio": "Botas de Soberânio",
   "item.soberania.liga_da_coroa": "Liga da Coroa",
-  "item.soberania.cetro_da_coroa": "Cetro da Coroa"
+  "item.soberania.cetro_da_coroa": "Cetro da Coroa",
+  "soberania.armadura.conjunto": "Conjunto completo:",
+  "soberania.armadura.poder.fogo": "Imune a fogo e lava",
+  "soberania.armadura.poder.firmeza": "Não é empurrado",
+  "soberania.armadura.poder.brasa": "Quem bate de perto pega fogo",
+  "soberania.armadura.poder.caldeira": "Caldeira: a luta enche a pressão; cheia, sobrecarga de força e velocidade",
+  "soberania.armadura.poder.pistoes": "Pistões: atropela correndo; a queda vira onda de choque"
 }

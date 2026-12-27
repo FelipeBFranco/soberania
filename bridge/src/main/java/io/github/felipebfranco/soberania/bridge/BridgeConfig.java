@@ -1,5 +1,6 @@
 package io.github.felipebfranco.soberania.bridge;
 
+import io.github.felipebfranco.soberania.bridge.tiers.ArmorConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 /** {@code config/soberania_bridge-common.toml}. */
@@ -77,6 +78,18 @@ public final class BridgeConfig {
     public static final ModConfigSpec.IntValue VEINS_PER_TICK = BUILDER
         .comment("Quantos chunks por tique recebem os veios. Os outros esperam a vez.")
         .defineInRange("metais.chunks_por_tique", 4, 1, 64);
+
+    public static final ModConfigSpec.BooleanValue METAL_MOTION = BUILDER
+        .comment("Só na tela de quem joga: as armas e as armaduras dos metais do reino se mexem e a luz delas pulsa. Desligado, ficam paradas, com a luz acesa.")
+        .define("metais.animacoes", true);
+
+    public static final ModConfigSpec.BooleanValue METAL_GAUGE = BUILDER
+        .comment("Só na tela de quem joga: o medidor pequeno, embaixo da mira, que mostra quanto falta para o estado especial da armadura.")
+        .define("metais.medidor", true);
+
+    static {
+        ArmorConfig.define(BUILDER);
+    }
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

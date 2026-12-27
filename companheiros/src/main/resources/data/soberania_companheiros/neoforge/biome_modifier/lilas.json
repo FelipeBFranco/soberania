@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#soberania_companheiros:nasce/lilas",
+  "spawners": {
+    "type": "soberania_companheiros:lilas",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

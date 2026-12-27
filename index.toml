@@ -146,7 +146,7 @@ hash = "8655a46f7aaaf1e6bebffb079937da7760244f6f212a47713e7808df5131781b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/capital.snbt"
-hash = "78e91dce3d0a82b548f181e922332e7cad8ab271881b6261720179e0f0c6aafc"
+hash = "48be6bb0939c8847b98ac337d80643cb72012cf1b531235e02e22b36ccd6a757"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/como_funciona.snbt"
@@ -314,7 +314,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "6fa1a43f1a1aca4c98451cf72aa60396a3ff8906cdbd34b13d938f29731e154b"
+hash = "1cac376773c2134f4e275ec38fba770937c30129833ef40f9a08ec8900b02bd1"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -2917,16 +2917,20 @@ file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/
 hash = "1fe853c5b14e8379ba14be9174115beeccf74f95ff632c84349360939339e782"
 
 [[files]]
+file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/barreira.json"
+hash = "1330ea42db1d82f2e5ad6b9bdfc9eec6561ce086419231b91f0911816073a471"
+
+[[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/capital.json"
 hash = "dddfc2f5ffbe975d2d099f1a895e359540a594c67a28daedf4f49499a60d421f"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/cargas.json"
-hash = "f2468e8b7fb42214bea0a7770bc9fc1ffca918218c8df43eda775889dda4beea"
+hash = "c7a5a41a8f53c794bb78528747d0fb8d377900f7d0b5e65af7aebdaf3bf0cb33"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/cerco.json"
-hash = "04a6c16f15db50d3db84f4fad1fb2ac4eb87d375a36440d579e6d9b30d6832c3"
+hash = "92f633a5681c6b149b97c1f8d101069c13918a79d0c334405568a499d19e0546"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/cidadela.json"
@@ -2934,11 +2938,11 @@ hash = "f6017f6aa650e7b22446b8575341f7589dc18282a61b3252c9e5443564cf3d59"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/emissario.json"
-hash = "78f73a1aee183b6fab1ede18c83f05e01935976ad84c2523adbd43dfab04510c"
+hash = "9436150d9f47843b8ca9b6428b4762496e4f0ff2f544998e6057f6bd32cdd9a3"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/governo.json"
-hash = "fa1e8211451557858dbef206203a19fb52fa29ca5cec775f9973529bb4b377de"
+hash = "fb321133dd612e997a31a55c67332879e2fa34ae704c9c5fbce71152c1a9d4f9"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/guardas.json"
@@ -2946,31 +2950,31 @@ hash = "68283529a45f0e4d3f5c52b9f1e8faf0372b0a1f439ab45ad9cd2f9634aa8edf"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/guerra.json"
-hash = "67ccdad4ef4bccdc399fbafa1b36e619592beadf6c2bc809cb7e21d5f64d189d"
+hash = "e70dca0881ac5f9e6b6d3936eb16c9c6bc5b3c36823b457f49c423503c66e7c4"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/moedas.json"
-hash = "268174576193d86b170547dc13bf1b0856250bbf8b8e18d643d31c54475912e2"
+hash = "e6145aeca53ae598e3f4e4f3eafef8d59e0c4e0a02bacecd2c32f80d316719e9"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/moradores.json"
-hash = "9b21cc44797337864c09dc35ce70f6991a7567bcd9f24750e128ea568cc4603e"
+hash = "7bd38309fbb087d1d5d088fe57f745a8858969f4ae978cd58d5ca828cf9de7ba"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/nacoes.json"
-hash = "ac989f2bfe46c06f5215458f5fdc346e216ddc89479672cc83c1556aa8350bce"
+hash = "9865027ee7fbc454bcdddddc42a58fad17e1cd2fc086de85a928268cb5b7586b"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/posto.json"
-hash = "513c460f7435ee13ada61e8e3bdf9101ab6e0bd6b8671c822ae50a2faba24bb7"
+hash = "2680697feab85e442af2165a66238c612678e1a6980474ca797e558e60f3117e"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/servicos.json"
-hash = "ab006fe00bdf9d074cbacd63065df57b61483323f69699eaba2e1bbe37beafb4"
+hash = "4a98fa8501e3e706679692258d88696c074a7c648ec7451b92c474fc9c482a38"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/ultimato.json"
-hash = "a177e1d124498c3241799eb62cd4ab3dff066953411ab969fcd1b89233d8dab6"
+hash = "94fe88c84db63eaeeb70c9b6604a9fdd52e33a321e9f329195ef285a75a46e7d"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/comeco/amigos.json"
@@ -6054,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "af1b22f4549683ecc2fc623bb9d849e94cd366c25515bc5f81bbacba2c05ba13"
+hash = "46f98d42b14bf28c6f3800c83807517288fdd44ae62a72cb9a0aea8b4f5305c2"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "faecbee95e691196b8a98933ae69c93727435f9dd7c01aa139d22bdda71f7648"
+hash = "15f66ea5c90da2c465c9c18bbf1813f62fbcd376cd8546940a8cdca60c89a26a"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -6602,7 +6606,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "5951f4229e3fb82f10fad9e760483923e177dc8bef1b76f91523e2cf083459ea"
+hash = "2f7614e599c2e731635b7367e7451298c4fb8446ff3a39ca07bdf5ce9bdde60d"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"

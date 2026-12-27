@@ -3846,12 +3846,21 @@
 	quest.260000000100D000.quest_desc: [
 		"A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana."
 		""
-		"Os guardas não atiram: a cidade já não deixa ninguém ferir nem quebrar nada. O fuzil não tem receita e não está à venda."
+		"Os guardas não atiram: quem barra as criaturas é a &bBarreira do Reino&r. Mas falam bastante. Converse mais de uma vez. O fuzil não tem receita e não está à venda."
 		""
 		"&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r"
 	]
 	quest.260000000100D000.quest_subtitle: "Olhe com os olhos"
 	quest.260000000100D000.title: "O Fuzil Arcano"
+	quest.260000000100E000.quest_desc: [
+		"Em volta da Capital há um véu quase invisível, de favos de luz roxa: a &bBarreira do Reino&r. Criatura maligna que encosta nela brilha e se desfaz em poeira."
+		""
+		"Não sobra item nem experiência. Você, seus bichos domados e as sombras do Domador passam sem sentir nada."
+		""
+		"&7Dica: para ver acontecer, espere a noite perto dos portões, do lado de dentro.&r"
+	]
+	quest.260000000100E000.quest_subtitle: "Era um zumbi"
+	quest.260000000100E000.title: "Fumaça roxa"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""
@@ -9832,6 +9841,7 @@
 	reward.260000000200B001.title: "Fui apresentado à corte"
 	reward.260000000200C001.title: "Escolhi o meu governo"
 	reward.260000000200D001.title: "Cumprimentei um guarda"
+	reward.260000000200E001.title: "Vi a barreira"
 	reward.3000000002001001.title: "Vou olhar as barras"
 	reward.3000000002002001.title: "Entendi o preço"
 	reward.3000000002003001.title: "Certo, lá fora então"
@@ -10224,6 +10234,7 @@
 	task.260000000200B001.title: "Fui apresentado à corte"
 	task.260000000200C001.title: "Escolhi o meu governo"
 	task.260000000200D001.title: "Cumprimentei um guarda"
+	task.260000000200E001.title: "Vi a barreira"
 	task.3000000002001001.title: "Vou olhar as barras"
 	task.3000000002002001.title: "Entendi o preço"
 	task.3000000002003001.title: "Certo, lá fora então"

@@ -168,6 +168,8 @@ nem quebrar.
 - **General Valka Ferraz**, no caminho do castelo: cuida da muralha e dos portões, e vende flechas, escudo e armadura de ferro.
 - **Guarda Imperial**, na escadaria, no portal, na sala do trono e nos portões da muralha: carrega o **Fuzil Arcano**, que não atira, não tem
   receita e não está à venda. Clique num guarda para saber onde fica o Imperador.
+- **Barreira do Reino**, em volta de toda a Capital: criatura maligna que encosta nela brilha em roxo e se desfaz, sem deixar item nem
+  experiência. Jogadores, moradores, colonos, criaturas com dono e as sombras do Domador passam. Goblins e orcs em paz também.
 - **Mestra Odila**, na casa da guilda: registro de aventureiro e quadro de **contratos**, pagos em moedas.
 - **Caio das Rotas**, na praça: vende o caminho até vilas, torres e ruínas. O lugar aparece com um X no mapa que ele entrega
   e como ponto no seu minimapa. Se ele não achar nada por perto, não cobra.
@@ -338,7 +340,7 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 - **Domar:** clique nele com a comida. Cada tentativa gasta uma. Domado, ele senta. A mesma comida cura e, com dois da mesma espécie, dá filhote.
 - **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.
 - **Montar:** ponha uma sela num adulto. A tesoura tira a sela, e corante pinta a coleira. Segure o pulo para saltar.
-- **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em fases. Só quem o vence pode domesticá-lo.
+- **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em fases. Só quem o vence pode domesticá-lo. Não solta itens, só a Brasa do Sol de cada um, e dá o dobro da experiência do Ender Dragon. Domado, não tem filhotes.
   Domado, atira espadas de luz em quem ataca você e abre um escudo no golpe. Ele poupa você, os seus bichos e o seu time, e não protege sentado.
 - **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
 

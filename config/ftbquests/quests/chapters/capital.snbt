@@ -209,7 +209,7 @@
 			description: [
 				"A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana."
 				""
-				"Os guardas não atiram: a cidade já não deixa ninguém ferir nem quebrar nada. O fuzil não tem receita e não está à venda."
+				"Os guardas não atiram: quem barra as criaturas é a &bBarreira do Reino&r. Mas falam bastante. Converse mais de uma vez. O fuzil não tem receita e não está à venda."
 				""
 				"&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r"
 			]
@@ -236,6 +236,39 @@
 			title: "O Fuzil Arcano"
 			x: 7.5d
 			y: 1.75d
+		}
+		{
+			dependencies: ["260000000100D000"]
+			description: [
+				"Em volta da Capital há um véu quase invisível, de favos de luz roxa: a &bBarreira do Reino&r. Criatura maligna que encosta nela brilha e se desfaz em poeira."
+				""
+				"Não sobra item nem experiência. Você, seus bichos domados e as sombras do Domador passam sem sentir nada."
+				""
+				"&7Dica: para ver acontecer, espere a noite perto dos portões, do lado de dentro.&r"
+			]
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "260000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "260000000300E001"
+					type: "xp"
+					xp: 20
+				}
+			]
+			subtitle: "Era um zumbi"
+			tasks: [
+				{
+					id: "260000000200E001"
+					title: "Vi a barreira"
+					type: "checkmark"
+				}
+			]
+			title: "Fumaça roxa"
+			x: 7.5d
+			y: 3.5d
 		}
 		{
 			dependencies: ["260000000100B000"]

@@ -3121,6 +3121,15 @@
   }
  },
  "capital": {
+  "barreira": {
+   "n": 14,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Vi a barreira": 1
+   }
+  },
   "cambio": {
    "n": 3,
    "p": {

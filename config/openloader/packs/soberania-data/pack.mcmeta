@@ -2,5 +2,10 @@
   "pack": {
     "pack_format": 48,
     "description": "Soberania: Ferro e Mana — datapack (kits, tabelas de loot)"
+  },
+  "filter": {
+    "block": [
+      { "namespace": "herbsandharvest", "path": "loot_modifiers/add_.*_to_chests/.*" }
+    ]
   }
 }

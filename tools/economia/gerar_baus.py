@@ -28,21 +28,27 @@ def grupo(texto):
     return sai
 
 def entradas(grupos, alvo, teto=24):
-    """Cada sorteio vale perto do alvo; cada grupo que tiver algo cabível pesa igual"""
-    sai = []
-    for g in grupos:
-        es = []
-        for i, v in dict(grupo(g)).items():
-            if v <= 0 or v * 40 < alvo or v > alvo * 14: continue
-            pilha = 1 if i in ESP else int(ITENS[i]['pilha']); n = alvo / v; lim = min(pilha, teto)
-            e = {'type': 'minecraft:item', 'name': ESP[i]['item'] if i in ESP else i}; f = list(ESP[i]['funcoes']) if i in ESP else []
-            if min(n, lim) >= 1.5:
-                m = min(n, lim); a, b = max(1, round(m * .6)), max(2, min(pilha, round(m * 1.4)))
-                f.append({'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': a, 'max': b}})
-            if f: e['functions'] = f
-            es.append((e, min(1, n)))
-        tot = sum(p for _, p in es)
-        for e, p in es: e['weight'] = max(1, round(2000 * p / tot)); sai.append(e)
+    """Um sorteio vale, em média, o alvo. Cada grupo tem a mesma chance, menos o que só tem coisa cara, que sai menos"""
+    dentro = [[(i, v, 1 if i in ESP else int(ITENS[i]['pilha'])) for i, v in dict(grupo(g)).items() if v > 0 and alvo / 40 <= v <= alvo * 14] for g in grupos]
+    def monta(t):
+        sai = []
+        for es in dentro:
+            for i, v, pilha in es:
+                m = min(t / v, pilha, teto); a, b = (max(1, round(m * .6)), max(2, min(pilha, round(m * 1.4)))) if m >= 1.5 else (1, 1)
+                sai.append((i, v, a, b, min(1, t / v) / len(es)))
+        return sai
+    media = lambda l: sum(p * v * (a + b) / 2 for i, v, a, b, p in l) / sum(p for *_, p in l)
+    lo, hi = alvo / 20, alvo * 3
+    for _ in range(40):
+        t = (lo + hi) / 2
+        if media(monta(t)) > alvo: hi = t
+        else: lo = t
+    sai, fim = [], monta(lo)
+    for i, v, a, b, p in fim:
+        e = {'type': 'minecraft:item', 'name': ESP[i]['item'] if i in ESP else i}; f = list(ESP[i]['funcoes']) if i in ESP else []
+        if b > 1: f.append({'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': a, 'max': b}})
+        if f: e['functions'] = f
+        e['weight'] = max(1, round(5000 * p)); sai.append(e)
     return sai
 
 def sorteios(r): return r[0] if r[0] == r[1] else {'type': 'minecraft:uniform', 'min': r[0], 'max': r[1]}

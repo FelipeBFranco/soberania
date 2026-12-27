@@ -24,3 +24,20 @@ Item barato: junte unidades até o preço dar moeda inteira (trigo a 0,04 vira 6
 - Matéria-prima ou coisa sem receita: `ancoras.toml`. Item novo na tabela, camada ou lugar: `itens.toml`.
 - Gerar de novo: `python -I valores.py <pasta economia/ do servidor de teste>`. Acusa id que não existe, item que o Almost Unified troca, item sem valor e receita que daria lucro comprando na loja e vendendo à capital. `--raiz` mostra a matéria-prima que falta; `--explica id,id` mostra a conta.
 - A pasta `economia/` vem da sonda: `simulador/montar.sh <servidor>` compila o mod de teste e `simulador/rodar.sh <servidor> <saída> "economia dump"` despeja itens, receitas, tags e loot do jogo carregado. Só no servidor de teste, nunca no pack.
+
+# Baús das masmorras
+
+O pack **soma** recompensa ao que cada mod já põe no baú; nada foi tirado, menos a enxurrada de sementes do Herbs and Harvest. Tudo é dado (`data/soberania/loot_table/baus` e `loot_modifiers/baus` do datapack `soberania-data`), gerado de `baus.toml`: não edite os JSON à mão.
+
+| Faixa | Lugares | Soma média por baú |
+|---|---|---|
+| 1 simples | ruínas, acampamentos, vilas de goblins | 27 bronzes (barril e mantimento: 12) |
+| 2 média | masmorra comum, mina, templo, Nether pequeno | 85 |
+| 3 difícil | tesouro de forte e de navio, bastião, fortaleza, covil de dragão, dimensões | 250 |
+| 4 colossal | cidade antiga, End, torres de mago do Tensura, chefes | 820 |
+
+- **Masmorra nova**: uma linha `[[lugar]]` com `faixa`, `tema` e as tabelas (aceita `*`; a primeira que casa vale) e rodar `python -I gerar_baus.py <pasta economia/>`. Tabela de mod ausente pode ficar escrita. `--lista` mostra os baús ainda sem faixa.
+- **Mais farto ou mais magro**: os números de `[faixa.N]`. Tirar tudo de uma faixa: apague os `[[lugar]]` dela.
+- **Item novo no tema**: id ou `categoria:assunto[:camada]` da tabela de valores. O gerador escolhe a quantidade e a raridade para o sorteio valer o alvo da faixa.
+- **Fora de propósito**: cofres de provação (o pack os deixa repetir e virariam fazenda), geradores, vasos, casas de vila e o Templo do Okami.
+- **Medir**: `economia simular 2000` no servidor de teste, antes e depois, e `comparar.py`.

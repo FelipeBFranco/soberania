@@ -2934,7 +2934,7 @@ hash = "92f633a5681c6b149b97c1f8d101069c13918a79d0c334405568a499d19e0546"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/cidadela.json"
-hash = "f6017f6aa650e7b22446b8575341f7589dc18282a61b3252c9e5443564cf3d59"
+hash = "2ec4ade81aef7bad7d0fe979837c56d2ad7fe99bc3254a5fdf60c7dd44c6f60a"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/emissario.json"
@@ -6058,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "46f98d42b14bf28c6f3800c83807517288fdd44ae62a72cb9a0aea8b4f5305c2"
+hash = "394de1350cfb12d783c32b55ab0798435ab62056b34056d598613ff29fb1f0a0"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "15f66ea5c90da2c465c9c18bbf1813f62fbcd376cd8546940a8cdca60c89a26a"
+hash = "905a99c2da5eadb55d226e1724a415e3e84949437e016894890d6ed5188d6dc0"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"

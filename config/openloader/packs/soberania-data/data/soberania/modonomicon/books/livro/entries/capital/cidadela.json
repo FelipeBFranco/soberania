@@ -26,6 +26,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.capital.cidadela.2.title",
    "text": "livro.soberania.capital.cidadela.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.cidadela.3.title",
+   "text": "livro.soberania.capital.cidadela.3.text"
   }
  ],
  "parents": [

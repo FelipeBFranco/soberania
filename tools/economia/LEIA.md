@@ -1,0 +1,24 @@
+# Economia: quanto vale cada item
+
+`valores.csv` é a tabela única: loja, compra da capital, baús e prêmios de missão usam os mesmos números. É gerada; não edite à mão.
+
+| Coluna | O que é |
+|---|---|
+| `id`, `mod`, `categoria`, `assunto` | o item e o tema (para casar missão, vendedor ou masmorra com ele) |
+| `camada` | 1 começo, 2 meio, 3 fim, 4 auge |
+| `valor` | valor justo de **uma** unidade, em moedas de bronze (10 bronzes = 1 prata, 250 = 1 ouro, 2.500 = 1 ouro estelar) |
+| `loja` | preço sugerido de venda ao jogador (vazio: não vender) |
+| `compra` | preço sugerido que a capital paga (vazio: não comprar). Quanto mais automática a produção, menor |
+| `teto_dia` | quantos bronzes por dia e por jogador a capital aceita pagar por aquele item |
+| `infinito` | dá para produzir sem fim? `nao` ou as formas, juntas por `+`: `mystical`, `mystical agradditions`, `abelhas`, `laser`, `mineradora`, `monstros`, `plantio`, `feito de infinito` |
+| `onde` | `loja`, `compra`, `bau`, `missao`, juntos por `+`; `nunca` = não dar nem vender |
+| `trava` | `e trava`: porta do reino, nunca de graça; `contem trava`: leva uma dentro, só na loja |
+| `origem` | `ancora` (valor posto à mão) ou a receita de onde saiu a conta |
+| `pilha` | tamanho máximo da pilha |
+
+Item barato: junte unidades até o preço dar moeda inteira (trigo a 0,04 vira 64 por 2 ou 3 bronzes). Prêmio de missão: some `valor × quantidade`; sugestão por missão comum: camada 1 de 8 a 30, camada 2 de 40 a 150, camada 3 de 200 a 600, camada 4 de 1.000 a 3.000; marco, três vezes isso.
+
+## Mudar
+- Matéria-prima ou coisa sem receita: `ancoras.toml`. Item novo na tabela, camada ou lugar: `itens.toml`.
+- Gerar de novo: `python -I valores.py <pasta economia/ do servidor de teste>`. Acusa id que não existe, item que o Almost Unified troca, item sem valor e receita que daria lucro comprando na loja e vendendo à capital. `--raiz` mostra a matéria-prima que falta; `--explica id,id` mostra a conta.
+- A pasta `economia/` vem da sonda: `simulador/montar.sh <servidor>` compila o mod de teste e `simulador/rodar.sh <servidor> <saída> "economia dump"` despeja itens, receitas, tags e loot do jogo carregado. Só no servidor de teste, nunca no pack.

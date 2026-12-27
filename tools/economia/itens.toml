@@ -1,0 +1,572 @@
+# Itens que valem para loja, compra, baú e missão. O valor sai de ancoras.toml ou da receita (valores.py).
+# camada: 1 começo, 2 meio, 3 fim, 4 auge. onde: loja (a capital vende), compra (a capital compra), bau, missao.
+# assunto: o tema, para a missão e o baú escolherem por ele. O mod sai do próprio id.
+
+[[g]]
+categoria = "materia"
+assunto = "minerio"
+camada = 1
+onde = "loja compra bau missao"
+itens = "minecraft:coal minecraft:iron_ingot minecraft:copper_ingot minecraft:gold_ingot minecraft:redstone minecraft:lapis_lazuli minecraft:quartz minecraft:glowstone_dust minecraft:amethyst_shard mekanism:ingot_osmium mekanism:ingot_tin mekanism:ingot_lead create:zinc_ingot immersiveengineering:ingot_aluminum immersiveengineering:ingot_nickel tensura:silver_ingot ae2:certus_quartz_crystal mekanism:fluorite_gem actuallyadditions:black_quartz mysticalagriculture:prosperity_shard minecraft:obsidian"
+[[g]]
+categoria = "materia"
+assunto = "minerio bruto"
+camada = 1
+onde = "compra bau missao"
+itens = "minecraft:raw_iron minecraft:raw_copper minecraft:raw_gold mekanism:raw_osmium mekanism:raw_tin mekanism:raw_lead mekanism:raw_uranium create:raw_zinc immersiveengineering:raw_aluminum immersiveengineering:raw_nickel tensura:raw_silver powah:uraninite_raw silentgear:raw_crimson_iron silentgear:raw_azure_silver modern_industrialization:raw_antimony"
+[[g]]
+categoria = "materia"
+assunto = "gema"
+camada = 2
+onde = "loja compra bau missao"
+itens = "minecraft:diamond minecraft:emerald silentgems:ruby silentgems:sapphire silentgems:topaz silentgems:garnet silentgems:peridot silentgems:opal silentgems:aquamarine silentgems:tanzanite silentgems:alexandrite silentgems:black_diamond silentgems:white_diamond silentgear:bort irons_jewelry:moonstone irons_jewelry:onyx evilcraft:dark_gem forbidden_arcanus:arcane_crystal iceandfire:sapphire_gem astralsorcery:aquamarine xycraft_world:xychorium_gem_blue xycraft_world:xychorium_gem_green xycraft_world:xychorium_gem_red"
+[[g]]
+categoria = "materia"
+assunto = "liga"
+camada = 2
+onde = "loja compra bau missao"
+itens = "create:brass_ingot mekanism:ingot_steel mekanism:ingot_bronze immersiveengineering:ingot_electrum createaddition:electrum_ingot immersiveengineering:ingot_constantan mekanism:ingot_uranium mekanism:ingot_refined_glowstone mekanism:ingot_refined_obsidian enderio:redstone_alloy_ingot enderio:conductive_alloy_ingot enderio:energetic_alloy_ingot enderio:vibrant_alloy_ingot enderio:pulsating_alloy_ingot enderio:dark_steel_ingot enderio:soularium_ingot enderio:end_steel_ingot powah:steel_energized powah:uraninite bigreactors:yellorium_ingot bigreactors:graphite_ingot pneumaticcraft:ingot_iron_compressed modern_industrialization:antimony_ingot modern_industrialization:invar_ingot modern_industrialization:cupronickel_ingot modern_industrialization:stainless_steel_ingot modern_industrialization:platinum_ingot oritech:energite_ingot oritech:adamant_ingot oritech:duratium_ingot oritech:biosteel_ingot silentgear:crimson_iron_ingot silentgear:crimson_steel_ingot silentgear:azure_silver_ingot silentgear:azure_electrum_ingot silentgear:blaze_gold_ingot justdirethings:ferricore_ingot justdirethings:blazegold_ingot forbidden_arcanus:deorum_ingot forbidden_arcanus:obsidiansteel_ingot naturesaura:infused_iron naturesaura:tainted_gold naturesaura:sky_ingot industrialforegoing:pink_slime_ingot ad_astra:desh_ingot ad_astra:ostrum_ingot ad_astra:etrium_ingot railcraft:invar_ingot immersiveengineering:ingot_hop_graphite irons_spellbooks:arcane_ingot"
+[[g]]
+categoria = "materia"
+assunto = "metal raro"
+camada = 3
+onde = "loja compra bau missao"
+itens = "minecraft:netherite_scrap minecraft:netherite_ingot occultism:iesnium_ingot draconicevolution:draconium_ingot irons_spellbooks:raw_mithril irons_spellbooks:mithril_ingot ad_astra:calorite_ingot modern_industrialization:titanium_ingot modern_industrialization:tungsten_ingot modern_industrialization:chromium_ingot modern_industrialization:iridium_ingot justdirethings:celestigem justdirethings:eclipsealloy_ingot astralsorcery:starmetal_ingot silentgear:tyrian_steel_ingot aquaculture:neptunium_ingot neovitae:ingot_hellforged bigreactors:cyanite_ingot bigreactors:ludicrite_ingot"
+[[g]]
+categoria = "materia"
+assunto = "metal supremo"
+camada = 4
+onde = "loja bau missao"
+itens = "draconicevolution:awakened_draconium_ingot cataclysm:witherite_ingot cataclysm:enderite_ingot cataclysm:ancient_metal_ingot cataclysm:ignitium_ingot cataclysm:cursium_ingot mysticalagradditions:insanium_ingot modern_industrialization:superconductor_ingot bigreactors:insanite_ingot"
+
+[[g]]
+categoria = "monstro"
+assunto = "despojo"
+camada = 1
+onde = "loja compra bau missao"
+itens = "minecraft:bone minecraft:string minecraft:gunpowder minecraft:spider_eye minecraft:slime_ball minecraft:leather minecraft:feather minecraft:ink_sac minecraft:glow_ink_sac minecraft:ender_pearl minecraft:blaze_rod minecraft:magma_cream minecraft:phantom_membrane minecraft:ghast_tear minecraft:rabbit_foot minecraft:turtle_scute minecraft:armadillo_scute minecraft:honeycomb"
+[[g]]
+categoria = "monstro"
+assunto = "despojo raro"
+camada = 2
+onde = "loja compra bau missao"
+itens = "minecraft:breeze_rod minecraft:shulker_shell minecraft:nautilus_shell minecraft:echo_shard minecraft:prismarine_crystals minecraft:dragon_breath minecraft:wither_skeleton_skull minecraft:sponge minecraft:zombie_head minecraft:skeleton_skull minecraft:creeper_head minecraft:piglin_head evilcraft:werewolf_bone evilcraft:dark_power_gem iceandfire:witherbone iceandfire:pixie_dust iceandfire:shiny_scales iceandfire:hippogryph_talon iceandfire:hippocampus_fin iceandfire:deathworm_chitin_yellow iceandfire:cockatrice_eye iceandfire:stymphalian_bird_feather iceandfire:troll_tusk iceandfire:amphithere_feather iceandfire:ectoplasm iceandfire:dread_shard mowziesmobs:naga_fang mowziesmobs:glowing_jelly cataclysm:koboleton_bone cataclysm:lacrima"
+[[g]]
+categoria = "monstro"
+assunto = "dragao"
+camada = 3
+onde = "compra bau missao"
+itens = "iceandfire:dragonbone iceandfire:dragonscales_red iceandfire:dragonscales_blue iceandfire:dragonscales_electric iceandfire:fire_dragon_blood iceandfire:ice_dragon_blood iceandfire:lightning_dragon_blood iceandfire:fire_dragon_heart iceandfire:ice_dragon_heart iceandfire:lightning_dragon_heart iceandfire:sea_serpent_fang iceandfire:hydra_fang iceandfire:hydra_heart iceandfire:siren_tear bookofdragons:gronckle_iron irons_spellbooks:dragonskin"
+[[g]]
+categoria = "monstro"
+assunto = "tensura"
+camada = 1
+onde = "loja compra bau missao"
+itens = "tensura:low_quality_magic_crystal tensura:monster_leather_d tensura:monster_leather_c tensura:slime_chunk tensura:slime_core tensura:sticky_thread tensura:steel_thread tensura:giant_ant_carapace tensura:centipede_stinger tensura:spider_fang tensura:blade_tiger_tail tensura:beast_horn"
+[[g]]
+categoria = "monstro"
+assunto = "tensura"
+camada = 2
+onde = "loja compra bau missao"
+itens = "tensura:medium_quality_magic_crystal tensura:monster_leather_b tensura:knight_spider_carapace tensura:armorsaurus_scale tensura:armorsaurus_shell tensura:serpent_scale tensura:hell_moth_silk tensura:dragon_peacock_feather tensura:invisible_feather tensura:fire_elemental_shard tensura:water_elemental_shard tensura:earth_elemental_shard tensura:wind_elemental_shard tensura:space_elemental_shard"
+[[g]]
+categoria = "monstro"
+assunto = "tensura"
+camada = 3
+onde = "loja compra bau missao"
+itens = "tensura:high_quality_magic_crystal tensura:monster_leather_a tensura:monster_leather_special_a tensura:charybdis_scale tensura:unicorn_horn tensura:gehenna_moth_silk tensura:daemon_essence tensura:elemental_essence tensura:dragon_essence"
+[[g]]
+categoria = "monstro"
+assunto = "chefe"
+camada = 4
+onde = "loja bau missao"
+itens = "minecraft:nether_star minecraft:heavy_core draconicevolution:dragon_heart draconicevolution:small_chaos_frag tensura:charybdis_core tensura:royal_blood ars_nouveau:wilden_tribute"
+
+[[g]]
+categoria = "tensura"
+assunto = "minerio magico"
+camada = 2
+onde = "loja compra bau missao"
+itens = "tensura:magic_ore tensura:low_magisteel_ingot tensura:high_magisteel_ingot"
+[[g]]
+categoria = "tensura"
+assunto = "metal magico"
+camada = 3
+onde = "loja bau missao"
+itens = "tensura:mithril_ingot tensura:orichalcum_ingot tensura:pure_magisteel_ingot"
+[[g]]
+categoria = "tensura"
+assunto = "metal magico"
+camada = 4
+onde = "loja bau missao"
+itens = "tensura:adamantite_ingot tensura:hihiirokane_ingot"
+[[g]]
+categoria = "pocao"
+assunto = "tensura"
+camada = 1
+onde = "loja bau missao"
+itens = "tensura:hipokute_grass tensura:hipokute_seeds tensura:low_potion tensura:low_arcane_potion tensura:silver_apple"
+[[g]]
+categoria = "pocao"
+assunto = "tensura"
+camada = 2
+onde = "loja bau missao"
+itens = "tensura:high_potion tensura:medium_arcane_potion"
+[[g]]
+categoria = "pocao"
+assunto = "tensura"
+camada = 3
+onde = "loja bau missao"
+itens = "tensura:full_potion tensura:high_arcane_potion tensura:revival_elixir"
+[[g]]
+categoria = "livro"
+assunto = "tensura"
+camada = 2
+onde = "loja bau missao"
+itens = "tensura:grimoire_d tensura:grimoire_c tensura:battlewill_manual tensura:unbound_tome tensura:basic_bows_schematic tensura:short_sword_schematic tensura:long_sword_schematic tensura:great_sword_schematic tensura:japanese_sword_schematic tensura:spear_schematic tensura:kunai_schematic tensura:shield_schematic tensura:magic_staff_schematic tensura:hunting_knife_schematic tensura:monster_leather_gear_schematic tensura:iron_gear_schematic tensura:silver_gear_schematic tensura:gold_gear_schematic tensura:diamond_gear_schematic tensura:spider_bows_schematic tensura:ant_carapace_gear_schematic tensura:serpent_scalemail_gear_schematic tensura:knight_spider_carapace_gear_schematic tensura:low_magisteel_gear_schematic"
+[[g]]
+categoria = "livro"
+assunto = "tensura"
+camada = 3
+onde = "loja bau missao"
+itens = "tensura:grimoire_b tensura:grimoire_a tensura:magic_tome tensura:high_magisteel_gear_schematic tensura:armorsaurus_scalemail_gear_schematic tensura:charybdis_scalemail_gear_schematic tensura:mithril_gear_schematic tensura:orichalcum_gear_schematic tensura:pure_magisteel_gear_schematic tensura:dark_set_schematic tensura:web_gun_schematic tensura_skill_books:skill_study_book"
+[[g]]
+categoria = "livro"
+assunto = "tensura"
+camada = 4
+onde = "loja bau missao"
+itens = "tensura:grimoire_special_a tensura:adamantite_gear_schematic tensura:hihiirokane_gear_schematic tensura:race_reset_scroll tensura:skill_reset_scroll tensura:character_reset_scroll"
+[[g]]
+categoria = "arma"
+assunto = "tensura"
+camada = 2
+onde = "loja bau missao"
+itens = "tensura:silver_katana tensura:silver_tachi tensura:silver_spear tensura:diamond_katana tensura:diamond_odachi tensura:low_magisteel_katana tensura:low_magisteel_great_sword tensura:low_magisteel_spear tensura:low_magisteel_scythe tensura:low_magisteel_pickaxe tensura:low_magisteel_chestplate tensura:low_magisteel_helmet tensura:low_magisteel_leggings tensura:low_magisteel_boots tensura:spider_bow tensura:war_bow tensura:armorsaurus_shield tensura:tempest_scale_sword tensura:tempest_scale_shield tensura:centipede_dagger tensura:spider_dagger tensura:beast_horn_spear tensura:blade_tiger_scythe tensura:medium_magic_staff tensura:anti_magic_mask"
+[[g]]
+categoria = "arma"
+assunto = "tensura"
+camada = 3
+onde = "loja bau missao"
+itens = "tensura:high_magisteel_katana tensura:high_magisteel_great_sword tensura:high_magisteel_spear tensura:high_magisteel_pickaxe tensura:high_magisteel_chestplate tensura:high_magisteel_helmet tensura:high_magisteel_leggings tensura:high_magisteel_boots tensura:mithril_katana tensura:mithril_pickaxe tensura:mithril_chestplate tensura:mithril_helmet tensura:mithril_leggings tensura:mithril_boots tensura:orichalcum_katana tensura:orichalcum_pickaxe tensura:orichalcum_chestplate tensura:high_magic_staff tensura:unicorn_horn_spear tensura:war_spider_bow tensura:web_gun tensura:ice_blade tensura:meat_crusher tensura:severer_blade tensura:pure_magisteel_katana tensura:pure_magisteel_pickaxe tensura:pure_magisteel_chestplate"
+[[g]]
+categoria = "arma"
+assunto = "tensura"
+camada = 4
+onde = "loja missao"
+itens = "tensura:adamantite_katana tensura:adamantite_pickaxe tensura:adamantite_chestplate tensura:adamantite_helmet tensura:adamantite_leggings tensura:adamantite_boots tensura:vortex_spear tensura:dragon_knuckle tensura:spatial_blade"
+[[g]]
+categoria = "util"
+assunto = "tensura"
+camada = 2
+onde = "loja missao bau"
+itens = "tensura:pouch_d tensura:pouch_c tensura:pouch_b tensura:monster_saddle tensura:bat_glider tensura:winged_shoes tensura:spatial_bag tensura:warp_core tensura:element_core_empty tensura:element_core_fire tensura:element_core_water tensura:element_core_earth tensura:element_core_wind tensura:element_core_space tensura:marionette_heart tensura:shadow_storage"
+
+[[g]]
+categoria = "maquina"
+assunto = "mekanism"
+camada = 2
+onde = "loja bau missao"
+itens = "mekanism:enrichment_chamber mekanism:crusher mekanism:energized_smelter mekanism:electric_pump mekanism:basic_energy_cube mekanism:basic_fluid_tank mekanism:upgrade_speed mekanism:upgrade_energy mekanism:upgrade_muffling mekanism:basic_control_circuit mekanism:advanced_control_circuit mekanism:alloy_infused mekanism:alloy_reinforced mekanism:steel_casing mekanism:basic_tier_installer mekanism:energy_tablet mekanism:configurator mekanism:basic_universal_cable mekanismgenerators:heat_generator mekanismgenerators:wind_generator mekanismgenerators:solar_generator mekanism:jetpack mekanism:free_runners mekanism:electrolytic_core mekanism:precision_sawmill mekanism:combiner mekanism:hdpe_sheet mekanism:scuba_mask mekanism:scuba_tank"
+[[g]]
+categoria = "maquina"
+assunto = "mekanism"
+camada = 3
+onde = "loja bau missao"
+itens = "mekanism:elite_control_circuit mekanism:ultimate_control_circuit mekanism:alloy_atomic mekanism:advanced_tier_installer mekanism:elite_tier_installer mekanism:ultimate_tier_installer mekanism:purification_chamber mekanism:chemical_injection_chamber mekanism:chemical_dissolution_chamber mekanism:chemical_washer mekanism:chemical_crystallizer mekanism:teleportation_core mekanism:robit mekanism:atomic_disassembler mekanism:elite_energy_cube mekanism:advanced_energy_cube mekanism:formulaic_assemblicator mekanism:electrolytic_separator mekanism:portable_teleporter mekanism:hdpe_elytra mekanism:jetpack_armored mekanismgenerators:advanced_solar_generator mekanismgenerators:gas_burning_generator mekanism:induction_casing mekanism:elite_smelting_factory mekanism:advanced_enriching_factory mekanism:module_base mekanism:pressurized_reaction_chamber mekanism:rotary_condensentrator"
+[[g]]
+categoria = "maquina"
+assunto = "mekanism"
+camada = 4
+onde = "loja missao"
+itens = "mekanism:ultimate_energy_cube mekanism:ultimate_smelting_factory mekanism:ultimate_enriching_factory mekanism:meka_tool mekanism:mekasuit_helmet mekanism:mekasuit_bodyarmor mekanism:mekasuit_pants mekanism:mekasuit_boots mekanism:ultimate_induction_cell mekanism:pellet_polonium mekanism:pellet_antimatter mekanism:qio_drive_base"
+[[g]]
+categoria = "maquina"
+assunto = "create"
+camada = 1
+onde = "loja bau missao"
+itens = "create:andesite_alloy create:cogwheel create:shaft create:belt_connector create:water_wheel create:large_water_wheel create:windmill_bearing create:sail_frame create:millstone create:andesite_casing create:mechanical_mixer create:basin create:encased_fan create:mechanical_drill create:mechanical_saw create:goggles create:wrench create:chute create:andesite_funnel create:super_glue"
+[[g]]
+categoria = "maquina"
+assunto = "create"
+camada = 2
+onde = "loja bau missao"
+itens = "create:brass_casing create:electron_tube create:precision_mechanism create:mechanical_arm create:mechanical_crafter create:deployer create:steam_engine create:blaze_burner create:crushing_wheel create:brass_funnel create:brass_tunnel create:sturdy_sheet create:railway_casing create:track create:portable_storage_interface create:cardboard create:extendo_grip create:netherite_backtank create:copper_backtank create:potato_cannon create:elevator_pulley create:fluid_tank create:hose_pulley create:rotation_speed_controller createaddition:electric_motor createaddition:rolling_mill createaddition:tesla_coil createaddition:modular_accumulator createaddition:capacitor create_enchantment_industry:printer"
+[[g]]
+categoria = "maquina"
+assunto = "immersive"
+camada = 2
+onde = "loja bau missao"
+itens = "immersiveengineering:component_iron immersiveengineering:component_steel immersiveengineering:component_electronic immersiveengineering:component_electronic_adv immersiveengineering:rs_engineering immersiveengineering:light_engineering immersiveengineering:heavy_engineering immersiveengineering:generator immersiveengineering:capacitor_lv immersiveengineering:capacitor_mv immersiveengineering:capacitor_hv immersiveengineering:coil_hv immersiveengineering:drill immersiveengineering:drillhead_steel immersiveengineering:revolver immersiveengineering:railgun immersiveengineering:chemthrower immersiveengineering:wooden_grip immersiveengineering:hammer immersiveengineering:furnace_heater"
+[[g]]
+categoria = "maquina"
+assunto = "enderio"
+camada = 2
+onde = "loja bau missao"
+itens = "enderio:basic_capacitor enderio:double_layer_capacitor enderio:octadic_capacitor enderio:void_chassis enderio:stirling_generator enderio:sag_mill enderio:soul_vial enderio:travel_anchor enderio:staff_of_travelling enderio:electromagnet enderio:grains_of_infinity enderio:pulsating_crystal enderio:vibrant_crystal enderio:ender_crystal enderio:dark_steel_sword enderio:glider enderio:loot_capacitor enderio:farming_station enderio:slice_and_splice enderio:soul_binder"
+[[g]]
+categoria = "maquina"
+assunto = "foregoing"
+camada = 2
+onde = "loja bau missao"
+itens = "industrialforegoing:plastic industrialforegoing:pink_slime industrialforegoing:machine_frame_pity industrialforegoing:machine_frame_simple industrialforegoing:machine_frame_advanced industrialforegoing:speed_addon_tier_1 industrialforegoing:efficiency_addon_tier_1 industrialforegoing:processing_addon_tier_1 industrialforegoing:speed_addon_tier_2 industrialforegoing:efficiency_addon_tier_2 industrialforegoing:processing_addon_tier_2 industrialforegoing:plant_gatherer industrialforegoing:plant_sower industrialforegoing:mob_crusher industrialforegoing:latex_processing_unit industrialforegoing:fluid_extractor industrialforegoing:bioreactor industrialforegoing:mob_imprisonment_tool industrialforegoing:infinity_drill industrialforegoing:infinity_saw industrialforegoing:infinity_hammer industrialforegoing:infinity_trident industrialforegoing:infinity_backpack industrialforegoing:infinity_launcher industrialforegoing:potion_brewer industrialforegoing:enchantment_extractor"
+[[g]]
+categoria = "maquina"
+assunto = "pneumatic"
+camada = 2
+onde = "loja bau missao"
+itens = "pneumaticcraft:pneumatic_cylinder pneumaticcraft:plastic pneumaticcraft:printed_circuit_board pneumaticcraft:turbine_rotor pneumaticcraft:pressure_gauge pneumaticcraft:pressure_tube pneumaticcraft:air_compressor pneumaticcraft:advanced_air_compressor pneumaticcraft:upgrade_matrix pneumaticcraft:drone pneumaticcraft:harvesting_drone pneumaticcraft:collector_drone pneumaticcraft:guard_drone pneumaticcraft:minigun pneumaticcraft:jackhammer pneumaticcraft:amadron_tablet pneumaticcraft:pneumatic_helmet pneumaticcraft:pneumatic_chestplate pneumaticcraft:pneumatic_leggings pneumaticcraft:pneumatic_boots pneumaticcraft:speed_upgrade pneumaticcraft:volume_upgrade pneumaticcraft:security_upgrade"
+[[g]]
+categoria = "maquina"
+assunto = "ae2"
+camada = 2
+onde = "loja bau missao"
+itens = "ae2:fluix_crystal ae2:charged_certus_quartz_crystal ae2:logic_processor ae2:calculation_processor ae2:engineering_processor ae2:logic_processor_press ae2:calculation_processor_press ae2:engineering_processor_press ae2:silicon_press ae2:formation_core ae2:annihilation_core ae2:item_cell_housing ae2:cell_component_1k ae2:cell_component_4k ae2:cell_component_16k ae2:cell_component_64k ae2:cell_component_256k ae2:item_storage_cell_1k ae2:item_storage_cell_4k ae2:item_storage_cell_16k ae2:item_storage_cell_64k ae2:speed_card ae2:capacity_card ae2:fuzzy_card ae2:crafting_card ae2:energy_acceptor ae2:drive ae2:inscriber ae2:charger ae2:terminal ae2:crafting_terminal ae2:pattern_provider ae2:molecular_assembler ae2:fluix_glass_cable ae2:interface ae2:wireless_receiver ae2:wireless_crafting_terminal ae2:quantum_ring ae2:singularity ae2:meteorite_compass ae2:blank_pattern ae2:crafting_unit ae2:crafting_accelerator"
+[[g]]
+categoria = "maquina"
+assunto = "refined"
+camada = 2
+onde = "loja bau missao"
+itens = "refinedstorage:quartz_enriched_iron refinedstorage:quartz_enriched_copper refinedstorage:silicon refinedstorage:basic_processor refinedstorage:improved_processor refinedstorage:advanced_processor refinedstorage:machine_casing refinedstorage:1k_storage_disk refinedstorage:4k_storage_disk refinedstorage:16k_storage_disk refinedstorage:64k_storage_disk refinedstorage:grid refinedstorage:crafting_grid refinedstorage:disk_drive refinedstorage:importer refinedstorage:exporter refinedstorage:wireless_grid refinedstorage:autocrafter refinedstorage:speed_upgrade refinedstorage:cable"
+[[g]]
+categoria = "maquina"
+assunto = "powah"
+camada = 2
+onde = "loja bau missao"
+itens = "powah:capacitor_basic_tiny powah:capacitor_basic powah:capacitor_hardened powah:dielectric_paste powah:dielectric_casing powah:energizing_orb powah:energizing_rod_basic powah:energizing_rod_hardened powah:crystal_blazing powah:crystal_niotic powah:capacitor_blazing powah:capacitor_niotic powah:energy_cell_basic powah:energy_cell_hardened powah:energy_cell_blazing powah:furnator_basic powah:furnator_hardened powah:solar_panel_basic powah:solar_panel_hardened powah:solar_panel_blazing powah:thermo_generator_basic powah:thermo_generator_hardened powah:reactor_basic powah:player_transmitter_basic powah:battery_basic powah:battery_blazing"
+[[g]]
+categoria = "maquina"
+assunto = "powah"
+camada = 3
+onde = "loja missao bau"
+itens = "powah:crystal_spirited powah:crystal_nitro powah:capacitor_spirited powah:capacitor_nitro powah:energy_cell_niotic powah:energy_cell_spirited powah:reactor_blazing powah:reactor_niotic powah:solar_panel_niotic powah:solar_panel_spirited"
+[[g]]
+categoria = "maquina"
+assunto = "oritech"
+camada = 2
+onde = "loja bau missao"
+itens = "oritech:motor oritech:machine_core_1 oritech:machine_core_2 oritech:machine_core_3 oritech:machine_core_4 oritech:machine_core_5 oritech:processing_unit oritech:enderic_lens oritech:advanced_computing_engine oritech:flux_gate oritech:fluxite oritech:machine_speed_addon oritech:machine_efficiency_addon oritech:machine_yield_addon oritech:hand_drill oritech:chainsaw oritech:electric_mace oritech:exo_helmet oritech:exo_chestplate oritech:exo_leggings oritech:exo_boots oritech:exo_jetpack oritech:portable_laser oritech:assembler_block oritech:laser_arm_block oritech:centrifuge_block oritech:silicon_wafer oritech:electrum_ingot"
+[[g]]
+categoria = "maquina"
+assunto = "modern industrialization"
+camada = 2
+onde = "loja bau missao"
+itens = "modern_industrialization:motor modern_industrialization:large_motor modern_industrialization:pump modern_industrialization:conveyor modern_industrialization:robot_arm modern_industrialization:piston modern_industrialization:analog_circuit modern_industrialization:electronic_circuit modern_industrialization:digital_circuit modern_industrialization:processing_unit modern_industrialization:rubber_sheet modern_industrialization:basic_machine_hull modern_industrialization:advanced_machine_hull modern_industrialization:turbo_machine_hull modern_industrialization:basic_upgrade modern_industrialization:advanced_upgrade modern_industrialization:turbo_upgrade modern_industrialization:highly_advanced_upgrade modern_industrialization:steel_upgrade modern_industrialization:steam_mining_drill modern_industrialization:diesel_mining_drill modern_industrialization:diesel_jetpack modern_industrialization:electric_blast_furnace modern_industrialization:lv_steam_turbine modern_industrialization:electric_mixer"
+[[g]]
+categoria = "maquina"
+assunto = "modern industrialization"
+camada = 4
+onde = "loja missao"
+itens = "modern_industrialization:quantum_upgrade modern_industrialization:quantum_circuit modern_industrialization:quantum_machine_hull modern_industrialization:gravichestplate"
+[[g]]
+categoria = "maquina"
+assunto = "actually additions"
+camada = 2
+onde = "loja bau missao"
+itens = "actuallyadditions:restonia_crystal actuallyadditions:palis_crystal actuallyadditions:diamatine_crystal actuallyadditions:void_crystal actuallyadditions:emeradic_crystal actuallyadditions:enori_crystal actuallyadditions:empowered_restonia_crystal actuallyadditions:empowered_diamatine_crystal actuallyadditions:empowered_emeradic_crystal actuallyadditions:empowered_palis_crystal actuallyadditions:empowered_enori_crystal actuallyadditions:empowered_void_crystal actuallyadditions:basic_coil actuallyadditions:advanced_coil actuallyadditions:iron_casing actuallyadditions:drill_core actuallyadditions:lens actuallyadditions:ring_of_growth actuallyadditions:ring_of_magnetizing actuallyadditions:teleport_staff actuallyadditions:drill_light_blue actuallyadditions:triple_battery actuallyadditions:ender_star actuallyadditions:display_stand"
+[[g]]
+categoria = "maquina"
+assunto = "just dire things"
+camada = 2
+onde = "loja bau missao"
+itens = "justdirethings:gooblock_tier1 justdirethings:gooblock_tier2 justdirethings:ferricore_sword justdirethings:ferricore_pickaxe justdirethings:ferricore_wrench justdirethings:blazegold_pickaxe justdirethings:blazegold_sword justdirethings:pocket_generator justdirethings:creaturecatcher justdirethings:totem_of_death_recall justdirethings:portalgun justdirethings:fuel_canister"
+[[g]]
+categoria = "maquina"
+assunto = "just dire things"
+camada = 3
+onde = "loja bau missao"
+itens = "justdirethings:celestigem_pickaxe justdirethings:celestigem_sword justdirethings:celestigem_paxel justdirethings:gooblock_tier3 justdirethings:gooblock_tier4 justdirethings:time_wand justdirethings:voidshift_wand justdirethings:portalgun_v2 justdirethings:time_crystal justdirethings:eclipsealloy_pickaxe"
+[[g]]
+categoria = "maquina"
+assunto = "espaco"
+camada = 3
+onde = "loja bau missao"
+itens = "ad_astra:space_helmet ad_astra:space_suit ad_astra:space_pants ad_astra:space_boots ad_astra:steel_tank ad_astra:steel_engine ad_astra:rocket_fin ad_astra:rocket_nose_cone ad_astra:oxygen_gear ad_astra:gas_tank ad_astra:large_gas_tank ad_astra:launch_pad ad_astra:etrionic_core ad_astra:etrionic_capacitor ad_astra:tier_1_rocket ad_astra:tier_1_rover ad_astra:photovoltaic_etrium_cell ad_astra:desh_engine ad_astra:desh_tank ad_astra:cheese"
+[[g]]
+categoria = "maquina"
+assunto = "reator"
+camada = 3
+onde = "loja bau missao"
+itens = "bigreactors:basic_reactorcasing bigreactors:basic_reactorfuelrod bigreactors:basic_reactorcontrolrod bigreactors:basic_turbinecasing bigreactors:basic_turbinerotorshaft bigreactors:basic_turbinerotorblade bigreactors:reinforced_reactorcasing bigreactors:reinforced_reactorfuelrod bigreactors:reinforced_turbinecasing fluxnetworks:flux_dust fluxnetworks:flux_core fluxnetworks:flux_plug fluxnetworks:flux_point fluxnetworks:basic_flux_storage fluxnetworks:herculean_flux_storage fluxnetworks:flux_controller"
+[[g]]
+categoria = "maquina"
+assunto = "draconico"
+camada = 3
+onde = "loja bau missao"
+itens = "draconicevolution:draconium_core draconicevolution:draconium_dust draconicevolution:wyvern_core draconicevolution:wyvern_energy_core draconicevolution:basic_relay_crystal draconicevolution:wyvern_capacitor draconicevolution:advanced_dislocator draconicevolution:dislocator draconicevolution:magnet draconicevolution:wyvern_pickaxe draconicevolution:wyvern_sword draconicevolution:wyvern_bow draconicevolution:wyvern_chestpiece draconicevolution:energy_core_stabilizer draconicevolution:grinder"
+[[g]]
+categoria = "maquina"
+assunto = "draconico"
+camada = 4
+onde = "loja missao"
+itens = "draconicevolution:awakened_core draconicevolution:draconic_energy_core draconicevolution:draconic_pickaxe draconicevolution:draconic_sword draconicevolution:draconic_chestpiece draconicevolution:draconic_capacitor"
+[[g]]
+categoria = "maquina"
+assunto = "transporte"
+camada = 2
+onde = "loja bau missao"
+itens = "laserio:logic_chip laserio:laser_node laserio:laser_connector laserio:card_item laserio:card_fluid laserio:card_energy laserio:overclocker_card laserio:laser_wrench pipez:item_pipe pipez:fluid_pipe pipez:energy_pipe pipez:basic_upgrade pipez:improved_upgrade pipez:advanced_upgrade pipez:ultimate_upgrade modularrouters:modular_router modularrouters:blank_module modularrouters:blank_upgrade modularrouters:sender_module_1 modularrouters:puller_module_1 xnet:connector_blue xnet:controller integrateddynamics:cable integrateddynamics:logic_director railcraft:steel_gear enderstorage:ender_chest dimstorage:dimensional_chest dimstorage:dim_core"
+[[g]]
+categoria = "maquina"
+assunto = "fornalha"
+camada = 1
+onde = "loja bau missao"
+itens = "ironfurnaces:iron_furnace ironfurnaces:gold_furnace ironfurnaces:diamond_furnace ironfurnaces:emerald_furnace ironfurnaces:obsidian_furnace ironfurnaces:upgrade_iron ironfurnaces:upgrade_gold ironfurnaces:upgrade_diamond ironfurnaces:augment_blasting ironfurnaces:augment_factory ironfurnaces:augment_generator ironfurnaces:augment_speed"
+[[g]]
+categoria = "maquina"
+assunto = "ferramenta de obra"
+camada = 2
+onde = "loja bau missao"
+itens = "buildinggadgets2:gadget_building buildinggadgets2:gadget_exchanging buildinggadgets2:gadget_copy_paste buildinggadgets2:gadget_destruction mininggadgets:mininggadget_simple mininggadgets:mininggadget mininggadgets:upgrade_fortune_1 mininggadgets:upgrade_fortune_2 mininggadgets:upgrade_fortune_3 mininggadgets:upgrade_silk mininggadgets:upgrade_efficiency_1 mininggadgets:upgrade_efficiency_3 mininggadgets:upgrade_battery_1 mininggadgets:upgrade_size_1 constructionstick:iron_stick constructionstick:diamond_stick constructionstick:netherite_stick ironjetpacks:strap ironjetpacks:thruster ironjetpacks:advanced_coil ironjetpacks:elite_coil"
+
+[[g]]
+categoria = "util"
+assunto = "armazenamento"
+camada = 1
+onde = "loja bau missao"
+itens = "toms_storage:inventory_connector toms_storage:storage_terminal toms_storage:inventory_cable toms_storage:basic_inventory_hopper toms_storage:wireless_terminal functionalstorage:oak_1 functionalstorage:oak_4 functionalstorage:copper_upgrade functionalstorage:gold_upgrade functionalstorage:diamond_upgrade functionalstorage:netherite_upgrade functionalstorage:compacting_drawer sophisticatedstorage:basic_to_iron_tier_upgrade sophisticatedstorage:basic_to_gold_tier_upgrade sophisticatedstorage:basic_to_diamond_tier_upgrade sophisticatedstorage:stack_upgrade_tier_1 sophisticatedstorage:stack_upgrade_tier_2 sophisticatedstorage:stack_upgrade_tier_3 sophisticatedbackpacks:backpack sophisticatedbackpacks:iron_backpack sophisticatedbackpacks:gold_backpack sophisticatedbackpacks:diamond_backpack sophisticatedbackpacks:netherite_backpack sophisticatedbackpacks:pickup_upgrade sophisticatedbackpacks:magnet_upgrade sophisticatedbackpacks:advanced_magnet_upgrade sophisticatedbackpacks:feeding_upgrade sophisticatedbackpacks:advanced_feeding_upgrade sophisticatedbackpacks:stack_upgrade_tier_1 sophisticatedbackpacks:stack_upgrade_tier_2 sophisticatedbackpacks:stack_upgrade_tier_3 sophisticatedbackpacks:void_upgrade sophisticatedbackpacks:crafting_upgrade sophisticatedbackpacks:smelting_upgrade sophisticatedbackpacks:everlasting_upgrade"
+[[g]]
+categoria = "util"
+assunto = "viagem"
+camada = 1
+onde = "loja bau missao"
+itens = "minecraft:compass minecraft:clock minecraft:map minecraft:lead minecraft:name_tag minecraft:saddle minecraft:spyglass minecraft:recovery_compass naturescompass:naturescompass explorerscompass:explorerscompass waystones:waystone waystones:warp_stone waystones:warp_scroll waystones:return_scroll waystones:bound_scroll waystones:warp_dust waystones:attuned_shard tempad:tempad simplemagnets:basicmagnet simplemagnets:advancedmagnet torchmaster:megatorch minecraft:iron_horse_armor minecraft:golden_horse_armor minecraft:diamond_horse_armor minecraft:goat_horn comforts:sleeping_bag_red utilitarian:angel_block securitycraft:keypad"
+[[g]]
+categoria = "util"
+assunto = "colonia"
+camada = 1
+onde = "loja bau missao"
+itens = "minecolonies:scroll_tp minecolonies:scroll_area_tp minecolonies:scroll_buff minecolonies:scroll_guard_help minecolonies:scroll_highlight minecolonies:resourcescroll minecolonies:ancienttome minecolonies:clipboard minecolonies:build_goggles minecolonies:compost minecolonies:assistanthammer_iron minecolonies:assistanthammer_gold minecolonies:assistanthammer_diamond minecolonies:magicpotion structurize:sceptergold minecolonies:iron_scimitar minecolonies:chiefsword minecolonies:sifter_mesh_diamond"
+
+[[g]]
+categoria = "comida"
+assunto = "colheita"
+camada = 1
+onde = "loja compra bau missao"
+itens = "minecraft:wheat minecraft:carrot minecraft:potato minecraft:beetroot minecraft:sugar_cane minecraft:pumpkin minecraft:melon_slice minecraft:apple minecraft:cactus minecraft:cocoa_beans minecraft:sweet_berries minecraft:glow_berries minecraft:nether_wart minecraft:brown_mushroom minecraft:red_mushroom minecraft:chorus_fruit minecraft:egg minecraft:white_wool minecraft:beef minecraft:porkchop minecraft:chicken minecraft:mutton minecraft:cod minecraft:salmon minecraft:tropical_fish minecraft:pufferfish farmersdelight:tomato farmersdelight:onion farmersdelight:cabbage farmersdelight:rice hexerei:mandrake_root hexerei:belladonna_berries occultism:datura rootsclassic:old_root rootsclassic:verdant_sprig"
+[[g]]
+categoria = "comida"
+assunto = "prato"
+camada = 1
+onde = "loja compra bau missao"
+itens = "minecraft:bread minecraft:cooked_beef minecraft:cooked_porkchop minecraft:golden_carrot minecraft:pumpkin_pie minecraft:cake minecraft:honey_bottle farmersdelight:beef_stew farmersdelight:apple_pie farmersdelight:hamburger farmersdelight:steak_and_potatoes farmersdelight:roasted_mutton_chops farmersdelight:grilled_salmon farmersdelight:honey_glazed_ham farmersdelight:shepherds_pie farmersdelight:pasta_with_meatballs farmersdelight:mushroom_rice farmersdelight:vegetable_soup farmersdelight:chicken_soup farmersdelight:hot_cocoa farmersdelight:melon_juice farmersdelight:roast_chicken_block farmersdelight:stuffed_pumpkin farmersdelight:ratatouille farmersdelight:squid_ink_pasta farmersdelight:dumplings minecolonies:steak_dinner minecolonies:ramen minecolonies:sushi_roll minecolonies:lamb_stew minecolonies:fish_dinner minecolonies:mutton_dinner minecolonies:tacos minecolonies:schnitzel pamhc2foodextended:deluxecheeseburgeritem pamhc2foodextended:bltitem pamhc2foodextended:lasagnaitem"
+[[g]]
+categoria = "comida"
+assunto = "iguaria"
+camada = 2
+onde = "loja bau missao"
+itens = "minecraft:golden_apple iceandfire:ambrosia aether:white_apple aether:enchanted_berry tensura:cooked_serpent_meat tensura:blade_tiger_steak tensura:cattledeer_steak the_bumblezone:royal_jelly_bottle the_bumblezone:bee_bread twilightforest:hydra_chop twilightforest:cooked_venison twilightforest:maze_wafer twilightforest:meef_stroganoff mortal_cultivation:spirit_fruit tno_tensura_extras:high_quality_honey"
+[[g]]
+categoria = "comida"
+assunto = "iguaria"
+camada = 3
+onde = "loja bau missao"
+itens = "minecraft:enchanted_golden_apple tensura:enchanted_silver_apple cataclysm:blessed_amethyst_crab_meat tensura:cooked_charybdis_meat"
+
+[[g]]
+categoria = "recurso infinito"
+assunto = "mystical agriculture"
+camada = 2
+onde = "loja bau missao"
+itens = "mysticalagriculture:inferium_essence mysticalagriculture:prudentium_essence mysticalagriculture:tertium_essence mysticalagriculture:prosperity_seed_base mysticalagriculture:inferium_seeds mysticalagriculture:soulium_seed_base mysticalagriculture:soulium_dust mysticalagriculture:prosperity_ingot mysticalagriculture:inferium_ingot mysticalagriculture:prudentium_ingot mysticalagriculture:inferium_farmland mysticalagriculture:prudentium_farmland mysticalagriculture:inferium_growth_accelerator mysticalagriculture:prudentium_growth_accelerator mysticalagriculture:tertium_growth_accelerator mysticalagriculture:mystical_fertilizer mysticalagriculture:fertilized_essence mysticalagriculture:experience_droplet mysticalagriculture:inferium_watering_can mysticalagriculture:prudentium_watering_can mysticalagriculture:infusion_crystal mysticalagriculture:soulium_dagger"
+[[g]]
+categoria = "recurso infinito"
+assunto = "mystical agriculture"
+camada = 3
+onde = "loja bau missao"
+itens = "mysticalagriculture:imperium_essence mysticalagriculture:supremium_essence mysticalagriculture:tertium_ingot mysticalagriculture:imperium_ingot mysticalagriculture:supremium_ingot mysticalagriculture:imperium_growth_accelerator mysticalagriculture:supremium_growth_accelerator mysticalagriculture:tertium_watering_can mysticalagriculture:supremium_farmland mysticalagriculture:master_infusion_crystal mysticalagriculture:cognizant_dust"
+[[g]]
+categoria = "recurso infinito"
+assunto = "mystical agriculture"
+camada = 4
+onde = "loja missao"
+itens = "mysticalagriculture:awakened_supremium_ingot mysticalagradditions:insanium_essence mysticalagradditions:insanium_farmland"
+[[g]]
+categoria = "recurso infinito"
+assunto = "abelhas"
+camada = 2
+onde = "loja bau missao"
+itens = "productivebees:bee_cage productivebees:sturdy_bee_cage productivebees:wax productivebees:honey_treat productivebees:sugarbag_honeycomb productivebees:centrifuge productivebees:powered_centrifuge productivebees:advanced_oak_beehive productivebees:incubator productivebees:catcher productivelib:upgrade_productivity productivelib:upgrade_productivity_2 productivelib:upgrade_time modularbees:electrode_copper"
+[[g]]
+categoria = "recurso infinito"
+assunto = "simulacao de monstros"
+camada = 3
+onde = "loja bau missao"
+itens = "hostilenetworks:blank_data_model hostilenetworks:prediction_matrix hostilenetworks:overworld_prediction hostilenetworks:nether_prediction hostilenetworks:end_prediction hostilenetworks:deep_learner hostilenetworks:loot_fabricator"
+
+[[g]]
+categoria = "magia"
+assunto = "ars nouveau"
+camada = 1
+onde = "loja compra bau missao"
+itens = "ars_nouveau:source_gem ars_nouveau:magebloom ars_nouveau:magebloom_fiber ars_nouveau:sourceberry_bush"
+[[g]]
+categoria = "magia"
+assunto = "ars nouveau"
+camada = 2
+onde = "loja bau missao"
+itens = "ars_nouveau:novice_spell_book ars_nouveau:fire_essence ars_nouveau:water_essence ars_nouveau:air_essence ars_nouveau:earth_essence ars_nouveau:abjuration_essence ars_nouveau:conjuration_essence ars_nouveau:manipulation_essence ars_nouveau:wilden_horn ars_nouveau:wilden_spike ars_nouveau:wilden_wing ars_nouveau:source_jar ars_nouveau:agronomic_sourcelink ars_nouveau:volcanic_sourcelink ars_nouveau:relay ars_nouveau:warp_scroll ars_nouveau:stable_warp_scroll ars_nouveau:dull_trinket ars_nouveau:mundane_belt ars_nouveau:ring_of_lesser_discount ars_nouveau:ring_of_greater_discount ars_nouveau:amulet_of_mana_boost ars_nouveau:amulet_of_mana_regen ars_nouveau:belt_of_levitation ars_nouveau:belt_of_unstable_gifts ars_nouveau:jar_of_light ars_nouveau:enchanters_sword ars_nouveau:enchanters_shield ars_nouveau:wand ars_nouveau:starbuncle_charm ars_nouveau:drygmy_charm ars_nouveau:whirlisprig_charm ars_nouveau:amethyst_golem_charm ars_nouveau:glyph_harm ars_nouveau:glyph_heal ars_nouveau:glyph_blink ars_nouveau:glyph_lightning ars_nouveau:glyph_fortune ars_nouveau:glyph_glide ars_nouveau:ritual_flight ars_nouveau:ritual_warping ars_nouveau:potion_flask"
+[[g]]
+categoria = "magia"
+assunto = "iron spells"
+camada = 2
+onde = "loja bau missao"
+itens = "irons_spellbooks:arcane_essence irons_spellbooks:common_ink irons_spellbooks:uncommon_ink irons_spellbooks:rare_ink irons_spellbooks:scroll irons_spellbooks:cinder_essence irons_spellbooks:magic_cloth irons_spellbooks:blank_rune irons_spellbooks:fire_rune irons_spellbooks:ice_rune irons_spellbooks:lightning_rune irons_spellbooks:holy_rune irons_spellbooks:nature_rune irons_spellbooks:ender_rune irons_spellbooks:blood_rune irons_spellbooks:evocation_rune irons_spellbooks:arcane_rune irons_spellbooks:cooldown_rune irons_spellbooks:protection_rune irons_spellbooks:copper_spell_book irons_spellbooks:iron_spell_book irons_spellbooks:gold_spell_book irons_spellbooks:rotten_spell_book irons_spellbooks:graybeard_staff irons_spellbooks:artificer_cane irons_spellbooks:oakskin_elixir irons_spellbooks:greater_healing_potion irons_spellbooks:evasion_elixir irons_spellbooks:invisibility_elixir irons_spellbooks:mana_ring irons_spellbooks:silver_ring irons_spellbooks:cooldown_ring irons_spellbooks:cast_time_ring irons_spellbooks:fireward_ring irons_spellbooks:frostward_ring irons_spellbooks:poisonward_ring irons_spellbooks:emerald_stoneplate_ring irons_spellbooks:heavy_chain_necklace irons_spellbooks:conjurers_talisman irons_spellbooks:visibility_ring irons_spellbooks:invisibility_ring irons_spellbooks:expulsion_ring irons_spellbooks:wayward_compass irons_spellbooks:furled_map irons_spellbooks:ruined_book irons_spellbooks:frozen_bone irons_spellbooks:lightning_bottle irons_spellbooks:blood_vial irons_spellbooks:ancient_knowledge_fragment irons_spellbooks:weapon_parts"
+[[g]]
+categoria = "magia"
+assunto = "iron spells"
+camada = 3
+onde = "loja bau missao"
+itens = "irons_spellbooks:epic_ink irons_spellbooks:legendary_ink irons_spellbooks:upgrade_orb irons_spellbooks:fire_upgrade_orb irons_spellbooks:ice_upgrade_orb irons_spellbooks:lightning_upgrade_orb irons_spellbooks:holy_upgrade_orb irons_spellbooks:ender_upgrade_orb irons_spellbooks:blood_upgrade_orb irons_spellbooks:evocation_upgrade_orb irons_spellbooks:nature_upgrade_orb irons_spellbooks:mana_upgrade_orb irons_spellbooks:cooldown_upgrade_orb irons_spellbooks:protection_upgrade_orb irons_spellbooks:diamond_spell_book irons_spellbooks:evoker_spell_book irons_spellbooks:druidic_spell_book irons_spellbooks:villager_spell_book irons_spellbooks:blaze_spell_book irons_spellbooks:ice_staff irons_spellbooks:lightning_rod irons_spellbooks:blood_staff irons_spellbooks:magehunter irons_spellbooks:spellbreaker irons_spellbooks:amethyst_rapier irons_spellbooks:affinity_ring irons_spellbooks:concentration_amulet irons_spellbooks:lurker_ring irons_spellbooks:hither_thither_wand irons_spellbooks:permafrost_shard irons_spellbooks:icy_fang irons_spellbooks:energized_core irons_spellbooks:lesser_spell_slot_upgrade"
+[[g]]
+categoria = "magia"
+assunto = "iron spells"
+camada = 4
+onde = "loja missao bau"
+itens = "irons_spellbooks:netherite_spell_book irons_spellbooks:dragonskin_spell_book irons_spellbooks:necronomicon_spell_book irons_spellbooks:eldritch_manuscript"
+[[g]]
+categoria = "magia"
+assunto = "occultism"
+camada = 2
+onde = "loja bau missao"
+itens = "occultism:chalk_white occultism:chalk_gold occultism:chalk_purple occultism:chalk_red occultism:brush occultism:otherworld_essence occultism:spirit_attuned_gem occultism:infused_pickaxe occultism:otherworld_goggles occultism:book_of_binding_foliot occultism:book_of_binding_djinni occultism:book_of_binding_afrit occultism:familiar_ring occultism:soul_gem occultism:satchel occultism:divination_rod occultism:raw_iesnium occultism:stable_wormhole occultism:storage_remote occultism:miner_foliot_unspecialized occultism:afrit_essence occultism:true_sight_staff"
+[[g]]
+categoria = "magia"
+assunto = "runas e reliquias"
+camada = 2
+onde = "loja bau missao"
+itens = "reliquary:zombie_heart reliquary:rib_bone reliquary:catalyzing_gland reliquary:chelicerae reliquary:slime_pearl reliquary:kraken_shell_fragment reliquary:bat_wing reliquary:withered_rib reliquary:molten_core reliquary:eye_of_the_storm reliquary:fertile_essence reliquary:frozen_core reliquary:nebulous_heart reliquary:guardian_spike reliquary:holy_hand_grenade reliquary:glowing_water reliquary:angelic_feather"
+[[g]]
+categoria = "reliquia"
+assunto = "reliquary"
+camada = 3
+onde = "loja bau missao"
+itens = "reliquary:hero_medallion reliquary:void_tear reliquary:ender_staff reliquary:harvest_rod reliquary:ice_magus_rod reliquary:glacial_staff reliquary:pyromancer_staff reliquary:infernal_claws reliquary:infernal_chalice reliquary:emperor_chalice reliquary:kraken_shell reliquary:midas_touchstone reliquary:phoenix_down reliquary:rending_gale reliquary:rod_of_lyssa reliquary:sojourner_staff reliquary:twilight_cloak reliquary:witherless_rose reliquary:angelheart_vial reliquary:mercy_cross reliquary:magicbane reliquary:serpent_staff reliquary:salamander_eye reliquary:fortune_coin reliquary:handgun reliquary:destruction_catalyst reliquary:alkahestry_tome reliquary:mob_charm_belt"
+[[g]]
+categoria = "reliquia"
+assunto = "artifacts"
+camada = 2
+onde = "loja bau missao"
+itens = "artifacts:umbrella artifacts:everlasting_beef artifacts:eternal_steak artifacts:plastic_drinking_hat artifacts:novelty_drinking_hat artifacts:snorkel artifacts:night_vision_goggles artifacts:villager_hat artifacts:superstitious_hat artifacts:cowboy_hat artifacts:anglers_hat artifacts:lucky_scarf artifacts:scarf_of_invisibility artifacts:cross_necklace artifacts:panic_necklace artifacts:shock_pendant artifacts:flame_pendant artifacts:thorn_pendant artifacts:charm_of_sinking artifacts:charm_of_shrinking artifacts:cloud_in_a_bottle artifacts:obsidian_skull artifacts:antidote_vessel artifacts:universal_attractor artifacts:crystal_heart artifacts:helium_flamingo artifacts:chorus_totem artifacts:warp_drive artifacts:digging_claws artifacts:feral_claws artifacts:power_glove artifacts:fire_gauntlet artifacts:pocket_piston artifacts:vampiric_glove artifacts:golden_hook artifacts:onion_ring artifacts:pickaxe_heater artifacts:withered_bracelet artifacts:aqua_dashers artifacts:bunny_hoppers artifacts:kitty_slippers artifacts:running_shoes artifacts:snowshoes artifacts:steadfast_spikes artifacts:flippers artifacts:rooted_boots artifacts:strider_shoes"
+[[g]]
+categoria = "reliquia"
+assunto = "relics"
+camada = 3
+onde = "loja bau missao"
+itens = "relics:relic_experience_bottle relics:golden_tooth relics:pet_bone relics:leafy_mantle relics:springy_boot relics:kinetic_belt relics:reflective_necklace relics:jellyfish_necklace relics:midnight_mantle relics:roller_skate relics:chorus_staff relics:clot_of_time relics:piglin_mask relics:chef_hat relics:rider_flute relics:hunting_belt relics:glitchy_mantle relics:ghostly_mantle relics:shield_of_retaliation relics:sphere_of_self_sacrifice"
+[[g]]
+categoria = "reliquia"
+assunto = "apotheosis"
+camada = 2
+onde = "loja bau missao"
+itens = "apotheosis:gem apotheosis:mysterious_scrap_metal apotheosis:timeworn_fabric apotheosis:luminous_crystal_shard apotheosis:arcane_sands apotheosis:godforged_pearl apotheosis:gem_dust apotheosis:sigil_of_socketing apotheosis:sigil_of_withdrawal apotheosis:sigil_of_rebirth apotheosis:sigil_of_enhancement apotheosis:boss_summoner irons_jewelry:recipe"
+[[g]]
+categoria = "magia"
+assunto = "outras magias"
+camada = 2
+onde = "loja bau missao"
+itens = "naturesaura:gold_leaf naturesaura:token_joy naturesaura:token_anger naturesaura:token_fear naturesaura:token_sorrow naturesaura:aura_cache naturesaura:eye hexerei:blood_bottle hexerei:willow_broom hexerei:selenite_shard forbidden_arcanus:rune forbidden_arcanus:arcane_crystal_dust forbidden_arcanus:aureal_bottle forbidden_arcanus:soul forbidden_arcanus:enchanted_soul forbidden_arcanus:eternal_stella forbidden_arcanus:mundabitur_dust evilcraft:blood_pearl_of_teleportation evilcraft:vengeance_ring evilcraft:dark_stick evilcraft:invigorating_pendant evilcraft:kineticator evilcraft:mace_of_distortion astralsorcery:rock_crystal astralsorcery:celestial_crystal astralsorcery:stardust astralsorcery:resonating_gem astralsorcery:illumination_powder astralsorcery:wand astralsorcery:tome mahoutsukai:fae_essence mahoutsukai:attuned_diamond mahoutsukai:attuned_emerald mahoutsukai:powdered_diamond mahoutsukai:powdered_eye mortal_cultivation:torn_page mortal_cultivation:ancient_book mortal_cultivation:immortal_herb mortal_cultivation:millennium_ginseng mortal_cultivation:strength_pill mortal_cultivation:foundation_building_pill mortal_cultivation:thunder_talisman theurgy:sal_ammoniac_crystal rootsclassic:infernal_bulb rootsclassic:dragons_eye tensuraenigmatic:mana_ring tensuraenigmatic:ring_of_arcane_source"
+
+[[g]]
+categoria = "encantamento"
+assunto = "geral"
+camada = 1
+onde = "loja bau missao"
+itens = "minecraft:experience_bottle minecraft:enchanted_book"
+[[g]]
+categoria = "equipamento"
+assunto = "minecraft"
+camada = 2
+onde = "loja bau missao"
+itens = "minecraft:diamond_sword minecraft:diamond_pickaxe minecraft:diamond_helmet minecraft:diamond_chestplate minecraft:diamond_leggings minecraft:diamond_boots minecraft:trident minecraft:totem_of_undying minecraft:elytra minecraft:shulker_box minecraft:ender_chest minecraft:beacon minecraft:netherite_upgrade_smithing_template minecraft:heart_of_the_sea minecraft:conduit minecraft:mace minecraft:anvil minecraft:enchanting_table"
+[[g]]
+categoria = "equipamento"
+assunto = "minecraft"
+camada = 3
+onde = "loja missao"
+itens = "minecraft:netherite_sword minecraft:netherite_pickaxe minecraft:netherite_helmet minecraft:netherite_chestplate minecraft:netherite_leggings minecraft:netherite_boots"
+
+[[g]]
+categoria = "mundo"
+assunto = "aether"
+camada = 2
+onde = "loja compra bau missao"
+itens = "aether:ambrosium_shard aether:zanite_gemstone aether:golden_amber aether:aechor_petal aether:swet_ball aether:enchanted_gravitite"
+[[g]]
+categoria = "mundo"
+assunto = "aether"
+camada = 3
+onde = "loja bau missao"
+itens = "aether:valkyrie_lance aether:flaming_sword aether:lightning_sword aether:holy_sword aether:vampire_blade aether:pig_slayer aether:hammer_of_kingbdogz aether:phoenix_bow aether:iron_bubble aether:golden_feather aether:regeneration_stone aether:life_shard aether:shield_of_repulsion aether:cloud_staff aether:agility_cape aether:invisibility_cloak aether:valkyrie_cape aether:sentry_boots aether:blue_moa_egg aether:white_moa_egg aether:black_moa_egg aether:zanite_ring aether:zanite_pendant aether:ice_ring aether:ice_pendant aether:victory_medal aether:golden_parachute"
+[[g]]
+categoria = "mundo"
+assunto = "twilight"
+camada = 2
+onde = "loja compra bau missao"
+itens = "twilightforest:naga_scale twilightforest:raw_ironwood twilightforest:ironwood_ingot twilightforest:steeleaf_ingot twilightforest:knightmetal_ingot twilightforest:armor_shard twilightforest:arctic_fur twilightforest:raven_feather twilightforest:liveroot twilightforest:transformation_powder twilightforest:maze_slime_ball"
+[[g]]
+categoria = "mundo"
+assunto = "twilight"
+camada = 3
+onde = "loja bau missao"
+itens = "twilightforest:fiery_blood twilightforest:fiery_ingot twilightforest:carminite twilightforest:borer_essence twilightforest:alpha_yeti_fur twilightforest:peacock_feather_fan twilightforest:moonworm_queen twilightforest:charm_of_life_1 twilightforest:charm_of_life_2 twilightforest:charm_of_keeping_1 twilightforest:charm_of_keeping_2 twilightforest:charm_of_keeping_3 twilightforest:ore_magnet twilightforest:crumble_horn twilightforest:magic_beans twilightforest:twilight_scepter twilightforest:lifedrain_scepter twilightforest:zombie_scepter twilightforest:fortification_scepter twilightforest:mazebreaker_pickaxe twilightforest:ice_sword twilightforest:ice_bomb twilightforest:knightmetal_shield twilightforest:block_and_chain"
+[[g]]
+categoria = "mundo"
+assunto = "undergarden"
+camada = 2
+onde = "loja compra bau missao"
+itens = "undergarden:cloggrum_ingot undergarden:froststeel_ingot undergarden:utherium_crystal undergarden:regalium_crystal undergarden:rogdorium undergarden:goo_ball undergarden:brute_tusk"
+[[g]]
+categoria = "mundo"
+assunto = "undergarden"
+camada = 3
+onde = "loja bau missao"
+itens = "undergarden:forgotten_nugget undergarden:forgotten_ingot undergarden:forgotten_upgrade_smithing_template undergarden:denizen_mask undergarden:froststeel_sword undergarden:utherium_sword undergarden:cloggrum_battleaxe"
+[[g]]
+categoria = "mundo"
+assunto = "deeper and darker"
+camada = 3
+onde = "loja bau missao"
+itens = "deeperdarker:soul_dust deeperdarker:soul_crystal deeperdarker:resonarium deeperdarker:sculk_bone deeperdarker:warden_carapace deeperdarker:reinforced_echo_shard deeperdarker:heart_of_the_deep deeperdarker:warden_upgrade_smithing_template deeperdarker:sculk_transmitter"
+[[g]]
+categoria = "mundo"
+assunto = "eternal starlight"
+camada = 3
+onde = "loja compra bau missao"
+itens = "eternal_starlight:raw_aethersent eternal_starlight:aethersent_ingot eternal_starlight:starcore eternal_starlight:starlit_diamond eternal_starlight:malarite eternal_starlight:thermal_springstone_ingot eternal_starlight:glacite_shard eternal_starlight:golem_steel_ingot eternal_starlight:raw_amaramber eternal_starlight:red_starlight_crystal_shard eternal_starlight:blue_starlight_crystal_shard"
+[[g]]
+categoria = "mundo"
+assunto = "bumblezone"
+camada = 2
+onde = "loja bau missao"
+itens = "the_bumblezone:honey_crystal_shards the_bumblezone:bee_stinger the_bumblezone:honey_compass the_bumblezone:pollen_puff the_bumblezone:essence_of_the_bees the_bumblezone:stinger_spear the_bumblezone:honey_crystal_shield the_bumblezone:crystal_cannon"
+[[g]]
+categoria = "mundo"
+assunto = "criaturas"
+camada = 3
+onde = "loja bau missao"
+itens = "iceandfire:hippogryph_egg iceandfire:deathworm_egg iceandfire:dragonegg_red iceandfire:dragonegg_blue iceandfire:dragonegg_electric iceandfire:dragon_horn iceandfire:dragon_flute iceandfire:dragon_stick iceandfire:summoning_crystal_fire iceandfire:manuscript iceandfire:dragon_meal iceandfire:dread_key iceandfire:dragonbone_sword iceandfire:dragonsteel_fire_ingot iceandfire:dragonsteel_ice_ingot iceandfire:dragonsteel_lightning_ingot mowziesmobs:foliaath_seed mowziesmobs:captured_grottol mowziesmobs:umvuthana_mask_fury mowziesmobs:umvuthana_mask_fear mowziesmobs:umvuthana_mask_rage mowziesmobs:umvuthana_mask_bliss mowziesmobs:umvuthana_mask_misery mowziesmobs:umvuthana_mask_faith"
+[[g]]
+categoria = "mundo"
+assunto = "cataclysm"
+camada = 3
+onde = "loja bau missao"
+itens = "cataclysm:ancient_metal_nugget cataclysm:black_steel_ingot cataclysm:void_jaw cataclysm:crystallized_coral_fragments cataclysm:chitin_claw cataclysm:coral_chunk cataclysm:amethyst_crab_shell cataclysm:khopesh cataclysm:athame cataclysm:sticky_gloves cataclysm:belt_of_beginner cataclysm:berserker_soul_amulet cataclysm:vitality_ankh cataclysm:unbreakable_skull cataclysm:blazing_grips cataclysm:black_steel_sword cataclysm:black_steel_targe cataclysm:coral_spear cataclysm:coral_bardiche"
+
+[[g]]
+categoria = "componente do reino"
+assunto = "travas"
+camada = 2
+onde = "missao"
+itens = "soberania:selo_de_vassalagem"
+[[g]]
+categoria = "componente do reino"
+assunto = "travas"
+camada = 3
+onde = "nunca"
+itens = "soberania:peca_de_mestre soberania:sigilo_arcano soberania:coracao_do_reino soberania:coroa_de_ferro_e_mana soberania:regalia_do_reino soberania:regalia_de_ferro soberania:regalia_de_mana soberania:regalia_dos_mundos soberania_companheiros:brasa_do_sol soberania:ampulheta_do_renascimento"
+[[g]]
+categoria = "trava de entrada"
+assunto = "travas"
+camada = 3
+onde = "nunca"
+itens = "create:mechanical_press ars_nouveau:imbuement_chamber create:brass_hand mekanism:metallurgic_infuser ae2:controller mekanismgenerators:fusion_reactor_controller mekanism:digital_miner ars_nouveau:enchanting_apparatus ars_nouveau:apprentice_spell_book ars_nouveau:archmage_spell_book irons_spellbooks:scroll_forge irons_spellbooks:arcane_anvil occultism:golden_sacrificial_bowl"

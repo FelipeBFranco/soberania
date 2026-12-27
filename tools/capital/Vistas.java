@@ -9,8 +9,8 @@ import javax.imageio.ImageIO;
 
 /**
  * Desenha um capital.schem com os modelos e as texturas dos jars, sem abrir o jogo: traçado de raios, sol com sombra, luz de bloco e noite.
- * Uso: java Vistas.java capital.schem pasta_de_saida cenas.txt [--mods pasta] [--cliente 1.21.1.jar] [--so nome,nome] [--skins pasta] [--rei skin.png]
- * --rei: a skin 64x64 de quem faz o imperador, já que no jogo ela é buscada na hora; sem ela vale o rei.png da pasta.
+ * Uso: java Vistas.java capital.schem pasta_de_saida cenas.txt [--mods pasta] [--cliente 1.21.1.jar] [--so nome,nome] [--skins pasta] [--rei skin.png] [--tique n]
+ * --rei: a skin 64x64 de quem faz o imperador, já que no jogo ela é buscada na hora; sem ela vale o rei.png da pasta. --tique: o momento da animação do cetro dele.
  * Cada linha de cenas.txt: nome tipo parâmetros. Tipos e parâmetros em LEIA.md.
  */
 public class Vistas {
@@ -288,8 +288,8 @@ public class Vistas {
             Map<String, Object> t = obj(o); String id = String.valueOf(t.get("npc")); File f = new File(skins, id + ".png"); if (!f.exists()) continue;
             int[] c = (int[]) t.get("Pos"); int giro = t.get("yaw") instanceof Integer v ? v : (int) (Math.round(Math.toDegrees(Math.atan2(Z - X / 2 - .5 - c[2], X / 2 - c[0])) - 90 + 720) + 45) / 90 * 90 % 360;
             boolean sentado = id.equals("rei"); Face[] corpo = sentado ? imperador(rei == null ? f : rei, giro) : boneco(id, f, giro, t.get("yaw") != null);
-            for (int k = 0; k < 175; k++) {                                   // o corpo passa da célula do marcador: as vizinhas também o mostram
-                int dx = k % 7 - 3, dy = k / 35, dz = k / 7 % 5 - 2, x = c[0] + dx, y = c[1] + dy, z = c[2] + dz; if (x < 0 || z < 0 || y >= Y || x >= X || z >= Z) continue;
+            for (int k = 0; k < 330; k++) {                                   // o corpo passa da célula do marcador: as vizinhas também o mostram
+                int dx = k % 11 - 5, dy = k / 55, dz = k / 11 % 5 - 2, x = c[0] + dx, y = c[1] + dy, z = c[2] + dz; if (x < 0 || z < 0 || y >= Y || x >= X || z >= Z) continue;
                 Bloco a = l.get(G[i(x, y, z)]); if (!a.ar && (!sentado || a.cubo != null || a.opaco)) continue;
                 Bloco b = new Bloco(); b.nome = "vistas:" + id; b.luz = a.luz; b.pessoa = true; b.faces = daCelula(corpo, -dx, -dy, -dz); if (b.faces.length == 0) continue;
                 if (!a.ar) { if (a.luz > 7) for (Face q : a.faces) q.acesa = true; Face[] q = Arrays.copyOf(b.faces, b.faces.length + a.faces.length); System.arraycopy(a.faces, 0, q, b.faces.length, a.faces.length); b.faces = q; }
@@ -328,8 +328,11 @@ public class Vistas {
         im = ImageIO.read(skin); t = new Tex(); t.w = t.h = 64; t.px = im.getRGB(0, 0, 64, 64, null, 0, 64); t.furada = true; TEX.put("vistas:npc/rei", t); boolean magro = im.getRGB(55, 24) >>> 24 == 0;
         im = ImageIO.read(r.resolve("textures/entity/roda_do_dharma.png").toFile()); t = new Tex(); t.w = 64; t.h = 16; t.px = im.getRGB(0, 0, 64, 16, null, 0, 64); t.furada = true; TEX.put("vistas:roda", t);
         double[][] mundo = mundo(giro, (Double) j.get("scale")), cabeca = mul(mundo, mul(desl(pc[0], pc[1], pc[2]), giros(v3(cab.get("rotation")))));
+        Map<String, Object> c = obj(j.get("scepter")); double[] pv = v3(c.get("pivot")); List<Object> sobe = lista(c.get("bob")), pende = lista(c.get("tilt")), solta = lista(c.get("shard_bob"));      // as contas são as do Scepter
+        double[][] cetro = mul(mundo, mul(desl(pv[0], pv[1] + (Double) sobe.get(0) * Math.sin(volta(sobe.get(1))), pv[2]), giros(new double[]{(Double) pende.get(0) * Math.sin(volta(pende.get(1))), Math.toDegrees(volta(c.get("spin"))), (Double) pende.get(0) * Math.cos(volta(pende.get(1)))})));
+        Map<Object, double[][]> grupo = Map.of("cabeca", cabeca, "cetro", cetro, "pulso", cetro, "lascas", mul(cetro, mul(desl(0, (Double) solta.get(0) * Math.sin(volta(solta.get(1))), 0), giro('y', Math.toDegrees(volta(c.get("shards")))))), "aro", mul(cetro, giro('y', -Math.toDegrees(volta(c.get("halo"))))));
         for (Object o : lista(j.get("parts"))) {
-            Map<String, Object> p = obj(o); double[] v = v3(p.get("pivot")); double[][] m = mul(p.get("group").equals("cabeca") ? cabeca : mundo, mul(desl(v[0], v[1], v[2]), giros(v3(p.get("rotation")))));
+            Map<String, Object> p = obj(o); double[] v = v3(p.get("pivot")); double[][] m = mul(grupo.getOrDefault(p.get("group"), mundo), mul(desl(v[0], v[1], v[2]), giros(v3(p.get("rotation")))));
             for (Object q : lista(p.get("boxes"))) { Map<String, Object> b = obj(q); double[] a = v3(b.get("from")), e = v3(b.get("size")); List<Object> uv = lista(b.get("uv")); caixaDoJogo(l, "vistas:imperador", (Double) dim.get(0), (Double) dim.get(1), (Double) uv.get(0), (Double) uv.get(1), e[0], e[1], e[2], a[0], a[1], a[2], 0, m); }
             for (Object q : lista(p.get("skin"))) { Map<String, Object> b = obj(q); double[] a = v3(b.get("from")), e = v3(b.get("size")); List<Object> uv = lista(b.get("uv")); double fino = magro && Boolean.TRUE.equals(b.get("arm")) ? .5 : 0; caixaDoJogo(l, "vistas:npc/rei", 64, 64, (Double) uv.get(0), (Double) uv.get(1), e[0] - 2 * fino, e[1], e[2], a[0] + fino, a[1], a[2], (Double) b.get("grow"), m); }
         }
@@ -341,6 +344,7 @@ public class Vistas {
         for (int k = 0; k < 8; k++) { for (double[] b : raio) roda(l, b, mul(eixo, giro('y', 45 * k))); roda(l, aro[0], mul(eixo, giro('y', 45 * k + 22.5))); }
         return l.toArray(Face[]::new);
     }
+    static double tique; static double volta(Object p) { return 2 * Math.PI * (tique % (Double) p) / (Double) p; }
     static void roda(List<Face> l, double[] b, double[][] m) throws IOException { caixaDoJogo(l, "vistas:roda", 64, 16, b[0], b[1], b[2], b[3], b[4], b[5], b[6], b[7], 0, m); }
     static double[][] giros(double[] g) { return mul(giro('z', g[2]), mul(giro('y', g[1]), giro('x', g[0]))); }
     static boolean campo = true; static final String FUZIL = "soberania:item/fuzil_arcano";
@@ -582,7 +586,7 @@ public class Vistas {
         Map<String, String> op = new HashMap<>(); List<String> pos = new ArrayList<>(); for (int k = 0; k < a.length; k++) if (a[k].startsWith("--")) op.put(a[k].substring(2), a[++k]); else pos.add(a[k]);
         cliente = new File(op.getOrDefault("cliente", System.getProperty("user.home") + "/Documents/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar")); mods = new File(op.getOrDefault("mods", "tools/teste/servidor/mods"));
         for (String l : Files.readAllLines(Path.of(op.getOrDefault("luzes", "tools/capital/luzes.txt")))) { String[] q = l.trim().split("\\s+"); if (q.length == 2 && !l.startsWith("#")) LUZ.put(q[0], Integer.parseInt(q[1])); }
-        if (op.containsKey("skins")) skins = new File(op.get("skins")); if (op.containsKey("rei")) rei = new File(op.get("rei")); chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); if (pos.get(0).equals("fuzil")) soFuzil(); else carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
+        if (op.containsKey("skins")) skins = new File(op.get("skins")); if (op.containsKey("rei")) rei = new File(op.get("rei")); tique = Double.parseDouble(op.getOrDefault("tique", "0")); chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); if (pos.get(0).equals("fuzil")) soFuzil(); else carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
         if (!FALTA.isEmpty()) System.out.println("sem desenho no jar: " + FALTA);
         Set<String> so = op.containsKey("so") ? new HashSet<>(Arrays.asList(op.get("so").split(","))) : null; new File(pos.get(1)).mkdirs();
         for (String l : Files.readAllLines(Path.of(pos.get(2)))) {

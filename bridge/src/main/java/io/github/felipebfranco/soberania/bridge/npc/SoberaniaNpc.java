@@ -3,6 +3,7 @@ package io.github.felipebfranco.soberania.bridge.npc;
 import java.util.EnumSet;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.util.Mth;
+import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -36,6 +37,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
+import org.joml.Vector3f;
 
 /** A person of the capital, or an envoy from another nation: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
 public final class SoberaniaNpc extends PathfinderMob implements Merchant {
@@ -45,6 +47,9 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SAYING = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
     /** Seated, with the wheel above the head. As wide as fits between the arms of the throne, so that whoever stands before it can reach. */
     private static final EntityDimensions SEATED = EntityDimensions.scalable(1.9F, 3.8F).withEyeHeight(2.7F);
+    /** The core of the emperor's weapon, from his feet when he faces south; the model says where it is. */
+    public static final Vec3 WEAPON_HEAD = new Vec3(3.6, 4.3, 0.7);
+    private static final DustParticleOptions MANA = new DustParticleOptions(new Vector3f(0.72F, 0.36F, 1), 0.5F);
     private static final String TAG_NPC = "SoberaniaNpc";
     private static final String TAG_NATION = "SoberaniaNation";
     private static final String TAG_HOST = "SoberaniaHost";
@@ -174,10 +179,26 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         return isEnthroned() ? SEATED : super.getDefaultDimensions(pose);
     }
 
-    /** The seat and the weapon by its side reach farther than what can be clicked. */
+    /** The seat and the weapon floating by its side reach farther than what can be clicked. */
     @Override
     public AABB getBoundingBoxForCulling() {
-        return isEnthroned() ? super.getBoundingBoxForCulling().inflate(2, 0.5, 2) : super.getBoundingBoxForCulling();
+        return isEnthroned() ? seen(super.getBoundingBoxForCulling()) : super.getBoundingBoxForCulling();
+    }
+
+    public static AABB seen(AABB seat) {
+        return seat.inflate(4.3, 0, 4.3).expandTowards(0, 2.2, 0);
+    }
+
+    @Override
+    public void aiStep() {
+        super.aiStep();
+        if (level().isClientSide && isEnthroned() && random.nextInt(8) == 0) shedMana();
+    }
+
+    /** Now and then a mote of mana comes off the head of the floating weapon. */
+    private void shedMana() {
+        Vec3 at = position().add(WEAPON_HEAD.yRot(-yBodyRot * Mth.DEG_TO_RAD));
+        level().addParticle(MANA, at.x + random.nextGaussian() * 0.4, at.y + random.nextGaussian() * 0.6, at.z + random.nextGaussian() * 0.4, 0, 0.02, 0);
     }
 
     @Override

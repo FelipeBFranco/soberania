@@ -36,7 +36,7 @@ import java.util.Objects;
 
 /**
  * The emperor on his seat: legs crossed, chin on one hand. The person is whatever skin he wears, both layers, wide or slim; the armour is only
- * laid over it, his weapon leans on the throne, and the wheel of the dharma turns slowly above. Shape, pose and textures come from {@code tools/capital/imperador.py}.
+ * laid over it, his weapon floats beside the throne ({@link Scepter}), and the wheel of the dharma turns slowly above. Shape, pose and textures come from {@code tools/capital/imperador.py}.
  * Only the head moves, and very little: the hand holds it.
  */
 final class EmperorModel {
@@ -49,18 +49,23 @@ final class EmperorModel {
     private static final ResourceLocation GLOW = texture("imperador_brilho");
     private static final String BODY = "corpo";
     private static final String HEAD = "cabeca";
+    static final String WEAPON = "cetro";
+    /** What circles the weapon: the shards around its head, the broken ring around its shaft. */
+    static final String SHARDS = "lascas";
+    static final String HALO = "aro";
     /** The core of the weapon, whose light swells and fades. */
-    private static final String CORE = "pulso";
+    static final String CORE = "pulso";
     private static final int SKIN_SIZE = 64;
     /** How much of a turn towards someone the head follows, and at most how far, in degrees. */
     private static final float FOLLOW = 0.12F;
     private static final float FOLLOW_MOST = 5;
-    /** One beat of the core, in ticks, and how dark it gets between beats. */
-    private static final int BEAT = 70;
-    private static final float DIMMEST = 0.25F;
 
     private final float scale = read().get("scale").getAsFloat();
     private final ModelPart armour;
+    private final Scepter scepter = Scepter.of(read().getAsJsonObject("scepter"));
+    private final ModelPart weapon;
+    private final ModelPart shards;
+    private final ModelPart halo;
     private final ModelPart core;
     private final ModelPart wide;
     private final ModelPart slim;
@@ -73,6 +78,9 @@ final class EmperorModel {
     EmperorModel(EntityRendererProvider.Context context) {
         ModelPart root = context.bakeLayer(ARMOUR);
         armour = root.getChild(BODY);
+        weapon = root.getChild(WEAPON);
+        shards = weapon.getChild(SHARDS);
+        halo = weapon.getChild(HALO);
         core = root.getChild(CORE);
         head = root.getChild(HEAD);
         headAtRest = head.storePose();
@@ -102,12 +110,18 @@ final class EmperorModel {
         JsonObject file = read();
         MeshDefinition mesh = new MeshDefinition();
         PartDefinition body = mesh.getRoot().addOrReplaceChild(BODY, CubeListBuilder.create(), PartPose.ZERO);
+        PartDefinition weapon = mesh.getRoot().addOrReplaceChild(WEAPON, CubeListBuilder.create(), PartPose.ZERO);
+        PartDefinition shards = weapon.addOrReplaceChild(SHARDS, CubeListBuilder.create(), PartPose.ZERO);
+        PartDefinition halo = weapon.addOrReplaceChild(HALO, CubeListBuilder.create(), PartPose.ZERO);
         PartDefinition core = mesh.getRoot().addOrReplaceChild(CORE, CubeListBuilder.create(), PartPose.ZERO);
         PartDefinition head = mesh.getRoot().addOrReplaceChild(HEAD, CubeListBuilder.create(), pose(file.getAsJsonObject("head")));
         for (JsonElement element : file.getAsJsonArray("parts")) {
             JsonObject part = element.getAsJsonObject();
             PartDefinition group = switch (part.get("group").getAsString()) {
                 case HEAD -> head;
+                case WEAPON -> weapon;
+                case SHARDS -> shards;
+                case HALO -> halo;
                 case CORE -> core;
                 default -> body;
             };
@@ -182,12 +196,13 @@ final class EmperorModel {
         hair.render(pose, buffers.getBuffer(person), light, OverlayTexture.NO_OVERLAY);
         pose.popPose();
 
+        scepter.pose(weapon, shards, halo, npc.tickCount, partialTick);
+        core.copyFrom(weapon);
         wear(pose, buffers, RenderType.entityCutoutNoCull(TEXTURE), light);
         wear(pose, buffers, RenderType.eyes(GLOW), LightTexture.FULL_BRIGHT);
         core.render(pose, buffers.getBuffer(RenderType.entityCutoutNoCull(TEXTURE)), light, OverlayTexture.NO_OVERLAY);
-        float beat = 0.5F + 0.5F * Mth.sin(Mth.TWO_PI * (npc.tickCount % BEAT + partialTick) / BEAT);
         // Added light is as strong as its color.
-        int strength = FastColor.as8BitChannel(DIMMEST + (1 - DIMMEST) * beat);
+        int strength = FastColor.as8BitChannel(scepter.glow(npc.tickCount, partialTick));
         core.render(pose, buffers.getBuffer(RenderType.eyes(GLOW)), LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY,
             FastColor.ARGB32.color(strength, strength, strength));
 
@@ -207,5 +222,6 @@ final class EmperorModel {
     private void wear(PoseStack pose, MultiBufferSource buffers, RenderType type, int light) {
         armour.render(pose, buffers.getBuffer(type), light, OverlayTexture.NO_OVERLAY);
         head.render(pose, buffers.getBuffer(type), light, OverlayTexture.NO_OVERLAY);
+        weapon.render(pose, buffers.getBuffer(type), light, OverlayTexture.NO_OVERLAY);
     }
 }

@@ -210,6 +210,10 @@ public final class Legions {
         return owner == null ? entity : owner;
     }
 
+    public static boolean isFriend(UUID player, @Nullable Entity other) {
+        return ShadowTies.isFriend(player, other);
+    }
+
     public static boolean isShadow(Entity entity) {
         return !RAISED.isEmpty() && RAISED.containsKey(entity.getUUID());
     }

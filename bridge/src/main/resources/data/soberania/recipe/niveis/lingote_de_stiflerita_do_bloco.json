@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "soberania:bloco_de_stiflerita"
+    }
+  ],
+  "result": {
+    "id": "soberania:lingote_de_stiflerita",
+    "count": 9
+  }
+}

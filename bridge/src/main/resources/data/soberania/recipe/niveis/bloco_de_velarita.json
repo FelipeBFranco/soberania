@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:ingots/velarita"
+    }
+  },
+  "result": {
+    "id": "soberania:bloco_de_velarita",
+    "count": 1
+  }
+}

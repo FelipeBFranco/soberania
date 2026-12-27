@@ -1,5 +1,6 @@
 package io.github.felipebfranco.soberania.bridge;
 
+import io.github.felipebfranco.soberania.bridge.tiers.ArmorConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 import java.util.List;
@@ -173,6 +174,33 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue FATE_NEWS = BUILDER
         .comment("Conta no chat, para todos, qual habilidade o Grimório do Destino deu. Desligado, só quem abriu fica sabendo.")
         .define("destino.anuncia_no_chat", true);
+    public static final ModConfigSpec.IntValue STIFLERITA_RARITY = BUILDER
+        .comment("Metais do reino: um em cada quantos chunks tem veio de Stiflerita, no fundo do mundo. 0 não põe nenhum. Vale para os chunks que ainda não receberam os seus.")
+        .defineInRange("metais.stiflerita_a_cada_chunks", 2, 0, 1000);
+
+    public static final ModConfigSpec.IntValue VELARITA_RARITY = BUILDER
+        .comment("O mesmo para a Velarita, no Nether.")
+        .defineInRange("metais.velarita_a_cada_chunks", 3, 0, 1000);
+
+    public static final ModConfigSpec.IntValue SOBERANIO_RARITY = BUILDER
+        .comment("O mesmo para o Soberânio, nas ilhas de fora do End.")
+        .defineInRange("metais.soberanio_a_cada_chunks", 3, 0, 1000);
+
+    public static final ModConfigSpec.IntValue VEINS_PER_TICK = BUILDER
+        .comment("Quantos chunks por tique recebem os veios. Os outros esperam a vez.")
+        .defineInRange("metais.chunks_por_tique", 4, 1, 64);
+
+    public static final ModConfigSpec.BooleanValue METAL_MOTION = BUILDER
+        .comment("Só na tela de quem joga: as armas e as armaduras dos metais do reino se mexem e a luz delas pulsa. Desligado, ficam paradas, com a luz acesa.")
+        .define("metais.animacoes", true);
+
+    public static final ModConfigSpec.BooleanValue METAL_GAUGE = BUILDER
+        .comment("Só na tela de quem joga: o medidor pequeno, embaixo da mira, que mostra quanto falta para o estado especial da armadura.")
+        .define("metais.medidor", true);
+
+    static {
+        ArmorConfig.define(BUILDER);
+    }
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

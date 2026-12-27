@@ -25,6 +25,7 @@ import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
 import io.github.felipebfranco.soberania.bridge.network.BarrierAreaPayload;
 import io.github.felipebfranco.soberania.bridge.network.BarrierTouchPayload;
+import io.github.felipebfranco.soberania.bridge.network.CapitalSitePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
@@ -111,6 +112,7 @@ public final class SoberaniaBridge {
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
+        registrar.playToClient(CapitalSitePayload.TYPE, CapitalSitePayload.STREAM_CODEC, CapitalSitePayload::handleOnClient);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

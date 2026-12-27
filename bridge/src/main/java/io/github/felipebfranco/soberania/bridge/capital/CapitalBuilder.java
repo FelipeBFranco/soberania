@@ -150,6 +150,12 @@ final class CapitalBuilder {
         }
     }
 
+    /** The places of whoever the city still lacks. */
+    List<BlockPos> vacant() {
+        CapitalData data = CapitalData.of(level.getServer());
+        return plan.npcs.stream().filter(spot -> !data.people().contains(spot.key())).map(spot -> origin.offset(spot.pos())).toList();
+    }
+
     /** Brings whoever the plan has and the city still lacks. */
     int settle() {
         int count = 0;

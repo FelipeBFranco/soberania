@@ -12,7 +12,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 import java.io.IOException;
 
-/** {@code /soberania capital onde | recolar | fundar | proteger}. All but the first need operator rights. */
+/** {@code /soberania capital onde | recolar | consertar | fundar | proteger}. All but the first need operator rights. */
 public final class CapitalCommand {
     private CapitalCommand() {}
 
@@ -21,6 +21,7 @@ public final class CapitalCommand {
         event.getDispatcher().register(Commands.literal("soberania").then(Commands.literal("capital")
             .then(Commands.literal("onde").executes(CapitalCommand::where))
             .then(Commands.literal("recolar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::repaste))
+            .then(Commands.literal("consertar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::repair))
             .then(Commands.literal("proteger").requires(s -> s.hasPermission(3)).executes(CapitalCommand::protect))
             .then(Commands.literal("fundar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::found))));
     }
@@ -34,6 +35,13 @@ public final class CapitalCommand {
     private static int repaste(CommandContext<CommandSourceStack> context) {
         if (!CapitalData.of(context.getSource().getServer()).isPlanned()) return fail(context, "Este mundo não tem capital.");
         return build(context, "A capital foi refeita. O que havia dentro dos muros foi trocado pelo original.");
+    }
+
+    /** Goes over the city again, swapping only what is still as an older version left it. */
+    private static int repair(CommandContext<CommandSourceStack> context) {
+        if (!CapitalData.of(context.getSource().getServer()).isBuilt()) return fail(context, "Este mundo não tem capital.");
+        CapitalEvents.update(context.getSource().getServer(), true);
+        return say(context, "A capital está sendo consertada. O resultado sai no registro do servidor.");
     }
 
     /** For worlds older than the capital: builds it around the player, over whatever is there. */

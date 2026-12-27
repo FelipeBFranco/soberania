@@ -73,5 +73,20 @@
   "soberania_bridge.npc.guarda_imperial.frase_17": "Even the train is on time here. Follow its example.",
   "soberania_bridge.npc.guarda_imperial.frase_18": "If the crystal winks at you, wink back. It is only polite.",
   "soberania_bridge.npc.guarda_imperial.frase_19": "I am not standing around. I am standing ready.",
-  "soberania_bridge.npc.guarda_imperial.frase_20": "They say the emperor never sleeps. Neither do I, but nobody writes books about it."
+  "soberania_bridge.npc.guarda_imperial.frase_20": "They say the emperor never sleeps. Neither do I, but nobody writes books about it.",
+  "soberania_bridge.missao.falar": "Done! Talk to %s",
+  "soberania_bridge.missao.capital": "Done! Return to the capital",
+  "soberania_bridge.missao.contrato": "Contract: %s",
+  "soberania_bridge.missao.derrotar": "Defeat %s",
+  "soberania_bridge.missao.receber": "Done! Collect from the envoy or at the %s outpost",
+  "soberania_bridge.missao.guilda": "Done! Hand it in at the guild desk",
+  "soberania_bridge.missao.anao": "Ready! Return to the dwarf who asked",
+  "soberania_bridge.missao.juntar": "Items in your bag",
+  "soberania_bridge.missao.abater": "Targets defeated",
+  "soberania_bridge.missao.investigar": "Reach the place",
+  "soberania_bridge.missao.mais": "and %s more",
+  "soberania_bridge.missao.painel_ligado": "Mission panel on",
+  "soberania_bridge.missao.painel_desligado": "Mission panel off",
+  "key.soberania_bridge.missoes": "Show or hide the mission panel",
+  "key.categories.soberania_bridge": "Soberania"
 }

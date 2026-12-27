@@ -69,6 +69,7 @@ public final class Missions {
         state.counts = new int[mission.objectives().size()];
         state.target = null;
         MissionProgress.of(player.server).setDirty();
+        MissionBoard.refresh(player);
         for (int i = 0; i < mission.objectives().size(); i++) {
             Objective objective = mission.objectives().get(i);
             if (objective.visit().isEmpty()) continue;
@@ -95,6 +96,7 @@ public final class Missions {
         state.counts = new int[0];
         state.target = null;
         MissionProgress.of(player.server).setDirty();
+        MissionBoard.refresh(player);
         Destinations.clear(player, "mission");
         for (ItemStack reward : mission.rewards()) ItemHandlerHelper.giveItemToPlayer(player, reward.copy());
         mission.advancement().ifPresent(id -> award(player, id));
@@ -159,6 +161,7 @@ public final class Missions {
         Objective objective = mission.objectives().get(index);
         state.add(index, 1);
         MissionProgress.of(player.server).setDirty();
+        MissionBoard.refresh(player);
         player.displayClientMessage(Component.literal(objective.text() + ": " + state.count(index) + "/" + objective.amount()).withStyle(ChatFormatting.GOLD), true);
         if (complete(player, mission, state)) {
             player.sendSystemMessage(Component.literal("Missão \"" + mission.title() + "\" cumprida. Volte à capital.").withStyle(ChatFormatting.GOLD));

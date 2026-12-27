@@ -13,6 +13,7 @@ import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
+import io.github.felipebfranco.soberania.bridge.mission.MissionBoard;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
 import io.github.felipebfranco.soberania.bridge.nations.Caravans;
 import io.github.felipebfranco.soberania.bridge.nations.Contracts;
@@ -33,6 +34,7 @@ import io.github.felipebfranco.soberania.bridge.network.LegionPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
+import io.github.felipebfranco.soberania.bridge.network.MissionBoardPayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
 import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
@@ -73,6 +75,7 @@ public final class SoberaniaBridge {
         ColonyLand.register();
         NeoForge.EVENT_BUS.register(VassalEvents.class);
         NeoForge.EVENT_BUS.register(Missions.class);
+        NeoForge.EVENT_BUS.register(MissionBoard.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
         NeoForge.EVENT_BUS.register(Sayings.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
@@ -113,6 +116,7 @@ public final class SoberaniaBridge {
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
         registrar.playToClient(GhostsPayload.TYPE, GhostsPayload.STREAM_CODEC, GhostsPayload::handleOnClient);
+        registrar.playToClient(MissionBoardPayload.TYPE, MissionBoardPayload.STREAM_CODEC, MissionBoardPayload::handleOnClient);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

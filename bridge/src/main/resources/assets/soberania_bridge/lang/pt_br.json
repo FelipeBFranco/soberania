@@ -73,5 +73,20 @@
   "soberania_bridge.npc.guarda_imperial.frase_17": "Aqui até o trem é pontual. Siga o exemplo.",
   "soberania_bridge.npc.guarda_imperial.frase_18": "Se o cristal piscar para você, pisque de volta. É educação.",
   "soberania_bridge.npc.guarda_imperial.frase_19": "Não estou parado. Estou em prontidão.",
-  "soberania_bridge.npc.guarda_imperial.frase_20": "Dizem que o imperador não dorme. Eu também não, mas ninguém escreve livro sobre isso."
+  "soberania_bridge.npc.guarda_imperial.frase_20": "Dizem que o imperador não dorme. Eu também não, mas ninguém escreve livro sobre isso.",
+  "soberania_bridge.missao.falar": "Cumprida! Fale com %s",
+  "soberania_bridge.missao.capital": "Cumprida! Volte à capital",
+  "soberania_bridge.missao.contrato": "Contrato de %s",
+  "soberania_bridge.missao.derrotar": "Derrotar %s",
+  "soberania_bridge.missao.receber": "Cumprida! Receba com o emissário ou no posto de %s",
+  "soberania_bridge.missao.guilda": "Cumprida! Entregue no balcão da guilda",
+  "soberania_bridge.missao.anao": "Pronta! Volte ao anão que pediu",
+  "soberania_bridge.missao.juntar": "Itens na mochila",
+  "soberania_bridge.missao.abater": "Alvos derrotados",
+  "soberania_bridge.missao.investigar": "Chegar ao local",
+  "soberania_bridge.missao.mais": "e mais %s",
+  "soberania_bridge.missao.painel_ligado": "Painel de missões ligado",
+  "soberania_bridge.missao.painel_desligado": "Painel de missões desligado",
+  "key.soberania_bridge.missoes": "Mostrar ou esconder o painel de missões",
+  "key.categories.soberania_bridge": "Soberania"
 }

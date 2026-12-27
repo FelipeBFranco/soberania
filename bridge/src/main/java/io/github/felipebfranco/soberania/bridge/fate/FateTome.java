@@ -86,11 +86,14 @@ public final class FateTome extends Item {
             player.displayClientMessage(Component.translatable("item.soberania.grimorio_do_destino.nada").withStyle(ChatFormatting.GRAY), true);
             return null;
         }
-        if (!Fate.grant(player, drawn)) {
-            turnedDown.add(drawn);
-            CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> write(tag, turnedDown));
+        Fate.Outcome outcome = Fate.grant(player, drawn);
+        if (!outcome.given()) {
+            if (!outcome.passing()) {
+                turnedDown.add(drawn);
+                CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> write(tag, turnedDown));
+            }
             player.getCooldowns().addCooldown(stack.getItem(), 200);
-            player.displayClientMessage(Component.translatable("item.soberania.grimorio_do_destino.recusada", Fate.name(drawn)).withStyle(ChatFormatting.RED), false);
+            player.displayClientMessage(Component.translatable("item.soberania.grimorio_do_destino.recusada", Fate.name(drawn), outcome.reason()).withStyle(ChatFormatting.RED), false);
             return null;
         }
         stack.consume(1, player);

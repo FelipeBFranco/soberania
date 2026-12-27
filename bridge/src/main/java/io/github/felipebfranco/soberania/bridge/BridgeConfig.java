@@ -72,6 +72,10 @@ public final class BridgeConfig {
         .comment("Habilidades a mais no sorteio, além da lista startingSkills de config/tensura/reincarnation_config.toml, que é a mesma da reencarnação.")
         .defineListAllowEmpty("destino.a_mais_no_sorteio", List.of(), () -> "", id -> id instanceof String);
 
+    public static final ModConfigSpec.BooleanValue FATE_CHARGES = BUILDER
+        .comment("Grimório do Destino cobra a Energia da Alma do Mysticism, como aprender uma única do jeito normal. Se faltar energia, o livro não é gasto e diz quanto falta.")
+        .define("destino.cobra_energia_da_alma", false);
+
     public static final ModConfigSpec.BooleanValue FATE_NEWS = BUILDER
         .comment("Conta no chat, para todos, qual habilidade o Grimório do Destino deu. Desligado, só quem abriu fica sabendo.")
         .define("destino.anuncia_no_chat", true);

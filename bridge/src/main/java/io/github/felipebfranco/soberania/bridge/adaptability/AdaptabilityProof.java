@@ -56,6 +56,10 @@ final class AdaptabilityProof {
             Absorption.forget(bearer);
             Adaptation.forget(bearer);
             Surroundings.onLearned(bearer);
+            // The game itself lets nothing hurt whoever has just come in, or just changed worlds.
+            if (!proof.hurts(proof.level.damageSources().generic())) {
+                return List.of(Component.literal("Nada fere o jogador agora: ele acabou de entrar ou de trocar de dimensão. Tente de novo em alguns segundos."));
+            }
             proof.memory();
             proof.absorbs(skill);
             proof.places();

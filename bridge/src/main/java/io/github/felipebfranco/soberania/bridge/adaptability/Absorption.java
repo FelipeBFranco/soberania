@@ -277,14 +277,25 @@ public final class Absorption {
             double amount = BridgeConfig.ABSORB.get() && !isLeftOut(attribute)
                 ? Math.min(totals.getDouble(name), AbsorbRules.limit(BridgeConfig.ABSORB_LIMITS.get(), name)) : 0;
             AttributeModifier now = instance.getModifier(MODIFIER);
+            boolean less = now != null && amount < now.amount();
             if (amount <= 0) {
                 if (now != null) instance.removeModifier(MODIFIER);
             } else if (now == null || now.amount() != amount) {
                 // Saved with the player, or the life above the usual would be cut when the player loads.
                 instance.addOrReplacePermanentModifier(new AttributeModifier(MODIFIER, amount, AttributeModifier.Operation.ADD_VALUE));
             }
+            if (less) spill(player);
         }
         if (player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth());
+    }
+
+    /** What no longer fits goes away with the room it had: Tensura poisons whoever holds more energy than it can. */
+    private static void spill(ServerPlayer player) {
+        IExistence existence = TensuraStorages.getExistenceFrom(player);
+        if (existence == null) return;
+        if (existence.getMagicule() > EnergyHelper.getMaxMagicule(player)) existence.setMagicule(EnergyHelper.getMaxMagicule(player));
+        if (existence.getAura() > EnergyHelper.getMaxAura(player)) existence.setAura(EnergyHelper.getMaxAura(player));
+        existence.markDirty();
     }
 
     /** The absorbed energy also counts where Tensura asks how strong the player is, as it does for what Gluttony takes. */
@@ -321,6 +332,7 @@ public final class Absorption {
             AttributeInstance instance = attribute == null ? null : player.getAttribute(attribute);
             if (instance != null) instance.removeModifier(MODIFIER);
         }
+        spill(player);
         player.getPersistentData().getCompound(Player.PERSISTED_NBT_TAG).remove(ROOT);
         if (player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth());
     }

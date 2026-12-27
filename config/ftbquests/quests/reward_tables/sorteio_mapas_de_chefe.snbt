@@ -1,0 +1,15 @@
+{
+	icon: {
+		id: "tensura_boss_structure:orc_disaster_temple_map"
+	}
+	id: "7A000000006F0000"
+	loot_size: 1
+	order_index: 120
+	rewards: [
+		{ id: "7A000000006F0001", item: { count: 1, id: "tensura_boss_structure:orc_disaster_temple_map" }, weight: 1.0f }
+		{ id: "7A000000006F0002", item: { count: 1, id: "tensura_boss_structure:shizhu_school_map" }, weight: 1.0f }
+		{ id: "7A000000006F0003", item: { count: 1, id: "tensura_boss_structure:beast_kingdom_of_eurazania_map" }, weight: 1.0f }
+		{ id: "7A000000006F0004", item: { count: 1, id: "tensura_boss_structure:hinata_church_map" }, weight: 1.0f }
+	]
+	title: "Escolha o mapa de um chefe"
+}

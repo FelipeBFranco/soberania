@@ -1,0 +1,2880 @@
+# Tabelas de prêmio sorteado ("sorteio nome") ou à escolha ("opcoes nome"), uma por assunto e, onde faz sentido, uma por degrau (_1, _2...).
+# Cada linha de itens: "id quantidade peso". Também "ep n peso" e "gema id pureza peso" (gema do Apotheosis). `sorteia` = quantas saem de uma vez.
+# Os números das entradas ficam em ids.json, como os das missões.
+
+[mochila]
+titulo = "Bolso de mochila"
+icone = "sophisticatedbackpacks:backpack"
+itens = [
+  "sophisticatedbackpacks:advanced_pickup_upgrade 1 10",
+  "sophisticatedbackpacks:advanced_magnet_upgrade 1 8",
+  "sophisticatedbackpacks:crafting_upgrade 1 8",
+  "sophisticatedbackpacks:stack_upgrade_tier_1 1 8",
+  "sophisticatedbackpacks:stack_upgrade_tier_2 1 4",
+  "sophisticatedbackpacks:advanced_feeding_upgrade 1 8",
+  "sophisticatedbackpacks:advanced_void_upgrade 1 6",
+  "sophisticatedbackpacks:auto_smelting_upgrade 1 6",
+  "sophisticatedbackpacks:everlasting_upgrade 1 3",
+  "sophisticatedbackpacks:inception_upgrade 1 3",
+  "sophisticatedbackpacks:tank_upgrade 1 5",
+  "sophisticatedbackpacks:gold_backpack 1 3",
+  "sophisticatedbackpacks:diamond_backpack 1 1",
+]
+
+[toms]
+titulo = "Peças do armazém Tom's"
+icone = "toms_storage:storage_terminal"
+itens = [
+  "toms_storage:inventory_cable 32 10",
+  "toms_storage:inventory_cable_connector 3 8",
+  "toms_storage:item_filter 4 7",
+  "toms_storage:tag_item_filter 2 5",
+  "toms_storage:level_emitter 2 6",
+  "toms_storage:basic_inventory_hopper 3 7",
+  "toms_storage:open_crate 2 4",
+  "toms_storage:inventory_interface 1 6",
+  "toms_storage:wireless_terminal 1 5",
+  "toms_storage:adv_wireless_terminal 1 2",
+  "toms_storage:filing_cabinet 1 4",
+]
+
+[gavetas]
+titulo = "Peças de gaveteiro"
+icone = "functionalstorage:oak_1"
+itens = [
+  "functionalstorage:gold_upgrade 1 10",
+  "functionalstorage:diamond_upgrade 1 7",
+  "functionalstorage:netherite_upgrade 1 3",
+  "functionalstorage:controller_extension 2 6",
+  "functionalstorage:puller_upgrade 1 7",
+  "functionalstorage:pusher_upgrade 1 7",
+  "functionalstorage:collector_upgrade 1 6",
+  "functionalstorage:void_upgrade 2 6",
+  "functionalstorage:compacting_drawer 1 5",
+  "functionalstorage:armory_cabinet 1 4",
+  "functionalstorage:ender_drawer 1 3",
+]
+
+[gavetas_escolha]
+titulo = "Escolha uma peça de gaveteiro"
+icone = "functionalstorage:linking_tool"
+itens = [
+  "functionalstorage:diamond_upgrade 1 1",
+  "functionalstorage:compacting_drawer 1 1",
+  "functionalstorage:armory_cabinet 1 1",
+  "functionalstorage:collector_upgrade 2 1",
+]
+
+[roteador]
+titulo = "Peças de roteador"
+icone = "modularrouters:modular_router"
+itens = [
+  "modularrouters:speed_upgrade 4 10",
+  "modularrouters:stack_upgrade 3 10",
+  "modularrouters:sender_module_2 2 7",
+  "modularrouters:sender_module_3 1 3",
+  "modularrouters:distributor_module 1 6",
+  "modularrouters:extruder_module_2 1 4",
+  "modularrouters:fluid_module 1 5",
+  "modularrouters:energy_upgrade 2 4",
+  "modularrouters:xp_vacuum_augment 1 4",
+  "modularrouters:range_up_augment 3 6",
+]
+
+[glifo]
+titulo = "Um glifo ao acaso"
+icone = "ars_nouveau:blank_glyph"
+itens = [
+  "ars_elemental:glyph_aerial_filter 1 1",
+  "ars_elemental:glyph_aquatic_filter 1 1",
+  "ars_elemental:glyph_arc_projectile 1 1",
+  "ars_elemental:glyph_bubble_shield 1 1",
+  "ars_elemental:glyph_cauterize 1 1",
+  "ars_elemental:glyph_cavitate 1 1",
+  "ars_elemental:glyph_charm 1 1",
+  "ars_elemental:glyph_conflagrate 1 1",
+  "ars_elemental:glyph_conjure_terrain 1 1",
+  "ars_elemental:glyph_discharge 1 1",
+  "ars_elemental:glyph_envenom 1 1",
+  "ars_elemental:glyph_fiery_filter 1 1",
+  "ars_elemental:glyph_geyser 1 1",
+  "ars_elemental:glyph_homing_projectile 1 1",
+  "ars_elemental:glyph_insect_filter 1 1",
+  "ars_elemental:glyph_life_link 1 1",
+  "ars_elemental:glyph_mist 1 1",
+  "ars_elemental:glyph_not_aerial_filter 1 1",
+  "ars_elemental:glyph_not_aquatic_filter 1 1",
+  "ars_elemental:glyph_not_fiery_filter 1 1",
+  "ars_elemental:glyph_not_insect_filter 1 1",
+  "ars_elemental:glyph_not_summon_filter 1 1",
+  "ars_elemental:glyph_not_undead_filter 1 1",
+  "ars_elemental:glyph_oxidize 1 1",
+  "ars_elemental:glyph_phantom_grasp 1 1",
+  "ars_elemental:glyph_poison_spores 1 1",
+  "ars_elemental:glyph_propagator_arc 1 1",
+  "ars_elemental:glyph_propagator_homing 1 1",
+  "ars_elemental:glyph_rage 1 1",
+  "ars_elemental:glyph_slip_feet 1 1",
+  "ars_elemental:glyph_spark 1 1",
+  "ars_elemental:glyph_spike 1 1",
+  "ars_elemental:glyph_summon_bee 1 1",
+  "ars_elemental:glyph_summon_filter 1 1",
+  "ars_elemental:glyph_summon_slime 1 1",
+  "ars_elemental:glyph_undead_filter 1 1",
+  "ars_elemental:glyph_water_jet 1 1",
+  "ars_elemental:glyph_watery_grave 1 1",
+  "ars_nouveau:glyph_accelerate 1 1",
+  "ars_nouveau:glyph_amplify 1 1",
+  "ars_nouveau:glyph_animate_block 1 1",
+  "ars_nouveau:glyph_aoe 1 1",
+  "ars_nouveau:glyph_blink 1 1",
+  "ars_nouveau:glyph_bounce 1 1",
+  "ars_nouveau:glyph_break 1 1",
+  "ars_nouveau:glyph_bubble 1 1",
+  "ars_nouveau:glyph_burst 1 1",
+  "ars_nouveau:glyph_cold_snap 1 1",
+  "ars_nouveau:glyph_conjure_water 1 1",
+  "ars_nouveau:glyph_craft 1 1",
+  "ars_nouveau:glyph_crush 1 1",
+  "ars_nouveau:glyph_cut 1 1",
+  "ars_nouveau:glyph_dampen 1 1",
+  "ars_nouveau:glyph_decelerate 1 1",
+  "ars_nouveau:glyph_delay 1 1",
+  "ars_nouveau:glyph_dispel 1 1",
+  "ars_nouveau:glyph_duration_down 1 1",
+  "ars_nouveau:glyph_ender_inventory 1 1",
+  "ars_nouveau:glyph_evaporate 1 1",
+  "ars_nouveau:glyph_exchange 1 1",
+  "ars_nouveau:glyph_explosion 1 1",
+  "ars_nouveau:glyph_extend_time 1 1",
+  "ars_nouveau:glyph_extract 1 1",
+  "ars_nouveau:glyph_fangs 1 1",
+  "ars_nouveau:glyph_fell 1 1",
+  "ars_nouveau:glyph_firework 1 1",
+  "ars_nouveau:glyph_flare 1 1",
+  "ars_nouveau:glyph_fortune 1 1",
+  "ars_nouveau:glyph_freeze 1 1",
+  "ars_nouveau:glyph_glide 1 1",
+  "ars_nouveau:glyph_gravity 1 1",
+  "ars_nouveau:glyph_grow 1 1",
+  "ars_nouveau:glyph_gust 1 1",
+  "ars_nouveau:glyph_harm 1 1",
+  "ars_nouveau:glyph_harvest 1 1",
+  "ars_nouveau:glyph_heal 1 1",
+  "ars_nouveau:glyph_hex 1 1",
+  "ars_nouveau:glyph_ignite 1 1",
+  "ars_nouveau:glyph_infuse 1 1",
+  "ars_nouveau:glyph_intangible 1 1",
+  "ars_nouveau:glyph_interact 1 1",
+  "ars_nouveau:glyph_invisibility 1 1",
+  "ars_nouveau:glyph_launch 1 1",
+  "ars_nouveau:glyph_leap 1 1",
+  "ars_nouveau:glyph_light 1 1",
+  "ars_nouveau:glyph_lightning 1 1",
+  "ars_nouveau:glyph_linger 1 1",
+  "ars_nouveau:glyph_name 1 1",
+  "ars_nouveau:glyph_orbit 1 1",
+  "ars_nouveau:glyph_pantomime 1 1",
+  "ars_nouveau:glyph_phantom_block 1 1",
+  "ars_nouveau:glyph_pickup 1 1",
+  "ars_nouveau:glyph_pierce 1 1",
+  "ars_nouveau:glyph_place_block 1 1",
+  "ars_nouveau:glyph_prestidigitation 1 1",
+  "ars_nouveau:glyph_projectile 1 1",
+  "ars_nouveau:glyph_pull 1 1",
+  "ars_nouveau:glyph_randomize 1 1",
+  "ars_nouveau:glyph_redstone_signal 1 1",
+  "ars_nouveau:glyph_rotate 1 1",
+  "ars_nouveau:glyph_rune 1 1",
+  "ars_nouveau:glyph_self 1 1",
+  "ars_nouveau:glyph_sense_magic 1 1",
+  "ars_nouveau:glyph_sensitive 1 1",
+  "ars_nouveau:glyph_slowfall 1 1",
+  "ars_nouveau:glyph_smelt 1 1",
+  "ars_nouveau:glyph_snare 1 1",
+  "ars_nouveau:glyph_split 1 1",
+  "ars_nouveau:glyph_summon_decoy 1 1",
+  "ars_nouveau:glyph_summon_steed 1 1",
+  "ars_nouveau:glyph_summon_undead 1 1",
+  "ars_nouveau:glyph_summon_vex 1 1",
+  "ars_nouveau:glyph_summon_wolves 1 1",
+  "ars_nouveau:glyph_toss 1 1",
+  "ars_nouveau:glyph_touch 1 1",
+  "ars_nouveau:glyph_underfoot 1 1",
+  "ars_nouveau:glyph_wall 1 1",
+  "ars_nouveau:glyph_wind_burst 1 1",
+  "ars_nouveau:glyph_wind_shear 1 1",
+  "ars_nouveau:glyph_wither 1 1",
+  "not_enough_glyphs:glyph_contingency_blink 1 1",
+  "not_enough_glyphs:glyph_contingency_death 1 1",
+  "not_enough_glyphs:glyph_contingency_fall 1 1",
+  "not_enough_glyphs:glyph_contingency_fire 1 1",
+  "not_enough_glyphs:glyph_contingency_heal 1 1",
+  "not_enough_glyphs:glyph_contingency_health 1 1",
+  "not_enough_glyphs:glyph_contingency_time 1 1",
+  "not_enough_glyphs:glyph_feed 1 1",
+  "not_enough_glyphs:glyph_filter_dark 1 1",
+  "not_enough_glyphs:glyph_filter_light 1 1",
+  "not_enough_glyphs:glyph_plow 1 1",
+  "not_enough_glyphs:glyph_propagate_plane 1 1",
+  "not_enough_glyphs:glyph_ride 1 1",
+  "not_enough_glyphs:glyph_trail 1 1",
+  "toomanyglyphs:glyph_chaining 1 1",
+  "toomanyglyphs:glyph_filter_animal 1 1",
+  "toomanyglyphs:glyph_filter_block 1 1",
+  "toomanyglyphs:glyph_filter_entity 1 1",
+  "toomanyglyphs:glyph_filter_is_baby 1 1",
+  "toomanyglyphs:glyph_filter_is_mature 1 1",
+  "toomanyglyphs:glyph_filter_item 1 1",
+  "toomanyglyphs:glyph_filter_living 1 1",
+  "toomanyglyphs:glyph_filter_living_not_monster 1 1",
+  "toomanyglyphs:glyph_filter_living_not_player 1 1",
+  "toomanyglyphs:glyph_filter_monster 1 1",
+  "toomanyglyphs:glyph_filter_player 1 1",
+  "toomanyglyphs:glyph_ray 1 1",
+  "toomanyglyphs:glyph_reverse_direction 1 1",
+]
+
+[glifo_maior]
+titulo = "Dois glifos ao acaso"
+icone = "ars_nouveau:glyph_amplify"
+sorteia = 2
+itens = [
+  "ars_elemental:glyph_aerial_filter 1 1",
+  "ars_elemental:glyph_aquatic_filter 1 1",
+  "ars_elemental:glyph_arc_projectile 1 1",
+  "ars_elemental:glyph_bubble_shield 1 1",
+  "ars_elemental:glyph_cauterize 1 1",
+  "ars_elemental:glyph_cavitate 1 1",
+  "ars_elemental:glyph_charm 1 1",
+  "ars_elemental:glyph_conflagrate 1 1",
+  "ars_elemental:glyph_conjure_terrain 1 1",
+  "ars_elemental:glyph_discharge 1 1",
+  "ars_elemental:glyph_envenom 1 1",
+  "ars_elemental:glyph_fiery_filter 1 1",
+  "ars_elemental:glyph_geyser 1 1",
+  "ars_elemental:glyph_homing_projectile 1 1",
+  "ars_elemental:glyph_insect_filter 1 1",
+  "ars_elemental:glyph_life_link 1 1",
+  "ars_elemental:glyph_mist 1 1",
+  "ars_elemental:glyph_not_aerial_filter 1 1",
+  "ars_elemental:glyph_not_aquatic_filter 1 1",
+  "ars_elemental:glyph_not_fiery_filter 1 1",
+  "ars_elemental:glyph_not_insect_filter 1 1",
+  "ars_elemental:glyph_not_summon_filter 1 1",
+  "ars_elemental:glyph_not_undead_filter 1 1",
+  "ars_elemental:glyph_oxidize 1 1",
+  "ars_elemental:glyph_phantom_grasp 1 1",
+  "ars_elemental:glyph_poison_spores 1 1",
+  "ars_elemental:glyph_propagator_arc 1 1",
+  "ars_elemental:glyph_propagator_homing 1 1",
+  "ars_elemental:glyph_rage 1 1",
+  "ars_elemental:glyph_slip_feet 1 1",
+  "ars_elemental:glyph_spark 1 1",
+  "ars_elemental:glyph_spike 1 1",
+  "ars_elemental:glyph_summon_bee 1 1",
+  "ars_elemental:glyph_summon_filter 1 1",
+  "ars_elemental:glyph_summon_slime 1 1",
+  "ars_elemental:glyph_undead_filter 1 1",
+  "ars_elemental:glyph_water_jet 1 1",
+  "ars_elemental:glyph_watery_grave 1 1",
+  "ars_nouveau:glyph_accelerate 1 1",
+  "ars_nouveau:glyph_amplify 1 1",
+  "ars_nouveau:glyph_animate_block 1 1",
+  "ars_nouveau:glyph_aoe 1 1",
+  "ars_nouveau:glyph_blink 1 1",
+  "ars_nouveau:glyph_bounce 1 1",
+  "ars_nouveau:glyph_break 1 1",
+  "ars_nouveau:glyph_bubble 1 1",
+  "ars_nouveau:glyph_burst 1 1",
+  "ars_nouveau:glyph_cold_snap 1 1",
+  "ars_nouveau:glyph_conjure_water 1 1",
+  "ars_nouveau:glyph_craft 1 1",
+  "ars_nouveau:glyph_crush 1 1",
+  "ars_nouveau:glyph_cut 1 1",
+  "ars_nouveau:glyph_dampen 1 1",
+  "ars_nouveau:glyph_decelerate 1 1",
+  "ars_nouveau:glyph_delay 1 1",
+  "ars_nouveau:glyph_dispel 1 1",
+  "ars_nouveau:glyph_duration_down 1 1",
+  "ars_nouveau:glyph_ender_inventory 1 1",
+  "ars_nouveau:glyph_evaporate 1 1",
+  "ars_nouveau:glyph_exchange 1 1",
+  "ars_nouveau:glyph_explosion 1 1",
+  "ars_nouveau:glyph_extend_time 1 1",
+  "ars_nouveau:glyph_extract 1 1",
+  "ars_nouveau:glyph_fangs 1 1",
+  "ars_nouveau:glyph_fell 1 1",
+  "ars_nouveau:glyph_firework 1 1",
+  "ars_nouveau:glyph_flare 1 1",
+  "ars_nouveau:glyph_fortune 1 1",
+  "ars_nouveau:glyph_freeze 1 1",
+  "ars_nouveau:glyph_glide 1 1",
+  "ars_nouveau:glyph_gravity 1 1",
+  "ars_nouveau:glyph_grow 1 1",
+  "ars_nouveau:glyph_gust 1 1",
+  "ars_nouveau:glyph_harm 1 1",
+  "ars_nouveau:glyph_harvest 1 1",
+  "ars_nouveau:glyph_heal 1 1",
+  "ars_nouveau:glyph_hex 1 1",
+  "ars_nouveau:glyph_ignite 1 1",
+  "ars_nouveau:glyph_infuse 1 1",
+  "ars_nouveau:glyph_intangible 1 1",
+  "ars_nouveau:glyph_interact 1 1",
+  "ars_nouveau:glyph_invisibility 1 1",
+  "ars_nouveau:glyph_launch 1 1",
+  "ars_nouveau:glyph_leap 1 1",
+  "ars_nouveau:glyph_light 1 1",
+  "ars_nouveau:glyph_lightning 1 1",
+  "ars_nouveau:glyph_linger 1 1",
+  "ars_nouveau:glyph_name 1 1",
+  "ars_nouveau:glyph_orbit 1 1",
+  "ars_nouveau:glyph_pantomime 1 1",
+  "ars_nouveau:glyph_phantom_block 1 1",
+  "ars_nouveau:glyph_pickup 1 1",
+  "ars_nouveau:glyph_pierce 1 1",
+  "ars_nouveau:glyph_place_block 1 1",
+  "ars_nouveau:glyph_prestidigitation 1 1",
+  "ars_nouveau:glyph_projectile 1 1",
+  "ars_nouveau:glyph_pull 1 1",
+  "ars_nouveau:glyph_randomize 1 1",
+  "ars_nouveau:glyph_redstone_signal 1 1",
+  "ars_nouveau:glyph_rotate 1 1",
+  "ars_nouveau:glyph_rune 1 1",
+  "ars_nouveau:glyph_self 1 1",
+  "ars_nouveau:glyph_sense_magic 1 1",
+  "ars_nouveau:glyph_sensitive 1 1",
+  "ars_nouveau:glyph_slowfall 1 1",
+  "ars_nouveau:glyph_smelt 1 1",
+  "ars_nouveau:glyph_snare 1 1",
+  "ars_nouveau:glyph_split 1 1",
+  "ars_nouveau:glyph_summon_decoy 1 1",
+  "ars_nouveau:glyph_summon_steed 1 1",
+  "ars_nouveau:glyph_summon_undead 1 1",
+  "ars_nouveau:glyph_summon_vex 1 1",
+  "ars_nouveau:glyph_summon_wolves 1 1",
+  "ars_nouveau:glyph_toss 1 1",
+  "ars_nouveau:glyph_touch 1 1",
+  "ars_nouveau:glyph_underfoot 1 1",
+  "ars_nouveau:glyph_wall 1 1",
+  "ars_nouveau:glyph_wind_burst 1 1",
+  "ars_nouveau:glyph_wind_shear 1 1",
+  "ars_nouveau:glyph_wither 1 1",
+  "not_enough_glyphs:glyph_contingency_blink 1 1",
+  "not_enough_glyphs:glyph_contingency_death 1 1",
+  "not_enough_glyphs:glyph_contingency_fall 1 1",
+  "not_enough_glyphs:glyph_contingency_fire 1 1",
+  "not_enough_glyphs:glyph_contingency_heal 1 1",
+  "not_enough_glyphs:glyph_contingency_health 1 1",
+  "not_enough_glyphs:glyph_contingency_time 1 1",
+  "not_enough_glyphs:glyph_feed 1 1",
+  "not_enough_glyphs:glyph_filter_dark 1 1",
+  "not_enough_glyphs:glyph_filter_light 1 1",
+  "not_enough_glyphs:glyph_plow 1 1",
+  "not_enough_glyphs:glyph_propagate_plane 1 1",
+  "not_enough_glyphs:glyph_ride 1 1",
+  "not_enough_glyphs:glyph_trail 1 1",
+  "toomanyglyphs:glyph_chaining 1 1",
+  "toomanyglyphs:glyph_filter_animal 1 1",
+  "toomanyglyphs:glyph_filter_block 1 1",
+  "toomanyglyphs:glyph_filter_entity 1 1",
+  "toomanyglyphs:glyph_filter_is_baby 1 1",
+  "toomanyglyphs:glyph_filter_is_mature 1 1",
+  "toomanyglyphs:glyph_filter_item 1 1",
+  "toomanyglyphs:glyph_filter_living 1 1",
+  "toomanyglyphs:glyph_filter_living_not_monster 1 1",
+  "toomanyglyphs:glyph_filter_living_not_player 1 1",
+  "toomanyglyphs:glyph_filter_monster 1 1",
+  "toomanyglyphs:glyph_filter_player 1 1",
+  "toomanyglyphs:glyph_ray 1 1",
+  "toomanyglyphs:glyph_reverse_direction 1 1",
+]
+
+[ars_1]
+titulo = "Saco de aprendiz"
+icone = "ars_nouveau:novice_spell_book"
+itens = [
+  "ars_nouveau:source_gem 24 10",
+  "ars_nouveau:blank_parchment 8 8",
+  "ars_nouveau:magebloom_fiber 16 8",
+  "ars_nouveau:experience_gem 8 8",
+  "ars_nouveau:greater_experience_gem 2 6",
+  "ars_nouveau:warp_scroll 2 6",
+  "ars_nouveau:starbuncle_charm 1 4",
+  "ars_nouveau:dull_trinket 1 4",
+  "ars_nouveau:ring_of_potential 1 4",
+  "ars_nouveau:sourceberry_bush 16 5",
+  "ars_nouveau:arcane_pedestal 2 5",
+  "ars_nouveau:spell_parchment 3 5",
+  "ars_nouveau:potion_flask 1 4",
+]
+
+[ars_2]
+titulo = "Baú do arquimago"
+icone = "ars_nouveau:archmage_spell_book"
+itens = [
+  "ars_nouveau:source_gem_block 8 10",
+  "ars_nouveau:greater_experience_gem 8 8",
+  "ars_nouveau:ring_of_greater_discount 1 4",
+  "ars_nouveau:ring_of_lesser_discount 1 6",
+  "ars_nouveau:amulet_of_mana_boost 1 5",
+  "ars_nouveau:amulet_of_mana_regen 1 5",
+  "ars_nouveau:belt_of_levitation 1 4",
+  "ars_nouveau:belt_of_unstable_gifts 1 4",
+  "ars_nouveau:jar_of_light 1 4",
+  "ars_nouveau:wilden_tribute 1 3",
+  "ars_nouveau:stable_warp_scroll 2 6",
+  "ars_nouveau:void_jar 1 4",
+  "ars_nouveau:enchanters_sword 1 3",
+  "ars_nouveau:spell_bow 1 3",
+  "ars_nouveau:potion_flask_amplify 1 3",
+  "ars_nouveau:dowsing_rod 1 3",
+]
+
+[essencia]
+titulo = "Essências elementais"
+icone = "ars_nouveau:manipulation_essence"
+itens = [
+  "ars_nouveau:abjuration_essence 6 1",
+  "ars_nouveau:air_essence 6 1",
+  "ars_nouveau:conjuration_essence 6 1",
+  "ars_nouveau:earth_essence 6 1",
+  "ars_nouveau:fire_essence 6 1",
+  "ars_nouveau:manipulation_essence 6 1",
+  "ars_nouveau:water_essence 6 1",
+]
+
+[ritual]
+titulo = "Uma tabuleta de ritual"
+icone = "ars_nouveau:ritual_brazier"
+itens = [
+  "ars_nouveau:ritual_animal_summon 1 1",
+  "ars_nouveau:ritual_awakening 1 1",
+  "ars_nouveau:ritual_binding 1 1",
+  "ars_nouveau:ritual_burrowing 1 1",
+  "ars_nouveau:ritual_cloudshaping 1 1",
+  "ars_nouveau:ritual_conjure_island_desert 1 1",
+  "ars_nouveau:ritual_conjure_island_plains 1 1",
+  "ars_nouveau:ritual_containment 1 1",
+  "ars_nouveau:ritual_disintegration 1 1",
+  "ars_nouveau:ritual_fertility 1 1",
+  "ars_nouveau:ritual_flight 1 1",
+  "ars_nouveau:ritual_flowering 1 1",
+  "ars_nouveau:ritual_forestation 1 1",
+  "ars_nouveau:ritual_gravity 1 1",
+  "ars_nouveau:ritual_harvest 1 1",
+  "ars_nouveau:ritual_moonfall 1 1",
+  "ars_nouveau:ritual_overgrowth 1 1",
+  "ars_nouveau:ritual_restoration 1 1",
+  "ars_nouveau:ritual_sanctuary 1 1",
+  "ars_nouveau:ritual_scrying 1 1",
+  "ars_nouveau:ritual_sunrise 1 1",
+  "ars_nouveau:ritual_warping 1 1",
+  "ars_nouveau:ritual_wilden_summon 1 1",
+]
+
+[fios]
+titulo = "Um fio encantado"
+icone = "ars_nouveau:blank_thread"
+itens = [
+  "ars_nouveau:thread_amethyst_golem 1 1",
+  "ars_nouveau:thread_chilling 1 1",
+  "ars_nouveau:thread_depths 1 1",
+  "ars_nouveau:thread_drygmy 1 1",
+  "ars_nouveau:thread_feather 1 1",
+  "ars_nouveau:thread_gliding 1 1",
+  "ars_nouveau:thread_heights 1 1",
+  "ars_nouveau:thread_high_step 1 1",
+  "ars_nouveau:thread_immolation 1 1",
+  "ars_nouveau:thread_kindling 1 1",
+  "ars_nouveau:thread_life_drain 1 1",
+  "ars_nouveau:thread_magic_capacity 1 1",
+  "ars_nouveau:thread_repairing 1 1",
+  "ars_nouveau:thread_spellpower 1 1",
+  "ars_nouveau:thread_starbuncle 1 1",
+  "ars_nouveau:thread_undying 1 1",
+  "ars_nouveau:thread_warding 1 1",
+  "ars_nouveau:thread_whirlisprig 1 1",
+  "ars_nouveau:thread_wixie 1 1",
+]
+
+[create_1]
+titulo = "Caixa de peças"
+icone = "create:andesite_alloy"
+itens = [
+  "create:andesite_alloy 32 10",
+  "create:cogwheel 16 8",
+  "create:shaft 32 8",
+  "create:belt_connector 6 8",
+  "create:mechanical_bearing 1 6",
+  "create:gearbox 4 5",
+  "create:brass_ingot 16 8",
+  "create:electron_tube 6 6",
+  "create:andesite_casing 16 6",
+  "create:chute 6 4",
+  "create:depot 3 4",
+  "create:mechanical_mixer 1 4",
+  "create:precision_mechanism 1 3",
+  "create:blaze_burner 1 3",
+]
+
+[create_2]
+titulo = "Caixa do engenheiro"
+icone = "create:precision_mechanism"
+itens = [
+  "create:precision_mechanism 4 10",
+  "create:brass_block 4 8",
+  "create:mechanical_arm 1 7",
+  "create:sturdy_sheet 12 6",
+  "create:blaze_burner 4 6",
+  "create:mechanical_crafter 9 6",
+  "create:steam_engine 2 6",
+  "create:extendo_grip 1 3",
+  "create:potato_cannon 1 3",
+  "create:copper_backtank 1 3",
+  "create:wand_of_symmetry 1 2",
+  "create:experience_block 4 5",
+  "create:track 128 5",
+  "create:rotation_speed_controller 1 5",
+]
+
+[enderio_1]
+titulo = "Gaveta do Ender IO"
+icone = "enderio:basic_capacitor"
+itens = [
+  "enderio:basic_capacitor 6 10",
+  "enderio:dark_steel_ingot 12 10",
+  "enderio:conductive_alloy_ingot 16 8",
+  "enderio:pulsating_alloy_ingot 12 8",
+  "enderio:energetic_alloy_ingot 8 7",
+  "enderio:void_chassis 2 6",
+  "enderio:double_layer_capacitor 1 5",
+  "enderio:grains_of_infinity 24 5",
+  "enderio:ender_crystal_powder 6 3",
+]
+
+[enderio_2]
+titulo = "Gaveta dourada do Ender IO"
+icone = "enderio:octadic_capacitor"
+itens = [
+  "enderio:double_layer_capacitor 3 10",
+  "enderio:octadic_capacitor 2 8",
+  "enderio:vibrant_alloy_ingot 12 8",
+  "enderio:end_steel_ingot 12 7",
+  "enderio:ender_crystal 2 7",
+  "enderio:ensouled_chassis 3 6",
+  "enderio:advanced_capacitor_bank 1 5",
+  "enderio:vibrant_capacitor_bank 1 2",
+  "enderio:soularium_ingot 12 6",
+  "enderio:travel_anchor 2 4",
+]
+
+[powah_1]
+titulo = "Energia básica"
+icone = "powah:capacitor_basic"
+itens = [
+  "powah:dielectric_paste 32 10",
+  "powah:steel_energized 12 10",
+  "powah:capacitor_hardened 3 7",
+  "powah:uraninite 16 8",
+  "powah:crystal_blazing 6 7",
+  "powah:battery_hardened 1 5",
+  "powah:energy_cell_basic 1 5",
+  "powah:solar_panel_basic 2 6",
+  "powah:energizing_rod_basic 2 5",
+  "powah:charged_snowball 8 2",
+]
+
+[powah_2]
+titulo = "Energia pesada"
+icone = "powah:capacitor_nitro"
+itens = [
+  "powah:crystal_niotic 8 10",
+  "powah:crystal_spirited 4 7",
+  "powah:crystal_nitro 1 3",
+  "powah:capacitor_blazing 3 8",
+  "powah:capacitor_niotic 2 6",
+  "powah:energy_cell_blazing 1 5",
+  "powah:energy_cell_niotic 1 3",
+  "powah:solar_panel_blazing 2 5",
+  "powah:uraninite 48 7",
+  "powah:battery_niotic 1 4",
+  "fluxnetworks:flux_core 6 5",
+]
+
+[immersive_1]
+titulo = "Caixote da engenharia"
+icone = "immersiveengineering:crate"
+itens = [
+  "immersiveengineering:component_steel 6 10",
+  "immersiveengineering:component_iron 10 9",
+  "immersiveengineering:wirecoil_copper 12 8",
+  "immersiveengineering:wirecoil_electrum 8 6",
+  "immersiveengineering:coal_coke 48 7",
+  "immersiveengineering:treated_wood_horizontal 64 7",
+  "immersiveengineering:light_engineering 6 7",
+  "immersiveengineering:rs_engineering 4 5",
+  "immersiveengineering:capacitor_lv 2 4",
+  "immersiveengineering:sawblade 1 3",
+  "immersiveengineering:coil_lv 4 5",
+]
+
+[immersive_2]
+titulo = "Caixote da engenharia pesada"
+icone = "immersiveengineering:heavy_engineering"
+itens = [
+  "immersiveengineering:heavy_engineering 6 10",
+  "immersiveengineering:component_steel 16 8",
+  "immersiveengineering:component_electronic_adv 3 7",
+  "immersiveengineering:wirecoil_steel 12 6",
+  "immersiveengineering:capacitor_hv 1 4",
+  "immersiveengineering:coil_hv 4 5",
+  "immersiveengineering:toolupgrade_drill_damage 1 4",
+  "immersiveengineering:toolupgrade_drill_fortune 1 3",
+  "immersiveengineering:drillhead_steel 1 4",
+  "immersiveengineering:graphite_electrode 3 5",
+  "immersiveengineering:toolupgrade_railgun_scope 1 2",
+]
+
+[municao]
+titulo = "Cinto de munição"
+icone = "immersiveengineering:bullet_casull"
+itens = [
+  "immersiveengineering:bullet_he 16 8",
+  "immersiveengineering:bullet_dragons_breath 16 8",
+  "immersiveengineering:bullet_silver 24 8",
+  "immersiveengineering:bullet_wolfpack 6 4",
+  "immersiveengineering:bullet_homing 8 4",
+  "immersiveengineering:bullet_casull 48 8",
+  "immersiveengineering:toolupgrade_revolver_magazine 1 4",
+  "immersiveengineering:toolupgrade_revolver_electro 1 2",
+  "immersiveengineering:toolupgrade_revolver_bayonet 1 3",
+]
+
+[railcraft]
+titulo = "Vagão de peças"
+icone = "railcraft:standard_rail"
+itens = [
+  "railcraft:standard_rail 48 10",
+  "railcraft:booster_track_kit 6 8",
+  "railcraft:locking_track_kit 4 7",
+  "railcraft:launcher_track_kit 2 5",
+  "railcraft:diamond_spike_maul 1 4",
+  "railcraft:coal_coke_block 6 6",
+  "railcraft:one_way_track_kit 6 5",
+  "railcraft:personal_world_spike 1 2",
+  "railcraft:whistle_tuner 1 3",
+  "railcraft:signal_block_surveyor 1 3",
+]
+
+[carrinhos]
+titulo = "Peças de carrinho"
+icone = "stevescarts:component_galgadorian_metal"
+itens = [
+  "stevescarts:component_reinforced_metal 6 10",
+  "stevescarts:component_galgadorian_metal 2 5",
+  "stevescarts:component_advanced_pcb 2 7",
+  "stevescarts:component_simple_pcb 6 8",
+  "stevescarts:component_advanced_solar_panel 1 4",
+  "stevescarts:component_reinforced_wheels 2 6",
+  "stevescarts:component_refined_hardener 4 6",
+  "stevescarts:component_enhanced_galgadorian_metal 1 2",
+]
+
+[indforegoing_1]
+titulo = "Frasco de látex"
+icone = "industrialforegoing:latex_bucket"
+itens = [
+  "industrialforegoing:plastic 24 10",
+  "industrialforegoing:machine_frame_simple 2 8",
+  "industrialforegoing:range_addon_tier_3 1 6",
+  "industrialforegoing:speed_addon_tier_1 1 7",
+  "industrialforegoing:efficiency_addon_tier_1 1 6",
+  "industrialforegoing:pink_slime_ingot 3 5",
+  "industrialforegoing:fertilizer 48 5",
+  "industrialforegoing:machine_frame_pity 4 6",
+  "industrialforegoing:mob_imprisonment_tool 1 4",
+]
+
+[indforegoing_2]
+titulo = "Frasco de éter"
+icone = "industrialforegoing:pink_slime_ingot"
+itens = [
+  "industrialforegoing:machine_frame_advanced 2 8",
+  "industrialforegoing:machine_frame_supreme 1 4",
+  "industrialforegoing:speed_addon_tier_2 1 7",
+  "industrialforegoing:efficiency_addon_tier_2 1 6",
+  "industrialforegoing:processing_addon_tier_2 1 4",
+  "industrialforegoing:pink_slime_ingot 16 8",
+  "industrialforegoing:range_addon_tier_6 1 5",
+  "industrialforegoing:range_addon_tier_11 1 2",
+  "industrialforegoing:black_laser_lens 2 0.5",
+  "industrialforegoing:blue_laser_lens 2 0.5",
+  "industrialforegoing:brown_laser_lens 2 0.5",
+  "industrialforegoing:cyan_laser_lens 2 0.5",
+  "industrialforegoing:gray_laser_lens 2 0.5",
+  "industrialforegoing:green_laser_lens 2 0.5",
+  "industrialforegoing:light_blue_laser_lens 2 0.5",
+  "industrialforegoing:light_gray_laser_lens 2 0.5",
+  "industrialforegoing:lime_laser_lens 2 0.5",
+  "industrialforegoing:magenta_laser_lens 2 0.5",
+  "industrialforegoing:orange_laser_lens 2 0.5",
+  "industrialforegoing:pink_laser_lens 2 0.5",
+  "industrialforegoing:purple_laser_lens 2 0.5",
+  "industrialforegoing:red_laser_lens 2 0.5",
+  "industrialforegoing:white_laser_lens 2 0.5",
+  "industrialforegoing:yellow_laser_lens 2 0.5",
+]
+
+[mekanism_1]
+titulo = "Sucata de Mekanism"
+icone = "mekanism:basic_control_circuit"
+itens = [
+  "mekanism:alloy_infused 16 10",
+  "mekanism:basic_control_circuit 8 10",
+  "mekanism:advanced_control_circuit 3 7",
+  "mekanism:ingot_osmium 24 7",
+  "mekanism:ingot_steel 24 7",
+  "mekanism:enriched_redstone 16 6",
+  "mekanism:advanced_tier_installer 1 5",
+  "mekanism:basic_tier_installer 3 7",
+  "mekanism:energy_tablet 2 6",
+  "mekanism:steel_casing 4 6",
+  "mekanism:upgrade_speed 1 5",
+  "mekanism:configurator 1 3",
+]
+
+[mekanism_2]
+titulo = "Cofre de Mekanism"
+icone = "mekanism:ultimate_control_circuit"
+itens = [
+  "mekanism:alloy_reinforced 12 10",
+  "mekanism:alloy_atomic 6 7",
+  "mekanism:elite_control_circuit 4 8",
+  "mekanism:ultimate_control_circuit 2 5",
+  "mekanism:elite_tier_installer 1 6",
+  "mekanism:ultimate_tier_installer 1 3",
+  "mekanism:upgrade_speed 3 6",
+  "mekanism:upgrade_energy 3 6",
+  "mekanism:ingot_refined_obsidian 8 6",
+  "mekanism:teleportation_core 1 4",
+  "mekanism:elite_energy_cube 1 4",
+  "mekanism:pellet_polonium 2 3",
+]
+
+[melhoria_mek]
+titulo = "Melhorias de Mekanism"
+icone = "mekanism:upgrade_speed"
+itens = [
+  "mekanism:upgrade_speed 3 10",
+  "mekanism:upgrade_energy 3 10",
+  "mekanism:upgrade_chemical 3 5",
+  "mekanism:upgrade_filter 1 3",
+  "mekanism:upgrade_stone_generator 1 3",
+  "mekanism:upgrade_anchor 1 3",
+  "mekanism:upgrade_muffling 2 2",
+]
+
+[modulo_mek]
+titulo = "Um módulo de MekaSuit"
+icone = "mekanism:module_base"
+itens = [
+  "mekanism:module_jetpack_unit 1 4",
+  "mekanism:module_gravitational_modulating_unit 1 1",
+  "mekanism:module_vein_mining_unit 1 4",
+  "mekanism:module_silk_touch_unit 1 4",
+  "mekanism:module_fortune_unit 1 4",
+  "mekanism:module_laser_dissipation_unit 1 4",
+  "mekanism:module_radiation_shielding_unit 1 5",
+  "mekanism:module_attack_amplification_unit 1 4",
+  "mekanism:module_excavation_escalation_unit 2 5",
+  "mekanism:module_nutritional_injection_unit 1 5",
+  "mekanism:module_vision_enhancement_unit 1 4",
+  "mekanism:module_teleportation_unit 1 2",
+  "mekanism:module_magnetic_attraction_unit 1 4",
+  "mekanism:module_farming_unit 1 3",
+  "mekanism:module_soul_surfer_unit 1 2",
+  "mekanism:module_locomotive_boosting_unit 1 4",
+  "mekanism:module_hydraulic_propulsion_unit 1 4",
+]
+
+[oritech_1]
+titulo = "Lote da Oritech"
+icone = "oritech:machine_core_2"
+itens = [
+  "oritech:steel_ingot 16 8",
+  "oritech:machine_core_3 1 6",
+  "oritech:machine_speed_addon 1 8",
+  "oritech:machine_efficiency_addon 1 8",
+  "oritech:machine_fluid_addon 1 5",
+  "oritech:carbon_fibre_strands 16 6",
+  "oritech:electrum_ingot 16 7",
+  "oritech:fluxite 6 6",
+  "oritech:capacitor_addon_extender 1 5",
+  "oritech:machine_yield_addon 1 4",
+  "oritech:adamant_ingot 12 6",
+]
+
+[oritech_2]
+titulo = "Lote raro da Oritech"
+icone = "oritech:machine_core_5"
+itens = [
+  "oritech:machine_core_4 1 7",
+  "oritech:machine_core_5 1 4",
+  "oritech:machine_core_6 1 2",
+  "oritech:machine_ultimate_addon 1 3",
+  "oritech:machine_combi_addon 1 5",
+  "oritech:quarry_addon 1 4",
+  "oritech:duratium_ingot 4 6",
+  "oritech:energite_ingot 12 7",
+  "oritech:prometheum_ingot 1 2",
+  "oritech:overcharged_crystal 1 3",
+  "oritech:dubios_container 2 4",
+  "oritech:super_ai_chip 1 4",
+  "oritech:reinforced_carbon_sheet 6 5",
+]
+
+[pneumatic_1]
+titulo = "Caixa sob pressão"
+icone = "pneumaticcraft:ingot_iron_compressed"
+itens = [
+  "pneumaticcraft:ingot_iron_compressed 32 10",
+  "pneumaticcraft:plastic 32 8",
+  "pneumaticcraft:transistor 6 7",
+  "pneumaticcraft:capacitor 6 7",
+  "pneumaticcraft:advanced_pressure_tube 8 6",
+  "pneumaticcraft:air_canister 2 5",
+  "pneumaticcraft:reinforced_air_canister 1 4",
+  "pneumaticcraft:pneumatic_cylinder 3 6",
+  "pneumaticcraft:turbine_blade 6 5",
+  "pneumaticcraft:empty_pcb 2 5",
+  "pneumaticcraft:upgrade_matrix 4 5",
+]
+
+[pneumatic_2]
+titulo = "Caixa do montador"
+icone = "pneumaticcraft:printed_circuit_board"
+itens = [
+  "pneumaticcraft:printed_circuit_board 6 10",
+  "pneumaticcraft:module_expansion_card 2 6",
+  "pneumaticcraft:assembly_program_drill 1 5",
+  "pneumaticcraft:micromissiles 1 4",
+  "pneumaticcraft:minigun 1 3",
+  "pneumaticcraft:memory_stick 1 3",
+  "pneumaticcraft:heat_frame 4 4",
+  "pneumaticcraft:programming_puzzle 64 5",
+  "pneumaticcraft:logistics_drone 1 5",
+  "pneumaticcraft:harvesting_drone 1 5",
+  "pneumaticcraft:collector_drone 1 4",
+  "pneumaticcraft:drone_interface 1 3",
+]
+
+[pneumatic_melhoria]
+titulo = "Melhorias pneumáticas"
+icone = "pneumaticcraft:upgrade_matrix"
+itens = [
+  "pneumaticcraft:speed_upgrade 5 10",
+  "pneumaticcraft:volume_upgrade 6 10",
+  "pneumaticcraft:range_upgrade 4 7",
+  "pneumaticcraft:dispenser_upgrade 2 5",
+  "pneumaticcraft:item_life_upgrade 3 4",
+  "pneumaticcraft:magnet_upgrade 1 5",
+  "pneumaticcraft:entity_tracker_upgrade 1 5",
+  "pneumaticcraft:block_tracker_upgrade 1 5",
+  "pneumaticcraft:charging_upgrade 3 5",
+  "pneumaticcraft:armor_upgrade 2 5",
+  "pneumaticcraft:jet_boots_upgrade_1 1 4",
+  "pneumaticcraft:security_upgrade 1 4",
+  "pneumaticcraft:night_vision_upgrade 1 3",
+  "pneumaticcraft:minigun_upgrade 1 3",
+]
+
+[silentgear_1]
+titulo = "Material de ferreiro"
+icone = "silentgear:blueprint_paper"
+itens = [
+  "silentgear:crimson_iron_ingot 8 10",
+  "silentgear:azure_silver_ingot 6 8",
+  "silentgear:crimson_steel_ingot 3 6",
+  "silentgear:azure_electrum_ingot 3 5",
+  "silentgear:tyrian_steel_ingot 1 3",
+  "silentgear:blaze_gold_ingot 8 7",
+  "silentgear:sturdy_repair_kit 1 4",
+  "silentgear:spoon_upgrade 1 3",
+  "silentgear:magnetic_upgrade 1 3",
+  "silentgear:red_card_upgrade 1 3",
+  "silentgear:wide_plate_upgrade 1 3",
+  "silentgear:mod_kit 1 4",
+  "silentgear:bort 2 5",
+  "silentgear:fine_silk 6 4",
+]
+
+[gemas_silent]
+titulo = "Punhado de gemas"
+icone = "silentgems:sapphire"
+itens = [
+  "silentgems:alexandrite 12 1",
+  "silentgems:ammolite 12 1",
+  "silentgems:aquamarine 12 1",
+  "silentgems:carnelian 12 1",
+  "silentgems:citrine 12 1",
+  "silentgems:garnet 12 1",
+  "silentgems:heliodor 12 1",
+  "silentgems:iolite 12 1",
+  "silentgems:kyanite 12 1",
+  "silentgems:moldavite 12 1",
+  "silentgems:opal 12 1",
+  "silentgems:pearl 12 1",
+  "silentgems:peridot 12 1",
+  "silentgems:ruby 12 1",
+  "silentgems:sapphire 12 1",
+  "silentgems:tanzanite 12 1",
+  "silentgems:topaz 12 1",
+  "silentgems:turquoise 12 1",
+]
+
+[minerador]
+titulo = "Peças de minerador"
+icone = "mininggadgets:upgrade_empty"
+itens = [
+  "mininggadgets:upgrade_efficiency_3 1 8",
+  "mininggadgets:upgrade_fortune_1 1 6",
+  "mininggadgets:upgrade_fortune_2 1 3",
+  "mininggadgets:upgrade_silk 1 6",
+  "mininggadgets:upgrade_size_1 1 5",
+  "mininggadgets:upgrade_magnet 1 6",
+  "mininggadgets:upgrade_battery_2 1 6",
+  "mininggadgets:upgrade_range_2 1 5",
+  "mininggadgets:upgrade_void_junk 1 5",
+  "ironjetpacks:thruster 2 4",
+  "ironjetpacks:capacitor 2 4",
+]
+
+[maquinas]
+titulo = "Encomenda da fábrica"
+icone = "mekanism:steel_casing"
+itens = [
+  "create:precision_mechanism 2 8",
+  "mekanism:alloy_infused 24 8",
+  "mekanism:ingot_steel 32 8",
+  "enderio:double_layer_capacitor 2 6",
+  "immersiveengineering:heavy_engineering 3 6",
+  "industrialforegoing:machine_frame_simple 2 6",
+  "pneumaticcraft:plastic 32 5",
+  "powah:steel_energized 16 6",
+  "mekanism:upgrade_speed 2 5",
+  "oritech:machine_core_2 1 4",
+  "pipez:advanced_upgrade 2 4",
+]
+
+[recursos]
+titulo = "Caçamba cheia"
+icone = "minecraft:raw_iron_block"
+itens = [
+  "minecraft:diamond_block 4 8",
+  "minecraft:emerald_block 6 8",
+  "minecraft:netherite_scrap 6 6",
+  "minecraft:ancient_debris 3 5",
+  "mekanism:block_osmium 6 6",
+  "draconicevolution:draconium_dust 16 5",
+  "minecraft:raw_gold_block 12 7",
+  "minecraft:lapis_block 24 6",
+  "minecraft:redstone_block 48 6",
+  "minecraft:netherite_block 1 1",
+]
+
+[ae2_1]
+titulo = "Gaveta da rede ME"
+icone = "ae2:fluix_crystal"
+itens = [
+  "ae2:fluix_crystal 24 10",
+  "ae2:logic_processor 8 8",
+  "ae2:calculation_processor 8 8",
+  "ae2:engineering_processor 6 7",
+  "ae2:cell_component_16k 1 6",
+  "ae2:cell_component_64k 1 3",
+  "ae2:speed_card 3 6",
+  "ae2:capacity_card 2 5",
+  "ae2:crafting_card 1 4",
+  "ae2:pattern_provider 2 5",
+  "ae2:molecular_assembler 1 5",
+  "ae2:fluix_smart_cable 16 5",
+  "ae2:wireless_receiver 1 3",
+]
+
+[ae2_2]
+titulo = "Gaveta funda da rede ME"
+icone = "ae2:cell_component_256k"
+itens = [
+  "ae2:cell_component_64k 3 8",
+  "ae2:cell_component_256k 1 6",
+  "ae2:256k_crafting_storage 1 4",
+  "ae2:crafting_accelerator 6 6",
+  "ae2:singularity 1 4",
+  "ae2:quantum_ring 4 4",
+  "ae2:wireless_booster 16 5",
+  "ae2:molecular_assembler 6 6",
+  "ae2:pattern_provider 6 6",
+  "ae2:speed_card 8 6",
+]
+
+[refined_1]
+titulo = "Gaveta do Refined Storage"
+icone = "refinedstorage:storage_housing"
+itens = [
+  "refinedstorage:quartz_enriched_iron 32 10",
+  "refinedstorage:improved_processor 6 8",
+  "refinedstorage:advanced_processor 4 7",
+  "refinedstorage:16k_storage_part 1 6",
+  "refinedstorage:64k_storage_part 1 3",
+  "refinedstorage:speed_upgrade 2 6",
+  "refinedstorage:stack_upgrade 1 5",
+  "refinedstorage:range_upgrade 2 4",
+  "refinedstorage:autocrafting_upgrade 1 5",
+  "refinedstorage:cable 48 6",
+]
+
+[espaco_1]
+titulo = "Caixa da NASA"
+icone = "ad_astra:desh_ingot"
+itens = [
+  "ad_astra:desh_ingot 16 10",
+  "ad_astra:steel_plate 32 9",
+  "ad_astra:desh_plate 12 7",
+  "ad_astra:rocket_fin 4 6",
+  "ad_astra:desh_engine 1 4",
+  "ad_astra:desh_tank 2 5",
+  "ad_astra:etrium_ingot 8 5",
+  "ad_astra_giselle_addon:oxygen_can 2 5",
+  "ad_astra:oxygen_gear 2 4",
+  "ad_astra:moon_globe 1 2",
+  "ad_astra_giselle_addon:gravity_normalizer 1 2",
+]
+
+[espaco_2]
+titulo = "Caixa de Marte"
+icone = "ad_astra:ostrum_ingot"
+itens = [
+  "ad_astra:ostrum_ingot 16 10",
+  "ad_astra:etrium_ingot 16 7",
+  "ad_astra:ostrum_plate 12 7",
+  "ad_astra:calorite_ingot 6 4",
+  "ad_astra:ostrum_engine 1 4",
+  "ad_astra:ostrum_tank 2 5",
+  "ad_astra:photovoltaic_etrium_cell 4 4",
+  "ad_astra:jet_suit 1 1",
+  "ad_astra:mars_globe 1 2",
+  "ad_astra_giselle_addon:module_gravity_normalizing_unit 1 2",
+]
+
+[draconico]
+titulo = "Pó de dragão"
+icone = "draconicevolution:draconium_ingot"
+itens = [
+  "draconicevolution:draconium_ingot 24 10",
+  "draconicevolution:draconium_core 4 8",
+  "draconicevolution:wyvern_core 2 6",
+  "draconicevolution:awakened_draconium_ingot 2 4",
+  "draconicevolution:dragon_heart 1 2",
+  "draconicevolution:item_wyvern_speed 1 3",
+  "draconicevolution:item_wyvern_flight 1 3",
+  "draconicevolution:item_wyvern_damage 1 4",
+  "draconicevolution:item_wyvern_undying 1 1",
+  "draconicevolution:dislocator 1 4",
+  "draconicevolution:energy_core_stabilizer 1 3",
+]
+
+[previsoes]
+titulo = "Previsões de monstro"
+icone = "hostilenetworks:prediction_matrix"
+itens = [
+  "hostilenetworks:prediction_matrix 64 10",
+  "hostilenetworks:nether_prediction 32 8",
+  "hostilenetworks:overworld_prediction 64 8",
+  "hostilenetworks:end_prediction 24 6",
+  "hostilenetworks:twilight_prediction 16 5",
+  "hostilenetworks:blank_data_model 4 6",
+]
+
+[seguranca]
+titulo = "Maleta de segurança"
+icone = "securitycraft:briefcase"
+itens = [
+  "securitycraft:sentry 2 6",
+  "securitycraft:protecto 1 5",
+  "securitycraft:laser_block 2 8",
+  "securitycraft:portable_radar 1 6",
+  "securitycraft:universal_block_reinforcer_lvl2 1 5",
+  "securitycraft:track_mine 6 4",
+  "securitycraft:claymore 4 5",
+  "securitycraft:retinal_scanner 1 5",
+  "securitycraft:inventory_scanner 2 5",
+  "securitycraft:taser 1 4",
+]
+
+[campo_de_forca]
+titulo = "Módulos do campo"
+icone = "mffs:scale_module"
+itens = [
+  "mffs:scale_module 8 8",
+  "mffs:speed_module 8 8",
+  "mffs:capacity_module 8 7",
+  "mffs:translation_module 6 6",
+  "mffs:anti_hostile_module 1 5",
+  "mffs:shock_module 2 5",
+  "mffs:disintegration_module 1 3",
+  "mffs:dome_module 1 4",
+  "mffs:block_alter_module 1 3",
+  "mffs:camouflage_module 1 4",
+  "mffs:focus_matrix 6 6",
+]
+
+[magia]
+titulo = "Encomenda da magia"
+icone = "ars_nouveau:source_gem"
+itens = [
+  "ars_nouveau:source_gem 48 10",
+  "irons_spellbooks:arcane_essence 32 8",
+  "irons_spellbooks:rare_ink 2 7",
+  "occultism:spirit_attuned_gem 4 6",
+  "forbidden_arcanus:arcane_crystal 6 5",
+  "theurgy:mercury_crystal 8 5",
+  "naturesaura:infused_iron 16 5",
+  "evilcraft:dark_gem 12 5",
+  "ars_nouveau:experience_gem 16 6",
+  "ars_nouveau:warp_scroll 4 4",
+  "neovitae:rune_blank 6 4",
+]
+
+[magia_2]
+titulo = "Encomenda alta da magia"
+icone = "irons_spellbooks:arcane_ingot"
+itens = [
+  "ars_nouveau:source_gem_block 12 8",
+  "irons_spellbooks:arcane_ingot 4 7",
+  "irons_spellbooks:legendary_ink 1 4",
+  "irons_spellbooks:upgrade_orb 1 5",
+  "occultism:iesnium_ingot 8 6",
+  "forbidden_arcanus:stellarite_piece 2 4",
+  "naturesaura:sky_ingot 4 5",
+  "apotheosis:arcane_sands 6 5",
+  "irons_spellbooks:mithril_ingot 2 4",
+  "ars_nouveau:ring_of_greater_discount 1 3",
+  "neovitae:tabula_vitae 4 5",
+]
+
+[pergaminhos]
+titulo = "Material de escriba"
+icone = "irons_spellbooks:uncommon_ink"
+itens = [
+  "irons_spellbooks:uncommon_ink 3 10",
+  "irons_spellbooks:rare_ink 1 6",
+  "irons_spellbooks:arcane_essence 24 9",
+  "irons_spellbooks:common_ink 6 6",
+  "irons_spellbooks:magic_cloth 2 5",
+  "irons_spellbooks:greater_healing_potion 2 5",
+  "irons_spellbooks:ancient_knowledge_fragment 1 2",
+]
+
+[irons_1]
+titulo = "Bolsa do mago"
+icone = "irons_spellbooks:silver_ring"
+itens = [
+  "irons_spellbooks:rare_ink 2 9",
+  "irons_spellbooks:magic_cloth 4 8",
+  "irons_spellbooks:arcane_ingot 1 5",
+  "irons_spellbooks:silver_ring 1 5",
+  "irons_spellbooks:mana_ring 1 4",
+  "irons_spellbooks:cooldown_ring 1 3",
+  "irons_spellbooks:cast_time_ring 1 3",
+  "irons_spellbooks:concentration_amulet 1 3",
+  "irons_spellbooks:energized_core 1 4",
+  "irons_spellbooks:icy_fang 3 5",
+  "irons_spellbooks:blank_rune 2 6",
+  "irons_spellbooks:lightning_bottle 4 5",
+]
+
+[irons_2]
+titulo = "Bolsa do mestre mago"
+icone = "irons_spellbooks:epic_ink"
+itens = [
+  "irons_spellbooks:epic_ink 2 9",
+  "irons_spellbooks:legendary_ink 1 4",
+  "irons_spellbooks:arcane_ingot 4 8",
+  "irons_spellbooks:upgrade_orb 1 6",
+  "irons_spellbooks:mithril_scrap 4 6",
+  "irons_spellbooks:ancient_knowledge_fragment 3 5",
+  "irons_spellbooks:mana_ring 1 4",
+  "irons_spellbooks:emerald_stoneplate_ring 1 4",
+  "irons_spellbooks:blood_upgrade_orb 1 0.4",
+  "irons_spellbooks:cooldown_upgrade_orb 1 0.4",
+  "irons_spellbooks:ender_upgrade_orb 1 0.4",
+  "irons_spellbooks:evocation_upgrade_orb 1 0.4",
+  "irons_spellbooks:fire_upgrade_orb 1 0.4",
+  "irons_spellbooks:holy_upgrade_orb 1 0.4",
+  "irons_spellbooks:ice_upgrade_orb 1 0.4",
+  "irons_spellbooks:lightning_upgrade_orb 1 0.4",
+  "irons_spellbooks:mana_upgrade_orb 1 0.4",
+  "irons_spellbooks:nature_upgrade_orb 1 0.4",
+  "irons_spellbooks:protection_upgrade_orb 1 0.4",
+  "irons_spellbooks:divine_soulshard 1 3",
+  "irons_spellbooks:lesser_spell_slot_upgrade 1 3",
+  "irons_spellbooks:teleportation_amulet 1 2",
+]
+
+[irons_3]
+titulo = "Bolsa do Rei Morto"
+icone = "irons_spellbooks:legendary_ink"
+itens = [
+  "irons_spellbooks:legendary_ink 2 8",
+  "irons_spellbooks:mithril_ingot 4 7",
+  "irons_spellbooks:blood_upgrade_orb 2 0.7",
+  "irons_spellbooks:cooldown_upgrade_orb 2 0.7",
+  "irons_spellbooks:ender_upgrade_orb 2 0.7",
+  "irons_spellbooks:evocation_upgrade_orb 2 0.7",
+  "irons_spellbooks:fire_upgrade_orb 2 0.7",
+  "irons_spellbooks:holy_upgrade_orb 2 0.7",
+  "irons_spellbooks:ice_upgrade_orb 2 0.7",
+  "irons_spellbooks:lightning_upgrade_orb 2 0.7",
+  "irons_spellbooks:mana_upgrade_orb 2 0.7",
+  "irons_spellbooks:nature_upgrade_orb 2 0.7",
+  "irons_spellbooks:protection_upgrade_orb 2 0.7",
+  "irons_spellbooks:dragonskin 4 5",
+  "irons_spellbooks:pyrium_ingot 2 5",
+  "irons_spellbooks:lesser_spell_slot_upgrade 2 4",
+  "irons_spellbooks:divine_soulshard 3 4",
+  "irons_spellbooks:staff_of_the_nines 1 1",
+  "irons_spellbooks:spellbreaker 1 2",
+  "irons_spellbooks:hellrazor 1 1",
+  "irons_spellbooks:cinderous_soul_rune 2 4",
+]
+
+[runas_magia]
+titulo = "Escolha uma runa"
+icone = "irons_spellbooks:blank_rune"
+itens = [
+  "irons_spellbooks:arcane_rune 3 1",
+  "irons_spellbooks:blood_rune 3 1",
+  "irons_spellbooks:cooldown_rune 3 1",
+  "irons_spellbooks:ender_rune 3 1",
+  "irons_spellbooks:evocation_rune 3 1",
+  "irons_spellbooks:fire_rune 3 1",
+  "irons_spellbooks:holy_rune 3 1",
+  "irons_spellbooks:ice_rune 3 1",
+  "irons_spellbooks:lightning_rune 3 1",
+  "irons_spellbooks:nature_rune 3 1",
+  "irons_spellbooks:protection_rune 3 1",
+]
+
+[joias]
+titulo = "Punhado de pedras de joalheiro"
+icone = "irons_jewelry:ruby"
+itens = [
+  "irons_jewelry:garnet 6 1",
+  "irons_jewelry:moonstone 6 1",
+  "irons_jewelry:onyx 6 1",
+  "irons_jewelry:peridot 6 1",
+  "irons_jewelry:ruby 6 1",
+  "irons_jewelry:sapphire 6 1",
+  "irons_jewelry:topaz 6 1",
+]
+
+[occultism_1]
+titulo = "Oferenda de Foliot"
+icone = "occultism:spirit_attuned_gem"
+itens = [
+  "occultism:spirit_attuned_gem 6 10",
+  "occultism:otherworld_essence 24 8",
+  "occultism:book_of_binding_foliot 1 7",
+  "occultism:purified_ink 8 6",
+  "occultism:satchel 1 5",
+  "occultism:book_of_calling_foliot_farmer 1 4",
+  "occultism:chalk_light_blue 1 4",
+  "occultism:magic_lamp_empty 2 5",
+  "occultism:otherstone_frame 4 3",
+  "occultism:divination_rod 1 3",
+  "occultism:infused_lenses 2 4",
+]
+
+[occultism_2]
+titulo = "Oferenda de Marid"
+icone = "occultism:iesnium_ingot"
+itens = [
+  "occultism:iesnium_ingot 12 10",
+  "occultism:afrit_essence 2 6",
+  "occultism:miner_djinni_ores 1 5",
+  "occultism:storage_stabilizer_tier1 2 6",
+  "occultism:storage_stabilizer_tier2 1 4",
+  "occultism:stable_wormhole 2 5",
+  "occultism:ender_satchel 1 4",
+  "occultism:marid_essence 1 2",
+  "occultism:soul_gem 1 5",
+  "occultism:dimensional_matrix 1 3",
+  "occultism:ritual_satchel_t1 1 3",
+]
+
+[theurgy]
+titulo = "Vidro de alquimista"
+icone = "theurgy:mercury_crystal"
+itens = [
+  "theurgy:mercury_crystal 16 10",
+  "theurgy:alchemical_salt_mineral 32 8",
+  "theurgy:alchemical_niter_metals_rare 4 7",
+  "theurgy:alchemical_niter_metals_precious 2 5",
+  "theurgy:alchemical_niter_gems_precious 2 5",
+  "theurgy:alchemical_niter_gems_rare 4 6",
+  "theurgy:sal_ammoniac_crystal 32 6",
+  "theurgy:divination_rod_t3 1 5",
+  "theurgy:mercury_catalyst 1 3",
+  "theurgy:purified_gold 8 5",
+]
+
+[arcanus]
+titulo = "Estojo proibido"
+icone = "forbidden_arcanus:arcane_crystal"
+itens = [
+  "forbidden_arcanus:deorum_ingot 8 9",
+  "forbidden_arcanus:arcane_crystal 12 9",
+  "forbidden_arcanus:mundabitur_dust 4 7",
+  "forbidden_arcanus:rune 4 6",
+  "forbidden_arcanus:obsidiansteel_ingot 6 6",
+  "forbidden_arcanus:stellarite_piece 2 4",
+  "forbidden_arcanus:dragon_scale 2 5",
+  "forbidden_arcanus:dark_nether_star 1 3",
+  "forbidden_arcanus:ferrognetic_mixture 4 4",
+  "forbidden_arcanus:enchanted_soul 1 4",
+  "forbidden_arcanus:eternal_stella 1 1",
+  "forbidden_arcanus:obsidian_skull 1 4",
+  "forbidden_arcanus:quantum_catcher 1 2",
+]
+
+[mahou]
+titulo = "Pergaminho rabiscado"
+icone = "mahoutsukai:scroll_projection"
+itens = [
+  "mahoutsukai:powdered_diamond 8 2",
+  "mahoutsukai:powdered_emerald 8 2",
+  "mahoutsukai:powdered_ender 8 2",
+  "mahoutsukai:powdered_eye 8 2",
+  "mahoutsukai:powdered_gold 8 2",
+  "mahoutsukai:powdered_quartz 8 2",
+  "mahoutsukai:spell_cloth 6 6",
+  "mahoutsukai:attuned_diamond 1 5",
+  "mahoutsukai:attuned_emerald 1 5",
+  "mahoutsukai:fae_essence 2 5",
+  "mahoutsukai:scroll_fay_sight 1 1",
+  "mahoutsukai:scroll_gandr 1 1",
+  "mahoutsukai:scroll_immunity_exchange 1 1",
+  "mahoutsukai:scroll_insight 1 1",
+  "mahoutsukai:scroll_probability_alter 1 1",
+  "mahoutsukai:scroll_projection 1 1",
+  "mahoutsukai:scroll_protective_displacement 1 1",
+  "mahoutsukai:scroll_recall_familiar 1 1",
+  "mahoutsukai:scroll_rho_aias 1 1",
+  "mahoutsukai:scroll_strengthening 1 1",
+  "mahoutsukai:scroll_summon_familiar 1 1",
+]
+
+[gemas]
+titulo = "Uma gema de encaixe"
+icone = "apotheosis:gem"
+itens = [
+  "gema apotheosis:core/ballast chipped 6",
+  "gema apotheosis:core/brawlers chipped 6",
+  "gema apotheosis:core/breach chipped 6",
+  "gema apotheosis:core/combatant chipped 6",
+  "gema apotheosis:core/guardian chipped 6",
+  "gema apotheosis:core/lightning chipped 6",
+  "gema apotheosis:core/lunar chipped 6",
+  "gema apotheosis:core/samurai chipped 6",
+  "gema apotheosis:core/slipstream chipped 6",
+  "gema apotheosis:core/solar chipped 6",
+  "gema apotheosis:core/splendor chipped 6",
+  "gema apotheosis:core/tyrannical chipped 6",
+  "gema apotheosis:core/warlord chipped 6",
+  "gema apotheosis:overworld/earth chipped 6",
+  "gema apotheosis:overworld/royalty chipped 6",
+  "gema apotheosis:the_end/endersurge chipped 6",
+  "gema apotheosis:the_end/mageslayer chipped 6",
+  "gema apotheosis:the_nether/blood_lord chipped 6",
+  "gema apotheosis:the_nether/inferno chipped 6",
+  "gema apotheosis:twilight/forest chipped 6",
+  "gema apotheosis:twilight/queen chipped 6",
+  "gema apotheosis:core/ballast flawed 4",
+  "gema apotheosis:core/brawlers flawed 4",
+  "gema apotheosis:core/breach flawed 4",
+  "gema apotheosis:core/combatant flawed 4",
+  "gema apotheosis:core/guardian flawed 4",
+  "gema apotheosis:core/lightning flawed 4",
+  "gema apotheosis:core/lunar flawed 4",
+  "gema apotheosis:core/samurai flawed 4",
+  "gema apotheosis:core/slipstream flawed 4",
+  "gema apotheosis:core/solar flawed 4",
+  "gema apotheosis:core/splendor flawed 4",
+  "gema apotheosis:core/tyrannical flawed 4",
+  "gema apotheosis:core/warlord flawed 4",
+  "gema apotheosis:overworld/earth flawed 4",
+  "gema apotheosis:overworld/royalty flawed 4",
+  "gema apotheosis:the_end/endersurge flawed 4",
+  "gema apotheosis:the_end/mageslayer flawed 4",
+  "gema apotheosis:the_nether/blood_lord flawed 4",
+  "gema apotheosis:the_nether/inferno flawed 4",
+  "gema apotheosis:twilight/forest flawed 4",
+  "gema apotheosis:twilight/queen flawed 4",
+  "gema apotheosis:core/ballast normal 2",
+  "gema apotheosis:core/brawlers normal 2",
+  "gema apotheosis:core/breach normal 2",
+  "gema apotheosis:core/combatant normal 2",
+  "gema apotheosis:core/guardian normal 2",
+  "gema apotheosis:core/lightning normal 2",
+  "gema apotheosis:core/lunar normal 2",
+  "gema apotheosis:core/samurai normal 2",
+  "gema apotheosis:core/slipstream normal 2",
+  "gema apotheosis:core/solar normal 2",
+  "gema apotheosis:core/splendor normal 2",
+  "gema apotheosis:core/tyrannical normal 2",
+  "gema apotheosis:core/warlord normal 2",
+  "gema apotheosis:overworld/earth normal 2",
+  "gema apotheosis:overworld/royalty normal 2",
+  "gema apotheosis:the_end/endersurge normal 2",
+  "gema apotheosis:the_end/mageslayer normal 2",
+  "gema apotheosis:the_nether/blood_lord normal 2",
+  "gema apotheosis:the_nether/inferno normal 2",
+  "gema apotheosis:twilight/forest normal 2",
+  "gema apotheosis:twilight/queen normal 2",
+]
+
+[apoth_2]
+titulo = "Gemas limpas e material raro"
+icone = "apotheosis:godforged_pearl"
+itens = [
+  "gema apotheosis:core/ballast normal 3",
+  "gema apotheosis:core/brawlers normal 3",
+  "gema apotheosis:core/breach normal 3",
+  "gema apotheosis:core/combatant normal 3",
+  "gema apotheosis:core/guardian normal 3",
+  "gema apotheosis:core/lightning normal 3",
+  "gema apotheosis:core/lunar normal 3",
+  "gema apotheosis:core/samurai normal 3",
+  "gema apotheosis:core/slipstream normal 3",
+  "gema apotheosis:core/solar normal 3",
+  "gema apotheosis:core/splendor normal 3",
+  "gema apotheosis:core/tyrannical normal 3",
+  "gema apotheosis:core/warlord normal 3",
+  "gema apotheosis:overworld/earth normal 3",
+  "gema apotheosis:overworld/royalty normal 3",
+  "gema apotheosis:the_end/endersurge normal 3",
+  "gema apotheosis:the_end/mageslayer normal 3",
+  "gema apotheosis:the_nether/blood_lord normal 3",
+  "gema apotheosis:the_nether/inferno normal 3",
+  "gema apotheosis:twilight/forest normal 3",
+  "gema apotheosis:twilight/queen normal 3",
+  "gema apotheosis:core/ballast flawless 1.5",
+  "gema apotheosis:core/brawlers flawless 1.5",
+  "gema apotheosis:core/breach flawless 1.5",
+  "gema apotheosis:core/combatant flawless 1.5",
+  "gema apotheosis:core/guardian flawless 1.5",
+  "gema apotheosis:core/lightning flawless 1.5",
+  "gema apotheosis:core/lunar flawless 1.5",
+  "gema apotheosis:core/samurai flawless 1.5",
+  "gema apotheosis:core/slipstream flawless 1.5",
+  "gema apotheosis:core/solar flawless 1.5",
+  "gema apotheosis:core/splendor flawless 1.5",
+  "gema apotheosis:core/tyrannical flawless 1.5",
+  "gema apotheosis:core/warlord flawless 1.5",
+  "gema apotheosis:overworld/earth flawless 1.5",
+  "gema apotheosis:overworld/royalty flawless 1.5",
+  "gema apotheosis:the_end/endersurge flawless 1.5",
+  "gema apotheosis:the_end/mageslayer flawless 1.5",
+  "gema apotheosis:the_nether/blood_lord flawless 1.5",
+  "gema apotheosis:the_nether/inferno flawless 1.5",
+  "gema apotheosis:twilight/forest flawless 1.5",
+  "gema apotheosis:twilight/queen flawless 1.5",
+  "apotheosis:godforged_pearl 4 12",
+  "apotheosis:arcane_sands 12 14",
+  "apotheosis:sigil_of_socketing 2 10",
+  "apotheosis:sigil_of_enhancement 2 10",
+  "apotheosis:sigil_of_rebirth 4 8",
+  "apotheosis:sigil_of_supremacy 1 4",
+]
+
+[estantes]
+titulo = "Uma prateleira melhor"
+icone = "apothic_enchanting:hellshelf"
+itens = [
+  "apothic_enchanting:hellshelf 3 9",
+  "apothic_enchanting:seashelf 3 9",
+  "apothic_enchanting:blazing_hellshelf 1 5",
+  "apothic_enchanting:glowing_hellshelf 1 5",
+  "apothic_enchanting:heart_seashelf 1 5",
+  "apothic_enchanting:crystal_seashelf 1 5",
+  "apothic_enchanting:deepshelf 1 4",
+  "apothic_enchanting:beeshelf 1 4",
+  "apothic_enchanting:melonshelf 1 4",
+  "apothic_enchanting:sightshelf 1 4",
+  "apothic_enchanting:stoneshelf 2 3",
+  "apothic_enchanting:treasure_shelf 1 2",
+  "apothic_enchanting:endshelf 2 4",
+  "apothic_enchanting:geode_shelf 1 2",
+  "apothic_enchanting:draconic_endshelf 1 1",
+]
+
+[runas]
+titulo = "Runas de gerador"
+icone = "apotheosis:spawner_rune"
+itens = [
+  "apotheosis:spawner_rune 4 8",
+  "apotheosis:burning_spawner_rune 1 1",
+  "apotheosis:echoing_spawner_rune 1 1",
+  "apotheosis:ignore_light_spawner_rune 1 1",
+  "apotheosis:initial_health_spawner_rune 1 1",
+  "apotheosis:no_ai_spawner_rune 1 1",
+  "apotheosis:redstone_control_spawner_rune 1 1",
+  "apotheosis:silent_spawner_rune 1 1",
+  "apotheosis:spawn_range_spawner_rune 1 1",
+  "apotheosis:youthful_spawner_rune 1 1",
+  "apotheosis:frontier_spawner_upgrade_rune 1 4",
+  "apotheosis:ascent_spawner_upgrade_rune 1 2",
+  "apotheosis:ignore_players_spawner_rune 1 0.5",
+]
+
+[neovitae_1]
+titulo = "Bandeja de sangue"
+icone = "neovitae:tabula_rasa"
+itens = [
+  "neovitae:tabula_robur 12 9",
+  "neovitae:tabula_vitae 4 6",
+  "neovitae:rune_blank 6 9",
+  "neovitae:rune_speed 2 6",
+  "neovitae:rune_sacrifice 2 6",
+  "neovitae:rune_capacity 2 6",
+  "neovitae:rune_dislocation 1 4",
+  "neovitae:ritual_stone 6 5",
+  "neovitae:spiritus_gem_lesser 1 4",
+  "neovitae:sigil_air 1 3",
+  "neovitae:sigil_lava 1 4",
+  "neovitae:average_power_catalyst 2 3",
+]
+
+[neovitae_2]
+titulo = "Bandeja do senhor de sangue"
+icone = "neovitae:blood_orb_magician"
+itens = [
+  "neovitae:tabula_vitae 8 9",
+  "neovitae:ritual_stone 16 7",
+  "neovitae:rune_acceleration 2 5",
+  "neovitae:rune_capacity_augmented 2 6",
+  "neovitae:rune_efficiency 2 5",
+  "neovitae:rune_orb 1 4",
+  "neovitae:rune_2_speed 1 3",
+  "neovitae:blood_pearl 2 4",
+  "neovitae:sigil_fast_miner 1 4",
+  "neovitae:sigil_magnetism 1 4",
+  "neovitae:spiritus_gem_common 1 4",
+  "neovitae:activation_crystal_weak 1 2",
+]
+
+[evilcraft]
+titulo = "Frasco escuro"
+icone = "evilcraft:dark_gem"
+itens = [
+  "evilcraft:dark_gem 24 10",
+  "evilcraft:dark_power_gem 4 8",
+  "evilcraft:blood_infusion_core 2 5",
+  "evilcraft:blood_pearl_of_teleportation 1 5",
+  "evilcraft:promise_acceptor_iron 1 5",
+  "evilcraft:invigorating_pendant 1 3",
+  "evilcraft:potentia_sphere 1 4",
+  "evilcraft:spectral_glasses 1 3",
+  "evilcraft:mace_of_distortion 1 1",
+  "evilcraft:effortless_ring 1 2",
+  "evilcraft:lightning_grenade 6 5",
+  "evilcraft:vein_sword 1 2",
+]
+
+[bruxaria]
+titulo = "Cesta da bruxa"
+icone = "hexerei:sage"
+itens = [
+  "hexerei:selenite_shard 12 9",
+  "hexerei:infused_fabric 8 8",
+  "hexerei:tallow_bottle 8 5",
+  "hexerei:medium_satchel 1 5",
+  "hexerei:large_satchel 1 3",
+  "hexerei:broom_thruster_brush 1 4",
+  "hexerei:moon_dust_brush 1 3",
+  "hexerei:broom_waterproof_tip 1 5",
+  "hexerei:crow_ankh_amulet 1 3",
+  "hexerei:mindful_trance_blend 4 5",
+  "hexerei:warhammer 1 2",
+  "hexerei:ender_satchel 1 2",
+  "hexerei:dowsing_rod 1 4",
+  "hexerei:broom_netherite_tip 1 3",
+]
+
+[aura]
+titulo = "Presente da floresta"
+icone = "naturesaura:gold_leaf"
+itens = [
+  "naturesaura:infused_iron 24 10",
+  "naturesaura:tainted_gold 12 7",
+  "naturesaura:sky_ingot 4 6",
+  "naturesaura:token_euphoria 2 5",
+  "naturesaura:token_rage 2 5",
+  "naturesaura:token_grief 2 5",
+  "naturesaura:token_terror 2 5",
+  "naturesaura:calling_spirit 4 5",
+  "naturesaura:birth_spirit 4 4",
+  "naturesaura:effect_powder 6 3",
+  "naturesaura:aura_trove 1 2",
+  "naturesaura:death_ring 1 2",
+  "naturesaura:conversion_catalyst 1 4",
+  "naturesaura:depth_ingot 2 3",
+  "naturesaura:loot_finder 1 2",
+]
+
+[raizes]
+titulo = "Cesto de raízes"
+icone = "rootsclassic:old_root"
+itens = [
+  "rootsclassic:blackcurrant 6 1",
+  "rootsclassic:dragons_eye 6 1",
+  "rootsclassic:elderberry 6 1",
+  "rootsclassic:flare_orchid 6 1",
+  "rootsclassic:infernal_bulb 6 1",
+  "rootsclassic:midnight_bloom 6 1",
+  "rootsclassic:nightshade 6 1",
+  "rootsclassic:radiant_daisy 6 1",
+  "rootsclassic:attuned_standing_stone 4 4",
+  "rootsclassic:mutating_powder 6 4",
+  "rootsclassic:crystal_staff 1 2",
+  "rootsclassic:living_pickaxe 1 2",
+  "rootsclassic:charged_runic_focus 2 3",
+  "rootsclassic:sylvan_robe 1 1",
+]
+
+[tensura_0]
+titulo = "Trouxa do recém-nascido"
+icone = "tensura:low_quality_magic_crystal"
+itens = [
+  "tensura:low_quality_magic_crystal 12 10",
+  "tensura:medium_quality_magic_crystal 4 6",
+  "tensura:low_potion 6 8",
+  "tensura:high_potion 2 5",
+  "tensura:magic_bottle 6 6",
+  "tensura:monster_leather_d 12 7",
+  "tensura:low_magisteel_ingot 4 4",
+  "tensura:silver_coin 8 6",
+]
+
+[tensura_1]
+titulo = "Bolsa do aventureiro"
+icone = "tensura:medium_quality_magic_crystal"
+itens = [
+  "tensura:medium_quality_magic_crystal 12 10",
+  "tensura:high_quality_magic_crystal 2 6",
+  "tensura:high_potion 5 8",
+  "tensura:low_magisteel_ingot 12 8",
+  "tensura:monster_leather_c 12 7",
+  "tensura:monster_leather_b 5 5",
+  "tensura:elemental_essence 2 4",
+  "tensura:silver_coin 20 7",
+  "tensura:battlewill_manual 1 5",
+  "tensura:steel_thread 12 5",
+  "tensura:low_arcane_potion 5 5",
+  "tensura:high_magisteel_ingot 5 4",
+  "tensura:enchanted_silver_apple 1 3",
+]
+
+[tensura_2]
+titulo = "Baú do capitão"
+icone = "tensura:high_quality_magic_crystal"
+itens = [
+  "tensura:high_quality_magic_crystal 6 10",
+  "tensura:high_magisteel_ingot 12 8",
+  "tensura:pure_magisteel_ingot 2 6",
+  "tensura:full_potion 3 7",
+  "tensura:monster_leather_b 12 6",
+  "tensura:monster_leather_a 5 5",
+  "tensura:gold_coin 2 7",
+  "tensura:elemental_essence 6 5",
+  "tensura:silver_ingot 24 4",
+  "tensura:mithril_ingot 2 4",
+  "tensura:element_core_empty 2 4",
+  "tensura:high_arcane_potion 4 5",
+  "tensura:grimoire_c 1 2",
+  "tensura:magic_ore_shard 48 4",
+  "ep 200 5",
+]
+
+[tensura_3]
+titulo = "Tesouro do Rei"
+icone = "tensura:pure_magisteel_ingot"
+itens = [
+  "tensura:pure_magisteel_ingot 6 10",
+  "tensura:mithril_ingot 6 8",
+  "tensura:orichalcum_ingot 5 8",
+  "tensura:adamantite_ingot 2 5",
+  "tensura:full_potion 8 7",
+  "tensura:high_quality_magic_crystal_block 2 6",
+  "tensura:gold_coin 6 6",
+  "tensura:revival_elixir 1 4",
+  "tensura:daemon_essence 16 5",
+  "tensura:dragon_essence 2 4",
+  "tensura:monster_leather_special_a 2 4",
+  "tensura:element_core_earth 1 0.8",
+  "tensura:element_core_fire 1 0.8",
+  "tensura:element_core_space 1 0.8",
+  "tensura:element_core_water 1 0.8",
+  "tensura:element_core_wind 1 0.8",
+  "ep 600 5",
+  "tensura:skill_reset_scroll 1 1",
+]
+
+[tensura_4]
+titulo = "Tesouro do Soberano"
+icone = "tensura:hihiirokane_ingot"
+itens = [
+  "tensura:hihiirokane_ingot 2 8",
+  "tensura:adamantite_ingot 6 9",
+  "tensura:pure_magisteel_block 2 7",
+  "tensura:revival_elixir 2 7",
+  "tensura:gold_coin 15 7",
+  "tensura:stellar_gold_coin 2 3",
+  "tensura:daemon_core 1 4",
+  "tensura:dragon_essence 6 5",
+  "ep 1500 6",
+  "tensura:race_reset_scroll 1 1",
+  "tensura:skill_reset_scroll 1 2",
+  "tensura:royal_blood 1 3",
+  "tensura:orichalcum_ingot 16 6",
+]
+
+[elementos]
+titulo = "Fragmentos dos cinco elementos"
+icone = "tensura:elemental_essence"
+itens = [
+  "tensura:earth_elemental_shard 8 2",
+  "tensura:fire_elemental_shard 8 2",
+  "tensura:space_elemental_shard 8 2",
+  "tensura:water_elemental_shard 8 2",
+  "tensura:wind_elemental_shard 8 2",
+  "tensura:elemental_essence 4 4",
+  "tensura:element_core_empty 1 3",
+]
+
+[nucleos]
+titulo = "Escolha o seu núcleo"
+icone = "tensura:element_core_empty"
+itens = [
+  "tensura:element_core_earth 1 1",
+  "tensura:element_core_fire 1 1",
+  "tensura:element_core_space 1 1",
+  "tensura:element_core_water 1 1",
+  "tensura:element_core_wind 1 1",
+]
+
+[esquemas]
+titulo = "Escolha um esquema"
+icone = "tensura:great_sword_schematic"
+itens = [
+  "tensura:japanese_sword_schematic 1 1",
+  "tensura:great_sword_schematic 1 1",
+  "tensura:long_sword_schematic 1 1",
+  "tensura:spear_schematic 1 1",
+  "tensura:magic_staff_schematic 1 1",
+  "tensura:basic_bows_schematic 1 1",
+  "tensura:low_magisteel_gear_schematic 1 1",
+  "tensura:monster_leather_gear_schematic 1 1",
+]
+
+[grimorios]
+titulo = "Um grimório"
+icone = "tensura:grimoire_b"
+itens = [
+  "tensura:grimoire_d 1 10",
+  "tensura:grimoire_c 1 8",
+  "tensura:grimoire_b 1 5",
+  "tensura:grimoire_a 1 2",
+  "tensura:grimoire_special_a 1 0.5",
+  "tensura:magic_tome 1 4",
+]
+
+[grimorios_escolha]
+titulo = "Escolha o que estudar"
+icone = "tensura:magic_tome"
+itens = [
+  "tensura:magic_tome 1 1",
+  "tensura:grimoire_c 1 1",
+  "tensura:battlewill_manual 1 1",
+]
+
+[pilulas]
+titulo = "Pílula do cultivador"
+icone = "mortal_cultivation:strength_pill"
+itens = [
+  "mortal_cultivation:strength_pill 3 8",
+  "mortal_cultivation:spirit_cleansing_pill 1 5",
+  "mortal_cultivation:giant_spirit_pill 1 5",
+  "mortal_cultivation:demon_spirit_pill 1 5",
+  "mortal_cultivation:foundation_building_pill 1 4",
+  "mortal_cultivation:nourishing_qi_talisman 2 6",
+  "mortal_cultivation:thunder_talisman 3 6",
+  "mortal_cultivation:spirit_fruit 6 7",
+  "mortal_cultivation:millennium_ginseng 1 3",
+  "mortal_cultivation:mystic_void_elixir 1 1",
+]
+
+[cacada]
+titulo = "Espólio da caçada"
+icone = "minecraft:bow"
+itens = [
+  "tensura:high_quality_magic_crystal 5 9",
+  "tensura:full_potion 3 8",
+  "minecraft:enchanted_golden_apple 1 6",
+  "minecraft:totem_of_undying 1 5",
+  "minecraft:diamond 10 8",
+  "minecraft:netherite_scrap 4 5",
+  "tensura:gold_coin 2 6",
+  "minecraft:experience_bottle 48 6",
+  "apotheosis:luminous_crystal_shard 8 5",
+  "tensura:monster_leather_b 10 5",
+  "cataclysm:black_steel_ingot 12 3",
+]
+
+[cataclysm_1]
+titulo = "Espólio do cataclismo"
+icone = "cataclysm:black_steel_ingot"
+itens = [
+  "cataclysm:black_steel_ingot 16 10",
+  "cataclysm:ancient_metal_ingot 4 6",
+  "cataclysm:witherite_ingot 1 4",
+  "cataclysm:coral_chunk 6 5",
+  "cataclysm:lava_power_cell 2 5",
+  "minecraft:netherite_ingot 1 5",
+  "cataclysm:crystallized_coral 6 4",
+  "tensura:full_potion 4 6",
+  "cataclysm:sandstorm_in_a_bottle 1 2",
+  "cataclysm:sticky_gloves 1 2",
+  "cataclysm:belt_of_beginner 1 2",
+]
+
+[cataclysm_2]
+titulo = "Espólio de gigante"
+icone = "cataclysm:ignitium_ingot"
+itens = [
+  "cataclysm:ignitium_ingot 2 7",
+  "cataclysm:witherite_ingot 3 7",
+  "cataclysm:cursium_ingot 2 6",
+  "cataclysm:ancient_metal_ingot 8 7",
+  "cataclysm:enderite_ingot 4 5",
+  "cataclysm:essence_of_the_storm 1 4",
+  "cataclysm:void_jaw 1 3",
+  "minecraft:netherite_ingot 4 6",
+  "tensura:revival_elixir 1 4",
+  "cataclysm:ignitium_upgrade_smithing_template 1 3",
+  "cataclysm:cursium_upgrade_smithing_template 1 3",
+  "cataclysm:monstrous_horn 1 2",
+]
+
+[aether_1]
+titulo = "Baú das nuvens"
+icone = "aether:ambrosium_shard"
+itens = [
+  "aether:zanite_gemstone 16 10",
+  "aether:ambrosium_block 8 7",
+  "aether:enchanted_gravitite 3 5",
+  "aether:golden_dart 32 5",
+  "aether:healing_stone 4 6",
+  "aether:golden_parachute 2 5",
+  "aether:zanite_ring 1 4",
+  "aether:iron_bubble 1 3",
+  "aether:ice_ring 1 3",
+  "aether:blue_gummy_swet 6 4",
+  "aether:golden_amber 24 5",
+  "aether:enchanted_berry 16 4",
+]
+
+[aether_2]
+titulo = "Baú do Sol"
+icone = "aether:life_shard"
+itens = [
+  "aether:life_shard 1 8",
+  "aether:enchanted_gravitite 8 9",
+  "aether:victory_medal 5 5",
+  "aether:golden_feather 1 5",
+  "aether:regeneration_stone 1 4",
+  "aether:iron_bubble 1 4",
+  "aether:invisibility_cloak 1 1",
+  "aether:phoenix_bow 1 2",
+  "aether:valkyrie_lance 1 3",
+  "aether:swet_cape 1 3",
+  "aether:lightning_knife 16 4",
+  "aether:agility_cape 1 3",
+]
+
+[crepusculo_1]
+titulo = "Baú da floresta"
+icone = "twilightforest:naga_scale"
+itens = [
+  "twilightforest:steeleaf_ingot 12 9",
+  "twilightforest:ironwood_ingot 12 9",
+  "twilightforest:charm_of_keeping_1 1 6",
+  "twilightforest:charm_of_life_1 1 6",
+  "twilightforest:naga_scale 6 6",
+  "twilightforest:arctic_fur 8 5",
+  "twilightforest:magic_beans 1 4",
+  "twilightforest:ore_magnet 1 5",
+  "twilightforest:moon_dial 1 3",
+  "twilightforest:liveroot 16 4",
+  "twilightforest:transformation_powder 16 4",
+  "twilightforest:crumble_horn 1 3",
+]
+
+[crepusculo_2]
+titulo = "Baú do castelo"
+icone = "twilightforest:fiery_ingot"
+itens = [
+  "twilightforest:fiery_ingot 6 9",
+  "twilightforest:knightmetal_ingot 16 9",
+  "twilightforest:carminite 8 7",
+  "twilightforest:charm_of_life_2 1 5",
+  "twilightforest:charm_of_keeping_3 1 5",
+  "twilightforest:hydra_chop 12 5",
+  "twilightforest:alpha_yeti_fur 5 5",
+  "twilightforest:fiery_blood 4 4",
+  "twilightforest:ice_bomb 16 3",
+  "twilightforest:cube_of_annihilation 1 0.5",
+  "twilightforest:triple_bow 1 2",
+  "twilightforest:seeker_bow 1 2",
+  "twilightforest:fortification_scepter 1 2",
+  "twilightforest:twilight_scepter 1 2",
+]
+
+[subterraneo_1]
+titulo = "Saco do Undergarden"
+icone = "undergarden:cloggrum_ingot"
+itens = [
+  "undergarden:cloggrum_ingot 16 10",
+  "undergarden:froststeel_ingot 10 8",
+  "undergarden:utheric_shard 12 7",
+  "undergarden:regalium_crystal 10 7",
+  "undergarden:utherium_crystal 4 5",
+  "undergarden:gloomgourd_pie 12 4",
+  "undergarden:blisterbomb 12 4",
+  "undergarden:rogdorium 2 3",
+  "undergarden:goo_ball 16 3",
+]
+
+[subterraneo_2]
+titulo = "Saco dos Esquecidos"
+icone = "undergarden:forgotten_ingot"
+itens = [
+  "undergarden:forgotten_ingot 2 8",
+  "undergarden:utherium_crystal 12 9",
+  "undergarden:froststeel_block 3 6",
+  "undergarden:regalium_block 3 6",
+  "undergarden:rogdorium 8 6",
+  "undergarden:denizen_mask 1 3",
+  "undergarden:denizen_totem 1 2",
+  "undergarden:forgotten_nugget 18 5",
+]
+
+[dimensoes]
+titulo = "Lembrança de outro mundo"
+icone = "waystones:warp_stone"
+itens = [
+  "waystones:warp_scroll 6 8",
+  "waystones:warp_stone 1 4",
+  "aether:zanite_gemstone 16 6",
+  "twilightforest:steeleaf_ingot 16 6",
+  "undergarden:froststeel_ingot 12 6",
+  "eternal_starlight:aethersent_ingot 12 6",
+  "eternal_starlight:golem_steel_ingot 8 5",
+  "eternal_starlight:crescent_pendant 1 2",
+  "deeperdarker:resonarium_plate 4 4",
+  "the_bumblezone:royal_jelly_bottle 4 4",
+  "the_bumblezone:honey_compass 1 3",
+  "waystones:portal_scroll 2 4",
+]
+
+[viagem]
+titulo = "Bornal de viajante"
+icone = "waystones:warp_scroll"
+itens = [
+  "waystones:warp_scroll 4 8",
+  "waystones:return_scroll 6 8",
+  "waystones:warp_stone 1 4",
+  "waystones:waystone 1 5",
+  "waystones:warp_dust 24 6",
+  "waystones:portal_scroll 1 3",
+  "waystones:attuned_shard 2 3",
+]
+
+[dragoes]
+titulo = "Escamas trocadas"
+icone = "bookofdragons:nightfury_scales"
+itens = [
+  "bookofdragons:deadlynadder_scales 6 1",
+  "bookofdragons:gronckle_scales 6 1",
+  "bookofdragons:hideouszippleback_scales 6 1",
+  "bookofdragons:hobgobbler_scales 6 1",
+  "bookofdragons:monstrousnightmare_scales 6 1",
+  "bookofdragons:skrill_scales 6 1",
+  "bookofdragons:speed_stinger_scales 6 1",
+  "bookofdragons:terrible_terror_scales 6 1",
+  "bookofdragons:whisperingdeath_scales 6 1",
+  "bookofdragons:nightfury_scales 2 0.6",
+  "bookofdragons:gronckle_iron 10 4",
+  "bookofdragons:fireproof_scalemail 1 1",
+  "iceandfire:dragonbone 6 2",
+  "bookofdragons:barrens_roost_map 1 0.3",
+  "bookofdragons:cave_roost_map 1 0.3",
+  "bookofdragons:cliff_roost_map 1 0.3",
+  "bookofdragons:glade_roost_map 1 0.3",
+  "bookofdragons:strike_roost_map 1 0.3",
+  "bookofdragons:wetland_roost_map 1 0.3",
+]
+
+[ninhos]
+titulo = "Escolha o mapa de um ninho"
+icone = "bookofdragons:cave_roost_map"
+itens = [
+  "bookofdragons:barrens_roost_map 1 1",
+  "bookofdragons:cave_roost_map 1 1",
+  "bookofdragons:cliff_roost_map 1 1",
+  "bookofdragons:glade_roost_map 1 1",
+  "bookofdragons:strike_roost_map 1 1",
+  "bookofdragons:wetland_roost_map 1 1",
+]
+
+[saque_1]
+titulo = "Baú de ruína"
+icone = "minecraft:chest"
+itens = [
+  "minecraft:diamond 6 9",
+  "minecraft:emerald 24 8",
+  "minecraft:golden_apple 5 8",
+  "minecraft:experience_bottle 32 7",
+  "tensura:medium_quality_magic_crystal 12 7",
+  "tensura:silver_coin 20 6",
+  "minecraft:ender_pearl 12 6",
+  "apotheosis:timeworn_fabric 8 5",
+  "waystones:warp_scroll 3 5",
+  "minecraft:name_tag 2 4",
+  "minecraft:saddle 1 3",
+  "minecraft:totem_of_undying 1 2",
+  "gema apotheosis:core/ballast chipped 0.2",
+  "gema apotheosis:core/brawlers chipped 0.2",
+  "gema apotheosis:core/breach chipped 0.2",
+  "gema apotheosis:core/combatant chipped 0.2",
+  "gema apotheosis:core/guardian chipped 0.2",
+  "gema apotheosis:core/lightning chipped 0.2",
+  "gema apotheosis:core/lunar chipped 0.2",
+  "gema apotheosis:core/samurai chipped 0.2",
+  "gema apotheosis:core/slipstream chipped 0.2",
+  "gema apotheosis:core/solar chipped 0.2",
+  "gema apotheosis:core/splendor chipped 0.2",
+  "gema apotheosis:core/tyrannical chipped 0.2",
+  "gema apotheosis:core/warlord chipped 0.2",
+  "gema apotheosis:overworld/earth chipped 0.2",
+  "gema apotheosis:overworld/royalty chipped 0.2",
+  "gema apotheosis:the_end/endersurge chipped 0.2",
+  "gema apotheosis:the_end/mageslayer chipped 0.2",
+  "gema apotheosis:the_nether/blood_lord chipped 0.2",
+  "gema apotheosis:the_nether/inferno chipped 0.2",
+  "gema apotheosis:twilight/forest chipped 0.2",
+  "gema apotheosis:twilight/queen chipped 0.2",
+]
+
+[saque_2]
+titulo = "Baú de masmorra"
+icone = "minecraft:gold_block"
+itens = [
+  "minecraft:diamond_block 1 9",
+  "minecraft:emerald_block 5 8",
+  "minecraft:enchanted_golden_apple 1 5",
+  "minecraft:totem_of_undying 1 6",
+  "minecraft:netherite_scrap 4 6",
+  "minecraft:experience_bottle 64 7",
+  "tensura:high_quality_magic_crystal 4 7",
+  "tensura:gold_coin 1 6",
+  "apotheosis:luminous_crystal_shard 8 5",
+  "minecraft:heart_of_the_sea 1 3",
+  "minecraft:netherite_upgrade_smithing_template 1 4",
+  "minecraft:trident 1 2",
+  "gema apotheosis:core/ballast flawed 0.2",
+  "gema apotheosis:core/brawlers flawed 0.2",
+  "gema apotheosis:core/breach flawed 0.2",
+  "gema apotheosis:core/combatant flawed 0.2",
+  "gema apotheosis:core/guardian flawed 0.2",
+  "gema apotheosis:core/lightning flawed 0.2",
+  "gema apotheosis:core/lunar flawed 0.2",
+  "gema apotheosis:core/samurai flawed 0.2",
+  "gema apotheosis:core/slipstream flawed 0.2",
+  "gema apotheosis:core/solar flawed 0.2",
+  "gema apotheosis:core/splendor flawed 0.2",
+  "gema apotheosis:core/tyrannical flawed 0.2",
+  "gema apotheosis:core/warlord flawed 0.2",
+  "gema apotheosis:overworld/earth flawed 0.2",
+  "gema apotheosis:overworld/royalty flawed 0.2",
+  "gema apotheosis:the_end/endersurge flawed 0.2",
+  "gema apotheosis:the_end/mageslayer flawed 0.2",
+  "gema apotheosis:the_nether/blood_lord flawed 0.2",
+  "gema apotheosis:the_nether/inferno flawed 0.2",
+  "gema apotheosis:twilight/forest flawed 0.2",
+  "gema apotheosis:twilight/queen flawed 0.2",
+]
+
+[saque_3]
+titulo = "Baú de fortaleza"
+icone = "minecraft:netherite_ingot"
+itens = [
+  "minecraft:netherite_ingot 4 8",
+  "minecraft:diamond_block 5 8",
+  "minecraft:enchanted_golden_apple 3 7",
+  "minecraft:elytra 1 4",
+  "minecraft:nether_star 1 5",
+  "tensura:gold_coin 5 7",
+  "tensura:pure_magisteel_ingot 4 6",
+  "apotheosis:arcane_sands 10 5",
+  "minecraft:beacon 1 2",
+  "minecraft:shulker_box 2 5",
+  "gema apotheosis:core/ballast normal 0.2",
+  "gema apotheosis:core/brawlers normal 0.2",
+  "gema apotheosis:core/breach normal 0.2",
+  "gema apotheosis:core/combatant normal 0.2",
+  "gema apotheosis:core/guardian normal 0.2",
+  "gema apotheosis:core/lightning normal 0.2",
+  "gema apotheosis:core/lunar normal 0.2",
+  "gema apotheosis:core/samurai normal 0.2",
+  "gema apotheosis:core/slipstream normal 0.2",
+  "gema apotheosis:core/solar normal 0.2",
+  "gema apotheosis:core/splendor normal 0.2",
+  "gema apotheosis:core/tyrannical normal 0.2",
+  "gema apotheosis:core/warlord normal 0.2",
+  "gema apotheosis:overworld/earth normal 0.2",
+  "gema apotheosis:overworld/royalty normal 0.2",
+  "gema apotheosis:the_end/endersurge normal 0.2",
+  "gema apotheosis:the_end/mageslayer normal 0.2",
+  "gema apotheosis:the_nether/blood_lord normal 0.2",
+  "gema apotheosis:the_nether/inferno normal 0.2",
+  "gema apotheosis:twilight/forest normal 0.2",
+  "gema apotheosis:twilight/queen normal 0.2",
+]
+
+[artefatos]
+titulo = "Um artefato ao acaso"
+icone = "artifacts:crystal_heart"
+itens = [
+  "artifacts:anglers_hat 1 1",
+  "artifacts:antidote_vessel 1 1",
+  "artifacts:aqua_dashers 1 1",
+  "artifacts:bunny_hoppers 1 1",
+  "artifacts:charm_of_shrinking 1 1",
+  "artifacts:charm_of_sinking 1 1",
+  "artifacts:chorus_totem 1 1",
+  "artifacts:cloud_in_a_bottle 1 1",
+  "artifacts:cowboy_hat 1 1",
+  "artifacts:cross_necklace 1 1",
+  "artifacts:crystal_heart 1 1",
+  "artifacts:digging_claws 1 1",
+  "artifacts:eternal_steak 1 1",
+  "artifacts:everlasting_beef 1 1",
+  "artifacts:feral_claws 1 1",
+  "artifacts:fire_gauntlet 1 1",
+  "artifacts:flame_pendant 1 1",
+  "artifacts:flippers 1 1",
+  "artifacts:golden_hook 1 1",
+  "artifacts:helium_flamingo 1 1",
+  "artifacts:kitty_slippers 1 1",
+  "artifacts:lucky_scarf 1 1",
+  "artifacts:night_vision_goggles 1 1",
+  "artifacts:obsidian_skull 1 1",
+  "artifacts:onion_ring 1 1",
+  "artifacts:panic_necklace 1 1",
+  "artifacts:pickaxe_heater 1 1",
+  "artifacts:pocket_piston 1 1",
+  "artifacts:power_glove 1 1",
+  "artifacts:rooted_boots 1 1",
+  "artifacts:running_shoes 1 1",
+  "artifacts:scarf_of_invisibility 1 1",
+  "artifacts:shock_pendant 1 1",
+  "artifacts:snorkel 1 1",
+  "artifacts:snowshoes 1 1",
+  "artifacts:steadfast_spikes 1 1",
+  "artifacts:strider_shoes 1 1",
+  "artifacts:superstitious_hat 1 1",
+  "artifacts:thorn_pendant 1 1",
+  "artifacts:universal_attractor 1 1",
+  "artifacts:vampiric_glove 1 1",
+  "artifacts:villager_hat 1 1",
+  "artifacts:warp_drive 1 1",
+  "artifacts:withered_bracelet 1 1",
+]
+
+[reliquias]
+titulo = "Uma relíquia ao acaso"
+icone = "relics:hunting_belt"
+itens = [
+  "relics:chef_hat 1 1",
+  "relics:chorus_staff 1 1",
+  "relics:clot_of_time 1 1",
+  "relics:cut_glass_boot 1 1",
+  "relics:ghostly_mantle 1 1",
+  "relics:glitchy_mantle 1 1",
+  "relics:golden_tooth 1 1",
+  "relics:hunting_belt 1 1",
+  "relics:jellyfish_necklace 1 1",
+  "relics:kinetic_belt 1 1",
+  "relics:leafy_mantle 1 1",
+  "relics:midnight_mantle 1 1",
+  "relics:pet_bone 1 1",
+  "relics:piglin_mask 1 1",
+  "relics:reflective_necklace 1 1",
+  "relics:rider_flute 1 1",
+  "relics:roller_skate 1 1",
+  "relics:shield_of_retaliation 1 1",
+  "relics:sphere_of_self_sacrifice 1 1",
+  "relics:springy_boot 1 1",
+]
+
+[relicario]
+titulo = "Uma peça do relicário"
+icone = "reliquary:nebulous_heart"
+itens = [
+  "reliquary:nebulous_heart 3 8",
+  "reliquary:infernal_claw 3 7",
+  "reliquary:kraken_shell 1 5",
+  "reliquary:angelic_feather 2 6",
+  "reliquary:molten_core 4 6",
+  "reliquary:frozen_core 4 6",
+  "reliquary:eye_of_the_storm 3 5",
+  "reliquary:phoenix_down 1 4",
+  "reliquary:hero_medallion 1 3",
+  "reliquary:holy_hand_grenade 6 5",
+  "reliquary:magicbane 1 3",
+  "reliquary:twilight_cloak 1 3",
+  "reliquary:rending_gale 1 2",
+  "reliquary:destruction_catalyst 1 2",
+  "reliquary:infernal_tear 1 4",
+  "reliquary:emperor_chalice 1 3",
+]
+
+[mudas]
+titulo = "Mudas de pomar"
+icone = "productivetrees:pollen"
+itens = [
+  "productivetrees:almond_sapling 2 1",
+  "productivetrees:apricot_sapling 2 1",
+  "productivetrees:avocado_sapling 2 1",
+  "productivetrees:banana_sapling 2 1",
+  "productivetrees:black_cherry_sapling 2 1",
+  "productivetrees:cashew_sapling 2 1",
+  "productivetrees:cinnamon_sapling 2 1",
+  "productivetrees:clove_sapling 2 1",
+  "productivetrees:coconut_sapling 2 1",
+  "productivetrees:coffea_sapling 2 1",
+  "productivetrees:grapefruit_sapling 2 1",
+  "productivetrees:hazel_sapling 2 1",
+  "productivetrees:key_lime_sapling 2 1",
+  "productivetrees:kumquat_sapling 2 1",
+  "productivetrees:lemon_sapling 2 1",
+  "productivetrees:lime_sapling 2 1",
+  "productivetrees:mandarin_sapling 2 1",
+  "productivetrees:mango_sapling 2 1",
+  "productivetrees:nectarine_sapling 2 1",
+  "productivetrees:nutmeg_sapling 2 1",
+  "productivetrees:olive_sapling 2 1",
+  "productivetrees:orange_sapling 2 1",
+  "productivetrees:papaya_sapling 2 1",
+  "productivetrees:peach_sapling 2 1",
+  "productivetrees:pecan_sapling 2 1",
+  "productivetrees:persimmon_sapling 2 1",
+  "productivetrees:pistachio_sapling 2 1",
+  "productivetrees:plum_sapling 2 1",
+  "productivetrees:pomegranate_sapling 2 1",
+  "productivetrees:red_banana_sapling 2 1",
+  "productivetrees:sour_cherry_sapling 2 1",
+  "productivetrees:star_fruit_sapling 2 1",
+  "productivetrees:walnut_sapling 2 1",
+]
+
+[sementes_comuns]
+titulo = "Saquinho da horta"
+icone = "farmersdelight:tomato_seeds"
+itens = [
+  "pamhc2crops:agaveseeditem 6 1",
+  "pamhc2crops:alfalfaseeditem 6 1",
+  "pamhc2crops:aloeseeditem 6 1",
+  "pamhc2crops:amaranthseeditem 6 1",
+  "pamhc2crops:arrowrootseeditem 6 1",
+  "pamhc2crops:artichokeseeditem 6 1",
+  "pamhc2crops:asparagusseeditem 6 1",
+  "pamhc2crops:barleyseeditem 6 1",
+  "pamhc2crops:barrelcactusseeditem 6 1",
+  "pamhc2crops:beanseeditem 6 1",
+  "pamhc2crops:bellpepperseeditem 6 1",
+  "pamhc2crops:blackberryseeditem 6 1",
+  "pamhc2crops:blueberryseeditem 6 1",
+  "pamhc2crops:bokchoyseeditem 6 1",
+  "pamhc2crops:broccoliseeditem 6 1",
+  "pamhc2crops:brusselsproutseeditem 6 1",
+  "pamhc2crops:cabbageseeditem 6 1",
+  "pamhc2crops:cactusfruitseeditem 6 1",
+  "pamhc2crops:calabashseeditem 6 1",
+  "pamhc2crops:candleberryseeditem 6 1",
+  "pamhc2crops:canolaseeditem 6 1",
+  "pamhc2crops:cantaloupeseeditem 6 1",
+  "pamhc2crops:cassavaseeditem 6 1",
+  "pamhc2crops:cattailseeditem 6 1",
+  "pamhc2crops:cauliflowerseeditem 6 1",
+  "pamhc2crops:celeryseeditem 6 1",
+  "pamhc2crops:chiaseeditem 6 1",
+  "pamhc2crops:chickpeaseeditem 6 1",
+  "pamhc2crops:chilipepperseeditem 6 1",
+  "pamhc2crops:cloudberryseeditem 6 1",
+  "pamhc2crops:coffeebeanseeditem 6 1",
+  "pamhc2crops:cornseeditem 6 1",
+  "pamhc2crops:cottonseeditem 6 1",
+  "pamhc2crops:cranberryseeditem 6 1",
+  "pamhc2crops:cucumberseeditem 6 1",
+  "pamhc2crops:eggplantseeditem 6 1",
+  "pamhc2crops:elderberryseeditem 6 1",
+  "pamhc2crops:flaxseeditem 6 1",
+  "pamhc2crops:garlicseeditem 6 1",
+  "pamhc2crops:gingerseeditem 6 1",
+  "pamhc2crops:grapeseeditem 6 1",
+  "pamhc2crops:greengrapeseeditem 6 1",
+  "pamhc2crops:guaranaseeditem 6 1",
+  "pamhc2crops:huckleberryseeditem 6 1",
+  "pamhc2crops:jicamaseeditem 6 1",
+  "pamhc2crops:juniperberryseeditem 6 1",
+  "pamhc2crops:juteseeditem 6 1",
+  "pamhc2crops:kaleseeditem 6 1",
+  "pamhc2crops:kenafseeditem 6 1",
+  "pamhc2crops:kiwiseeditem 6 1",
+  "pamhc2crops:kohlrabiseeditem 6 1",
+  "pamhc2crops:leekseeditem 6 1",
+  "pamhc2crops:lentilseeditem 6 1",
+  "pamhc2crops:lettuceseeditem 6 1",
+  "pamhc2crops:lotusseeditem 6 1",
+  "pamhc2crops:milletseeditem 6 1",
+  "pamhc2crops:mulberryseeditem 6 1",
+  "pamhc2crops:mustardseedsseeditem 6 1",
+  "pamhc2crops:nettlesseeditem 6 1",
+  "pamhc2crops:nopalesseeditem 6 1",
+  "pamhc2crops:oatsseeditem 6 1",
+  "pamhc2crops:okraseeditem 6 1",
+  "pamhc2crops:onionseeditem 6 1",
+  "pamhc2crops:papyrusseeditem 6 1",
+  "pamhc2crops:parsnipseeditem 6 1",
+  "pamhc2crops:peanutseeditem 6 1",
+  "pamhc2crops:peasseeditem 6 1",
+  "pamhc2crops:pineappleseeditem 6 1",
+  "pamhc2crops:quinoaseeditem 6 1",
+  "pamhc2crops:radishseeditem 6 1",
+  "pamhc2crops:raspberryseeditem 6 1",
+  "pamhc2crops:rhubarbseeditem 6 1",
+  "pamhc2crops:riceseeditem 6 1",
+  "pamhc2crops:rutabagaseeditem 6 1",
+  "pamhc2crops:ryeseeditem 6 1",
+  "pamhc2crops:scallionseeditem 6 1",
+  "pamhc2crops:sesameseedsseeditem 6 1",
+  "pamhc2crops:sisalseeditem 6 1",
+  "pamhc2crops:sorghumseeditem 6 1",
+  "pamhc2crops:soybeanseeditem 6 1",
+  "pamhc2crops:spiceleafseeditem 6 1",
+  "pamhc2crops:spinachseeditem 6 1",
+  "pamhc2crops:strawberryseeditem 6 1",
+  "pamhc2crops:sunchokeseeditem 6 1",
+  "pamhc2crops:sweetpotatoseeditem 6 1",
+  "pamhc2crops:taroseeditem 6 1",
+  "pamhc2crops:tealeafseeditem 6 1",
+  "pamhc2crops:tomatilloseeditem 6 1",
+  "pamhc2crops:tomatoseeditem 6 1",
+  "pamhc2crops:truffleseeditem 6 1",
+  "pamhc2crops:turnipseeditem 6 1",
+  "pamhc2crops:waterchestnutseeditem 6 1",
+  "pamhc2crops:whitemushroomseeditem 6 1",
+  "pamhc2crops:wintersquashseeditem 6 1",
+  "pamhc2crops:wolfberryseeditem 6 1",
+  "pamhc2crops:yuccaseeditem 6 1",
+  "pamhc2crops:zucchiniseeditem 6 1",
+]
+
+[comida]
+titulo = "Marmita do reino"
+icone = "farmersdelight:steak_and_potatoes"
+itens = [
+  "farmersdelight:steak_and_potatoes 24 8",
+  "farmersdelight:pasta_with_meatballs 24 8",
+  "farmersdelight:roasted_mutton_chops 24 7",
+  "farmersdelight:honey_glazed_ham_block 1 5",
+  "farmersdelight:roast_chicken_block 1 5",
+  "farmersdelight:shepherds_pie_block 1 5",
+  "farmersdelight:beef_stew 12 6",
+  "farmersdelight:noodle_soup 12 6",
+  "farmersdelight:hamburger 32 7",
+  "farmersdelight:chocolate_pie 8 4",
+  "farmersdelight:glow_berry_custard 8 4",
+  "sushigocrafting:salmon_nigiri 24 5",
+  "minecraft:golden_carrot 48 5",
+  "farmersdelight:netherite_knife 1 1",
+]
+
+[pesca]
+titulo = "Balde do pescador"
+icone = "aquaculture:tackle_box"
+itens = [
+  "aquaculture:neptunium_ingot 2 5",
+  "aquaculture:neptunes_bounty 1 4",
+  "aquaculture:lockbox 1 5",
+  "aquaculture:box 1 6",
+  "aquaculture:double_hook 1 5",
+  "aquaculture:heavy_hook 1 4",
+  "aquaculture:light_hook 1 4",
+  "aquaculture:nether_star_hook 1 1",
+  "aquaculture:tin_can 1 1",
+  "aquaculture:worm 24 5",
+  "aquaculture:diamond_fishing_rod 1 4",
+  "aquaculture:message_in_a_bottle 2 5",
+]
+
+[reino_0]
+titulo = "Cesto da vila"
+icone = "minecolonies:resourcescroll"
+itens = [
+  "minecraft:oak_log 64 8",
+  "minecraft:stone_bricks 96 8",
+  "minecraft:cooked_beef 24 7",
+  "minecraft:iron_ingot 24 8",
+  "minecraft:glass 48 6",
+  "minecolonies:scroll_tp 4 6",
+  "minecolonies:scroll_highlight 3 5",
+  "minecolonies:compost 24 5",
+  "minecolonies:assistanthammer_iron 1 4",
+  "minecraft:lantern 24 5",
+  "minecolonies:durum 24 4",
+  "minecolonies:ancienttome 1 4",
+]
+
+[reino_1]
+titulo = "Carroça de suprimentos"
+icone = "minecolonies:supplychestdeployer"
+itens = [
+  "minecolonies:ancienttome 3 8",
+  "minecolonies:scroll_area_tp 4 7",
+  "minecolonies:scroll_buff 4 7",
+  "minecolonies:scroll_guard_help 4 7",
+  "minecraft:iron_block 8 8",
+  "minecraft:stone_bricks 256 7",
+  "minecolonies:blockminecoloniesrack 8 6",
+  "minecolonies:assistanthammer_gold 1 5",
+  "minecolonies:sifter_mesh_iron 2 4",
+  "tensura:silver_coin 25 7",
+  "tensura:high_potion 6 6",
+  "minecolonies:steak_dinner 24 5",
+]
+
+[reino_2]
+titulo = "Carroça da coroa"
+icone = "minecolonies:ancienttome"
+itens = [
+  "minecolonies:ancienttome 6 8",
+  "minecolonies:assistanthammer_diamond 1 6",
+  "minecolonies:sifter_mesh_diamond 2 5",
+  "minecraft:iron_block 24 8",
+  "minecraft:diamond 16 7",
+  "tensura:gold_coin 3 8",
+  "tensura:high_magisteel_ingot 12 6",
+  "minecolonies:scroll_buff 12 5",
+  "minecraft:quartz_block 64 5",
+  "minecraft:golden_apple 12 6",
+  "minecraft:emerald_block 6 5",
+]
+
+[reino_3]
+titulo = "Tesouro da coroa"
+icone = "tensura:gold_coin"
+itens = [
+  "tensura:gold_coin 8 9",
+  "minecolonies:ancienttome 16 7",
+  "minecraft:netherite_ingot 3 7",
+  "minecraft:gold_block 16 6",
+  "tensura:pure_magisteel_ingot 6 6",
+  "minecolonies:assistanthammer_diamond 2 4",
+  "minecraft:diamond_block 6 6",
+  "minecraft:enchanted_golden_apple 3 5",
+  "minecraft:beacon 1 2",
+  "tensura:full_potion 8 6",
+]
+
+[coroa]
+titulo = "Cofre da Coroa"
+icone = "minecraft:nether_star"
+itens = [
+  "tensura:hihiirokane_ingot 3 8",
+  "tensura:stellar_gold_coin 3 6",
+  "minecraft:netherite_block 2 7",
+  "minecraft:nether_star 6 7",
+  "minecraft:beacon 2 5",
+  "tensura:revival_elixir 4 6",
+  "draconicevolution:awakened_draconium_ingot 6 5",
+  "ae2:cell_component_256k 4 4",
+  "mekanism:ultimate_control_circuit 12 5",
+  "mekanism:pellet_antimatter 2 4",
+  "irons_spellbooks:legendary_ink 6 4",
+  "apotheosis:godforged_pearl 16 4",
+  "ep 3000 6",
+  "cataclysm:ignitium_ingot 8 4",
+  "tensura:race_reset_scroll 1 2",
+]
+
+[mapas_de_chefe]
+titulo = "Escolha o mapa de um chefe"
+icone = "tensura_boss_structure:orc_disaster_temple_map"
+itens = [
+  "tensura_boss_structure:orc_disaster_temple_map 1 1",
+  "tensura_boss_structure:shizhu_school_map 1 1",
+  "tensura_boss_structure:beast_kingdom_of_eurazania_map 1 1",
+  "tensura_boss_structure:hinata_church_map 1 1",
+]
+
+[sementes]
+titulo = "Uma semente ao acaso"
+icone = "mysticalagriculture:prosperity_seed_base"
+itens = [
+  "mysticalagriculture:air_seeds 1 10",
+  "mysticalagriculture:aluminum_seeds 1 9",
+  "mysticalagriculture:amethyst_seeds 1 9",
+  "mysticalagriculture:aquamarine_seeds 1 7",
+  "mysticalagriculture:armadillo_seeds 1 9",
+  "mysticalagriculture:awakened_draconium_seeds 1 1",
+  "mysticalagriculture:blaze_seeds 1 5",
+  "mysticalagriculture:blazing_crystal_seeds 1 5",
+  "mysticalagriculture:brass_seeds 1 7",
+  "mysticalagriculture:breeze_seeds 1 5",
+  "mysticalagriculture:bronze_seeds 1 7",
+  "mysticalagriculture:certus_quartz_seeds 1 7",
+  "mysticalagriculture:chicken_seeds 1 9",
+  "mysticalagriculture:coal_seeds 1 9",
+  "mysticalagriculture:compressed_iron_seeds 1 5",
+  "mysticalagriculture:conductive_alloy_seeds 1 7",
+  "mysticalagriculture:constantan_seeds 1 5",
+  "mysticalagriculture:copper_alloy_seeds 1 7",
+  "mysticalagriculture:copper_seeds 1 7",
+  "mysticalagriculture:coral_seeds 1 9",
+  "mysticalagriculture:cow_seeds 1 9",
+  "mysticalagriculture:creeper_seeds 1 7",
+  "mysticalagriculture:cyanite_seeds 1 3",
+  "mysticalagriculture:dark_steel_seeds 1 5",
+  "mysticalagriculture:deepslate_seeds 1 10",
+  "mysticalagriculture:diamond_seeds 1 3",
+  "mysticalagriculture:dirt_seeds 1 10",
+  "mysticalagriculture:draconium_seeds 1 3",
+  "mysticalagriculture:dragon_egg_seeds 1 1",
+  "mysticalagriculture:dye_seeds 1 9",
+  "mysticalagriculture:earth_seeds 1 10",
+  "mysticalagriculture:electrum_seeds 1 5",
+  "mysticalagriculture:emerald_seeds 1 3",
+  "mysticalagriculture:end_seeds 1 5",
+  "mysticalagriculture:end_steel_seeds 1 3",
+  "mysticalagriculture:enderman_seeds 1 5",
+  "mysticalagriculture:energetic_alloy_seeds 1 5",
+  "mysticalagriculture:energized_steel_seeds 1 5",
+  "mysticalagriculture:experience_seeds 1 5",
+  "mysticalagriculture:fiery_ingot_seeds 1 5",
+  "mysticalagriculture:fire_seeds 1 10",
+  "mysticalagriculture:fish_seeds 1 9",
+  "mysticalagriculture:fluix_seeds 1 5",
+  "mysticalagriculture:fluorite_seeds 1 5",
+  "mysticalagriculture:ghast_seeds 1 5",
+  "mysticalagriculture:glowstone_seeds 1 7",
+  "mysticalagriculture:gold_seeds 1 5",
+  "mysticalagriculture:grains_of_infinity_seeds 1 9",
+  "mysticalagriculture:graphite_seeds 1 7",
+  "mysticalagriculture:honey_seeds 1 9",
+  "mysticalagriculture:hop_graphite_seeds 1 5",
+  "mysticalagriculture:ice_seeds 1 10",
+  "mysticalagriculture:inferium_seeds 1 10",
+  "mysticalagriculture:invar_seeds 1 5",
+  "mysticalagriculture:iridium_seeds 1 3",
+  "mysticalagriculture:iron_seeds 1 7",
+  "mysticalagriculture:ironwood_seeds 1 7",
+  "mysticalagriculture:knightmetal_seeds 1 5",
+  "mysticalagriculture:lapis_lazuli_seeds 1 5",
+  "mysticalagriculture:lead_seeds 1 7",
+  "mysticalagriculture:limestone_seeds 1 9",
+  "mysticalagriculture:marble_seeds 1 9",
+  "mysticalagriculture:menril_seeds 1 9",
+  "mysticalagriculture:nature_seeds 1 9",
+  "mysticalagriculture:nether_quartz_seeds 1 7",
+  "mysticalagriculture:nether_seeds 1 9",
+  "mysticalagriculture:nether_star_seeds 1 1",
+  "mysticalagriculture:netherite_seeds 1 3",
+  "mysticalagriculture:nickel_seeds 1 5",
+  "mysticalagriculture:niotic_crystal_seeds 1 3",
+  "mysticalagriculture:nitro_crystal_seeds 1 1",
+  "mysticalagriculture:obsidian_seeds 1 7",
+  "mysticalagriculture:osmium_seeds 1 5",
+  "mysticalagriculture:peridot_seeds 1 5",
+  "mysticalagriculture:phantom_seeds 1 7",
+  "mysticalagriculture:pig_seeds 1 9",
+  "mysticalagriculture:platinum_seeds 1 3",
+  "mysticalagriculture:prismarine_seeds 1 7",
+  "mysticalagriculture:pulsating_alloy_seeds 1 5",
+  "mysticalagriculture:quartz_enriched_iron_seeds 1 7",
+  "mysticalagriculture:rabbit_seeds 1 7",
+  "mysticalagriculture:redstone_alloy_seeds 1 7",
+  "mysticalagriculture:redstone_seeds 1 7",
+  "mysticalagriculture:refined_glowstone_seeds 1 5",
+  "mysticalagriculture:refined_obsidian_seeds 1 5",
+  "mysticalagriculture:rock_crystal_seeds 1 3",
+  "mysticalagriculture:rubber_seeds 1 9",
+  "mysticalagriculture:ruby_seeds 1 5",
+  "mysticalagriculture:sapphire_seeds 1 5",
+  "mysticalagriculture:sculk_seeds 1 7",
+  "mysticalagriculture:sheep_seeds 1 9",
+  "mysticalagriculture:silicon_seeds 1 9",
+  "mysticalagriculture:silver_seeds 1 7",
+  "mysticalagriculture:skeleton_seeds 1 7",
+  "mysticalagriculture:sky_stone_seeds 1 7",
+  "mysticalagriculture:slime_seeds 1 9",
+  "mysticalagriculture:soularium_seeds 1 5",
+  "mysticalagriculture:soulium_seeds 1 5",
+  "mysticalagriculture:spider_seeds 1 7",
+  "mysticalagriculture:spirited_crystal_seeds 1 3",
+  "mysticalagriculture:squid_seeds 1 9",
+  "mysticalagriculture:starmetal_seeds 1 5",
+  "mysticalagriculture:steel_seeds 1 5",
+  "mysticalagriculture:steeleaf_seeds 1 7",
+  "mysticalagriculture:stone_seeds 1 10",
+  "mysticalagriculture:sulfur_seeds 1 9",
+  "mysticalagriculture:tin_seeds 1 7",
+  "mysticalagriculture:turtle_seeds 1 9",
+  "mysticalagriculture:uraninite_seeds 1 3",
+  "mysticalagriculture:uranium_seeds 1 5",
+  "mysticalagriculture:vibrant_alloy_seeds 1 3",
+  "mysticalagriculture:water_seeds 1 10",
+  "mysticalagriculture:wither_skeleton_seeds 1 3",
+  "mysticalagriculture:wood_seeds 1 10",
+  "mysticalagriculture:yellorium_seeds 1 3",
+  "mysticalagriculture:zinc_seeds 1 7",
+  "mysticalagriculture:zombie_seeds 1 7",
+]
+
+[sementes_2]
+titulo = "Duas sementes ao acaso"
+icone = "mysticalagriculture:prosperity_seed_base"
+sorteia = 2
+itens = [
+  "mysticalagriculture:air_seeds 1 10",
+  "mysticalagriculture:aluminum_seeds 1 9",
+  "mysticalagriculture:amethyst_seeds 1 9",
+  "mysticalagriculture:aquamarine_seeds 1 7",
+  "mysticalagriculture:armadillo_seeds 1 9",
+  "mysticalagriculture:awakened_draconium_seeds 1 1",
+  "mysticalagriculture:blaze_seeds 1 5",
+  "mysticalagriculture:blazing_crystal_seeds 1 5",
+  "mysticalagriculture:brass_seeds 1 7",
+  "mysticalagriculture:breeze_seeds 1 5",
+  "mysticalagriculture:bronze_seeds 1 7",
+  "mysticalagriculture:certus_quartz_seeds 1 7",
+  "mysticalagriculture:chicken_seeds 1 9",
+  "mysticalagriculture:coal_seeds 1 9",
+  "mysticalagriculture:compressed_iron_seeds 1 5",
+  "mysticalagriculture:conductive_alloy_seeds 1 7",
+  "mysticalagriculture:constantan_seeds 1 5",
+  "mysticalagriculture:copper_alloy_seeds 1 7",
+  "mysticalagriculture:copper_seeds 1 7",
+  "mysticalagriculture:coral_seeds 1 9",
+  "mysticalagriculture:cow_seeds 1 9",
+  "mysticalagriculture:creeper_seeds 1 7",
+  "mysticalagriculture:cyanite_seeds 1 3",
+  "mysticalagriculture:dark_steel_seeds 1 5",
+  "mysticalagriculture:deepslate_seeds 1 10",
+  "mysticalagriculture:diamond_seeds 1 3",
+  "mysticalagriculture:dirt_seeds 1 10",
+  "mysticalagriculture:draconium_seeds 1 3",
+  "mysticalagriculture:dragon_egg_seeds 1 1",
+  "mysticalagriculture:dye_seeds 1 9",
+  "mysticalagriculture:earth_seeds 1 10",
+  "mysticalagriculture:electrum_seeds 1 5",
+  "mysticalagriculture:emerald_seeds 1 3",
+  "mysticalagriculture:end_seeds 1 5",
+  "mysticalagriculture:end_steel_seeds 1 3",
+  "mysticalagriculture:enderman_seeds 1 5",
+  "mysticalagriculture:energetic_alloy_seeds 1 5",
+  "mysticalagriculture:energized_steel_seeds 1 5",
+  "mysticalagriculture:experience_seeds 1 5",
+  "mysticalagriculture:fiery_ingot_seeds 1 5",
+  "mysticalagriculture:fire_seeds 1 10",
+  "mysticalagriculture:fish_seeds 1 9",
+  "mysticalagriculture:fluix_seeds 1 5",
+  "mysticalagriculture:fluorite_seeds 1 5",
+  "mysticalagriculture:ghast_seeds 1 5",
+  "mysticalagriculture:glowstone_seeds 1 7",
+  "mysticalagriculture:gold_seeds 1 5",
+  "mysticalagriculture:grains_of_infinity_seeds 1 9",
+  "mysticalagriculture:graphite_seeds 1 7",
+  "mysticalagriculture:honey_seeds 1 9",
+  "mysticalagriculture:hop_graphite_seeds 1 5",
+  "mysticalagriculture:ice_seeds 1 10",
+  "mysticalagriculture:inferium_seeds 1 10",
+  "mysticalagriculture:invar_seeds 1 5",
+  "mysticalagriculture:iridium_seeds 1 3",
+  "mysticalagriculture:iron_seeds 1 7",
+  "mysticalagriculture:ironwood_seeds 1 7",
+  "mysticalagriculture:knightmetal_seeds 1 5",
+  "mysticalagriculture:lapis_lazuli_seeds 1 5",
+  "mysticalagriculture:lead_seeds 1 7",
+  "mysticalagriculture:limestone_seeds 1 9",
+  "mysticalagriculture:marble_seeds 1 9",
+  "mysticalagriculture:menril_seeds 1 9",
+  "mysticalagriculture:nature_seeds 1 9",
+  "mysticalagriculture:nether_quartz_seeds 1 7",
+  "mysticalagriculture:nether_seeds 1 9",
+  "mysticalagriculture:nether_star_seeds 1 1",
+  "mysticalagriculture:netherite_seeds 1 3",
+  "mysticalagriculture:nickel_seeds 1 5",
+  "mysticalagriculture:niotic_crystal_seeds 1 3",
+  "mysticalagriculture:nitro_crystal_seeds 1 1",
+  "mysticalagriculture:obsidian_seeds 1 7",
+  "mysticalagriculture:osmium_seeds 1 5",
+  "mysticalagriculture:peridot_seeds 1 5",
+  "mysticalagriculture:phantom_seeds 1 7",
+  "mysticalagriculture:pig_seeds 1 9",
+  "mysticalagriculture:platinum_seeds 1 3",
+  "mysticalagriculture:prismarine_seeds 1 7",
+  "mysticalagriculture:pulsating_alloy_seeds 1 5",
+  "mysticalagriculture:quartz_enriched_iron_seeds 1 7",
+  "mysticalagriculture:rabbit_seeds 1 7",
+  "mysticalagriculture:redstone_alloy_seeds 1 7",
+  "mysticalagriculture:redstone_seeds 1 7",
+  "mysticalagriculture:refined_glowstone_seeds 1 5",
+  "mysticalagriculture:refined_obsidian_seeds 1 5",
+  "mysticalagriculture:rock_crystal_seeds 1 3",
+  "mysticalagriculture:rubber_seeds 1 9",
+  "mysticalagriculture:ruby_seeds 1 5",
+  "mysticalagriculture:sapphire_seeds 1 5",
+  "mysticalagriculture:sculk_seeds 1 7",
+  "mysticalagriculture:sheep_seeds 1 9",
+  "mysticalagriculture:silicon_seeds 1 9",
+  "mysticalagriculture:silver_seeds 1 7",
+  "mysticalagriculture:skeleton_seeds 1 7",
+  "mysticalagriculture:sky_stone_seeds 1 7",
+  "mysticalagriculture:slime_seeds 1 9",
+  "mysticalagriculture:soularium_seeds 1 5",
+  "mysticalagriculture:soulium_seeds 1 5",
+  "mysticalagriculture:spider_seeds 1 7",
+  "mysticalagriculture:spirited_crystal_seeds 1 3",
+  "mysticalagriculture:squid_seeds 1 9",
+  "mysticalagriculture:starmetal_seeds 1 5",
+  "mysticalagriculture:steel_seeds 1 5",
+  "mysticalagriculture:steeleaf_seeds 1 7",
+  "mysticalagriculture:stone_seeds 1 10",
+  "mysticalagriculture:sulfur_seeds 1 9",
+  "mysticalagriculture:tin_seeds 1 7",
+  "mysticalagriculture:turtle_seeds 1 9",
+  "mysticalagriculture:uraninite_seeds 1 3",
+  "mysticalagriculture:uranium_seeds 1 5",
+  "mysticalagriculture:vibrant_alloy_seeds 1 3",
+  "mysticalagriculture:water_seeds 1 10",
+  "mysticalagriculture:wither_skeleton_seeds 1 3",
+  "mysticalagriculture:wood_seeds 1 10",
+  "mysticalagriculture:yellorium_seeds 1 3",
+  "mysticalagriculture:zinc_seeds 1 7",
+  "mysticalagriculture:zombie_seeds 1 7",
+]
+
+[sementes_raras]
+titulo = "Uma semente das altas"
+icone = "mysticalagriculture:supremium_essence"
+itens = [
+  "mysticalagriculture:awakened_draconium_seeds 1 1",
+  "mysticalagriculture:blaze_seeds 1 5",
+  "mysticalagriculture:blazing_crystal_seeds 1 5",
+  "mysticalagriculture:breeze_seeds 1 5",
+  "mysticalagriculture:compressed_iron_seeds 1 5",
+  "mysticalagriculture:constantan_seeds 1 5",
+  "mysticalagriculture:cyanite_seeds 1 3",
+  "mysticalagriculture:dark_steel_seeds 1 5",
+  "mysticalagriculture:diamond_seeds 1 3",
+  "mysticalagriculture:draconium_seeds 1 3",
+  "mysticalagriculture:dragon_egg_seeds 1 1",
+  "mysticalagriculture:electrum_seeds 1 5",
+  "mysticalagriculture:emerald_seeds 1 3",
+  "mysticalagriculture:end_seeds 1 5",
+  "mysticalagriculture:end_steel_seeds 1 3",
+  "mysticalagriculture:enderman_seeds 1 5",
+  "mysticalagriculture:energetic_alloy_seeds 1 5",
+  "mysticalagriculture:energized_steel_seeds 1 5",
+  "mysticalagriculture:experience_seeds 1 5",
+  "mysticalagriculture:fiery_ingot_seeds 1 5",
+  "mysticalagriculture:fluix_seeds 1 5",
+  "mysticalagriculture:fluorite_seeds 1 5",
+  "mysticalagriculture:ghast_seeds 1 5",
+  "mysticalagriculture:gold_seeds 1 5",
+  "mysticalagriculture:hop_graphite_seeds 1 5",
+  "mysticalagriculture:invar_seeds 1 5",
+  "mysticalagriculture:iridium_seeds 1 3",
+  "mysticalagriculture:knightmetal_seeds 1 5",
+  "mysticalagriculture:lapis_lazuli_seeds 1 5",
+  "mysticalagriculture:nether_star_seeds 1 1",
+  "mysticalagriculture:netherite_seeds 1 3",
+  "mysticalagriculture:nickel_seeds 1 5",
+  "mysticalagriculture:niotic_crystal_seeds 1 3",
+  "mysticalagriculture:nitro_crystal_seeds 1 1",
+  "mysticalagriculture:osmium_seeds 1 5",
+  "mysticalagriculture:peridot_seeds 1 5",
+  "mysticalagriculture:platinum_seeds 1 3",
+  "mysticalagriculture:pulsating_alloy_seeds 1 5",
+  "mysticalagriculture:refined_glowstone_seeds 1 5",
+  "mysticalagriculture:refined_obsidian_seeds 1 5",
+  "mysticalagriculture:rock_crystal_seeds 1 3",
+  "mysticalagriculture:ruby_seeds 1 5",
+  "mysticalagriculture:sapphire_seeds 1 5",
+  "mysticalagriculture:soularium_seeds 1 5",
+  "mysticalagriculture:soulium_seeds 1 5",
+  "mysticalagriculture:spirited_crystal_seeds 1 3",
+  "mysticalagriculture:starmetal_seeds 1 5",
+  "mysticalagriculture:steel_seeds 1 5",
+  "mysticalagriculture:uraninite_seeds 1 3",
+  "mysticalagriculture:uranium_seeds 1 5",
+  "mysticalagriculture:vibrant_alloy_seeds 1 3",
+  "mysticalagriculture:wither_skeleton_seeds 1 3",
+  "mysticalagriculture:yellorium_seeds 1 3",
+]
+
+[agricultura]
+titulo = "Bolsa do agricultor"
+icone = "mysticalagriculture:prosperity_shard"
+itens = [
+  "mysticalagriculture:prosperity_shard 32 9",
+  "mysticalagriculture:prosperity_ingot 12 7",
+  "mysticalagriculture:inferium_essence 64 9",
+  "mysticalagriculture:soulium_dagger 1 4",
+  "mysticalagriculture:prudentium_essence 32 7",
+  "mysticalagriculture:tertium_essence 16 6",
+  "mysticalagriculture:imperium_essence 8 4",
+  "mysticalagriculture:supremium_essence 3 2",
+  "mysticalagriculture:mystical_fertilizer 4 6",
+  "mysticalagriculture:soul_jar 6 5",
+  "mysticalagriculture:inferium_growth_accelerator 6 6",
+  "mysticalagriculture:experience_droplet 16 5",
+  "mysticalagriculture:prosperity_gemstone 6 4",
+  "mysticalagriculture:master_infusion_crystal 1 1",
+]
+
+[aumentos]
+titulo = "Escolha um aumento"
+icone = "mysticalagriculture:tinkering_table"
+itens = [
+  "mysticalagriculture:health_boost_ii_augment 1 1",
+  "mysticalagriculture:haste_ii_augment 1 1",
+  "mysticalagriculture:mining_aoe_i_augment 1 1",
+  "mysticalagriculture:night_vision_augment 1 1",
+  "mysticalagriculture:no_fall_damage_augment 1 1",
+  "mysticalagriculture:fire_resistance_augment 1 1",
+]

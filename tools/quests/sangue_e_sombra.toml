@@ -26,7 +26,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item neovitae:ara_vitae"]
-premios = ["xp 50", "item minecraft:cooked_beef 16"]
+premios = ["xp 100", "item neovitae:rune_blank 2"]
 
 [[q]]
 nome = "orbe"
@@ -44,7 +44,7 @@ texto = [
 depende = ["altar"]
 tarefas = ["item neovitae:blood_orb_weak"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 50", "item minecraft:golden_carrot 8"]
+premios = ["xp 100", "item neovitae:rune_blank 3"]
 
 [[q]]
 nome = "sangrar"
@@ -61,7 +61,7 @@ texto = [
 ]
 depende = ["orbe"]
 tarefas = ["marcar Enchi a minha Alma com o orbe no altar"]
-premios = ["xp 40", "item minecraft:bread 32"]
+premios = ["xp 80", "item neovitae:rune_blank 4"]
 
 [[q]]
 nome = "tabula_rasa"
@@ -78,7 +78,7 @@ texto = [
 depende = ["orbe"]
 tarefas = ["item neovitae:tabula_rasa 4"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 50", "item minecraft:deepslate 32"]
+premios = ["xp 100", "item neovitae:tabula_rasa 8"]
 
 [[q]]
 nome = "runas"
@@ -96,7 +96,7 @@ texto = [
 depende = ["tabula_rasa"]
 tarefas = ["item neovitae:rune_blank 8"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:redstone_block 2", "trouxa"]
+premios = ["xp 150", "item neovitae:rune_blank 8", "sorteio neovitae_1"]
 
 [[q]]
 nome = "runas_uteis"
@@ -115,7 +115,7 @@ texto = [
 depende = ["tabula_robusta"]
 tarefas = ["item neovitae:rune_speed", "item neovitae:rune_sacrifice_self"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:sugar 16"]
+premios = ["xp 150", "item neovitae:rune_capacity 4"]
 
 [[q]]
 nome = "orbe_discipulo"
@@ -132,7 +132,7 @@ texto = [
 depende = ["runas"]
 tarefas = ["item neovitae:blood_orb_apprentice"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:golden_apple 2"]
+premios = ["xp 150", "item neovitae:rune_capacity 3"]
 
 [[q]]
 nome = "tabula_robusta"
@@ -147,7 +147,7 @@ texto = [
 depende = ["orbe_discipulo"]
 tarefas = ["item neovitae:tabula_robur 8"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:obsidian 16"]
+premios = ["xp 150", "item neovitae:rune_dislocation 2"]
 
 [[q]]
 nome = "nivel_dois"
@@ -165,7 +165,7 @@ texto = [
 depende = ["tabula_robusta"]
 tarefas = ["item neovitae:blood_orb_magician"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 125", "item minecraft:gold_block", "bolsa"]
+premios = ["xp 250", "item neovitae:tabula_vitae 4", "sorteio neovitae_1"]
 
 # ─── Selos e bancada ─────────────────────────────────────────────────────────
 
@@ -184,7 +184,7 @@ texto = [
 depende = ["tabula_rasa"]
 tarefas = ["item neovitae:tabula_vitae"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 50", "item minecraft:redstone 16"]
+premios = ["xp 100", "item neovitae:tabula_vitae 6"]
 
 [[q]]
 nome = "escriba"
@@ -200,7 +200,7 @@ texto = [
 ]
 depende = ["tabula_da_vida"]
 tarefas = ["item neovitae:arcane_scribe_tool"]
-premios = ["xp 50", "item minecraft:bone_meal 16"]
+premios = ["xp 100", "item neovitae:air_scribe_tool"]
 
 [[q]]
 nome = "selo_divinacao"
@@ -215,7 +215,7 @@ texto = [
 depende = ["escriba"]
 tarefas = ["item neovitae:sigil_divination"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 50", "item minecraft:glowstone_dust 16"]
+premios = ["xp 100", "item neovitae:tabula_robur 8"]
 
 [[q]]
 nome = "selo_agua"
@@ -233,7 +233,7 @@ texto = [
 depende = ["selo_divinacao"]
 tarefas = ["item neovitae:sigil_water"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 60", "item minecraft:sponge"]
+premios = ["xp 120", "item neovitae:sigil_lava"]
 
 # ─── Espírito ────────────────────────────────────────────────────────────────
 
@@ -249,7 +249,7 @@ texto = [
 ]
 depende = ["tabula_da_vida"]
 tarefas = ["item neovitae:throwing_dagger", "avanco neovitae:neovitae/spiritus | Colher Espírito"]
-premios = ["xp 60", "item minecraft:iron_ingot 16"]
+premios = ["xp 120", "item neovitae:throwing_dagger 16"]
 
 [[q]]
 nome = "forja_do_inferno"
@@ -265,7 +265,7 @@ texto = [
 depende = ["adaga"]
 tarefas = ["item neovitae:hellfire_forge"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 60", "item minecraft:iron_block"]
+premios = ["xp 120", "item neovitae:raw_spiritus 8"]
 
 [[q]]
 nome = "gema_espirito"
@@ -280,7 +280,7 @@ texto = [
 depende = ["forja_do_inferno"]
 tarefas = ["item neovitae:spiritus_gem_petty"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 60", "item minecraft:lapis_block 2"]
+premios = ["xp 120", "item neovitae:spiritus_gem_lesser"]
 
 [[q]]
 nome = "espada_senciente"
@@ -297,7 +297,7 @@ texto = [
 depende = ["gema_espirito"]
 tarefas = ["item neovitae:sentient_sword"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item minecraft:experience_bottle 8", "trouxa"]
+premios = ["xp 200", "item neovitae:spiritus_gem_lesser", "sorteio neovitae_1"]
 
 # ─── Rituais ─────────────────────────────────────────────────────────────────
 
@@ -314,7 +314,7 @@ texto = [
 depende = ["nivel_dois"]
 tarefas = ["item neovitae:ritual_stone 8", "item neovitae:master_ritual_stone"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item minecraft:obsidian 32"]
+premios = ["xp 200", "item neovitae:ritual_stone 8"]
 
 [[q]]
 nome = "cristal_ativacao"
@@ -329,7 +329,7 @@ texto = [
 depende = ["nivel_dois"]
 tarefas = ["item neovitae:activation_crystal_weak"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item minecraft:lava_bucket"]
+premios = ["xp 200", "item neovitae:ritual_stone 8"]
 
 [[q]]
 nome = "adivinhador"
@@ -346,7 +346,7 @@ texto = [
 depende = ["pedras_de_ritual"]
 tarefas = ["item neovitae:ritual_diviner"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item minecraft:diamond 2"]
+premios = ["xp 200", "item neovitae:ritual_stone 12"]
 
 [[q]]
 nome = "primeiro_ritual"
@@ -366,7 +366,7 @@ texto = [
 ]
 depende = ["cristal_ativacao", "adivinhador"]
 tarefas = ["avanco neovitae:neovitae/first_ritual | Acordar um ritual"]
-premios = ["xp 150", "item tensura:medium_quality_magic_crystal 2", "dadiva"]
+premios = ["xp 300", "item neovitae:activation_crystal_weak", "sorteio neovitae_2"]
 
 # ─── Gemas sombrias (EvilCraft) ──────────────────────────────────────────────
 
@@ -385,7 +385,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item evilcraft:dark_gem 16"]
-premios = ["xp 50", "item minecraft:iron_pickaxe"]
+premios = ["xp 100", "item evilcraft:dark_gem 8"]
 
 [[q]]
 nome = "livro_das_trevas"
@@ -402,7 +402,7 @@ texto = [
 ]
 depende = ["gema_sombria"]
 tarefas = ["avanco evilcraft:evil_source | Conseguir as Origens da Escuridão"]
-premios = ["xp 60", "item minecraft:book 4"]
+premios = ["xp 120", "item evilcraft:hardened_blood_shard 12"]
 
 [[q]]
 nome = "extrator"
@@ -418,7 +418,7 @@ texto = [
 ]
 depende = ["gema_sombria"]
 tarefas = ["item evilcraft:blood_extractor"]
-premios = ["xp 60", "item minecraft:iron_ingot 16"]
+premios = ["xp 120", "item evilcraft:dark_gem 12"]
 
 [[q]]
 nome = "tanque"
@@ -432,7 +432,7 @@ texto = [
 ]
 depende = ["extrator"]
 tarefas = ["item evilcraft:dark_tank 2"]
-premios = ["xp 50", "item minecraft:glass 16"]
+premios = ["xp 100", "item evilcraft:dark_gem 12"]
 
 [[q]]
 nome = "gema_de_poder"
@@ -449,7 +449,7 @@ texto = [
 depende = ["extrator"]
 tarefas = ["item evilcraft:dark_power_gem"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item evilcraft:dark_gem 4"]
+premios = ["xp 150", "item evilcraft:blood_infusion_core"]
 
 [[q]]
 nome = "fragmentos"
@@ -466,7 +466,7 @@ texto = [
 depende = ["gema_de_poder"]
 tarefas = ["item evilcraft:hardened_blood_shard 8"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:flint_and_steel"]
+premios = ["xp 150", "item evilcraft:hardened_blood_shard 16"]
 
 [[q]]
 nome = "infusor"
@@ -484,7 +484,7 @@ texto = [
 depende = ["fragmentos"]
 tarefas = ["item evilcraft:blood_infuser"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 125", "item evilcraft:dark_gem 8", "bolsa"]
+premios = ["xp 250", "item evilcraft:dark_power_gem 3", "sorteio evilcraft"]
 
 [[q]]
 nome = "arvore_morta"
@@ -500,7 +500,7 @@ texto = [
 depende = ["infusor"]
 tarefas = ["item evilcraft:undead_sapling", "item evilcraft:dark_stick 2"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 75", "item minecraft:bone_meal 32"]
+premios = ["xp 150", "item evilcraft:undead_sapling 3"]
 
 [[q]]
 nome = "pedestal"
@@ -517,7 +517,7 @@ texto = [
 ]
 depende = ["infusor", "tanque"]
 tarefas = ["item evilcraft:sanguinary_pedestal_0", "item evilcraft:spiked_plate"]
-premios = ["xp 75", "item minecraft:hopper 2"]
+premios = ["xp 150", "item evilcraft:spiked_plate 3"]
 
 [[q]]
 nome = "vinganca"
@@ -532,7 +532,7 @@ texto = [
 ]
 depende = ["gema_sombria"]
 tarefas = ["item evilcraft:vengeance_ring"]
-premios = ["xp 60", "item evilcraft:dark_gem_crushed 4"]
+premios = ["xp 120", "item evilcraft:vengeance_essence 4"]
 
 [[q]]
 nome = "caixa_eterna"
@@ -547,4 +547,4 @@ texto = [
 ]
 depende = ["vinganca", "infusor"]
 tarefas = ["avanco evilcraft:closure | Prender um espírito"]
-premios = ["xp 125", "item minecraft:ender_pearl 4", "trouxa"]
+premios = ["xp 250", "item evilcraft:garmonbozia 2", "sorteio evilcraft"]

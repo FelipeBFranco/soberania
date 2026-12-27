@@ -1,0 +1,64 @@
+{
+	icon: {
+		id: "mysticalagriculture:supremium_essence"
+	}
+	id: "7A00000000720000"
+	loot_size: 1
+	order_index: 123
+	rewards: [
+		{ id: "7A00000000720001", item: { count: 1, id: "mysticalagriculture:awakened_draconium_seeds" }, weight: 1.0f }
+		{ id: "7A00000000720002", item: { count: 1, id: "mysticalagriculture:blaze_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720003", item: { count: 1, id: "mysticalagriculture:blazing_crystal_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720004", item: { count: 1, id: "mysticalagriculture:breeze_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720005", item: { count: 1, id: "mysticalagriculture:compressed_iron_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720006", item: { count: 1, id: "mysticalagriculture:constantan_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720007", item: { count: 1, id: "mysticalagriculture:cyanite_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720008", item: { count: 1, id: "mysticalagriculture:dark_steel_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720009", item: { count: 1, id: "mysticalagriculture:diamond_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072000A", item: { count: 1, id: "mysticalagriculture:draconium_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072000B", item: { count: 1, id: "mysticalagriculture:dragon_egg_seeds" }, weight: 1.0f }
+		{ id: "7A0000000072000C", item: { count: 1, id: "mysticalagriculture:electrum_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072000D", item: { count: 1, id: "mysticalagriculture:emerald_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072000E", item: { count: 1, id: "mysticalagriculture:end_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072000F", item: { count: 1, id: "mysticalagriculture:end_steel_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720010", item: { count: 1, id: "mysticalagriculture:enderman_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720011", item: { count: 1, id: "mysticalagriculture:energetic_alloy_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720012", item: { count: 1, id: "mysticalagriculture:energized_steel_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720013", item: { count: 1, id: "mysticalagriculture:experience_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720014", item: { count: 1, id: "mysticalagriculture:fiery_ingot_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720015", item: { count: 1, id: "mysticalagriculture:fluix_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720016", item: { count: 1, id: "mysticalagriculture:fluorite_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720017", item: { count: 1, id: "mysticalagriculture:ghast_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720018", item: { count: 1, id: "mysticalagriculture:gold_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720019", item: { count: 1, id: "mysticalagriculture:hop_graphite_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072001A", item: { count: 1, id: "mysticalagriculture:invar_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072001B", item: { count: 1, id: "mysticalagriculture:iridium_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072001C", item: { count: 1, id: "mysticalagriculture:knightmetal_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072001D", item: { count: 1, id: "mysticalagriculture:lapis_lazuli_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072001E", item: { count: 1, id: "mysticalagriculture:nether_star_seeds" }, weight: 1.0f }
+		{ id: "7A0000000072001F", item: { count: 1, id: "mysticalagriculture:netherite_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720020", item: { count: 1, id: "mysticalagriculture:nickel_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720021", item: { count: 1, id: "mysticalagriculture:niotic_crystal_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720022", item: { count: 1, id: "mysticalagriculture:nitro_crystal_seeds" }, weight: 1.0f }
+		{ id: "7A00000000720023", item: { count: 1, id: "mysticalagriculture:osmium_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720024", item: { count: 1, id: "mysticalagriculture:peridot_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720025", item: { count: 1, id: "mysticalagriculture:platinum_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720026", item: { count: 1, id: "mysticalagriculture:pulsating_alloy_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720027", item: { count: 1, id: "mysticalagriculture:refined_glowstone_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720028", item: { count: 1, id: "mysticalagriculture:refined_obsidian_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720029", item: { count: 1, id: "mysticalagriculture:rock_crystal_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072002A", item: { count: 1, id: "mysticalagriculture:ruby_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072002B", item: { count: 1, id: "mysticalagriculture:sapphire_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072002C", item: { count: 1, id: "mysticalagriculture:soularium_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072002D", item: { count: 1, id: "mysticalagriculture:soulium_seeds" }, weight: 5.0f }
+		{ id: "7A0000000072002E", item: { count: 1, id: "mysticalagriculture:spirited_crystal_seeds" }, weight: 3.0f }
+		{ id: "7A0000000072002F", item: { count: 1, id: "mysticalagriculture:starmetal_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720030", item: { count: 1, id: "mysticalagriculture:steel_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720031", item: { count: 1, id: "mysticalagriculture:uraninite_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720032", item: { count: 1, id: "mysticalagriculture:uranium_seeds" }, weight: 5.0f }
+		{ id: "7A00000000720033", item: { count: 1, id: "mysticalagriculture:vibrant_alloy_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720034", item: { count: 1, id: "mysticalagriculture:wither_skeleton_seeds" }, weight: 3.0f }
+		{ id: "7A00000000720035", item: { count: 1, id: "mysticalagriculture:yellorium_seeds" }, weight: 3.0f }
+	]
+	title: "Uma semente das altas"
+}

@@ -23,7 +23,7 @@ texto = [
 ]
 depende = ["era0:primeiro_poder"]
 tarefas = ["marcar Vou olhar as barras"]
-premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+premios = ["xp 30", "item tensura:low_potion 6"]
 
 [[q]]
 nome = "morrer_custa"
@@ -40,7 +40,7 @@ texto = [
 ]
 depende = ["duas_energias"]
 tarefas = ["marcar Entendi o preço"]
-premios = ["xp 15", "item minecraft:golden_apple"]
+premios = ["xp 30", "item tensura:high_potion 2"]
 
 [[q]]
 nome = "poco_vazio"
@@ -55,7 +55,7 @@ texto = [
 ]
 depende = ["morrer_custa"]
 tarefas = ["marcar Certo, lá fora então"]
-premios = ["xp 15", "item minecraft:arrow 32"]
+premios = ["xp 30", "item tensura:magic_bottle 6"]
 
 # ── Ranks: a espinha, vale para qualquer raça ──
 [[q]]
@@ -70,7 +70,7 @@ texto = [
 ]
 depende = ["era0:primeiro_poder"]
 tarefas = ["avanco tensura:empowerment"]
-premios = ["xp 15", "item minecraft:cooked_beef 12"]
+premios = ["xp 30", "item tensura:low_quality_magic_crystal 8"]
 
 [[q]]
 nome = "rank_d"
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["primeiro_abate"]
 tarefas = ["avanco tensura:d_rank"]
-premios = ["xp 25", "item tensura:low_quality_magic_crystal 6"]
+premios = ["xp 50", "item tensura:high_potion 3"]
 
 [[q]]
 nome = "rank_c"
@@ -98,7 +98,7 @@ texto = [
 ]
 depende = ["rank_d"]
 tarefas = ["avanco tensura:c_rank"]
-premios = ["xp 40", "item tensura:medium_quality_magic_crystal 2"]
+premios = ["xp 80", "item tensura:medium_quality_magic_crystal 6"]
 
 [[q]]
 nome = "rank_b"
@@ -114,7 +114,7 @@ texto = [
 ]
 depende = ["rank_c"]
 tarefas = ["avanco tensura:b_rank"]
-premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6", "trouxa"]
+premios = ["xp 120", "item tensura:high_potion 6", "sorteio tensura_1"]
 
 [[q]]
 nome = "rank_a"
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["rank_b"]
 tarefas = ["avanco tensura:a_rank"]
-premios = ["xp 100", "item tensura:high_quality_magic_crystal 3", "bolsa"]
+premios = ["xp 200", "item tensura:full_potion 2", "sorteio tensura_2"]
 
 # ── Presas, da mais mansa à menos ──
 [[q]]
@@ -145,7 +145,7 @@ texto = [
 ]
 depende = ["primeiro_abate"]
 tarefas = ["avanco tensura:getcha_better_leathers"]
-premios = ["xp 25", "item minecraft:leather 8"]
+premios = ["xp 50", "item tensura:monster_leather_d 12"]
 
 [[q]]
 nome = "coelho"
@@ -163,7 +163,7 @@ texto = [
 ]
 depende = ["couro", "rank_d"]
 tarefas = ["mata tensura:horned_rabbit 2"]
-premios = ["xp 30", "item tensura:monster_leather_c 2"]
+premios = ["xp 60", "item tensura:monster_leather_c 6"]
 
 [[q]]
 nome = "morcego"
@@ -178,7 +178,7 @@ texto = [
 ]
 depende = ["couro", "rank_d"]
 tarefas = ["avanco tensura:ripoff_elytra"]
-premios = ["xp 30", "item tensura:monster_leather_c"]
+premios = ["xp 60", "item minecraft:firework_rocket 32"]
 
 [[q]]
 nome = "formiga"
@@ -195,7 +195,7 @@ texto = [
 ]
 depende = ["rank_c", "couro"]
 tarefas = ["avanco tensura:vigilant"]
-premios = ["xp 40", "item tensura:medium_quality_magic_crystal 2"]
+premios = ["xp 80", "item tensura:low_magisteel_ingot 6"]
 
 [[q]]
 nome = "aranha"
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["rank_c", "couro"]
 tarefas = ["avanco tensura:arachnophobic"]
-premios = ["xp 40", "item minecraft:milk_bucket"]
+premios = ["xp 80", "item tensura:steel_thread 8"]
 
 [[q]]
 nome = "cavaleira"
@@ -226,7 +226,7 @@ texto = [
 ]
 depende = ["rank_b", "aranha"]
 tarefas = ["avanco tensura:goodnight_spider"]
-premios = ["xp 75", "item tensura:high_quality_magic_crystal", "trouxa"]
+premios = ["xp 150", "item tensura:monster_leather_b 6", "opcoes esquemas"]
 
 [[q]]
 nome = "tigre"
@@ -243,4 +243,4 @@ texto = [
 ]
 depende = ["rank_b", "coelho"]
 tarefas = ["mata tensura:blade_tiger"]
-premios = ["xp 75", "item tensura:monster_leather_a", "trouxa"]
+premios = ["xp 150", "item tensura:monster_leather_b 8", "sorteio tensura_2"]

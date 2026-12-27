@@ -1,0 +1,20 @@
+{
+	icon: {
+		id: "immersiveengineering:bullet_casull"
+	}
+	id: "7A00000000150000"
+	loot_size: 1
+	order_index: 30
+	rewards: [
+		{ id: "7A00000000150001", item: { count: 16, id: "immersiveengineering:bullet_he" }, weight: 8.0f }
+		{ id: "7A00000000150002", item: { count: 16, id: "immersiveengineering:bullet_dragons_breath" }, weight: 8.0f }
+		{ id: "7A00000000150003", item: { count: 24, id: "immersiveengineering:bullet_silver" }, weight: 8.0f }
+		{ id: "7A00000000150004", item: { count: 6, id: "immersiveengineering:bullet_wolfpack" }, weight: 4.0f }
+		{ id: "7A00000000150005", item: { count: 8, id: "immersiveengineering:bullet_homing" }, weight: 4.0f }
+		{ id: "7A00000000150006", item: { count: 48, id: "immersiveengineering:bullet_casull" }, weight: 8.0f }
+		{ id: "7A00000000150007", item: { count: 1, id: "immersiveengineering:toolupgrade_revolver_magazine" }, weight: 4.0f }
+		{ id: "7A00000000150008", item: { count: 1, id: "immersiveengineering:toolupgrade_revolver_electro" }, weight: 2.0f }
+		{ id: "7A00000000150009", item: { count: 1, id: "immersiveengineering:toolupgrade_revolver_bayonet" }, weight: 3.0f }
+	]
+	title: "Cinto de munição"
+}

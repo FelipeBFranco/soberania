@@ -43,11 +43,11 @@
 				{
 					id: "3800000003001001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "3800000003001002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 10, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -77,17 +77,17 @@
 				{
 					id: "3800000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "3800000003002002"
-					item: { count: 64, id: "minecraft:arrow" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3800000003002003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631992320L
 					type: "random"
 				}
 			]
@@ -128,7 +128,7 @@
 				{
 					id: "3800000003003001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "3800000003003002"
@@ -163,17 +163,17 @@
 				{
 					id: "3800000003004001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "3800000003004002"
-					item: { count: 32, id: "minecraft:slime_ball" }
+					item: { count: 1, id: "tensura:slime_core" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3800000003004003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -202,16 +202,16 @@
 				{
 					id: "3800000003005001"
 					type: "xp"
-					xp: 75
-				}
-				{
-					id: "3800000003005002"
-					item: { count: 16, id: "minecraft:slime_block" }
-					type: "item"
+					xp: 150
 				}
 				{
 					id: "3800000003005003"
 					item: { count: 1, id: "tensura:slime_core" }
+					type: "item"
+				}
+				{
+					id: "3800000003005002"
+					item: { count: 24, id: "tensura:slime_chunk" }
 					type: "item"
 				}
 			]
@@ -247,17 +247,17 @@
 				{
 					id: "3800000003006001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "3800000003006002"
-					item: { count: 32, id: "minecraft:cooked_porkchop" }
+					item: { count: 8, id: "tensura:high_magisteel_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3800000003006003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -288,7 +288,7 @@
 				{
 					id: "3800000003007001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "3800000003007002"
@@ -327,18 +327,18 @@
 				{
 					id: "3800000003008001"
 					type: "xp"
-					xp: 250
-				}
-				{
-					id: "3800000003008002"
-					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
-					type: "item"
+					xp: 500
 				}
 				{
 					exclude_from_claim_all: true
-					id: "3800000003008003"
-					table_id: 720575940379279604L
+					id: "3800000003008002"
+					table_id: 8791026472632123392L
 					type: "random"
+				}
+				{
+					id: "3800000003008003"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -368,7 +368,7 @@
 				{
 					id: "3800000003009001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "3800000003009002"
@@ -378,7 +378,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3800000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -412,7 +412,7 @@
 				{
 					id: "380000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "380000000300A002"
@@ -421,7 +421,7 @@
 				}
 				{
 					id: "380000000300A003"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 			]
@@ -453,17 +453,17 @@
 				{
 					id: "380000000300B001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "380000000300B002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "tensura:pure_magisteel_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "380000000300B003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -494,18 +494,18 @@
 				{
 					id: "380000000300C001"
 					type: "xp"
-					xp: 250
-				}
-				{
-					id: "380000000300C002"
-					item: { count: 1, id: "tensura:element_core_fire" }
-					type: "item"
+					xp: 500
 				}
 				{
 					exclude_from_claim_all: true
-					id: "380000000300C003"
-					table_id: 720575940379279604L
+					id: "380000000300C002"
+					table_id: 8791026472632123392L
 					type: "random"
+				}
+				{
+					id: "380000000300C003"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -535,17 +535,17 @@
 				{
 					id: "380000000300D001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "380000000300D002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 48, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "380000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]

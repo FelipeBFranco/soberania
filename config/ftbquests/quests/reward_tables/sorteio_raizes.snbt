@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "rootsclassic:old_root"
+	}
+	id: "7A00000000470000"
+	loot_size: 1
+	order_index: 80
+	rewards: [
+		{ id: "7A00000000470001", item: { count: 6, id: "rootsclassic:blackcurrant" }, weight: 1.0f }
+		{ id: "7A00000000470002", item: { count: 6, id: "rootsclassic:dragons_eye" }, weight: 1.0f }
+		{ id: "7A00000000470003", item: { count: 6, id: "rootsclassic:elderberry" }, weight: 1.0f }
+		{ id: "7A00000000470004", item: { count: 6, id: "rootsclassic:flare_orchid" }, weight: 1.0f }
+		{ id: "7A00000000470005", item: { count: 6, id: "rootsclassic:infernal_bulb" }, weight: 1.0f }
+		{ id: "7A00000000470006", item: { count: 6, id: "rootsclassic:midnight_bloom" }, weight: 1.0f }
+		{ id: "7A00000000470007", item: { count: 6, id: "rootsclassic:nightshade" }, weight: 1.0f }
+		{ id: "7A00000000470008", item: { count: 6, id: "rootsclassic:radiant_daisy" }, weight: 1.0f }
+		{ id: "7A00000000470009", item: { count: 4, id: "rootsclassic:attuned_standing_stone" }, weight: 4.0f }
+		{ id: "7A0000000047000A", item: { count: 6, id: "rootsclassic:mutating_powder" }, weight: 4.0f }
+		{ id: "7A0000000047000B", item: { count: 1, id: "rootsclassic:crystal_staff" }, weight: 2.0f }
+		{ id: "7A0000000047000C", item: { count: 1, id: "rootsclassic:living_pickaxe" }, weight: 2.0f }
+		{ id: "7A0000000047000D", item: { count: 2, id: "rootsclassic:charged_runic_focus" }, weight: 3.0f }
+		{ id: "7A0000000047000E", item: { count: 1, id: "rootsclassic:sylvan_robe" }, weight: 1.0f }
+	]
+	title: "Cesto de raízes"
+}

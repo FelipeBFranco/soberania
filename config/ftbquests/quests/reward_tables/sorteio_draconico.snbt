@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "draconicevolution:draconium_ingot"
+	}
+	id: "7A000000002D0000"
+	loot_size: 1
+	order_index: 54
+	rewards: [
+		{ id: "7A000000002D0001", item: { count: 24, id: "draconicevolution:draconium_ingot" }, weight: 10.0f }
+		{ id: "7A000000002D0002", item: { count: 4, id: "draconicevolution:draconium_core" }, weight: 8.0f }
+		{ id: "7A000000002D0003", item: { count: 2, id: "draconicevolution:wyvern_core" }, weight: 6.0f }
+		{ id: "7A000000002D0004", item: { count: 2, id: "draconicevolution:awakened_draconium_ingot" }, weight: 4.0f }
+		{ id: "7A000000002D0005", item: { count: 1, id: "draconicevolution:dragon_heart" }, weight: 2.0f }
+		{ id: "7A000000002D0006", item: { count: 1, id: "draconicevolution:item_wyvern_speed" }, weight: 3.0f }
+		{ id: "7A000000002D0007", item: { count: 1, id: "draconicevolution:item_wyvern_flight" }, weight: 3.0f }
+		{ id: "7A000000002D0008", item: { count: 1, id: "draconicevolution:item_wyvern_damage" }, weight: 4.0f }
+		{ id: "7A000000002D0009", item: { count: 1, id: "draconicevolution:item_wyvern_undying" }, weight: 1.0f }
+		{ id: "7A000000002D000A", item: { count: 1, id: "draconicevolution:dislocator" }, weight: 4.0f }
+		{ id: "7A000000002D000B", item: { count: 1, id: "draconicevolution:energy_core_stabilizer" }, weight: 3.0f }
+	]
+	title: "Pó de dragão"
+}

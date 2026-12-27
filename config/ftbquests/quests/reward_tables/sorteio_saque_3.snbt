@@ -1,0 +1,42 @@
+{
+	icon: {
+		id: "minecraft:netherite_ingot"
+	}
+	id: "7A00000000620000"
+	loot_size: 1
+	order_index: 107
+	rewards: [
+		{ id: "7A00000000620001", item: { count: 4, id: "minecraft:netherite_ingot" }, weight: 8.0f }
+		{ id: "7A00000000620002", item: { count: 5, id: "minecraft:diamond_block" }, weight: 8.0f }
+		{ id: "7A00000000620003", item: { count: 3, id: "minecraft:enchanted_golden_apple" }, weight: 7.0f }
+		{ id: "7A00000000620004", item: { count: 1, id: "minecraft:elytra" }, weight: 4.0f }
+		{ id: "7A00000000620005", item: { count: 1, id: "minecraft:nether_star" }, weight: 5.0f }
+		{ id: "7A00000000620006", item: { count: 5, id: "tensura:gold_coin" }, weight: 7.0f }
+		{ id: "7A00000000620007", item: { count: 4, id: "tensura:pure_magisteel_ingot" }, weight: 6.0f }
+		{ id: "7A00000000620008", item: { count: 10, id: "apotheosis:arcane_sands" }, weight: 5.0f }
+		{ id: "7A00000000620009", item: { count: 1, id: "minecraft:beacon" }, weight: 2.0f }
+		{ id: "7A0000000062000A", item: { count: 2, id: "minecraft:shulker_box" }, weight: 5.0f }
+		{ id: "7A0000000062000B", item: { components: { "apotheosis:gem": "apotheosis:core/ballast", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062000C", item: { components: { "apotheosis:gem": "apotheosis:core/brawlers", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062000D", item: { components: { "apotheosis:gem": "apotheosis:core/breach", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062000E", item: { components: { "apotheosis:gem": "apotheosis:core/combatant", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062000F", item: { components: { "apotheosis:gem": "apotheosis:core/guardian", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620010", item: { components: { "apotheosis:gem": "apotheosis:core/lightning", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620011", item: { components: { "apotheosis:gem": "apotheosis:core/lunar", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620012", item: { components: { "apotheosis:gem": "apotheosis:core/samurai", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620013", item: { components: { "apotheosis:gem": "apotheosis:core/slipstream", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620014", item: { components: { "apotheosis:gem": "apotheosis:core/solar", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620015", item: { components: { "apotheosis:gem": "apotheosis:core/splendor", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620016", item: { components: { "apotheosis:gem": "apotheosis:core/tyrannical", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620017", item: { components: { "apotheosis:gem": "apotheosis:core/warlord", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620018", item: { components: { "apotheosis:gem": "apotheosis:overworld/earth", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000620019", item: { components: { "apotheosis:gem": "apotheosis:overworld/royalty", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001A", item: { components: { "apotheosis:gem": "apotheosis:the_end/endersurge", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001B", item: { components: { "apotheosis:gem": "apotheosis:the_end/mageslayer", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001C", item: { components: { "apotheosis:gem": "apotheosis:the_nether/blood_lord", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001D", item: { components: { "apotheosis:gem": "apotheosis:the_nether/inferno", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001E", item: { components: { "apotheosis:gem": "apotheosis:twilight/forest", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000062001F", item: { components: { "apotheosis:gem": "apotheosis:twilight/queen", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+	]
+	title: "Baú de fortaleza"
+}

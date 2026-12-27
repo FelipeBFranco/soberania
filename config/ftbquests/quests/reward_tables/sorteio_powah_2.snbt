@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "powah:capacitor_nitro"
+	}
+	id: "7A00000000120000"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{ id: "7A00000000120001", item: { count: 8, id: "powah:crystal_niotic" }, weight: 10.0f }
+		{ id: "7A00000000120002", item: { count: 4, id: "powah:crystal_spirited" }, weight: 7.0f }
+		{ id: "7A00000000120003", item: { count: 1, id: "powah:crystal_nitro" }, weight: 3.0f }
+		{ id: "7A00000000120004", item: { count: 3, id: "powah:capacitor_blazing" }, weight: 8.0f }
+		{ id: "7A00000000120005", item: { count: 2, id: "powah:capacitor_niotic" }, weight: 6.0f }
+		{ id: "7A00000000120006", item: { count: 1, id: "powah:energy_cell_blazing" }, weight: 5.0f }
+		{ id: "7A00000000120007", item: { count: 1, id: "powah:energy_cell_niotic" }, weight: 3.0f }
+		{ id: "7A00000000120008", item: { count: 2, id: "powah:solar_panel_blazing" }, weight: 5.0f }
+		{ id: "7A00000000120009", item: { count: 48, id: "powah:uraninite" }, weight: 7.0f }
+		{ id: "7A0000000012000A", item: { count: 1, id: "powah:battery_niotic" }, weight: 4.0f }
+		{ id: "7A0000000012000B", item: { count: 6, id: "fluxnetworks:flux_core" }, weight: 5.0f }
+	]
+	title: "Energia pesada"
+}

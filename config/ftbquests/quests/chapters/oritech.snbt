@@ -41,11 +41,11 @@
 				{
 					id: "4800000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4800000003001002"
-					item: { count: 32, id: "minecraft:copper_ingot" }
+					item: { count: 4, id: "oritech:magnetic_coil" }
 					type: "item"
 				}
 			]
@@ -82,11 +82,11 @@
 				{
 					id: "4800000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4800000003002002"
-					item: { count: 64, id: "minecraft:coal" }
+					item: { count: 16, id: "oritech:energy_pipe" }
 					type: "item"
 				}
 			]
@@ -114,11 +114,11 @@
 				{
 					id: "4800000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4800000003003002"
-					item: { count: 32, id: "minecraft:raw_iron" }
+					item: { count: 16, id: "oritech:nickel_ingot" }
 					type: "item"
 				}
 			]
@@ -146,11 +146,11 @@
 				{
 					id: "4800000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4800000003004002"
-					item: { count: 64, id: "minecraft:oak_planks" }
+					item: { count: 12, id: "oritech:electrum_ingot" }
 					type: "item"
 				}
 			]
@@ -179,17 +179,17 @@
 				{
 					id: "4800000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4800000003005002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 2, id: "oritech:machine_core_2" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629174272L
 					type: "random"
 				}
 			]
@@ -220,11 +220,11 @@
 				{
 					id: "4800000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4800000003006002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 12, id: "oritech:adamant_ingot" }
 					type: "item"
 				}
 			]
@@ -259,11 +259,11 @@
 				{
 					id: "4800000003007001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4800000003007002"
-					item: { count: 8, id: "minecraft:coal_block" }
+					item: { count: 16, id: "oritech:carbon_fibre_strands" }
 					type: "item"
 				}
 			]
@@ -297,17 +297,17 @@
 				{
 					id: "4800000003008001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4800000003008002"
-					item: { count: 32, id: "minecraft:raw_gold" }
+					item: { count: 2, id: "oritech:machine_yield_addon" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003008003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629174272L
 					type: "random"
 				}
 			]
@@ -338,11 +338,11 @@
 				{
 					id: "4800000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4800000003009002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "oritech:machine_extender" }
 					type: "item"
 				}
 			]
@@ -379,11 +379,11 @@
 				{
 					id: "480000000300A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "480000000300A002"
-					item: { count: 64, id: "minecraft:oak_log" }
+					item: { count: 2, id: "oritech:basic_battery" }
 					type: "item"
 				}
 			]
@@ -423,17 +423,17 @@
 				{
 					id: "480000000300B001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "480000000300B002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 1, id: "oritech:exo_jetpack" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "480000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629174272L
 					type: "random"
 				}
 			]
@@ -481,11 +481,11 @@
 				{
 					id: "480000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "480000000300C002"
-					item: { count: 16, id: "minecraft:oak_sapling" }
+					item: { count: 8, id: "oritech:biosteel_ingot" }
 					type: "item"
 				}
 			]
@@ -518,11 +518,11 @@
 				{
 					id: "480000000300D001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "480000000300D002"
-					item: { count: 4, id: "minecraft:iron_block" }
+					item: { count: 1, id: "oritech:machine_silk_touch_addon" }
 					type: "item"
 				}
 			]
@@ -561,17 +561,17 @@
 				{
 					id: "480000000300E001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "480000000300E002"
-					item: { count: 8, id: "minecraft:amethyst_block" }
+					item: { count: 12, id: "oritech:fluxite" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "480000000300E003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629174272L
 					type: "random"
 				}
 			]
@@ -608,17 +608,17 @@
 				{
 					id: "480000000300F001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "480000000300F002"
-					item: { count: 2, id: "minecraft:gold_block" }
+					item: { count: 8, id: "oritech:enderic_compound" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "480000000300F003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]
@@ -653,17 +653,17 @@
 				{
 					id: "4800000003010001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "4800000003010002"
-					item: { count: 16, id: "minecraft:raw_iron_block" }
+					item: { count: 1, id: "oritech:machine_hunter_addon" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003010003"
-					table_id: 720575940379279604L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]
@@ -694,17 +694,17 @@
 				{
 					id: "4800000003011001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4800000003011002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 1, id: "oritech:advanced_battery" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003011003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]
@@ -740,17 +740,17 @@
 				{
 					id: "4800000003012001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4800000003012002"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 4, id: "oritech:duratium_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003012003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]
@@ -782,17 +782,17 @@
 				{
 					id: "4800000003013001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "4800000003013002"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: { count: 8, id: "oritech:uranium_pellet" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003013003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]
@@ -835,17 +835,17 @@
 				{
 					id: "4800000003014001"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 				{
 					id: "4800000003014002"
-					item: { count: 1, id: "minecraft:nether_star" }
+					item: { count: 1, id: "oritech:overcharged_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4800000003014003"
-					table_id: 720575940379279604L
+					table_id: 8791026472629239808L
 					type: "random"
 				}
 			]

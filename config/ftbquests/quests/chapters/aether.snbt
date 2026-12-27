@@ -35,11 +35,11 @@
 				{
 					id: "5500000003001001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5500000003001002"
-					item: { count: 8, id: "minecraft:feather" }
+					item: { count: 32, id: "aether:ambrosium_shard" }
 					type: "item"
 				}
 			]
@@ -75,11 +75,11 @@
 				{
 					id: "5500000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5500000003002002"
-					item: { count: 16, id: "minecraft:string" }
+					item: { count: 2, id: "aether:golden_parachute" }
 					type: "item"
 				}
 			]
@@ -117,17 +117,17 @@
 				{
 					id: "5500000003003001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5500000003003002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 6, id: "aether:ambrosium_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5500000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632844288L
 					type: "random"
 				}
 			]
@@ -171,11 +171,11 @@
 				{
 					id: "5500000003004001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5500000003004002"
-					item: { count: 16, id: "minecraft:ice" }
+					item: { count: 1, id: "aether:ice_pendant" }
 					type: "item"
 				}
 			]
@@ -217,17 +217,17 @@
 				{
 					id: "5500000003005001"
 					type: "xp"
-					xp: 175
+					xp: 350
 				}
 				{
 					id: "5500000003005002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 6, id: "aether:enchanted_gravitite" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5500000003005003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632844288L
 					type: "random"
 				}
 			]
@@ -268,11 +268,11 @@
 				{
 					id: "5500000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5500000003006002"
-					item: { count: 1, id: "minecraft:saddle" }
+					item: { count: 1, id: "aether:golden_feather" }
 					type: "item"
 				}
 			]
@@ -305,17 +305,17 @@
 				{
 					id: "5500000003007001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5500000003007002"
-					item: { count: 4, id: "minecraft:hay_block" }
+					item: { count: 16, id: "aether:enchanted_berry" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5500000003007003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632844288L
 					type: "random"
 				}
 			]
@@ -359,17 +359,17 @@
 				{
 					id: "5500000003008001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5500000003008002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 1, id: "aether:golden_feather" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5500000003008003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632844288L
 					type: "random"
 				}
 			]
@@ -407,11 +407,11 @@
 				{
 					id: "5500000003009001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5500000003009002"
-					item: { count: 4, id: "minecraft:book" }
+					item: { count: 8, id: "aether:zanite_gemstone" }
 					type: "item"
 				}
 			]
@@ -447,17 +447,17 @@
 				{
 					id: "550000000300A001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "550000000300A002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 2, id: "aether:zanite_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "550000000300A003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632844288L
 					type: "random"
 				}
 			]
@@ -489,17 +489,17 @@
 				{
 					id: "550000000300B001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "550000000300B002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 8, id: "aether:healing_stone" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "550000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632909824L
 					type: "random"
 				}
 			]
@@ -531,17 +531,17 @@
 				{
 					id: "550000000300C001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "550000000300C002"
-					item: { count: 6, id: "minecraft:diamond" }
+					item: { count: 32, id: "aether:golden_amber" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "550000000300C003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632909824L
 					type: "random"
 				}
 			]
@@ -576,17 +576,17 @@
 				{
 					id: "550000000300D001"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 				{
 					id: "550000000300D002"
-					item: { count: 2, id: "minecraft:diamond_block" }
+					item: { count: 1, id: "aether:life_shard" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "550000000300D003"
-					table_id: 720575940379279604L
+					table_id: 8791026472632909824L
 					type: "random"
 				}
 			]
@@ -623,11 +623,11 @@
 				{
 					id: "550000000300E001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "550000000300E002"
-					item: { count: 16, id: "minecraft:white_wool" }
+					item: { count: 4, id: "aether:enchanted_gravitite" }
 					type: "item"
 				}
 			]

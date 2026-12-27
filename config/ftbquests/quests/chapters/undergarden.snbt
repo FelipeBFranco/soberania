@@ -41,11 +41,11 @@
 				{
 					id: "5600000003001001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5600000003001002"
-					item: { count: 64, id: "minecraft:torch" }
+					item: { count: 64, id: "undergarden:depthrock_pebble" }
 					type: "item"
 				}
 			]
@@ -87,11 +87,11 @@
 				{
 					id: "5600000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5600000003002002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 8, id: "undergarden:gloomgourd_pie" }
 					type: "item"
 				}
 			]
@@ -126,11 +126,11 @@
 				{
 					id: "5600000003003001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5600000003003002"
-					item: { count: 2, id: "minecraft:bucket" }
+					item: { count: 24, id: "undergarden:underbeans" }
 					type: "item"
 				}
 			]
@@ -166,17 +166,17 @@
 				{
 					id: "5600000003004001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5600000003004002"
-					item: { count: 32, id: "minecraft:coal" }
+					item: { count: 12, id: "undergarden:cloggrum_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5600000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633106432L
 					type: "random"
 				}
 			]
@@ -218,11 +218,11 @@
 				{
 					id: "5600000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5600000003005002"
-					item: { count: 8, id: "minecraft:emerald" }
+					item: { count: 12, id: "undergarden:regalium_crystal" }
 					type: "item"
 				}
 			]
@@ -256,11 +256,11 @@
 				{
 					id: "5600000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5600000003006002"
-					item: { count: 32, id: "minecraft:stick" }
+					item: { count: 6, id: "undergarden:utheric_shard" }
 					type: "item"
 				}
 			]
@@ -301,17 +301,17 @@
 				{
 					id: "5600000003007001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5600000003007002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 8, id: "undergarden:froststeel_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5600000003007003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633106432L
 					type: "random"
 				}
 			]
@@ -353,17 +353,17 @@
 				{
 					id: "5600000003008001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5600000003008002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 3, id: "undergarden:forgotten_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5600000003008003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633171968L
 					type: "random"
 				}
 			]
@@ -398,17 +398,17 @@
 				{
 					id: "5600000003009001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5600000003009002"
-					item: { count: 7, id: "minecraft:diamond" }
+					item: { count: 4, id: "undergarden:forgotten_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5600000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633171968L
 					type: "random"
 				}
 			]
@@ -450,17 +450,17 @@
 				{
 					id: "560000000300A001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "560000000300A002"
-					item: { count: 2, id: "minecraft:iron_block" }
+					item: { count: 12, id: "undergarden:regalium_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "560000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633106432L
 					type: "random"
 				}
 			]
@@ -496,17 +496,17 @@
 				{
 					id: "560000000300B001"
 					type: "xp"
-					xp: 175
+					xp: 350
 				}
 				{
 					id: "560000000300B002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 6, id: "undergarden:utherium_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "560000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633106432L
 					type: "random"
 				}
 			]
@@ -541,17 +541,17 @@
 				{
 					id: "560000000300C001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "560000000300C002"
-					item: { count: 4, id: "minecraft:honey_bottle" }
+					item: { count: 8, id: "undergarden:utherium_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "560000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633106432L
 					type: "random"
 				}
 			]
@@ -584,17 +584,17 @@
 				{
 					id: "560000000300D001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "560000000300D002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 4, id: "undergarden:rogdorium" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "560000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633171968L
 					type: "random"
 				}
 			]
@@ -627,17 +627,17 @@
 				{
 					id: "560000000300E001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "560000000300E002"
-					item: { count: 4, id: "minecraft:campfire" }
+					item: { count: 3, id: "undergarden:forgotten_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "560000000300E003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633171968L
 					type: "random"
 				}
 			]

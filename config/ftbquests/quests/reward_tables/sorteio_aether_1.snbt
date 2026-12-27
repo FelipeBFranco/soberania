@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "aether:ambrosium_shard"
+	}
+	id: "7A00000000560000"
+	loot_size: 1
+	order_index: 95
+	rewards: [
+		{ id: "7A00000000560001", item: { count: 16, id: "aether:zanite_gemstone" }, weight: 10.0f }
+		{ id: "7A00000000560002", item: { count: 8, id: "aether:ambrosium_block" }, weight: 7.0f }
+		{ id: "7A00000000560003", item: { count: 3, id: "aether:enchanted_gravitite" }, weight: 5.0f }
+		{ id: "7A00000000560004", item: { count: 32, id: "aether:golden_dart" }, weight: 5.0f }
+		{ id: "7A00000000560005", item: { count: 4, id: "aether:healing_stone" }, weight: 6.0f }
+		{ id: "7A00000000560006", item: { count: 2, id: "aether:golden_parachute" }, weight: 5.0f }
+		{ id: "7A00000000560007", item: { count: 1, id: "aether:zanite_ring" }, weight: 4.0f }
+		{ id: "7A00000000560008", item: { count: 1, id: "aether:iron_bubble" }, weight: 3.0f }
+		{ id: "7A00000000560009", item: { count: 1, id: "aether:ice_ring" }, weight: 3.0f }
+		{ id: "7A0000000056000A", item: { count: 6, id: "aether:blue_gummy_swet" }, weight: 4.0f }
+		{ id: "7A0000000056000B", item: { count: 24, id: "aether:golden_amber" }, weight: 5.0f }
+		{ id: "7A0000000056000C", item: { count: 16, id: "aether:enchanted_berry" }, weight: 4.0f }
+	]
+	title: "Baú das nuvens"
+}

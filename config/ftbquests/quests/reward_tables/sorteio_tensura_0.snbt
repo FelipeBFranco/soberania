@@ -1,0 +1,19 @@
+{
+	icon: {
+		id: "tensura:low_quality_magic_crystal"
+	}
+	id: "7A00000000480000"
+	loot_size: 1
+	order_index: 81
+	rewards: [
+		{ id: "7A00000000480001", item: { count: 12, id: "tensura:low_quality_magic_crystal" }, weight: 10.0f }
+		{ id: "7A00000000480002", item: { count: 4, id: "tensura:medium_quality_magic_crystal" }, weight: 6.0f }
+		{ id: "7A00000000480003", item: { count: 6, id: "tensura:low_potion" }, weight: 8.0f }
+		{ id: "7A00000000480004", item: { count: 2, id: "tensura:high_potion" }, weight: 5.0f }
+		{ id: "7A00000000480005", item: { count: 6, id: "tensura:magic_bottle" }, weight: 6.0f }
+		{ id: "7A00000000480006", item: { count: 12, id: "tensura:monster_leather_d" }, weight: 7.0f }
+		{ id: "7A00000000480007", item: { count: 4, id: "tensura:low_magisteel_ingot" }, weight: 4.0f }
+		{ id: "7A00000000480008", item: { count: 8, id: "tensura:silver_coin" }, weight: 6.0f }
+	]
+	title: "Trouxa do recém-nascido"
+}

@@ -47,11 +47,11 @@
 				{
 					id: "5400000003001001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5400000003001002"
-					item: { count: 16, id: "minecraft:paper" }
+					item: { count: 1, id: "twilightforest:magic_map_focus" }
 					type: "item"
 				}
 			]
@@ -83,11 +83,11 @@
 				{
 					id: "5400000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5400000003002002"
-					item: { count: 16, id: "minecraft:raw_iron" }
+					item: { count: 12, id: "twilightforest:ironwood_ingot" }
 					type: "item"
 				}
 			]
@@ -119,17 +119,17 @@
 				{
 					id: "5400000003003001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5400000003003002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 1, id: "twilightforest:ore_magnet" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -171,17 +171,17 @@
 				{
 					id: "5400000003004001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5400000003004002"
-					item: { count: 16, id: "minecraft:white_wool" }
+					item: { count: 1, id: "twilightforest:magic_beans" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -217,11 +217,11 @@
 				{
 					id: "5400000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5400000003005002"
-					item: { count: 16, id: "minecraft:leather" }
+					item: { count: 8, id: "twilightforest:naga_scale" }
 					type: "item"
 				}
 			]
@@ -256,17 +256,17 @@
 				{
 					id: "5400000003006001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5400000003006002"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 1, id: "twilightforest:charm_of_keeping_2" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -302,17 +302,17 @@
 				{
 					id: "5400000003007001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "5400000003007002"
-					item: { count: 2, id: "minecraft:mushroom_stew" }
+					item: { count: 16, id: "twilightforest:steeleaf_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003007003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -347,17 +347,17 @@
 				{
 					id: "5400000003008001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5400000003008002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 2, id: "twilightforest:maze_map_focus" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003008003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -392,17 +392,17 @@
 				{
 					id: "5400000003009001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "5400000003009002"
-					item: { count: 16, id: "minecraft:fire_charge" }
+					item: { count: 3, id: "twilightforest:fiery_blood" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -438,17 +438,17 @@
 				{
 					id: "540000000300A001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "540000000300A002"
-					item: { count: 4, id: "minecraft:iron_block" }
+					item: { count: 12, id: "twilightforest:knightmetal_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300A003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -488,17 +488,17 @@
 				{
 					id: "540000000300B001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "540000000300B002"
-					item: { count: 4, id: "minecraft:ghast_tear" }
+					item: { count: 8, id: "twilightforest:carminite" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300B003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -534,17 +534,17 @@
 				{
 					id: "540000000300C001"
 					type: "xp"
-					xp: 175
+					xp: 350
 				}
 				{
 					id: "540000000300C002"
-					item: { count: 16, id: "minecraft:packed_ice" }
+					item: { count: 12, id: "twilightforest:arctic_fur" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632975360L
 					type: "random"
 				}
 			]
@@ -577,17 +577,17 @@
 				{
 					id: "540000000300D001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "540000000300D002"
-					item: { count: 16, id: "minecraft:blue_ice" }
+					item: { count: 1, id: "twilightforest:charm_of_life_2" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -623,17 +623,17 @@
 				{
 					id: "540000000300E001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "540000000300E002"
-					item: { count: 1, id: "minecraft:diamond_block" }
+					item: { count: 8, id: "twilightforest:fiery_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300E003"
-					table_id: 720575940379279604L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -666,17 +666,17 @@
 				{
 					id: "540000000300F001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "540000000300F002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 1, id: "twilightforest:charm_of_keeping_3" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "540000000300F003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]
@@ -716,17 +716,17 @@
 				{
 					id: "5400000003010001"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 				{
 					id: "5400000003010002"
-					item: { count: 2, id: "minecraft:diamond_block" }
+					item: { count: 1, id: "twilightforest:charm_of_life_2" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5400000003010003"
-					table_id: 720575940379279604L
+					table_id: 8791026472633040896L
 					type: "random"
 				}
 			]

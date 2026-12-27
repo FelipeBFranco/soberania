@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "minecraft:bow"
+	}
+	id: "7A00000000530000"
+	loot_size: 1
+	order_index: 92
+	rewards: [
+		{ id: "7A00000000530001", item: { count: 5, id: "tensura:high_quality_magic_crystal" }, weight: 9.0f }
+		{ id: "7A00000000530002", item: { count: 3, id: "tensura:full_potion" }, weight: 8.0f }
+		{ id: "7A00000000530003", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 6.0f }
+		{ id: "7A00000000530004", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 5.0f }
+		{ id: "7A00000000530005", item: { count: 10, id: "minecraft:diamond" }, weight: 8.0f }
+		{ id: "7A00000000530006", item: { count: 4, id: "minecraft:netherite_scrap" }, weight: 5.0f }
+		{ id: "7A00000000530007", item: { count: 2, id: "tensura:gold_coin" }, weight: 6.0f }
+		{ id: "7A00000000530008", item: { count: 48, id: "minecraft:experience_bottle" }, weight: 6.0f }
+		{ id: "7A00000000530009", item: { count: 8, id: "apotheosis:luminous_crystal_shard" }, weight: 5.0f }
+		{ id: "7A0000000053000A", item: { count: 10, id: "tensura:monster_leather_b" }, weight: 5.0f }
+		{ id: "7A0000000053000B", item: { count: 12, id: "cataclysm:black_steel_ingot" }, weight: 3.0f }
+	]
+	title: "Espólio da caçada"
+}

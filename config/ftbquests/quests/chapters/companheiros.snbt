@@ -42,16 +42,16 @@
 				{
 					id: "5700000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "5700000003001002"
-					item: { count: 6, id: "minecraft:bone" }
+					item: { count: 16, id: "minecraft:golden_carrot" }
 					type: "item"
 				}
 				{
 					id: "5700000003001003"
-					item: { count: 6, id: "minecraft:cod" }
+					item: { count: 1, id: "minecraft:name_tag" }
 					type: "item"
 				}
 			]
@@ -87,11 +87,11 @@
 				{
 					id: "5700000003002001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "5700000003002002"
-					item: { count: 2, id: "minecraft:red_dye" }
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
 					type: "item"
 				}
 			]
@@ -124,11 +124,11 @@
 				{
 					id: "5700000003003001"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
 					id: "5700000003003002"
-					item: { count: 1, id: "minecraft:shears" }
+					item: { count: 1, id: "minecraft:diamond_horse_armor" }
 					type: "item"
 				}
 			]
@@ -161,11 +161,11 @@
 				{
 					id: "5700000003004001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5700000003004002"
-					item: { count: 8, id: "minecraft:bone" }
+					item: { count: 64, id: "minecraft:cooked_beef" }
 					type: "item"
 				}
 			]
@@ -200,11 +200,11 @@
 				{
 					id: "5700000003005001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5700000003005002"
-					item: { count: 8, id: "minecraft:cooked_beef" }
+					item: { count: 16, id: "minecraft:blaze_powder" }
 					type: "item"
 				}
 			]
@@ -239,11 +239,11 @@
 				{
 					id: "5700000003006001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5700000003006002"
-					item: { count: 8, id: "minecraft:cooked_chicken" }
+					item: { count: 8, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 			]
@@ -278,11 +278,11 @@
 				{
 					id: "5700000003007001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5700000003007002"
-					item: { count: 8, id: "minecraft:cod" }
+					item: { count: 16, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
 			]
@@ -317,11 +317,11 @@
 				{
 					id: "5700000003008001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5700000003008002"
-					item: { count: 8, id: "minecraft:glowstone_dust" }
+					item: { count: 32, id: "minecraft:golden_carrot" }
 					type: "item"
 				}
 			]
@@ -356,11 +356,11 @@
 				{
 					id: "5700000003009001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5700000003009002"
-					item: { count: 8, id: "minecraft:salmon" }
+					item: { count: 32, id: "minecraft:magma_block" }
 					type: "item"
 				}
 			]
@@ -397,11 +397,11 @@
 				{
 					id: "570000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "570000000300A002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 			]
@@ -438,12 +438,12 @@
 				{
 					id: "570000000300B001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					exclude_from_claim_all: true
 					id: "570000000300B002"
-					table_id: 720575940379279601L
+					table_id: 8791026472632909824L
 					type: "random"
 				}
 			]
@@ -481,11 +481,11 @@
 				{
 					id: "570000000300C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "570000000300C002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 6, id: "tensura:high_quality_magic_crystal" }
 					type: "item"
 				}
 			]

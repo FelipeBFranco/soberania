@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "ars_nouveau:source_gem"
+	}
+	id: "7A00000000310000"
+	loot_size: 1
+	order_index: 58
+	rewards: [
+		{ id: "7A00000000310001", item: { count: 48, id: "ars_nouveau:source_gem" }, weight: 10.0f }
+		{ id: "7A00000000310002", item: { count: 32, id: "irons_spellbooks:arcane_essence" }, weight: 8.0f }
+		{ id: "7A00000000310003", item: { count: 2, id: "irons_spellbooks:rare_ink" }, weight: 7.0f }
+		{ id: "7A00000000310004", item: { count: 4, id: "occultism:spirit_attuned_gem" }, weight: 6.0f }
+		{ id: "7A00000000310005", item: { count: 6, id: "forbidden_arcanus:arcane_crystal" }, weight: 5.0f }
+		{ id: "7A00000000310006", item: { count: 8, id: "theurgy:mercury_crystal" }, weight: 5.0f }
+		{ id: "7A00000000310007", item: { count: 16, id: "naturesaura:infused_iron" }, weight: 5.0f }
+		{ id: "7A00000000310008", item: { count: 12, id: "evilcraft:dark_gem" }, weight: 5.0f }
+		{ id: "7A00000000310009", item: { count: 16, id: "ars_nouveau:experience_gem" }, weight: 6.0f }
+		{ id: "7A0000000031000A", item: { count: 4, id: "ars_nouveau:warp_scroll" }, weight: 4.0f }
+		{ id: "7A0000000031000B", item: { count: 6, id: "neovitae:rune_blank" }, weight: 4.0f }
+	]
+	title: "Encomenda da magia"
+}

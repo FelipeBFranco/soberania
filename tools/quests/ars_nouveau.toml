@@ -27,7 +27,7 @@ texto = [
 ]
 depende = ["era0:primeiro_feitico"]
 tarefas = ["marcar Quebrei uma pedra com Toque + Quebrar"]
-premios = ["xp 25", "item minecraft:lapis_lazuli 8"]
+premios = ["xp 50", "item ars_nouveau:blank_glyph 3"]
 
 [[q]]
 nome = "formas"
@@ -44,7 +44,7 @@ texto = [
 ]
 depende = ["montar_feitico"]
 tarefas = ["marcar Lancei Projétil + Dano"]
-premios = ["xp 25", "item minecraft:arrow 16"]
+premios = ["xp 50", "sorteio glifo"]
 
 [[q]]
 nome = "bolsos"
@@ -61,7 +61,7 @@ texto = [
 ]
 depende = ["formas"]
 tarefas = ["marcar Troco de feitiço sem abrir o livro"]
-premios = ["xp 25", "item minecraft:bread 8"]
+premios = ["xp 50", "item ars_nouveau:blank_parchment 4"]
 
 [[q]]
 nome = "amplificar"
@@ -81,7 +81,7 @@ texto = [
 depende = ["montar_feitico", "era1:mesa_escriba"]
 tarefas = ["item ars_nouveau:glyph_amplify | Glifo de Amplificar"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item create:andesite_alloy 16"]
+premios = ["xp 100", "item ars_nouveau:blank_glyph 6"]
 
 [[q]]
 nome = "madeira"
@@ -98,7 +98,7 @@ texto = [
 ]
 depende = ["montar_feitico"]
 tarefas = ["item ars_nouveau:archwood_planks 16", "item ars_nouveau:dowsing_rod"]
-premios = ["xp 50", "item minecraft:bone_meal 16"]
+premios = ["xp 100", "item ars_nouveau:archwood_planks 32"]
 
 # ─── Fonte ───────────────────────────────────────────────────────────────────
 
@@ -119,7 +119,7 @@ texto = [
 ]
 depende = ["madeira", "era1:imbuicao"]
 tarefas = ["item ars_nouveau:source_jar 2"]
-premios = ["xp 50", "item minecraft:glass 16"]
+premios = ["xp 100", "item ars_nouveau:source_gem 16"]
 
 [[q]]
 nome = "agronomico"
@@ -138,7 +138,7 @@ texto = [
 depende = ["jarra"]
 tarefas = ["item ars_nouveau:agronomic_sourcelink", "item ars_nouveau:sourceberry_bush 8"]
 sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
-premios = ["xp 50", "item minecolonies:blockhutfield"]
+premios = ["xp 100", "item ars_nouveau:sourceberry_bush 16"]
 
 [[q]]
 nome = "vulcanico"
@@ -154,7 +154,7 @@ texto = [
 ]
 depende = ["jarra"]
 tarefas = ["item ars_nouveau:volcanic_sourcelink"]
-premios = ["xp 50", "item minecraft:coal 16"]
+premios = ["xp 100", "item ars_nouveau:red_archwood_sapling 4"]
 
 [[q]]
 nome = "micelial"
@@ -171,7 +171,7 @@ texto = [
 depende = ["jarra"]
 tarefas = ["item ars_nouveau:mycelial_sourcelink", "item ars_nouveau:source_berry_roll 4"]
 sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
-premios = ["xp 50", "item minecraft:wheat 16"]
+premios = ["xp 100", "item ars_nouveau:source_berry_pie 6"]
 
 [[q]]
 nome = "vida_e_pocao"
@@ -189,7 +189,7 @@ texto = [
 ]
 depende = ["agronomico"]
 tarefas = ["item ars_nouveau:vitalic_sourcelink", "item ars_nouveau:alchemical_sourcelink"]
-premios = ["xp 75", "item minecolonies:blockhutcowboy"]
+premios = ["xp 150", "sorteio ars_1"]
 
 [[q]]
 nome = "rele"
@@ -207,7 +207,7 @@ texto = [
 ]
 depende = ["agronomico", "varinha"]
 tarefas = ["item ars_nouveau:relay 2"]
-premios = ["xp 50", "item create:belt_connector 4"]
+premios = ["xp 100", "item ars_nouveau:relay 2"]
 
 [[q]]
 nome = "reles_especiais"
@@ -225,7 +225,7 @@ texto = [
 ]
 depende = ["rele", "aparato"]
 tarefas = ["item ars_nouveau:relay_splitter", "item ars_nouveau:relay_deposit"]
-premios = ["xp 75", "item minecraft:gold_ingot 6"]
+premios = ["xp 150", "item ars_nouveau:relay_collector 2"]
 
 # ─── Imbuição e essências ────────────────────────────────────────────────────
 
@@ -244,7 +244,7 @@ texto = [
 ]
 depende = ["era1:imbuicao"]
 tarefas = ["item ars_nouveau:source_gem_block 2"]
-premios = ["xp 50", "item tensura:low_quality_magic_crystal 2"]
+premios = ["xp 100", "item ars_nouveau:source_gem 24"]
 
 [[q]]
 nome = "pedestais"
@@ -261,7 +261,7 @@ texto = [
 ]
 depende = ["bloco_gema"]
 tarefas = ["item ars_nouveau:arcane_pedestal 3"]
-premios = ["xp 50", "item minecraft:stone 32"]
+premios = ["xp 100", "item ars_nouveau:arcane_pedestal 2"]
 
 [[q]]
 nome = "manipulacao"
@@ -277,7 +277,7 @@ texto = [
 ]
 depende = ["pedestais", "jarra"]
 tarefas = ["item ars_nouveau:manipulation_essence 2"]
-premios = ["xp 50", "item minecraft:redstone 16"]
+premios = ["xp 100", "sorteio essencia"]
 
 [[q]]
 nome = "elementos"
@@ -296,7 +296,7 @@ texto = [
 ]
 depende = ["pedestais", "jarra"]
 tarefas = ["item ars_nouveau:earth_essence", "item ars_nouveau:fire_essence", "item ars_nouveau:water_essence"]
-premios = ["xp 75", "item create:andesite_alloy 16"]
+premios = ["xp 150", "sorteio essencia"]
 
 [[q]]
 nome = "abjuracao"
@@ -310,7 +310,7 @@ texto = [
 ]
 depende = ["manipulacao"]
 tarefas = ["item ars_nouveau:abjuration_essence 2"]
-premios = ["xp 50", "item minecolonies:large_milk_bottle 4"]
+premios = ["xp 100", "sorteio essencia"]
 
 [[q]]
 nome = "ar_e_conjuracao"
@@ -331,7 +331,7 @@ texto = [
 depende = ["elementos", "wilden", "starbuncle"]
 tarefas = ["item ars_nouveau:air_essence", "item ars_nouveau:conjuration_essence"]
 sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
-premios = ["xp 75", "item minecraft:feather 16"]
+premios = ["xp 150", "sorteio essencia"]
 
 # ─── Aparato de Encantamento ─────────────────────────────────────────────────
 
@@ -347,7 +347,7 @@ texto = [
 ]
 depende = ["pedestais"]
 tarefas = ["item ars_nouveau:arcane_core"]
-premios = ["xp 50", "item minecraft:gold_nugget 9"]
+premios = ["xp 100", "item ars_nouveau:source_gem_block 2"]
 
 [[q]]
 nome = "aparato"
@@ -366,7 +366,7 @@ texto = [
 ]
 depende = ["nucleo"]
 tarefas = ["item ars_nouveau:enchanting_apparatus"]
-premios = ["xp 125", "item create:shaft 8", "trouxa"]
+premios = ["xp 250", "item ars_nouveau:arcane_pedestal 4", "sorteio ars_1"]
 
 [[q]]
 nome = "flor_de_mago"
@@ -383,7 +383,7 @@ texto = [
 ]
 depende = ["aparato"]
 tarefas = ["item ars_nouveau:magebloom_crop", "item ars_nouveau:magebloom_fiber 16"]
-premios = ["xp 50", "item minecolonies:compost 8"]
+premios = ["xp 100", "item ars_nouveau:magebloom_crop 4"]
 
 [[q]]
 nome = "pergaminho_em_branco"
@@ -398,7 +398,7 @@ texto = [
 ]
 depende = ["flor_de_mago"]
 tarefas = ["item ars_nouveau:blank_parchment 3"]
-premios = ["xp 50", "item minecraft:paper 16"]
+premios = ["xp 100", "item ars_nouveau:blank_parchment 8"]
 
 [[q]]
 nome = "varinha"
@@ -415,7 +415,7 @@ texto = [
 ]
 depende = ["aparato"]
 tarefas = ["item ars_nouveau:dominion_wand"]
-premios = ["xp 50", "item create:cogwheel 4"]
+premios = ["xp 100", "sorteio ars_1"]
 
 [[q]]
 nome = "encantar"
@@ -434,7 +434,7 @@ texto = [
 ]
 depende = ["aparato", "jarra"]
 tarefas = ["marcar Encantei um item no Aparato"]
-premios = ["xp 75", "item minecraft:lapis_lazuli 9"]
+premios = ["xp 150", "item ars_nouveau:enchanters_eye"]
 
 # ─── Glifos úteis ────────────────────────────────────────────────────────────
 
@@ -452,7 +452,7 @@ texto = [
 depende = ["amplificar"]
 tarefas = ["item ars_nouveau:glyph_light | Glifo de Conjurar Luz Mágica"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 25", "item minecraft:torch 32"]
+premios = ["xp 50", "item ars_nouveau:source_gem 12"]
 
 [[q]]
 nome = "coletar"
@@ -468,7 +468,7 @@ texto = [
 depende = ["luz"]
 tarefas = ["item ars_nouveau:glyph_pickup | Glifo de Coleta de Itens"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 25", "item minecraft:chest 4"]
+premios = ["xp 50", "sorteio glifo"]
 
 [[q]]
 nome = "colher"
@@ -484,7 +484,7 @@ texto = [
 depende = ["coletar", "elementos"]
 tarefas = ["item ars_nouveau:glyph_harvest | Glifo de Colher"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item minecraft:bone_meal 16"]
+premios = ["xp 100", "sorteio glifo"]
 
 [[q]]
 nome = "derrubar"
@@ -502,7 +502,7 @@ texto = [
 depende = ["colher"]
 tarefas = ["item ars_nouveau:glyph_fell | Glifo de Derrubar"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item minecolonies:blockhutlumberjack"]
+premios = ["xp 100", "sorteio glifo"]
 
 [[q]]
 nome = "incendiar"
@@ -518,7 +518,7 @@ texto = [
 depende = ["luz"]
 tarefas = ["item ars_nouveau:glyph_ignite | Glifo de Incendiar", "item ars_nouveau:glyph_sensitive | Glifo de Sensível"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item minecraft:cooked_beef 8"]
+premios = ["xp 100", "sorteio glifo"]
 
 [[q]]
 nome = "dissipar"
@@ -534,7 +534,7 @@ texto = [
 depende = ["incendiar", "abjuracao"]
 tarefas = ["item ars_nouveau:glyph_dispel | Glifo de Dissipar"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item tensura:low_quality_magic_crystal 2"]
+premios = ["xp 100", "sorteio glifo"]
 
 [[q]]
 nome = "bloco_magico"
@@ -552,7 +552,7 @@ texto = [
 depende = ["luz"]
 tarefas = ["item ars_nouveau:glyph_phantom_block | Glifo de Conjurar Bloco Mágico"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 25", "item minecolonies:assistanthammer_iron"]
+premios = ["xp 50", "sorteio glifo"]
 
 [[q]]
 nome = "lancar"
@@ -568,7 +568,7 @@ texto = [
 depende = ["bloco_magico", "ar_e_conjuracao"]
 tarefas = ["item ars_nouveau:glyph_launch | Glifo de Lançar"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item minecraft:hay_block 8"]
+premios = ["xp 100", "sorteio glifo"]
 
 # ─── Livros maiores ──────────────────────────────────────────────────────────
 
@@ -588,7 +588,7 @@ texto = [
 ]
 depende = ["amplificar", "era1:pedido"]
 tarefas = ["avanco minecolonies:production/build_enchanter"]
-premios = ["xp 75", "item minecolonies:ancienttome 2"]
+premios = ["xp 150", "item ars_nouveau:blank_thread 6"]
 
 [[q]]
 nome = "sigilo"
@@ -605,7 +605,7 @@ texto = [
 ]
 depende = ["feiticeiro"]
 tarefas = ["item soberania:sigilo_arcano"]
-premios = ["xp 75", "item minecraft:quartz 16"]
+premios = ["xp 150", "item ars_nouveau:source_gem_block 4"]
 
 [[q]]
 nome = "livro_mago"
@@ -623,7 +623,7 @@ texto = [
 ]
 depende = ["sigilo"]
 tarefas = ["item ars_nouveau:apprentice_spell_book"]
-premios = ["xp 125", "ep 100", "bolsa"]
+premios = ["xp 250", "ep 100", "sorteio ars_2"]
 
 [[q]]
 nome = "curar"
@@ -642,7 +642,7 @@ texto = [
 depende = ["livro_mago", "abjuracao"]
 tarefas = ["item ars_nouveau:glyph_heal | Glifo de Curar"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 75", "item minecraft:golden_carrot 8"]
+premios = ["xp 150", "sorteio glifo_maior"]
 
 [[q]]
 nome = "area"
@@ -661,7 +661,7 @@ texto = [
 depende = ["livro_mago"]
 tarefas = ["item ars_nouveau:glyph_aoe | Glifo de AdE"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 75", "item create:andesite_casing 8"]
+premios = ["xp 150", "sorteio glifo_maior"]
 
 [[q]]
 nome = "fundir"
@@ -680,7 +680,7 @@ texto = [
 depende = ["livro_mago", "elementos"]
 tarefas = ["item ars_nouveau:glyph_smelt | Glifo de Fundir"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 75", "item minecraft:raw_iron 16"]
+premios = ["xp 150", "sorteio glifo_maior"]
 
 [[q]]
 nome = "arquimago"
@@ -698,7 +698,7 @@ texto = [
 ]
 depende = ["livro_mago", "quimera"]
 tarefas = ["item ars_nouveau:archmage_spell_book"]
-premios = ["xp 125", "ep 100", "bolsa"]
+premios = ["xp 250", "ep 100", "sorteio ars_2"]
 
 # ─── Ajudantes e familiares ──────────────────────────────────────────────────
 
@@ -718,7 +718,7 @@ texto = [
 depende = ["madeira"]
 tarefas = ["item ars_nouveau:starbuncle_shards"]
 sem_receita = "o Starbuncle deixa ao pegar uma pepita de ouro"
-premios = ["xp 50", "item minecraft:gold_nugget 16"]
+premios = ["xp 100", "item ars_nouveau:sourceberry_bush 16"]
 
 [[q]]
 nome = "carregador"
@@ -739,7 +739,7 @@ texto = [
 depende = ["starbuncle", "varinha"]
 tarefas = ["item ars_nouveau:starbuncle_charm", "marcar Meu Starbuncle leva itens de um baú a outro"]
 sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
-premios = ["xp 75", "item minecraft:chest 4"]
+premios = ["xp 150", "item ars_nouveau:starbuncle_charm 2"]
 
 [[q]]
 nome = "whirlisprig"
@@ -756,7 +756,7 @@ texto = [
 ]
 depende = ["starbuncle", "flor_de_mago"]
 tarefas = ["item ars_nouveau:whirlisprig_charm"]
-premios = ["xp 75", "item minecolonies:blockhutshepherd"]
+premios = ["xp 150", "item ars_nouveau:whirlisprig_shards 2"]
 
 [[q]]
 nome = "drygmy"
@@ -773,7 +773,7 @@ texto = [
 ]
 depende = ["starbuncle", "wilden", "aparato"]
 tarefas = ["item ars_nouveau:drygmy_charm"]
-premios = ["xp 75", "item minecolonies:blockhutchickenherder"]
+premios = ["xp 150", "item ars_nouveau:drygmy_shard 2"]
 
 [[q]]
 nome = "wixie"
@@ -790,7 +790,7 @@ texto = [
 ]
 depende = ["starbuncle", "dissipar", "aparato"]
 tarefas = ["item ars_nouveau:wixie_charm"]
-premios = ["xp 75", "item minecraft:nether_wart 8"]
+premios = ["xp 150", "item ars_nouveau:wixie_shards 2"]
 
 [[q]]
 nome = "pulpito"
@@ -808,7 +808,7 @@ texto = [
 ]
 depende = ["carregador"]
 tarefas = ["item ars_nouveau:storage_lectern"]
-premios = ["xp 75", "item minecraft:chest 8"]
+premios = ["xp 150", "item ars_nouveau:bookwyrm_charm 2"]
 
 [[q]]
 nome = "familiar"
@@ -826,7 +826,7 @@ texto = [
 ]
 depende = ["carregador", "braseiro", "pergaminho_em_branco"]
 tarefas = ["avanco ars_nouveau:familiar"]
-premios = ["xp 100", "item minecolonies:scroll_highlight 2"]
+premios = ["xp 200", "sorteio ars_2"]
 
 # ─── Rituais ─────────────────────────────────────────────────────────────────
 
@@ -846,7 +846,7 @@ texto = [
 ]
 depende = ["pedestais", "madeira"]
 tarefas = ["item ars_nouveau:ritual_brazier", "item ars_nouveau:ritual_sunrise | Tábua de Amanhecer"]
-premios = ["xp 75", "item minecraft:clock"]
+premios = ["xp 150", "item ars_nouveau:ritual_moonfall"]
 
 [[q]]
 nome = "contencao"
@@ -863,7 +863,7 @@ texto = [
 ]
 depende = ["braseiro", "manipulacao"]
 tarefas = ["item ars_nouveau:mob_jar", "item ars_nouveau:ritual_containment | Tábua de Contenção"]
-premios = ["xp 75", "item minecraft:lead 2"]
+premios = ["xp 150", "item ars_nouveau:mob_jar 2"]
 
 [[q]]
 nome = "despertar"
@@ -881,7 +881,7 @@ texto = [
 depende = ["braseiro", "varinha"]
 tarefas = ["item ars_nouveau:ritual_awakening | Tábua de Despertar"]
 sem_receita = "mudas de archwood, das árvores do mundo"
-premios = ["xp 75", "item minecraft:amethyst_shard 8"]
+premios = ["xp 150", "sorteio ritual"]
 
 [[q]]
 nome = "voo"
@@ -899,7 +899,7 @@ texto = [
 ]
 depende = ["braseiro", "wilden"]
 tarefas = ["item ars_nouveau:ritual_flight | Tábua de Voo"]
-premios = ["xp 100", "item minecraft:feather 16"]
+premios = ["xp 200", "sorteio ritual"]
 
 # ─── Wilden ──────────────────────────────────────────────────────────────────
 
@@ -920,7 +920,7 @@ texto = [
 depende = ["amplificar"]
 tarefas = ["item ars_nouveau:wilden_horn", "item ars_nouveau:wilden_wing"]
 sem_receita = "caem dos Wilden"
-premios = ["xp 75", "item tensura:low_quality_magic_crystal 4"]
+premios = ["xp 150", "sorteio essencia"]
 
 [[q]]
 nome = "chamar_wilden"
@@ -939,7 +939,7 @@ texto = [
 depende = ["wilden", "braseiro"]
 tarefas = ["item ars_nouveau:ritual_wilden_summon | Tábua de Invocar Wilden", "item ars_nouveau:wilden_spike"]
 sem_receita = "o Espinho cai do Defensor Wilden"
-premios = ["xp 75", "item minecraft:shield"]
+premios = ["xp 150", "item ars_nouveau:enchanters_shield"]
 
 [[q]]
 nome = "quimera"
@@ -959,7 +959,7 @@ texto = [
 depende = ["chamar_wilden"]
 tarefas = ["mata ars_nouveau:wilden_boss | Derrotar a Quimera Wilden", "item ars_nouveau:wilden_tribute"]
 sem_receita = "deixado pela Quimera Wilden"
-premios = ["xp 125", "ep 100", "bolsa"]
+premios = ["xp 250", "ep 100", "sorteio ars_2"]
 
 # ─── Automação arcana ────────────────────────────────────────────────────────
 
@@ -979,7 +979,7 @@ texto = [
 depende = ["pergaminho_em_branco"]
 tarefas = ["item ars_nouveau:spell_parchment"]
 sem_receita = "inscrito na Mesa do Escriba com o livro"
-premios = ["xp 50", "item minecraft:paper 8"]
+premios = ["xp 100", "item ars_nouveau:spell_parchment 4"]
 
 [[q]]
 nome = "torreta"
@@ -996,7 +996,7 @@ texto = [
 ]
 depende = ["feitico_escrito", "jarra"]
 tarefas = ["item ars_nouveau:basic_spell_turret"]
-premios = ["xp 75", "item create:andesite_alloy 16"]
+premios = ["xp 150", "sorteio ars_1"]
 
 [[q]]
 nome = "temporizador"
@@ -1013,7 +1013,7 @@ texto = [
 ]
 depende = ["torreta", "aparato"]
 tarefas = ["item ars_nouveau:timer_spell_turret"]
-premios = ["xp 75", "item minecraft:hopper 2"]
+premios = ["xp 150", "item ars_nouveau:rotating_spell_turret"]
 
 [[q]]
 nome = "prisma"
@@ -1030,7 +1030,7 @@ texto = [
 ]
 depende = ["torreta"]
 tarefas = ["item ars_nouveau:spell_prism 2"]
-premios = ["xp 50", "item minecraft:redstone 16"]
+premios = ["xp 100", "item ars_nouveau:spell_prism 3"]
 
 [[q]]
 nome = "giz"
@@ -1047,7 +1047,7 @@ texto = [
 ]
 depende = ["feitico_escrito", "manipulacao"]
 tarefas = ["item ars_nouveau:runic_chalk"]
-premios = ["xp 50", "item minecraft:bone 8"]
+premios = ["xp 100", "item ars_nouveau:lingering_flask_cannon"]
 
 [[q]]
 nome = "teletransporte"
@@ -1064,7 +1064,7 @@ texto = [
 ]
 depende = ["pergaminho_em_branco"]
 tarefas = ["item ars_nouveau:warp_scroll 2"]
-premios = ["xp 50", "item minecolonies:scroll_tp 2"]
+premios = ["xp 100", "item ars_nouveau:warp_scroll 4"]
 
 [[q]]
 nome = "portal"
@@ -1082,7 +1082,7 @@ texto = [
 ]
 depende = ["teletransporte", "jarra"]
 tarefas = ["avanco ars_nouveau:create_portal"]
-premios = ["xp 100", "item waystones:warp_stone"]
+premios = ["xp 200", "item ars_nouveau:stable_warp_scroll 2"]
 
 # ─── Equipamento ─────────────────────────────────────────────────────────────
 
@@ -1101,7 +1101,7 @@ texto = [
 ]
 depende = ["flor_de_mago"]
 tarefas = ["item ars_nouveau:arcanist_robes", "item ars_nouveau:arcanist_boots"]
-premios = ["xp 75", "item minecraft:iron_ingot 8"]
+premios = ["xp 150", "item ars_nouveau:arcanist_leggings"]
 
 [[q]]
 nome = "mesa_alteracao"
@@ -1115,7 +1115,7 @@ texto = [
 ]
 depende = ["vestes"]
 tarefas = ["item ars_nouveau:alteration_table"]
-premios = ["xp 50", "item minecraft:string 16"]
+premios = ["xp 100", "item ars_nouveau:blank_thread 3"]
 
 [[q]]
 nome = "fio"
@@ -1133,7 +1133,7 @@ texto = [
 depende = ["mesa_alteracao"]
 tarefas = ["item ars_nouveau:thread_magic_capacity | Fio: Capacidade Mágica"]
 sem_receita = "Baga de Fonte: arbustos em taiga e Floresta de Archwood"
-premios = ["xp 75", "item tensura:low_quality_magic_crystal 4"]
+premios = ["xp 150", "sorteio fios"]
 
 [[q]]
 nome = "vestes_melhores"
@@ -1149,7 +1149,7 @@ texto = [
 ]
 depende = ["mesa_alteracao", "jarra"]
 tarefas = ["marcar Subi uma peça para o nível 2"]
-premios = ["xp 75", "item minecraft:quartz 16"]
+premios = ["xp 150", "sorteio fios"]
 
 [[q]]
 nome = "anel"
@@ -1166,7 +1166,7 @@ texto = [
 ]
 depende = ["aparato"]
 tarefas = ["item ars_nouveau:ring_of_lesser_discount"]
-premios = ["xp 75", "item minecraft:iron_nugget 16"]
+premios = ["xp 150", "item ars_nouveau:amulet_of_mana_regen"]
 
 [[q]]
 nome = "arma"
@@ -1184,7 +1184,7 @@ texto = [
 ]
 depende = ["anel", "bloco_gema"]
 tarefas = ["item ars_nouveau:enchanters_sword"]
-premios = ["xp 100", "item minecolonies:ancienttome 2"]
+premios = ["xp 200", "item ars_nouveau:enchanters_mirror"]
 
 # ─── Primos do Ars ───────────────────────────────────────────────────────────
 
@@ -1203,7 +1203,7 @@ texto = [
 ]
 depende = ["elementos"]
 tarefas = ["item ars_elemental:lesser_fire_focus"]
-premios = ["xp 75", "item minecraft:gold_ingot 4"]
+premios = ["xp 150", "item ars_elemental:base_bangle"]
 
 [[q]]
 nome = "marca_maestria"
@@ -1222,7 +1222,7 @@ texto = [
 depende = ["foco_menor", "quimera", "ar_e_conjuracao"]
 tarefas = ["item ars_elemental:mark_of_mastery"]
 sem_receita = "Tributo de Wilden e troféus, da Quimera e dos Wilden"
-premios = ["xp 125", "item tensura:low_quality_magic_crystal 8"]
+premios = ["xp 250", "item ars_elemental:caster_bag"]
 
 [[q]]
 nome = "portal_ruinas"
@@ -1240,7 +1240,7 @@ texto = [
 ]
 depende = ["madeira"]
 tarefas = ["avanco ars_additions:find_ruined_portal"]
-premios = ["xp 75", "item minecraft:bread 16"]
+premios = ["xp 150", "item ars_additions:exploration_warp_scroll 2"]
 
 [[q]]
 nome = "roda_starbuncle"
@@ -1259,7 +1259,7 @@ texto = [
 depende = ["carregador", "era0:roda_dagua"]
 tarefas = ["item ars_creo:starbuncle_wheel"]
 sem_receita = "Símbolo de Starbuncle, trocado por pepita de ouro"
-premios = ["xp 75", "item create:cogwheel 8"]
+premios = ["xp 150", "item ars_nouveau:starbuncle_charm"]
 
 [[q]]
 nome = "inserir"
@@ -1278,7 +1278,7 @@ texto = [
 depende = ["torreta"]
 tarefas = ["item ars_technica:glyph_insert | Glifo de Inserir"]
 sem_receita = "glifo feito na Mesa do Escriba"
-premios = ["xp 50", "item create:andesite_casing 8"]
+premios = ["xp 100", "item ars_technica:glyph_pack"]
 
 [[q]]
 nome = "controle"
@@ -1296,7 +1296,7 @@ texto = [
 ]
 depende = ["carregador"]
 tarefas = ["item ars_controle:remote"]
-premios = ["xp 100", "item minecraft:ender_pearl 4"]
+premios = ["xp 200", "item ars_controle:scroll_holder"]
 
 # ─── A serviço do reino ──────────────────────────────────────────────────────
 
@@ -1313,7 +1313,7 @@ texto = [
 ]
 depende = ["luz", "era1:armazem"]
 tarefas = ["item ars_nouveau:magelight_torch 8"]
-premios = ["xp 50", "item minecolonies:blockhutcitizen"]
+premios = ["xp 100", "item ars_nouveau:magelight_torch 24"]
 
 [[q]]
 nome = "farmacia"
@@ -1330,7 +1330,7 @@ texto = [
 ]
 depende = ["wixie", "abjuracao"]
 tarefas = ["item ars_nouveau:potion_jar 2"]
-premios = ["xp 75", "item minecraft:glass_bottle 16"]
+premios = ["xp 150", "item ars_nouveau:potion_flask 2"]
 
 [[q]]
 nome = "difusor"
@@ -1345,7 +1345,7 @@ texto = [
 ]
 depende = ["farmacia"]
 tarefas = ["item ars_nouveau:potion_diffuser"]
-premios = ["xp 75", "item minecolonies:blockhutcook"]
+premios = ["xp 150", "item ars_nouveau:potion_jar 3"]
 
 [[q]]
 nome = "entrega_no_armazem"
@@ -1362,7 +1362,7 @@ texto = [
 ]
 depende = ["carregador", "pergaminho_em_branco", "era1:armazem"]
 tarefas = ["item ars_nouveau:allow_scroll", "marcar Meu Starbuncle abastece o Armazém"]
-premios = ["xp 75", "item minecolonies:blockhutfisherman"]
+premios = ["xp 150", "item ars_nouveau:starbuncle_charm 2"]
 
 [[q]]
 nome = "santuario"
@@ -1380,7 +1380,7 @@ texto = [
 ]
 depende = ["braseiro", "elementos"]
 tarefas = ["item ars_nouveau:ritual_sanctuary | Tábua de Santuário"]
-premios = ["xp 75", "item minecraft:rotten_flesh 32"]
+premios = ["xp 150", "item ars_nouveau:ritual_restoration"]
 
 [[q]]
 nome = "muralha"
@@ -1397,7 +1397,7 @@ texto = [
 ]
 depende = ["torreta", "era1:torre"]
 tarefas = ["item ars_nouveau:basic_spell_turret 2", "marcar O portão da vila tem torretas"]
-premios = ["xp 75", "item minecolonies:blockhutguardtower"]
+premios = ["xp 150", "item ars_nouveau:spell_prism 2"]
 
 [[q]]
 nome = "andarilho"
@@ -1414,7 +1414,7 @@ texto = [
 ]
 depende = ["despertar", "era1:torre"]
 tarefas = ["marcar Um Andarilho guarda a minha vila"]
-premios = ["xp 75", "item minecraft:bone_meal 16"]
+premios = ["xp 150", "sorteio fios"]
 
 [[q]]
 nome = "mago_da_corte"
@@ -1433,4 +1433,4 @@ texto = [
 depende = ["luz_da_vila", "difusor", "entrega_no_armazem", "santuario", "muralha", "andarilho"]
 minimo = 3
 tarefas = ["marcar Aceito o cargo"]
-premios = ["xp 125", "ep 100", "trouxa"]
+premios = ["xp 250", "ep 100", "sorteio ars_2"]

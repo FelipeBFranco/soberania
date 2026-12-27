@@ -1,0 +1,29 @@
+{
+	icon: {
+		id: "tensura:pure_magisteel_ingot"
+	}
+	id: "7A000000004B0000"
+	loot_size: 1
+	order_index: 84
+	rewards: [
+		{ id: "7A000000004B0001", item: { count: 6, id: "tensura:pure_magisteel_ingot" }, weight: 10.0f }
+		{ id: "7A000000004B0002", item: { count: 6, id: "tensura:mithril_ingot" }, weight: 8.0f }
+		{ id: "7A000000004B0003", item: { count: 5, id: "tensura:orichalcum_ingot" }, weight: 8.0f }
+		{ id: "7A000000004B0004", item: { count: 2, id: "tensura:adamantite_ingot" }, weight: 5.0f }
+		{ id: "7A000000004B0005", item: { count: 8, id: "tensura:full_potion" }, weight: 7.0f }
+		{ id: "7A000000004B0006", item: { count: 2, id: "tensura:high_quality_magic_crystal_block" }, weight: 6.0f }
+		{ id: "7A000000004B0007", item: { count: 6, id: "tensura:gold_coin" }, weight: 6.0f }
+		{ id: "7A000000004B0008", item: { count: 1, id: "tensura:revival_elixir" }, weight: 4.0f }
+		{ id: "7A000000004B0009", item: { count: 16, id: "tensura:daemon_essence" }, weight: 5.0f }
+		{ id: "7A000000004B000A", item: { count: 2, id: "tensura:dragon_essence" }, weight: 4.0f }
+		{ id: "7A000000004B000B", item: { count: 2, id: "tensura:monster_leather_special_a" }, weight: 4.0f }
+		{ id: "7A000000004B000C", item: { count: 1, id: "tensura:element_core_earth" }, weight: 0.8f }
+		{ id: "7A000000004B000D", item: { count: 1, id: "tensura:element_core_fire" }, weight: 0.8f }
+		{ id: "7A000000004B000E", item: { count: 1, id: "tensura:element_core_space" }, weight: 0.8f }
+		{ id: "7A000000004B000F", item: { count: 1, id: "tensura:element_core_water" }, weight: 0.8f }
+		{ id: "7A000000004B0010", item: { count: 1, id: "tensura:element_core_wind" }, weight: 0.8f }
+		{ existence: "MAX_EP", icon: { id: "tensura:high_quality_magic_crystal" }, id: "7A000000004B0011", title: "+600 Pontos de Existência", type: "tensura_ftb:existence_value", value: 600, weight: 5.0f }
+		{ id: "7A000000004B0012", item: { count: 1, id: "tensura:skill_reset_scroll" }, weight: 1.0f }
+	]
+	title: "Tesouro do Rei"
+}

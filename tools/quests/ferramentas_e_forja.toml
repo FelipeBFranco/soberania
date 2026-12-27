@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco silentgear:stone_anvil | Fazer a Bigorna de Pedra", "avanco silentgear:template_board | Cortar Placas de Molde"]
-premios = ["xp 50", "item minecraft:oak_log 16"]
+premios = ["xp 100", "item silentgear:template_board 8"]
 icone = "silentgear:stone_anvil"
 
 [[q]]
@@ -37,7 +37,7 @@ texto = [
 depende = ["bigorna_de_pedra"]
 tarefas = ["avanco silentgear:blueprint_paper | Fazer Papel de Projeto", "item silentgear:blueprint_book"]
 sem_receita = "Livro na bancada, com Placas de Molde"
-premios = ["xp 50", "item minecraft:paper 32"]
+premios = ["xp 100", "item silentgear:blueprint_paper 12"]
 icone = "silentgear:blueprint_book"
 
 [[q]]
@@ -53,7 +53,7 @@ texto = [
 ]
 depende = ["projeto"]
 tarefas = ["avanco silentgear:standard_tools | Picareta, pá e machado do Silent Gear"]
-premios = ["xp 75", "item minecraft:iron_ingot 16", "trouxa"]
+premios = ["xp 150", "item silentgear:blueprint_paper 8", "sorteio silentgear_1"]
 icone = "silentgear:pickaxe_blueprint"
 
 [[q]]
@@ -68,7 +68,7 @@ texto = [
 ]
 depende = ["primeira_ferramenta"]
 tarefas = ["avanco silentgear:big_job_tools | Martelo, escavadeira e serra"]
-premios = ["xp 75", "item minecraft:iron_block 2"]
+premios = ["xp 150", "sorteio silentgear_1"]
 icone = "silentgear:hammer_blueprint"
 
 [[q]]
@@ -83,7 +83,7 @@ texto = [
 ]
 depende = ["primeira_ferramenta"]
 tarefas = ["avanco silentgear:repair_kit | Fazer um Kit de Reparo"]
-premios = ["xp 50", "item minecraft:iron_ingot 8"]
+premios = ["xp 100", "sorteio silentgear_1"]
 icone = "silentgear:crude_repair_kit"
 
 # ── Ligas ──
@@ -100,7 +100,7 @@ texto = [
 ]
 depende = ["primeira_ferramenta", "era1:nether"]
 tarefas = ["avanco silentgear:crimson_iron | Fundir Ferro Carmesim", "avanco silentgear:blaze_gold | Fazer Ouro de Blaze", "avanco silentgear:crimson_steel | Fazer Aço Carmesim"]
-premios = ["xp 100", "item minecraft:blaze_powder 8", "trouxa"]
+premios = ["xp 200", "item silentgear:crimson_iron_ingot 8", "sorteio silentgear_1"]
 icone = "silentgear:crimson_steel_ingot"
 
 [[q]]
@@ -115,7 +115,7 @@ texto = [
 ]
 depende = ["carmesim"]
 tarefas = ["avanco silentgear:material_grader | Fazer o Classificador e o primeiro catalisador"]
-premios = ["xp 75", "item minecraft:glowstone_dust 32"]
+premios = ["xp 150", "sorteio silentgear_1"]
 icone = "silentgear:material_grader"
 
 [[q]]
@@ -130,7 +130,7 @@ texto = [
 ]
 depende = ["carmesim"]
 tarefas = ["avanco silentgear:salvager | Fazer o Reciclador"]
-premios = ["xp 75", "item minecraft:iron_ingot 16"]
+premios = ["xp 150", "sorteio silentgear_1"]
 icone = "silentgear:salvager"
 opcional = true
 
@@ -147,7 +147,7 @@ texto = [
 ]
 depende = ["carmesim"]
 tarefas = ["avanco silentgear:azure_silver | Fundir Prata Azure", "avanco silentgear:azure_electrum | Fazer Eletro Azure"]
-premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
+premios = ["xp 300", "item silentgear:azure_silver_ingot 8", "sorteio silentgear_1"]
 icone = "silentgear:azure_electrum_ingot"
 era = 2
 
@@ -164,7 +164,7 @@ texto = [
 depende = ["primeira_ferramenta"]
 tarefas = ["item silentgems:chaos_essence 4", "item silentgems:ruby"]
 sem_receita = "minérios do Silent Gems"
-premios = ["xp 60", "item minecraft:emerald 8"]
+premios = ["xp 120", "sorteio gemas_silent"]
 opcional = true
 
 # ── Fundição ──
@@ -180,7 +180,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item productivemetalworks:fire_brick 64"]
-premios = ["xp 50", "item minecraft:clay 16"]
+premios = ["xp 100", "item productivemetalworks:fire_brick 32"]
 
 [[q]]
 nome = "fundicao"
@@ -197,7 +197,7 @@ texto = [
 ]
 depende = ["refratario"]
 tarefas = ["item productivemetalworks:black_foundry_controller", "item productivemetalworks:black_foundry_tank", "item productivemetalworks:black_foundry_drain", "item productivemetalworks:liquid_heating_coil"]
-premios = ["xp 100", "item minecraft:lava_bucket", "trouxa"]
+premios = ["xp 200", "item minecraft:lava_bucket", "sorteio silentgear_1"]
 
 [[q]]
 nome = "moldes"
@@ -212,7 +212,7 @@ texto = [
 depende = ["fundicao"]
 tarefas = ["item productivemetalworks:foundry_tap", "item productivemetalworks:casting_table", "item productivemetalworks:casting_basin", "item productivemetalworks:ingot_cast"]
 sem_receita = "derrame um metal sobre um lingote, na Mesa de Moldagem"
-premios = ["xp 75", "item minecraft:gold_ingot 8"]
+premios = ["xp 150", "item productivemetalworks:gear_cast"]
 icone = "productivemetalworks:casting_table"
 
 [[q]]
@@ -228,7 +228,7 @@ texto = [
 depende = ["moldes"]
 tarefas = ["item productivemetalworks:meat_ingot 4"]
 sem_receita = "carne derretida no molde de lingote"
-premios = ["xp 50", "item minecraft:cooked_beef 16"]
+premios = ["xp 100", "item productivemetalworks:meat_ingot 12"]
 opcional = true
 
 # ── Ferramentas modernas ──
@@ -245,7 +245,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco constructionstick:iron_stick | Fazer uma Vara de Construção"]
-premios = ["xp 50", "item minecraft:stone_bricks 64"]
+premios = ["xp 100", "item constructionstick:template_angel"]
 icone = "constructionstick:iron_stick"
 
 [[q]]
@@ -260,7 +260,7 @@ texto = [
 ]
 depende = ["vara", "era_2_ferro:energia"]
 tarefas = ["item buildinggadgets2:gadget_building", "item buildinggadgets2:gadget_copy_paste", "item charginggadgets:charging_station"]
-premios = ["xp 100", "item minecraft:redstone 32", "trouxa"]
+premios = ["xp 200", "item silentgear:bort 4", "sorteio silentgear_1"]
 era = 2
 
 [[q]]
@@ -276,7 +276,7 @@ texto = [
 ]
 depende = ["era_2_ferro:energia"]
 tarefas = ["item mininggadgets:mininggadget_simple", "item mininggadgets:modificationtable"]
-premios = ["xp 125", "item minecraft:diamond 3", "trouxa"]
+premios = ["xp 250", "item mininggadgets:upgrade_efficiency_2", "sorteio minerador"]
 era = 2
 
 [[q]]
@@ -293,5 +293,5 @@ texto = [
 ]
 depende = ["era_2_ferro:energia"]
 tarefas = ["item ironjetpacks:jetpack"]
-premios = ["xp 125", "item minecraft:feather 8", "bolsa"]
+premios = ["xp 250", "item ironjetpacks:elite_coil", "sorteio minerador"]
 era = 2

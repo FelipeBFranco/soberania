@@ -1,0 +1,34 @@
+{
+	icon: {
+		id: "ars_nouveau:ritual_brazier"
+	}
+	id: "7A000000000B0000"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ id: "7A000000000B0001", item: { count: 1, id: "ars_nouveau:ritual_animal_summon" }, weight: 1.0f }
+		{ id: "7A000000000B0002", item: { count: 1, id: "ars_nouveau:ritual_awakening" }, weight: 1.0f }
+		{ id: "7A000000000B0003", item: { count: 1, id: "ars_nouveau:ritual_binding" }, weight: 1.0f }
+		{ id: "7A000000000B0004", item: { count: 1, id: "ars_nouveau:ritual_burrowing" }, weight: 1.0f }
+		{ id: "7A000000000B0005", item: { count: 1, id: "ars_nouveau:ritual_cloudshaping" }, weight: 1.0f }
+		{ id: "7A000000000B0006", item: { count: 1, id: "ars_nouveau:ritual_conjure_island_desert" }, weight: 1.0f }
+		{ id: "7A000000000B0007", item: { count: 1, id: "ars_nouveau:ritual_conjure_island_plains" }, weight: 1.0f }
+		{ id: "7A000000000B0008", item: { count: 1, id: "ars_nouveau:ritual_containment" }, weight: 1.0f }
+		{ id: "7A000000000B0009", item: { count: 1, id: "ars_nouveau:ritual_disintegration" }, weight: 1.0f }
+		{ id: "7A000000000B000A", item: { count: 1, id: "ars_nouveau:ritual_fertility" }, weight: 1.0f }
+		{ id: "7A000000000B000B", item: { count: 1, id: "ars_nouveau:ritual_flight" }, weight: 1.0f }
+		{ id: "7A000000000B000C", item: { count: 1, id: "ars_nouveau:ritual_flowering" }, weight: 1.0f }
+		{ id: "7A000000000B000D", item: { count: 1, id: "ars_nouveau:ritual_forestation" }, weight: 1.0f }
+		{ id: "7A000000000B000E", item: { count: 1, id: "ars_nouveau:ritual_gravity" }, weight: 1.0f }
+		{ id: "7A000000000B000F", item: { count: 1, id: "ars_nouveau:ritual_harvest" }, weight: 1.0f }
+		{ id: "7A000000000B0010", item: { count: 1, id: "ars_nouveau:ritual_moonfall" }, weight: 1.0f }
+		{ id: "7A000000000B0011", item: { count: 1, id: "ars_nouveau:ritual_overgrowth" }, weight: 1.0f }
+		{ id: "7A000000000B0012", item: { count: 1, id: "ars_nouveau:ritual_restoration" }, weight: 1.0f }
+		{ id: "7A000000000B0013", item: { count: 1, id: "ars_nouveau:ritual_sanctuary" }, weight: 1.0f }
+		{ id: "7A000000000B0014", item: { count: 1, id: "ars_nouveau:ritual_scrying" }, weight: 1.0f }
+		{ id: "7A000000000B0015", item: { count: 1, id: "ars_nouveau:ritual_sunrise" }, weight: 1.0f }
+		{ id: "7A000000000B0016", item: { count: 1, id: "ars_nouveau:ritual_warping" }, weight: 1.0f }
+		{ id: "7A000000000B0017", item: { count: 1, id: "ars_nouveau:ritual_wilden_summon" }, weight: 1.0f }
+	]
+	title: "Uma tabuleta de ritual"
+}

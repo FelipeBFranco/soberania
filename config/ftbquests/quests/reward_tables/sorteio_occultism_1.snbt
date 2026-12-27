@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "occultism:spirit_attuned_gem"
+	}
+	id: "7A00000000390000"
+	loot_size: 1
+	order_index: 66
+	rewards: [
+		{ id: "7A00000000390001", item: { count: 6, id: "occultism:spirit_attuned_gem" }, weight: 10.0f }
+		{ id: "7A00000000390002", item: { count: 24, id: "occultism:otherworld_essence" }, weight: 8.0f }
+		{ id: "7A00000000390003", item: { count: 1, id: "occultism:book_of_binding_foliot" }, weight: 7.0f }
+		{ id: "7A00000000390004", item: { count: 8, id: "occultism:purified_ink" }, weight: 6.0f }
+		{ id: "7A00000000390005", item: { count: 1, id: "occultism:satchel" }, weight: 5.0f }
+		{ id: "7A00000000390006", item: { count: 1, id: "occultism:book_of_calling_foliot_farmer" }, weight: 4.0f }
+		{ id: "7A00000000390007", item: { count: 1, id: "occultism:chalk_light_blue" }, weight: 4.0f }
+		{ id: "7A00000000390008", item: { count: 2, id: "occultism:magic_lamp_empty" }, weight: 5.0f }
+		{ id: "7A00000000390009", item: { count: 4, id: "occultism:otherstone_frame" }, weight: 3.0f }
+		{ id: "7A0000000039000A", item: { count: 1, id: "occultism:divination_rod" }, weight: 3.0f }
+		{ id: "7A0000000039000B", item: { count: 2, id: "occultism:infused_lenses" }, weight: 4.0f }
+	]
+	title: "Oferenda de Foliot"
+}

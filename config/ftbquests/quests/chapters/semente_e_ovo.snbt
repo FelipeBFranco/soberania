@@ -38,17 +38,17 @@
 				{
 					id: "3900000003001001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3900000003001002"
-					item: { count: 6, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 4, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3900000003001003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632123392L
 					type: "random"
 				}
 			]
@@ -84,11 +84,11 @@
 				{
 					id: "3900000003002001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "3900000003002002"
-					item: { count: 4, id: "minecraft:ender_eye" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 			]
@@ -120,17 +120,17 @@
 				{
 					id: "3900000003003001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "3900000003003002"
-					item: { count: 4, id: "tensura:daemon_essence" }
+					item: { count: 6, id: "tensura:high_quality_magic_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3900000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -163,11 +163,11 @@
 				{
 					id: "3900000003004001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "3900000003004002"
-					item: { count: 8, id: "minecraft:soul_lantern" }
+					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -201,17 +201,17 @@
 				{
 					id: "3900000003005001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "3900000003005002"
-					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 3, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3900000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -247,11 +247,11 @@
 				{
 					id: "3900000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "3900000003006002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 6, id: "tensura:pure_magisteel_ingot" }
 					type: "item"
 				}
 			]
@@ -283,17 +283,17 @@
 				{
 					id: "3900000003007001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3900000003007002"
-					item: { count: 1, id: "minecraft:totem_of_undying" }
+					item: { count: 6, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3900000003007003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632123392L
 					type: "random"
 				}
 			]
@@ -327,17 +327,17 @@
 				{
 					id: "3900000003008001"
 					type: "xp"
-					xp: 500
+					xp: 1000
 				}
 				{
 					id: "3900000003008002"
-					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 2, id: "tensura:revival_elixir" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3900000003008003"
-					table_id: 720575940379279604L
+					table_id: 8791026472632188928L
 					type: "random"
 				}
 			]
@@ -372,7 +372,7 @@
 				{
 					id: "3900000003009001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3900000003009002"
@@ -382,7 +382,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3900000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632123392L
 					type: "random"
 				}
 			]
@@ -444,17 +444,17 @@
 				{
 					id: "390000000300A001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "390000000300A002"
-					item: { count: 16, id: "minecraft:egg" }
+					item: { count: 6, id: "tensura:high_quality_magic_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "390000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -486,7 +486,7 @@
 				{
 					id: "390000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "390000000300B002"
@@ -528,17 +528,17 @@
 				{
 					id: "390000000300C001"
 					type: "xp"
-					xp: 500
+					xp: 1000
 				}
 				{
 					id: "390000000300C002"
-					item: { count: 16, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 2, id: "tensura:revival_elixir" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "390000000300C003"
-					table_id: 720575940379279604L
+					table_id: 8791026472632188928L
 					type: "random"
 				}
 			]
@@ -571,7 +571,7 @@
 				{
 					id: "390000000300D001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "390000000300D002"
@@ -581,7 +581,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "390000000300D003"
-					table_id: 720575940379279604L
+					table_id: 8791026472632188928L
 					type: "random"
 				}
 			]
@@ -610,17 +610,17 @@
 				{
 					id: "390000000300E001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "390000000300E002"
-					item: { count: 1, id: "minecraft:jukebox" }
+					item: { count: 2, id: "minecraft:enchanted_golden_apple" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "390000000300E003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632123392L
 					type: "random"
 				}
 			]
@@ -657,17 +657,17 @@
 				{
 					id: "390000000300F001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "390000000300F002"
-					item: { count: 8, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 1, id: "tensura:hihiirokane_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "390000000300F003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632123392L
 					type: "random"
 				}
 			]

@@ -1,0 +1,32 @@
+{
+	icon: {
+		id: "mahoutsukai:scroll_projection"
+	}
+	id: "7A000000003D0000"
+	loot_size: 1
+	order_index: 70
+	rewards: [
+		{ id: "7A000000003D0001", item: { count: 8, id: "mahoutsukai:powdered_diamond" }, weight: 2.0f }
+		{ id: "7A000000003D0002", item: { count: 8, id: "mahoutsukai:powdered_emerald" }, weight: 2.0f }
+		{ id: "7A000000003D0003", item: { count: 8, id: "mahoutsukai:powdered_ender" }, weight: 2.0f }
+		{ id: "7A000000003D0004", item: { count: 8, id: "mahoutsukai:powdered_eye" }, weight: 2.0f }
+		{ id: "7A000000003D0005", item: { count: 8, id: "mahoutsukai:powdered_gold" }, weight: 2.0f }
+		{ id: "7A000000003D0006", item: { count: 8, id: "mahoutsukai:powdered_quartz" }, weight: 2.0f }
+		{ id: "7A000000003D0007", item: { count: 6, id: "mahoutsukai:spell_cloth" }, weight: 6.0f }
+		{ id: "7A000000003D0008", item: { count: 1, id: "mahoutsukai:attuned_diamond" }, weight: 5.0f }
+		{ id: "7A000000003D0009", item: { count: 1, id: "mahoutsukai:attuned_emerald" }, weight: 5.0f }
+		{ id: "7A000000003D000A", item: { count: 2, id: "mahoutsukai:fae_essence" }, weight: 5.0f }
+		{ id: "7A000000003D000B", item: { count: 1, id: "mahoutsukai:scroll_fay_sight" }, weight: 1.0f }
+		{ id: "7A000000003D000C", item: { count: 1, id: "mahoutsukai:scroll_gandr" }, weight: 1.0f }
+		{ id: "7A000000003D000D", item: { count: 1, id: "mahoutsukai:scroll_immunity_exchange" }, weight: 1.0f }
+		{ id: "7A000000003D000E", item: { count: 1, id: "mahoutsukai:scroll_insight" }, weight: 1.0f }
+		{ id: "7A000000003D000F", item: { count: 1, id: "mahoutsukai:scroll_probability_alter" }, weight: 1.0f }
+		{ id: "7A000000003D0010", item: { count: 1, id: "mahoutsukai:scroll_projection" }, weight: 1.0f }
+		{ id: "7A000000003D0011", item: { count: 1, id: "mahoutsukai:scroll_protective_displacement" }, weight: 1.0f }
+		{ id: "7A000000003D0012", item: { count: 1, id: "mahoutsukai:scroll_recall_familiar" }, weight: 1.0f }
+		{ id: "7A000000003D0013", item: { count: 1, id: "mahoutsukai:scroll_rho_aias" }, weight: 1.0f }
+		{ id: "7A000000003D0014", item: { count: 1, id: "mahoutsukai:scroll_strengthening" }, weight: 1.0f }
+		{ id: "7A000000003D0015", item: { count: 1, id: "mahoutsukai:scroll_summon_familiar" }, weight: 1.0f }
+	]
+	title: "Pergaminho rabiscado"
+}

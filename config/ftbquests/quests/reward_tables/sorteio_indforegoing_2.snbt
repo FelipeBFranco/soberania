@@ -1,0 +1,35 @@
+{
+	icon: {
+		id: "industrialforegoing:pink_slime_ingot"
+	}
+	id: "7A00000000190000"
+	loot_size: 1
+	order_index: 34
+	rewards: [
+		{ id: "7A00000000190001", item: { count: 2, id: "industrialforegoing:machine_frame_advanced" }, weight: 8.0f }
+		{ id: "7A00000000190002", item: { count: 1, id: "industrialforegoing:machine_frame_supreme" }, weight: 4.0f }
+		{ id: "7A00000000190003", item: { count: 1, id: "industrialforegoing:speed_addon_tier_2" }, weight: 7.0f }
+		{ id: "7A00000000190004", item: { count: 1, id: "industrialforegoing:efficiency_addon_tier_2" }, weight: 6.0f }
+		{ id: "7A00000000190005", item: { count: 1, id: "industrialforegoing:processing_addon_tier_2" }, weight: 4.0f }
+		{ id: "7A00000000190006", item: { count: 16, id: "industrialforegoing:pink_slime_ingot" }, weight: 8.0f }
+		{ id: "7A00000000190007", item: { count: 1, id: "industrialforegoing:range_addon_tier_6" }, weight: 5.0f }
+		{ id: "7A00000000190008", item: { count: 1, id: "industrialforegoing:range_addon_tier_11" }, weight: 2.0f }
+		{ id: "7A00000000190009", item: { count: 2, id: "industrialforegoing:black_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000A", item: { count: 2, id: "industrialforegoing:blue_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000B", item: { count: 2, id: "industrialforegoing:brown_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000C", item: { count: 2, id: "industrialforegoing:cyan_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000D", item: { count: 2, id: "industrialforegoing:gray_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000E", item: { count: 2, id: "industrialforegoing:green_laser_lens" }, weight: 0.5f }
+		{ id: "7A0000000019000F", item: { count: 2, id: "industrialforegoing:light_blue_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190010", item: { count: 2, id: "industrialforegoing:light_gray_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190011", item: { count: 2, id: "industrialforegoing:lime_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190012", item: { count: 2, id: "industrialforegoing:magenta_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190013", item: { count: 2, id: "industrialforegoing:orange_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190014", item: { count: 2, id: "industrialforegoing:pink_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190015", item: { count: 2, id: "industrialforegoing:purple_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190016", item: { count: 2, id: "industrialforegoing:red_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190017", item: { count: 2, id: "industrialforegoing:white_laser_lens" }, weight: 0.5f }
+		{ id: "7A00000000190018", item: { count: 2, id: "industrialforegoing:yellow_laser_lens" }, weight: 0.5f }
+	]
+	title: "Frasco de éter"
+}

@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco apotheosis:progression/haven | Achar o primeiro item com afixo"]
-premios = ["xp 50", "item minecraft:iron_ingot 16"]
+premios = ["xp 100", "item apotheosis:mysterious_scrap_metal 16"]
 icone = "minecraft:iron_sword"
 
 [[q]]
@@ -37,7 +37,7 @@ texto = [
 depende = ["afixo"]
 tarefas = ["item apotheosis:gem_dust 4", "item apotheosis:salvaging_table"]
 sem_receita = "gema esmagada por bigorna ou reciclada"
-premios = ["xp 60", "item minecraft:anvil"]
+premios = ["xp 120", "item apotheosis:timeworn_fabric 8"]
 
 [[q]]
 nome = "encaixe"
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["po_de_gema"]
 tarefas = ["item apotheosis:gem_cutting_table", "marcar Encaixei uma gema"]
-premios = ["xp 75", "item minecraft:amethyst_shard 16", "trouxa"]
+premios = ["xp 150", "item apotheosis:gem_dust 24", "sorteio gemas"]
 
 [[q]]
 nome = "reforja"
@@ -66,7 +66,7 @@ texto = [
 ]
 depende = ["po_de_gema"]
 tarefas = ["item apotheosis:simple_reforging_table"]
-premios = ["xp 100", "item minecraft:diamond 2", "trouxa"]
+premios = ["xp 200", "item apotheosis:timeworn_fabric 12", "sorteio gemas"]
 
 # ── Níveis de Mundo ──
 [[q]]
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["afixo", "era_2_ferro:ferro"]
 tarefas = ["avanco apotheosis:progression/frontier | Liberar a Fronteira"]
-premios = ["xp 125", "item minecraft:golden_apple 4", "bolsa"]
+premios = ["xp 250", "item apotheosis:luminous_crystal_shard 8", "sorteio gemas"]
 icone = "minecraft:iron_chestplate"
 
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["fronteira"]
 tarefas = ["avanco apotheosis:progression/ascent | Liberar a Ascensão"]
-premios = ["xp 200", "item minecraft:diamond 6", "bolsa"]
+premios = ["xp 400", "item apotheosis:arcane_sands 6", "sorteio apoth_2"]
 icone = "minecraft:diamond_chestplate"
 
 [[q]]
@@ -113,7 +113,7 @@ texto = [
 ]
 depende = ["ascensao"]
 tarefas = ["avanco apotheosis:progression/summit | Liberar o Cume"]
-premios = ["xp 350", "item minecraft:diamond_block 2", "dadiva"]
+premios = ["xp 700", "item apotheosis:godforged_pearl 6", "sorteio apoth_2"]
 icone = "minecraft:netherite_chestplate"
 era = 3
 opcional = true
@@ -132,7 +132,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco apothic_enchanting:30ench | Encantar um item no nível 30"]
-premios = ["xp 60", "item minecraft:lapis_lazuli 32"]
+premios = ["xp 120", "item minecraft:experience_bottle 32"]
 icone = "minecraft:enchanting_table"
 
 [[q]]
@@ -147,7 +147,7 @@ texto = [
 ]
 depende = ["tres_numeros", "era1:nether"]
 tarefas = ["avanco apothic_enchanting:hellshelf | Fazer a Estante Infernal", "avanco apothic_enchanting:seashelf | Fazer a Estante Marinha"]
-premios = ["xp 100", "item minecraft:book 16", "trouxa"]
+premios = ["xp 200", "item apothic_enchanting:seashelf 3", "sorteio estantes"]
 icone = "apothic_enchanting:seashelf"
 
 [[q]]
@@ -164,7 +164,7 @@ texto = [
 depende = ["estantes_vivas"]
 tarefas = ["item apothic_enchanting:infused_hellshelf 2"]
 sem_receita = "infusão na mesa de encantamentos"
-premios = ["xp 125", "item minecraft:blaze_rod 8", "trouxa"]
+premios = ["xp 250", "item apothic_enchanting:infused_seashelf 2", "sorteio estantes"]
 
 [[q]]
 nome = "biblioteca"
@@ -179,7 +179,7 @@ texto = [
 depende = ["infusao"]
 tarefas = ["item apothic_enchanting:library"]
 sem_receita = "bancada, com estantes infundidas"
-premios = ["xp 150", "item minecraft:experience_bottle 16", "bolsa"]
+premios = ["xp 300", "item minecraft:experience_bottle 64", "sorteio estantes"]
 
 [[q]]
 nome = "tomos"
@@ -193,7 +193,7 @@ texto = [
 ]
 depende = ["tres_numeros"]
 tarefas = ["item apothic_enchanting:scrap_tome"]
-premios = ["xp 60", "item minecraft:book 8"]
+premios = ["xp 120", "item apothic_enchanting:improved_scrap_tome"]
 opcional = true
 
 [[q]]
@@ -208,7 +208,7 @@ texto = [
 ]
 depende = ["infusao"]
 tarefas = ["avanco apothic_enchanting:deepshelf | Acordar a Estante das Profundezas"]
-premios = ["xp 200", "item minecraft:echo_shard 4", "bolsa"]
+premios = ["xp 400", "item apothic_enchanting:dormant_deepshelf 3", "sorteio estantes"]
 icone = "apothic_enchanting:deepshelf"
 
 [[q]]
@@ -224,7 +224,7 @@ texto = [
 ]
 depende = ["profundezas"]
 tarefas = ["avanco apothic_enchanting:100ench | Encantar um item no nível 100"]
-premios = ["xp 400", "item minecraft:enchanted_golden_apple", "dadiva"]
+premios = ["xp 800", "item apothic_enchanting:infused_breath 3", "sorteio apoth_2"]
 icone = "apothic_enchanting:draconic_endshelf"
 era = 3
 
@@ -242,7 +242,7 @@ texto = [
 ]
 depende = ["tres_numeros"]
 tarefas = ["avanco apothic_spawners:root | Recolher um gerador com Toque de Seda"]
-premios = ["xp 75", "item minecraft:bone 32"]
+premios = ["xp 150", "item apotheosis:spawner_chain"]
 icone = "minecraft:spawner"
 
 [[q]]
@@ -257,7 +257,7 @@ texto = [
 ]
 depende = ["gerador", "po_de_gema"]
 tarefas = ["avanco apothic_spawners:modifier | Modificar um gerador"]
-premios = ["xp 100", "item minecraft:redstone_block 4", "trouxa"]
+premios = ["xp 200", "sorteio runas", "item apotheosis:spawner_rune 2"]
 icone = "apotheosis:spawner_rune"
 
 [[q]]
@@ -272,7 +272,7 @@ texto = [
 ]
 depende = ["gerador"]
 tarefas = ["avanco apothic_spawners:capturing | Conseguir um ovo com Captura"]
-premios = ["xp 150", "item minecraft:egg 16", "bolsa"]
+premios = ["xp 300", "item minecraft:ghast_tear 4", "sorteio runas"]
 icone = "minecraft:zombie_spawn_egg"
 
 [[q]]
@@ -287,5 +287,5 @@ texto = [
 ]
 depende = ["gerador"]
 tarefas = ["item gateways:gate_pearl"]
-premios = ["xp 100", "item minecraft:ender_pearl 4", "trouxa"]
+premios = ["xp 200", "item minecraft:ender_pearl 16", "sorteio gemas"]
 opcional = true

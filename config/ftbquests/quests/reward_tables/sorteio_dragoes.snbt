@@ -1,0 +1,30 @@
+{
+	icon: {
+		id: "bookofdragons:nightfury_scales"
+	}
+	id: "7A000000005E0000"
+	loot_size: 1
+	order_index: 103
+	rewards: [
+		{ id: "7A000000005E0001", item: { count: 6, id: "bookofdragons:deadlynadder_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0002", item: { count: 6, id: "bookofdragons:gronckle_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0003", item: { count: 6, id: "bookofdragons:hideouszippleback_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0004", item: { count: 6, id: "bookofdragons:hobgobbler_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0005", item: { count: 6, id: "bookofdragons:monstrousnightmare_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0006", item: { count: 6, id: "bookofdragons:skrill_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0007", item: { count: 6, id: "bookofdragons:speed_stinger_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0008", item: { count: 6, id: "bookofdragons:terrible_terror_scales" }, weight: 1.0f }
+		{ id: "7A000000005E0009", item: { count: 6, id: "bookofdragons:whisperingdeath_scales" }, weight: 1.0f }
+		{ id: "7A000000005E000A", item: { count: 2, id: "bookofdragons:nightfury_scales" }, weight: 0.6f }
+		{ id: "7A000000005E000B", item: { count: 10, id: "bookofdragons:gronckle_iron" }, weight: 4.0f }
+		{ id: "7A000000005E000C", item: { count: 1, id: "bookofdragons:fireproof_scalemail" }, weight: 1.0f }
+		{ id: "7A000000005E000D", item: { count: 6, id: "iceandfire:dragonbone" }, weight: 2.0f }
+		{ id: "7A000000005E000E", item: { count: 1, id: "bookofdragons:barrens_roost_map" }, weight: 0.3f }
+		{ id: "7A000000005E000F", item: { count: 1, id: "bookofdragons:cave_roost_map" }, weight: 0.3f }
+		{ id: "7A000000005E0010", item: { count: 1, id: "bookofdragons:cliff_roost_map" }, weight: 0.3f }
+		{ id: "7A000000005E0011", item: { count: 1, id: "bookofdragons:glade_roost_map" }, weight: 0.3f }
+		{ id: "7A000000005E0012", item: { count: 1, id: "bookofdragons:strike_roost_map" }, weight: 0.3f }
+		{ id: "7A000000005E0013", item: { count: 1, id: "bookofdragons:wetland_roost_map" }, weight: 0.3f }
+	]
+	title: "Escamas trocadas"
+}

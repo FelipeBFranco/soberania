@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "waystones:warp_stone"
+	}
+	id: "7A000000005C0000"
+	loot_size: 1
+	order_index: 101
+	rewards: [
+		{ id: "7A000000005C0001", item: { count: 6, id: "waystones:warp_scroll" }, weight: 8.0f }
+		{ id: "7A000000005C0002", item: { count: 1, id: "waystones:warp_stone" }, weight: 4.0f }
+		{ id: "7A000000005C0003", item: { count: 16, id: "aether:zanite_gemstone" }, weight: 6.0f }
+		{ id: "7A000000005C0004", item: { count: 16, id: "twilightforest:steeleaf_ingot" }, weight: 6.0f }
+		{ id: "7A000000005C0005", item: { count: 12, id: "undergarden:froststeel_ingot" }, weight: 6.0f }
+		{ id: "7A000000005C0006", item: { count: 12, id: "eternal_starlight:aethersent_ingot" }, weight: 6.0f }
+		{ id: "7A000000005C0007", item: { count: 8, id: "eternal_starlight:golem_steel_ingot" }, weight: 5.0f }
+		{ id: "7A000000005C0008", item: { count: 1, id: "eternal_starlight:crescent_pendant" }, weight: 2.0f }
+		{ id: "7A000000005C0009", item: { count: 4, id: "deeperdarker:resonarium_plate" }, weight: 4.0f }
+		{ id: "7A000000005C000A", item: { count: 4, id: "the_bumblezone:royal_jelly_bottle" }, weight: 4.0f }
+		{ id: "7A000000005C000B", item: { count: 1, id: "the_bumblezone:honey_compass" }, weight: 3.0f }
+		{ id: "7A000000005C000C", item: { count: 2, id: "waystones:portal_scroll" }, weight: 4.0f }
+	]
+	title: "Lembrança de outro mundo"
+}

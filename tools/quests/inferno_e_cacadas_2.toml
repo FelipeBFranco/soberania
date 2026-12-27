@@ -24,7 +24,7 @@ texto = [
 ]
 depende = ["era_2_ferro:porta", "caca_e_rank:rank_a"]
 tarefas = ["estrutura tensura:hell/hell_gate"]
-premios = ["xp 100", "item minecraft:obsidian 16"]
+premios = ["xp 200", "item tensura:full_potion 2"]
 
 [[q]]
 nome = "inferno"
@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["portao"]
 tarefas = ["avanco tensura:hell"]
-premios = ["xp 150", "item minecraft:fire_charge 8", "trouxa"]
+premios = ["xp 300", "item tensura:full_potion 4", "sorteio tensura_2"]
 icone = "tensura:dead_end_rainbow"
 
 [[q]]
@@ -54,7 +54,7 @@ texto = [
 ]
 depende = ["inferno"]
 tarefas = ["avanco tensura:unholy_tourism"]
-premios = ["xp 125", "item minecraft:map 4", "bolsa"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal 6", "sorteio tensura_3"]
 opcional = true
 
 [[q]]
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["inferno"]
 tarefas = ["item tensura:daemon_essence 16"]
-premios = ["xp 100", "item tensura:high_quality_magic_crystal 2"]
+premios = ["xp 200", "item tensura:high_quality_magic_crystal 4"]
 sem_receita = "cai dos demônios do Inferno"
 
 [[q]]
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["essencia"]
 tarefas = ["avanco tensura:build_body"]
-premios = ["xp 125", "item tensura:magic_stone 2", "trouxa"]
+premios = ["xp 250", "item tensura:daemon_essence 12", "sorteio tensura_2"]
 
 [[q]]
 nome = "subdito"
@@ -99,7 +99,7 @@ texto = [
 ]
 depende = ["corpo"]
 tarefas = ["avanco tensura:hella_cool"]
-premios = ["xp 200", "item soberania:selo_de_vassalagem 2", "bolsa"]
+premios = ["xp 400", "item soberania:selo_de_vassalagem 2", "sorteio tensura_3"]
 
 [[q]]
 nome = "arquidemonio"
@@ -115,7 +115,7 @@ texto = [
 ]
 depende = ["essencia"]
 tarefas = ["mata tensura:arch_daemon"]
-premios = ["xp 200", "item tensura:daemon_essence 8", "bolsa"]
+premios = ["xp 400", "item tensura:daemon_core", "sorteio tensura_3"]
 
 [[q]]
 nome = "arco_iris"
@@ -128,7 +128,7 @@ texto = [
 ]
 depende = ["subdito", "arquidemonio"]
 tarefas = ["avanco tensura:rainbow_in_hell"]
-premios = ["xp 400", "item tensura:daemon_core 2", "dadiva"]
+premios = ["xp 800", "item tensura:hihiirokane_ingot", "sorteio tensura_4"]
 opcional = true
 
 [[q]]
@@ -143,7 +143,7 @@ texto = [
 ]
 depende = ["subdito"]
 tarefas = ["consome minecraft:polished_blackstone_bricks 64", "consome minecraft:soul_lantern 8"]
-premios = ["xp 150", "item minecraft:lodestone", "bolsa"]
+premios = ["xp 300", "item tensura:gold_coin 5", "sorteio tensura_2"]
 
 # ── Nomes que pesam ──
 [[q]]
@@ -161,7 +161,7 @@ texto = [
 ]
 depende = ["era_2_ferro:porta", "grandes_cacadas_1:orc_desastre"]
 tarefas = ["avanco tensura_neb:monster_ruler"]
-premios = ["xp 250", "item tensura:slime_core 2", "bolsa"]
+premios = ["xp 500", "item tensura:slime_core", "sorteio tensura_3"]
 icone = "tensura_boss_structure:rimuru_arena_map"
 
 [[q]]
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["arena", "espiritos_e_labirinto:espirito_medio"]
 tarefas = ["item tensura:pure_magisteel_ingot 8", "item tensura:high_potion 16"]
-premios = ["xp 100", "item tensura_boss_structure:beast_kingdom_of_eurazania_map"]
+premios = ["xp 200", "item tensura_boss_structure:beast_kingdom_of_eurazania_map"]
 sem_receita = "refino, alquimista anão ou baú"
 
 [[q]]
@@ -192,7 +192,7 @@ texto = [
 ]
 depende = ["preparo_feras"]
 tarefas = ["avanco tensura_neb:lion_king"]
-premios = ["xp 350", "item tensura:high_quality_magic_crystal 12", "dadiva"]
+premios = ["xp 700", "item tensura:monster_leather_special_a 4", "sorteio tensura_4"]
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 
 [[q]]
@@ -207,7 +207,7 @@ texto = [
 ]
 depende = ["carrion"]
 tarefas = ["item tensura:full_potion 4", "item minecraft:totem_of_undying"]
-premios = ["xp 100", "item tensura_boss_structure:hinata_church_map"]
+premios = ["xp 200", "item tensura_boss_structure:hinata_church_map"]
 sem_receita = "refino ou alquimista anão"
 
 [[q]]
@@ -223,7 +223,7 @@ texto = [
 ]
 depende = ["preparo_hinata"]
 tarefas = ["avanco tensura:great_saint_of_the_west"]
-premios = ["xp 350", "item minecraft:enchanted_golden_apple", "dadiva"]
+premios = ["xp 700", "sorteio tensura_4", "grimorio"]
 icone = "minecraft:golden_sword"
 
 [[q]]
@@ -240,7 +240,7 @@ texto = [
 ]
 depende = ["a_guilda:reputacao"]
 tarefas = ["existencia REPUTATION 100 | Reputação 100 com os anões"]
-premios = ["xp 200", "item tensura:gold_coin 8", "bolsa"]
+premios = ["xp 400", "item tensura:gold_coin 8", "sorteio tensura_3"]
 icone = "tensura:gold_coin"
 
 [[q]]
@@ -256,7 +256,7 @@ texto = [
 ]
 depende = ["amigo_do_rei"]
 tarefas = ["avanco tensura:hero_king"]
-premios = ["xp 400", "item tensura:orichalcum_ingot 8", "dadiva"]
+premios = ["xp 800", "opcoes esquemas", "sorteio tensura_4"]
 icone = "tensura:orichalcum_long_sword"
 
 [[q]]
@@ -274,7 +274,7 @@ texto = [
 ]
 depende = ["era_2_ferro:porta", "semente_e_ovo:cem_mil"]
 tarefas = ["marcar Achei a caverna e saí na ponta dos pés"]
-premios = ["xp 100", "item minecraft:arrow 64", "item tensura:high_potion 4"]
+premios = ["xp 200", "item tensura:full_potion 4", "item tensura:pure_magisteel_ingot 6"]
 
 [[q]]
 nome = "charybdis"
@@ -291,7 +291,7 @@ texto = [
 ]
 depende = ["preparo_charybdis"]
 tarefas = ["avanco tensura:ruler_of_the_skies"]
-premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
+premios = ["xp 1000", "sorteio tensura_4", "grimorio"]
 icone = "tensura:charybdis_scale"
 
 [[q]]
@@ -306,4 +306,4 @@ texto = [
 ]
 depende = ["charybdis", "forja_magica:esquema"]
 tarefas = ["item tensura:charybdis_scalemail_chestplate"]
-premios = ["xp 200", "item minecraft:elytra", "bolsa"]
+premios = ["xp 400", "item tensura:adamantite_ingot 3", "sorteio tensura_3"]

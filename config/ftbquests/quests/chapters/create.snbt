@@ -64,11 +64,11 @@
 				{
 					id: "2000000003001001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2000000003001002"
-					item: { count: 12, id: "minecraft:dried_kelp" }
+					item: { count: 16, id: "create:andesite_alloy" }
 					type: "item"
 				}
 			]
@@ -107,11 +107,11 @@
 				{
 					id: "2000000003002001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2000000003002002"
-					item: { count: 8, id: "minecraft:bread" }
+					item: { count: 2, id: "create:water_wheel" }
 					type: "item"
 				}
 			]
@@ -144,11 +144,11 @@
 				{
 					id: "2000000003003001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2000000003003002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 8, id: "create:large_cogwheel" }
 					type: "item"
 				}
 			]
@@ -185,11 +185,11 @@
 				{
 					id: "2000000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003004002"
-					item: { count: 2, id: "minecolonies:blockminecoloniesrack" }
+					item: { count: 4, id: "create:linear_chassis" }
 					type: "item"
 				}
 			]
@@ -219,11 +219,11 @@
 				{
 					id: "2000000003005001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003005002"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 12, id: "create:brass_ingot" }
 					type: "item"
 				}
 			]
@@ -261,11 +261,11 @@
 				{
 					id: "2000000003006001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003006002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 6, id: "create:large_cogwheel" }
 					type: "item"
 				}
 			]
@@ -302,11 +302,11 @@
 				{
 					id: "2000000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003007002"
-					item: { count: 32, id: "minecraft:oak_log" }
+					item: { count: 2, id: "create:large_water_wheel" }
 					type: "item"
 				}
 			]
@@ -339,11 +339,11 @@
 				{
 					id: "2000000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003008002"
-					item: { count: 16, id: "minecraft:white_wool" }
+					item: { count: 12, id: "create:white_sail" }
 					type: "item"
 				}
 			]
@@ -380,11 +380,11 @@
 				{
 					id: "2000000003009001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2000000003009002"
-					item: { count: 4, id: "minecraft:lever" }
+					item: { count: 4, id: "create:gearbox" }
 					type: "item"
 				}
 			]
@@ -424,12 +424,12 @@
 				{
 					id: "200000000300A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
 					id: "200000000300A002"
-					table_id: 720575940379279601L
+					table_id: 8791026472628060160L
 					type: "random"
 				}
 			]
@@ -475,17 +475,18 @@
 				{
 					id: "200000000300B001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "200000000300B002"
-					item: { count: 16, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 1, id: "create:flywheel" }
 					type: "item"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "200000000300B003"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
-					type: "item"
+					table_id: 8791026472628125696L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -523,11 +524,11 @@
 				{
 					id: "200000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000300C002"
-					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 16, id: "create:brass_ingot" }
 					type: "item"
 				}
 			]
@@ -568,11 +569,11 @@
 				{
 					id: "200000000300D001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "200000000300D002"
-					item: { count: 4, id: "minecraft:chest" }
+					item: { count: 6, id: "create:belt_connector" }
 					type: "item"
 				}
 			]
@@ -613,11 +614,11 @@
 				{
 					id: "200000000300E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "200000000300E002"
-					item: { count: 2, id: "minecolonies:blockminecoloniesrack" }
+					item: { count: 4, id: "create:andesite_tunnel" }
 					type: "item"
 				}
 			]
@@ -658,11 +659,11 @@
 				{
 					id: "200000000300F001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "200000000300F002"
-					item: { count: 16, id: "minecraft:ladder" }
+					item: { count: 2, id: "create:smart_chute" }
 					type: "item"
 				}
 			]
@@ -700,11 +701,11 @@
 				{
 					id: "2000000003010001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003010002"
-					item: { count: 8, id: "minecraft:iron_ingot" }
+					item: { count: 6, id: "create:item_vault" }
 					type: "item"
 				}
 			]
@@ -737,11 +738,11 @@
 				{
 					id: "2000000003011001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003011002"
-					item: { count: 4, id: "minecraft:hay_block" }
+					item: { count: 1, id: "create:potato_cannon" }
 					type: "item"
 				}
 			]
@@ -778,11 +779,11 @@
 				{
 					id: "2000000003012001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003012002"
-					item: { count: 1, id: "minecolonies:resourcescroll" }
+					item: { count: 2, id: "create:attribute_filter" }
 					type: "item"
 				}
 			]
@@ -818,11 +819,11 @@
 				{
 					id: "2000000003013001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003013002"
-					item: { count: 1, id: "minecraft:name_tag" }
+					item: { count: 12, id: "create:brass_ingot" }
 					type: "item"
 				}
 			]
@@ -858,11 +859,11 @@
 				{
 					id: "2000000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003014002"
-					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 8, id: "create:electron_tube" }
 					type: "item"
 				}
 			]
@@ -902,11 +903,11 @@
 				{
 					id: "2000000003015001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003015002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 2, id: "create:encased_fan" }
 					type: "item"
 				}
 			]
@@ -952,11 +953,11 @@
 				{
 					id: "2000000003016001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003016002"
-					item: { count: 32, id: "minecraft:sand" }
+					item: { count: 8, id: "create:andesite_casing" }
 					type: "item"
 				}
 			]
@@ -996,11 +997,11 @@
 				{
 					id: "2000000003017001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003017002"
-					item: { count: 1, id: "minecolonies:blockhutstonemason" }
+					item: { count: 24, id: "create:iron_sheet" }
 					type: "item"
 				}
 			]
@@ -1044,11 +1045,11 @@
 				{
 					id: "2000000003018001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003018002"
-					item: { count: 32, id: "minecraft:oak_log" }
+					item: { count: 2, id: "create:mechanical_saw" }
 					type: "item"
 				}
 			]
@@ -1090,11 +1091,11 @@
 				{
 					id: "2000000003019001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003019002"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 2, id: "create:encased_fan" }
 					type: "item"
 				}
 			]
@@ -1135,11 +1136,11 @@
 				{
 					id: "200000000301A001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "200000000301A002"
-					item: { count: 1, id: "minecolonies:blockhutcook" }
+					item: { count: 3, id: "create:encased_fan" }
 					type: "item"
 				}
 			]
@@ -1176,11 +1177,11 @@
 				{
 					id: "200000000301B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000301B002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 16, id: "minecraft:blaze_powder" }
 					type: "item"
 				}
 			]
@@ -1217,12 +1218,13 @@
 				{
 					id: "200000000301C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "200000000301C002"
-					item: { count: 1, id: "minecolonies:blockhutminer" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -1265,11 +1267,11 @@
 				{
 					id: "200000000301D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000301D002"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
+					item: { count: 2, id: "create:blaze_burner" }
 					type: "item"
 				}
 			]
@@ -1303,11 +1305,11 @@
 				{
 					id: "200000000301E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "200000000301E002"
-					item: { count: 16, id: "minecraft:copper_ingot" }
+					item: { count: 3, id: "create:raw_zinc_block" }
 					type: "item"
 				}
 			]
@@ -1341,12 +1343,12 @@
 				{
 					id: "200000000301F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
 					id: "200000000301F002"
-					table_id: 720575940379279601L
+					table_id: 8791026472628060160L
 					type: "random"
 				}
 			]
@@ -1385,11 +1387,11 @@
 				{
 					id: "2000000003020001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003020002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 16, id: "create:rose_quartz" }
 					type: "item"
 				}
 			]
@@ -1429,11 +1431,11 @@
 				{
 					id: "2000000003021001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003021002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 24, id: "create:brass_ingot" }
 					type: "item"
 				}
 			]
@@ -1468,11 +1470,11 @@
 				{
 					id: "2000000003022001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003022002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 8, id: "create:electron_tube" }
 					type: "item"
 				}
 			]
@@ -1513,12 +1515,12 @@
 				{
 					id: "2000000003023001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2000000003023002"
-					table_id: 720575940379279602L
+					table_id: 8791026472628125696L
 					type: "random"
 				}
 				{
@@ -1559,11 +1561,11 @@
 				{
 					id: "2000000003024001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003024002"
-					item: { count: 1, id: "minecolonies:blockhutfletcher" }
+					item: { count: 8, id: "create:crafter_slot_cover" }
 					type: "item"
 				}
 			]
@@ -1603,11 +1605,11 @@
 				{
 					id: "2000000003025001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003025002"
-					item: { count: 16, id: "minecraft:gunpowder" }
+					item: { count: 32, id: "minecraft:gunpowder" }
 					type: "item"
 				}
 			]
@@ -1648,11 +1650,11 @@
 				{
 					id: "2000000003026001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003026002"
-					item: { count: 2, id: "minecraft:bucket" }
+					item: { count: 2, id: "create:mechanical_pump" }
 					type: "item"
 				}
 			]
@@ -1690,11 +1692,11 @@
 				{
 					id: "2000000003027001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003027002"
-					item: { count: 1, id: "ars_nouveau:source_jar" }
+					item: { count: 8, id: "create:fluid_tank" }
 					type: "item"
 				}
 			]
@@ -1728,11 +1730,11 @@
 				{
 					id: "2000000003028001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003028002"
-					item: { count: 8, id: "minecraft:glass_bottle" }
+					item: { count: 2, id: "create:smart_fluid_pipe" }
 					type: "item"
 				}
 			]
@@ -1772,11 +1774,11 @@
 				{
 					id: "2000000003029001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003029002"
-					item: { count: 4, id: "minecraft:honey_bottle" }
+					item: { count: 6, id: "create:fluid_tank" }
 					type: "item"
 				}
 			]
@@ -1816,11 +1818,11 @@
 				{
 					id: "200000000302A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000302A002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 4, id: "create:fluid_valve" }
 					type: "item"
 				}
 			]
@@ -1862,11 +1864,11 @@
 				{
 					id: "200000000302B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000302B002"
-					item: { count: 2, id: "minecraft:nautilus_shell" }
+					item: { count: 1, id: "create:copper_diving_boots" }
 					type: "item"
 				}
 			]
@@ -1911,11 +1913,11 @@
 				{
 					id: "200000000302C001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "200000000302C002"
-					item: { count: 4, id: "minecraft:slime_ball" }
+					item: { count: 2, id: "create:super_glue" }
 					type: "item"
 				}
 			]
@@ -1945,11 +1947,11 @@
 				{
 					id: "200000000302D001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "200000000302D002"
-					item: { count: 16, id: "minecraft:oak_fence" }
+					item: { count: 8, id: "create:radial_chassis" }
 					type: "item"
 				}
 			]
@@ -1979,11 +1981,11 @@
 				{
 					id: "200000000302E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "200000000302E002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 2, id: "create:sticker" }
 					type: "item"
 				}
 			]
@@ -2024,11 +2026,11 @@
 				{
 					id: "200000000302F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "200000000302F002"
-					item: { count: 1, id: "minecolonies:blockhutbaker" }
+					item: { count: 32, id: "create:tree_fertilizer" }
 					type: "item"
 				}
 			]
@@ -2068,11 +2070,11 @@
 				{
 					id: "2000000003030001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003030002"
-					item: { count: 1, id: "minecolonies:blockhutcrusher" }
+					item: { count: 3, id: "create:mechanical_plough" }
 					type: "item"
 				}
 			]
@@ -2111,11 +2113,11 @@
 				{
 					id: "2000000003031001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003031002"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 8, id: "create:gantry_shaft" }
 					type: "item"
 				}
 			]
@@ -2157,11 +2159,11 @@
 				{
 					id: "2000000003032001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003032002"
-					item: { count: 8, id: "minecraft:lantern" }
+					item: { count: 4, id: "create:redstone_link" }
 					type: "item"
 				}
 			]
@@ -2200,11 +2202,11 @@
 				{
 					id: "2000000003033001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003033002"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: { count: 8, id: "create:sturdy_sheet" }
 					type: "item"
 				}
 			]
@@ -2243,11 +2245,11 @@
 				{
 					id: "2000000003034001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003034002"
-					item: { count: 64, id: "minecraft:gravel" }
+					item: { count: 64, id: "create:track" }
 					type: "item"
 				}
 			]
@@ -2278,11 +2280,11 @@
 				{
 					id: "2000000003035001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003035002"
-					item: { count: 4, id: "minecraft:lantern" }
+					item: { count: 4, id: "create:railway_casing" }
 					type: "item"
 				}
 			]
@@ -2317,12 +2319,12 @@
 				{
 					id: "2000000003036001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2000000003036002"
-					table_id: 720575940379279602L
+					table_id: 8791026472628125696L
 					type: "random"
 				}
 				{
@@ -2370,11 +2372,11 @@
 				{
 					id: "2000000003037001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003037002"
-					item: { count: 2, id: "minecolonies:blockhutcitizen" }
+					item: { count: 2, id: "create:schedule" }
 					type: "item"
 				}
 			]
@@ -2413,11 +2415,11 @@
 				{
 					id: "2000000003038001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003038002"
-					item: { count: 8, id: "minecraft:redstone_torch" }
+					item: { count: 2, id: "create:track_observer" }
 					type: "item"
 				}
 			]
@@ -2451,11 +2453,11 @@
 				{
 					id: "2000000003039001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003039002"
-					item: { count: 16, id: "minecraft:bamboo" }
+					item: { count: 48, id: "create:cardboard" }
 					type: "item"
 				}
 			]
@@ -2489,11 +2491,11 @@
 				{
 					id: "200000000303A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000303A002"
-					item: { count: 4, id: "minecolonies:blockminecoloniesrack" }
+					item: { count: 3, id: "create:package_filter" }
 					type: "item"
 				}
 			]
@@ -2532,11 +2534,11 @@
 				{
 					id: "200000000303B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000303B002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
+					item: { count: 24, id: "create:brass_casing" }
 					type: "item"
 				}
 			]
@@ -2570,12 +2572,12 @@
 				{
 					id: "200000000303C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
 					id: "200000000303C002"
-					table_id: 720575940379279601L
+					table_id: 8791026472628060160L
 					type: "random"
 				}
 			]
@@ -2617,11 +2619,11 @@
 				{
 					id: "200000000303D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "200000000303D002"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
+					item: { count: 2, id: "create:chain_conveyor" }
 					type: "item"
 				}
 			]
@@ -2670,11 +2672,11 @@
 				{
 					id: "200000000303E001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "200000000303E002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 2, id: "create:precision_mechanism" }
 					type: "item"
 				}
 			]
@@ -2715,11 +2717,11 @@
 				{
 					id: "200000000303F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "200000000303F002"
-					item: { count: 1, id: "minecolonies:blockpostbox" }
+					item: { count: 6, id: "create:display_board" }
 					type: "item"
 				}
 			]
@@ -2753,11 +2755,11 @@
 				{
 					id: "2000000003040001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003040002"
-					item: { count: 16, id: "minecraft:copper_ingot" }
+					item: { count: 6, id: "createaddition:copper_spool" }
 					type: "item"
 				}
 			]
@@ -2795,11 +2797,11 @@
 				{
 					id: "2000000003041001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003041002"
-					item: { count: 4, id: "minecraft:redstone_block" }
+					item: { count: 4, id: "createaddition:capacitor" }
 					type: "item"
 				}
 			]
@@ -2839,11 +2841,11 @@
 				{
 					id: "2000000003042001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003042002"
-					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 2, id: "createaddition:modular_accumulator" }
 					type: "item"
 				}
 			]
@@ -2876,11 +2878,11 @@
 				{
 					id: "2000000003043001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2000000003043002"
-					item: { count: 1, id: "minecolonies:ancienttome" }
+					item: { count: 4, id: "create:experience_block" }
 					type: "item"
 				}
 			]
@@ -2924,11 +2926,11 @@
 				{
 					id: "2000000003044001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2000000003044002"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
+					item: { count: 2, id: "create_enchantment_industry:super_experience_block" }
 					type: "item"
 				}
 			]
@@ -2970,11 +2972,11 @@
 				{
 					id: "2000000003045001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003045002"
-					item: { count: 4, id: "waystones:warp_dust" }
+					item: { count: 32, id: "create_hypertube:hypertube" }
 					type: "item"
 				}
 			]
@@ -3016,11 +3018,11 @@
 				{
 					id: "2000000003046001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2000000003046002"
-					item: { count: 32, id: "minecraft:terracotta" }
+					item: { count: 24, id: "copycats:copycat_block" }
 					type: "item"
 				}
 			]
@@ -3056,11 +3058,11 @@
 				{
 					id: "2000000003047001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2000000003047002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 16, id: "create_aquatic_ambitions:prismarine_alloy" }
 					type: "item"
 				}
 			]
@@ -3102,12 +3104,13 @@
 				{
 					id: "2000000003048001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003048002"
-					item: { count: 1, id: "minecolonies:blockhutdeliveryman" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -3143,11 +3146,11 @@
 				{
 					id: "2000000003049001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2000000003049002"
-					item: { count: 1, id: "minecolonies:blockhutkitchen" }
+					item: { count: 16, id: "create:honeyed_apple" }
 					type: "item"
 				}
 			]
@@ -3189,11 +3192,11 @@
 				{
 					id: "200000000304A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000304A002"
-					item: { count: 1, id: "minecolonies:blockhutstonesmeltery" }
+					item: { count: 4, id: "create:mechanical_drill" }
 					type: "item"
 				}
 			]
@@ -3235,11 +3238,11 @@
 				{
 					id: "200000000304B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000304B002"
-					item: { count: 16, id: "minecraft:oak_sapling" }
+					item: { count: 2, id: "create:mechanical_saw" }
 					type: "item"
 				}
 			]
@@ -3280,11 +3283,11 @@
 				{
 					id: "200000000304C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "200000000304C002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 8, id: "create:andesite_alloy_block" }
 					type: "item"
 				}
 			]
@@ -3335,11 +3338,11 @@
 				{
 					id: "200000000304D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000304D002"
-					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 1, id: "create:potato_cannon" }
 					type: "item"
 				}
 			]
@@ -3382,11 +3385,11 @@
 				{
 					id: "200000000304E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "200000000304E002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 9, id: "create:mechanical_crafter" }
 					type: "item"
 				}
 			]
@@ -3420,12 +3423,12 @@
 				{
 					id: "200000000304F001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					exclude_from_claim_all: true
 					id: "200000000304F002"
-					table_id: 720575940379279602L
+					table_id: 8791026472628125696L
 					type: "random"
 				}
 				{

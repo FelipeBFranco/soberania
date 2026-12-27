@@ -45,8 +45,8 @@
 			hide_dependency_lines: true
 			id: "0B00000000000101"
 			rewards: [
-				{ id: "0B00000000000401", type: "xp", xp: 30 }
-				{ exclude_from_claim_all: true, id: "0B00000000000501", table_id: 720575940379279601L, type: "random" }
+				{ id: "0B00000000000401", type: "xp", xp: 60 }
+				{ exclude_from_claim_all: true, id: "0B00000000000501", table_id: 8791026472634155008L, type: "random" }
 			]
 			shape: "gear"
 			size: 1.5d
@@ -67,8 +67,8 @@
 			]
 			id: "0B00000000000102"
 			rewards: [
-				{ id: "0B00000000000402", item: { count: 32, id: "minecraft:oak_log" }, type: "item" }
-				{ id: "0B00000000000502", type: "xp", xp: 30 }
+				{ id: "0B00000000000402", item: { count: 64, id: "minecraft:oak_log" }, type: "item" }
+				{ id: "0B00000000000502", type: "xp", xp: 60 }
 			]
 			subtitle: "Quem constrói o resto"
 			tasks: [{
@@ -92,9 +92,9 @@
 			]
 			id: "0B00000000000103"
 			rewards: [
-				{ id: "0B00000000000403", item: { count: 16, id: "minecraft:cooked_beef" }, type: "item" }
-				{ id: "0B00000000000503", type: "xp", xp: 30 }
-				{ exclude_from_claim_all: true, id: "0B00000000000603", table_id: 720575940379279601L, type: "random" }
+				{ id: "0B00000000000403", item: { count: 32, id: "minecraft:cooked_beef" }, type: "item" }
+				{ id: "0B00000000000503", type: "xp", xp: 60 }
+				{ exclude_from_claim_all: true, id: "0B00000000000603", table_id: 8791026472634155008L, type: "random" }
 			]
 			subtitle: "Onde tem cerveja, tem gente"
 			tasks: [{
@@ -119,7 +119,7 @@
 			id: "0B00000000000104"
 			rewards: [
 				{ id: "0B00000000000404", item: { count: 1, id: "minecolonies:blockhutcitizen" }, type: "item" }
-				{ id: "0B00000000000504", type: "xp", xp: 40 }
+				{ id: "0B00000000000504", type: "xp", xp: 80 }
 			]
 			subtitle: "Já brigam por comida"
 			tasks: [{
@@ -144,9 +144,9 @@
 			}
 			id: "0B00000000000105"
 			rewards: [
-				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000405", table_id: 720575940379279604L, type: "random" }
-				{ exclude_from_claim_all: true, id: "0B00000000000505", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000605", type: "xp", xp: 60 }
+				{ exclude_from_claim_all: true, id: "0B00000000000405", table_id: 720575940379279604L, type: "random" }
+				{ exclude_from_claim_all: true, id: "0B00000000000505", table_id: 8791026472634220544L, type: "random" }
+				{ id: "0B00000000000605", type: "xp", xp: 120 }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -171,7 +171,7 @@
 			id: "0B00000000000106"
 			rewards: [
 				{ existence: "MAX_EP", id: "0B00000000000406", type: "tensura_ftb:existence_value", value: 300 }
-				{ id: "0B00000000000506", type: "xp", xp: 40 }
+				{ id: "0B00000000000506", type: "xp", xp: 80 }
 			]
 			subtitle: "Um elogio perigoso"
 			tasks: [{
@@ -196,9 +196,9 @@
 			}
 			id: "0B00000000000107"
 			rewards: [
-				{ exclude_from_claim_all: true, id: "0B00000000000407", table_id: 720575940379279602L, type: "random" }
-				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000507", table_id: 720575940379279604L, type: "random" }
-				{ id: "0B00000000000607", type: "xp", xp: 60 }
+				{ exclude_from_claim_all: true, id: "0B00000000000407", table_id: 8791026472631992320L, type: "random" }
+				{ exclude_from_claim_all: true, id: "0B00000000000507", table_id: 720575940379279604L, type: "random" }
+				{ id: "0B00000000000607", type: "xp", xp: 120 }
 			]
 			shape: "hexagon"
 			size: 1.3d
@@ -225,8 +225,8 @@
 			hide_dependency_lines: true
 			id: "0B00000000000108"
 			rewards: [
-				{ id: "0B00000000000408", item: { count: 1, id: "minecraft:iron_axe" }, type: "item" }
-				{ id: "0B00000000000508", type: "xp", xp: 30 }
+				{ id: "0B00000000000408", item: { count: 1, id: "minecraft:diamond_axe" }, type: "item" }
+				{ id: "0B00000000000508", type: "xp", xp: 60 }
 			]
 			subtitle: "Machado na mão, árvore no chão"
 			tasks: [{
@@ -250,8 +250,8 @@
 			]
 			id: "0B00000000000109"
 			rewards: [
-				{ id: "0B00000000000409", item: { count: 32, id: "minecraft:bone_meal" }, type: "item" }
-				{ id: "0B00000000000509", type: "xp", xp: 30 }
+				{ id: "0B00000000000409", item: { count: 32, id: "minecolonies:compost" }, type: "item" }
+				{ id: "0B00000000000509", type: "xp", xp: 60 }
 			]
 			subtitle: "A primeira metade do problema"
 			tasks: [{
@@ -275,8 +275,8 @@
 			]
 			id: "0B0000000000010A"
 			rewards: [
-				{ id: "0B0000000000040A", type: "xp", xp: 30 }
-				{ exclude_from_claim_all: true, id: "0B0000000000050A", table_id: 720575940379279601L, type: "random" }
+				{ id: "0B0000000000040A", type: "xp", xp: 60 }
+				{ exclude_from_claim_all: true, id: "0B0000000000050A", table_id: 8791026472634155008L, type: "random" }
 			]
 			subtitle: "Papelada"
 			tasks: [{
@@ -299,7 +299,7 @@
 			id: "0B0000000000010B"
 			rewards: [
 				{ id: "0B0000000000040B", item: { count: 1, id: "minecolonies:blockhutdeliveryman" }, type: "item" }
-				{ id: "0B0000000000050B", type: "xp", xp: 40 }
+				{ id: "0B0000000000050B", type: "xp", xp: 80 }
 			]
 			subtitle: "O coração logístico"
 			tasks: [{
@@ -324,10 +324,10 @@
 			hide_dependency_lines: true
 			id: "0B0000000000010C"
 			rewards: [
-				{ id: "0B0000000000040C", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }
-				{ id: "0B0000000000050C", item: { count: 1, id: "minecraft:iron_chestplate" }, type: "item" }
-				{ id: "0B0000000000060C", type: "xp", xp: 40 }
-				{ exclude_from_claim_all: true, id: "0B0000000000070C", table_id: 720575940379279602L, type: "random" }
+				{ id: "0B0000000000040C", item: { count: 2, id: "minecolonies:scroll_guard_help" }, type: "item" }
+				{ id: "0B0000000000050C", item: { count: 2, id: "minecraft:shield" }, type: "item" }
+				{ id: "0B0000000000060C", type: "xp", xp: 80 }
+				{ exclude_from_claim_all: true, id: "0B0000000000070C", table_id: 8791026472634220544L, type: "random" }
 			]
 			subtitle: "Coragem com armadura"
 			tasks: [{
@@ -351,8 +351,8 @@
 			id: "0B0000000000010D"
 			optional: true
 			rewards: [
-				{ id: "0B0000000000040D", item: { count: 16, id: "minecraft:paper" }, type: "item" }
-				{ id: "0B0000000000050D", type: "xp", xp: 40 }
+				{ id: "0B0000000000040D", item: { count: 2, id: "minecolonies:ancienttome" }, type: "item" }
+				{ id: "0B0000000000050D", type: "xp", xp: 80 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -377,7 +377,7 @@
 			icon_scale: 0.8d
 			id: "0B0000000000010E"
 			optional: true
-			rewards: [{ id: "0B0000000000040E", type: "xp", xp: 30 }]
+			rewards: [{ id: "0B0000000000040E", type: "xp", xp: 60 }]
 			shape: "diamond"
 			size: 1.0d
 			subtitle: "Tudo vira pó"
@@ -400,7 +400,7 @@
 			icon_scale: 0.8d
 			id: "0B0000000000010F"
 			optional: true
-			rewards: [{ id: "0B0000000000040F", type: "xp", xp: 30 }]
+			rewards: [{ id: "0B0000000000040F", type: "xp", xp: 60 }]
 			shape: "diamond"
 			size: 1.0d
 			subtitle: "Não distingue tronco de perna"
@@ -424,8 +424,8 @@
 			id: "0B00000000000110"
 			optional: true
 			rewards: [
-				{ id: "0B00000000000410", item: { count: 16, id: "create:andesite_alloy" }, type: "item" }
-				{ id: "0B00000000000510", type: "xp", xp: 30 }
+				{ id: "0B00000000000410", item: { count: 8, id: "create:belt_connector" }, type: "item" }
+				{ id: "0B00000000000510", type: "xp", xp: 60 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -449,8 +449,8 @@
 			id: "0B00000000000111"
 			optional: true
 			rewards: [
-				{ exclude_from_claim_all: true, id: "0B00000000000411", table_id: 720575940379279601L, type: "random" }
-				{ id: "0B00000000000511", type: "xp", xp: 40 }
+				{ exclude_from_claim_all: true, id: "0B00000000000411", table_id: 8791026472628060160L, type: "random" }
+				{ id: "0B00000000000511", type: "xp", xp: 80 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -475,7 +475,7 @@
 			icon_scale: 0.8d
 			id: "0B00000000000112"
 			optional: true
-			rewards: [{ id: "0B00000000000412", type: "xp", xp: 30 }]
+			rewards: [{ id: "0B00000000000412", type: "xp", xp: 60 }]
 			shape: "diamond"
 			size: 1.0d
 			subtitle: "Onde se aprende glifo"
@@ -499,8 +499,8 @@
 			id: "0B00000000000113"
 			optional: true
 			rewards: [
-				{ id: "0B00000000000413", item: { count: 4, id: "ars_nouveau:source_gem" }, type: "item" }
-				{ id: "0B00000000000513", type: "xp", xp: 30 }
+				{ id: "0B00000000000413", item: { count: 16, id: "ars_nouveau:source_gem" }, type: "item" }
+				{ id: "0B00000000000513", type: "xp", xp: 60 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -526,8 +526,8 @@
 			id: "0B00000000000114"
 			optional: true
 			rewards: [
-				{ id: "0B00000000000414", item: { count: 1, id: "irons_spellbooks:copper_spell_book" }, type: "item" }
-				{ id: "0B00000000000514", type: "xp", xp: 30 }
+				{ id: "0B00000000000414", item: { count: 4, id: "irons_spellbooks:common_ink" }, type: "item" }
+				{ id: "0B00000000000514", type: "xp", xp: 60 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -552,9 +552,9 @@
 			id: "0B00000000000115"
 			optional: true
 			rewards: [
-				{ id: "0B00000000000415", item: { count: 8, id: "irons_spellbooks:arcane_essence" }, type: "item" }
-				{ exclude_from_claim_all: true, id: "0B00000000000515", table_id: 720575940379279601L, type: "random" }
-				{ id: "0B00000000000615", type: "xp", xp: 40 }
+				{ id: "0B00000000000415", item: { count: 16, id: "irons_spellbooks:arcane_essence" }, type: "item" }
+				{ exclude_from_claim_all: true, id: "0B00000000000515", table_id: 8791026472630550528L, type: "random" }
+				{ id: "0B00000000000615", type: "xp", xp: 80 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -580,8 +580,8 @@
 			id: "0B00000000000116"
 			optional: true
 			rewards: [
-				{ id: "0B00000000000416", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_fire_resistance" } }, count: 2, id: "minecraft:potion" }, type: "item" }
-				{ id: "0B00000000000516", type: "xp", xp: 30 }
+				{ id: "0B00000000000416", item: { count: 4, id: "minecraft:golden_apple" }, type: "item" }
+				{ id: "0B00000000000516", type: "xp", xp: 60 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -610,8 +610,8 @@
 			id: "0B00000000000117"
 			optional: true
 			rewards: [
-				{ exclude_from_claim_all: true, id: "0B00000000000417", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000517", type: "xp", xp: 40 }
+				{ exclude_from_claim_all: true, id: "0B00000000000417", table_id: 8791026472633565184L, type: "random" }
+				{ id: "0B00000000000517", type: "xp", xp: 80 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -640,8 +640,8 @@
 			id: "0B00000000000118"
 			optional: true
 			rewards: [
-				{ exclude_from_claim_all: true, id: "0B00000000000418", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000518", type: "xp", xp: 40 }
+				{ exclude_from_claim_all: true, id: "0B00000000000418", table_id: 8791026472632975360L, type: "random" }
+				{ id: "0B00000000000518", type: "xp", xp: 80 }
 			]
 			shape: "diamond"
 			size: 1.0d
@@ -671,9 +671,9 @@
 			id: "0B00000000000119"
 			rewards: [
 				{ id: "0B00000000000419", item: { count: 1, id: "minecolonies:blockhutbarracks" }, type: "item" }
-				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0B00000000000519", table_id: 720575940379279604L, type: "random" }
-				{ exclude_from_claim_all: true, id: "0B00000000000619", table_id: 720575940379279602L, type: "random" }
-				{ id: "0B00000000000719", type: "xp", xp: 100 }
+				{ exclude_from_claim_all: true, id: "0B00000000000519", table_id: 720575940379279604L, type: "random" }
+				{ id: "0B00000000000619", item: { count: 1, id: "soberania:grimorio_do_destino" }, type: "item" }
+				{ id: "0B00000000000719", type: "xp", xp: 200 }
 			]
 			shape: "gear"
 			size: 1.8d

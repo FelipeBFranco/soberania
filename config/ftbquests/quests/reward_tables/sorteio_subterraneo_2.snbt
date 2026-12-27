@@ -1,0 +1,19 @@
+{
+	icon: {
+		id: "undergarden:forgotten_ingot"
+	}
+	id: "7A000000005B0000"
+	loot_size: 1
+	order_index: 100
+	rewards: [
+		{ id: "7A000000005B0001", item: { count: 2, id: "undergarden:forgotten_ingot" }, weight: 8.0f }
+		{ id: "7A000000005B0002", item: { count: 12, id: "undergarden:utherium_crystal" }, weight: 9.0f }
+		{ id: "7A000000005B0003", item: { count: 3, id: "undergarden:froststeel_block" }, weight: 6.0f }
+		{ id: "7A000000005B0004", item: { count: 3, id: "undergarden:regalium_block" }, weight: 6.0f }
+		{ id: "7A000000005B0005", item: { count: 8, id: "undergarden:rogdorium" }, weight: 6.0f }
+		{ id: "7A000000005B0006", item: { count: 1, id: "undergarden:denizen_mask" }, weight: 3.0f }
+		{ id: "7A000000005B0007", item: { count: 1, id: "undergarden:denizen_totem" }, weight: 2.0f }
+		{ id: "7A000000005B0008", item: { count: 18, id: "undergarden:forgotten_nugget" }, weight: 5.0f }
+	]
+	title: "Saco dos Esquecidos"
+}

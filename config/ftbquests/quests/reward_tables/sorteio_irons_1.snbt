@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "irons_spellbooks:silver_ring"
+	}
+	id: "7A00000000340000"
+	loot_size: 1
+	order_index: 61
+	rewards: [
+		{ id: "7A00000000340001", item: { count: 2, id: "irons_spellbooks:rare_ink" }, weight: 9.0f }
+		{ id: "7A00000000340002", item: { count: 4, id: "irons_spellbooks:magic_cloth" }, weight: 8.0f }
+		{ id: "7A00000000340003", item: { count: 1, id: "irons_spellbooks:arcane_ingot" }, weight: 5.0f }
+		{ id: "7A00000000340004", item: { count: 1, id: "irons_spellbooks:silver_ring" }, weight: 5.0f }
+		{ id: "7A00000000340005", item: { count: 1, id: "irons_spellbooks:mana_ring" }, weight: 4.0f }
+		{ id: "7A00000000340006", item: { count: 1, id: "irons_spellbooks:cooldown_ring" }, weight: 3.0f }
+		{ id: "7A00000000340007", item: { count: 1, id: "irons_spellbooks:cast_time_ring" }, weight: 3.0f }
+		{ id: "7A00000000340008", item: { count: 1, id: "irons_spellbooks:concentration_amulet" }, weight: 3.0f }
+		{ id: "7A00000000340009", item: { count: 1, id: "irons_spellbooks:energized_core" }, weight: 4.0f }
+		{ id: "7A0000000034000A", item: { count: 3, id: "irons_spellbooks:icy_fang" }, weight: 5.0f }
+		{ id: "7A0000000034000B", item: { count: 2, id: "irons_spellbooks:blank_rune" }, weight: 6.0f }
+		{ id: "7A0000000034000C", item: { count: 4, id: "irons_spellbooks:lightning_bottle" }, weight: 5.0f }
+	]
+	title: "Bolsa do mago"
+}

@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "waystones:warp_scroll"
+	}
+	id: "7A000000005D0000"
+	loot_size: 1
+	order_index: 102
+	rewards: [
+		{ id: "7A000000005D0001", item: { count: 4, id: "waystones:warp_scroll" }, weight: 8.0f }
+		{ id: "7A000000005D0002", item: { count: 6, id: "waystones:return_scroll" }, weight: 8.0f }
+		{ id: "7A000000005D0003", item: { count: 1, id: "waystones:warp_stone" }, weight: 4.0f }
+		{ id: "7A000000005D0004", item: { count: 1, id: "waystones:waystone" }, weight: 5.0f }
+		{ id: "7A000000005D0005", item: { count: 24, id: "waystones:warp_dust" }, weight: 6.0f }
+		{ id: "7A000000005D0006", item: { count: 1, id: "waystones:portal_scroll" }, weight: 3.0f }
+		{ id: "7A000000005D0007", item: { count: 2, id: "waystones:attuned_shard" }, weight: 3.0f }
+	]
+	title: "Bornal de viajante"
+}

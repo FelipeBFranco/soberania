@@ -37,11 +37,11 @@
 				{
 					id: "4D00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4D00000003001002"
-					item: { count: 4, id: "minecraft:amethyst_shard" }
+					item: { count: 8, id: "theurgy:alchemical_salt_mineral" }
 					type: "item"
 				}
 			]
@@ -71,11 +71,11 @@
 				{
 					id: "4D00000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4D00000003002002"
-					item: { count: 32, id: "minecraft:charcoal" }
+					item: { count: 6, id: "minecraft:coal_block" }
 					type: "item"
 				}
 			]
@@ -104,11 +104,11 @@
 				{
 					id: "4D00000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D00000003003002"
-					item: { count: 32, id: "minecraft:charcoal" }
+					item: { count: 16, id: "theurgy:alchemical_salt_strata" }
 					type: "item"
 				}
 			]
@@ -142,11 +142,11 @@
 				{
 					id: "4D00000003004001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D00000003004002"
-					item: { count: 64, id: "minecraft:cobblestone" }
+					item: { count: 4, id: "theurgy:mercury_crystal" }
 					type: "item"
 				}
 			]
@@ -183,11 +183,11 @@
 				{
 					id: "4D00000003005001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D00000003005002"
-					item: { count: 2, id: "minecraft:bucket" }
+					item: { count: 16, id: "theurgy:sal_ammoniac_crystal" }
 					type: "item"
 				}
 			]
@@ -220,11 +220,11 @@
 				{
 					id: "4D00000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4D00000003006002"
-					item: { count: 8, id: "minecraft:raw_iron" }
+					item: { count: 1, id: "theurgy:divination_rod_t2" }
 					type: "item"
 				}
 			]
@@ -260,17 +260,17 @@
 				{
 					id: "4D00000003007001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4D00000003007002"
-					item: { count: 32, id: "minecraft:raw_iron" }
+					item: { count: 8, id: "theurgy:mercury_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D00000003007003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631074816L
 					type: "random"
 				}
 			]
@@ -320,17 +320,17 @@
 				{
 					id: "4D00000003008001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4D00000003008002"
-					item: { count: 2, id: "minecraft:lapis_block" }
+					item: { count: 1, id: "theurgy:divination_rod_t4" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D00000003008003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631074816L
 					type: "random"
 				}
 			]
@@ -378,11 +378,11 @@
 				{
 					id: "4D00000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D00000003009002"
-					item: { count: 16, id: "minecraft:coal" }
+					item: { count: 16, id: "forbidden_arcanus:arcane_crystal_dust" }
 					type: "item"
 				}
 			]
@@ -419,11 +419,11 @@
 				{
 					id: "4D0000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D0000000300A002"
-					item: { count: 2, id: "minecraft:phantom_membrane" }
+					item: { count: 8, id: "forbidden_arcanus:arcane_crystal" }
 					type: "item"
 				}
 			]
@@ -450,11 +450,11 @@
 				{
 					id: "4D0000000300B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4D0000000300B002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
+					item: { count: 6, id: "forbidden_arcanus:deorum_ingot" }
 					type: "item"
 				}
 			]
@@ -485,11 +485,11 @@
 				{
 					id: "4D0000000300C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4D0000000300C002"
-					item: { count: 2, id: "minecraft:coal_block" }
+					item: { count: 6, id: "forbidden_arcanus:obsidiansteel_ingot" }
 					type: "item"
 				}
 			]
@@ -529,17 +529,17 @@
 				{
 					id: "4D0000000300D001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4D0000000300D002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 6, id: "forbidden_arcanus:rune" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D0000000300D003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631140352L
 					type: "random"
 				}
 			]
@@ -583,17 +583,17 @@
 				{
 					id: "4D0000000300E001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4D0000000300E002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 4, id: "forbidden_arcanus:darkstone_pedestal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D0000000300E003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631140352L
 					type: "random"
 				}
 			]
@@ -633,11 +633,11 @@
 				{
 					id: "4D0000000300F001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4D0000000300F002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 8, id: "mahoutsukai:powdered_iron" }
 					type: "item"
 				}
 			]
@@ -667,11 +667,11 @@
 				{
 					id: "4D00000003010001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "4D00000003010002"
-					item: { count: 8, id: "minecraft:quartz" }
+					item: { count: 8, id: "mahoutsukai:powdered_gold" }
 					type: "item"
 				}
 			]
@@ -699,11 +699,11 @@
 				{
 					id: "4D00000003011001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4D00000003011002"
-					item: { count: 8, id: "minecraft:white_wool" }
+					item: { count: 4, id: "mahoutsukai:powdered_diamond" }
 					type: "item"
 				}
 			]
@@ -742,12 +742,13 @@
 				{
 					id: "4D00000003012001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4D00000003012002"
-					item: { count: 2, id: "minecraft:diamond" }
-					type: "item"
+					table_id: 8791026472631205888L
+					type: "random"
 				}
 			]
 			subtitle: "Pergaminho de Projeção"
@@ -779,17 +780,17 @@
 				{
 					id: "4D00000003013001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4D00000003013002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 6, id: "mahoutsukai:attuned_diamond" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4D00000003013003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631205888L
 					type: "random"
 				}
 			]

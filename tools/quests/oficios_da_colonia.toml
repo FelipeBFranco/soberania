@@ -24,7 +24,7 @@ texto = [
 ]
 depende = ["era0:ferramenta_construcao"]
 tarefas = ["marcar Escolhi o lugar do reino"]
-premios = ["xp 25", "item minecraft:bread 16"]
+premios = ["xp 50", "item minecolonies:colonymap"]
 icone = "minecraft:grass_block"
 
 [[q]]
@@ -46,7 +46,7 @@ texto = [
 ]
 depende = ["terreno"]
 tarefas = ["marcar Marquei os lotes no chão"]
-premios = ["xp 25", "item minecraft:oak_fence 32"]
+premios = ["xp 50", "item minecolonies:blockconstructiontape 32"]
 icone = "structurize:shapetool"
 
 [[q]]
@@ -63,7 +63,7 @@ texto = [
 ]
 depende = ["terreno"]
 tarefas = ["marcar Escolhi o estilo da colônia"]
-premios = ["xp 25", "item minecraft:oak_log 32"]
+premios = ["xp 50", "item minecraft:oak_log 64"]
 icone = "structurize:sceptergold"
 
 [[q]]
@@ -86,7 +86,7 @@ texto = [
 ]
 depende = ["reserva", "estilo"]
 tarefas = ["marcar Entendi a ordem"]
-premios = ["xp 25", "item create:andesite_alloy 8"]
+premios = ["xp 50", "item minecolonies:blockwaypoint 8"]
 icone = "minecraft:writable_book"
 
 [[q]]
@@ -103,7 +103,7 @@ texto = [
 ]
 depende = ["reserva"]
 tarefas = ["item minecraft:stone_bricks 64"]
-premios = ["xp 25", "item minecraft:gravel 64"]
+premios = ["xp 50", "item minecraft:stone_bricks 128"]
 
 [[q]]
 nome = "calcada"
@@ -119,7 +119,7 @@ texto = [
 ]
 depende = ["ruas"]
 tarefas = ["item mcwpaths:stone_flagstone_path 32"]
-premios = ["xp 25", "item minecraft:stone 64"]
+premios = ["xp 50", "item minecraft:lantern 16"]
 
 [[q]]
 nome = "pontes"
@@ -135,7 +135,7 @@ texto = [
 ]
 depende = ["ruas"]
 tarefas = ["item minecolonies:blockwaypoint 4"]
-premios = ["xp 25", "item minecraft:stone_brick_stairs 32"]
+premios = ["xp 50", "item minecolonies:scroll_tp 4"]
 
 [[q]]
 nome = "luz"
@@ -151,7 +151,7 @@ texto = [
 ]
 depende = ["reserva"]
 tarefas = ["item minecraft:lantern 16"]
-premios = ["xp 25", "item minecraft:torch 32"]
+premios = ["xp 50", "item minecraft:lantern 32"]
 
 [[q]]
 nome = "fronteira"
@@ -168,7 +168,7 @@ texto = [
 ]
 depende = ["ordem", "era1:torre"]
 tarefas = ["item minecolonies:blockhutguardtower"]
-premios = ["xp 50", "item minecraft:stone_bricks 64"]
+premios = ["xp 100", "item minecolonies:scroll_guard_help 2"]
 
 # ───────────────────────── O Construtor sem travar ─────────────────────────
 
@@ -186,7 +186,7 @@ texto = [
 ]
 depende = ["era1:construtor"]
 tarefas = ["avanco minecolonies:minecolonies/check_out_guide"]
-premios = ["xp 25", "item minecraft:oak_planks 64"]
+premios = ["xp 50", "item minecolonies:scroll_highlight 2"]
 icone = "minecraft:book"
 
 [[q]]
@@ -203,7 +203,7 @@ texto = [
 ]
 depende = ["guia_cabana"]
 tarefas = ["item minecolonies:resourcescroll"]
-premios = ["xp 25", "item minecraft:glass 32"]
+premios = ["xp 50", "item minecolonies:build_goggles"]
 
 [[q]]
 nome = "receita_tocha"
@@ -219,7 +219,7 @@ texto = [
 ]
 depende = ["guia_cabana"]
 tarefas = ["avanco minecolonies:minecolonies/building_add_recipe_torch"]
-premios = ["xp 50", "item minecraft:coal 32"]
+premios = ["xp 100", "item minecraft:coal_block 4"]
 icone = "minecraft:torch"
 
 [[q]]
@@ -237,7 +237,7 @@ texto = [
 ]
 depende = ["pergaminho"]
 tarefas = ["avanco minecolonies:minecolonies/build_builder_2"]
-premios = ["xp 75", "item minecraft:iron_ingot 16", "item minecolonies:blockhutbuilder"]
+premios = ["xp 150", "item minecraft:stone_bricks 128", "item minecolonies:assistanthammer_iron"]
 icone = "minecolonies:blockhutbuilder"
 
 [[q]]
@@ -259,7 +259,7 @@ texto = [
 ]
 depende = ["pergaminho"]
 tarefas = ["marcar Sei o que conferir"]
-premios = ["xp 25", "item minecraft:ladder 16"]
+premios = ["xp 50", "item minecolonies:scroll_highlight 3"]
 icone = "minecraft:clock"
 
 # ───────────────────────── Gente ─────────────────────────
@@ -278,7 +278,7 @@ texto = [
 ]
 depende = ["era1:cinco_almas"]
 tarefas = ["avanco minecolonies:minecolonies/build_citizen"]
-premios = ["xp 50", "item minecraft:white_bed 2"]
+premios = ["xp 100", "item minecraft:white_bed 4"]
 icone = "minecolonies:blockhutcitizen"
 
 [[q]]
@@ -298,7 +298,7 @@ texto = [
 ]
 depende = ["residencia"]
 tarefas = ["marcar Conferi as habilidades do meu povo"]
-premios = ["xp 25", "item minecraft:paper 16"]
+premios = ["xp 50", "item minecraft:experience_bottle 16"]
 icone = "minecraft:name_tag"
 
 [[q]]
@@ -315,7 +315,7 @@ texto = [
 ]
 depende = ["residencia", "era1:fazendeiro"]
 tarefas = ["avanco minecolonies:production/build_cook"]
-premios = ["xp 75", "item minecraft:cooked_beef 16"]
+premios = ["xp 150", "item minecraft:cooked_beef 64"]
 icone = "minecolonies:blockhutcook"
 
 [[q]]
@@ -332,7 +332,7 @@ texto = [
 ]
 depende = ["refeitorio"]
 tarefas = ["avanco minecolonies:minecolonies/citizen_eat_food_first"]
-premios = ["xp 50", "item minecraft:baked_potato 16", "item minecraft:cooked_cod 16"]
+premios = ["xp 100", "item minecolonies:steak_dinner 12", "item minecolonies:stew_trencher 12"]
 icone = "minecraft:cooked_beef"
 
 [[q]]
@@ -349,7 +349,7 @@ texto = [
 ]
 depende = ["cardapio"]
 tarefas = ["avanco soberania:oficios/cozinha"]
-premios = ["xp 50", "item minecraft:bowl 16", "item minecraft:carrot 16"]
+premios = ["xp 100", "item minecolonies:cheese_pizza 16", "item minecolonies:durum 32"]
 
 [[q]]
 nome = "hospital"
@@ -369,7 +369,7 @@ texto = [
 ]
 depende = ["residencia", "era1:universidade"]
 tarefas = ["avanco soberania:oficios/hospital"]
-premios = ["xp 75", "item minecraft:kelp 16", "item minecraft:golden_apple"]
+premios = ["xp 150", "item minecraft:golden_apple 4", "item tensura:high_potion 4"]
 
 [[q]]
 nome = "escola"
@@ -385,7 +385,7 @@ texto = [
 ]
 depende = ["residencia", "era1:universidade"]
 tarefas = ["avanco soberania:oficios/escola"]
-premios = ["xp 75", "item minecraft:paper 32"]
+premios = ["xp 150", "item minecraft:bookshelf 12"]
 
 [[q]]
 nome = "felicidade"
@@ -401,7 +401,7 @@ texto = [
 ]
 depende = ["refeitorio"]
 tarefas = ["marcar Li o humor da colônia"]
-premios = ["xp 25", "item minecraft:cake"]
+premios = ["xp 50", "item minecraft:cake 4"]
 icone = "minecraft:sunflower"
 
 # ───────────────────────── Matéria-prima ─────────────────────────
@@ -420,7 +420,7 @@ texto = [
 ]
 depende = ["era1:pedido"]
 tarefas = ["avanco minecolonies:production/build_miner"]
-premios = ["xp 75", "item minecraft:ladder 32", "item minecraft:torch 32"]
+premios = ["xp 150", "item minecraft:iron_pickaxe 2", "item minecraft:ladder 64"]
 icone = "minecolonies:blockhutminer"
 
 [[q]]
@@ -437,7 +437,7 @@ texto = [
 ]
 depende = ["era1:fazendeiro"]
 tarefas = ["item minecolonies:blockhutfield 2"]
-premios = ["xp 75", "item minecraft:bone_meal 32"]
+premios = ["xp 150", "item minecolonies:compost 32"]
 icone = "minecolonies:blockhutfield"
 
 [[q]]
@@ -454,7 +454,7 @@ texto = [
 ]
 depende = ["mina"]
 tarefas = ["avanco minecolonies:production/build_fisherman"]
-premios = ["xp 50", "item minecraft:cooked_cod 16"]
+premios = ["xp 100", "item aquaculture:iron_fishing_rod"]
 icone = "minecolonies:blockhutfisherman"
 
 [[q]]
@@ -471,7 +471,7 @@ texto = [
 ]
 depende = ["campos"]
 tarefas = ["avanco soberania:oficios/vacas"]
-premios = ["xp 50", "item minecraft:lead 2", "item minecraft:wheat 32"]
+premios = ["xp 100", "item minecraft:hay_block 16", "item minecraft:lead 4"]
 
 [[q]]
 nome = "rebanhos"
@@ -487,7 +487,7 @@ texto = [
 ]
 depende = ["pastor"]
 tarefas = ["avanco minecolonies:production/build_all_herders"]
-premios = ["xp 100", "item minecraft:leather 16", "item ars_nouveau:source_gem 4"]
+premios = ["xp 200", "item minecraft:hay_block 32", "item minecolonies:large_milk_bottle 8"]
 icone = "minecraft:hay_block"
 opcional = true
 
@@ -505,7 +505,7 @@ texto = [
 ]
 depende = ["campos", "era1:universidade"]
 tarefas = ["avanco minecolonies:production/build_composter"]
-premios = ["xp 75", "item minecolonies:compost 16"]
+premios = ["xp 150", "item minecolonies:compost 64"]
 icone = "minecolonies:blockhutcomposter"
 
 # ───────────────────────── Fábricas do reino ─────────────────────────
@@ -524,7 +524,7 @@ texto = [
 ]
 depende = ["era1:universidade"]
 tarefas = ["avanco soberania:oficios/universidade"]
-premios = ["xp 50", "item minecraft:book 6"]
+premios = ["xp 100", "item minecolonies:ancienttome 3"]
 icone = "minecolonies:blockhutuniversity"
 
 [[q]]
@@ -541,7 +541,7 @@ texto = [
 ]
 depende = ["pesquisa", "era1:lenhador"]
 tarefas = ["avanco minecolonies:production/build_sawmill"]
-premios = ["xp 75", "item minecraft:oak_log 64"]
+premios = ["xp 150", "item minecraft:oak_log 128"]
 icone = "minecolonies:blockhutsawmill"
 
 [[q]]
@@ -558,7 +558,7 @@ texto = [
 ]
 depende = ["pesquisa", "mina"]
 tarefas = ["avanco minecolonies:production/build_stonemason"]
-premios = ["xp 75", "item minecraft:stone_bricks 64"]
+premios = ["xp 150", "item minecraft:stone_bricks 128"]
 icone = "minecolonies:blockhutstonemason"
 
 [[q]]
@@ -575,7 +575,7 @@ texto = [
 ]
 depende = ["pesquisa", "mina"]
 tarefas = ["avanco minecolonies:production/build_blacksmith"]
-premios = ["xp 75", "item minecraft:iron_ingot 16"]
+premios = ["xp 150", "item minecraft:iron_block 6"]
 icone = "minecolonies:blockhutblacksmith"
 
 [[q]]
@@ -593,7 +593,7 @@ texto = [
 ]
 depende = ["ferreiro"]
 tarefas = ["item soberania:peca_de_mestre 2"]
-premios = ["xp 125", "item create:andesite_alloy 16", "trouxa"]
+premios = ["xp 250", "item minecraft:iron_block 8", "sorteio reino_2"]
 
 [[q]]
 nome = "fundicao"
@@ -609,7 +609,7 @@ texto = [
 ]
 depende = ["pesquisa", "mina"]
 tarefas = ["avanco minecolonies:production/build_smeltery"]
-premios = ["xp 75", "item minecraft:coal 32"]
+premios = ["xp 150", "item minecraft:raw_iron_block 6"]
 icone = "minecolonies:blockhutsmeltery"
 
 [[q]]
@@ -626,7 +626,7 @@ texto = [
 ]
 depende = ["era1:fazendeiro"]
 tarefas = ["avanco minecolonies:production/build_baker"]
-premios = ["xp 75", "item minecraft:wheat 64"]
+premios = ["xp 150", "item minecolonies:durum 48"]
 icone = "minecolonies:blockhutbaker"
 
 [[q]]
@@ -643,7 +643,7 @@ texto = [
 ]
 depende = ["ferreiro"]
 tarefas = ["avanco soberania:oficios/mecanico"]
-premios = ["xp 100", "item minecraft:redstone 32", "item create:andesite_alloy 16"]
+premios = ["xp 200", "item minecraft:hopper 4", "item minecraft:redstone_block 4"]
 
 # ───────────────────────── Logística ─────────────────────────
 
@@ -661,7 +661,7 @@ texto = [
 ]
 depende = ["era1:armazem"]
 tarefas = ["avanco minecolonies:production/build_delivery_person"]
-premios = ["xp 75", "item minecraft:leather_boots", "item minecraft:sugar 16"]
+premios = ["xp 150", "item minecraft:saddle", "item minecolonies:blockminecoloniesrack 6"]
 icone = "minecolonies:blockhutdeliveryman"
 
 [[q]]
@@ -678,7 +678,7 @@ texto = [
 ]
 depende = ["entregador"]
 tarefas = ["marcar Defini um estoque mínimo"]
-premios = ["xp 50", "item minecraft:chest 4"]
+premios = ["xp 100", "item minecolonies:blockminecoloniesrack 6"]
 icone = "minecolonies:clipboard"
 
 [[q]]
@@ -695,7 +695,7 @@ texto = [
 ]
 depende = ["entregador"]
 tarefas = ["avanco minecolonies:production/post_and_stash"]
-premios = ["xp 75", "item create:andesite_alloy 16"]
+premios = ["xp 150", "item minecolonies:scroll_area_tp 2"]
 icone = "minecolonies:blockpostbox"
 
 [[q]]
@@ -712,7 +712,7 @@ texto = [
 ]
 depende = ["entregador"]
 tarefas = ["avanco soberania:oficios/armazem_2"]
-premios = ["xp 75", "item functionalstorage:oak_1 2"]
+premios = ["xp 150", "item minecolonies:blockminecoloniesrack 12"]
 icone = "minecolonies:blockminecoloniesrack"
 
 # ───────────────────────── Saber ─────────────────────────
@@ -731,7 +731,7 @@ texto = [
 ]
 depende = ["era1:universidade"]
 tarefas = ["avanco minecolonies:production/build_library"]
-premios = ["xp 75", "item minecraft:paper 32", "item minecraft:lapis_lazuli 16"]
+premios = ["xp 150", "item minecraft:bookshelf 24", "item minecolonies:ancienttome 2"]
 icone = "minecolonies:blockhutlibrary"
 
 [[q]]
@@ -748,7 +748,7 @@ texto = [
 ]
 depende = ["biblioteca"]
 tarefas = ["avanco minecolonies:production/build_enchanter"]
-premios = ["xp 100", "item ars_nouveau:source_gem 8"]
+premios = ["xp 200", "item minecraft:lapis_block 6"]
 icone = "minecolonies:blockhutenchanter"
 
 [[q]]
@@ -765,7 +765,7 @@ texto = [
 ]
 depende = ["feiticeiro"]
 tarefas = ["item soberania:sigilo_arcano 2"]
-premios = ["xp 125", "item tensura:low_quality_magic_crystal 8"]
+premios = ["xp 250", "item ars_nouveau:source_gem 32"]
 opcional = true
 
 [[q]]
@@ -782,7 +782,7 @@ texto = [
 ]
 depende = ["feiticeiro"]
 tarefas = ["avanco soberania:oficios/alquimista"]
-premios = ["xp 100", "item minecraft:nether_wart 8", "item minecraft:glass_bottle 16"]
+premios = ["xp 200", "item minecraft:glowstone_dust 32", "item minecraft:nether_wart 32"]
 opcional = true
 
 # ───────────────────────── Defesa ─────────────────────────
@@ -801,7 +801,7 @@ texto = [
 ]
 depende = ["era1:torre"]
 tarefas = ["marcar Meus guardas têm ordens"]
-premios = ["xp 50", "item minecraft:arrow 64", "item minecraft:shield"]
+premios = ["xp 100", "item minecolonies:scroll_guard_help 3", "item minecraft:shield 2"]
 icone = "minecolonies:blockhutguardtower"
 
 [[q]]
@@ -819,7 +819,7 @@ texto = [
 ]
 depende = ["patrulha"]
 tarefas = ["avanco soberania:era1/invasor"]
-premios = ["xp 100", "item minecraft:golden_apple 2", "item tensura:low_quality_magic_crystal 6"]
+premios = ["xp 200", "item minecolonies:scroll_buff 6", "item tensura:high_potion 6"]
 icone = "minecraft:iron_sword"
 
 [[q]]
@@ -836,7 +836,7 @@ texto = [
 ]
 depende = ["patrulha", "era1:universidade"]
 tarefas = ["avanco minecolonies:military/build_barracks"]
-premios = ["xp 125", "item minecraft:iron_ingot 32"]
+premios = ["xp 250", "item minecraft:iron_block 8"]
 icone = "minecolonies:blockhutbarracks"
 
 [[q]]
@@ -854,7 +854,7 @@ texto = [
 ]
 depende = ["quartel"]
 tarefas = ["avanco minecolonies:military/army_8"]
-premios = ["xp 125", "item minecraft:cooked_beef 32", "trouxa"]
+premios = ["xp 250", "item minecolonies:scroll_buff 6", "sorteio reino_1"]
 icone = "minecolonies:banner_rally_guards"
 
 [[q]]
@@ -871,7 +871,7 @@ texto = [
 ]
 depende = ["patrulha", "ordem"]
 tarefas = ["avanco soberania:oficios/guarita"]
-premios = ["xp 75", "item minecraft:stone_brick_wall 64"]
+premios = ["xp 150", "item minecraft:stone_bricks 192"]
 
 # ───────────────────────── Vassalos na colônia ─────────────────────────
 
@@ -889,7 +889,7 @@ texto = [
 ]
 depende = ["era1:taverna"]
 tarefas = ["item soberania:selo_de_vassalagem"]
-premios = ["xp 50", "item tensura:low_quality_magic_crystal 4"]
+premios = ["xp 100", "item tensura:high_potion 6"]
 
 [[q]]
 nome = "juramento"
@@ -906,7 +906,7 @@ texto = [
 ]
 depende = ["selo"]
 tarefas = ["avanco soberania:suditos/juramento"]
-premios = ["xp 100", "ep 100", "item ars_nouveau:source_gem 4"]
+premios = ["xp 200", "ep 100", "item soberania:selo_de_vassalagem"]
 icone = "tensura:low_quality_magic_crystal"
 
 [[q]]
@@ -923,7 +923,7 @@ texto = [
 ]
 depende = ["juramento"]
 tarefas = ["marcar Dei um ofício ao meu vassalo"]
-premios = ["xp 50", "item minecraft:bread 32"]
+premios = ["xp 100", "item minecolonies:scroll_buff 4"]
 icone = "minecraft:emerald"
 
 # ───────────────────────── População e marcos ─────────────────────────
@@ -942,7 +942,7 @@ texto = [
 ]
 depende = ["era1:dez_almas"]
 tarefas = ["avanco soberania:era1/prefeitura_3"]
-premios = ["xp 125", "item minecraft:glass 64", "item create:andesite_alloy 16"]
+premios = ["xp 250", "item tensura:gold_coin", "item minecolonies:scroll_tp 8"]
 icone = "minecolonies:blockhuttownhall"
 
 [[q]]
@@ -960,7 +960,7 @@ texto = [
 ]
 depende = ["era1:dez_almas"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_25"]
-premios = ["xp 125", "item minecraft:cooked_beef 32", "trouxa"]
+premios = ["xp 250", "item tensura:gold_coin 2", "sorteio reino_1"]
 icone = "minecraft:bell"
 
 [[q]]
@@ -977,7 +977,7 @@ texto = [
 ]
 depende = ["vinte_cinco", "era1:universidade"]
 tarefas = ["marcar A pesquisa terminou"]
-premios = ["xp 75", "item minecraft:white_bed 4"]
+premios = ["xp 150", "item minecolonies:scroll_area_tp 4"]
 icone = "minecolonies:blockhutuniversity"
 
 [[q]]
@@ -995,7 +995,7 @@ texto = [
 ]
 depende = ["posto_avancado"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_50"]
-premios = ["xp 125", "item ars_nouveau:source_gem 8", "bolsa"]
+premios = ["xp 250", "item tensura:gold_coin 4", "sorteio reino_2"]
 icone = "minecraft:goat_horn"
 
 [[q]]
@@ -1012,7 +1012,7 @@ texto = [
 ]
 depende = ["prefeitura_tres"]
 tarefas = ["avanco soberania:era2/prefeitura_4"]
-premios = ["xp 125", "item minecraft:stone_bricks 64", "item tensura:low_quality_magic_crystal 8"]
+premios = ["xp 250", "item tensura:gold_coin 3", "item minecolonies:scroll_area_tp 6"]
 icone = "minecolonies:blockhuttownhall"
 
 [[q]]
@@ -1030,5 +1030,5 @@ texto = [
 ]
 depende = ["prefeitura_quatro"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
-premios = ["xp 125", "ep 100", "item create:andesite_alloy 32"]
+premios = ["xp 250", "ep 200", "item tensura:gold_coin 8"]
 icone = "minecolonies:blockhuttownhall"

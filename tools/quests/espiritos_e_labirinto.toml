@@ -20,7 +20,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_a"]
 tarefas = ["avanco tensura:otherworldly_biomes"]
-premios = ["xp 100", "item minecraft:map 4", "trouxa"]
+premios = ["xp 200", "item tensura:medium_quality_magic_crystal 8", "sorteio tensura_1"]
 opcional = true
 
 [[q]]
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["caca_e_rank:rank_a"]
 tarefas = ["bioma tensura:ancient_forest"]
-premios = ["xp 50", "item minecraft:torch 32"]
+premios = ["xp 100", "item tensura:high_quality_magic_crystal 2"]
 
 [[q]]
 nome = "feras"
@@ -52,7 +52,7 @@ texto = [
 ]
 depende = ["floresta"]
 tarefas = ["item tensura:elemental_essence 2"]
-premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6"]
+premios = ["xp 120", "item tensura:monster_leather_b 10"]
 sem_receita = "cai de espíritos médios e maiores"
 
 [[q]]
@@ -67,7 +67,7 @@ texto = [
 ]
 depende = ["feras"]
 tarefas = ["item tensura:earth_elemental_shard 4", "item tensura:fire_elemental_shard 4", "item tensura:water_elemental_shard 4", "item tensura:wind_elemental_shard 4", "item tensura:space_elemental_shard 4"]
-premios = ["xp 100", "item tensura:element_core_empty", "trouxa"]
+premios = ["xp 200", "item tensura:element_core_empty", "sorteio elementos"]
 sem_receita = "cai do espírito de cada elemento"
 
 # ── O Labirinto ──
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["floresta"]
 tarefas = ["avanco tensura:labyrinth"]
-premios = ["xp 100", "item minecraft:golden_carrot 16"]
+premios = ["xp 200", "item tensura:high_potion 6"]
 icone = "tensura:labyrinth_stone"
 
 [[q]]
@@ -101,7 +101,7 @@ texto = [
 ]
 depende = ["labirinto"]
 tarefas = ["avanco tensura:elementalist"]
-premios = ["xp 100", "item minecraft:golden_apple 2", "trouxa"]
+premios = ["xp 200", "item tensura:elemental_essence 4", "sorteio elementos"]
 
 [[q]]
 nome = "espirito_medio"
@@ -115,7 +115,7 @@ texto = [
 ]
 depende = ["oracao"]
 tarefas = ["espirito UNIDENTIFIED MEDIUM | Contrato com um espírito médio ou maior"]
-premios = ["xp 75", "item tensura:high_quality_magic_crystal"]
+premios = ["xp 150", "sorteio elementos"]
 icone = "tensura:elemental_essence"
 
 [[q]]
@@ -130,7 +130,7 @@ texto = [
 ]
 depende = ["labirinto"]
 tarefas = ["avanco tensura:just_a_test"]
-premios = ["xp 50", "item minecraft:totem_of_undying"]
+premios = ["xp 100", "item tensura:high_potion 6"]
 opcional = true
 escondida = true
 
@@ -148,7 +148,7 @@ texto = [
 ]
 depende = ["espirito_medio", "escola_de_habilidades:pocao", "forja_magica:magipedra_superior"]
 tarefas = ["item tensura:full_potion 2", "item minecraft:ender_pearl 16"]
-premios = ["xp 60", "item minecraft:golden_apple 4"]
+premios = ["xp 120", "item tensura:high_quality_magic_crystal 3"]
 minimo = 1
 sem_receita = "refino ou alquimista anão"
 
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["preparo"]
 tarefas = ["avanco tensura:spirit_protector"]
-premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
+premios = ["xp 500", "item tensura:pure_magisteel_ingot 6", "sorteio tensura_3"]
 
 [[q]]
 nome = "bencao"
@@ -182,7 +182,7 @@ texto = [
 ]
 depende = ["colosso"]
 tarefas = ["avanco tensura:blessed_one"]
-premios = ["xp 200", "item tensura:elemental_essence 8", "bolsa"]
+premios = ["xp 400", "opcoes nucleos", "sorteio tensura_3"]
 
 # ── O reino agradece ──
 [[q]]
@@ -197,5 +197,5 @@ texto = [
 ]
 depende = ["fragmentos"]
 tarefas = ["consome tensura:elemental_essence 4", "consome minecraft:moss_block 32"]
-premios = ["xp 100", "item minecraft:flowering_azalea 8", "bolsa"]
+premios = ["xp 200", "item tensura:elemental_essence 6", "sorteio tensura_2"]
 sem_receita = "cai de espíritos médios e maiores"

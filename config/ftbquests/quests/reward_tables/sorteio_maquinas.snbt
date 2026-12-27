@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "mekanism:steel_casing"
+	}
+	id: "7A00000000260000"
+	loot_size: 1
+	order_index: 47
+	rewards: [
+		{ id: "7A00000000260001", item: { count: 2, id: "create:precision_mechanism" }, weight: 8.0f }
+		{ id: "7A00000000260002", item: { count: 24, id: "mekanism:alloy_infused" }, weight: 8.0f }
+		{ id: "7A00000000260003", item: { count: 32, id: "mekanism:ingot_steel" }, weight: 8.0f }
+		{ id: "7A00000000260004", item: { count: 2, id: "enderio:double_layer_capacitor" }, weight: 6.0f }
+		{ id: "7A00000000260005", item: { count: 3, id: "immersiveengineering:heavy_engineering" }, weight: 6.0f }
+		{ id: "7A00000000260006", item: { count: 2, id: "industrialforegoing:machine_frame_simple" }, weight: 6.0f }
+		{ id: "7A00000000260007", item: { count: 32, id: "pneumaticcraft:plastic" }, weight: 5.0f }
+		{ id: "7A00000000260008", item: { count: 16, id: "powah:steel_energized" }, weight: 6.0f }
+		{ id: "7A00000000260009", item: { count: 2, id: "mekanism:upgrade_speed" }, weight: 5.0f }
+		{ id: "7A0000000026000A", item: { count: 1, id: "oritech:machine_core_2" }, weight: 4.0f }
+		{ id: "7A0000000026000B", item: { count: 2, id: "pipez:advanced_upgrade" }, weight: 4.0f }
+	]
+	title: "Encomenda da fábrica"
+}

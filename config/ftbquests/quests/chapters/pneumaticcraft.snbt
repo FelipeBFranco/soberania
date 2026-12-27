@@ -43,11 +43,11 @@
 				{
 					id: "4700000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4700000003001002"
-					item: { count: 4, id: "minecraft:tnt" }
+					item: { count: 6, id: "pneumaticcraft:compressed_iron_block" }
 					type: "item"
 				}
 			]
@@ -80,11 +80,11 @@
 				{
 					id: "4700000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4700000003002002"
-					item: { count: 4, id: "minecraft:coal_block" }
+					item: { count: 16, id: "pneumaticcraft:pressure_tube" }
 					type: "item"
 				}
 			]
@@ -126,17 +126,17 @@
 				{
 					id: "4700000003003001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4700000003003002"
-					item: { count: 8, id: "pneumaticcraft:pressure_chamber_glass" }
+					item: { count: 16, id: "pneumaticcraft:pressure_chamber_glass" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4700000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629305344L
 					type: "random"
 				}
 			]
@@ -171,11 +171,11 @@
 				{
 					id: "4700000003004001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4700000003004002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 2, id: "pneumaticcraft:air_canister" }
 					type: "item"
 				}
 			]
@@ -211,11 +211,11 @@
 				{
 					id: "4700000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4700000003005002"
-					item: { count: 8, id: "minecraft:redstone_block" }
+					item: { count: 4, id: "pneumaticcraft:volume_upgrade" }
 					type: "item"
 				}
 			]
@@ -247,11 +247,11 @@
 				{
 					id: "4700000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4700000003006002"
-					item: { count: 4, id: "minecraft:bucket" }
+					item: { count: 1, id: "pneumaticcraft:large_tank" }
 					type: "item"
 				}
 			]
@@ -284,11 +284,11 @@
 				{
 					id: "4700000003007001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4700000003007002"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: { count: 2, id: "pneumaticcraft:refinery_output" }
 					type: "item"
 				}
 			]
@@ -321,17 +321,17 @@
 				{
 					id: "4700000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4700000003008002"
-					item: { count: 32, id: "minecraft:coal" }
+					item: { count: 32, id: "pneumaticcraft:plastic" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4700000003008003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629305344L
 					type: "random"
 				}
 			]
@@ -368,12 +368,13 @@
 				{
 					id: "4700000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4700000003009002"
-					item: { count: 32, id: "minecraft:sugar" }
-					type: "item"
+					table_id: 8791026472629436416L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -404,17 +405,17 @@
 				{
 					id: "470000000300A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "470000000300A002"
-					item: { count: 16, id: "minecraft:emerald" }
+					item: { count: 3, id: "minecraft:emerald_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "470000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629305344L
 					type: "random"
 				}
 			]
@@ -451,11 +452,11 @@
 				{
 					id: "470000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "470000000300B002"
-					item: { count: 4, id: "minecraft:redstone_lamp" }
+					item: { count: 8, id: "pneumaticcraft:transistor" }
 					type: "item"
 				}
 			]
@@ -494,17 +495,17 @@
 				{
 					id: "470000000300C001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "470000000300C002"
-					item: { count: 16, id: "pneumaticcraft:plastic" }
+					item: { count: 12, id: "pneumaticcraft:capacitor" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "470000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629305344L
 					type: "random"
 				}
 			]
@@ -538,17 +539,17 @@
 				{
 					id: "470000000300D001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "470000000300D002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 1, id: "pneumaticcraft:assembly_program_drill_laser" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "470000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629370880L
 					type: "random"
 				}
 			]
@@ -584,12 +585,13 @@
 				{
 					id: "470000000300E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "470000000300E002"
-					item: { count: 32, id: "minecraft:wheat_seeds" }
-					type: "item"
+					table_id: 8791026472629436416L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -618,11 +620,11 @@
 				{
 					id: "470000000300F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "470000000300F002"
-					item: { count: 8, id: "minecraft:chest" }
+					item: { count: 6, id: "pneumaticcraft:logistics_core" }
 					type: "item"
 				}
 			]
@@ -660,17 +662,17 @@
 				{
 					id: "4700000003010001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4700000003010002"
-					item: { count: 32, id: "pneumaticcraft:programming_puzzle" }
+					item: { count: 64, id: "pneumaticcraft:programming_puzzle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4700000003010003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629370880L
 					type: "random"
 				}
 			]
@@ -710,11 +712,11 @@
 				{
 					id: "4700000003011001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4700000003011002"
-					item: { count: 1, id: "pneumaticcraft:drill_bit_iron" }
+					item: { count: 1, id: "pneumaticcraft:drill_bit_diamond" }
 					type: "item"
 				}
 			]
@@ -747,11 +749,11 @@
 				{
 					id: "4700000003012001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4700000003012002"
-					item: { count: 32, id: "minecraft:smooth_stone" }
+					item: { count: 6, id: "pneumaticcraft:elevator_base" }
 					type: "item"
 				}
 			]
@@ -791,17 +793,18 @@
 				{
 					id: "4700000003013001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4700000003013002"
-					item: { count: 8, id: "minecraft:diamond" }
-					type: "item"
+					table_id: 8791026472629436416L
+					type: "random"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4700000003013003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629370880L
 					type: "random"
 				}
 			]
@@ -836,11 +839,11 @@
 				{
 					id: "4700000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4700000003014002"
-					item: { count: 2, id: "pneumaticcraft:gun_ammo" }
+					item: { count: 2, id: "pneumaticcraft:gun_ammo_explosive" }
 					type: "item"
 				}
 			]

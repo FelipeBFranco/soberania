@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "cataclysm:ignitium_ingot"
+	}
+	id: "7A00000000550000"
+	loot_size: 1
+	order_index: 94
+	rewards: [
+		{ id: "7A00000000550001", item: { count: 2, id: "cataclysm:ignitium_ingot" }, weight: 7.0f }
+		{ id: "7A00000000550002", item: { count: 3, id: "cataclysm:witherite_ingot" }, weight: 7.0f }
+		{ id: "7A00000000550003", item: { count: 2, id: "cataclysm:cursium_ingot" }, weight: 6.0f }
+		{ id: "7A00000000550004", item: { count: 8, id: "cataclysm:ancient_metal_ingot" }, weight: 7.0f }
+		{ id: "7A00000000550005", item: { count: 4, id: "cataclysm:enderite_ingot" }, weight: 5.0f }
+		{ id: "7A00000000550006", item: { count: 1, id: "cataclysm:essence_of_the_storm" }, weight: 4.0f }
+		{ id: "7A00000000550007", item: { count: 1, id: "cataclysm:void_jaw" }, weight: 3.0f }
+		{ id: "7A00000000550008", item: { count: 4, id: "minecraft:netherite_ingot" }, weight: 6.0f }
+		{ id: "7A00000000550009", item: { count: 1, id: "tensura:revival_elixir" }, weight: 4.0f }
+		{ id: "7A0000000055000A", item: { count: 1, id: "cataclysm:ignitium_upgrade_smithing_template" }, weight: 3.0f }
+		{ id: "7A0000000055000B", item: { count: 1, id: "cataclysm:cursium_upgrade_smithing_template" }, weight: 3.0f }
+		{ id: "7A0000000055000C", item: { count: 1, id: "cataclysm:monstrous_horn" }, weight: 2.0f }
+	]
+	title: "Espólio de gigante"
+}

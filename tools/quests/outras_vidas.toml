@@ -26,7 +26,7 @@ texto = [
 ]
 depende = ["era0:despertar"]
 tarefas = ["marcar Olhei todas as placas"]
-premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 
 # ── Harpia ──
 [[q]]
@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tensura:harpy"]
-premios = ["xp 15", "item minecraft:feather 16"]
+premios = ["xp 30", "item minecraft:feather 32"]
 icone = "minecraft:feather"
 opcional = true
 
@@ -53,7 +53,7 @@ texto = [
 ]
 depende = ["harpia"]
 tarefas = ["raca tensura:harpy_queen"]
-premios = ["xp 100", "item minecraft:phantom_membrane 8"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -68,7 +68,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tensura:wight"]
-premios = ["xp 15", "item minecraft:bone 16"]
+premios = ["xp 30", "item tensura:low_quality_magic_crystal 8"]
 icone = "minecraft:bone"
 opcional = true
 
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["espectro"]
 tarefas = ["raca tensura:wight_king"]
-premios = ["xp 100", "item minecraft:wither_skeleton_skull"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tensura:giant"]
-premios = ["xp 15", "item minecraft:cooked_beef 32"]
+premios = ["xp 30", "item tensura:monster_leather_c 6"]
 icone = "minecraft:cobblestone_wall"
 opcional = true
 
@@ -111,7 +111,7 @@ texto = [
 ]
 depende = ["gigante"]
 tarefas = ["raca tensura:ancient_giant"]
-premios = ["xp 100", "item minecraft:ancient_debris 2"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -126,7 +126,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tensura_kumodesu:small_lesser_taratect"]
-premios = ["xp 15", "item minecraft:string 32"]
+premios = ["xp 30", "item tensura:sticky_thread 12"]
 icone = "minecraft:cobweb"
 opcional = true
 
@@ -140,7 +140,7 @@ texto = [
 ]
 depende = ["taratect"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 60", "item minecraft:fermented_spider_eye 8"]
+premios = ["xp 120", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -155,7 +155,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:sculk_worm"]
-premios = ["xp 15", "item minecraft:sculk 16"]
+premios = ["xp 30", "item minecraft:sculk_catalyst 2"]
 icone = "minecraft:sculk"
 opcional = true
 
@@ -169,7 +169,7 @@ texto = [
 ]
 depende = ["verme"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 60", "item minecraft:echo_shard 2"]
+premios = ["xp 120", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -184,7 +184,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:insect"]
-premios = ["xp 15", "item minecraft:honey_bottle 4"]
+premios = ["xp 30", "item tensura:high_potion 2"]
 icone = "minecraft:honeycomb"
 opcional = true
 
@@ -198,7 +198,7 @@ texto = [
 ]
 depende = ["inseto"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 60", "item minecraft:honeycomb 16"]
+premios = ["xp 120", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -213,7 +213,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:direwolf"]
-premios = ["xp 15", "item minecraft:beef 16"]
+premios = ["xp 30", "item tensura:monster_leather_d 12"]
 icone = "minecraft:bone_meal"
 opcional = true
 
@@ -227,7 +227,7 @@ texto = [
 ]
 depende = ["lobo"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 60", "item minecraft:cooked_mutton 16"]
+premios = ["xp 120", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -242,7 +242,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:lesser_elemental"]
-premios = ["xp 15", "item minecraft:magma_cream 8"]
+premios = ["xp 30", "item tensura:elemental_essence 2"]
 icone = "minecraft:blaze_powder"
 opcional = true
 
@@ -256,7 +256,7 @@ texto = [
 ]
 depende = ["elemental"]
 tarefas = ["raca mysticism:medium_elemental"]
-premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6"]
+premios = ["xp 120", "sorteio elementos"]
 escondida = true
 opcional = true
 
@@ -271,7 +271,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:lesser_angel"]
-premios = ["xp 15", "item minecraft:golden_carrot 8"]
+premios = ["xp 30", "item tensura:high_potion 3"]
 icone = "minecraft:white_wool"
 opcional = true
 
@@ -285,7 +285,7 @@ texto = [
 ]
 depende = ["anjo"]
 tarefas = ["raca mysticism:greater_angel"]
-premios = ["xp 60", "item minecraft:glowstone 8"]
+premios = ["xp 120", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -300,7 +300,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:phantom"]
-premios = ["xp 15", "item minecraft:phantom_membrane 4"]
+premios = ["xp 30", "item tensura:magic_bottle 8"]
 icone = "minecraft:phantom_membrane"
 opcional = true
 
@@ -314,7 +314,7 @@ texto = [
 ]
 depende = ["fantasma"]
 tarefas = ["raca mysticism:field_officer"]
-premios = ["xp 60", "item minecraft:iron_sword"]
+premios = ["xp 120", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -329,7 +329,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:forgotten"]
-premios = ["xp 15", "item minecraft:writable_book"]
+premios = ["xp 30", "item tensura:low_quality_magic_crystal 12"]
 icone = "minecraft:paper"
 opcional = true
 
@@ -343,7 +343,7 @@ texto = [
 ]
 depende = ["esquecido"]
 tarefas = ["raca mysticism:remnant"]
-premios = ["xp 100", "item minecraft:name_tag"]
+premios = ["xp 200", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -358,7 +358,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:restricted_human"]
-premios = ["xp 15", "item minecraft:cooked_beef 24"]
+premios = ["xp 30", "item tensura:high_potion 3"]
 icone = "minecraft:chain"
 opcional = true
 
@@ -372,7 +372,7 @@ texto = [
 ]
 depende = ["restrito"]
 tarefas = ["raca mysticism:restricted_saint"]
-premios = ["xp 100", "item minecraft:golden_apple 2"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -387,7 +387,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:attuned_wyrm"]
-premios = ["xp 15", "item minecraft:salmon 16"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "minecraft:turtle_scute"
 opcional = true
 
@@ -401,7 +401,7 @@ texto = [
 ]
 depende = ["wyrm"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 60", "item minecraft:blue_ice 4"]
+premios = ["xp 120", "sorteio elementos"]
 escondida = true
 opcional = true
 
@@ -416,7 +416,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mysticism:dragonoid"]
-premios = ["xp 15", "item minecraft:cooked_mutton 16"]
+premios = ["xp 30", "item tensura:monster_leather_b 4"]
 icone = "minecraft:dragon_breath"
 opcional = true
 
@@ -430,7 +430,7 @@ texto = [
 ]
 depende = ["dragonoide"]
 tarefas = ["raca mysticism:true_dragonoid"]
-premios = ["xp 100", "item minecraft:dragon_head"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -445,7 +445,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mortal_cultivation:wastelander_race"]
-premios = ["xp 15", "item minecraft:bamboo 32"]
+premios = ["xp 30", "item mortal_cultivation:spirit_fruit 4"]
 icone = "minecraft:bamboo"
 opcional = true
 
@@ -459,7 +459,7 @@ texto = [
 ]
 depende = ["errante"]
 tarefas = ["raca mortal_cultivation:foundation_establishment_race"]
-premios = ["xp 60", "item minecraft:ghast_tear 2"]
+premios = ["xp 120", "sorteio pilulas"]
 escondida = true
 opcional = true
 
@@ -474,7 +474,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca mortal_cultivation:monkey_race"]
-premios = ["xp 15", "item minecraft:melon_slice 32"]
+premios = ["xp 30", "item mortal_cultivation:strength_pill 2"]
 icone = "minecraft:melon_slice"
 opcional = true
 
@@ -488,7 +488,7 @@ texto = [
 ]
 depende = ["macaco"]
 tarefas = ["raca mortal_cultivation:spirit_monkey_race"]
-premios = ["xp 60", "item minecraft:golden_apple 2"]
+premios = ["xp 120", "sorteio pilulas"]
 escondida = true
 opcional = true
 
@@ -503,7 +503,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tennogamenolife:flugel"]
-premios = ["xp 15", "item minecraft:book 16"]
+premios = ["xp 30", "item tennogamenolife:star_essence"]
 icone = "minecraft:book"
 opcional = true
 
@@ -517,7 +517,7 @@ texto = [
 ]
 depende = ["flugel"]
 tarefas = ["raca tennogamenolife:higher_flugel"]
-premios = ["xp 100", "item minecraft:bookshelf 8"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -532,7 +532,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tennogamenolife:machine"]
-premios = ["xp 15", "item minecraft:redstone 32"]
+premios = ["xp 30", "item tennogamenolife:mechanical_core"]
 icone = "minecraft:redstone"
 opcional = true
 
@@ -546,7 +546,7 @@ texto = [
 ]
 depende = ["maquina"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 100", "item minecraft:redstone_block 8"]
+premios = ["xp 200", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -561,7 +561,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tennogamenolife:lesser_dragonia"]
-premios = ["xp 15", "item minecraft:cooked_porkchop 16"]
+premios = ["xp 30", "item tensura:monster_leather_b 4"]
 icone = "minecraft:fire_charge"
 opcional = true
 
@@ -575,7 +575,7 @@ texto = [
 ]
 depende = ["dragonia"]
 tarefas = ["raca tennogamenolife:middle_dragonia"]
-premios = ["xp 60", "item minecraft:fire_charge 16"]
+premios = ["xp 120", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -590,7 +590,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tennogamenolife:dwarf"]
-premios = ["xp 15", "item minecraft:raw_iron 32"]
+premios = ["xp 30", "item tensura:low_magisteel_ingot 8"]
 icone = "minecraft:anvil"
 opcional = true
 
@@ -604,7 +604,7 @@ texto = [
 ]
 depende = ["anao_ferreiro"]
 tarefas = ["raca tennogamenolife:nii_tiruvirugu"]
-premios = ["xp 60", "item minecraft:anvil"]
+premios = ["xp 120", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -619,7 +619,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca trarcane:lesser_fairy"]
-premios = ["xp 15", "item minecraft:honey_bottle 8"]
+premios = ["xp 30", "item tensura:elemental_essence 2"]
 icone = "minecraft:pink_petals"
 opcional = true
 
@@ -633,7 +633,7 @@ texto = [
 ]
 depende = ["fada"]
 tarefas = ["raca trarcane:fairy"]
-premios = ["xp 100", "item minecraft:glow_berries 32"]
+premios = ["xp 200", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -648,7 +648,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca trarcane:genasi"]
-premios = ["xp 15", "item minecraft:prismarine_shard 8"]
+premios = ["xp 30", "item tensura:elemental_essence 2"]
 icone = "minecraft:prismarine_shard"
 opcional = true
 
@@ -662,7 +662,7 @@ texto = [
 ]
 depende = ["genasi"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 100", "item minecraft:heart_of_the_sea"]
+premios = ["xp 200", "sorteio elementos"]
 escondida = true
 opcional = true
 
@@ -677,7 +677,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca trarcane:tiefling"]
-premios = ["xp 15", "item minecraft:nether_wart 16"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "minecraft:nether_wart"
 opcional = true
 
@@ -691,7 +691,7 @@ texto = [
 ]
 depende = ["tiefling"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 100", "item minecraft:magma_cream 16"]
+premios = ["xp 200", "sorteio tensura_1"]
 escondida = true
 opcional = true
 
@@ -706,7 +706,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca stextras:kobold"]
-premios = ["xp 15", "item minecraft:raw_gold 8"]
+premios = ["xp 30", "item tensura:monster_leather_c 12"]
 icone = "minecraft:raw_gold"
 opcional = true
 
@@ -720,7 +720,7 @@ texto = [
 ]
 depende = ["kobold"]
 tarefas = ["raca stextras:kobold_trader"]
-premios = ["xp 60", "item tensura:silver_coin 4"]
+premios = ["xp 120", "item tensura:silver_coin 12"]
 escondida = true
 opcional = true
 
@@ -735,7 +735,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca stextras:wispfolk"]
-premios = ["xp 15", "item minecraft:glowstone_dust 16"]
+premios = ["xp 30", "item tensura:wind_elemental_shard 3"]
 icone = "minecraft:glowstone_dust"
 opcional = true
 
@@ -749,7 +749,7 @@ texto = [
 ]
 depende = ["fatuo"]
 tarefas = ["raca stextras:gale_wisp"]
-premios = ["xp 100", "item minecraft:wind_charge 16"]
+premios = ["xp 200", "sorteio elementos"]
 escondida = true
 opcional = true
 
@@ -764,7 +764,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca stextras:mystic_fox"]
-premios = ["xp 15", "item minecraft:sweet_berries 32"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "minecraft:sweet_berries"
 opcional = true
 
@@ -778,7 +778,7 @@ texto = [
 ]
 depende = ["raposa"]
 tarefas = ["raca stextras:soul_beast"]
-premios = ["xp 100", "item minecraft:golden_apple 2"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -793,7 +793,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca stextras:pixie"]
-premios = ["xp 15", "item minecraft:flowering_azalea 4"]
+premios = ["xp 30", "item tensura:elemental_essence 2"]
 icone = "minecraft:azalea"
 opcional = true
 
@@ -807,7 +807,7 @@ texto = [
 ]
 depende = ["pixie"]
 tarefas = ["raca stextras:high_pixie"]
-premios = ["xp 100", "item minecraft:spore_blossom"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -822,7 +822,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca stextras:insect"]
-premios = ["xp 15", "item minecraft:honey_bottle 4"]
+premios = ["xp 30", "item tensura:monster_leather_c 6"]
 icone = "minecraft:brown_dye"
 opcional = true
 
@@ -836,6 +836,6 @@ texto = [
 ]
 depende = ["besouro"]
 tarefas = ["raca stextras:insectar"]
-premios = ["xp 100", "item minecraft:honey_block 8"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 opcional = true

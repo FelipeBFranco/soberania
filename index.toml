@@ -146,7 +146,7 @@ hash = "8655a46f7aaaf1e6bebffb079937da7760244f6f212a47713e7808df5131781b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/capital.snbt"
-hash = "183ebd14fd2f8e931704b476ec524a43da3b9b5fd0b70b17fe7b086fa6e262a6"
+hash = "c707d921d81fd9cf51e7933cb7cdbc252332235aec82ad66f07071512ef37f81"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/como_funciona.snbt"
@@ -314,7 +314,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "f44e6d2304cd2315e62033d4b060088f2ffeb2e2f6535058ec6abe86b9c57a66"
+hash = "97ac2e3d9545437cfdb4085eca972ad0587b7bd5025b394e9627c0aab15a13f6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -6058,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "da3affe23e0bbf2a993b0c3cf7fe2117801357f36d55bef6e0858b6e98377149"
+hash = "cc1578b3d3dc6de8909c6d22d6474fcadddc13b8f22c623d87a03c3e3382a808"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "9bf62cb799a995b275afd03d6e383ddc977f0bef8598da7ffc30bb48307889d7"
+hash = "82886f5eb56b98767741be34c0799bcd468248842a04c0c9a1391a36ed79c5d1"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"
@@ -6606,11 +6606,11 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "d15e694cb881d0e3aed70dd7c94c01705873b5a9fb3fecce4addc691f0cf2c31"
+hash = "656ae9cce06e327db8596138a010b5faddfe313d7f68bf232de984c87cecc0e0"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "f180d4b3eded291474486a903432da883298c8fc0d5485190fb002be96c28a74"
+hash = "1923e65e9561f33ae471756879af613778936b61f0c4ae2a45806fa4cab7ecaf"
 
 [[files]]
 file = "kubejs/assets/soberania/models/item/ampulheta_do_renascimento.json"

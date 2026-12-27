@@ -190,7 +190,7 @@
   "livro.soberania.reino.terra.desc": "Onde fundar e quem manda",
   "livro.soberania.capital.nome": "Império e nações",
   "livro.soberania.capital.capital.0.title": "Onde você nasce",
-  "livro.soberania.capital.capital.0.text": "Em mundo novo, você acorda na praça da **Capital**, sede da **Tecnocracia Stifler**: muralha, engrenagens, cristal e um trem suspenso.\\\n\\\nAo sul da praça, uma estátua de pedra do **Imperador Nero** ergue a mão para o céu. Ninguém sabe o que há lá em cima, mas todo mundo olha.\\\n\\\nLá dentro não nasce monstro, ninguém se fere em briga de jogador e nada explode. Portas e baús abrem, mas não dá para construir nem quebrar.",
+  "livro.soberania.capital.capital.0.text": "Em mundo novo, você acorda na praça da **Capital**, sede da **Tecnocracia Stifler**: muralha, engrenagens, cristal e um trem suspenso.\\\n\\\nAo sul da praça fica a **Engrenagem das Duas Metades**: uma de cobre, a outra de cristal, porque a Tecnocracia só anda com as duas.\\\n\\\nLá dentro não nasce monstro, ninguém se fere em briga de jogador e nada explode. Portas e baús abrem, mas não dá para construir nem quebrar.",
   "livro.soberania.capital.capital.1.title": "O que há nela",
   "livro.soberania.capital.capital.1.text": "**Norte:** a [cidadela](entry://soberania:livro/capital/cidadela) do Imperador, a academia e a indústria\\\n**Oeste:** guilda, quartel e taverna\\\n**Leste:** forja, estação e alquimista\\\n**Sul:** mercado e padaria\\\n\\\nPerdeu-se? **/soberania capital onde**.",
   "livro.soberania.capital.capital.2.title": "Mundo antigo",

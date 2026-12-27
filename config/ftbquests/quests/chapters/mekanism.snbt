@@ -1065,7 +1065,7 @@
 				}
 				{
 					id: "4400000003019002"
-					item: { count: 4, id: "mekanism:module_energy_unit" }
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
 				{

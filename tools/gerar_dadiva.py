@@ -2,7 +2,7 @@
 habilidade (padrão do Tensura Neo Otherworld), em vez de livros "aleatórios"
 que o mod de livros não resolve.
 
-Pesos por categoria (somados): comum 70, extra 20, Grimório do Destino 5, +500 EP 5.
+Pesos por categoria (somados): comum 65, extra 20, Grimório do Destino 10, +500 EP 5.
 Listas de habilidades vêm das texturas do jar do Tensura (assets/tensura/
 textures/skill/<categoria>/*.png); única sai pelo Grimório, que não repete nem é recusada.
 
@@ -21,7 +21,7 @@ def skills(cat):
 # Extras que vêm só de raça/evolução não entram.
 EXTRA_SKIP = {"sage", "demon_lord_haki", "hero_haki", "sacred_haki", "haki", "godwolf_sense", "snake_eye", "magic_aura"}
 
-cats = [("common", skills("common"), 70.0),
+cats = [("common", skills("common"), 65.0),
         ("extra", [s for s in skills("extra") if s not in EXTRA_SKIP], 20.0)]
 
 def book(skill):
@@ -39,7 +39,7 @@ for cat, lst, total in cats:
     for s in lst:
         n += 1
         lines.append('\t\t{ id: "0A000000000F4%03X", %s, title: "Livro de Estudo (%s)", weight: %.4ff }' % (n, book(s), label[cat], w))
-lines.append('\t\t{ id: "0A000000000F4%03X", item: { count: 1, id: "soberania:grimorio_do_destino" }, weight: 5.0f }' % (n + 1))
+lines.append('\t\t{ id: "0A000000000F4%03X", item: { count: 1, id: "soberania:grimorio_do_destino" }, weight: 10.0f }' % (n + 1))
 lines.append('\t\t{ existence: "MAX_EP", icon: { id: "tensura:high_quality_magic_crystal" }, id: "0A0000000000F4FF", title: "+500 Pontos de Existência", type: "tensura_ftb:existence_value", value: 500, weight: 5.0f }')
 lines += ["\t]", '\ttitle: "Dádiva do Mundo"', "}"]
 out.write_text("\n".join(lines) + "\n", encoding="utf-8")

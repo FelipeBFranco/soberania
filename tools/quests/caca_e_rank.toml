@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["rank_b"]
 tarefas = ["avanco tensura:a_rank"]
-premios = ["xp 200", "item tensura:full_potion 2", "sorteio tensura_2"]
+premios = ["xp 200", "grimorio", "sorteio tensura_2"]
 
 # ── Presas, da mais mansa à menos ──
 [[q]]

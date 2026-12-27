@@ -4944,7 +4944,7 @@
   "mago_da_corte": {
    "n": 80,
    "p": {
-    "ep": 2,
+    "grimorio": 2,
     "sorteio ars_2": 3,
     "xp": 1
    },
@@ -5386,7 +5386,7 @@
   "rank_a": {
    "n": 8,
    "p": {
-    "item tensura:full_potion": 2,
+    "grimorio": 2,
     "sorteio tensura_2": 3,
     "xp": 1
    },
@@ -6913,7 +6913,7 @@
   "reino_a_vapor": {
    "n": 79,
    "p": {
-    "ep": 3,
+    "grimorio": 3,
     "sorteio create_2": 2,
     "xp": 1
    },
@@ -8772,7 +8772,7 @@
   "alicerce": {
    "n": 5,
    "p": {
-    "item minecraft:beacon": 2,
+    "grimorio": 2,
     "sorteio coroa": 3,
     "xp": 1
    },
@@ -9018,7 +9018,7 @@
   "todos_os_gigantes": {
    "n": 23,
    "p": {
-    "ep": 2,
+    "grimorio": 2,
     "sorteio cataclysm_2": 3,
     "xp": 1
    },
@@ -9240,7 +9240,7 @@
   "colosso": {
    "n": 10,
    "p": {
-    "item tensura:pure_magisteel_ingot": 2,
+    "grimorio": 2,
     "sorteio tensura_3": 3,
     "xp": 1
    },
@@ -10364,7 +10364,7 @@
   "carrion": {
    "n": 12,
    "p": {
-    "item tensura:monster_leather_special_a": 2,
+    "grimorio": 2,
     "sorteio tensura_4": 3,
     "xp": 1
    },
@@ -10573,7 +10573,7 @@
   "convocador": {
    "n": 21,
    "p": {
-    "item irons_spellbooks:upgrade_orb": 2,
+    "grimorio": 2,
     "sorteio irons_3": 3,
     "xp": 1
    },
@@ -11392,7 +11392,7 @@
   "mekasuit": {
    "n": 25,
    "p": {
-    "item mekanism:module_energy_unit": 2,
+    "grimorio": 2,
     "sorteio modulo_mek": 3,
     "xp": 1
    },
@@ -12653,7 +12653,7 @@
   "prefeitura_cinco": {
    "n": 58,
    "p": {
-    "ep": 2,
+    "grimorio": 2,
     "item tensura:gold_coin": 3,
     "xp": 1
    },
@@ -14708,7 +14708,7 @@
   "desperto": {
    "n": 13,
    "p": {
-    "item tensura:gold_coin": 2,
+    "grimorio": 2,
     "sorteio tensura_4": 3,
     "xp": 1
    },

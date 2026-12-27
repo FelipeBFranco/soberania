@@ -220,7 +220,7 @@ texto = [
 ]
 depende = ["lorde_demonio", "heroi"]
 tarefas = ["avanco tensura:higher_form"]
-premios = ["xp 500", "item tensura:gold_coin 8", "sorteio tensura_4"]
+premios = ["xp 500", "grimorio", "sorteio tensura_4"]
 minimo = 1
 
 [[q]]

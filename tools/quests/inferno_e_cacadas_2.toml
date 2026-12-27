@@ -192,7 +192,7 @@ texto = [
 ]
 depende = ["preparo_feras"]
 tarefas = ["avanco tensura_neb:lion_king"]
-premios = ["xp 700", "item tensura:monster_leather_special_a 4", "sorteio tensura_4"]
+premios = ["xp 700", "grimorio", "sorteio tensura_4"]
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 
 [[q]]

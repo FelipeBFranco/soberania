@@ -297,7 +297,7 @@
 				}
 				{
 					id: "3000000003008002"
-					item: { count: 2, id: "tensura:full_potion" }
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
 				{

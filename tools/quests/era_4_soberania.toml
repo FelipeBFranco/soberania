@@ -93,7 +93,7 @@ texto = [
 ]
 depende = ["fonte_sem_fim", "sol_no_porao", "lua", "cem_almas"]
 tarefas = ["marcar O reino está de pé"]
-premios = ["xp 2000", "item minecraft:beacon", "sorteio coroa"]
+premios = ["xp 2000", "grimorio", "sorteio coroa"]
 
 # ── Recursos: dois bastam ──
 [[q]]
@@ -378,7 +378,7 @@ texto = [
 ]
 depende = ["soberania", "era_3_mana:dois_gigantes"]
 tarefas = ["avanco cataclysm:kill_all_bosses | Derrotar todos os chefes do Cataclysm"]
-premios = ["xp 1200", "ep 1000", "sorteio cataclysm_2"]
+premios = ["xp 1200", "grimorio", "sorteio cataclysm_2"]
 icone = "minecraft:netherite_sword"
 opcional = true
 

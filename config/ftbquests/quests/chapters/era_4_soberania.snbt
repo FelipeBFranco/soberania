@@ -227,7 +227,7 @@
 				}
 				{
 					id: "4100000003005002"
-					item: { count: 1, id: "minecraft:beacon" }
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
 				{
@@ -1038,10 +1038,9 @@
 					xp: 1200
 				}
 				{
-					existence: "MAX_EP"
 					id: "4100000003017002"
-					type: "tensura_ftb:existence_value"
-					value: 1000
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 				{
 					exclude_from_claim_all: true

@@ -43,7 +43,7 @@ Prêmios: `xp n` (pontos, não níveis: 100 é uma quest comum, 200 uma de marco
 
 Como se escolhe um prêmio:
 - É do mesmo mod ou assunto da missão, e serve no próximo passo da mesma linha. Nunca o próprio item que a missão seguinte manda fazer, nem algo que o reino trava (`soberania:trava/…`). O validador acusa os dois.
-- Missão comum: XP e um item. Marco: XP, um item bom e um `sorteio` do degrau certo (`create_1` no começo, `create_2` no fim). O Grimório é só de porta de Era e caçada grande.
+- Missão comum: XP e um item. Marco: XP, um item bom e um `sorteio` do degrau certo (`create_1` no começo, `create_2` no fim). O Grimório é de porta de Era, fim de capítulo grande e chefe forte: 20 missões ao todo, uma vez por jogador em cada uma.
 - Regalia, Selo de Vassalagem e mapa de chefe são parte do caminho: não troque.
 - **Trocar prêmio não muda o id dele**: o novo fica no lugar do antigo, então quem já resgatou não ganha de novo e quem não resgatou recebe o novo. Não aumente o número de prêmios de uma missão publicada: o prêmio a mais apareceria para quem já tinha pego tudo.
 

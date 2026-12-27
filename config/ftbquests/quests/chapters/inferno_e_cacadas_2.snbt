@@ -495,7 +495,7 @@
 				}
 				{
 					id: "3A0000000300C002"
-					item: { count: 4, id: "tensura:monster_leather_special_a" }
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
 				{

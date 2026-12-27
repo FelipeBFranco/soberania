@@ -3310,10 +3310,9 @@
 					xp: 250
 				}
 				{
-					existence: "MAX_EP"
 					id: "2100000003050002"
-					type: "tensura_ftb:existence_value"
-					value: 100
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 				{
 					exclude_from_claim_all: true

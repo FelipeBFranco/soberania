@@ -1,8 +1,8 @@
 name = "Soberania Bridge"
-filename = "soberania_bridge-0.8.1.jar"
+filename = "soberania_bridge-0.8.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/FelipeBFranco/soberania/releases/download/bridge-v0.8.1/soberania_bridge-0.8.1.jar"
+url = "https://github.com/FelipeBFranco/soberania/releases/download/bridge-v0.8.2/soberania_bridge-0.8.2.jar"
 hash-format = "sha256"
-hash = "d811f43db720d3142cb9e7bd0a7709774eb072c5af3020bcb2f343f1085bd558"
+hash = "9dc30b07686bd0af83a77357d133778f7cb14db730fd6924c3531bd02ce763f6"

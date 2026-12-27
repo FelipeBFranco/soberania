@@ -106,11 +106,11 @@ hash = "bdc54608158607f56ac4063d2f9be6de63d8c6d805ecff0c93881611a72c9ca0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_coroa.snbt"
-hash = "f56bb9d6206bbb0a1e823ec31f370f328671bccf5a44be5e30266d9b6c5a27e7"
+hash = "d697662d0bb63cb5f7333c7110ff2f5eefa504569645604fe6bea9dff3f0d056"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/a_guilda.snbt"
-hash = "3b3062997c05e2ffa527ed9fff2596d66e468b81ab633c2915590734200599b4"
+hash = "5351a9c843c942d7bf04eb3bdc252e9d45deffda95a051a50c2ceab1bc0f9af5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
@@ -126,15 +126,15 @@ hash = "b73e3c2fb6fb25c2039341f832a13fa674dac7105b14d5ae1b5ee3f7ab9a90e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazem.snbt"
-hash = "eff5cecd734a201bc67767b1ed3755bd0858bb3d942532dbd30110f56a125a78"
+hash = "fa33403d2080479b8ca519cc26c7a7c5c4e12cb7d35356f61c84cb895fbf8623"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "bf29804f60dfbfc3ebabed0522047426075c26328cb7f7c096b4d52c3417046b"
+hash = "cd98ad18ab72a694f976c32d9a215f8e5e498f2d2a5a24535aa0c11a998aec92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caca_e_rank.snbt"
-hash = "5e72692fb71d15d41346b3d804d8bc680eb236067ed5d68d0629dcf25a26ebf3"
+hash = "5afeeda7656f1552573c566476cab379e901e81c34f5729392ba05b2dd0ab801"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/caminho_da_raca.snbt"
@@ -158,7 +158,7 @@ hash = "48c947c5481240bc466ffa1d4b839ebdc103cd0d4382f0875ba14aa2edc4518a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "5d0fc2516ec1ebacd71bf36b3e8989db0d64579700c641b2353eda3b57724d5b"
+hash = "4d506c288a938a79ec9906be72b39eb65a69904db9803bca4e7bad5a838071e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragoes.snbt"
@@ -174,7 +174,7 @@ hash = "519b7db079a4b98ce2a31dcbf125c1e1b547a69bda0aa525268461e44a672827"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/engenharia_pesada.snbt"
-hash = "9fbf436dbd5578c6c19c9b08f9572028d532b570de53bb8089a3cc48017ce71e"
+hash = "893bb2a549cd9a801580c967fce3bbb8480ef5842e5a795e16684b944053357a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_0_despertar.snbt"
@@ -182,15 +182,15 @@ hash = "1ea3adb2e7efa468456752f68108a904b4326c52049e8269178a4194930e891a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_1_po.snbt"
-hash = "049ea1a1dce6a99b00a1015498c22ba148a5acd5cdc1715e3a1ba768af091743"
+hash = "fff9662e6439b90be91032a1cfb5d0bafcf9153c54de99f1ea78f5333c156a14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_2_ferro.snbt"
-hash = "bf34a0ccd9d63b04fc840145f482bce384eb65cb244cbfc33bedd5e3c0436a12"
+hash = "70d957cbd5ac7ab71b280ffb3e7af31bd39597e273b33397adeea92f8ed237de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_3_mana.snbt"
-hash = "6031860668b69c0844749f03394b79b2e8104ee3236240a6c93455793fbf1ad2"
+hash = "616b212c7e54670e9d2907f74cbb32629c00f7c2d8a61b988a6128f09a1d2aed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/era_4_soberania.snbt"
@@ -210,7 +210,7 @@ hash = "da220ed01b79adfac847b1c04d71f8195016fc39e8f0e82598dd1e26cee5d23a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forja_magica.snbt"
-hash = "857d9f6ddb42f305a7c9c17e5d04552817d5c833c5325df7c29e8510d6a35111"
+hash = "30e601c2f3cb38d127d1adf05b266c5be0acd9bb9877750b33bb5d8201230383"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/grande_sabia.snbt"
@@ -234,15 +234,15 @@ hash = "6a2d58218006be4eb72e522bccd5ca29f65d50b8d773e3ccb30bea65896723a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "a83276697482f3a5e2ed9cd57d4ddaf317bd5e526091c9268457cda8e04b040e"
+hash = "abc03be5069eb2b9d79028ce7b956e9b2e731858844335fb7ad653fcb91819a6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/manual.snbt"
-hash = "6c053999c1477967b8ca19f4eda8dff53b3fed072df93ae21aa2b443027f3d4b"
+hash = "88c315d129a5449b9021f71c85d95ac74199b0b48bcc5a7b5fa83ba20e971c39"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "bcbc326a41884d3df07b02608546308ca776e29a5e5a0a0c591283aa6135646a"
+hash = "21e7a31ef55046177d22fb580ac95763c36836daee0193cdb92fc82ec982ab6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nacoes_e_reinos.snbt"
@@ -258,11 +258,11 @@ hash = "ba3f5ea0942b0e76407936c7736e7bf497b33ad430b75bb8d4d2b91e2034700c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "5005622c445cd8d757e7ee523cf16be387abd75b3e99cc4c4a362670daa6f2be"
+hash = "202898715089e58e12e906dd37c00b2794bfa0656bacf7abb210ee42aecc2bd1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oficios_da_colonia.snbt"
-hash = "1da0cf6a8b6122a3231d3904aeae976099135447f38f00580970187de02947e7"
+hash = "5abe3c6c44e48ee771902ad516eac94fd0ec41e90eb0e6d66700515e8f7a5ad6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
@@ -270,7 +270,7 @@ hash = "3c5fc2f995954efb527e613f5b506d0c538436df8fef4ae90d8b18dcc0b7e25d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/outras_vidas.snbt"
-hash = "44a792768df59485e5eb176a72d606be639c76c948de00cf4e9cd5540dfd30fe"
+hash = "4058a8afb8c77f4960d6d256b4c6aeb327484105a0539d1428894a8fcd9325f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
@@ -286,11 +286,11 @@ hash = "6006e4ed59555ddec8aea012c8a2a341d72114076080240fbc29cf2668700ff7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ruinas_da_superficie.snbt"
-hash = "18af48cab6f8f77caa5ccb9e6c22379de8abacaed8a0aca0506dfc470f4ffe53"
+hash = "26d344cf78a43a5be415610a6f6cb4211d9e99425b3ee58858911a34b28984f9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sangue_e_sombra.snbt"
-hash = "5842e0b3ec4838c9a00c6e4b30db39523ee3ad2c85548ccf18b1a8f999dd0e66"
+hash = "1d8513dfbe4b27e0a8737e3d738b06320336a3bfe8572d889d753b4b77e425c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/semente_e_ovo.snbt"
@@ -9647,7 +9647,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "e68a914596524ace89b1b39b8ff682132f3062a08861f6cc1a450d29dfceb3b8"
+hash = "dc1f08d079eb0103c2d3d3ad3c59c0594a9d194bc847d1c5044f0f80422a1c46"
 metafile = true
 
 [[files]]

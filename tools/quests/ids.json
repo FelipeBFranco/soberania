@@ -11192,7 +11192,7 @@
   "tumulo": {
    "n": 14,
    "p": {
-    "item tensura:high_potion": 2,
+    "item minecraft:ender_pearl": 2,
     "xp": 1
    },
    "t": {

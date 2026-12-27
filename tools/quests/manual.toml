@@ -256,7 +256,7 @@ sub = "Tem uma tumba com o seu nome"
 texto = ["Ao morrer, seus itens ficam numa &bTumba&r trancada, que só você abre, no lugar da morte. Clique nela com o botão direito e tudo volta para você.", "", "Você renasce com a &bChave do Túmulo&r: na mão, ela mostra onde a tumba está. Junte a chave com uma &bPérola de Ender&r e segure o botão direito: ela leva você até a tumba.", "", "&7Dica: antes de correr de volta, coma e pegue uma arma. Quem matou você continua lá.&r"]
 depende = ["livro"]
 tarefas = ["marcar Sei onde ficam meus itens"]
-premios = ["xp 50", "item tensura:high_potion 2"]
+premios = ["xp 50", "item minecraft:ender_pearl 4"]
 
 [[q]]
 nome = "ima"

@@ -694,7 +694,7 @@
 				}
 				{
 					id: "230000000300E002"
-					item: { count: 2, id: "tensura:high_potion" }
+					item: { count: 4, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
 			]

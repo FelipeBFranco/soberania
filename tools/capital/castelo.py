@@ -1,7 +1,6 @@
 """A cidadela do imperador Nero, a esplanada com a escadaria e os monumentos da praça.
 Coordenadas do mundo (y = 0 é a rua; o eixo é x = 128; a praça fica ao sul). O castelo é simétrico: desenha-se a metade oeste e espelha-se."""
 from pecas import *
-from estatua import estatua
 
 C = 128
 B = 10                                        # piso da cidadela; os pés ficam em B + 1
@@ -584,3 +583,21 @@ def monumentos_da_praca(m):
         engrenagem(m, x, 9, z, 5, 'z', aro=COBRE, raio=LATAO, cubo=FROG, dentes=12, esp=1.4); engrenagem(m, x + s * 2, 6, z - 1, 2, 'z', aro=OCRE, raio=FERRO, dentes=8, esp=1.1); m.caixa(x, 3, z, x, 4, z, FERRO)
         x, z = C + s * 14, C - 31; cheia(m, x, z, 2, 1, 1, BASE); faixa(m, x, z, 2, 1, OCRE); bobina(m, x, z, 2, 9, 1)
     estatua(m, C, C + 24)
+def estatua(o, x, z):
+    """Nero de pé, coroa e capa, a mão na bengala de cristal; de frente para o portão sul."""
+    for i, (r, b) in enumerate(((6, BASE), (5, BASE), (4, PERGP), (4, PERGP), (4, OCRE))):
+        o.caixa(x - r, 1 + i, z - r, x + r, 1 + i, z + r, b)
+    o.anel_esc(x - 6, z - 6, x + 6, z + 6, 1, 'polished_deepslate'); o.anel_esc(x - 5, z - 5, x + 5, z + 5, 2, 'polished_deepslate'); o.anel_esc(x - 5, z - 5, x + 5, z + 5, 5, ePERGP, 'top')
+    for f, (a, b) in DIR.items(): o.por(x + a * 4, 4, z + b * 4, FROG); o.por(x + a * 4, 3, z + b * 4, RUNA)
+    y = 6; T, S, O = MARM, ACO, OCRE
+    for s in (-1, 1): o.caixa(x + s * 2 - (s < 0), y, z - 1, x + s * 2 + (s > 0), y, z + 2, ACOP); o.caixa(x + s * 2 - (s < 0), y + 1, z - 1, x + s * 2 + (s > 0), y + 6, z + 1, T); o.caixa(x + s * 2 - (s < 0), y + 4, z + 1, x + s * 2 + (s > 0), y + 4, z + 1, O)
+    o.caixa(x - 3, y + 7, z - 1, x + 3, y + 14, z + 1, T); o.caixa(x - 3, y + 7, z - 1, x + 3, y + 7, z + 1, O); o.caixa(x, y + 8, z + 1, x, y + 13, z + 1, O); o.por(x, y + 12, z + 2, 'amethyst_block')
+    for s in (-1, 1): o.caixa(x + s * 4, y + 13, z - 1, x + s * 5, y + 14, z + 1, O); o.caixa(x + s * 4, y + 9, z - 1, x + s * 5, y + 12, z + 1, T)
+    o.caixa(x + 4, y + 9, z + 1, x + 5, y + 10, z + 3, T); o.caixa(x + 5, y, z + 4, x + 5, y + 12, z + 4, ACOP); o.por(x + 5, y + 10, z + 4, LATAO); cristal(o, x + 5, z + 4, y + 13, 5, 1.3)
+    o.caixa(x - 5, y + 8, z - 1, x - 4, y + 8, z + 1, PERGP)
+    o.caixa(x - 1, y + 15, z, x + 1, y + 15, z, PERGP); o.caixa(x - 2, y + 16, z - 2, x + 2, y + 19, z + 1, PERGP); o.caixa(x - 2, y + 18, z - 2, x + 2, y + 19, z - 1, ACOP); o.por(x - 1, y + 18, z + 1, FROG); o.por(x + 1, y + 18, z + 1, FROG)
+    o.contorno(x - 2, z - 2, x + 2, z + 1, y + 20, y + 20, O)
+    for a in (-2, 0, 2): o.por(x + a, y + 21, z + 1, O); o.por(x + a, y + 21, z - 2, O)
+    o.por(x, y + 22, z + 1, 'amethyst_block')
+    for u in range(-4, 5):                                                       # capa
+        for k in range(15): o.por(x + u, y + 14 - k, z - 2 - (k > 6) - (k > 11), 'purple_wool' if abs(u) < 4 and k < 14 else 'yellow_wool')

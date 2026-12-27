@@ -44,6 +44,8 @@ import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
 import io.github.felipebfranco.soberania.bridge.tiers.OreSeeding;
 import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
 import io.github.felipebfranco.soberania.bridge.tiers.TierEvents;
+import io.github.felipebfranco.soberania.bridge.tiers.MiningPowers;
+import io.github.felipebfranco.soberania.bridge.tiers.SwordPowers;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.IEventBus;
@@ -92,6 +94,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(TierEvents.class);
+        NeoForge.EVENT_BUS.register(MiningPowers.class);
+        NeoForge.EVENT_BUS.register(SwordPowers.class);
         NeoForge.EVENT_BUS.register(OreSeeding.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {

@@ -1,5 +1,6 @@
 package io.github.felipebfranco.soberania.bridge;
 
+import io.github.felipebfranco.soberania.bridge.tiers.ToolSettings;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 /** {@code config/soberania_bridge-common.toml}. */
@@ -81,6 +82,8 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue METAL_MOTION = BUILDER
         .comment("Só na tela de quem joga: as armas e as armaduras dos metais do reino se mexem e a luz delas pulsa. Desligado, ficam paradas, com a luz acesa.")
         .define("metais.animacoes", true);
+
+    public static final ToolSettings TOOLS = new ToolSettings(BUILDER);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

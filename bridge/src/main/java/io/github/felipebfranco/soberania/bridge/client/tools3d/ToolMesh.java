@@ -32,8 +32,14 @@ final class ToolMesh {
     }
 
     /** One moment of a weapon. */
-    record Moment(boolean moves, long tick, float partial, float blow) {
-        static final Moment STILL = new Moment(false, 0, 0, 0);
+    record Moment(boolean moves, long tick, float partial, float blow, float heat) {
+        /** A hot engine keeps the weapon part way open, and the light inside shows. */
+        private static final float HOT_OPENS = 0.7F;
+        static final Moment STILL = new Moment(false, 0, 0, 0, 0);
+
+        float open() {
+            return Math.max(blow, HOT_OPENS * heat);
+        }
     }
 
     void body(PoseStack.Pose pose, VertexConsumer out, Moment moment, int lightmap, int overlay) {
@@ -47,7 +53,7 @@ final class ToolMesh {
 
     private void draw(PoseStack.Pose pose, VertexConsumer out, Moment moment, int lightmap, int overlay, boolean glowing) {
         for (Piece piece : pieces) {
-            piece.motion.at(moment.tick, moment.partial, moment.blow, PLACE).mulLocal(pose.pose());
+            piece.motion.at(moment.tick, moment.partial, moment.open(), PLACE).mulLocal(pose.pose());
             PLACE.normal(TURN);
             float[] c = piece.corners;
             for (int face = 0; face < piece.marks.length; face++) {
@@ -66,7 +72,8 @@ final class ToolMesh {
 
     private float strength(boolean swept, float height, Moment moment) {
         if (!moment.moves) return swept ? ToolLight.SWEEP_REST : ToolLight.STILL;
-        return swept ? ToolLight.sweep(height, moment.tick, moment.partial, moment.blow) : light.at(height, moment.tick, moment.partial, moment.blow);
+        float cold = swept ? ToolLight.sweep(height, moment.tick, moment.partial, moment.blow) : light.at(height, moment.tick, moment.partial, moment.blow);
+        return cold + moment.heat * (1 - cold);
     }
 
     private static int grey(float strength) {

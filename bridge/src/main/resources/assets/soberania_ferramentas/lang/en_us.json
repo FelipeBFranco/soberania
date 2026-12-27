@@ -1,0 +1,13 @@
+{
+  "soberania.poder.ligado": "on",
+  "soberania.poder.desligado": "off",
+  "soberania.poder.como_troca": "Sneak and right-click to change",
+  "soberania.poder.funde": "Smelt",
+  "soberania.poder.funde.texto": "ores drop as ingots",
+  "soberania.poder.motor": "Engine",
+  "soberania.poder.motor.texto": "speeds up while you keep digging",
+  "soberania.poder.incendeia": "Ember",
+  "soberania.poder.incendeia.texto": "blows set the target on fire",
+  "soberania.poder.martelo": "Hammer blow",
+  "soberania.poder.martelo.texto": "the fourth blow crushes and hurls"
+}

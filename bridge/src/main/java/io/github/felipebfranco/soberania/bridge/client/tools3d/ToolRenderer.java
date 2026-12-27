@@ -5,6 +5,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.logging.LogUtils;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import io.github.felipebfranco.soberania.bridge.tiers.MiningPowers;
 import java.io.IOException;
 import java.io.Reader;
 import java.util.IdentityHashMap;
@@ -18,6 +19,10 @@ import net.minecraft.client.renderer.entity.ItemRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
@@ -79,6 +84,15 @@ final class ToolRenderer extends BlockEntityWithoutLevelRenderer {
         if (game.level == null || !BridgeConfig.METAL_MOTION.get()) return ToolMesh.Moment.STILL;
         float partial = game.getTimer().getGameTimeDeltaPartialTick(false);
         boolean strikes = hand != null && hand.swinging && ItemStack.isSameItem(hand.getItemInHand(hand.swingingArm), stack);
-        return new ToolMesh.Moment(true, game.level.getGameTime(), partial, strikes ? ToolMotion.openness(hand.getAttackAnim(partial)) : 0);
+        return new ToolMesh.Moment(true, game.level.getGameTime(), partial, strikes ? ToolMotion.openness(hand.getAttackAnim(partial)) : 0, heat(stack, hand));
+    }
+
+    /** How hot the engine of who digs with it is: see {@link MiningPowers#ENGINE}. */
+    private static float heat(ItemStack stack, @Nullable LivingEntity hand) {
+        if (!(hand instanceof Player player) || !ItemStack.isSameItem(player.getMainHandItem(), stack)) return 0;
+        AttributeInstance speed = player.getAttribute(Attributes.BLOCK_BREAK_SPEED);
+        AttributeModifier engine = speed == null ? null : speed.getModifier(MiningPowers.ENGINE);
+        double limit = BridgeConfig.TOOLS.engineLimit.get();
+        return engine == null || limit <= 0 ? 0 : (float) Math.clamp(engine.amount() / limit, 0, 1);
     }
 }

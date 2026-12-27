@@ -2,11 +2,15 @@ package io.github.felipebfranco.soberania.bridge.tiers;
 
 import com.mojang.serialization.Codec;
 import java.util.EnumMap;
+import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
+import javax.annotation.Nullable;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
@@ -46,6 +50,11 @@ public final class TierContent {
     /** Saved with the chunk: the last round of veins it was given. */
     static final DeferredHolder<AttachmentType<?>, AttachmentType<Integer>> VEINS = ATTACHMENTS.register("veios", () -> AttachmentType.builder(() -> 0).serialize(Codec.INT).build());
 
+    private static final DeferredRegister<DataComponentType<?>> COMPONENTS = DeferredRegister.create(Registries.DATA_COMPONENT_TYPE, NAMESPACE);
+    /** On a tool, one bit for each power its owner turned off: see {@link ToolMode}. */
+    static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> OFF = COMPONENTS.register("poderes_desligados", () -> DataComponentType.<Integer>builder().persistent(Codec.INT).networkSynchronized(ByteBufCodecs.VAR_INT).build());
+
+    private static final Map<Item, RoyalMetal> TOOLS = new IdentityHashMap<>();
     static final Map<RoyalMetal, DeferredHolder<Block, Block>> ORES = new EnumMap<>(RoyalMetal.class);
     private static final Map<RoyalMetal, DeferredHolder<Item, Item>> INGOTS = new EnumMap<>(RoyalMetal.class);
 
@@ -54,8 +63,8 @@ public final class TierContent {
         DeferredHolder<Item, Item> alloy = ITEMS.register("liga_da_coroa", () -> new Item(precious()));
         ITEMS.register("cetro_da_coroa", () -> {
             Tier tier = tier(RoyalMetal.CROWN, "liga_da_coroa", alloy);
-            Item.Properties properties = precious().component(DataComponents.UNBREAKABLE, new Unbreakable(true)).attributes(DiggerItem.createAttributes(tier, 3, -2.2F));
-            return new CrownTool(tier, TagKey.create(Registries.BLOCK, id("mineable/cetro_da_coroa")), properties);
+            Item.Properties properties = everlasting().attributes(DiggerItem.createAttributes(tier, 3, -2.2F));
+            return known(RoyalMetal.SOBERANIO, new ManyTool(true, tier, TagKey.create(Registries.BLOCK, id("mineable/cetro_da_coroa")), properties));
         });
     }
 
@@ -66,6 +75,7 @@ public final class TierContent {
         ITEMS.register(modBus);
         MATERIALS.register(modBus);
         ATTACHMENTS.register(modBus);
+        COMPONENTS.register(modBus);
     }
 
     private static void add(RoyalMetal metal) {
@@ -111,7 +121,18 @@ public final class TierContent {
     }
 
     private static void tool(String name, RoyalMetal metal, ToolMaker maker) {
-        ITEMS.register(name, () -> maker.make(tier(metal.tool, metal.id, INGOTS.get(metal)), lasting(metal)));
+        ITEMS.register(name, () -> known(metal, maker.make(tier(metal.tool, metal.id, INGOTS.get(metal)), everlasting())));
+    }
+
+    private static Item known(RoyalMetal metal, Item tool) {
+        TOOLS.put(tool, metal);
+        return tool;
+    }
+
+    /** The metal of a tool, or null for any other item. The Crown Scepter counts as the last one. */
+    @Nullable
+    static RoyalMetal metalOf(Item tool) {
+        return TOOLS.get(tool);
     }
 
     private static void piece(String name, RoyalMetal metal, DeferredHolder<ArmorMaterial, ArmorMaterial> material, ArmorItem.Type type) {
@@ -132,6 +153,11 @@ public final class TierContent {
     /** Lava and fire do not take it: too much work to lose. */
     private static Item.Properties precious() {
         return new Item.Properties().fireResistant().rarity(Rarity.EPIC);
+    }
+
+    /** For the tools: nothing wears them, and two of them are never melted into one. */
+    private static Item.Properties everlasting() {
+        return precious().component(DataComponents.UNBREAKABLE, new Unbreakable(true)).setNoRepair();
     }
 
     private static Item.Properties lasting(RoyalMetal metal) {

@@ -1,0 +1,13 @@
+{
+  "soberania.poder.ligado": "ligado",
+  "soberania.poder.desligado": "desligado",
+  "soberania.poder.como_troca": "Agache e clique com o direito para trocar",
+  "soberania.poder.funde": "Fundir",
+  "soberania.poder.funde.texto": "o minério já sai em lingote",
+  "soberania.poder.motor": "Motor",
+  "soberania.poder.motor.texto": "acelera enquanto você quebra sem parar",
+  "soberania.poder.incendeia": "Brasa",
+  "soberania.poder.incendeia.texto": "o golpe incendeia",
+  "soberania.poder.martelo": "Golpe de martelo",
+  "soberania.poder.martelo.texto": "o quarto golpe esmaga e arremessa"
+}

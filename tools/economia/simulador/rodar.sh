@@ -7,8 +7,9 @@ echo "no ar em ${i}s"; n=0
 for c in "$@"; do
   printf '%s\n' "$c" > entrada; n=$((n+1)); i=0
   until [ "$(grep -c '\[economia\] \(FIM\|ERRO\)' "$O")" -ge $n ] || [ $i -ge "${LIMITE:-900}" ] || ! kill -0 $P 2>/dev/null; do sleep 1; i=$((i+1)); done
-  echo "$c: ${i}s"
+  echo "$c: ${i}s"; sleep "${PAUSA:-2}"
 done
+sleep 20; printf 'neoforge tps\n' > entrada; sleep 5   # tempo de tique em descanso, para o registro
 printf 'stop\n' > entrada; i=0; while kill -0 $P 2>/dev/null && [ $i -lt 90 ]; do sleep 1; i=$((i+1)); done
 kill -0 $P 2>/dev/null && { pkill -P $P; echo "forçado"; }
 grep '\[economia\]' "$O"

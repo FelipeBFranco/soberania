@@ -134,7 +134,7 @@ public class Sonda {
     }
     /** O sorteio como o baú recebe: tabela, modificadores de saque e, se o bridge tiver, a limpeza. */
     static java.lang.reflect.Method SORTEIO, LIMPA; static long nsLimpa;
-    static List<ItemStack> sorteia(LootTable t, LootParams par, long semente) throws Exception {
+    static List<ItemStack> sorteia(LootTable t, ResourceLocation id, LootParams par, long semente) throws Exception {
         if (SORTEIO == null) {
             SORTEIO = LootTable.class.getDeclaredMethod("getRandomItems", LootContext.class); SORTEIO.setAccessible(true);
             try { LIMPA = Class.forName("io.github.felipebfranco.soberania.bridge.loot.ChestCleaner").getDeclaredMethod("clean", ResourceLocation.class, LootContext.class, List.class); LIMPA.setAccessible(true); } catch (ClassNotFoundException x) { LIMPA = null; }
@@ -142,7 +142,7 @@ public class Sonda {
         }
         var c = new LootContext.Builder(par).withOptionalRandomSeed(semente).create(Optional.empty());
         @SuppressWarnings("unchecked") var l = (List<ItemStack>) SORTEIO.invoke(t, c);
-        if (LIMPA != null) { long i = System.nanoTime(); LIMPA.invoke(null, t.getLootTableId(), c, l); nsLimpa += System.nanoTime() - i; }
+        if (LIMPA != null) { long i = System.nanoTime(); LIMPA.invoke(null, id, c, l); nsLimpa += System.nanoTime() - i; }
         return l;
     }
 
@@ -211,7 +211,7 @@ public class Sonda {
                     Map<String, Soma> soma = new TreeMap<>(); double[] vals = new double[vezes]; int[] pil = new int[vezes]; long sujas = 0; int bausSujos = 0; int fx = FAIXA.getOrDefault(id, 1); Set<String> semValor = new TreeSet<>();
                     for (int r = 0; r < vezes; r++) {
                         Map<String, Integer> neste = new HashMap<>(); long sj = 0;
-                        for (ItemStack p : sorteia(t, par, sem.nextLong())) {
+                        for (ItemStack p : sorteia(t, k.location(), par, sem.nextLong())) {
                             if (p.isEmpty()) continue; pil[r]++; if (lixo(p, fx)) sj++;
                             String i = BuiltInRegistries.ITEM.getKey(p.getItem()).toString(); double u = valor.getOrDefault(i, -1d); if (u < 0) { semValor.add(i); u = 0; }
                             ItemEnchantments en = p.getOrDefault(DataComponents.STORED_ENCHANTMENTS, p.getOrDefault(DataComponents.ENCHANTMENTS, ItemEnchantments.EMPTY));

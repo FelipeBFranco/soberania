@@ -86,7 +86,7 @@ config_version = 6
 	#Finite number from 0 to 10000. Default: 100.0. Framework learning rules and direct NBT behavior remain in effect.
 	#框架收取灵魂能量时，技能书正常学习使用的灵魂能量费用百分比。
 	#0 免费，50 半价，100 原价，150 为 1.5 倍；范围 0..10000，默认 100.0。
-	soul_energy_cost_percentage = 100.0
+	soul_energy_cost_percentage = 0.0
 	#When false, Survival and Adventure players use Tensura's normal SkillHelper learning interface only.
 	#When true, Survival and Adventure players use direct NBT insertion without attempting native learning.
 	#Creative players always try normal learning first and may use NBT fallback only after failure, regardless of this setting.

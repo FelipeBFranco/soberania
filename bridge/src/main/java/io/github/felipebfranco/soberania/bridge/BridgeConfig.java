@@ -58,6 +58,11 @@ public final class BridgeConfig {
         .comment("O portador e as sombras dele se atravessam sempre. Ligado, os amigos dele (time do FTB, time aliado e grupo da guilda) também atravessam as sombras.")
         .define("sombras.amigos_atravessam", true);
 
+    public static final ModConfigSpec.BooleanValue LEARN_FOR_FREE = BUILDER
+        .comment("Aprender habilidade não gasta magícula, aura nem energia da alma, nem a atual nem a máxima. Os requisitos e o custo de usar continuam.",
+            "Para voltar atrás: desligue aqui e rode /gamerule mpSkillCost 100 e /gamerule uniqueSECost true, que ficam salvos no mundo.")
+        .define("habilidades.aprender_sem_gastar", true);
+
     public static final ModConfigSpec.BooleanValue GUARDS_SPEAK = BUILDER
         .comment("De vez em quando um guarda imperial solta uma frase, acima da cabeça, só para quem está perto. Desligado, eles só falam quando alguém fala com eles.")
         .define("guardas.falam_sozinhos", true);

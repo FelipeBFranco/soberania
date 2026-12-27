@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge;
 
 import io.github.felipebfranco.soberania.bridge.tiers.ToolSettings;
+import io.github.felipebfranco.soberania.bridge.tiers.ArmorConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
 /** {@code config/soberania_bridge-common.toml}. */
@@ -84,6 +85,14 @@ public final class BridgeConfig {
         .define("metais.animacoes", true);
 
     public static final ToolSettings TOOLS = new ToolSettings(BUILDER);
+
+    public static final ModConfigSpec.BooleanValue METAL_GAUGE = BUILDER
+        .comment("Só na tela de quem joga: o medidor pequeno, embaixo da mira, que mostra quanto falta para o estado especial da armadura.")
+        .define("metais.medidor", true);
+
+    static {
+        ArmorConfig.define(BUILDER);
+    }
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

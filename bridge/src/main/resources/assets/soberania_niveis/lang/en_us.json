@@ -42,5 +42,11 @@
   "item.soberania.calca_de_soberanio": "Sovereignium Leggings",
   "item.soberania.botas_de_soberanio": "Sovereignium Boots",
   "item.soberania.liga_da_coroa": "Crown Alloy",
-  "item.soberania.cetro_da_coroa": "Crown Scepter"
+  "item.soberania.cetro_da_coroa": "Crown Scepter",
+  "soberania.armadura.conjunto": "Full set:",
+  "soberania.armadura.poder.fogo": "Immune to fire and lava",
+  "soberania.armadura.poder.firmeza": "Cannot be knocked back",
+  "soberania.armadura.poder.brasa": "Whoever strikes you up close catches fire",
+  "soberania.armadura.poder.caldeira": "Boiler: fighting builds pressure; when full, a surge of strength and speed",
+  "soberania.armadura.poder.pistoes": "Pistons: tramples while sprinting; a fall becomes a shockwave"
 }

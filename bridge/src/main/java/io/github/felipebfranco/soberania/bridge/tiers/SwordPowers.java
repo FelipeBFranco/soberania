@@ -1,6 +1,8 @@
 package io.github.felipebfranco.soberania.bridge.tiers;
 
+import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
+import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
 import io.github.felipebfranco.soberania.bridge.tiers.ToolRules.Blows;
 import java.util.HashMap;
 import java.util.Map;
@@ -15,6 +17,7 @@ import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.common.damagesource.DamageContainer;
@@ -33,7 +36,12 @@ public final class SwordPowers {
     @Nullable
     private static ServerPlayer striker(DamageSource source, LivingEntity target) {
         if (!source.is(DamageTypeTags.IS_PLAYER_ATTACK) || !(source.getDirectEntity() instanceof ServerPlayer player) || TierContent.metalOf(player.getMainHandItem().getItem()) == null) return null;
-        return Allies.spares(player, target) ? null : player;
+        return isSpared(player, target) ? null : player;
+    }
+
+    /** Friends and what is theirs, villagers, colonists and the people of the capital take the plain blow, if the game allows it, and nothing more. */
+    private static boolean isSpared(ServerPlayer player, LivingEntity target) {
+        return target instanceof AbstractVillager || target instanceof AbstractEntityCitizen || target instanceof SoberaniaNpc || Sides.isFriend(player, target);
     }
 
     private static boolean isSpecial(ServerPlayer player) {
@@ -64,7 +72,7 @@ public final class SwordPowers {
 
     private static void hurl(ServerPlayer player, LivingEntity target) {
         double strength = BridgeConfig.TOOLS.hammerThrow.get();
-        if (strength > 0) {
+        if (strength > 0 && !Sides.isBoss(target)) {
             target.knockback(strength, player.getX() - target.getX(), player.getZ() - target.getZ());
             double up = ToolRules.shove(strength * 0.25, target.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE));
             if (up > 0) target.push(0, up, 0);

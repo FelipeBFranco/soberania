@@ -59,6 +59,9 @@ public final class TierContent {
     static final DeferredHolder<RecipeSerializer<?>, PaxelRecipe.Serializer> PAXEL_RECIPE = RECIPES.register("paxel", PaxelRecipe.Serializer::new);
 
     private static final Map<Item, RoyalMetal> TOOLS = new IdentityHashMap<>();
+    /** Saved with the player: the gauge of the armor and how long each power still rests. */
+    static final DeferredHolder<AttachmentType<?>, AttachmentType<PowerState>> POWERS = ATTACHMENTS.register("poderes_dos_metais", () -> AttachmentType.builder(() -> new PowerState()).serialize(PowerState.CODEC).copyOnDeath().build());
+
     static final Map<RoyalMetal, DeferredHolder<Block, Block>> ORES = new EnumMap<>(RoyalMetal.class);
     private static final Map<RoyalMetal, DeferredHolder<Item, Item>> INGOTS = new EnumMap<>(RoyalMetal.class);
 
@@ -116,7 +119,7 @@ public final class TierContent {
             defense.put(ArmorItem.Type.HELMET, armor.helmet());
             defense.put(ArmorItem.Type.BODY, armor.chestplate());
             return new ArmorMaterial(defense, metal.tool.enchantment(), SoundEvents.ARMOR_EQUIP_NETHERITE, () -> Ingredient.of(ingot.get()),
-                List.of(new ArmorMaterial.Layer(id(name))), armor.toughness(), armor.knockback());
+                List.of(new ArmorMaterial.Layer(id(name)), new ArmorMaterial.Layer(id(name), "_brilho", false)), armor.toughness(), armor.knockback());
         });
         piece("elmo_de_" + name, metal, material, ArmorItem.Type.HELMET);
         piece("peitoral_de_" + name, metal, material, ArmorItem.Type.CHESTPLATE);
@@ -144,7 +147,7 @@ public final class TierContent {
     }
 
     private static void piece(String name, RoyalMetal metal, DeferredHolder<ArmorMaterial, ArmorMaterial> material, ArmorItem.Type type) {
-        ITEMS.register(name, () -> new RoyalArmor(metal, material, type, lasting(metal).durability(type.getDurability(metal.armor.wear()))));
+        ITEMS.register(name, () -> new RoyalArmor(metal, material, type, precious().component(DataComponents.UNBREAKABLE, new Unbreakable(true)).durability(type.getDurability(metal.armor.wear()))));
     }
 
     private static DeferredHolder<Block, Block> block(String name, Supplier<BlockBehaviour.Properties> properties) {

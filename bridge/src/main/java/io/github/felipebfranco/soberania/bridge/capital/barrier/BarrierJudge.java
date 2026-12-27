@@ -24,7 +24,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 
 /** Reads from a creature of any mod what {@link MalignRule} needs to know. */
-final class BarrierJudge {
+public final class BarrierJudge {
     static final TagKey<EntityType<?>> BURNS = tag("barreira_vaporiza");
     static final TagKey<EntityType<?>> IGNORES = tag("barreira_ignora");
 
@@ -101,7 +101,7 @@ final class BarrierJudge {
     }
 
     /** Long creatures of Tensura are made of several, and all of them answer as the head. */
-    static LivingEntity whole(LivingEntity creature) {
+    public static LivingEntity whole(LivingEntity creature) {
         return ILivingPartEntity.checkForHead(creature);
     }
 
@@ -109,7 +109,7 @@ final class BarrierJudge {
         return MalignRule.judge(new Creature(whole(creature)), comingIn);
     }
 
-    static boolean isHostileByNature(LivingEntity creature) {
+    public static boolean isHostileByNature(LivingEntity creature) {
         Creature who = new Creature(creature);
         return !who.isPlayer() && !who.isOurs() && MalignRule.isHostileByNature(who);
     }

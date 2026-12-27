@@ -1,0 +1,36 @@
+{
+  "name": "Rosalva",
+  "skin": "feira_flores",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:pink_tulip",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Flor, tinta, lã e um pouco de cor para esta cidade cheia de metal. Alguém tinha que fazer isso.",
+      "options": [
+        {
+          "text": "Quero ver as cores.",
+          "action": "shop"
+        },
+        {
+          "text": "As flores brilham mesmo?",
+          "next": "brilham"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "brilham": {
+      "text": "As do canteiro de mana, sim. As de casa só brilham se você regar com carinho. Ou com pó de pedra luminosa, mas não conte que fui eu que disse.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

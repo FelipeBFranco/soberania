@@ -1,0 +1,35 @@
+{
+  "name": "Ícaro Vésper",
+  "skin": "feira_mana",
+  "hand": {
+    "id": "ars_nouveau:source_gem",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Fonte, runa, tinta e giz. Tudo etiquetado, tudo selado e nada mais mordendo ninguém. Desde ontem.",
+      "options": [
+        {
+          "text": "Quero ver os reagentes.",
+          "action": "shop"
+        },
+        {
+          "text": "Qual a diferença para o Lúcio?",
+          "next": "lucio"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "lucio": {
+      "text": "O Lúcio vende o feitiço pronto e a lição de moral. Eu vendo o que você vai precisar para fazer o seu, sem lição nenhuma.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

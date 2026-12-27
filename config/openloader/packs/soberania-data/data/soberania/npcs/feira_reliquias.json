@@ -1,0 +1,36 @@
+{
+  "name": "Madame Íris",
+  "skin": "feira_reliquias",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:ender_eye",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Cada peça aqui já teve um dono. Alguns ainda procuram. Leve sem medo, a garantia cobre maldições de até sete dias.",
+      "options": [
+        {
+          "text": "Quero ver as relíquias.",
+          "action": "shop"
+        },
+        {
+          "text": "Onde você consegue isso?",
+          "next": "onde"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "onde": {
+      "text": "Em baús que ninguém abriu, em lugares de onde ninguém voltou para contar. Eu voltei, mas não conto.\n\nVocê pode achar as suas. Sai de graça e quase sempre dói.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

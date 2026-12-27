@@ -1,0 +1,35 @@
+{
+  "name": "Baltazar",
+  "skin": "feira_criacao",
+  "hand": {
+    "id": "minecraft:lead",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Bicho manso, bicho de montar e bicho que é melhor criar com luva. O ovo vai no bolso, o amor é por sua conta.",
+      "options": [
+        {
+          "text": "Quero ver a criação.",
+          "action": "shop"
+        },
+        {
+          "text": "Como cuido de um moa?",
+          "next": "moa"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "moa": {
+      "text": "Moa choca no calor de uma incubadora e cresce com pétala de aechor. Depois é só montar e pular. Pule bastante, foi para isso que ele nasceu.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

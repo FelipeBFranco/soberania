@@ -1,0 +1,35 @@
+{
+  "name": "Mestre Quirino",
+  "skin": "feira_construcao",
+  "hand": {
+    "id": "create:brass_hand",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Bem-vindo à feira! Madeira, pedra, vidro e um pouco de máquina à mostra. Não vendo casa pronta porque tira a graça.",
+      "options": [
+        {
+          "text": "Mostre os materiais.",
+          "action": "shop"
+        },
+        {
+          "text": "Alguma dica de obra?",
+          "next": "dica"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "dica": {
+      "text": "Parede de uma cor só parece caixa. Misture dois tons da mesma pedra e deixe uma viga ou um cano aparecendo.\n\nE ponha luz de verdade. O bicho nasce no canto escuro que você jurou que ia arrumar depois.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

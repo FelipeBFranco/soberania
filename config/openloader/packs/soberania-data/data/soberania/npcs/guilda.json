@@ -1,6 +1,7 @@
 {
   "name": "Mestra Odila",
   "skin": "guilda",
+  "slim": true,
   "hand": {
     "id": "minecraft:writable_book",
     "count": 1

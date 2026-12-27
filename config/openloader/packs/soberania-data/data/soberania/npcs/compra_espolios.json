@@ -1,0 +1,48 @@
+{
+  "name": "Rurik Presa",
+  "skin": "compra_espolios",
+  "hand": {
+    "id": "minecraft:bone",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Osso, pele, presa, cristal. Se era do bicho e o bicho não reclama mais, eu compro.",
+      "options": [
+        {
+          "text": "Quero vender espólios.",
+          "action": "sell"
+        },
+        {
+          "text": "Como você paga?",
+          "next": "cota"
+        },
+        {
+          "text": "O que os monstros daqui têm de bom?",
+          "next": "bons"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "cota": {
+      "text": "Cada um pode me vender um tanto por dia de cada coisa. A primeira cota sai pelo preço cheio, a segunda por menos, e daí para baixo. Amanhã volta tudo ao normal.\n\nE a minha bolsa tem fundo. Quando esvazia, só no outro dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "bons": {
+      "text": "Couro, escama e cristal de magia dos bichos do reino. Quanto mais forte o dono anterior, melhor o preço. E olhe o nível dele antes, para o espólio não ser você.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

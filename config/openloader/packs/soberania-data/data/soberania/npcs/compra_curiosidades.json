@@ -1,0 +1,49 @@
+{
+  "name": "Professora Selene",
+  "skin": "compra_curiosidades",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:amethyst_shard",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Não toque, observe. Estudo o que vem de longe: de outra dimensão, do fundo da terra e de dentro de criaturas mal-humoradas. E pago por isso.",
+      "options": [
+        {
+          "text": "Quero vender uma curiosidade.",
+          "action": "sell"
+        },
+        {
+          "text": "Como você paga?",
+          "next": "cota"
+        },
+        {
+          "text": "Que tipo de coisa você procura?",
+          "next": "tipo"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "cota": {
+      "text": "Cada um pode me vender um tanto por dia de cada coisa. A primeira cota sai pelo preço cheio, a segunda por menos, e daí para baixo. Amanhã volta tudo ao normal.\n\nE a minha bolsa tem fundo. Quando esvazia, só no outro dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "tipo": {
+      "text": "Pedaço de fera antiga, metal do Aether, cristal que caiu das estrelas. Uma peça só já me serve, a universidade não tem onde pôr a segunda.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

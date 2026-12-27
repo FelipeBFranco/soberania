@@ -1,0 +1,36 @@
+{
+  "name": "Jandira Broto",
+  "skin": "feira_sementes",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:wheat_seeds",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Pisa devagar, que tem muda no chão. Semente comum, semente de horta e uma ou outra que conversa. Com essas, seja educado.",
+      "options": [
+        {
+          "text": "Quero ver as sementes.",
+          "action": "shop"
+        },
+        {
+          "text": "Vale a pena plantar para vender?",
+          "next": "plantar"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "plantar": {
+      "text": "Vale, e muito. O Zeferino, ali em frente, compra a colheita todo dia. Plante de tudo um pouco: ele paga menos pela quinta carroça de trigo do que pela primeira de qualquer outra coisa.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

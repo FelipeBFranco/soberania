@@ -197,6 +197,13 @@ var runPricesTest = tasks.register('runPricesTest', JavaExec) {
 }
 tasks.named('check') { dependsOn runPricesTest }
 
+var runMissionLayoutTest = tasks.register('runMissionLayoutTest', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.client.MissionLayoutTest'
+}
+tasks.named('check') { dependsOn runMissionLayoutTest }
+
 // Draws the team panel without the game: gradlew runLegionPanelPreview -Ptelas=screenshots -Psaida=folder -Pfonte=ascii.png
 tasks.register('runLegionPanelPreview', JavaExec) {
     group = 'verification'

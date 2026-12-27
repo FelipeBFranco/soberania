@@ -200,5 +200,20 @@
   "soberania_bridge.letreiro.feira_armazem": "Chests & Backpacks",
   "soberania_bridge.letreiro.feira_armazem.linha": "Sells to you",
   "soberania_bridge.letreiro.feira_reliquias": "Relics",
-  "soberania_bridge.letreiro.feira_reliquias.linha": "Sells to you"
+  "soberania_bridge.letreiro.feira_reliquias.linha": "Sells to you",
+  "soberania_bridge.missao.falar": "Done! Talk to %s",
+  "soberania_bridge.missao.capital": "Done! Return to the capital",
+  "soberania_bridge.missao.contrato": "Contract: %s",
+  "soberania_bridge.missao.derrotar": "Defeat %s",
+  "soberania_bridge.missao.receber": "Done! Collect from the envoy or at the %s outpost",
+  "soberania_bridge.missao.guilda": "Done! Hand it in at the guild desk",
+  "soberania_bridge.missao.anao": "Ready! Return to the dwarf who asked",
+  "soberania_bridge.missao.juntar": "Items in your bag",
+  "soberania_bridge.missao.abater": "Targets defeated",
+  "soberania_bridge.missao.investigar": "Reach the place",
+  "soberania_bridge.missao.mais": "and %s more",
+  "soberania_bridge.missao.painel_ligado": "Mission panel on",
+  "soberania_bridge.missao.painel_desligado": "Mission panel off",
+  "key.soberania_bridge.missoes": "Show or hide the mission panel",
+  "key.categories.soberania_bridge": "Soberania"
 }

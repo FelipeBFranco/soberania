@@ -78,6 +78,34 @@ public final class BridgeConfig {
         .comment("Só na tela de quem joga: mostra as sombras na borda direita da tela. Quando nada acontece, ela se recolhe.")
         .define("sombras.equipe_na_lateral", true);
 
+    public static final ModConfigSpec.BooleanValue SHADOW_FRIENDS_PASS = BUILDER
+        .comment("O portador e as sombras dele se atravessam sempre. Ligado, os amigos dele (time do FTB, time aliado e grupo da guilda) também atravessam as sombras.")
+        .define("sombras.amigos_atravessam", true);
+
+    /** Of the screen. */
+    public enum Side { ESQUERDA, DIREITA }
+
+    public static final ModConfigSpec.BooleanValue MISSION_HUD = BUILDER
+        .comment("Só na tela de quem joga: mostra as missões aceitas, quanto falta e com quem falar. Há uma tecla sem uso marcado para ligar e desligar, em Controles.")
+        .define("missoes.painel", true);
+
+    public static final ModConfigSpec.EnumValue<Side> MISSION_SIDE = BUILDER
+        .comment("Só na tela de quem joga: de que lado fica o painel das missões.")
+        .defineEnum("missoes.painel_lado", Side.ESQUERDA);
+
+    public static final ModConfigSpec.IntValue MISSION_DOWN = BUILDER
+        .comment("Só na tela de quem joga: desce o painel das missões, se outra coisa estiver no lugar dele.")
+        .defineInRange("missoes.painel_descer", 0, 0, 400);
+
+    public static final ModConfigSpec.BooleanValue MISSION_GUILD = BUILDER
+        .comment("O painel mostra também os contratos do quadro da guilda e as encomendas dos anões.")
+        .define("missoes.painel_com_guilda", true);
+
+    public static final ModConfigSpec.BooleanValue LEARN_FOR_FREE = BUILDER
+        .comment("Aprender habilidade não gasta magícula, aura nem energia da alma, nem a atual nem a máxima. Os requisitos e o custo de usar continuam.",
+            "Para voltar atrás: desligue aqui e rode /gamerule mpSkillCost 100 e /gamerule uniqueSECost true, que ficam salvos no mundo.")
+        .define("habilidades.aprender_sem_gastar", true);
+
     public static final ModConfigSpec.BooleanValue GUARDS_SPEAK = BUILDER
         .comment("De vez em quando um guarda imperial solta uma frase, acima da cabeça, só para quem está perto. Desligado, eles só falam quando alguém fala com eles.")
         .define("guardas.falam_sozinhos", true);

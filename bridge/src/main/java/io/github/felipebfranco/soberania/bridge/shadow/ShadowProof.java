@@ -149,6 +149,9 @@ final class ShadowProof {
             Vex sent = vexOf(evoker);
             hit(harm.mobAttack(sent), bearer);
             check("invocação de outro no portador: ela e quem invocou viram inimigos", () -> Legions.isFoe(id, sent) && Legions.isFoe(id, evoker));
+            Legions.makePeace(bearer);
+            reaps("quem a sombra mata sozinha entra na coleção, corpo a corpo", dummy(EntityType.HUSK), harm.mobAttack(one));
+            reaps("e de longe também", dummy(EntityType.STRAY), harm.arrow(arrowOf(one), one));
         }
         Legions.makePeace(bearer);
         Mob pig = dummy(EntityType.PIG), sheep = dummy(EntityType.SHEEP);
@@ -157,6 +160,17 @@ final class ShadowProof {
         hit(harm.arrow(arrowOf(bearer), bearer), sheep);
         check("e quem ele fere de longe também", () -> Legions.isFoe(id, sheep));
         check("só eles, e mais ninguém", () -> !Legions.isFoe(id, cow) && !hit(harm.mobAttack(one), cow));
+    }
+
+    /** The bearer never touches it. It stays in the collection afterwards. */
+    private void reaps(String rule, Mob prey, DamageSource blow) {
+        if (Legions.knows(bearer, prey)) {
+            lines.add("(já está na coleção, não dá para provar: " + rule + ")");
+            return;
+        }
+        hit(harm.mobAttack(prey), bearer);
+        prey.setHealth(0.5F);
+        check(rule, () -> hit(blow, prey) && prey.isDeadOrDying() && Legions.knows(bearer, prey));
     }
 
     private void check(String rule, BooleanSupplier holds) {

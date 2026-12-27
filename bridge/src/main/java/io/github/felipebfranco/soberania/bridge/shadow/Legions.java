@@ -253,7 +253,7 @@ public final class Legions {
 
     // The collection.
 
-    /** The bearer killed it: its shadow joins the legion. */
+    /** The bearer killed it, or one of the shadows did: its shadow joins the legion. */
     static void collect(ServerPlayer bearer, Mob victim) {
         Session session = session(bearer);
         if (session == null || !Shadow.accepts(victim) || wasSummoned(victim)) return;
@@ -268,6 +268,12 @@ public final class Legions {
     private static boolean wasSummoned(Mob victim) {
         IExistence existence = TensuraStorages.getExistenceFrom(victim);
         return existence != null && existence.getSummoner() != null;
+    }
+
+    /** For testing. */
+    static boolean knows(ServerPlayer bearer, Mob creature) {
+        Session session = session(bearer);
+        return session != null && session.legion.known(Shadow.typeOf(creature)) != null;
     }
 
     /** For testing: as if the bearer had killed it. */
@@ -675,6 +681,8 @@ public final class Legions {
             Session session = SESSIONS.get(raised.owner);
             if (raised.risen) {
                 ShadowMind.restrain(raised);
+                ServerPlayer owner = session == null ? null : session.player();
+                if (owner != null) ShadowMind.catchUp(raised, owner);
             } else if (now >= raised.risenAt) {
                 raised.risen = true;
                 raised.mob.setNoAi(false);

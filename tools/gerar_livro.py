@@ -10,12 +10,12 @@ def C(receita, texto='', segunda=None): return {'type': 'crafting_recipe', 'reci
 def E(ent, nome, texto, escala=.8): return {'type': 'entity', 'entity_id': ent, 'name': nome, 'text': texto, 'scale': escala}
 def ir(texto, destino): return f'[{texto}](entry://soberania:livro/{destino})'
 N = '\\\n\\\n'  # parágrafo
-# O que ainda não está decidido sobre os companheiros mora SÓ aqui (e em nenhuma missão). Troque o texto e gere de novo.
-NASCIMENTO = 'A_DEFINIR_NASCIMENTO'       # onde nascem Lycanroc, Arcanine, Ninetales, Espeon, Umbreon e Litten (página de texto, ~300 letras)
-OKAMI_TEMPLO = 'A_DEFINIR_OKAMI'          # como é o templo e em que parte do Aether procurar (~200 letras)
-OKAMI_ALTAR = 'A_DEFINIR_OKAMI'           # o que se faz no altar para acordá-lo (~200 letras)
-OKAMI_LUTA = 'A_DEFINIR_OKAMI'            # as fases da luta e o que ele solta (~300 letras)
-OKAMI_DOMAR = 'A_DEFINIR_OKAMI'           # como se domestica depois da vitória (~200 letras)
+# Onde nascem os companheiros e como é o Okami: textos só aqui. Mudou no mod, troque e gere de novo.
+NASCIMENTO = 'São **raros**: ande bastante pelo bioma certo.' + N + '**Lycanroc:** encostas e morros\\\n**Arcanine:** savana e ermo\\\n**Ninetales:** planície e savana\\\n**Espeon:** flores, bétulas e pântano\\\n**Umbreon:** taiga e planície nevada\\\n**Litten:** selva' + N + 'Os três de montar são os mais difíceis de achar.'
+OKAMI_TEMPLO = 'No **Aether**, procure uma ilha com um templo claro e um grande **disco de sol**. Eles ficam longe uns dos outros: conte com um voo de várias centenas de blocos. No centro da arena está o altar. Um templo, um Okami.'
+OKAMI_ALTAR = 'Ele dorme ao lado do **Altar do Sol**. Clique no altar e ele acorda: chame os amigos antes. Se todos caírem ou fugirem, ele volta a dormir com a vida cheia. Depois de vencido, o altar descansa **30 minutos**.'
+OKAMI_LUTA = 'São **quatro fases**. Laranja no chão machuca, **azul** protege.' + N + '**1.** Investida e varrida de fogo\\\n**2.** Espadas do céu e ondas: pule\\\n**3.** Quebre o escudo antes que exploda\\\n**4.** O disco vira sol: corra para o azul' + N + 'Ele não morre, se rende. Cada um que lutou ganha uma **Brasa do Sol**.'
+OKAMI_DOMAR = 'Clique no Okami vencido com a **sua** Brasa do Sol. Ele aceita sempre, sem osso e sem sorte, e há **um para cada um que lutou**. Perdeu a brasa? Toque o altar. Depois, carne e osso só curam.'
 # capítulo: (id, nome, ícone, [ (id, nome, descrição, ícone, x, y, forma, pais, páginas) ])   forma: 0 quadrado, 1 estrela, 2 redondo; ouro = principal
 LIVRO = [
  ('comeco', 'Comece aqui', 'soberania:livro_da_soberania', 'comeco', [

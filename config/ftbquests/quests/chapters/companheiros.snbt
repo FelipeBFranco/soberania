@@ -434,9 +434,11 @@
 			subtitle: "O sol também cai"
 			tasks: [
 				{
-					id: "570000000200B001"
-					title: "Venci o Okami"
-					type: "checkmark"
+					advancement: "soberania_companheiros:vencer_okami"
+					criterion: ""
+					id: "570000000200B002"
+					title: "Vencer o Okami"
+					type: "advancement"
 				}
 			]
 			title: "&6Vencer o Okami&r"

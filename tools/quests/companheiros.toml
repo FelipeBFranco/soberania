@@ -8,7 +8,7 @@ modo = "flexible"
 laterais = "texto"
 
 # Ramo opcional inteiro. Precisa do mod soberania_companheiros 0.3.0 ou mais novo.
-# Onde cada bicho nasce e os detalhes do Okami NÃO ficam aqui: estão só no topo de tools/gerar_livro.py (A_DEFINIR_NASCIMENTO e A_DEFINIR_OKAMI).
+# Onde cada bicho nasce e os detalhes do Okami NÃO ficam aqui: estão só no topo de tools/gerar_livro.py (NASCIMENTO e OKAMI_*).
 
 [[q]]
 nome = "conhecer"
@@ -188,8 +188,7 @@ texto = [
   "A vitória é o que abre a porta para domesticá-lo. Osso nenhum resolve isso.",
 ]
 depende = ["okami_preparo"]
-# A_DEFINIR_OKAMI: quando o chefe existir, trocar por "mata <id do chefe>" para marcar sozinha.
-tarefas = ["marcar Venci o Okami"]
+tarefas = ["avanco soberania_companheiros:vencer_okami | Vencer o Okami"]
 premios = ["xp 150", "trouxa"]
 icone = "minecraft:blaze_powder"
 forma = "hexagon"
@@ -210,7 +209,6 @@ texto = [
   "&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r",
 ]
 depende = ["okami_vencer"]
-# A_DEFINIR_OKAMI: o avanço dispara quando o bicho aceita o dono; conferir quando o modo de domar estiver fechado.
 tarefas = ["avanco soberania:companheiros/okami | Domesticar o Okami"]
 premios = ["xp 100", "item minecraft:golden_apple 2"]
 icone = "soberania_companheiros:ovo_de_okami"

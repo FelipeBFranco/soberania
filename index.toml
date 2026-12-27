@@ -154,7 +154,7 @@ hash = "ffaf916426f3d762fa0dd202e4302389900be2acd3a009d01c5ed25ae109d6ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/companheiros.snbt"
-hash = "1e8b3fc34a3f794c18b2248888477463732647325e199d12de7a20522ce7cde2"
+hash = "ef9957f441d459ab187c7de9e10a2bddf01ae750d3988bac24fa74084131e3b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -314,7 +314,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "794a414c543e39cc4586199a3147632443cb5e099ec64da722c27e6af732eb09"
+hash = "6fa1a43f1a1aca4c98451cf72aa60396a3ff8906cdbd34b13d938f29731e154b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -6054,11 +6054,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "d7c3260682cd4e5e7ee065329a53a232f44c29c7ba151ab77961fa6adcbb67a6"
+hash = "af1b22f4549683ecc2fc623bb9d849e94cd366c25515bc5f81bbacba2c05ba13"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "53cc895de10f6f92abdbb968ae394dfb26e280e5036c8db0e7f0a7365efbba87"
+hash = "faecbee95e691196b8a98933ae69c93727435f9dd7c01aa139d22bdda71f7648"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"

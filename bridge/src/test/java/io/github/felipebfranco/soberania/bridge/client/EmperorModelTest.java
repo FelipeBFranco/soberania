@@ -17,6 +17,7 @@ import net.minecraft.nbt.Tag;
 import net.minecraft.server.Bootstrap;
 import net.minecraft.util.Mth;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.fml.loading.LoadingModList;
 import org.joml.Vector3f;
 
@@ -42,7 +43,7 @@ public final class EmperorModelTest {
 
         ModelPart armour = EmperorModel.armour().bakeRoot();
         check(armour.hasChild("corpo") && armour.getChild("cabeca").hasChild("diadema"), "the diadem follows the head");
-        check(armour.getChild(EmperorModel.CORE).hasChild("nucleo"), "the core of the weapon beats on its own");
+        check(armour.getChild(EmperorModel.CORE).hasChild("nucleo_0"), "the core of the weapon beats on its own");
         check(width(EmperorModel.person(false).bakeRoot().getChild("antebraco_d")) == 4, "wide arm");
         check(width(EmperorModel.person(true).bakeRoot().getChild("antebraco_d")) == 3, "slim arm");
         check(width(EmperorModel.person(true).bakeRoot().getChild("coxa_d")) == 4, "legs are the same on both");
@@ -63,9 +64,8 @@ public final class EmperorModelTest {
         }
 
         wheelNeverStopsNorJumps();
-        Scepter scepter = Scepter.of(file.getAsJsonObject("scepter"));
-        scepterNeverJumps(scepter);
-        scepterTouchesNothing(scepter, armour);
+        weaponNeverJumps(Disassembler.of(file.getAsJsonObject("weapon")), armour);
+        weaponTouchesNothing(Disassembler.of(file.getAsJsonObject("weapon")), armour);
         NpcDefinition emperor = NpcDefinition.CODEC.parse(JsonOps.INSTANCE, JsonParser.parseString(Files.readString(Path.of(args[0])))).getOrThrow();
         check(emperor.pose() == NpcDefinition.Posture.ENTHRONED, "he sits");
         check(emperor.hand().isEmpty(), "empty hands");
@@ -96,38 +96,39 @@ public final class EmperorModelTest {
     }
 
     /** Every corner of the weapon, frame by frame, across the end of each period and with a clock that has been running for weeks. */
-    private static void scepterNeverJumps(Scepter scepter) {
-        ModelPart root = EmperorModel.armour().bakeRoot();
+    private static void weaponNeverJumps(Disassembler weapon, ModelPart armour) {
+        int pieces = EmperorModel.pieces(armour.getChild(EmperorModel.MANA)).size();
+        check(pieces > 8, "the mana runs through " + pieces + " pieces");
         float most = 0, flash = 0;
-        int[] periods = {scepter.bob().period(), scepter.tilt().period(), scepter.spin(), scepter.shards(), scepter.shardBob().period(), scepter.halo(), scepter.beat()};
-        for (int period : periods) {
+        for (int period : new int[]{weapon.bobPeriod(), weapon.swingPeriod(), weapon.beat(), weapon.flow()}) {
             for (int start : new int[]{0, period, period * (20_000_000 / period)}) {
                 List<Vector3f> before = null;
-                float glowBefore = scepter.glow(start - 4, 0);
+                float[] lit = null;
                 for (int frame = 0; frame <= 8 * 8; frame++) {
                     int tick = start - 4 + frame / 8;
-                    List<Vector3f> now = weapon(scepter, root, tick, frame % 8 / 8F);
+                    float partialTick = frame % 8 / 8F;
+                    List<Vector3f> now = new ArrayList<>();
+                    for (ModelPart part : posed(weapon, armour, tick, partialTick)) now.addAll(corners(part, new PoseStack()));
+                    float[] light = new float[pieces + 1];
+                    for (int i = 0; i < pieces; i++) light[i] = weapon.flow(i, pieces, tick, partialTick);
+                    light[pieces] = weapon.glow(tick, partialTick);
                     for (int i = 0; before != null && i < now.size(); i++) most = Math.max(most, now.get(i).distance(before.get(i)));
-                    flash = Math.max(flash, Math.abs(scepter.glow(tick, frame % 8 / 8F) - glowBefore));
-                    glowBefore = scepter.glow(tick, frame % 8 / 8F);
+                    for (int i = 0; lit != null && i < light.length; i++) flash = Math.max(flash, Math.abs(light[i] - lit[i]));
                     before = now;
+                    lit = light;
                 }
             }
         }
-        check(most > 0.005F && most < 0.08F, "the weapon moves slowly and never jumps: " + most + " pixels in a frame");
-        check(flash < 0.01F, "its light never flashes: " + flash);
+        check(most > 0.005F && most < 0.03F, "the weapon moves slowly and never jumps: " + most + " pixels in a frame");
+        check(flash < 0.02F, "its light never flashes: " + flash);
+        check(Math.abs(weapon.flow(0, pieces, 7, 0.5F) - weapon.flow(pieces, pieces, 7, 0.5F)) < 1e-4, "one wave ends as the next one starts");
     }
 
     /**
-     * Against the blocks of the real throne room, each taken as a full cube, and the emperor himself with his seat and wheel. The periods only
-     * meet again after days, so instead of following the clock this tries every combination of sway, turn and orbit, with the bob and
-     * the shards at both ends.
+     * Against the blocks of the real throne room, each taken as a full cube, and the emperor himself with his seat and wheel: every turn of
+     * the swing at both ends of the bob, whose periods only meet again after minutes.
      */
-    private static void scepterTouchesNothing(Scepter still, ModelPart armour) throws Exception {
-        float swayRadius = still.tilt().reach() * Mth.DEG_TO_RAD;
-        ModelPart weapon = armour.getChild(EmperorModel.WEAPON), core = armour.getChild(EmperorModel.CORE);
-        ModelPart shards = weapon.getChild(EmperorModel.SHARDS), halo = weapon.getChild(EmperorModel.HALO);
-
+    private static void weaponTouchesNothing(Disassembler still, ModelPart armour) throws Exception {
         AABB emperor = null;
         ModelPart head = armour.getChild("cabeca");
         for (ModelPart part : List.of(armour.getChild("corpo"), head, EmperorModel.person(false).bakeRoot())) emperor = around(emperor, corners(part, new PoseStack()));
@@ -144,31 +145,21 @@ public final class EmperorModelTest {
         AABB seen = SoberaniaNpc.seen(new AABB(-0.95, 0, -0.95, 0.95, 3.8, 0.95));
         AABB whole = null;
         double gap = Double.MAX_VALUE;
-        for (int sway = 0; sway < 24; sway++) {
-            for (int spin = 0; spin < 72; spin++) {
-                for (int orbit = 0; orbit < 18; orbit++) {
-                    for (int end = -1; end <= 1; end += 2) {
-                        float angle = Mth.TWO_PI * sway / 24;
-                        weapon.setPos(still.x(), still.y() + end * still.bob().reach(), still.z());
-                        weapon.setRotation(swayRadius * Mth.sin(angle), Mth.TWO_PI * spin / 72, swayRadius * Mth.cos(angle));
-                        // Four shards and eight ring pieces: a quarter turn repeats.
-                        shards.setPos(0, end * still.shardBob().reach(), 0);
-                        shards.setRotation(0, Mth.HALF_PI * orbit / 18, 0);
-                        halo.setRotation(0, -Mth.HALF_PI * orbit / 18, 0);
-                        core.copyFrom(weapon);
-                        for (ModelPart part : List.of(weapon, core)) {
-                            for (List<Vector3f> cube : cubes(part, new PoseStack())) {
-                                AABB box = around(null, cube);
-                                whole = whole == null ? box : whole.minmax(box);
-                                gap = Math.min(gap, room.gap(world(box)));
-                            }
-                        }
+        for (ModelPart part : posed(still, armour, 0, 0)) {
+            for (int step = -40; step <= 40; step++) {
+                for (int end = -1; end <= 1; end += 2) {
+                    part.setPos(still.pivot().x, still.pivot().y + end * still.bob(), still.pivot().z);
+                    part.setRotation(0, (still.rest() + still.swing() * step / 40) * Mth.DEG_TO_RAD, 0);
+                    for (List<Vector3f> cube : cubes(part, new PoseStack())) {
+                        AABB box = around(null, cube);
+                        whole = whole == null ? box : whole.minmax(box);
+                        gap = Math.min(gap, room.gap(world(box)));
                     }
                 }
             }
         }
         AABB weaponBox = world(whole), body = world(emperor);
-        System.out.printf(Locale.ROOT, "Cetro: x %.2f a %.2f, y %.2f a %.2f, z %.2f a %.2f; folga de %.2f até o bloco mais perto e de %.2f até o imperador%n",
+        System.out.printf(Locale.ROOT, "Arma: x %.2f a %.2f, y %.2f a %.2f, z %.2f a %.2f; folga de %.2f até o bloco mais perto e de %.2f até o imperador%n",
             weaponBox.minX, weaponBox.maxX, weaponBox.minY, weaponBox.maxY, weaponBox.minZ, weaponBox.maxZ, gap, weaponBox.minX - body.maxX);
         check(gap > 0.15, "the weapon keeps clear of floor, throne, lantern and pillars: " + gap);
         check(weaponBox.minX - body.maxX > 0.5, "and of the emperor, his seat and his wheel: " + body);
@@ -176,8 +167,14 @@ public final class EmperorModelTest {
         // The city may be turned: whichever way he faces, the farthest corner has to be inside.
         double far = Math.hypot(Math.max(-weaponBox.minX, weaponBox.maxX), Math.max(-weaponBox.minZ, weaponBox.maxZ));
         check(far < seen.maxX && weaponBox.maxY < seen.maxY && weaponBox.minY > seen.minY, "it is drawn while any of it is on the screen: " + far + " in " + seen);
-        AABB heart = world(around(null, corners(EmperorModel.armour().bakeRoot().getChild(EmperorModel.CORE), new PoseStack()))).move(still.x() / 10, -still.y() / 10, -still.z() / 10);
-        check(heart.contains(SoberaniaNpc.WEAPON_HEAD), "motes come off the core of the weapon");
+        for (int tick = 0; tick < 1000; tick += 13) {
+            List<AABB> blade = new ArrayList<>();
+            for (List<Vector3f> cube : cubes(posed(still, armour, tick, 0).get(2), new PoseStack())) blade.add(world(around(null, cube)).inflate(0.02));
+            for (int i = 0; i <= 10; i++) {
+                Vec3 mote = still.edge(i / 10F, tick, 0);
+                check(blade.stream().anyMatch(box -> box.contains(mote)), "motes come off the blade: " + mote);
+            }
+        }
     }
 
     /** From the model's pixels to blocks around his feet, facing south: ten pixels are a block at his size. */
@@ -185,10 +182,11 @@ public final class EmperorModelTest {
         return new AABB(box.minX / 10, (24.016 - box.maxY) / 10, -box.maxZ / 10, box.maxX / 10, (24.016 - box.minY) / 10, -box.minZ / 10);
     }
 
-    private static List<Vector3f> weapon(Scepter scepter, ModelPart root, int tick, float partialTick) {
-        ModelPart weapon = root.getChild(EmperorModel.WEAPON);
-        scepter.pose(weapon, weapon.getChild(EmperorModel.SHARDS), weapon.getChild(EmperorModel.HALO), tick, partialTick);
-        return corners(weapon, new PoseStack());
+    /** The weapon, its core and its mana, where they are at this moment. */
+    private static List<ModelPart> posed(Disassembler weapon, ModelPart armour, int tick, float partialTick) {
+        List<ModelPart> parts = List.of(armour.getChild(EmperorModel.WEAPON), armour.getChild(EmperorModel.CORE), armour.getChild(EmperorModel.MANA));
+        for (ModelPart part : parts) weapon.pose(part, tick, partialTick);
+        return parts;
     }
 
     private static List<Vector3f> corners(ModelPart part, PoseStack pose) {

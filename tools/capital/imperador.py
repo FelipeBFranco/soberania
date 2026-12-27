@@ -9,6 +9,7 @@ ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../bridge/
 METAL, FERRO, GRAFITE, LATAO, ROXO, CRISTAL = (96, 100, 122), (56, 58, 73), (34, 34, 44), (222, 170, 70), (104, 40, 156), (170, 74, 240)
 PLACA, SOMBRA, BRONZE = (52, 53, 68), (32, 32, 42), (150, 108, 46)      # a armadura e a arma: preto, grafite e latão envelhecido, este só nas bordas
 CLARO, LUZ = (216, 146, 255), (250, 232, 255)
+VELHO, ENERGIA = (190, 134, 54), (150, 62, 236)                       # da arma: latão envelhecido em chapa e a energia do cristal de mana, de miolo quase branco
 LT, AT, D = 256, 192, 2                                               # textura do modelo e pontos por pixel
 TEX, BRILHO = [(0, 0, 0, 0)] * (LT * AT * D * D), [(0, 0, 0, 0)] * (LT * AT * D * D); acaso = random.Random(11)
 
@@ -50,14 +51,19 @@ def pintar(u, v, w, h, d, cor, friso, det):
         for j in range(A):
             for i in range(L):
                 if cor == CRISTAL: f = (i + j) % 7; p(i, j, LUZ + (255,) if f == 3 and j % 3 != 2 else tom(CRISTAL, (.74, .9, 1.12, 1.25, 1.2, 1, .84)[f]), True); continue
+                if cor == ENERGIA:                                       # em faixas ao longo de x: miolo claro, beira violeta, e um halo só violeta; no canto as faixas dobram
+                    dobra = friso == 'canto' and nome in ('frente', 'tras'); q = max(i if nome == 'frente' else L - 1 - i, j) if dobra else j
+                    t = 1 if friso == 'fio' or nome in ('topo', 'base') or friso == 'canto' and not dobra else abs(q - (A - 1) / 2) / ((A - 1) / 2); t = max(.45 if friso == 'ponta' else 0, t - .2) / .8
+                    c = tuple(LUZ[e] + (CLARO[e] - LUZ[e]) * t * 2.5 if t < .4 else CLARO[e] + (ENERGIA[e] - CLARO[e]) * (t - .4) / .6 for e in range(3)); p(i, j, tom(c, 1), True); BRILHO[(Y + j) * LT * D + X + i] = tom(ENERGIA, .7); continue
                 k = 1 + acaso.uniform(-.045, .045)
+                if cor == VELHO and acaso.random() < .16: k *= .84                       # manchas de uso
                 if cor == ROXO: k *= 1.12 if i % 5 == 1 else .82 if i % 5 == 3 else 1      # pregas do pano
                 elif L > 3 and A > 3: k *= 1.3 if j == 0 else .7 if j == A - 1 else 1.12 if i == 0 else .84 if i == L - 1 else 1
                 p(i, j, tom(cor, k))
-        if friso and cor in (PLACA, SOMBRA) and L > 2 and A > 2:                            # filete de um ponto
+        if friso and cor in (PLACA, SOMBRA, VELHO) and L > 2 and A > 2:                            # filete de um ponto
             for i in range(L):
                 for j in range(A):
-                    if ('b' in friso and j == A - 1) or ('t' in friso and j == 0) or ('l' in friso and i in (0, L - 1)): p(i, j, tom(BRONZE, 1.15 * (1 + acaso.uniform(-.06, .06))))
+                    if ('b' in friso and j == A - 1) or ('t' in friso and j == 0) or ('l' in friso and i in (0, L - 1)): p(i, j, tom(cor if cor == VELHO else BRONZE, 1.15 * (1 + acaso.uniform(-.06, .06)) if cor != VELHO else .62))
         elif friso and L > 5 and A > 3:
             for i in range(L):
                 for j in range(A):
@@ -68,8 +74,18 @@ def pintar(u, v, w, h, d, cor, friso, det):
 PARTES, RECUO = [], -1                                                # leva tudo para a frente: a roda não pode tocar o encosto
 def parte(nome, o=(0, 0, 0), m=None, grupo='corpo'):
     PARTES.append({'name': nome, 'group': grupo, 'pivot': [round(o[0], 3), round(o[1], 3), round(o[2] + (RECUO if grupo == 'corpo' else 0), 3)], 'rotation': graus(m) if m else [0, 0, 0], 'skin': [], 'boxes': []}); return PARTES[-1]
+def sangrar(u, v, w, h):
+    """Estende a pintura para os pontos vazios do pedaço: uma medida quebrada mostraria a beira transparente."""
+    for passo in (1, -1):
+        for y in range(v * D, (v + h) * D)[::passo]:
+            for x in range(u * D, (u + w) * D)[::passo]:
+                k = y * LT * D + x
+                if TEX[k][3]: continue
+                for q, dentro in ((k - passo, u * D <= x - passo < (u + w) * D), (k - passo * LT * D, v * D <= y - passo < (v + h) * D)):
+                    if dentro and TEX[q][3]: TEX[k], BRILHO[k] = TEX[q], BRILHO[q]; break
 def caixa(p, x0, x1, y0, y1, z0, z1, cor, friso='', det=None):
-    w, h, d = x1 - x0, y1 - y0, z1 - z0; u, v = lugar(math.ceil(2 * (w + d)), math.ceil(h + d)); pintar(u, v, w, h, d, cor, friso, det)
+    w, h, d = x1 - x0, y1 - y0, z1 - z0; a, b = math.ceil(2 * (w + d)), math.ceil(h + d); u, v = lugar(a, b); pintar(u, v, w, h, d, cor, friso, det)
+    if p['group'] not in ('corpo', 'cabeca'): sangrar(u, v, a, b)
     p['boxes'].append({'uv': [u, v], 'from': [round(x0, 3), round(y0, 3), round(z0, 3)], 'size': [round(w, 3), round(h, 3), round(d, 3)]})
 def pele(p, camadas, w, d, l0, l1, y, braco=False):
     """Fileiras l0 a l1 de um membro (0 em cima, 12 embaixo), a partir de y. Mãos e pés ficam dentro da armadura."""
@@ -92,6 +108,11 @@ def veio(*lados):                                                     # filete d
         if n in lados:
             for j in range(2, A - 2): p(L // 2, j, CLARO if j % 6 == 3 else CRISTAL, True)
     return f
+def veio_apagado(*lados):                                             # sulco violeta, aceso só nos nós
+    def f(n, L, A, p):
+        if n in lados:
+            for j in range(1, A - 1): p(L // 2, j, CLARO if j % 12 == 6 else tom(ROXO, .62), j % 12 == 6)
+    return f
 def circuito(n, L, A, p):
     """Trilhas de circuito: apagadas na maior parte, acesas nos nós."""
     if L < 6 or A < 4: return
@@ -108,6 +129,17 @@ def runas(*lados):
             for j, linha in enumerate(r):
                 for i, c in enumerate(linha):
                     if c == '#': p(x + i, y + j, CLARO if k % 2 else CRISTAL, True)
+    return f
+def gravadas(*lados):
+    """Runas em pé, uma em cima da outra ou lado a lado, abertas a buril no latão: o fundo escuro e a mana dentro."""
+    def f(n, L, A, p):
+        if n not in lados: return
+        deitado = L > A; c, t = (L, A) if deitado else (A, L); q = (c - 1) // 4
+        for k in range(q):
+            r, x, y = RUNAS[k % 4][:3], (c - 4 * q + 1) // 2 + 4 * k, (t - 3) // 2
+            for j in range(3):
+                for i in range(3):
+                    if r[j][i] == '#': p(*((x + i, y + j) if deitado else (y + i, x + j)), CLARO if k % 3 == 1 else CRISTAL, True)
     return f
 def nucleo(n, L, A, p):
     """Couraça: núcleo de cristal em losango, com aro de latão e veios que sobem para os ombros."""
@@ -192,37 +224,47 @@ def perna(lado, anca, joelho, pe, frente_coxa, frente_canela, giro_pe):
     caixa(j, -2.5, 2.5, -2.2, 1.6, -3, 2.4, PLACA, 'tb', circuito); caixa(j, -1.5, 1.5, -1.7, 1.2, -3.4, -3, BRONZE); caixa(j, -.8, .8, -1, .6, -3.7, -3.4, CRISTAL)
     caixa(j, -2.2, 2.2, 1.9, n - .7, -3, -2.3, PLACA, 'bl', veio('frente')); caixa(j, -2.4, 2.4, n * .5, n - .9, -2.5, 2.5, SOMBRA, 'tb', runas('dir', 'esq'))
     b = parte('bota_' + lado, pe, giro_pe); caixa(b, -2.4, 2.4, -.8, 2.4, -4.6, 2.5, SOMBRA, 'b', veio('topo')); caixa(b, -1.9, 1.9, .3, 2.4, -6.2, -4.6, PLACA, 'tb'); caixa(b, -1.4, 1.4, -1.3, -.8, -3.6, -2.4, GRAFITE)
-# O cetro flutua à esquerda do imperador, no vão entre o braço de pedra do trono e a parede: nada nele toca o chão, a pedra ou a lanterna (o EmperorModelTest confere).
-# Cada movimento tem a sua volta, em tiques; as medidas são em pixels do modelo e em graus. O Scepter.java e o Vistas.java leem daqui.
-CETRO = {'pivot': [36, -8.5, -7], 'bob': [1.2, 130], 'tilt': [1.6, 370], 'spin': 560, 'shards': 210, 'shard_bob': [.5, 90], 'halo': 320, 'beat': 70}
+# O Desmontador Arcano flutua à esquerda do imperador, de perfil para a escadaria: o cabo desce por fora do braço de pedra do trono e a cabeça passa por cima da lanterna.
+# 'yaw' é o descanso, quanto oscila para cada lado e em quantos tiques; 'blade' são os cantos do fio da lâmina, de onde saem as fagulhas. O Disassembler.java e o Vistas.java leem daqui.
+ARMA = {'pivot': [35, -21.5, -6], 'bob': [1.3, 150], 'yaw': [14, 20, 260], 'beat': 70, 'flow': 60, 'blade': [[5.6, 7.2], [11.8, 1], [6.4, -4.4]]}
 def arma():
-    """Desmontador Arcano: haste e cabeça de ferramenta, como um cetro. y 0 é a base da cabeça; ela sobe até -23 e a haste desce até 27."""
-    a = parte('haste', grupo='cetro')
-    caixa(a, -.4, .4, 25.2, 27, -.4, .4, CRISTAL); caixa(a, -.8, .8, 23.4, 25.2, -.8, .8, GRAFITE); caixa(a, -1.3, 1.3, 21.8, 23.4, -1.3, 1.3, PLACA, 'tb')      # ponteira afilada, com ponta de cristal
-    par(a, 1.3, 2.3, 20.4, 23, -.3, .3, BRONZE); caixa(a, -.3, .3, 20.4, 23, -2.3, -1.3, BRONZE); caixa(a, -.3, .3, 20.4, 23, 1.3, 2.3, BRONZE)                   # aletas
-    caixa(a, -.9, .9, 17, 21.8, -.9, .9, SOMBRA, '', veio('frente', 'tras', 'dir', 'esq'))
-    caixa(a, -1.25, 1.25, 10.6, 17, -1.25, 1.25, GRAFITE, '', gomos)                                                                                              # punho
-    caixa(a, -.55, .55, 3.4, 10.2, -.55, .55, CRISTAL)                                                                                                            # a mana à mostra, entre quatro trilhos
-    for x in (-1.3, .7):
-        for z in (-1.3, .7): caixa(a, x, x + .6, 3.4, 10.2, z, z + .6, PLACA, 't')
-    for y, e in ((21.2, 1.4), (16.6, 1.7), (10, 1.7), (6.5, 1.6), (2.8, 1.9)): caixa(a, -e, e, y, y + .8, -e, e, BRONZE)
-    c = parte('cabeca_do_cetro', grupo='cetro')
-    caixa(c, -2.2, 2.2, -1.4, 2.8, -2.2, 2.2, PLACA, 'tb', circuito)
-    caixa(c, -6.4, 6.4, -3.6, -1.2, -1.6, 1.6, PLACA, 'tb', runas('frente', 'tras')); caixa(c, -1.5, 1.5, -3.4, -1.3, -4.6, 4.6, SOMBRA, 'tb', runas('dir', 'esq'))
-    par(c, 4.6, 6.4, -13.6, -3.6, -1.3, 1.3, PLACA, 'tl', veio('frente', 'tras')); par(c, 3.6, 5.4, -17.4, -13.6, -1.1, 1.1, SOMBRA, 'tl'); par(c, 2.7, 4.2, -20.4, -17.4, -.8, .8, PLACA, 'tb'); par(c, 2.3, 3.1, -21.8, -20.4, -.45, .45, CRISTAL)   # duas garras altas que se fecham sobre o núcleo
-    for z0, z1, y0, y1, e in ((3.4, 4.6, -11, -3.4, 1), (2.6, 3.8, -13.4, -11, .75)):                                                                             # e duas mais baixas, na frente e atrás
-        caixa(c, -e, e, y0, y1, z0, z1, SOMBRA, 'tl'); caixa(c, -e, e, y0, y1, -z1, -z0, SOMBRA, 'tl')
-    caixa(c, 6.4, 9.6, -13, -4.6, -.55, .55, PLACA, 'tb', veio('frente', 'tras')); caixa(c, 8.2, 9.6, -14.6, -3.2, -.5, .5, SOMBRA, 'tb'); caixa(c, 9.6, 10.4, -15.4, -2.4, -.3, .3, CRISTAL)      # lâmina larga de fio aceso
-    for y in (-12.6, -9.4, -6.2): caixa(c, -8.8, -6.4, y, y + 1.6, -.7, .7, BRONZE); caixa(c, -10, -8.8, y + .4, y + 1.2, -.35, .35, CRISTAL)                       # do outro lado, três dentes
-    n = parte('nucleo', grupo='pulso'); caixa(n, -2, 2, -12.4, -8, -2, 2, CRISTAL); caixa(n, -.8, .8, -20, -16.4, -.8, .8, CRISTAL)
-    n = parte('nucleo_girado', m=ry(45), grupo='pulso'); caixa(n, -1.5, 1.5, -13.8, -6.6, -1.5, 1.5, CRISTAL); caixa(n, -.45, .45, -22.6, -14.6, -.45, .45, CRISTAL)
-    for k in range(4):                                                                                                                                            # lascas soltas em volta das garras
-        l = parte('lasca_%d' % k, (8.4 * math.sin(math.pi * k / 2), -18.4 + .8 * (k % 2), -8.4 * math.cos(math.pi * k / 2)), vezes(ry(-90 * k), rz(14 if k % 2 else -14)), 'lascas')
-        caixa(l, -.55, .55, -1.6, .8, -.55, .55, CRISTAL); caixa(l, -.75, .75, .8, 2, -.75, .75, PLACA, 'b')
-    for k in range(8):                                                                                                                                            # aro partido em volta da haste
-        t = parte('aro_%d' % k, (6 * math.sin(math.pi * k / 4), 6.2, -6 * math.cos(math.pi * k / 4)), ry(-45 * k), 'aro')
-        if k % 2: caixa(t, -1.1, 1.1, -.45, .45, -.5, .5, BRONZE)
-        else: caixa(t, -1.9, 1.9, -.8, .8, -.6, .6, PLACA, 'tb', fio_deitado('frente', 'tras'))
+    """Um Atomic Disassembler forjado no reino, desenhado do zero: x para a lâmina, y 0 no eixo do cano, cabo para baixo até 40."""
+    c = parte('cabo', grupo='arma')
+    caixa(c, -.75, .75, 9.5, 31.4, -.75, .75, PLACA, '', veio_apagado('frente', 'tras', 'dir', 'esq'))
+    for y in (12.4, 21, 29.4): caixa(c, -1, 1, y, y + .7, -1, 1, SOMBRA)
+    caixa(c, -1.3, 1.3, 30.4, 31.4, -1.3, 1.3, GRAFITE); caixa(c, -1.85, 1.85, 31.4, 36, -1.85, 1.85, PLACA); caixa(c, -2, 2, 35.4, 37.6, -2, 2, VELHO, 'tb', gravadas('frente', 'tras', 'dir', 'esq'))      # ponteira
+    caixa(c, -1.8, 1.8, 37.6, 39.3, -1.8, 1.8, SOMBRA); caixa(c, -1.3, 1.3, 39.3, 39.9, -1.3, 1.3, GRAFITE)
+    caixa(c, -1.9, 1.7, 1.9, 9.8, -1.7, 1.7, PLACA, 'b'); caixa(c, -1.4, -.8, 2.5, 3.1, -1.9, 1.9, VELHO); caixa(c, -1.4, -.8, 8.2, 8.8, -1.9, 1.9, VELHO); caixa(c, -1.5, 1.3, 9.8, 10.5, -1.3, 1.3, SOMBRA); caixa(c, -.3, 1.2, 5, 8.6, -1.95, 1.95, GRAFITE, '', veio('frente', 'tras'))      # apoio
+    caixa(c, -2.9, -1.9, 4.3, 10.5, -1.15, 1.15, VELHO, 'tb', gravadas('dir')); caixa(c, -2.6, -1.9, 5.2, 9.6, -1.4, 1.4, SOMBRA)
+    caixa(c, -8, -1.9, 1.9, 3.6, -1.25, 1.25, PLACA); caixa(c, -8, -6.2, .5, 1.9, -1.25, 1.25, PLACA); caixa(c, -7.5, -6.7, 2.3, 3.1, -1.45, 1.45, VELHO)
+    h = parte('cano', grupo='arma')
+    caixa(h, -13.6, -5, -.85, .85, -.85, .85, PLACA); caixa(h, -15.2, -13.6, -1, 1, -1, 1, SOMBRA); caixa(h, -9.6, -8.9, -1.05, 1.05, -1.05, 1.05, SOMBRA); caixa(h, -11.8, -10.2, .85, 1.9, -.95, .95, SOMBRA)
+    caixa(h, -5.9, 5.4, -1.9, 1.1, -1.2, 1.2, GRAFITE)                                                                              # berço do motor
+    caixa(h, 5.4, 7.2, -2.3, 1.1, -1.35, 1.35, PLACA); caixa(h, 5.8, 6.6, -1.5, -.7, -1.5, 1.5, VELHO)                              # pescoço
+    q = parte('garganta', (6.1, -.3, 0), rz(45), 'arma'); caixa(q, 0, 3.2, -.95, .95, -1.1, 1.1, PLACA); caixa(q, 2.6, 3.4, -1.05, 1.05, -1.2, 1.2, SOMBRA)
+    eixo_do_motor = (0, -.75, 0); m = parte('motor', eixo_do_motor, rx(45), 'arma')
+    caixa(m, -5.3, 5, -2.5, 2.5, -2.5, 2.5, VELHO, 'l'); caixa(m, 5, 5.5, -2.1, 2.1, -2.1, 2.1, SOMBRA); caixa(m, -5.8, -5.3, -2.1, 2.1, -2.1, 2.1, SOMBRA)
+    caixa(m, -1.7, 0, -2.65, 2.65, -2.65, 2.65, BRONZE, '', gravadas('topo', 'base', 'frente', 'tras'))
+    for k in range(4):                                                                                                              # em cada face, a janela do núcleo e a engrenagem da casa
+        g = vezes(rx(90 * k), rx(45)); f = parte('face_%d' % k, eixo_do_motor, g, 'arma')
+        for y in (-1.7, 1.2): caixa(f, -5, -2.1, y, y + .5, -2.8, -2.5, PLACA)
+        for x in (-5, -2.6): caixa(f, x, x + .5, -1.2, 1.2, -2.8, -2.5, PLACA)
+        n = parte('nucleo_%d' % k, eixo_do_motor, g, 'pulso'); caixa(n, -4.5, -2.6, -1.2, 1.2, -2.62, -2.4, CRISTAL)
+        for t in range(2):
+            d = parte('engrenagem_%d_%d' % (k, t), levar(g, (2.5, 0, 0), eixo_do_motor), vezes(g, rz(45 * t)), 'arma'); z = -2.8 + .03 * t
+            caixa(d, -2.1, 2.1, -.42, .42, z, -2.5, SOMBRA); caixa(d, -.42, .42, -2.1, 2.1, z, -2.5, SOMBRA); caixa(d, -1.4, 1.4, -1.4, 1.4, z - .06, -2.5, PLACA)
+        n = parte('cubo_%d' % k, levar(g, (2.5, 0, 0), eixo_do_motor), g, 'pulso'); caixa(n, -.55, .55, -.55, .55, -2.95, -2.5, CRISTAL)
+    # a energia, em pedaços na ordem em que ela corre: por baixo do cano, pelo pé da lâmina e em volta do C
+    pedacos = []
+    def energia(o=(0, 0, 0), m=None): pedacos.append(parte('energia_%02d' % len(pedacos), o, m, 'energia')); return pedacos[-1]
+    e = energia(); caixa(e, -15.2, -13.6, 1.1, 2.7, -.5, .5, ENERGIA, 'ponta'); caixa(e, -13.6, -11.8, 1.1, 4.3, -.5, .5, ENERGIA)
+    for x in (-11.8, -8.5, -5.2, -1.9): caixa(energia(), x, x + 3.3, 1.1, 4.3, -.5, .5, ENERGIA)
+    e = energia(); caixa(e, 1.4, 5.7, 5, 7.5, -.5, .5, ENERGIA); caixa(e, 1.4, 2.4, 1.1, 5, -.5, .5, ENERGIA, 'fio')
+    (x0, y0), (x1, y1), (x2, y2) = ARMA['blade']; w = 2.5; c = math.dist((x0, y0), (x1, y1)) - w; n = c / 3                        # os dois braços fazem ângulo reto: na ponta, um quadrado liga as faixas
+    for k in range(3): e = energia((x0, y0, 0), rz(-45)); caixa(e, n * k, n * (k + 1), -w, 0, -.75, .75, ENERGIA); caixa(e, n * k, n * (k + 1), 0, .5, -.25, .25, ENERGIA, 'fio')
+    e = energia((x0, y0, 0), rz(-45)); caixa(e, c, c + w, -w, 0, -.75, .75, ENERGIA, 'canto'); caixa(e, c, c + w + .5, 0, .5, -.25, .25, ENERGIA, 'fio'); caixa(e, c + w, c + w + .5, -w, 0, -.25, .25, ENERGIA, 'fio')
+    n = (math.dist((x2, y2), (x1, y1)) - w) / 2
+    for k in (1, 0): e = energia((x2, y2, 0), rz(45)); caixa(e, n * k, n * (k + 1), 0, w, -.75, .75, ENERGIA); caixa(e, n * k, n * (k + 1), -.5, 0, -.25, .25, ENERGIA, 'fio')
 def diadema():
     d = parte('diadema', (0, 0, 0), None, 'cabeca')                   # aro fino por fora do cabelo: rosto e cabelo são os da skin
     caixa(d, -5, 5, -6.9, -6.1, -5, -4.6, LATAO); caixa(d, -5, 5, -6.9, -6.1, 4.6, 5, LATAO); par(d, 4.6, 5, -6.9, -6.1, -4.6, 4.6, LATAO)
@@ -235,7 +277,7 @@ def png(nome, px):
 if __name__ == '__main__':
     trono(); pano(); tronco(); braco('d', OMBRO_D, COTOVELO_D, PULSO_D, QUEIXO); braco('e', OMBRO_E, COTOVELO_E, PULSO_E, PONTA_E); dedo()
     perna('e', ANCA_E, JOELHO_E, PE_E, (0, -1, 0), (.1, 0, -1), ry(-8)); perna('d', ANCA_D, JOELHO_D, PE_D, (-.2, -1, 0), (0, -.6, -1), eixo((0, 0, 0), (1, -.12, .25), (.2, -.55, -1))[0]); diadema(); arma()
-    os.makedirs(ASSETS + 'models/entity', exist_ok=True); cab = {'texture': [LT, AT], 'scale': 1.6, 'head': {'pivot': [round(PESCOCO[0], 3), round(PESCOCO[1], 3), round(PESCOCO[2] + RECUO, 3)], 'rotation': graus(CABECA)}, 'scepter': CETRO}
+    os.makedirs(ASSETS + 'models/entity', exist_ok=True); cab = {'texture': [LT, AT], 'scale': 1.6, 'head': {'pivot': [round(PESCOCO[0], 3), round(PESCOCO[1], 3), round(PESCOCO[2] + RECUO, 3)], 'rotation': graus(CABECA)}, 'weapon': ARMA}
     open(ASSETS + 'models/entity/imperador.json', 'w', encoding='utf-8').write(json.dumps(cab, indent=2)[:-2] + ',\n  "parts": [\n' + ',\n'.join('    ' + json.dumps(p) for p in PARTES) + '\n  ]\n}\n')
     png('imperador', TEX); png('imperador_brilho', BRILHO); d = lambda a, b: round(math.dist(a, b), 1)
     print(sum(len(p['boxes']) for p in PARTES), 'caixas; textura até', prat[1] + prat[2], '; braços', d(OMBRO_D, COTOVELO_D), d(COTOVELO_D, PULSO_D), d(PULSO_D, QUEIXO), d(OMBRO_E, COTOVELO_E), d(COTOVELO_E, PULSO_E), d(PULSO_E, PONTA_E), '; pernas', d(ANCA_E, JOELHO_E), d(JOELHO_E, PE_E), d(ANCA_D, JOELHO_D), d(JOELHO_D, PE_D), '; pescoço', [round(v, 1) for v in PESCOCO])

@@ -16,12 +16,16 @@ import java.lang.reflect.Method;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Deque;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.TreeMap;
 import java.util.UUID;
 import net.minecraft.commands.Commands;
+import net.minecraft.nbt.ListTag;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
@@ -52,6 +56,7 @@ public final class AbilityProof {
     private final Deque<ManasSkill> left = new ArrayDeque<>();
     private final List<String> broken = new ArrayList<>(), spent = new ArrayList<>(), thrown = new ArrayList<>();
     private final Map<String, int[]> tally = new TreeMap<>();
+    private final Set<ResourceLocation> reached = new HashSet<>();
     private int total;
 
     private AbilityProof(ServerLevel level) {
@@ -90,8 +95,10 @@ public final class AbilityProof {
                 ManasSkillInstance own = SkillAPI.getSkillsFrom(one).getSkill(skill).orElse(null);
                 if (own != null) {
                     step("dominar" + much, skill, one, false, () -> {
-                        own.addMasteryPoint(one);
-                        own.setMastery(own.getMaxMastery());
+                        // Over the line by itself, as in the game: that is when an ability grows into another.
+                        own.setMastery(own.getMaxMastery() - 1);
+                        for (int i = 0; i < 5 && !own.isMastered(one); i++) own.addMasteryPoint(one, 1);
+                        if (!own.isMastered(one)) own.setMastery(own.getMaxMastery());
                         return true;
                     });
                     step("ligar e desligar" + much, skill, one, false, () -> {
@@ -121,19 +128,39 @@ public final class AbilityProof {
             }
             FakePlayer reader = somebody(size);
             step("livro" + much, skill, reader, true, () -> "SUCCESS".equals(String.valueOf(call("com.sjyueluo.tensura_skill_books.util.SkillGrantCompat", "grantSkill", reader, skill))));
-            FakePlayer sage = somebody(size);
-            step("Grande Sábio" + much, skill, sage, true, () -> {
-                ManasSkillInstance half = skill.createDefaultInstance();
-                half.getOrCreateTag().putBoolean("NoMagiculeCost", true);
-                if (!SkillAPI.getSkillsFrom(sage).learnSkill(half)) return false;
-                call("dev.dedek.greatsage.server.AnalysisManager", "start", sage, String.valueOf(skill.getRegistryName()));
-                boolean started = !((java.util.Collection<?>) call("dev.dedek.greatsage.server.AnalysisManager", "analysedSkills", sage)).isEmpty();
-                call("dev.dedek.greatsage.server.AnalysisManager", "cancel", sage);
-                return started;
+            for (boolean half : new boolean[] {false, true}) {
+                FakePlayer sage = somebody(size);
+                step("Grande Sábio" + (half ? ", ainda em treino" : "") + much, skill, sage, true, () -> analyse(sage, skill, half));
+            }
+            FakePlayer restricted = somebody(size);
+            step("aprender com a Restricted, que paga em aura" + much, skill, restricted, true, () -> {
+                ManasSkill bound = SkillAPI.getSkillRegistry().get(ResourceLocation.fromNamespaceAndPath("mysticism", "restricted"));
+                ManasSkillInstance free = bound.createDefaultInstance();
+                free.getOrCreateTag().putBoolean("NoMagiculeCost", true);
+                return SkillAPI.getSkillsFrom(restricted).learnSkill(free) && skill != bound && SkillHelper.learnSkill(restricted, skill.createDefaultInstance());
             });
         }
         Cow cow = new Cow(EntityType.COW, level);
         step("ensinar a um súdito", skill, cow, true, () -> (boolean) call("com.trbeyond.tensura_better_subs.entity.IExpandedSkillAcquisition", "grantSkill", cow, skill));
+    }
+
+    /** From the order to the last moment of the wait, with every rank of the Sage open. */
+    private static boolean analyse(FakePlayer sage, ManasSkill skill, boolean half) throws Throwable {
+        String manager = "dev.dedek.greatsage.server.AnalysisManager", progress = "dev.dedek.greatsage.server.SageProgress";
+        Set<String> nodes = new HashSet<>();
+        for (Object node : Class.forName("dev.dedek.greatsage.SageNode").getEnumConstants()) nodes.add((String) node.getClass().getMethod("id").invoke(node));
+        call(progress, "putStrings", call(progress, "root", sage), "unlocked", nodes);
+        ManasSkillInstance learned = skill.createDefaultInstance();
+        learned.getOrCreateTag().putBoolean("NoMagiculeCost", true);
+        if (half) learned.setMastery(-1);
+        if (!SkillAPI.getSkillsFrom(sage).learnSkill(learned)) return false;
+        call(manager, "start", sage, String.valueOf(skill.getRegistryName()));
+        ListTag slots = (ListTag) call(manager, "slots", sage);
+        if (slots.isEmpty()) return false;
+        slots.getCompound(0).putInt("left", 1);
+        slots.getCompound(0).putInt("residue", 10_000);
+        call(manager, "tick", sage);
+        return true;
     }
 
     private FakePlayer somebody(double size) {
@@ -161,6 +188,7 @@ public final class AbilityProof {
         try {
             done = step.run();
             count[done ? 0 : 1]++;
+            if (done) reached.add(skill.getRegistryName());
         } catch (Throwable e) {
             Throwable why = e instanceof InvocationTargetException wrapped ? wrapped.getCause() : e;
             count[2]++;
@@ -169,12 +197,14 @@ public final class AbilityProof {
         double[] after = energy(who);
         for (int i = 0; i < after.length; i++) {
             if (!Double.isFinite(after[i])) broken.add(what + " | " + skill.getRegistryName() + " | " + NAMES[i] + " = " + after[i]);
-            else if (free && after[i] < before[i]) spent.add(what + " | " + skill.getRegistryName() + " | " + NAMES[i] + " " + before[i] + " -> " + after[i]);
+            else if (free && i < ENERGIES && after[i] < before[i]) spent.add(what + " | " + skill.getRegistryName() + " | " + NAMES[i] + " " + before[i] + " -> " + after[i]);
         }
         if (SoundEnergy.refused() != refused) broken.add(what + " | " + skill.getRegistryName() + " | a trava teve de recusar um número");
         return done;
     }
 
+    /** The last one is the life, which an ability may change by what it is: the Parasite leaves its owner with 5. */
+    private static final int ENERGIES = 8;
     private static final String[] NAMES = {"magículas", "aura", "magículas máximas", "aura máxima", "EP", "EP máximo", "EP ganho", "energia da alma", "vida"};
 
     private static double[] energy(LivingEntity who) {
@@ -227,6 +257,8 @@ public final class AbilityProof {
 
     private void report() {
         tally.forEach((what, count) -> LOGGER.info("{}: {} feitas, {} recusadas, {} com erro", what, count[0], count[1], count[2]));
+        LOGGER.info("alguém de prova: {} = {}", String.join(", ", NAMES), java.util.Arrays.toString(energy(somebody(5_000))));
+        for (ManasSkill skill : SkillAPI.getSkillRegistry()) if (!reached.contains(skill.getRegistryName())) LOGGER.info("ninguém conseguiu, por caminho nenhum: {}", skill.getRegistryName());
         thrown.forEach(line -> LOGGER.info("erro: {}", line));
         spent.forEach(line -> LOGGER.info("GASTOU: {}", line));
         broken.forEach(line -> LOGGER.info("QUEBROU: {}", line));

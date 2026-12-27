@@ -69,7 +69,7 @@ final class CrystalPowers {
         // The game itself would not count it so soon after the last one.
         if (player.invulnerableTime > 10 && !source.is(DamageTypeTags.BYPASSES_COOLDOWN)) return false;
         PowerState state = ArmorPowers.state(player);
-        if (state.shieldReady > 0 || Sides.isFriend(player, author)) return false;
+        if (state.shieldReady > 0 || Sides.isSpared(player, author)) return false;
         state.shieldReady = player.server.overworld().getGameTime() + ArmorConfig.SHIELD_REST.get() * 20L;
         MetalEffectPayload.send(MetalEffectPayload.SHIELD, session.worn.ordinal(), player, player.position());
         player.serverLevel().playSound(null, player.blockPosition(), SoundEvents.AMETHYST_BLOCK_BREAK, SoundSource.PLAYERS, 1.4F, 0.8F);

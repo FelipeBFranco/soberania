@@ -24,6 +24,11 @@ public final class ArmorConfig {
     static DoubleValue SHIELD_DAMAGE;
     static DoubleValue STEP_REACH, STEP_DAMAGE, STEP_RADIUS;
     static IntValue STEP_REST;
+    static DoubleValue AURA_REACH;
+    static IntValue CROWN_SECONDS;
+    static DoubleValue CROWN_STRENGTH, CROWN_GUARD, KNEEL_REACH;
+    static IntValue DECREE_REST;
+    static DoubleValue DECREE_LIFE, DECREE_DAMAGE, DECREE_RADIUS;
 
     private ArmorConfig() {}
 
@@ -57,6 +62,15 @@ public final class ArmorConfig {
         STEP_REST = number(builder, "passo_espera_segundos", "Quanto demora para poder dar outro.", 5, 0, 600);
         STEP_DAMAGE = real(builder, "passo_dano", "Dano do cristal que fica para trás. Sobe 50% a cada nível de metal.", 10, 0, 1000);
         STEP_RADIUS = real(builder, "passo_raio", "Até quantos blocos ele alcança.", 3, 1, 16);
+        AURA_REACH = real(builder, "aura_alcance", "Até quantos blocos vai a aura do Soberânio.", 16, 1, 64);
+        CROWN_SECONDS = number(builder, "coroacao_segundos", "Quanto dura a coroação.", 15, 1, 120);
+        CROWN_STRENGTH = real(builder, "coroacao_forca", "Quanto o dano sobe nela: 0,5 é 50% a mais. Fica no lugar da força da caldeira, não por cima.", 0.5, 0, 5);
+        CROWN_GUARD = real(builder, "coroacao_resistencia", "Que parte de cada golpe recebido ela segura: 0,4 é 40%.", 0.4, 0, 1);
+        KNEEL_REACH = real(builder, "coroacao_joelhos_alcance", "Até quantos blocos os inimigos comuns se ajoelham. Chefes nunca.", 10, 1, 48);
+        DECREE_REST = number(builder, "decreto_espera_minutos", "Quantos minutos até o Decreto Eterno poder segurar outra morte. A espera sobrevive à morte e ao servidor reiniciado.", 10, 1, 1440);
+        DECREE_LIFE = real(builder, "decreto_vida", "Com que parte da vida o jogador fica.", 0.5, 0.01, 1);
+        DECREE_DAMAGE = real(builder, "decreto_dano", "Dano da explosão de luz, só em inimigos.", 40, 0, 10000);
+        DECREE_RADIUS = real(builder, "decreto_raio", "Até quantos blocos ela alcança.", 8, 1, 32);
     }
 
     private static IntValue number(ModConfigSpec.Builder builder, String name, String about, int normal, int least, int most) {

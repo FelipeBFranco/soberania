@@ -105,17 +105,42 @@ public final class ClientMetalPowers {
             wearer.surge = Mth.clamp(wearer.surge + (wearer.left > 0 ? OPENS : -CLOSES), 0, 1);
             wearer.airBefore = wearer.air;
             wearer.air = Mth.clamp(wearer.air + (!player.onGround() && !player.isInWater() && !player.isPassenger() ? LEAVES : -LANDS), 0, 1);
-            if (piece.metal == RoyalMetal.STIFLERITA) steam(minecraft, player, wearer);
+            switch (piece.metal) {
+                case STIFLERITA -> steam(minecraft, player, wearer);
+                case VELARITA, SOBERANIO -> glitter(minecraft, player, wearer, piece.metal == RoyalMetal.SOBERANIO);
+            }
         }
+        KneelPose.tick(minecraft.level);
+    }
+
+    /** Whether somebody around is in the special state. */
+    static boolean isAnySurging() {
+        for (Wearer wearer : WEARERS.values()) if (wearer.left > 0) return true;
+        return false;
+    }
+
+    private static boolean hidesPuffs(Minecraft minecraft, AbstractClientPlayer player) {
+        // Over one's own eyes they would only be in the way.
+        return !BridgeConfig.METAL_MOTION.get() || player.isInvisible() || player == minecraft.player && minecraft.options.getCameraType().isFirstPerson()
+            || minecraft.gameRenderer.getMainCamera().getPosition().distanceToSqr(player.position()) > SEEN_FROM * SEEN_FROM;
+    }
+
+    /** Sparks around whoever resonates; around a crown, a ring of gold on the ground that goes up. */
+    private static void glitter(Minecraft minecraft, AbstractClientPlayer player, Wearer wearer, boolean crown) {
+        if (wearer.left <= 0 || player.tickCount % 2 != 0 || hidesPuffs(minecraft, player)) return;
+        RandomSource random = player.getRandom();
+        for (int i = 0; i < (crown ? 3 : 2); i++) {
+            float turn = player.tickCount * 0.25F + i * Mth.TWO_PI / 3, wide = crown ? 1.5F : 1;
+            minecraft.level.addParticle(crown ? ArmorEffects.dust(2) : ArmorEffects.dust(1), player.getX() + Mth.cos(turn) * wide, player.getY() + (crown ? 0.1 : 0.4 + 1.4 * random.nextFloat()), player.getZ() + Mth.sin(turn) * wide, 0, 0.05, 0);
+        }
+        if (crown && random.nextInt(3) == 0) minecraft.level.addParticle(ParticleTypes.END_ROD, player.getRandomX(1.2), player.getY() + 0.1, player.getRandomZ(1.2), 0, 0.09, 0);
     }
 
     /** Puffs from the two chimneys: now and then on the run, all the time when the boiler is full. */
     private static void steam(Minecraft minecraft, AbstractClientPlayer player, Wearer wearer) {
         boolean full = wearer.left > 0;
         if (!full && (!player.isSprinting() || player.tickCount % 7 != 0) || full && player.tickCount % 2 != 0) return;
-        if (!BridgeConfig.METAL_MOTION.get() || player.isInvisible() || minecraft.gameRenderer.getMainCamera().getPosition().distanceToSqr(player.position()) > SEEN_FROM * SEEN_FROM) return;
-        // Over one's own eyes it would only be in the way.
-        if (player == minecraft.player && minecraft.options.getCameraType().isFirstPerson()) return;
+        if (hidesPuffs(minecraft, player)) return;
         RandomSource random = player.getRandom();
         float size = player.getScale(), turn = player.yBodyRot * Mth.DEG_TO_RAD;
         for (int side = -1; side <= 1; side += 2) {
@@ -128,6 +153,7 @@ public final class ClientMetalPowers {
     @SubscribeEvent
     public static void onLoggingOut(ClientPlayerNetworkEvent.LoggingOut event) {
         WEARERS.clear();
+        KneelPose.clear();
         movedAt = Long.MIN_VALUE / 2;
     }
 }

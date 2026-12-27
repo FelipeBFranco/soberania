@@ -55,5 +55,11 @@
   "soberania.armadura.poder.escudo": "Crystal shield: holds a blow every %s s and throws shards back",
   "soberania.armadura.poder.passo": "Crystal step [%s]: short teleport; the crystal left behind bursts",
   "key.soberania_bridge.passo_de_cristal": "Crystal step (Velarita armor)",
-  "key.categories.soberania_bridge": "Soberania"
+  "key.categories.soberania_bridge": "Soberania",
+  "soberania.armadura.poder.voo": "Flies",
+  "soberania.armadura.poder.aura": "Nearby friends and companions grow stronger",
+  "soberania.armadura.poder.coroacao": "Coronation: all that Resonance does, with more damage and resistance, and nearby foes kneel",
+  "soberania.armadura.poder.decreto": "Eternal Decree: every %s min, the fatal blow becomes life and a burst of light",
+  "soberania.armadura.decreto": "The Eternal Decree refused death. Back in %s min.",
+  "soberania.armadura.decreto.volta": "The Eternal Decree is back."
 }

@@ -32,6 +32,11 @@ public final class Sides {
         return other == player || Legions.isFriend(player.getUUID(), other);
     }
 
+    /** Friends, and the people of the kingdom: no power answers them, not even when they strike. */
+    public static boolean isSpared(ServerPlayer player, Entity other) {
+        return other instanceof SoberaniaNpc || other instanceof AbstractEntityCitizen || other instanceof AbstractVillager || isFriend(player, other);
+    }
+
     /** What a power that hits everything around may hurt. */
     public static boolean isFoe(ServerPlayer player, Entity entity) {
         if (!(entity instanceof LivingEntity body) || body instanceof ArmorStand || !body.isAlive()) return false;
@@ -39,12 +44,12 @@ public final class Sides {
         if (other == player || other.isSpectator()) return false;
         if (other instanceof Player rival) return player.getLastHurtByMob() == rival && player.tickCount - player.getLastHurtByMobTimestamp() < GRUDGE
             && player.canHarmPlayer(rival) && TeamCompat.bond(player.getUUID(), rival.getUUID()) == TeamCompat.Bond.NONE;
-        if (other instanceof SoberaniaNpc || other instanceof AbstractEntityCitizen || other instanceof AbstractVillager || other instanceof AbstractGolem) return false;
+        if (other instanceof AbstractGolem || isSpared(player, other)) return false;
         LivingEntity target = other instanceof Mob mob ? mob.getTarget() : null;
         boolean hunts = target != null && isFriend(player, target);
         if (!hunts && (!BarrierJudge.isHostileByNature(other) || other instanceof NeutralMob)) return false;
         // Last, for it is the one that costs the most: tamed, named, summoned or raised by anybody.
-        return !Masters.leadToPlayer(other) && !Legions.isFriend(player.getUUID(), other);
+        return !Masters.leadToPlayer(other);
     }
 
     public static List<LivingEntity> foesAround(ServerPlayer player, AABB area) {

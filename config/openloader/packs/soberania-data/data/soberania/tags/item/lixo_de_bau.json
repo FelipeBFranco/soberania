@@ -1,0 +1,532 @@
+{
+  "values": [
+    {
+      "id": "minecraft:rotten_flesh",
+      "required": false
+    },
+    {
+      "id": "minecraft:poisonous_potato",
+      "required": false
+    },
+    {
+      "id": "#c:seeds",
+      "required": false
+    },
+    {
+      "id": "#minecraft:saplings",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:asparagus_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:avocado_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:barley_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:basil_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:bay_leaf_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blackberry_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:blueberry_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:broccoli_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cabbage_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cauliflower_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:celery_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cherry_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:chive_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cilantro_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cinnamon_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:corn_kernels",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:cucumber_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:dill_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:eggplant_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:green_bean_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:green_pepper_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lemon_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lemongrass_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lettuce_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:lime_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:mint_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:mustard_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:orange_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:oregano_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:parsley_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peach_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pear_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peppercorn_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pineapple_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:plum_fruit_sapling",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:radish_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:raspberry_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:rosemary_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:rye_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:sage_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:squash_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:strawberry_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:thyme_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:turnip_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:zucchini_seeds",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:thistle",
+      "required": false
+    },
+    {
+      "id": "#minecraft:leaves",
+      "required": false
+    },
+    {
+      "id": "minecraft:dandelion",
+      "required": false
+    },
+    {
+      "id": "minecraft:poppy",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "required": false
+    },
+    {
+      "id": "minecraft:allium",
+      "required": false
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "required": false
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "required": false
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "required": false
+    },
+    {
+      "id": "minecraft:cornflower",
+      "required": false
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "required": false
+    },
+    {
+      "id": "minecraft:lilac",
+      "required": false
+    },
+    {
+      "id": "minecraft:peony",
+      "required": false
+    },
+    {
+      "id": "minecraft:rose_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:sunflower",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_petals",
+      "required": false
+    },
+    {
+      "id": "minecraft:dead_bush",
+      "required": false
+    },
+    {
+      "id": "minecraft:short_grass",
+      "required": false
+    },
+    {
+      "id": "minecraft:tall_grass",
+      "required": false
+    },
+    {
+      "id": "minecraft:fern",
+      "required": false
+    },
+    {
+      "id": "minecraft:large_fern",
+      "required": false
+    },
+    {
+      "id": "minecraft:vine",
+      "required": false
+    },
+    {
+      "id": "minecraft:lily_pad",
+      "required": false
+    },
+    {
+      "id": "minecraft:seagrass",
+      "required": false
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "required": false
+    },
+    {
+      "id": "minecraft:moss_carpet",
+      "required": false
+    },
+    {
+      "id": "minecraft:hanging_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:crimson_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_sprouts",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:muddy_mangrove_roots",
+      "required": false
+    },
+    {
+      "id": "minecraft:weeping_vines",
+      "required": false
+    },
+    {
+      "id": "minecraft:twisting_vines",
+      "required": false
+    },
+    {
+      "id": "#c:cobblestones",
+      "required": false
+    },
+    {
+      "id": "#c:gravels",
+      "required": false
+    },
+    {
+      "id": "#c:sands",
+      "required": false
+    },
+    {
+      "id": "#c:netherracks",
+      "required": false
+    },
+    {
+      "id": "minecraft:stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:andesite",
+      "required": false
+    },
+    {
+      "id": "minecraft:diorite",
+      "required": false
+    },
+    {
+      "id": "minecraft:granite",
+      "required": false
+    },
+    {
+      "id": "minecraft:tuff",
+      "required": false
+    },
+    {
+      "id": "minecraft:deepslate",
+      "required": false
+    },
+    {
+      "id": "minecraft:dirt",
+      "required": false
+    },
+    {
+      "id": "minecraft:coarse_dirt",
+      "required": false
+    },
+    {
+      "id": "minecraft:rooted_dirt",
+      "required": false
+    },
+    {
+      "id": "minecraft:mud",
+      "required": false
+    },
+    {
+      "id": "minecraft:blackstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:basalt",
+      "required": false
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "required": false
+    },
+    {
+      "id": "minecraft:soul_soil",
+      "required": false
+    },
+    {
+      "id": "minecraft:end_stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:sandstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_sandstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:snowball",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow",
+      "required": false
+    },
+    {
+      "id": "minecraft:snow_block",
+      "required": false
+    },
+    {
+      "id": "pneumaticcraft:compressed_stone",
+      "required": false
+    },
+    {
+      "id": "minecraft:stick",
+      "required": false
+    },
+    {
+      "id": "minecraft:bowl",
+      "required": false
+    },
+    {
+      "id": "minecraft:glass_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit_hide",
+      "required": false
+    },
+    {
+      "id": "minecraft:oak_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:spruce_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:birch_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:jungle_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:acacia_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:dark_oak_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:mangrove_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:cherry_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:crimson_planks",
+      "required": false
+    },
+    {
+      "id": "minecraft:warped_planks",
+      "required": false
+    },
+    {
+      "id": "tensura:palm_planks",
+      "required": false
+    },
+    {
+      "id": "tensura:thatch",
+      "required": false
+    },
+    {
+      "id": "undergarden:smogstem_planks",
+      "required": false
+    },
+    {
+      "id": "undergarden:slop_bowl",
+      "required": false
+    },
+    {
+      "id": "aether:skyroot_planks",
+      "required": false
+    }
+  ]
+}

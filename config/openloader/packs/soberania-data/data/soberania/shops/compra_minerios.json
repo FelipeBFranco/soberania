@@ -125,6 +125,14 @@
     {"item": {"id": "modern_industrialization:titanium_ingot", "count": 1}, "price": 6, "quota": 16, "group": "Metais raros"},
     {"item": {"id": "modern_industrialization:chromium_ingot", "count": 1}, "price": 7, "quota": 14, "group": "Metais raros"},
     {"item": {"id": "modern_industrialization:tungsten_ingot", "count": 1}, "price": 3, "quota": 32, "group": "Metais raros"},
-    {"item": {"id": "bigreactors:cyanite_ingot", "count": 2}, "price": 4, "quota": 24, "group": "Metais raros"}
+    {"item": {"id": "bigreactors:cyanite_ingot", "count": 2}, "price": 4, "quota": 24, "group": "Metais raros"},
+    {"item": {"id": "soberania:lingote_de_soberanio", "count": 1}, "price": 188, "quota": 1, "group": "Metais do reino"},
+    {"item": {"id": "soberania:soberanio_bruto", "count": 1}, "price": 188, "quota": 1, "group": "Metais do reino"},
+    {"item": {"id": "soberania:minerio_de_velarita", "count": 1}, "price": 125, "quota": 1, "group": "Metais do reino"},
+    {"item": {"id": "soberania:lingote_de_velarita", "count": 1}, "price": 62, "quota": 2, "group": "Metais do reino"},
+    {"item": {"id": "soberania:velarita_bruta", "count": 1}, "price": 62, "quota": 2, "group": "Metais do reino"},
+    {"item": {"id": "soberania:minerio_de_stiflerita", "count": 1}, "price": 50, "quota": 2, "group": "Metais do reino"},
+    {"item": {"id": "soberania:lingote_de_stiflerita", "count": 1}, "price": 25, "quota": 4, "group": "Metais do reino"},
+    {"item": {"id": "soberania:stiflerita_bruta", "count": 1}, "price": 25, "quota": 4, "group": "Metais do reino"}
   ]
 }

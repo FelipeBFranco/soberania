@@ -149,7 +149,7 @@ VENDE = {
 # Quem compra. "assuntos" puxa da tabela da economia tudo o que ela marca como "compra" naquele assunto.
 COMPRA = {
  'compra_minerios': (200, [
-  ('Minérios brutos', ['materia/minerio bruto'], ''), ('Lingotes e pó', ['materia/minerio'], ''), ('Gemas', ['materia/gema'], ''), ('Metais mágicos', ['tensura/minerio magico'], ''), ('Ligas', ['materia/liga'], ''), ('Metais raros', ['materia/metal raro'], '')]),
+  ('Minérios brutos', ['materia/minerio bruto'], ''), ('Lingotes e pó', ['materia/minerio'], ''), ('Gemas', ['materia/gema'], ''), ('Metais mágicos', ['tensura/minerio magico'], ''), ('Ligas', ['materia/liga'], ''), ('Metais raros', ['materia/metal raro'], ''), ('Metais do reino', ['materia/metais do reino'], '')]),
  'compra_colheitas': (160, [
   ('Colheita', ['comida/colheita'], 'hay_block'),
   ('Horta', [], ' '.join(f'pamhc2crops:{n}item' for n in 'corn soybean cotton coffeebean tealeaf grape strawberry blueberry raspberry blackberry cranberry pineapple chilipepper garlic ginger lettuce cucumber eggplant peanut spinach bellpepper broccoli cauliflower celery sweetpotato turnip radish barley oats rye bean peas kiwi cantaloupe asparagus zucchini'.split())),

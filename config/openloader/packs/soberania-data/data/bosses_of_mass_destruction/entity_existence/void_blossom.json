@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "type": "bosses_of_mass_destruction:void_blossom",
+  "abilities": [
+    "tensura:poison_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1200,
+  "min_aura": 30000,
+  "max_aura": 80000,
+  "min_magicule": 100000,
+  "max_magicule": 240000
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bosses_of_mass_destruction"
+    }
+  ],
+  "type": "bosses_of_mass_destruction:lich",
+  "abilities": [
+    "tensura:cold_nullification",
+    "tensura:pain_nullification",
+    "tensura:physical_attack_resistance",
+    "tensura:magic_resistance",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1100,
+  "min_aura": 30000,
+  "max_aura": 80000,
+  "min_magicule": 90000,
+  "max_magicule": 220000
+}

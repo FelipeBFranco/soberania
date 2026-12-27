@@ -1,0 +1,4 @@
+# Mod antigo de tumbas: fica so para as que ja existem no mundo devolverem os itens.
+only_owners_can_break = true
+break_pickup = true
+spawn_ghost = false

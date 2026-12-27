@@ -62,6 +62,18 @@ public final class BridgeConfig {
         .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
         .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
 
+    public static final ModConfigSpec.DoubleValue DUNGEON_HARD = BUILDER
+        .comment("Vida a mais das criaturas que saem dos geradores nas masmorras difíceis: 0.75 é 75% a mais, e o dano cresce a metade disso. A lista é a tag de estrutura soberania:masmorras/dificeis. 0 desliga.")
+        .defineInRange("masmorras.dificeis", 0.75, 0, 20);
+
+    public static final ModConfigSpec.DoubleValue DUNGEON_COLOSSAL = BUILDER
+        .comment("O mesmo para as masmorras colossais, da tag soberania:masmorras/colossais.")
+        .defineInRange("masmorras.colossais", 1.5, 0, 20);
+
+    public static final ModConfigSpec.BooleanValue CASTLE_MAP = BUILDER
+        .comment("Cartógrafo vende o mapa do Castelo Perdido. A busca do castelo trava o servidor por um instante cada vez que a oferta nasce.")
+        .define("masmorras.mapa_do_castelo", false);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private BridgeConfig() {}

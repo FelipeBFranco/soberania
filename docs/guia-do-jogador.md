@@ -138,7 +138,7 @@ Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você f
 - **Ferramenta quebrou:** outra igual sai do inventário e vai para a sua mão. Sem igual, vem uma do mesmo tipo.
 - **Veio e árvore inteiros:** segure a **crase** e quebre um bloco.
 - **Colheita:** clique com o botão direito na planta madura para colher sem arrancar.
-- **Morreu:** os itens ficam num túmulo, no lugar da morte.
+- **Morreu:** os itens ficam numa tumba trancada, que só você abre, no lugar da morte. Você renasce com a **Chave do Túmulo**: na mão, ela mostra onde a tumba está. Junte a chave com uma **Pérola de Ender** (na bancada, ou clicando com o botão direito com a pérola sobre a chave no inventário) e segure o botão direito para se teleportar até lá, mesmo de outra dimensão. Para pegar tudo de volta, clique na tumba com o botão direito ou fique agachado em cima dela.
 - **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
 - **Dragão domado** não quebra blocos. O selvagem quebra.
 

@@ -13,6 +13,7 @@ import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.loot.ChestCleaner;
+import io.github.felipebfranco.soberania.bridge.dungeon.DungeonStrength;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
 import io.github.felipebfranco.soberania.bridge.nations.Caravans;
@@ -86,6 +87,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Caravans.class);
         NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
+        NeoForge.EVENT_BUS.register(DungeonStrength.class);
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(ChestCleaner.class);

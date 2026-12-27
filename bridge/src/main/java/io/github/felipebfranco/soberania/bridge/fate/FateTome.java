@@ -18,6 +18,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -26,6 +27,8 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.UseAnim;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.Level;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.neoforge.event.entity.item.ItemExpireEvent;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -39,10 +42,11 @@ public final class FateTome extends Item {
         super(properties);
     }
 
-    /** Dropped, it lies there until someone picks it up. */
-    @Override
-    public int getEntityLifespan(ItemStack stack, Level level) {
-        return Integer.MAX_VALUE;
+    /** Dropped, it lies there until someone picks it up. The copy that only flies into the player when an item is given still goes away: nobody can pick that one up. */
+    @SubscribeEvent
+    public static void onExpire(ItemExpireEvent event) {
+        ItemEntity dropped = event.getEntity();
+        if (dropped.getItem().getItem() instanceof FateTome && !dropped.hasPickUpDelay()) dropped.setUnlimitedLifetime();
     }
 
     /** @return true, after telling the player, when this is a tome and there is nowhere to put it */

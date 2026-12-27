@@ -1,0 +1,166 @@
+"""Desenha a pose e a armadura do Imperador Nero, feitas do zero, para vestir por cima da skin de quem o rei.json indicar. Uso: python3 tools/capital/imperador.py
+
+Pixels do modelo do jogador: x para a esquerda dele, y para baixo (chão em 24), -z para a frente. O jogo (EmperorModel.java) e o Vistas.java leem o mesmo imperador.json.
+Em cada parte, "skin" são pedaços do corpo, pintados pela skin 64x64 da pessoa (as fileiras do meio de cada membro se repetem na dobra), e "boxes" é a armadura, com textura própria.
+A armadura fica a mais de .25 do corpo e .5 da cabeça: é onde a skin tem a segunda camada.
+Quem quiser mudar a pose mexe nos pontos de POSE; os giros saem deles."""
+import json, math, os, random, struct, zlib
+ASSETS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../bridge/src/main/resources/assets/soberania_bridge/')
+METAL, FERRO, GRAFITE, LATAO, ROXO, CRISTAL = (96, 100, 122), (56, 58, 73), (34, 34, 44), (222, 170, 70), (104, 40, 156), (170, 74, 240)
+CLARO, LUZ = (216, 146, 255), (250, 232, 255)
+LT, AT, D = 256, 128, 2                                               # textura do modelo e pontos por pixel
+TEX, BRILHO = [(0, 0, 0, 0)] * (LT * AT * D * D), [(0, 0, 0, 0)] * (LT * AT * D * D); acaso = random.Random(11)
+
+# ---------- contas ----------
+def vezes(a, b): return [[sum(a[i][k] * b[k][j] for k in range(3)) for j in range(3)] for i in range(3)]
+def rx(g): s, c = math.sin(math.radians(g)), math.cos(math.radians(g)); return [[1, 0, 0], [0, c, -s], [0, s, c]]
+def ry(g): s, c = math.sin(math.radians(g)), math.cos(math.radians(g)); return [[c, 0, s], [0, 1, 0], [-s, 0, c]]
+def rz(g): s, c = math.sin(math.radians(g)), math.cos(math.radians(g)); return [[c, -s, 0], [s, c, 0], [0, 0, 1]]
+def levar(m, p, o=(0, 0, 0)): return [sum(m[i][k] * p[k] for k in range(3)) + o[i] for i in range(3)]
+def graus(m):                                                         # Rz Ry Rx, a ordem do ModelPart
+    y = math.asin(max(-1, min(1, -m[2][0]))); return [round(math.degrees(v), 3) for v in (math.atan2(m[2][1], m[2][2]), y, math.atan2(m[1][0], m[0][0]))]
+def rumo(a, b, torcer=0):
+    """Giro que leva o membro, desenhado para baixo, de a até b; torcer gira em volta do próprio eixo."""
+    d = [b[i] - a[i] for i in range(3)]; n = math.sqrt(sum(v * v for v in d)); d = [v / n for v in d]
+    return vezes(rz(math.degrees(math.atan2(-d[0], d[1]))), vezes(rx(math.degrees(math.asin(d[2]))), ry(torcer))), n
+
+# ---------- textura ----------
+prat = [0, 0, 0]
+def lugar(w, h):
+    if prat[0] + w > LT: prat[0], prat[1], prat[2] = 0, prat[1] + prat[2], 0
+    u, v = prat[0], prat[1]; prat[0] += w; prat[2] = max(prat[2], h); assert v + h <= AT, 'textura cheia'
+    return u, v
+def tom(c, k): return tuple(max(0, min(255, round(v * k))) for v in c) + (255,)
+def pintar(u, v, w, h, d, cor, friso, det):
+    """As seis faces abertas de uma caixa, na ordem do jogo: em cima topo e base; embaixo direita, frente, esquerda e costas."""
+    for nome, x0, y0, l, a in (('topo', u + d, v, w, d), ('base', u + d + w, v, w, d), ('dir', u, v + d, d, h), ('frente', u + d, v + d, w, h), ('esq', u + d + w, v + d, d, h), ('tras', u + 2 * d + w, v + d, w, h)):
+        L, A = max(1, round(l * D)), max(1, round(a * D)); X, Y = round(x0 * D), round(y0 * D)
+        def p(i, j, c, luz=False):
+            if 0 <= i < L and 0 <= j < A:
+                c = c if len(c) == 4 else c + (255,); k = (Y + j) * LT * D + X + i; TEX[k] = c
+                BRILHO[k] = c if luz else (0, 0, 0, 0)
+        for j in range(A):
+            for i in range(L):
+                if cor == CRISTAL: f = (i + j) % 7; p(i, j, LUZ + (255,) if f == 3 and j % 3 != 2 else tom(CRISTAL, (.74, .9, 1.12, 1.25, 1.2, 1, .84)[f]), True); continue
+                k = 1 + acaso.uniform(-.045, .045)
+                if cor == ROXO: k *= 1.12 if i % 5 == 1 else .82 if i % 5 == 3 else 1      # pregas do pano
+                elif L > 3 and A > 3: k *= 1.3 if j == 0 else .7 if j == A - 1 else 1.12 if i == 0 else .84 if i == L - 1 else 1
+                p(i, j, tom(cor, k))
+        if friso and L > 5 and A > 3:
+            for i in range(L):
+                for j in range(A):
+                    if ('b' in friso and j >= A - 2) or ('t' in friso and j < 2) or ('l' in friso and (i < 2 or i >= L - 2)): p(i, j, tom(LATAO, (1.12 if j in (0, A - 2) else .86) * (1 + acaso.uniform(-.04, .04))))
+        if det: det(nome, L, A, p)
+
+# ---------- peças ----------
+PARTES, RECUO = [], -1                                                # leva tudo para a frente: a roda não pode tocar o encosto
+def parte(nome, o=(0, 0, 0), m=None, grupo='corpo'):
+    PARTES.append({'name': nome, 'group': grupo, 'pivot': [round(o[0], 3), round(o[1], 3), round(o[2] + (RECUO if grupo == 'corpo' else 0), 3)], 'rotation': graus(m) if m else [0, 0, 0], 'skin': [], 'boxes': []}); return PARTES[-1]
+def caixa(p, x0, x1, y0, y1, z0, z1, cor, friso='', det=None):
+    w, h, d = x1 - x0, y1 - y0, z1 - z0; u, v = lugar(math.ceil(2 * (w + d)), math.ceil(h + d)); pintar(u, v, w, h, d, cor, friso, det)
+    p['boxes'].append({'uv': [u, v], 'from': [round(x0, 3), round(y0, 3), round(z0, 3)], 'size': [round(w, 3), round(h, 3), round(d, 3)]})
+def pele(p, camadas, w, d, l0, l1, y, ate, braco=False):
+    """Fileiras l0 a l1 de um membro (0 em cima, 12 embaixo), a partir de y; com ate, fecha a ponta com a sola ou a palma."""
+    for (u, v), g in zip(camadas, (0, .25)):
+        p['skin'].append({'uv': [u, v + l0], 'from': [-w / 2, round(y, 3), -d / 2], 'size': [w, l1 - l0, d], 'grow': g, 'arm': braco})
+        if ate: p['skin'].append({'uv': [u, v], 'from': [-w / 2, round(y + l1 - l0, 3), -d / 2], 'size': [w, .02, d], 'grow': g, 'arm': braco})
+def par(p, x0, x1, *a, **k): caixa(p, x0, x1, *a, **k); caixa(p, -x1, -x0, *a, **k)
+
+def fio(*lados):                                                      # linha de mana no meio, de cima a baixo
+    def f(n, L, A, p):
+        if n in lados:
+            for j in range(2, A - 2): p(L // 2, j, LUZ if j % 4 == 1 else CLARO, True); L > 7 and p(L // 2 - 1, j, CRISTAL, True)
+    return f
+def fio_deitado(*lados):
+    def f(n, L, A, p):
+        if n in lados:
+            for i in range(2, L - 2): p(i, A // 2, LUZ if i % 5 == 1 else CLARO, True)
+    return f
+def nucleo(n, L, A, p):
+    """Couraça: núcleo de cristal em losango, com aro de latão e veios que sobem para os ombros."""
+    if n == 'tras': return
+    if n != 'frente': return fio('dir', 'esq')(n, L, A, p)
+    cx, cy = (L - 1) / 2, A / 2 - .5
+    for j in range(A):
+        for i in range(L):
+            r = abs(i - cx) + abs(j - cy)
+            if r <= 3.2: p(i, j, LUZ if r < 1.3 else CLARO if r < 2.3 else CRISTAL, True)
+            elif r <= 4.6: p(i, j, tom(LATAO, 1.1 if j < cy else .85))
+            elif abs(abs(i - cx) - (cy - j) - 4) < .6 and j < cy - 1: p(i, j, CLARO, True)
+            elif i in (int(cx), int(cx) + 1) and j > cy + 4: p(i, j, tom(LATAO, .95))
+def roda(n, L, A, p):
+    """Emblema da casa no pano: engrenagem com cristal no meio."""
+    if n != 'frente': return
+    cx, cy = int(L * .3) + .5, int(A / 2) - .5                                         # para o lado que a perna de apoio não tapa
+    for j in range(A):
+        for i in range(L):
+            r, a = math.hypot(i - cx, j - cy), math.atan2(j - cy, i - cx)
+            if r < 1.2: p(i, j, LUZ, True)
+            elif 2.2 <= r < 3.6 or 3.6 <= r < 4.8 and math.cos(8 * a) > .1: p(i, j, tom(LATAO, 1.05))
+
+# ---------- pose ----------
+QUADRIL, TRONCO = (0, 15.4, 6), vezes(rz(-7), rx(9))                  # inclinado para o braço que apoia o queixo e um pouco para a frente
+no_tronco = lambda x, y, z: levar(TRONCO, (x, y, z), QUADRIL)
+PESCOCO, CABECA = no_tronco(0, -14, -.4), vezes(rz(-9), vezes(ry(4), rx(17)))
+na_cabeca = lambda x, y, z: levar(CABECA, (x, y, z), PESCOCO)
+OMBRO_D, OMBRO_E = no_tronco(-6.1, -12, 0), no_tronco(6.1, -12, 0)
+COTOVELO_D, PULSO_D, QUEIXO = (-9.8, 9.4, -3), na_cabeca(-2.5, 3.3, -3.3), na_cabeca(-1.8, .15, -3.1)
+COTOVELO_E, PULSO_E, PONTA_E = (10.2, 9.5, 5), (10.1, 9.5, -1.6), (10, 10.6, -4.4)
+ANCA_E, JOELHO_E, PE_E = (2.4, 14.9, 5), (3, 15, -2.2), (3.2, 21.6, -3)              # perna de apoio
+ANCA_D, JOELHO_D, PE_D = (-2.6, 14.2, 4.8), (2, 10.9, -4.6), (6.4, 17.6, -9)                  # perna cruzada por cima
+TORSO, BRACO, PERNA = ((16, 16), (16, 32)), {'d': ((40, 16), (40, 32)), 'e': ((32, 48), (48, 48))}, {'d': ((0, 16), (0, 32)), 'e': ((16, 48), (0, 48))}      # skin e segunda camada
+
+def trono():
+    t = parte('assento')
+    caixa(t, -12.5, 12.5, 22, 24, -.5, 15.5, FERRO, 't')
+    caixa(t, -8, 8, 17.6, 22, .5, 15, METAL, 'l'); caixa(t, -7.5, 7.5, 16.8, 17.6, -.2, 12, ROXO)
+    caixa(t, -8, 8, -1.5, 16.8, 12, 15, METAL, 'tl', fio('tras')); caixa(t, -5.5, 5.5, 1, 15, 11.4, 12, ROXO, 'tlb')
+    par(t, 8, 11.5, 3, 13, 12.4, 15, FERRO, 'tl', fio('frente')); par(t, 8.7, 10.3, -4, 3, 12.9, 14.5, CRISTAL)
+    caixa(t, -4.5, 4.5, -3.1, -1.5, 12.2, 14.8, LATAO)
+    par(t, 8.4, 11.8, 12.9, 22, .5, 13, FERRO, 'lb', fio_deitado('dir', 'esq')); par(t, 7.8, 12.4, 11.7, 12.9, -2, 13, LATAO); par(t, 8.8, 11.4, 12.9, 15.5, -1.4, .5, CRISTAL)
+def pano():
+    p = parte('pano'); caixa(p, -6.5, 6.5, 16.9, 23.8, -.9, -.2, ROXO, 'bl', roda)          # frente do assento: fundo roxo para as pernas
+    caixa(p, 12.5, 13.2, 11.3, 22, 2.5, 11.5, ROXO, 'b'); caixa(p, 7.4, 13.2, 11.1, 11.7, 7.8, 11.5, ROXO)   # manto que cai por fora do braço esquerdo
+def tronco():
+    t = parte('tronco', QUADRIL, TRONCO); pele(t, TORSO, 8, 4, 5, 12, -7, False); pele(t, TORSO, 8, 4, 0, 7, -14, False)
+    caixa(t, -4.6, 4.6, -1.8, .4, -2.6, 2.6, FERRO, 't'); caixa(t, -1.6, 1.6, -2.3, .8, -3.1, -2.6, LATAO)                       # cinto
+    caixa(t, -4.7, 4.7, -10.6, -4.6, -3.2, 2.7, METAL, 'tb', nucleo)                        # couraça: a gola e a gravata da skin aparecem acima dela
+    par(t, 2.5, 4.4, -14.3, -10.6, -2.8, 2.7, FERRO, 'l')                                   # alças
+    par(t, 4.6, 5.4, -16.4, -13.6, 0, 3.4, METAL, 't'); caixa(t, -5.4, 5.4, -16.8, -13.6, 3.1, 4.1, METAL, 't', fio_deitado('tras'))   # gola baixa, atrás da nuca
+    caixa(t, -6, 6, -13.6, .5, 2.9, 3.9, ROXO, 'b')                                         # manto entre as costas e o encosto
+    for s in (-1, 1):                                                                       # ombreiras em três lâminas, com aresta de cristal
+        x = lambda a, b: (min(s * a, s * b), max(s * a, s * b))
+        caixa(t, *x(4.6, 10.2), -15.2, -12.8, -3.6, 3.6, METAL, 'b'); caixa(t, *x(5.4, 10.8), -12.8, -10.8, -3.2, 3.2, FERRO, 'b'); caixa(t, *x(5.2, 9.2), -16.4, -15.2, -2.4, 2.4, LATAO)
+        caixa(t, *x(6.2, 8.2), -18.2, -16.4, -1, 1, CRISTAL); caixa(t, *x(9.4, 10.6), -17, -13, -1.4, 1.4, METAL, 't')
+def braco(lado, ombro, cotovelo, pulso, ponta):
+    m, n = rumo(ombro, cotovelo); b = parte('braco_' + lado, ombro, m); pele(b, BRACO[lado], 4, 4, 0, 9, -2, False, True)
+    caixa(b, -2.5, 2.5, 2.6, 3.8, -2.5, 2.5, LATAO)
+    c = parte('cotovelo_' + lado, cotovelo, m); caixa(c, -2.9, 2.9, -2, 2.7, -2.9, 2.9, LATAO)
+    m, n = rumo(cotovelo, pulso); a = parte('antebraco_' + lado, cotovelo, m); l = min(9, round(n + .6)); pele(a, BRACO[lado], 4, 4, 9 - l, 9, n + .6 - l, False, True)
+    caixa(a, -2.6, 2.6, 1.8, n - 2.2, -2.6, 2.6, METAL, 'tb', fio('frente', 'tras', 'dir', 'esq'))
+    m, n = rumo(pulso, ponta); h = parte('mao_' + lado, pulso, m); pele(h, BRACO[lado], 4, 4, 9, 12, n - 3, True, True)
+def dedo():                                                           # indicador da mão direita, ao longo do rosto
+    d = parte('dedo', na_cabeca(-4.6, .3, -3.4), vezes(CABECA, rx(180))); d['skin'].append({'uv': [44, 28], 'from': [-.6, 0, -.5], 'size': [1, 3, 1], 'grow': .1, 'arm': False})
+def perna(lado, anca, joelho, pe, giro_pe, torcer=0):
+    m, n = rumo(anca, joelho, torcer); c = parte('coxa_' + lado, anca, m); pele(c, PERNA[lado], 4, 4, 0, 9, n - 8.4, False)
+    caixa(c, -2, 2, n * .3, n - 1.8, -2.9, -2.3, METAL, 'tb', fio('frente'))
+    m, n = rumo(joelho, pe, torcer); j = parte('canela_' + lado, joelho, m); pele(j, PERNA[lado], 4, 4, 1, 9, n - 7.6, False)
+    caixa(j, -2.5, 2.5, -2.2, 1.6, -3, 2.4, LATAO); caixa(j, -.9, .9, -1.2, .8, -3.4, -3, CRISTAL)
+    caixa(j, -2.1, 2.1, 2, n - .7, -3, -2.3, METAL, 'tb', fio('frente')); caixa(j, -2.5, 2.5, n * .62, n * .62 + 1, -2.6, 2.5, LATAO)
+    b = parte('bota_' + lado, pe, giro_pe); caixa(b, -2.4, 2.4, -.8, 2.4, -4.6, 2.5, FERRO, 'b'); caixa(b, -1.8, 1.8, .4, 2.4, -6.2, -4.6, LATAO); caixa(b, -1.4, 1.4, -1.3, -.8, -3.6, -2.4, METAL)
+def diadema():
+    d = parte('diadema', (0, 0, 0), None, 'cabeca')                   # aro fino por fora do cabelo: rosto e cabelo são os da skin
+    caixa(d, -5, 5, -6.9, -6.1, -5, -4.6, LATAO); caixa(d, -5, 5, -6.9, -6.1, 4.6, 5, LATAO); par(d, 4.6, 5, -6.9, -6.1, -4.6, 4.6, LATAO)
+    caixa(d, -.9, .9, -8, -5.4, -5.3, -4.8, LATAO); caixa(d, -.5, .5, -7.5, -5.9, -5.6, -5.3, CRISTAL)
+
+def png(nome, px):
+    L, A = LT * D, AT * D; linhas = b''.join(b'\0' + b''.join(bytes(p) for p in px[y * L:(y + 1) * L]) for y in range(A)); ch = lambda t, c: struct.pack('>I', len(c)) + t + c + struct.pack('>I', zlib.crc32(t + c))
+    open(ASSETS + 'textures/entity/' + nome + '.png', 'wb').write(b'\x89PNG\r\n\x1a\n' + ch(b'IHDR', struct.pack('>IIBBBBB', L, A, 8, 6, 0, 0, 0)) + ch(b'IDAT', zlib.compress(linhas, 9)) + ch(b'IEND', b''))
+
+if __name__ == '__main__':
+    trono(); pano(); tronco(); braco('d', OMBRO_D, COTOVELO_D, PULSO_D, QUEIXO); braco('e', OMBRO_E, COTOVELO_E, PULSO_E, PONTA_E); dedo()
+    perna('e', ANCA_E, JOELHO_E, PE_E, ry(-6)); perna('d', ANCA_D, JOELHO_D, PE_D, vezes(ry(-14), rx(28))); diadema()
+    os.makedirs(ASSETS + 'models/entity', exist_ok=True); cab = {'texture': [LT, AT], 'scale': 1.6, 'head': {'pivot': [round(PESCOCO[0], 3), round(PESCOCO[1], 3), round(PESCOCO[2] + RECUO, 3)], 'rotation': graus(CABECA)}}
+    open(ASSETS + 'models/entity/imperador.json', 'w', encoding='utf-8').write(json.dumps(cab, indent=2)[:-2] + ',\n  "parts": [\n' + ',\n'.join('    ' + json.dumps(p) for p in PARTES) + '\n  ]\n}\n')
+    png('imperador', TEX); png('imperador_brilho', BRILHO); d = lambda a, b: round(math.dist(a, b), 1)
+    print(sum(len(p['boxes']) for p in PARTES), 'caixas; textura até', prat[1] + prat[2], '; braços', d(OMBRO_D, COTOVELO_D), d(COTOVELO_D, PULSO_D), d(PULSO_D, QUEIXO), d(OMBRO_E, COTOVELO_E), d(COTOVELO_E, PULSO_E), d(PULSO_E, PONTA_E), '; pernas', d(ANCA_E, JOELHO_E), d(JOELHO_E, PE_E), d(ANCA_D, JOELHO_D), d(JOELHO_D, PE_D), '; pescoço', [round(v, 1) for v in PESCOCO])

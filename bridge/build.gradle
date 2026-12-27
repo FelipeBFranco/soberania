@@ -166,8 +166,8 @@ publishing {
     }
 }
 
-// Without the game running, plain mains check the shadow legion (its rules, and what it writes to the disk and to the network) and the capital's plans.
-['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest'].each { name ->
+// Without the game running, plain mains check the shadow legion (its rules, and what it writes to the disk and to the network), the capital's plans and the emperor's model.
+['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest', 'client.EmperorModelTest'].each { name ->
     var run = tasks.register("run${name.substring(name.indexOf('.') + 1)}", JavaExec) {
         group = 'verification'
         classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
@@ -175,6 +175,7 @@ publishing {
         // The game's classes write a log wherever they run.
         def folder = temporaryDir
         workingDir = folder
+        if (name.endsWith('EmperorModelTest')) args file('../config/openloader/packs/soberania-data/data/soberania/npcs/rei.json').path
         doFirst { folder.mkdirs() }
     }
     tasks.named('check') { dependsOn run }

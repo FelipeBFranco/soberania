@@ -24,17 +24,25 @@ public final class NpcRenderer extends HumanoidMobRenderer<SoberaniaNpc, PlayerM
 
     private final PlayerModel<SoberaniaNpc> wide;
     private final PlayerModel<SoberaniaNpc> slim;
+    private final EmperorModel emperor;
 
     public NpcRenderer(EntityRendererProvider.Context context) {
         super(context, new GuardPose(context.bakeLayer(ModelLayers.PLAYER), false), 0.5F);
         wide = model;
         slim = new GuardPose(context.bakeLayer(ModelLayers.PLAYER_SLIM), true);
+        emperor = new EmperorModel(context);
     }
 
     @Override
     public void render(SoberaniaNpc npc, float yaw, float partialTick, PoseStack pose, MultiBufferSource buffer, int light) {
         PlayerSkin borrowed = borrowed(npc);
-        model = borrowed != null && borrowed.model() == PlayerSkin.Model.SLIM ? slim : wide;
+        boolean slimArms = borrowed != null && borrowed.model() == PlayerSkin.Model.SLIM;
+        if (npc.isEnthroned()) {
+            emperor.render(npc, getTextureLocation(npc), slimArms, partialTick, pose, buffer, light);
+            if (shouldShowName(npc)) renderNameTag(npc, npc.getDisplayName(), pose, buffer, light, partialTick);
+            return;
+        }
+        model = slimArms ? slim : wide;
         super.render(npc, yaw, partialTick, pose, buffer, light);
     }
 

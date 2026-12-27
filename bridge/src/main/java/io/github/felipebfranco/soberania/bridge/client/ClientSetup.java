@@ -25,6 +25,7 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onRegisterLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
         event.registerLayerDefinition(DharmaWheels.MODEL, DharmaWheelModel::createLayer);
+        EmperorModel.register(event);
     }
 
     /** Also runs again when the resources are reloaded. */

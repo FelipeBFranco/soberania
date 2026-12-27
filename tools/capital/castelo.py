@@ -523,7 +523,7 @@ def cidadela(m):
     engrenagem(h, 102, 69, 26, 5, 'z', aro=COBRE, raio=LATAO, cubo=FROG, dentes=12, esp=1.6)
     for x in (63, 79): estandarte(h, 'south', x, -2, 36, 20, 1)
     espelhar(h, m); frontao(m); grande_torre(m); salao_do_trono(m); salas_das_alas(m); escadaria(m)
-    m.npc['rei'] = (C, F + 5, -29); m.npc['engenheiro'] = (C - 20, F, -10); m.npc['mago_da_corte'] = (C + 20, F, -10); m.npc['capitao'] = (C + 7, F, 32)
+    m.npc['rei'] = (C, F + 5, -31); m.npc['engenheiro'] = (C - 20, F, -10); m.npc['mago_da_corte'] = (C + 20, F, -10); m.npc['capitao'] = (C + 7, F, 32)
     guardas(m)
 def guardas(m):
     """Postos: escadaria, pátio, portal, trono e os quatro portões. O número é a direção do olhar."""

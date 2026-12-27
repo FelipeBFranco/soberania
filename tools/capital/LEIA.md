@@ -6,9 +6,10 @@ A sede da Tecnocracia Stifler: cidade murada de 257×337, montada só por este c
 - `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais que flutuam de propósito.
 - `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `edificios.py`: os outros prédios.
 - `conferir_capital.py capital.schem --registro … --mods … [--cliente …]`: valida sem abrir o jogo; sai com código 1 se reprovar.
-- `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta]`. Com `--skins` os moradores aparecem nos postos, parados, com as mesmas contas de pose do jogo. `fuzil` no lugar do schem desenha só o Fuzil Arcano. Precisa do Java 21.
+- `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta] [--rei skin.png]`. Com `--skins` os moradores aparecem nos postos, parados, com as mesmas contas de pose do jogo; `--rei` é a skin de quem faz o imperador, que no jogo vem da conta escrita no `rei.json`. `fuzil` no lugar do schem desenha só o Fuzil Arcano. Precisa do Java 21.
 - `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
 - `luzes.txt`: luz de cada bloco. `comum.py`: NBT, giro, caminhada, luz. `skins_da_corte.py`: skins do conselheiro, do mago e do guarda imperial. `fuzil_arcano.py`: modelo e textura do fuzil dos guardas; lê a pose dos braços no `GuardPose.java`, então rode de novo se ela mudar.
+- `imperador.py`: pose, armadura, diadema e assento do imperador (`imperador.json`, `imperador.png` e `imperador_brilho.png`, em `assets/soberania_bridge`). Só a armadura tem textura daqui; corpo, rosto e cabelo são a skin da conta, com as duas camadas e braço largo ou fino.
 
 Python 3 puro (testado no 3.12).
 
@@ -37,7 +38,7 @@ Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"[,
 | npc | x, y, z | onde |
 |---|---|---|
 | capital | 128, 7, 208 | centro da praça |
-| rei | 128, 22, 51 | estrado do trono |
+| rei | 128, 22, 49 | sentado no trono |
 | engenheiro | 108, 17, 70 | nave oeste da sala do trono |
 | mago_da_corte | 148, 17, 70 | nave leste da sala do trono |
 | capitao | 135, 17, 112 | pátio de honra |
@@ -52,6 +53,8 @@ Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"[,
 | guarda_imperial (24) | | 6 na escadaria, 4 diante do portal, 6 na sala do trono, 8 nos portões |
 
 As falas do guarda são chaves `soberania_bridge.npc.guarda_imperial.*` nos arquivos de idioma do bridge: cada jogador lê na sua língua. Os textos escritos direto no JSON do NPC continuam valendo.
+
+`"pose": "trono"` no JSON senta a pessoa como o imperador: armadura, assento próprio por dentro do trono de pedra e a Roda do Dharma em repouso sobre a cabeça. O corpo fica preso ao lugar e a cabeça só acompanha de leve quem chega.
 
 ## Decisões
 - Só blocos decorativos. Nada com tela, inventário, energia ou metal nobre. As portas do Create têm block entity, por isso as portas são de cobre do jogo.

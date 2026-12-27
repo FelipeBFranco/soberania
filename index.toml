@@ -3234,7 +3234,7 @@ hash = "4d3a28a457e59b0e070ff295904a187967f406a0ee9ec4d012b1d2a6c6ae3afa"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/rei.json"
-hash = "d0a47d35e69be90e8df7ba79a80249aa8ca4438ed246990013ea2d1c7f678c23"
+hash = "c8a51ed27b2288c62c88428ae2780597c2e90a1bc4a92bda049077fe4a35e30b"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/sacerdote.json"

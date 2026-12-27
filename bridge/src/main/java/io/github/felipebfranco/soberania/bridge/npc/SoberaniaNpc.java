@@ -17,10 +17,12 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityDimensions;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
@@ -31,11 +33,15 @@ import net.minecraft.world.item.trading.Merchant;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
 
 /** A person of the capital, or an envoy from another nation: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
 public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SKIN = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
+    private static final EntityDataAccessor<Boolean> ENTHRONED = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.BOOLEAN);
+    /** Seated, with the wheel above the head. As wide as fits between the arms of the throne, so that whoever stands before it can reach. */
+    private static final EntityDimensions SEATED = EntityDimensions.scalable(1.9F, 3.8F).withEyeHeight(2.7F);
     private static final String TAG_NPC = "SoberaniaNpc";
     private static final String TAG_NATION = "SoberaniaNation";
     private static final String TAG_HOST = "SoberaniaHost";
@@ -72,6 +78,10 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     /** A texture of this mod, and after an "@", if any, the player whose skin is worn over it. */
     public String skin() {
         return entityData.get(SKIN);
+    }
+
+    public boolean isEnthroned() {
+        return entityData.get(ENTHRONED);
     }
 
     public @Nullable NpcDefinition definition() {
@@ -114,6 +124,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         setCustomName(NpcTexts.isKey(name) ? Component.translatable(name) : Component.literal(name));
         setCustomNameVisible(true);
         entityData.set(SKIN, definition.skin() + definition.player().map(player -> "@" + player).orElse(""));
+        entityData.set(ENTHRONED, definition.pose() == NpcDefinition.Posture.ENTHRONED);
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
         setDropChance(EquipmentSlot.MAINHAND, 0);
     }
@@ -122,6 +133,42 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     protected void defineSynchedData(SynchedEntityData.Builder builder) {
         super.defineSynchedData(builder);
         builder.define(SKIN, "aldeao");
+        builder.define(ENTHRONED, false);
+    }
+
+    @Override
+    public void onSyncedDataUpdated(EntityDataAccessor<?> key) {
+        super.onSyncedDataUpdated(key);
+        if (ENTHRONED.equals(key)) refreshDimensions();
+    }
+
+    // On the throne: the size of the seat, the body always to the front, and nothing that would shift it.
+
+    @Override
+    protected EntityDimensions getDefaultDimensions(Pose pose) {
+        return isEnthroned() ? SEATED : super.getDefaultDimensions(pose);
+    }
+
+    @Override
+    public boolean fudgePositionAfterSizeChange(EntityDimensions before) {
+        return !isEnthroned() && super.fudgePositionAfterSizeChange(before);
+    }
+
+    @Override
+    protected float tickHeadTurn(float yaw, float step) {
+        if (!isEnthroned()) return super.tickHeadTurn(yaw, step);
+        yBodyRot = getYRot();
+        return step;
+    }
+
+    @Override
+    public void travel(Vec3 direction) {
+        if (!isEnthroned()) super.travel(direction);
+    }
+
+    @Override
+    public boolean isPushedByFluid() {
+        return !isEnthroned() && super.isPushedByFluid();
     }
 
     @Override

@@ -122,7 +122,7 @@ def skin(n, pele, cabelo, olhos, tunica, calca, bota, cinto=None, barba=0, longo
                 for y in range(8): s.p.pop((32 + 16 + x, y), None)
     return s
 QUEM = {
-    'rei': dict(pele='e2b48c', cabelo='cfcac0', olhos='3c5a8c', tunica='7a1f2b', calca='3a2a26', bota='4a2f1c', cinto='5a3a1a', barba=4, coroa=True, manto='8c1c30', faixa='d8b24a'),
+    'rei': dict(pele='e2b48c', cabelo='cfcac0', olhos='3c5a8c', tunica='7a1f2b', calca='3a2a26', bota='4a2f1c', cinto='5a3a1a', barba=3, manto='8c1c30', faixa='d8b24a'),
     'capitao': dict(pele='a8714a', cabelo='2a1a14', olhos='3a2a18', tunica='5d6672', calca='34414f', bota='26221f', cinto='3a2a1a', longo=True, elmo='9aa4b0', gola='2f5a8c', manga='7c8794'),
     'guilda': dict(pele='d8a47c', cabelo='8c3a1c', olhos='2f7a4a', tunica='2f5a40', calca='3a3026', bota='3a2a1c', cinto='7a5a2a', longo=True, gola='d8c48c', saia=True),
     'cambista': dict(pele='efc8a0', cabelo='4a3018', olhos='4a3a1a', tunica='5a3a78', calca='2c2436', bota='1f1a24', cinto='c89a3a', bigode=True, chapeu='3a2450', gola='d8b24a'),

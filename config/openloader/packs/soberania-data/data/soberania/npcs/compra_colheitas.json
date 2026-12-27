@@ -1,0 +1,48 @@
+{
+  "name": "Zeferino",
+  "skin": "compra_colheitas",
+  "hand": {
+    "id": "minecraft:hay_block",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "A capital come três carroças por dia e reclama de quatro. Trouxe colheita? Ponha na balança rúnica. Ela não mente, eu às vezes.",
+      "options": [
+        {
+          "text": "Quero vender a colheita.",
+          "action": "sell"
+        },
+        {
+          "text": "Como você paga?",
+          "next": "cota"
+        },
+        {
+          "text": "O que vale mais?",
+          "next": "vale"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "cota": {
+      "text": "Cada um pode me vender um tanto por dia de cada coisa. A primeira cota sai pelo preço cheio, a segunda por menos, e daí para baixo. Amanhã volta tudo ao normal.\n\nE a minha bolsa tem fundo. Quando esvazia, só no outro dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "vale": {
+      "text": "Prato pronto rende mais que o ingrediente, e planta de magia vale mais que trigo. Mas o segredo é variar: quem planta dez coisas recebe dez vezes o preço cheio.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

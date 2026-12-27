@@ -1,0 +1,49 @@
+{
+  "name": "Dagmar Filão",
+  "skin": "compra_minerios",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:raw_gold",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Minério bruto, lingote, gema, liga. Compro para as fundições do Império. Pode despejar aqui, só não em cima do meu pé.",
+      "options": [
+        {
+          "text": "Quero vender minério.",
+          "action": "sell"
+        },
+        {
+          "text": "Como você paga?",
+          "next": "cota"
+        },
+        {
+          "text": "Aceita diamante?",
+          "next": "diamante"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "cota": {
+      "text": "Cada um pode me vender um tanto por dia de cada coisa. A primeira cota sai pelo preço cheio, a segunda por menos, e daí para baixo. Amanhã volta tudo ao normal.\n\nE a minha bolsa tem fundo. Quando esvazia, só no outro dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "diamante": {
+      "text": "Aceito, todo dia, e pago direito. Mas não me venha com um baú inteiro: hoje tem máquina que faz diamante dormindo, e o Império já percebeu.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

@@ -36,12 +36,15 @@ import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
+import io.github.felipebfranco.soberania.bridge.network.ShopPayload;
+import io.github.felipebfranco.soberania.bridge.network.ShopTradePayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
 import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinition;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinitions;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
 import io.github.felipebfranco.soberania.bridge.npc.Sayings;
+import io.github.felipebfranco.soberania.bridge.npc.shop.Shop;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
@@ -104,6 +107,8 @@ public final class SoberaniaBridge {
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("5");
+        registrar.playToClient(ShopPayload.TYPE, ShopPayload.STREAM_CODEC, ShopPayload::handleOnClient);
+        registrar.playToServer(ShopTradePayload.TYPE, ShopTradePayload.STREAM_CODEC, ShopTradePayload::handleOnServer);
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
@@ -123,6 +128,7 @@ public final class SoberaniaBridge {
 
     private static void addReloadListeners(AddReloadListenerEvent event) {
         event.addListener(new JsonDefinitions<>("npcs", NpcDefinition.CODEC, event.getRegistryAccess(), NpcDefinitions::replace));
+        event.addListener(new JsonDefinitions<>("shops", Shop.CODEC, event.getRegistryAccess(), Shop::replace));
         event.addListener(new JsonDefinitions<>("missions", Mission.Chain.CODEC, event.getRegistryAccess(), Missions::replace));
         event.addListener(new JsonDefinitions<>("cultures", NationRules.cultureCodec(), event.getRegistryAccess(), NationRules::replaceCultures));
         event.addListener(new JsonDefinitions<>("world_events", NationRules.eventCodec(), event.getRegistryAccess(), NationRules::replaceEvents));

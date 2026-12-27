@@ -45,6 +45,8 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SAYING = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
     /** Seated, with the wheel above the head. As wide as fits between the arms of the throne, so that whoever stands before it can reach. */
     private static final EntityDimensions SEATED = EntityDimensions.scalable(1.9F, 3.8F).withEyeHeight(2.7F);
+    /** Ends the name of a skin with narrow arms. */
+    public static final String SLIM = "!";
     private static final String TAG_NPC = "SoberaniaNpc";
     private static final String TAG_NATION = "SoberaniaNation";
     private static final String TAG_HOST = "SoberaniaHost";
@@ -79,7 +81,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         return npcId;
     }
 
-    /** A texture of this mod, and after an "@", if any, the player whose skin is worn over it. */
+    /** A texture of this mod, {@link #SLIM} if its arms are narrow, and after an "@", if any, the player whose skin is worn over it. */
     public String skin() {
         return entityData.get(SKIN);
     }
@@ -147,7 +149,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         String name = title.isEmpty() ? definition.name() : title;
         setCustomName(NpcTexts.isKey(name) ? Component.translatable(name) : Component.literal(name));
         setCustomNameVisible(true);
-        entityData.set(SKIN, definition.skin() + definition.player().map(player -> "@" + player).orElse(""));
+        entityData.set(SKIN, definition.skin() + (definition.slim() ? SLIM : "") + definition.player().map(player -> "@" + player).orElse(""));
         entityData.set(ENTHRONED, definition.pose() == NpcDefinition.Posture.ENTHRONED);
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
         setDropChance(EquipmentSlot.MAINHAND, 0);

@@ -1,0 +1,36 @@
+{
+  "name": "Tília Rebite",
+  "skin": "feira_pecas",
+  "slim": true,
+  "hand": {
+    "id": "mekanism:configurator",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Engrenagem, circuito, cano, cabo. Se girar, brilhar ou apitar, é comigo. Se fizer os três ao mesmo tempo, afaste-se.",
+      "options": [
+        {
+          "text": "Quero ver as peças.",
+          "action": "shop"
+        },
+        {
+          "text": "E as máquinas prontas?",
+          "next": "maquinas"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "maquinas": {
+      "text": "Máquina inteira é com o Otto, meu mestre. Eu fico com o miúdo: o que sempre falta quando a máquina já está quase pronta e a loja já fechou.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

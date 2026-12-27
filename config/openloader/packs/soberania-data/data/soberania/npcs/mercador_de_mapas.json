@@ -136,49 +136,5 @@
         }
       ]
     }
-  },
-  "trades": [
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 3
-      },
-      "result": {
-        "id": "minecraft:map",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 6
-      },
-      "result": {
-        "id": "minecraft:compass",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 3
-      },
-      "result": {
-        "id": "naturescompass:naturescompass",
-        "count": 1
-      },
-      "stock": 4
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 1
-      },
-      "result": {
-        "id": "waystones:return_scroll",
-        "count": 1
-      },
-      "stock": 16
-    }
-  ]
+  }
 }

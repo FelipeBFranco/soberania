@@ -1,0 +1,44 @@
+{
+	icon: {
+		id: "productivetrees:pollen"
+	}
+	id: "7A00000000660000"
+	loot_size: 1
+	order_index: 111
+	rewards: [
+		{ id: "7A00000000660001", item: { count: 2, id: "productivetrees:almond_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660002", item: { count: 2, id: "productivetrees:apricot_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660003", item: { count: 2, id: "productivetrees:avocado_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660004", item: { count: 2, id: "productivetrees:banana_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660005", item: { count: 2, id: "productivetrees:black_cherry_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660006", item: { count: 2, id: "productivetrees:cashew_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660007", item: { count: 2, id: "productivetrees:cinnamon_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660008", item: { count: 2, id: "productivetrees:clove_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660009", item: { count: 2, id: "productivetrees:coconut_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000A", item: { count: 2, id: "productivetrees:coffea_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000B", item: { count: 2, id: "productivetrees:grapefruit_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000C", item: { count: 2, id: "productivetrees:hazel_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000D", item: { count: 2, id: "productivetrees:key_lime_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000E", item: { count: 2, id: "productivetrees:kumquat_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066000F", item: { count: 2, id: "productivetrees:lemon_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660010", item: { count: 2, id: "productivetrees:lime_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660011", item: { count: 2, id: "productivetrees:mandarin_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660012", item: { count: 2, id: "productivetrees:mango_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660013", item: { count: 2, id: "productivetrees:nectarine_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660014", item: { count: 2, id: "productivetrees:nutmeg_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660015", item: { count: 2, id: "productivetrees:olive_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660016", item: { count: 2, id: "productivetrees:orange_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660017", item: { count: 2, id: "productivetrees:papaya_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660018", item: { count: 2, id: "productivetrees:peach_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660019", item: { count: 2, id: "productivetrees:pecan_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001A", item: { count: 2, id: "productivetrees:persimmon_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001B", item: { count: 2, id: "productivetrees:pistachio_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001C", item: { count: 2, id: "productivetrees:plum_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001D", item: { count: 2, id: "productivetrees:pomegranate_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001E", item: { count: 2, id: "productivetrees:red_banana_sapling" }, weight: 1.0f }
+		{ id: "7A0000000066001F", item: { count: 2, id: "productivetrees:sour_cherry_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660020", item: { count: 2, id: "productivetrees:star_fruit_sapling" }, weight: 1.0f }
+		{ id: "7A00000000660021", item: { count: 2, id: "productivetrees:walnut_sapling" }, weight: 1.0f }
+	]
+	title: "Mudas de pomar"
+}

@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "mortal_cultivation:strength_pill"
+	}
+	id: "7A00000000520000"
+	loot_size: 1
+	order_index: 91
+	rewards: [
+		{ id: "7A00000000520001", item: { count: 3, id: "mortal_cultivation:strength_pill" }, weight: 8.0f }
+		{ id: "7A00000000520002", item: { count: 1, id: "mortal_cultivation:spirit_cleansing_pill" }, weight: 5.0f }
+		{ id: "7A00000000520003", item: { count: 1, id: "mortal_cultivation:giant_spirit_pill" }, weight: 5.0f }
+		{ id: "7A00000000520004", item: { count: 1, id: "mortal_cultivation:demon_spirit_pill" }, weight: 5.0f }
+		{ id: "7A00000000520005", item: { count: 1, id: "mortal_cultivation:foundation_building_pill" }, weight: 4.0f }
+		{ id: "7A00000000520006", item: { count: 2, id: "mortal_cultivation:nourishing_qi_talisman" }, weight: 6.0f }
+		{ id: "7A00000000520007", item: { count: 3, id: "mortal_cultivation:thunder_talisman" }, weight: 6.0f }
+		{ id: "7A00000000520008", item: { count: 6, id: "mortal_cultivation:spirit_fruit" }, weight: 7.0f }
+		{ id: "7A00000000520009", item: { count: 1, id: "mortal_cultivation:millennium_ginseng" }, weight: 3.0f }
+		{ id: "7A0000000052000A", item: { count: 1, id: "mortal_cultivation:mystic_void_elixir" }, weight: 1.0f }
+	]
+	title: "Pílula do cultivador"
+}

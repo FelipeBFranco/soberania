@@ -1,0 +1,31 @@
+{
+	icon: {
+		id: "relics:hunting_belt"
+	}
+	id: "7A00000000640000"
+	loot_size: 1
+	order_index: 109
+	rewards: [
+		{ id: "7A00000000640001", item: { count: 1, id: "relics:chef_hat" }, weight: 1.0f }
+		{ id: "7A00000000640002", item: { count: 1, id: "relics:chorus_staff" }, weight: 1.0f }
+		{ id: "7A00000000640003", item: { count: 1, id: "relics:clot_of_time" }, weight: 1.0f }
+		{ id: "7A00000000640004", item: { count: 1, id: "relics:cut_glass_boot" }, weight: 1.0f }
+		{ id: "7A00000000640005", item: { count: 1, id: "relics:ghostly_mantle" }, weight: 1.0f }
+		{ id: "7A00000000640006", item: { count: 1, id: "relics:glitchy_mantle" }, weight: 1.0f }
+		{ id: "7A00000000640007", item: { count: 1, id: "relics:golden_tooth" }, weight: 1.0f }
+		{ id: "7A00000000640008", item: { count: 1, id: "relics:hunting_belt" }, weight: 1.0f }
+		{ id: "7A00000000640009", item: { count: 1, id: "relics:jellyfish_necklace" }, weight: 1.0f }
+		{ id: "7A0000000064000A", item: { count: 1, id: "relics:kinetic_belt" }, weight: 1.0f }
+		{ id: "7A0000000064000B", item: { count: 1, id: "relics:leafy_mantle" }, weight: 1.0f }
+		{ id: "7A0000000064000C", item: { count: 1, id: "relics:midnight_mantle" }, weight: 1.0f }
+		{ id: "7A0000000064000D", item: { count: 1, id: "relics:pet_bone" }, weight: 1.0f }
+		{ id: "7A0000000064000E", item: { count: 1, id: "relics:piglin_mask" }, weight: 1.0f }
+		{ id: "7A0000000064000F", item: { count: 1, id: "relics:reflective_necklace" }, weight: 1.0f }
+		{ id: "7A00000000640010", item: { count: 1, id: "relics:rider_flute" }, weight: 1.0f }
+		{ id: "7A00000000640011", item: { count: 1, id: "relics:roller_skate" }, weight: 1.0f }
+		{ id: "7A00000000640012", item: { count: 1, id: "relics:shield_of_retaliation" }, weight: 1.0f }
+		{ id: "7A00000000640013", item: { count: 1, id: "relics:sphere_of_self_sacrifice" }, weight: 1.0f }
+		{ id: "7A00000000640014", item: { count: 1, id: "relics:springy_boot" }, weight: 1.0f }
+	]
+	title: "Uma relíquia ao acaso"
+}

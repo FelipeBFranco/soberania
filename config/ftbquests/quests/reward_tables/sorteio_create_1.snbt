@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "7A000000000D0000"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ id: "7A000000000D0001", item: { count: 32, id: "create:andesite_alloy" }, weight: 10.0f }
+		{ id: "7A000000000D0002", item: { count: 16, id: "create:cogwheel" }, weight: 8.0f }
+		{ id: "7A000000000D0003", item: { count: 32, id: "create:shaft" }, weight: 8.0f }
+		{ id: "7A000000000D0004", item: { count: 6, id: "create:belt_connector" }, weight: 8.0f }
+		{ id: "7A000000000D0005", item: { count: 1, id: "create:mechanical_bearing" }, weight: 6.0f }
+		{ id: "7A000000000D0006", item: { count: 4, id: "create:gearbox" }, weight: 5.0f }
+		{ id: "7A000000000D0007", item: { count: 16, id: "create:brass_ingot" }, weight: 8.0f }
+		{ id: "7A000000000D0008", item: { count: 6, id: "create:electron_tube" }, weight: 6.0f }
+		{ id: "7A000000000D0009", item: { count: 16, id: "create:andesite_casing" }, weight: 6.0f }
+		{ id: "7A000000000D000A", item: { count: 6, id: "create:chute" }, weight: 4.0f }
+		{ id: "7A000000000D000B", item: { count: 3, id: "create:depot" }, weight: 4.0f }
+		{ id: "7A000000000D000C", item: { count: 1, id: "create:mechanical_mixer" }, weight: 4.0f }
+		{ id: "7A000000000D000D", item: { count: 1, id: "create:precision_mechanism" }, weight: 3.0f }
+		{ id: "7A000000000D000E", item: { count: 1, id: "create:blaze_burner" }, weight: 3.0f }
+	]
+	title: "Caixa de peças"
+}

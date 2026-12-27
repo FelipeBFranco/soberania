@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "cataclysm:black_steel_ingot"
+	}
+	id: "7A00000000540000"
+	loot_size: 1
+	order_index: 93
+	rewards: [
+		{ id: "7A00000000540001", item: { count: 16, id: "cataclysm:black_steel_ingot" }, weight: 10.0f }
+		{ id: "7A00000000540002", item: { count: 4, id: "cataclysm:ancient_metal_ingot" }, weight: 6.0f }
+		{ id: "7A00000000540003", item: { count: 1, id: "cataclysm:witherite_ingot" }, weight: 4.0f }
+		{ id: "7A00000000540004", item: { count: 6, id: "cataclysm:coral_chunk" }, weight: 5.0f }
+		{ id: "7A00000000540005", item: { count: 2, id: "cataclysm:lava_power_cell" }, weight: 5.0f }
+		{ id: "7A00000000540006", item: { count: 1, id: "minecraft:netherite_ingot" }, weight: 5.0f }
+		{ id: "7A00000000540007", item: { count: 6, id: "cataclysm:crystallized_coral" }, weight: 4.0f }
+		{ id: "7A00000000540008", item: { count: 4, id: "tensura:full_potion" }, weight: 6.0f }
+		{ id: "7A00000000540009", item: { count: 1, id: "cataclysm:sandstorm_in_a_bottle" }, weight: 2.0f }
+		{ id: "7A0000000054000A", item: { count: 1, id: "cataclysm:sticky_gloves" }, weight: 2.0f }
+		{ id: "7A0000000054000B", item: { count: 1, id: "cataclysm:belt_of_beginner" }, weight: 2.0f }
+	]
+	title: "Espólio do cataclismo"
+}

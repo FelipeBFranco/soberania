@@ -1,0 +1,29 @@
+{
+	icon: {
+		id: "silentgems:sapphire"
+	}
+	id: "7A00000000240000"
+	loot_size: 1
+	order_index: 45
+	rewards: [
+		{ id: "7A00000000240001", item: { count: 12, id: "silentgems:alexandrite" }, weight: 1.0f }
+		{ id: "7A00000000240002", item: { count: 12, id: "silentgems:ammolite" }, weight: 1.0f }
+		{ id: "7A00000000240003", item: { count: 12, id: "silentgems:aquamarine" }, weight: 1.0f }
+		{ id: "7A00000000240004", item: { count: 12, id: "silentgems:carnelian" }, weight: 1.0f }
+		{ id: "7A00000000240005", item: { count: 12, id: "silentgems:citrine" }, weight: 1.0f }
+		{ id: "7A00000000240006", item: { count: 12, id: "silentgems:garnet" }, weight: 1.0f }
+		{ id: "7A00000000240007", item: { count: 12, id: "silentgems:heliodor" }, weight: 1.0f }
+		{ id: "7A00000000240008", item: { count: 12, id: "silentgems:iolite" }, weight: 1.0f }
+		{ id: "7A00000000240009", item: { count: 12, id: "silentgems:kyanite" }, weight: 1.0f }
+		{ id: "7A0000000024000A", item: { count: 12, id: "silentgems:moldavite" }, weight: 1.0f }
+		{ id: "7A0000000024000B", item: { count: 12, id: "silentgems:opal" }, weight: 1.0f }
+		{ id: "7A0000000024000C", item: { count: 12, id: "silentgems:pearl" }, weight: 1.0f }
+		{ id: "7A0000000024000D", item: { count: 12, id: "silentgems:peridot" }, weight: 1.0f }
+		{ id: "7A0000000024000E", item: { count: 12, id: "silentgems:ruby" }, weight: 1.0f }
+		{ id: "7A0000000024000F", item: { count: 12, id: "silentgems:sapphire" }, weight: 1.0f }
+		{ id: "7A00000000240010", item: { count: 12, id: "silentgems:tanzanite" }, weight: 1.0f }
+		{ id: "7A00000000240011", item: { count: 12, id: "silentgems:topaz" }, weight: 1.0f }
+		{ id: "7A00000000240012", item: { count: 12, id: "silentgems:turquoise" }, weight: 1.0f }
+	]
+	title: "Punhado de gemas"
+}

@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "railcraft:standard_rail"
+	}
+	id: "7A00000000160000"
+	loot_size: 1
+	order_index: 31
+	rewards: [
+		{ id: "7A00000000160001", item: { count: 48, id: "railcraft:standard_rail" }, weight: 10.0f }
+		{ id: "7A00000000160002", item: { count: 6, id: "railcraft:booster_track_kit" }, weight: 8.0f }
+		{ id: "7A00000000160003", item: { count: 4, id: "railcraft:locking_track_kit" }, weight: 7.0f }
+		{ id: "7A00000000160004", item: { count: 2, id: "railcraft:launcher_track_kit" }, weight: 5.0f }
+		{ id: "7A00000000160005", item: { count: 1, id: "railcraft:diamond_spike_maul" }, weight: 4.0f }
+		{ id: "7A00000000160006", item: { count: 6, id: "railcraft:coal_coke_block" }, weight: 6.0f }
+		{ id: "7A00000000160007", item: { count: 6, id: "railcraft:one_way_track_kit" }, weight: 5.0f }
+		{ id: "7A00000000160008", item: { count: 1, id: "railcraft:personal_world_spike" }, weight: 2.0f }
+		{ id: "7A00000000160009", item: { count: 1, id: "railcraft:whistle_tuner" }, weight: 3.0f }
+		{ id: "7A0000000016000A", item: { count: 1, id: "railcraft:signal_block_surveyor" }, weight: 3.0f }
+	]
+	title: "Vagão de peças"
+}

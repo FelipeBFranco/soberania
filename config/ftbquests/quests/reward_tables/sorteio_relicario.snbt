@@ -1,0 +1,27 @@
+{
+	icon: {
+		id: "reliquary:nebulous_heart"
+	}
+	id: "7A00000000650000"
+	loot_size: 1
+	order_index: 110
+	rewards: [
+		{ id: "7A00000000650001", item: { count: 3, id: "reliquary:nebulous_heart" }, weight: 8.0f }
+		{ id: "7A00000000650002", item: { count: 3, id: "reliquary:infernal_claw" }, weight: 7.0f }
+		{ id: "7A00000000650003", item: { count: 1, id: "reliquary:kraken_shell" }, weight: 5.0f }
+		{ id: "7A00000000650004", item: { count: 2, id: "reliquary:angelic_feather" }, weight: 6.0f }
+		{ id: "7A00000000650005", item: { count: 4, id: "reliquary:molten_core" }, weight: 6.0f }
+		{ id: "7A00000000650006", item: { count: 4, id: "reliquary:frozen_core" }, weight: 6.0f }
+		{ id: "7A00000000650007", item: { count: 3, id: "reliquary:eye_of_the_storm" }, weight: 5.0f }
+		{ id: "7A00000000650008", item: { count: 1, id: "reliquary:phoenix_down" }, weight: 4.0f }
+		{ id: "7A00000000650009", item: { count: 1, id: "reliquary:hero_medallion" }, weight: 3.0f }
+		{ id: "7A0000000065000A", item: { count: 6, id: "reliquary:holy_hand_grenade" }, weight: 5.0f }
+		{ id: "7A0000000065000B", item: { count: 1, id: "reliquary:magicbane" }, weight: 3.0f }
+		{ id: "7A0000000065000C", item: { count: 1, id: "reliquary:twilight_cloak" }, weight: 3.0f }
+		{ id: "7A0000000065000D", item: { count: 1, id: "reliquary:rending_gale" }, weight: 2.0f }
+		{ id: "7A0000000065000E", item: { count: 1, id: "reliquary:destruction_catalyst" }, weight: 2.0f }
+		{ id: "7A0000000065000F", item: { count: 1, id: "reliquary:infernal_tear" }, weight: 4.0f }
+		{ id: "7A00000000650010", item: { count: 1, id: "reliquary:emperor_chalice" }, weight: 3.0f }
+	]
+	title: "Uma peça do relicário"
+}

@@ -118,11 +118,11 @@
 				{
 					id: "3C00000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003001002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -155,11 +155,11 @@
 				{
 					id: "3C00000003002001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003002002"
-					item: { count: 16, id: "minecraft:feather" }
+					item: { count: 32, id: "minecraft:feather" }
 					type: "item"
 				}
 			]
@@ -187,12 +187,13 @@
 				{
 					id: "3C00000003003001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003003002"
-					item: { count: 8, id: "minecraft:phantom_membrane" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "O ninho virou corte"
@@ -222,11 +223,11 @@
 				{
 					id: "3C00000003004001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003004002"
-					item: { count: 16, id: "minecraft:bone" }
+					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -254,12 +255,13 @@
 				{
 					id: "3C00000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003005002"
-					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "A coroa assentou direto no osso"
@@ -289,11 +291,11 @@
 				{
 					id: "3C00000003006001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003006002"
-					item: { count: 32, id: "minecraft:cooked_beef" }
+					item: { count: 6, id: "tensura:monster_leather_c" }
 					type: "item"
 				}
 			]
@@ -321,12 +323,13 @@
 				{
 					id: "3C00000003007001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003007002"
-					item: { count: 2, id: "minecraft:ancient_debris" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "O chão pediu trégua"
@@ -356,11 +359,11 @@
 				{
 					id: "3C00000003008001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003008002"
-					item: { count: 32, id: "minecraft:string" }
+					item: { count: 12, id: "tensura:sticky_thread" }
 					type: "item"
 				}
 			]
@@ -388,12 +391,13 @@
 				{
 					id: "3C00000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003009002"
-					item: { count: 8, id: "minecraft:fermented_spider_eye" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "A casca antiga ficou no canto"
@@ -424,11 +428,11 @@
 				{
 					id: "3C0000000300A001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000300A002"
-					item: { count: 16, id: "minecraft:sculk" }
+					item: { count: 2, id: "minecraft:sculk_catalyst" }
 					type: "item"
 				}
 			]
@@ -456,12 +460,13 @@
 				{
 					id: "3C0000000300B001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000300B002"
-					item: { count: 2, id: "minecraft:echo_shard" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "Agora o chão grita por você"
@@ -492,11 +497,11 @@
 				{
 					id: "3C0000000300C001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000300C002"
-					item: { count: 4, id: "minecraft:honey_bottle" }
+					item: { count: 2, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -524,12 +529,13 @@
 				{
 					id: "3C0000000300D001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000300D002"
-					item: { count: 16, id: "minecraft:honeycomb" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "Cada um com seu ferrão"
@@ -560,11 +566,11 @@
 				{
 					id: "3C0000000300E001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000300E002"
-					item: { count: 16, id: "minecraft:beef" }
+					item: { count: 12, id: "tensura:monster_leather_d" }
 					type: "item"
 				}
 			]
@@ -592,12 +598,13 @@
 				{
 					id: "3C0000000300F001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000300F002"
-					item: { count: 16, id: "minecraft:cooked_mutton" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "O lugar te tinge"
@@ -628,11 +635,11 @@
 				{
 					id: "3C00000003010001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003010002"
-					item: { count: 8, id: "minecraft:magma_cream" }
+					item: { count: 2, id: "tensura:elemental_essence" }
 					type: "item"
 				}
 			]
@@ -660,12 +667,13 @@
 				{
 					id: "3C00000003011001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003011002"
-					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
-					type: "item"
+					table_id: 8791026472632254464L
+					type: "random"
 				}
 			]
 			subtitle: "O clima já comenta"
@@ -695,11 +703,11 @@
 				{
 					id: "3C00000003012001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003012002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
+					item: { count: 3, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -727,12 +735,13 @@
 				{
 					id: "3C00000003013001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003013002"
-					item: { count: 8, id: "minecraft:glowstone" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "Promovido por insistência"
@@ -762,11 +771,11 @@
 				{
 					id: "3C00000003014001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003014002"
-					item: { count: 4, id: "minecraft:phantom_membrane" }
+					item: { count: 8, id: "tensura:magic_bottle" }
 					type: "item"
 				}
 			]
@@ -794,12 +803,13 @@
 				{
 					id: "3C00000003015001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003015002"
-					item: { count: 1, id: "minecraft:iron_sword" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "A farda atravessa, mas é sua"
@@ -829,11 +839,11 @@
 				{
 					id: "3C00000003016001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003016002"
-					item: { count: 1, id: "minecraft:writable_book" }
+					item: { count: 12, id: "tensura:low_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -861,12 +871,13 @@
 				{
 					id: "3C00000003017001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003017002"
-					item: { count: 1, id: "minecraft:name_tag" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "Alguém lembrou de você"
@@ -896,11 +907,11 @@
 				{
 					id: "3C00000003018001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003018002"
-					item: { count: 24, id: "minecraft:cooked_beef" }
+					item: { count: 3, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -928,12 +939,13 @@
 				{
 					id: "3C00000003019001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003019002"
-					item: { count: 2, id: "minecraft:golden_apple" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "Fez na mão o que os outros fazem rezando"
@@ -963,11 +975,11 @@
 				{
 					id: "3C0000000301A001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000301A002"
-					item: { count: 16, id: "minecraft:salmon" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -995,12 +1007,13 @@
 				{
 					id: "3C0000000301B001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000301B002"
-					item: { count: 4, id: "minecraft:blue_ice" }
-					type: "item"
+					table_id: 8791026472632254464L
+					type: "random"
 				}
 			]
 			subtitle: "Você é o que come"
@@ -1031,11 +1044,11 @@
 				{
 					id: "3C0000000301C001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000301C002"
-					item: { count: 16, id: "minecraft:cooked_mutton" }
+					item: { count: 4, id: "tensura:monster_leather_b" }
 					type: "item"
 				}
 			]
@@ -1063,12 +1076,13 @@
 				{
 					id: "3C0000000301D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000301D002"
-					item: { count: 1, id: "minecraft:dragon_head" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "Dois milhões depois"
@@ -1098,11 +1112,11 @@
 				{
 					id: "3C0000000301E001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000301E002"
-					item: { count: 32, id: "minecraft:bamboo" }
+					item: { count: 4, id: "mortal_cultivation:spirit_fruit" }
 					type: "item"
 				}
 			]
@@ -1130,12 +1144,13 @@
 				{
 					id: "3C0000000301F001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000301F002"
-					item: { count: 2, id: "minecraft:ghast_tear" }
-					type: "item"
+					table_id: 8791026472632582144L
+					type: "random"
 				}
 			]
 			subtitle: "Primeiro andar de um prédio sem teto"
@@ -1165,11 +1180,11 @@
 				{
 					id: "3C00000003020001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003020002"
-					item: { count: 32, id: "minecraft:melon_slice" }
+					item: { count: 2, id: "mortal_cultivation:strength_pill" }
 					type: "item"
 				}
 			]
@@ -1197,12 +1212,13 @@
 				{
 					id: "3C00000003021001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003021002"
-					item: { count: 2, id: "minecraft:golden_apple" }
-					type: "item"
+					table_id: 8791026472632582144L
+					type: "random"
 				}
 			]
 			subtitle: "Dieta de dez frutos"
@@ -1232,11 +1248,11 @@
 				{
 					id: "3C00000003022001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003022002"
-					item: { count: 16, id: "minecraft:book" }
+					item: { count: 1, id: "tennogamenolife:star_essence" }
 					type: "item"
 				}
 			]
@@ -1264,12 +1280,13 @@
 				{
 					id: "3C00000003023001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003023002"
-					item: { count: 8, id: "minecraft:bookshelf" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "A estante cresceu, você também"
@@ -1299,11 +1316,11 @@
 				{
 					id: "3C00000003024001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003024002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 1, id: "tennogamenolife:mechanical_core" }
 					type: "item"
 				}
 			]
@@ -1331,12 +1348,13 @@
 				{
 					id: "3C00000003025001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003025002"
-					item: { count: 8, id: "minecraft:redstone_block" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "Parâmetros aceitos"
@@ -1367,11 +1385,11 @@
 				{
 					id: "3C00000003026001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003026002"
-					item: { count: 16, id: "minecraft:cooked_porkchop" }
+					item: { count: 4, id: "tensura:monster_leather_b" }
 					type: "item"
 				}
 			]
@@ -1399,12 +1417,13 @@
 				{
 					id: "3C00000003027001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003027002"
-					item: { count: 16, id: "minecraft:fire_charge" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "Voz mais grossa"
@@ -1434,11 +1453,11 @@
 				{
 					id: "3C00000003028001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003028002"
-					item: { count: 32, id: "minecraft:raw_iron" }
+					item: { count: 8, id: "tensura:low_magisteel_ingot" }
 					type: "item"
 				}
 			]
@@ -1466,12 +1485,13 @@
 				{
 					id: "3C00000003029001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003029002"
-					item: { count: 1, id: "minecraft:anvil" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "Cinquenta pedras no almoço"
@@ -1501,11 +1521,11 @@
 				{
 					id: "3C0000000302A001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000302A002"
-					item: { count: 8, id: "minecraft:honey_bottle" }
+					item: { count: 2, id: "tensura:elemental_essence" }
 					type: "item"
 				}
 			]
@@ -1533,12 +1553,13 @@
 				{
 					id: "3C0000000302B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000302B002"
-					item: { count: 32, id: "minecraft:glow_berries" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "A purpurina não sai mais"
@@ -1568,11 +1589,11 @@
 				{
 					id: "3C0000000302C001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000302C002"
-					item: { count: 8, id: "minecraft:prismarine_shard" }
+					item: { count: 2, id: "tensura:elemental_essence" }
 					type: "item"
 				}
 			]
@@ -1600,12 +1621,13 @@
 				{
 					id: "3C0000000302D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000302D002"
-					item: { count: 1, id: "minecraft:heart_of_the_sea" }
-					type: "item"
+					table_id: 8791026472632254464L
+					type: "random"
 				}
 			]
 			subtitle: "A avó tinha razão"
@@ -1636,11 +1658,11 @@
 				{
 					id: "3C0000000302E001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C0000000302E002"
-					item: { count: 16, id: "minecraft:nether_wart" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -1668,12 +1690,13 @@
 				{
 					id: "3C0000000302F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C0000000302F002"
-					item: { count: 16, id: "minecraft:magma_cream" }
-					type: "item"
+					table_id: 8791026472631992320L
+					type: "random"
 				}
 			]
 			subtitle: "Escolha o avô menos pior"
@@ -1704,11 +1727,11 @@
 				{
 					id: "3C00000003030001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003030002"
-					item: { count: 8, id: "minecraft:raw_gold" }
+					item: { count: 12, id: "tensura:monster_leather_c" }
 					type: "item"
 				}
 			]
@@ -1736,11 +1759,11 @@
 				{
 					id: "3C00000003031001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "3C00000003031002"
-					item: { count: 4, id: "tensura:silver_coin" }
+					item: { count: 12, id: "tensura:silver_coin" }
 					type: "item"
 				}
 			]
@@ -1771,11 +1794,11 @@
 				{
 					id: "3C00000003032001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003032002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 3, id: "tensura:wind_elemental_shard" }
 					type: "item"
 				}
 			]
@@ -1803,12 +1826,13 @@
 				{
 					id: "3C00000003033001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003033002"
-					item: { count: 16, id: "minecraft:wind_charge" }
-					type: "item"
+					table_id: 8791026472632254464L
+					type: "random"
 				}
 			]
 			subtitle: "O boato virou notícia"
@@ -1838,11 +1862,11 @@
 				{
 					id: "3C00000003034001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003034002"
-					item: { count: 32, id: "minecraft:sweet_berries" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -1870,12 +1894,13 @@
 				{
 					id: "3C00000003035001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003035002"
-					item: { count: 2, id: "minecraft:golden_apple" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "As caudas estão a caminho"
@@ -1905,11 +1930,11 @@
 				{
 					id: "3C00000003036001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003036002"
-					item: { count: 4, id: "minecraft:flowering_azalea" }
+					item: { count: 2, id: "tensura:elemental_essence" }
 					type: "item"
 				}
 			]
@@ -1937,12 +1962,13 @@
 				{
 					id: "3C00000003037001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003037002"
-					item: { count: 1, id: "minecraft:spore_blossom" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "A flor não aguenta mais o peso"
@@ -1972,11 +1998,11 @@
 				{
 					id: "3C00000003038001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3C00000003038002"
-					item: { count: 4, id: "minecraft:honey_bottle" }
+					item: { count: 6, id: "tensura:monster_leather_c" }
 					type: "item"
 				}
 			]
@@ -2004,12 +2030,13 @@
 				{
 					id: "3C00000003039001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3C00000003039002"
-					item: { count: 8, id: "minecraft:honey_block" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			subtitle: "De pé, enfim"

@@ -72,11 +72,11 @@
 				{
 					id: "2100000003001001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2100000003001002"
-					item: { count: 8, id: "minecraft:lapis_lazuli" }
+					item: { count: 3, id: "ars_nouveau:blank_glyph" }
 					type: "item"
 				}
 			]
@@ -111,12 +111,13 @@
 				{
 					id: "2100000003002001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003002002"
-					item: { count: 16, id: "minecraft:arrow" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "Três jeitos de entregar"
@@ -148,11 +149,11 @@
 				{
 					id: "2100000003003001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2100000003003002"
-					item: { count: 8, id: "minecraft:bread" }
+					item: { count: 4, id: "ars_nouveau:blank_parchment" }
 					type: "item"
 				}
 			]
@@ -184,11 +185,11 @@
 				{
 					id: "2100000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003004002"
-					item: { count: 16, id: "create:andesite_alloy" }
+					item: { count: 6, id: "ars_nouveau:blank_glyph" }
 					type: "item"
 				}
 			]
@@ -224,11 +225,11 @@
 				{
 					id: "2100000003005001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003005002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 32, id: "ars_nouveau:archwood_planks" }
 					type: "item"
 				}
 			]
@@ -267,11 +268,11 @@
 				{
 					id: "2100000003006001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003006002"
-					item: { count: 16, id: "minecraft:glass" }
+					item: { count: 16, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 			]
@@ -306,11 +307,11 @@
 				{
 					id: "2100000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003007002"
-					item: { count: 1, id: "minecolonies:blockhutfield" }
+					item: { count: 16, id: "ars_nouveau:sourceberry_bush" }
 					type: "item"
 				}
 			]
@@ -346,11 +347,11 @@
 				{
 					id: "2100000003008001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003008002"
-					item: { count: 16, id: "minecraft:coal" }
+					item: { count: 4, id: "ars_nouveau:red_archwood_sapling" }
 					type: "item"
 				}
 			]
@@ -380,11 +381,11 @@
 				{
 					id: "2100000003009001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003009002"
-					item: { count: 16, id: "minecraft:wheat" }
+					item: { count: 6, id: "ars_nouveau:source_berry_pie" }
 					type: "item"
 				}
 			]
@@ -425,12 +426,13 @@
 				{
 					id: "210000000300A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000300A002"
-					item: { count: 1, id: "minecolonies:blockhutcowboy" }
-					type: "item"
+					table_id: 8791026472627732480L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -470,11 +472,11 @@
 				{
 					id: "210000000300B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000300B002"
-					item: { count: 4, id: "create:belt_connector" }
+					item: { count: 2, id: "ars_nouveau:relay" }
 					type: "item"
 				}
 			]
@@ -510,11 +512,11 @@
 				{
 					id: "210000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000300C002"
-					item: { count: 6, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "ars_nouveau:relay_collector" }
 					type: "item"
 				}
 			]
@@ -555,11 +557,11 @@
 				{
 					id: "210000000300D001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000300D002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 24, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 			]
@@ -593,11 +595,11 @@
 				{
 					id: "210000000300E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000300E002"
-					item: { count: 32, id: "minecraft:stone" }
+					item: { count: 2, id: "ars_nouveau:arcane_pedestal" }
 					type: "item"
 				}
 			]
@@ -630,12 +632,13 @@
 				{
 					id: "210000000300F001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000300F002"
-					item: { count: 16, id: "minecraft:redstone" }
-					type: "item"
+					table_id: 8791026472627863552L
+					type: "random"
 				}
 			]
 			subtitle: "Botão, redstone e relógio"
@@ -672,12 +675,13 @@
 				{
 					id: "2100000003010001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003010002"
-					item: { count: 16, id: "create:andesite_alloy" }
-					type: "item"
+					table_id: 8791026472627863552L
+					type: "random"
 				}
 			]
 			subtitle: "O ar está de férias"
@@ -714,12 +718,13 @@
 				{
 					id: "2100000003011001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003011002"
-					item: { count: 4, id: "minecolonies:large_milk_bottle" }
-					type: "item"
+					table_id: 8791026472627863552L
+					type: "random"
 				}
 			]
 			subtitle: "Desfazer também é arte"
@@ -757,12 +762,13 @@
 				{
 					id: "2100000003012001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003012002"
-					item: { count: 16, id: "minecraft:feather" }
-					type: "item"
+					table_id: 8791026472627863552L
+					type: "random"
 				}
 			]
 			subtitle: "Peças de caça"
@@ -795,11 +801,11 @@
 				{
 					id: "2100000003013001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003013002"
-					item: { count: 9, id: "minecraft:gold_nugget" }
+					item: { count: 2, id: "ars_nouveau:source_gem_block" }
 					type: "item"
 				}
 			]
@@ -831,17 +837,17 @@
 				{
 					id: "2100000003014001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2100000003014002"
-					item: { count: 8, id: "create:shaft" }
+					item: { count: 4, id: "ars_nouveau:arcane_pedestal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2100000003014003"
-					table_id: 720575940379279601L
+					table_id: 8791026472627732480L
 					type: "random"
 				}
 			]
@@ -876,11 +882,11 @@
 				{
 					id: "2100000003015001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003015002"
-					item: { count: 8, id: "minecolonies:compost" }
+					item: { count: 4, id: "ars_nouveau:magebloom_crop" }
 					type: "item"
 				}
 			]
@@ -917,11 +923,11 @@
 				{
 					id: "2100000003016001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003016002"
-					item: { count: 16, id: "minecraft:paper" }
+					item: { count: 8, id: "ars_nouveau:blank_parchment" }
 					type: "item"
 				}
 			]
@@ -952,12 +958,13 @@
 				{
 					id: "2100000003017001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003017002"
-					item: { count: 4, id: "create:cogwheel" }
-					type: "item"
+					table_id: 8791026472627732480L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -995,11 +1002,11 @@
 				{
 					id: "2100000003018001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003018002"
-					item: { count: 9, id: "minecraft:lapis_lazuli" }
+					item: { count: 1, id: "ars_nouveau:enchanters_eye" }
 					type: "item"
 				}
 			]
@@ -1031,11 +1038,11 @@
 				{
 					id: "2100000003019001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2100000003019002"
-					item: { count: 32, id: "minecraft:torch" }
+					item: { count: 12, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 			]
@@ -1067,12 +1074,13 @@
 				{
 					id: "210000000301A001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301A002"
-					item: { count: 4, id: "minecraft:chest" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "O chão não é armário"
@@ -1105,12 +1113,13 @@
 				{
 					id: "210000000301B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301B002"
-					item: { count: 16, id: "minecraft:bone_meal" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "A foice que não corta raiz"
@@ -1143,12 +1152,13 @@
 				{
 					id: "210000000301C001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301C002"
-					item: { count: 1, id: "minecolonies:blockhutlumberjack" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "A árvore inteira, de uma vez"
@@ -1179,12 +1189,13 @@
 				{
 					id: "210000000301D001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301D002"
-					item: { count: 8, id: "minecraft:cooked_beef" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "Longe da vila, por favor"
@@ -1223,12 +1234,13 @@
 				{
 					id: "210000000301E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301E002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "Leite, só que arremessável"
@@ -1261,12 +1273,13 @@
 				{
 					id: "210000000301F001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000301F002"
-					item: { count: 1, id: "minecolonies:assistanthammer_iron" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "Andaime de mentira"
@@ -1299,12 +1312,13 @@
 				{
 					id: "2100000003020001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003020002"
-					item: { count: 8, id: "minecraft:hay_block" }
-					type: "item"
+					table_id: 8791026472627601408L
+					type: "random"
 				}
 			]
 			subtitle: "Descer é por sua conta"
@@ -1340,11 +1354,11 @@
 				{
 					id: "2100000003021001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003021002"
-					item: { count: 2, id: "minecolonies:ancienttome" }
+					item: { count: 6, id: "ars_nouveau:blank_thread" }
 					type: "item"
 				}
 			]
@@ -1379,11 +1393,11 @@
 				{
 					id: "2100000003022001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003022002"
-					item: { count: 16, id: "minecraft:quartz" }
+					item: { count: 4, id: "ars_nouveau:source_gem_block" }
 					type: "item"
 				}
 			]
@@ -1416,7 +1430,7 @@
 				{
 					id: "2100000003023001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					existence: "MAX_EP"
@@ -1427,7 +1441,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2100000003023003"
-					table_id: 720575940379279602L
+					table_id: 8791026472627798016L
 					type: "random"
 				}
 			]
@@ -1466,12 +1480,13 @@
 				{
 					id: "2100000003024001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003024002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
-					type: "item"
+					table_id: 8791026472627666944L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1508,12 +1523,13 @@
 				{
 					id: "2100000003025001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003025002"
-					item: { count: 8, id: "create:andesite_casing" }
-					type: "item"
+					table_id: 8791026472627666944L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1552,12 +1568,13 @@
 				{
 					id: "2100000003026001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003026002"
-					item: { count: 16, id: "minecraft:raw_iron" }
-					type: "item"
+					table_id: 8791026472627666944L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1592,7 +1609,7 @@
 				{
 					id: "2100000003027001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					existence: "MAX_EP"
@@ -1603,7 +1620,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2100000003027003"
-					table_id: 720575940379279602L
+					table_id: 8791026472627798016L
 					type: "random"
 				}
 			]
@@ -1639,11 +1656,11 @@
 				{
 					id: "2100000003028001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003028002"
-					item: { count: 16, id: "minecraft:gold_nugget" }
+					item: { count: 16, id: "ars_nouveau:sourceberry_bush" }
 					type: "item"
 				}
 			]
@@ -1680,11 +1697,11 @@
 				{
 					id: "2100000003029001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003029002"
-					item: { count: 4, id: "minecraft:chest" }
+					item: { count: 2, id: "ars_nouveau:starbuncle_charm" }
 					type: "item"
 				}
 			]
@@ -1726,11 +1743,11 @@
 				{
 					id: "210000000302A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000302A002"
-					item: { count: 1, id: "minecolonies:blockhutshepherd" }
+					item: { count: 2, id: "ars_nouveau:whirlisprig_shards" }
 					type: "item"
 				}
 			]
@@ -1765,11 +1782,11 @@
 				{
 					id: "210000000302B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000302B002"
-					item: { count: 1, id: "minecolonies:blockhutchickenherder" }
+					item: { count: 2, id: "ars_nouveau:drygmy_shard" }
 					type: "item"
 				}
 			]
@@ -1804,11 +1821,11 @@
 				{
 					id: "210000000302C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000302C002"
-					item: { count: 8, id: "minecraft:nether_wart" }
+					item: { count: 2, id: "ars_nouveau:wixie_shards" }
 					type: "item"
 				}
 			]
@@ -1843,11 +1860,11 @@
 				{
 					id: "210000000302D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000302D002"
-					item: { count: 8, id: "minecraft:chest" }
+					item: { count: 2, id: "ars_nouveau:bookwyrm_charm" }
 					type: "item"
 				}
 			]
@@ -1886,12 +1903,13 @@
 				{
 					id: "210000000302E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000302E002"
-					item: { count: 2, id: "minecolonies:scroll_highlight" }
-					type: "item"
+					table_id: 8791026472627798016L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1927,11 +1945,11 @@
 				{
 					id: "210000000302F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000302F002"
-					item: { count: 1, id: "minecraft:clock" }
+					item: { count: 1, id: "ars_nouveau:ritual_moonfall" }
 					type: "item"
 				}
 			]
@@ -1974,11 +1992,11 @@
 				{
 					id: "2100000003030001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003030002"
-					item: { count: 2, id: "minecraft:lead" }
+					item: { count: 2, id: "ars_nouveau:mob_jar" }
 					type: "item"
 				}
 			]
@@ -2019,12 +2037,13 @@
 				{
 					id: "2100000003031001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003031002"
-					item: { count: 8, id: "minecraft:amethyst_shard" }
-					type: "item"
+					table_id: 8791026472627929088L
+					type: "random"
 				}
 			]
 			subtitle: "A árvore levanta e pergunta quem foi"
@@ -2061,12 +2080,13 @@
 				{
 					id: "2100000003032001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003032002"
-					item: { count: 16, id: "minecraft:feather" }
-					type: "item"
+					table_id: 8791026472627929088L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -2102,12 +2122,13 @@
 				{
 					id: "2100000003033001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003033002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
-					type: "item"
+					table_id: 8791026472627863552L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -2150,11 +2171,11 @@
 				{
 					id: "2100000003034001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003034002"
-					item: { count: 1, id: "minecraft:shield" }
+					item: { count: 1, id: "ars_nouveau:enchanters_shield" }
 					type: "item"
 				}
 			]
@@ -2196,7 +2217,7 @@
 				{
 					id: "2100000003035001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					existence: "MAX_EP"
@@ -2207,7 +2228,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2100000003035003"
-					table_id: 720575940379279602L
+					table_id: 8791026472627798016L
 					type: "random"
 				}
 			]
@@ -2250,11 +2271,11 @@
 				{
 					id: "2100000003036001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003036002"
-					item: { count: 8, id: "minecraft:paper" }
+					item: { count: 4, id: "ars_nouveau:spell_parchment" }
 					type: "item"
 				}
 			]
@@ -2286,12 +2307,13 @@
 				{
 					id: "2100000003037001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003037002"
-					item: { count: 16, id: "create:andesite_alloy" }
-					type: "item"
+					table_id: 8791026472627732480L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -2325,11 +2347,11 @@
 				{
 					id: "2100000003038001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003038002"
-					item: { count: 2, id: "minecraft:hopper" }
+					item: { count: 1, id: "ars_nouveau:rotating_spell_turret" }
 					type: "item"
 				}
 			]
@@ -2362,11 +2384,11 @@
 				{
 					id: "2100000003039001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003039002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 3, id: "ars_nouveau:spell_prism" }
 					type: "item"
 				}
 			]
@@ -2402,11 +2424,11 @@
 				{
 					id: "210000000303A001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000303A002"
-					item: { count: 8, id: "minecraft:bone" }
+					item: { count: 1, id: "ars_nouveau:lingering_flask_cannon" }
 					type: "item"
 				}
 			]
@@ -2440,11 +2462,11 @@
 				{
 					id: "210000000303B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000303B002"
-					item: { count: 2, id: "minecolonies:scroll_tp" }
+					item: { count: 4, id: "ars_nouveau:warp_scroll" }
 					type: "item"
 				}
 			]
@@ -2480,11 +2502,11 @@
 				{
 					id: "210000000303C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "210000000303C002"
-					item: { count: 1, id: "waystones:warp_stone" }
+					item: { count: 2, id: "ars_nouveau:stable_warp_scroll" }
 					type: "item"
 				}
 			]
@@ -2521,11 +2543,11 @@
 				{
 					id: "210000000303D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000303D002"
-					item: { count: 8, id: "minecraft:iron_ingot" }
+					item: { count: 1, id: "ars_nouveau:arcanist_leggings" }
 					type: "item"
 				}
 			]
@@ -2558,11 +2580,11 @@
 				{
 					id: "210000000303E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "210000000303E002"
-					item: { count: 16, id: "minecraft:string" }
+					item: { count: 3, id: "ars_nouveau:blank_thread" }
 					type: "item"
 				}
 			]
@@ -2595,12 +2617,13 @@
 				{
 					id: "210000000303F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000303F002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
-					type: "item"
+					table_id: 8791026472627994624L
+					type: "random"
 				}
 			]
 			subtitle: "Capacidade Mágica"
@@ -2635,12 +2658,13 @@
 				{
 					id: "2100000003040001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003040002"
-					item: { count: 16, id: "minecraft:quartz" }
-					type: "item"
+					table_id: 8791026472627994624L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -2675,11 +2699,11 @@
 				{
 					id: "2100000003041001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003041002"
-					item: { count: 16, id: "minecraft:iron_nugget" }
+					item: { count: 1, id: "ars_nouveau:amulet_of_mana_regen" }
 					type: "item"
 				}
 			]
@@ -2714,11 +2738,11 @@
 				{
 					id: "2100000003042001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2100000003042002"
-					item: { count: 2, id: "minecolonies:ancienttome" }
+					item: { count: 1, id: "ars_nouveau:enchanters_mirror" }
 					type: "item"
 				}
 			]
@@ -2754,11 +2778,11 @@
 				{
 					id: "2100000003043001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003043002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
+					item: { count: 1, id: "ars_elemental:base_bangle" }
 					type: "item"
 				}
 			]
@@ -2795,11 +2819,11 @@
 				{
 					id: "2100000003044001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2100000003044002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 1, id: "ars_elemental:caster_bag" }
 					type: "item"
 				}
 			]
@@ -2837,11 +2861,11 @@
 				{
 					id: "2100000003045001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003045002"
-					item: { count: 16, id: "minecraft:bread" }
+					item: { count: 2, id: "ars_additions:exploration_warp_scroll" }
 					type: "item"
 				}
 			]
@@ -2880,11 +2904,11 @@
 				{
 					id: "2100000003046001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2100000003046002"
-					item: { count: 8, id: "create:cogwheel" }
+					item: { count: 1, id: "ars_nouveau:starbuncle_charm" }
 					type: "item"
 				}
 			]
@@ -2922,11 +2946,11 @@
 				{
 					id: "2100000003047001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003047002"
-					item: { count: 8, id: "create:andesite_casing" }
+					item: { count: 1, id: "ars_technica:glyph_pack" }
 					type: "item"
 				}
 			]
@@ -2965,11 +2989,11 @@
 				{
 					id: "2100000003048001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2100000003048002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 1, id: "ars_controle:scroll_holder" }
 					type: "item"
 				}
 			]
@@ -3003,11 +3027,11 @@
 				{
 					id: "2100000003049001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2100000003049002"
-					item: { count: 1, id: "minecolonies:blockhutcitizen" }
+					item: { count: 24, id: "ars_nouveau:magelight_torch" }
 					type: "item"
 				}
 			]
@@ -3042,11 +3066,11 @@
 				{
 					id: "210000000304A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000304A002"
-					item: { count: 16, id: "minecraft:glass_bottle" }
+					item: { count: 2, id: "ars_nouveau:potion_flask" }
 					type: "item"
 				}
 			]
@@ -3078,11 +3102,11 @@
 				{
 					id: "210000000304B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000304B002"
-					item: { count: 1, id: "minecolonies:blockhutcook" }
+					item: { count: 3, id: "ars_nouveau:potion_jar" }
 					type: "item"
 				}
 			]
@@ -3116,11 +3140,11 @@
 				{
 					id: "210000000304C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000304C002"
-					item: { count: 1, id: "minecolonies:blockhutfisherman" }
+					item: { count: 2, id: "ars_nouveau:starbuncle_charm" }
 					type: "item"
 				}
 			]
@@ -3159,11 +3183,11 @@
 				{
 					id: "210000000304D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000304D002"
-					item: { count: 32, id: "minecraft:rotten_flesh" }
+					item: { count: 1, id: "ars_nouveau:ritual_restoration" }
 					type: "item"
 				}
 			]
@@ -3200,11 +3224,11 @@
 				{
 					id: "210000000304E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "210000000304E002"
-					item: { count: 1, id: "minecolonies:blockhutguardtower" }
+					item: { count: 2, id: "ars_nouveau:spell_prism" }
 					type: "item"
 				}
 			]
@@ -3244,12 +3268,13 @@
 				{
 					id: "210000000304F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "210000000304F002"
-					item: { count: 16, id: "minecraft:bone_meal" }
-					type: "item"
+					table_id: 8791026472627994624L
+					type: "random"
 				}
 			]
 			subtitle: "Andarilho do Bosque"
@@ -3282,7 +3307,7 @@
 				{
 					id: "2100000003050001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					existence: "MAX_EP"
@@ -3293,8 +3318,13 @@
 				{
 					exclude_from_claim_all: true
 					id: "2100000003050003"
-					table_id: 720575940379279601L
+					table_id: 8791026472627798016L
 					type: "random"
+				}
+				{
+					id: "2100000003050004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"

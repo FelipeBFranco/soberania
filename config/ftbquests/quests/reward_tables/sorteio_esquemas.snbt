@@ -1,0 +1,19 @@
+{
+	icon: {
+		id: "tensura:great_sword_schematic"
+	}
+	id: "7A000000004F0000"
+	loot_size: 1
+	order_index: 88
+	rewards: [
+		{ id: "7A000000004F0001", item: { count: 1, id: "tensura:japanese_sword_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0002", item: { count: 1, id: "tensura:great_sword_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0003", item: { count: 1, id: "tensura:long_sword_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0004", item: { count: 1, id: "tensura:spear_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0005", item: { count: 1, id: "tensura:magic_staff_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0006", item: { count: 1, id: "tensura:basic_bows_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0007", item: { count: 1, id: "tensura:low_magisteel_gear_schematic" }, weight: 1.0f }
+		{ id: "7A000000004F0008", item: { count: 1, id: "tensura:monster_leather_gear_schematic" }, weight: 1.0f }
+	]
+	title: "Escolha um esquema"
+}

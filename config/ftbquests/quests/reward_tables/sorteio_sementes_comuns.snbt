@@ -1,0 +1,108 @@
+{
+	icon: {
+		id: "farmersdelight:tomato_seeds"
+	}
+	id: "7A00000000670000"
+	loot_size: 1
+	order_index: 112
+	rewards: [
+		{ id: "7A00000000670001", item: { count: 6, id: "pamhc2crops:agaveseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670002", item: { count: 6, id: "pamhc2crops:alfalfaseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670003", item: { count: 6, id: "pamhc2crops:aloeseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670004", item: { count: 6, id: "pamhc2crops:amaranthseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670005", item: { count: 6, id: "pamhc2crops:arrowrootseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670006", item: { count: 6, id: "pamhc2crops:artichokeseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670007", item: { count: 6, id: "pamhc2crops:asparagusseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670008", item: { count: 6, id: "pamhc2crops:barleyseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670009", item: { count: 6, id: "pamhc2crops:barrelcactusseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000A", item: { count: 6, id: "pamhc2crops:beanseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000B", item: { count: 6, id: "pamhc2crops:bellpepperseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000C", item: { count: 6, id: "pamhc2crops:blackberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000D", item: { count: 6, id: "pamhc2crops:blueberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000E", item: { count: 6, id: "pamhc2crops:bokchoyseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067000F", item: { count: 6, id: "pamhc2crops:broccoliseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670010", item: { count: 6, id: "pamhc2crops:brusselsproutseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670011", item: { count: 6, id: "pamhc2crops:cabbageseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670012", item: { count: 6, id: "pamhc2crops:cactusfruitseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670013", item: { count: 6, id: "pamhc2crops:calabashseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670014", item: { count: 6, id: "pamhc2crops:candleberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670015", item: { count: 6, id: "pamhc2crops:canolaseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670016", item: { count: 6, id: "pamhc2crops:cantaloupeseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670017", item: { count: 6, id: "pamhc2crops:cassavaseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670018", item: { count: 6, id: "pamhc2crops:cattailseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670019", item: { count: 6, id: "pamhc2crops:cauliflowerseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001A", item: { count: 6, id: "pamhc2crops:celeryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001B", item: { count: 6, id: "pamhc2crops:chiaseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001C", item: { count: 6, id: "pamhc2crops:chickpeaseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001D", item: { count: 6, id: "pamhc2crops:chilipepperseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001E", item: { count: 6, id: "pamhc2crops:cloudberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067001F", item: { count: 6, id: "pamhc2crops:coffeebeanseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670020", item: { count: 6, id: "pamhc2crops:cornseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670021", item: { count: 6, id: "pamhc2crops:cottonseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670022", item: { count: 6, id: "pamhc2crops:cranberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670023", item: { count: 6, id: "pamhc2crops:cucumberseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670024", item: { count: 6, id: "pamhc2crops:eggplantseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670025", item: { count: 6, id: "pamhc2crops:elderberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670026", item: { count: 6, id: "pamhc2crops:flaxseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670027", item: { count: 6, id: "pamhc2crops:garlicseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670028", item: { count: 6, id: "pamhc2crops:gingerseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670029", item: { count: 6, id: "pamhc2crops:grapeseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002A", item: { count: 6, id: "pamhc2crops:greengrapeseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002B", item: { count: 6, id: "pamhc2crops:guaranaseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002C", item: { count: 6, id: "pamhc2crops:huckleberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002D", item: { count: 6, id: "pamhc2crops:jicamaseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002E", item: { count: 6, id: "pamhc2crops:juniperberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067002F", item: { count: 6, id: "pamhc2crops:juteseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670030", item: { count: 6, id: "pamhc2crops:kaleseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670031", item: { count: 6, id: "pamhc2crops:kenafseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670032", item: { count: 6, id: "pamhc2crops:kiwiseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670033", item: { count: 6, id: "pamhc2crops:kohlrabiseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670034", item: { count: 6, id: "pamhc2crops:leekseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670035", item: { count: 6, id: "pamhc2crops:lentilseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670036", item: { count: 6, id: "pamhc2crops:lettuceseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670037", item: { count: 6, id: "pamhc2crops:lotusseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670038", item: { count: 6, id: "pamhc2crops:milletseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670039", item: { count: 6, id: "pamhc2crops:mulberryseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003A", item: { count: 6, id: "pamhc2crops:mustardseedsseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003B", item: { count: 6, id: "pamhc2crops:nettlesseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003C", item: { count: 6, id: "pamhc2crops:nopalesseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003D", item: { count: 6, id: "pamhc2crops:oatsseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003E", item: { count: 6, id: "pamhc2crops:okraseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067003F", item: { count: 6, id: "pamhc2crops:onionseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670040", item: { count: 6, id: "pamhc2crops:papyrusseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670041", item: { count: 6, id: "pamhc2crops:parsnipseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670042", item: { count: 6, id: "pamhc2crops:peanutseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670043", item: { count: 6, id: "pamhc2crops:peasseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670044", item: { count: 6, id: "pamhc2crops:pineappleseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670045", item: { count: 6, id: "pamhc2crops:quinoaseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670046", item: { count: 6, id: "pamhc2crops:radishseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670047", item: { count: 6, id: "pamhc2crops:raspberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670048", item: { count: 6, id: "pamhc2crops:rhubarbseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670049", item: { count: 6, id: "pamhc2crops:riceseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004A", item: { count: 6, id: "pamhc2crops:rutabagaseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004B", item: { count: 6, id: "pamhc2crops:ryeseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004C", item: { count: 6, id: "pamhc2crops:scallionseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004D", item: { count: 6, id: "pamhc2crops:sesameseedsseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004E", item: { count: 6, id: "pamhc2crops:sisalseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067004F", item: { count: 6, id: "pamhc2crops:sorghumseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670050", item: { count: 6, id: "pamhc2crops:soybeanseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670051", item: { count: 6, id: "pamhc2crops:spiceleafseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670052", item: { count: 6, id: "pamhc2crops:spinachseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670053", item: { count: 6, id: "pamhc2crops:strawberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670054", item: { count: 6, id: "pamhc2crops:sunchokeseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670055", item: { count: 6, id: "pamhc2crops:sweetpotatoseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670056", item: { count: 6, id: "pamhc2crops:taroseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670057", item: { count: 6, id: "pamhc2crops:tealeafseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670058", item: { count: 6, id: "pamhc2crops:tomatilloseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670059", item: { count: 6, id: "pamhc2crops:tomatoseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005A", item: { count: 6, id: "pamhc2crops:truffleseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005B", item: { count: 6, id: "pamhc2crops:turnipseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005C", item: { count: 6, id: "pamhc2crops:waterchestnutseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005D", item: { count: 6, id: "pamhc2crops:whitemushroomseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005E", item: { count: 6, id: "pamhc2crops:wintersquashseeditem" }, weight: 1.0f }
+		{ id: "7A0000000067005F", item: { count: 6, id: "pamhc2crops:wolfberryseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670060", item: { count: 6, id: "pamhc2crops:yuccaseeditem" }, weight: 1.0f }
+		{ id: "7A00000000670061", item: { count: 6, id: "pamhc2crops:zucchiniseeditem" }, weight: 1.0f }
+	]
+	title: "Saquinho da horta"
+}

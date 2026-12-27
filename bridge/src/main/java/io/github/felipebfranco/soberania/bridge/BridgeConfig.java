@@ -158,6 +158,21 @@ public final class BridgeConfig {
     public static final ModConfigSpec.IntValue VOID_FLIGHT = BUILDER
         .comment("Por quantos segundos quem se adaptou ao vazio voa para sair dele. O tempo volta quando pisa em chão firme.")
         .defineInRange("adaptabilidade.voo_no_vazio_segundos", 30, 0, 600);
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_BARRED = BUILDER
+        .comment("Grimório do Destino: habilidades únicas que ele nunca sorteia. Tire uma daqui e ela volta ao sorteio.")
+        .defineListAllowEmpty("destino.fora_do_sorteio", List.of("soberania:domador_das_sombras", "tensuramoreskills:adaptability"), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_EXTRAS = BUILDER
+        .comment("Habilidades a mais no sorteio, além da lista startingSkills de config/tensura/reincarnation_config.toml, que é a mesma da reencarnação.")
+        .defineListAllowEmpty("destino.a_mais_no_sorteio", List.of(), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.BooleanValue FATE_CHARGES = BUILDER
+        .comment("Grimório do Destino cobra a Energia da Alma do Mysticism, como aprender uma única do jeito normal. Se faltar energia, o livro não é gasto e diz quanto falta.")
+        .define("destino.cobra_energia_da_alma", false);
+
+    public static final ModConfigSpec.BooleanValue FATE_NEWS = BUILDER
+        .comment("Conta no chat, para todos, qual habilidade o Grimório do Destino deu. Desligado, só quem abriu fica sabendo.")
+        .define("destino.anuncia_no_chat", true);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

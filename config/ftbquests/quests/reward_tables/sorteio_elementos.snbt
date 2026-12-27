@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "tensura:elemental_essence"
+	}
+	id: "7A000000004D0000"
+	loot_size: 1
+	order_index: 86
+	rewards: [
+		{ id: "7A000000004D0001", item: { count: 8, id: "tensura:earth_elemental_shard" }, weight: 2.0f }
+		{ id: "7A000000004D0002", item: { count: 8, id: "tensura:fire_elemental_shard" }, weight: 2.0f }
+		{ id: "7A000000004D0003", item: { count: 8, id: "tensura:space_elemental_shard" }, weight: 2.0f }
+		{ id: "7A000000004D0004", item: { count: 8, id: "tensura:water_elemental_shard" }, weight: 2.0f }
+		{ id: "7A000000004D0005", item: { count: 8, id: "tensura:wind_elemental_shard" }, weight: 2.0f }
+		{ id: "7A000000004D0006", item: { count: 4, id: "tensura:elemental_essence" }, weight: 4.0f }
+		{ id: "7A000000004D0007", item: { count: 1, id: "tensura:element_core_empty" }, weight: 3.0f }
+	]
+	title: "Fragmentos dos cinco elementos"
+}

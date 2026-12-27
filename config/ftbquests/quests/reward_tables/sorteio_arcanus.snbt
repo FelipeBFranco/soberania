@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "forbidden_arcanus:arcane_crystal"
+	}
+	id: "7A000000003C0000"
+	loot_size: 1
+	order_index: 69
+	rewards: [
+		{ id: "7A000000003C0001", item: { count: 8, id: "forbidden_arcanus:deorum_ingot" }, weight: 9.0f }
+		{ id: "7A000000003C0002", item: { count: 12, id: "forbidden_arcanus:arcane_crystal" }, weight: 9.0f }
+		{ id: "7A000000003C0003", item: { count: 4, id: "forbidden_arcanus:mundabitur_dust" }, weight: 7.0f }
+		{ id: "7A000000003C0004", item: { count: 4, id: "forbidden_arcanus:rune" }, weight: 6.0f }
+		{ id: "7A000000003C0005", item: { count: 6, id: "forbidden_arcanus:obsidiansteel_ingot" }, weight: 6.0f }
+		{ id: "7A000000003C0006", item: { count: 2, id: "forbidden_arcanus:stellarite_piece" }, weight: 4.0f }
+		{ id: "7A000000003C0007", item: { count: 2, id: "forbidden_arcanus:dragon_scale" }, weight: 5.0f }
+		{ id: "7A000000003C0008", item: { count: 1, id: "forbidden_arcanus:dark_nether_star" }, weight: 3.0f }
+		{ id: "7A000000003C0009", item: { count: 4, id: "forbidden_arcanus:ferrognetic_mixture" }, weight: 4.0f }
+		{ id: "7A000000003C000A", item: { count: 1, id: "forbidden_arcanus:enchanted_soul" }, weight: 4.0f }
+		{ id: "7A000000003C000B", item: { count: 1, id: "forbidden_arcanus:eternal_stella" }, weight: 1.0f }
+		{ id: "7A000000003C000C", item: { count: 1, id: "forbidden_arcanus:obsidian_skull" }, weight: 4.0f }
+		{ id: "7A000000003C000D", item: { count: 1, id: "forbidden_arcanus:quantum_catcher" }, weight: 2.0f }
+	]
+	title: "Estojo proibido"
+}

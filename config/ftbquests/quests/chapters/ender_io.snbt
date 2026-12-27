@@ -43,11 +43,11 @@
 				{
 					id: "4500000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4500000003001002"
-					item: { count: 1, id: "minecraft:flint_and_steel" }
+					item: { count: 16, id: "enderio:grains_of_infinity" }
 					type: "item"
 				}
 			]
@@ -78,11 +78,11 @@
 				{
 					id: "4500000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4500000003002002"
-					item: { count: 64, id: "minecraft:coal" }
+					item: { count: 8, id: "enderio:basic_capacitor" }
 					type: "item"
 				}
 			]
@@ -116,17 +116,17 @@
 				{
 					id: "4500000003003001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4500000003003002"
-					item: { count: 16, id: "minecraft:gold_ingot" }
+					item: { count: 4, id: "enderio:void_chassis" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4500000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628191232L
 					type: "random"
 				}
 			]
@@ -156,11 +156,11 @@
 				{
 					id: "4500000003004001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4500000003004002"
-					item: { count: 16, id: "minecraft:obsidian" }
+					item: { count: 16, id: "enderio:dark_steel_ingot" }
 					type: "item"
 				}
 			]
@@ -189,11 +189,11 @@
 				{
 					id: "4500000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4500000003005002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 16, id: "enderio:redstone_alloy_ingot" }
 					type: "item"
 				}
 			]
@@ -228,17 +228,17 @@
 				{
 					id: "4500000003006001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4500000003006002"
-					item: { count: 8, id: "minecraft:glowstone" }
+					item: { count: 8, id: "enderio:basic_capacitor" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4500000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628191232L
 					type: "random"
 				}
 			]
@@ -272,11 +272,11 @@
 				{
 					id: "4500000003007001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4500000003007002"
-					item: { count: 32, id: "minecraft:raw_iron" }
+					item: { count: 6, id: "enderio:end_steel_ingot" }
 					type: "item"
 				}
 			]
@@ -305,11 +305,11 @@
 				{
 					id: "4500000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4500000003008002"
-					item: { count: 32, id: "minecraft:gravel" }
+					item: { count: 32, id: "enderio:conduit_binder" }
 					type: "item"
 				}
 			]
@@ -342,11 +342,11 @@
 				{
 					id: "4500000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4500000003009002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 8, id: "enderio:conduit_facade" }
 					type: "item"
 				}
 			]
@@ -386,11 +386,11 @@
 				{
 					id: "450000000300A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "450000000300A002"
-					item: { count: 8, id: "minecraft:redstone_block" }
+					item: { count: 2, id: "enderio:basic_capacitor_bank" }
 					type: "item"
 				}
 			]
@@ -421,11 +421,11 @@
 				{
 					id: "450000000300B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "450000000300B002"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "enderio:travel_anchor" }
 					type: "item"
 				}
 			]
@@ -456,17 +456,17 @@
 				{
 					id: "450000000300C001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "450000000300C002"
-					item: { count: 16, id: "minecraft:ender_pearl" }
+					item: { count: 3, id: "enderio:double_layer_capacitor" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "450000000300C003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628256768L
 					type: "random"
 				}
 			]
@@ -497,11 +497,11 @@
 				{
 					id: "450000000300D001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "450000000300D002"
-					item: { count: 32, id: "minecraft:soul_sand" }
+					item: { count: 8, id: "enderio:soularium_ingot" }
 					type: "item"
 				}
 			]
@@ -535,11 +535,11 @@
 				{
 					id: "450000000300E001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "450000000300E002"
-					item: { count: 8, id: "minecraft:glass_bottle" }
+					item: { count: 8, id: "enderio:soul_vial" }
 					type: "item"
 				}
 			]
@@ -570,17 +570,17 @@
 				{
 					id: "450000000300F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "450000000300F002"
-					item: { count: 32, id: "minecraft:rotten_flesh" }
+					item: { count: 2, id: "enderio:ensouled_chassis" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "450000000300F003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628191232L
 					type: "random"
 				}
 			]
@@ -613,17 +613,17 @@
 				{
 					id: "4500000003010001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4500000003010002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 1, id: "enderio:octadic_capacitor" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4500000003010003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628256768L
 					type: "random"
 				}
 			]
@@ -658,11 +658,11 @@
 				{
 					id: "4500000003011001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4500000003011002"
-					item: { count: 64, id: "minecraft:torch" }
+					item: { count: 2, id: "enderio:ensouled_chassis" }
 					type: "item"
 				}
 			]
@@ -690,17 +690,17 @@
 				{
 					id: "4500000003012001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4500000003012002"
-					item: { count: 32, id: "minecraft:bone" }
+					item: { count: 2, id: "enderio:ender_crystal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4500000003012003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628256768L
 					type: "random"
 				}
 			]
@@ -732,17 +732,17 @@
 				{
 					id: "4500000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4500000003013002"
-					item: { count: 8, id: "minecraft:bone_block" }
+					item: { count: 1, id: "enderio:octadic_capacitor" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4500000003013003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628256768L
 					type: "random"
 				}
 			]
@@ -775,11 +775,11 @@
 				{
 					id: "4500000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4500000003014002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 32, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 			]
@@ -812,11 +812,11 @@
 				{
 					id: "4500000003015001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4500000003015002"
-					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					item: { count: 6, id: "minecraft:lapis_block" }
 					type: "item"
 				}
 			]
@@ -849,12 +849,13 @@
 				{
 					id: "4500000003016001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4500000003016002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
-					type: "item"
+					table_id: 8791026472628191232L
+					type: "random"
 				}
 			]
 			shape: "diamond"

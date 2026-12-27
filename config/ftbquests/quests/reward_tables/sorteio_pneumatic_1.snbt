@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "pneumaticcraft:ingot_iron_compressed"
+	}
+	id: "7A00000000200000"
+	loot_size: 1
+	order_index: 41
+	rewards: [
+		{ id: "7A00000000200001", item: { count: 32, id: "pneumaticcraft:ingot_iron_compressed" }, weight: 10.0f }
+		{ id: "7A00000000200002", item: { count: 32, id: "pneumaticcraft:plastic" }, weight: 8.0f }
+		{ id: "7A00000000200003", item: { count: 6, id: "pneumaticcraft:transistor" }, weight: 7.0f }
+		{ id: "7A00000000200004", item: { count: 6, id: "pneumaticcraft:capacitor" }, weight: 7.0f }
+		{ id: "7A00000000200005", item: { count: 8, id: "pneumaticcraft:advanced_pressure_tube" }, weight: 6.0f }
+		{ id: "7A00000000200006", item: { count: 2, id: "pneumaticcraft:air_canister" }, weight: 5.0f }
+		{ id: "7A00000000200007", item: { count: 1, id: "pneumaticcraft:reinforced_air_canister" }, weight: 4.0f }
+		{ id: "7A00000000200008", item: { count: 3, id: "pneumaticcraft:pneumatic_cylinder" }, weight: 6.0f }
+		{ id: "7A00000000200009", item: { count: 6, id: "pneumaticcraft:turbine_blade" }, weight: 5.0f }
+		{ id: "7A0000000020000A", item: { count: 2, id: "pneumaticcraft:empty_pcb" }, weight: 5.0f }
+		{ id: "7A0000000020000B", item: { count: 4, id: "pneumaticcraft:upgrade_matrix" }, weight: 5.0f }
+	]
+	title: "Caixa sob pressão"
+}

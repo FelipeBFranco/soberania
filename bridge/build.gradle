@@ -168,7 +168,7 @@ publishing {
 
  'shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest',
  'client.EmperorModelTest', 'npc.SayingsTest', 'capital.barrier.BarrierTest', 'client.HexCellsTest', 'client.DissolveTest',
- 'client.QuestPageTest', 'loot.ChestCleanerTest', 'capital.CapitalRepairTest', 'adaptability.AdaptabilityRulesTest'].each { name ->
+ 'client.QuestPageTest', 'loot.ChestCleanerTest', 'capital.CapitalRepairTest', 'adaptability.AdaptabilityRulesTest', 'fate.FateDrawTest'].each { name ->
     var run = tasks.register("run${name.substring(name.lastIndexOf('.') + 1)}", JavaExec) {
         group = 'verification'
         classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath

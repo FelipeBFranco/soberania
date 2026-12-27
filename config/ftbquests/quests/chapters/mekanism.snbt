@@ -41,11 +41,11 @@
 				{
 					id: "4400000003001001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4400000003001002"
-					item: { count: 16, id: "mekanism:ingot_osmium" }
+					item: { count: 24, id: "mekanism:ingot_osmium" }
 					type: "item"
 				}
 			]
@@ -77,11 +77,11 @@
 				{
 					id: "4400000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4400000003002002"
-					item: { count: 8, id: "minecraft:coal_block" }
+					item: { count: 16, id: "mekanism:enriched_redstone" }
 					type: "item"
 				}
 			]
@@ -116,11 +116,11 @@
 				{
 					id: "4400000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4400000003003002"
-					item: { count: 64, id: "minecraft:redstone" }
+					item: { count: 24, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 			]
@@ -155,11 +155,11 @@
 				{
 					id: "4400000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4400000003004002"
-					item: { count: 16, id: "mekanism:basic_universal_cable" }
+					item: { count: 32, id: "mekanism:basic_universal_cable" }
 					type: "item"
 				}
 			]
@@ -190,17 +190,17 @@
 				{
 					id: "4400000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4400000003005002"
-					item: { count: 16, id: "mekanism:alloy_infused" }
+					item: { count: 2, id: "mekanism:basic_tier_installer" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628912128L
 					type: "random"
 				}
 			]
@@ -232,12 +232,13 @@
 				{
 					id: "4400000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4400000003006002"
-					item: { count: 32, id: "minecraft:glass" }
-					type: "item"
+					table_id: 8791026472629043200L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -275,11 +276,11 @@
 				{
 					id: "4400000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4400000003007002"
-					item: { count: 8, id: "minecraft:chest" }
+					item: { count: 6, id: "mekanism:cardboard_box" }
 					type: "item"
 				}
 			]
@@ -312,11 +313,11 @@
 				{
 					id: "4400000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4400000003008002"
-					item: { count: 64, id: "minecraft:oak_log" }
+					item: { count: 48, id: "mekanism:bio_fuel" }
 					type: "item"
 				}
 			]
@@ -347,17 +348,17 @@
 				{
 					id: "4400000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4400000003009002"
-					item: { count: 4, id: "minecraft:raw_iron_block" }
+					item: { count: 3, id: "mekanism:energy_tablet" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003009003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628912128L
 					type: "random"
 				}
 			]
@@ -397,11 +398,11 @@
 				{
 					id: "440000000300A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "440000000300A002"
-					item: { count: 16, id: "mekanism:basic_pressurized_tube" }
+					item: { count: 2, id: "mekanism:basic_chemical_tank" }
 					type: "item"
 				}
 			]
@@ -431,17 +432,17 @@
 				{
 					id: "440000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "440000000300B002"
-					item: { count: 2, id: "minecraft:raw_gold_block" }
+					item: { count: 1, id: "mekanism:advanced_tier_installer" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "440000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629043200L
 					type: "random"
 				}
 			]
@@ -469,17 +470,17 @@
 				{
 					id: "440000000300C001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "440000000300C002"
-					item: { count: 4, id: "minecraft:raw_gold_block" }
+					item: { count: 8, id: "mekanism:advanced_control_circuit" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "440000000300C003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -513,17 +514,17 @@
 				{
 					id: "440000000300D001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "440000000300D002"
-					item: { count: 16, id: "minecraft:raw_iron_block" }
+					item: { count: 2, id: "mekanism:elite_tier_installer" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "440000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -564,11 +565,11 @@
 				{
 					id: "440000000300E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "440000000300E002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 16, id: "mekanism:enriched_diamond" }
 					type: "item"
 				}
 			]
@@ -602,17 +603,17 @@
 				{
 					id: "440000000300F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "440000000300F002"
-					item: { count: 32, id: "minecraft:obsidian" }
+					item: { count: 16, id: "mekanism:enriched_refined_obsidian" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "440000000300F003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628912128L
 					type: "random"
 				}
 			]
@@ -646,17 +647,17 @@
 				{
 					id: "4400000003010001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4400000003010002"
-					item: { count: 8, id: "minecraft:diamond" }
+					item: { count: 1, id: "mekanism:ultimate_tier_installer" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003010003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -694,11 +695,11 @@
 				{
 					id: "4400000003011001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4400000003011002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "mekanism:energy_tablet" }
 					type: "item"
 				}
 			]
@@ -729,17 +730,17 @@
 				{
 					id: "4400000003012001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4400000003012002"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 1, id: "mekanism:teleportation_core" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003012003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -779,11 +780,11 @@
 				{
 					id: "4400000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4400000003013002"
-					item: { count: 32, id: "minecraft:firework_rocket" }
+					item: { count: 1, id: "mekanism:scuba_tank" }
 					type: "item"
 				}
 			]
@@ -818,17 +819,17 @@
 				{
 					id: "4400000003014001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4400000003014002"
-					item: { count: 1, id: "minecraft:ender_chest" }
+					item: { count: 1, id: "mekanism:qio_drive_hyper_dense" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003014003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -871,17 +872,17 @@
 				{
 					id: "4400000003015001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4400000003015002"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: { count: 4, id: "mekanismgenerators:fission_reactor_port" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003015003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -926,11 +927,11 @@
 				{
 					id: "4400000003016001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4400000003016002"
-					item: { count: 4, id: "mekanism:radioactive_waste_barrel" }
+					item: { count: 1, id: "mekanism:hazmat_gown" }
 					type: "item"
 				}
 			]
@@ -965,17 +966,17 @@
 				{
 					id: "4400000003017001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4400000003017002"
-					item: { count: 16, id: "minecraft:copper_block" }
+					item: { count: 7, id: "mekanismgenerators:electromagnetic_coil" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003017003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -1018,17 +1019,17 @@
 				{
 					id: "4400000003018001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4400000003018002"
-					item: { count: 32, id: "minecraft:glowstone" }
+					item: { count: 4, id: "mekanism:pellet_polonium" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003018003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]
@@ -1060,18 +1061,23 @@
 				{
 					id: "4400000003019001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "4400000003019002"
-					item: { count: 4, id: "minecraft:netherite_scrap" }
+					item: { count: 4, id: "mekanism:module_energy_unit" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4400000003019003"
-					table_id: 720575940379279604L
+					table_id: 8791026472629108736L
 					type: "random"
+				}
+				{
+					id: "4400000003019004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"
@@ -1110,17 +1116,17 @@
 				{
 					id: "440000000301A001"
 					type: "xp"
-					xp: 500
+					xp: 1000
 				}
 				{
 					id: "440000000301A002"
-					item: { count: 1, id: "minecraft:nether_star" }
+					item: { count: 2, id: "mekanism:pellet_antimatter" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "440000000301A003"
-					table_id: 720575940379279604L
+					table_id: 8791026472628977664L
 					type: "random"
 				}
 			]

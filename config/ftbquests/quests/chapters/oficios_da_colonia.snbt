@@ -61,11 +61,11 @@
 				{
 					id: "2400000003001001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003001002"
-					item: { count: 16, id: "minecraft:bread" }
+					item: { count: 1, id: "minecolonies:colonymap" }
 					type: "item"
 				}
 			]
@@ -105,11 +105,11 @@
 				{
 					id: "2400000003002001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003002002"
-					item: { count: 32, id: "minecraft:oak_fence" }
+					item: { count: 32, id: "minecolonies:blockconstructiontape" }
 					type: "item"
 				}
 			]
@@ -142,11 +142,11 @@
 				{
 					id: "2400000003003001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003003002"
-					item: { count: 32, id: "minecraft:oak_log" }
+					item: { count: 64, id: "minecraft:oak_log" }
 					type: "item"
 				}
 			]
@@ -185,11 +185,11 @@
 				{
 					id: "2400000003004001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003004002"
-					item: { count: 8, id: "create:andesite_alloy" }
+					item: { count: 8, id: "minecolonies:blockwaypoint" }
 					type: "item"
 				}
 			]
@@ -219,11 +219,11 @@
 				{
 					id: "2400000003005001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003005002"
-					item: { count: 64, id: "minecraft:gravel" }
+					item: { count: 128, id: "minecraft:stone_bricks" }
 					type: "item"
 				}
 			]
@@ -254,11 +254,11 @@
 				{
 					id: "2400000003006001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003006002"
-					item: { count: 64, id: "minecraft:stone" }
+					item: { count: 16, id: "minecraft:lantern" }
 					type: "item"
 				}
 			]
@@ -289,11 +289,11 @@
 				{
 					id: "2400000003007001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003007002"
-					item: { count: 32, id: "minecraft:stone_brick_stairs" }
+					item: { count: 4, id: "minecolonies:scroll_tp" }
 					type: "item"
 				}
 			]
@@ -324,11 +324,11 @@
 				{
 					id: "2400000003008001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003008002"
-					item: { count: 32, id: "minecraft:torch" }
+					item: { count: 32, id: "minecraft:lantern" }
 					type: "item"
 				}
 			]
@@ -359,11 +359,11 @@
 				{
 					id: "2400000003009001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003009002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 2, id: "minecolonies:scroll_guard_help" }
 					type: "item"
 				}
 			]
@@ -399,11 +399,11 @@
 				{
 					id: "240000000300A001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "240000000300A002"
-					item: { count: 64, id: "minecraft:oak_planks" }
+					item: { count: 2, id: "minecolonies:scroll_highlight" }
 					type: "item"
 				}
 			]
@@ -434,11 +434,11 @@
 				{
 					id: "240000000300B001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "240000000300B002"
-					item: { count: 32, id: "minecraft:glass" }
+					item: { count: 1, id: "minecolonies:build_goggles" }
 					type: "item"
 				}
 			]
@@ -471,11 +471,11 @@
 				{
 					id: "240000000300C001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "240000000300C002"
-					item: { count: 32, id: "minecraft:coal" }
+					item: { count: 4, id: "minecraft:coal_block" }
 					type: "item"
 				}
 			]
@@ -509,16 +509,16 @@
 				{
 					id: "240000000300D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "240000000300D002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 128, id: "minecraft:stone_bricks" }
 					type: "item"
 				}
 				{
 					id: "240000000300D003"
-					item: { count: 1, id: "minecolonies:blockhutbuilder" }
+					item: { count: 1, id: "minecolonies:assistanthammer_iron" }
 					type: "item"
 				}
 			]
@@ -559,11 +559,11 @@
 				{
 					id: "240000000300E001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "240000000300E002"
-					item: { count: 16, id: "minecraft:ladder" }
+					item: { count: 3, id: "minecolonies:scroll_highlight" }
 					type: "item"
 				}
 			]
@@ -597,11 +597,11 @@
 				{
 					id: "240000000300F001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "240000000300F002"
-					item: { count: 2, id: "minecraft:white_bed" }
+					item: { count: 4, id: "minecraft:white_bed" }
 					type: "item"
 				}
 			]
@@ -638,11 +638,11 @@
 				{
 					id: "2400000003010001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003010002"
-					item: { count: 16, id: "minecraft:paper" }
+					item: { count: 16, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 			]
@@ -675,11 +675,11 @@
 				{
 					id: "2400000003011001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003011002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 64, id: "minecraft:cooked_beef" }
 					type: "item"
 				}
 			]
@@ -713,16 +713,16 @@
 				{
 					id: "2400000003012001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003012002"
-					item: { count: 16, id: "minecraft:baked_potato" }
+					item: { count: 12, id: "minecolonies:steak_dinner" }
 					type: "item"
 				}
 				{
 					id: "2400000003012003"
-					item: { count: 16, id: "minecraft:cooked_cod" }
+					item: { count: 12, id: "minecolonies:stew_trencher" }
 					type: "item"
 				}
 			]
@@ -753,16 +753,16 @@
 				{
 					id: "2400000003013001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003013002"
-					item: { count: 16, id: "minecraft:bowl" }
+					item: { count: 16, id: "minecolonies:cheese_pizza" }
 					type: "item"
 				}
 				{
 					id: "2400000003013003"
-					item: { count: 16, id: "minecraft:carrot" }
+					item: { count: 32, id: "minecolonies:durum" }
 					type: "item"
 				}
 			]
@@ -797,16 +797,16 @@
 				{
 					id: "2400000003014001"
 					type: "xp"
-					xp: 75
-				}
-				{
-					id: "2400000003014002"
-					item: { count: 16, id: "minecraft:kelp" }
-					type: "item"
+					xp: 150
 				}
 				{
 					id: "2400000003014003"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "2400000003014002"
+					item: { count: 4, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -837,11 +837,11 @@
 				{
 					id: "2400000003015001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003015002"
-					item: { count: 32, id: "minecraft:paper" }
+					item: { count: 12, id: "minecraft:bookshelf" }
 					type: "item"
 				}
 			]
@@ -875,11 +875,11 @@
 				{
 					id: "2400000003016001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2400000003016002"
-					item: { count: 1, id: "minecraft:cake" }
+					item: { count: 4, id: "minecraft:cake" }
 					type: "item"
 				}
 			]
@@ -913,16 +913,16 @@
 				{
 					id: "2400000003017001"
 					type: "xp"
-					xp: 75
-				}
-				{
-					id: "2400000003017002"
-					item: { count: 32, id: "minecraft:ladder" }
-					type: "item"
+					xp: 150
 				}
 				{
 					id: "2400000003017003"
-					item: { count: 32, id: "minecraft:torch" }
+					item: { count: 2, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+				{
+					id: "2400000003017002"
+					item: { count: 64, id: "minecraft:ladder" }
 					type: "item"
 				}
 			]
@@ -957,11 +957,11 @@
 				{
 					id: "2400000003018001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003018002"
-					item: { count: 32, id: "minecraft:bone_meal" }
+					item: { count: 32, id: "minecolonies:compost" }
 					type: "item"
 				}
 			]
@@ -995,11 +995,11 @@
 				{
 					id: "2400000003019001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003019002"
-					item: { count: 16, id: "minecraft:cooked_cod" }
+					item: { count: 1, id: "aquaculture:iron_fishing_rod" }
 					type: "item"
 				}
 			]
@@ -1030,16 +1030,16 @@
 				{
 					id: "240000000301A001"
 					type: "xp"
-					xp: 50
-				}
-				{
-					id: "240000000301A002"
-					item: { count: 2, id: "minecraft:lead" }
-					type: "item"
+					xp: 100
 				}
 				{
 					id: "240000000301A003"
-					item: { count: 32, id: "minecraft:wheat" }
+					item: { count: 16, id: "minecraft:hay_block" }
+					type: "item"
+				}
+				{
+					id: "240000000301A002"
+					item: { count: 4, id: "minecraft:lead" }
 					type: "item"
 				}
 			]
@@ -1075,16 +1075,16 @@
 				{
 					id: "240000000301B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "240000000301B002"
-					item: { count: 16, id: "minecraft:leather" }
+					item: { count: 32, id: "minecraft:hay_block" }
 					type: "item"
 				}
 				{
 					id: "240000000301B003"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 8, id: "minecolonies:large_milk_bottle" }
 					type: "item"
 				}
 			]
@@ -1120,11 +1120,11 @@
 				{
 					id: "240000000301C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "240000000301C002"
-					item: { count: 16, id: "minecolonies:compost" }
+					item: { count: 64, id: "minecolonies:compost" }
 					type: "item"
 				}
 			]
@@ -1159,11 +1159,11 @@
 				{
 					id: "240000000301D001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "240000000301D002"
-					item: { count: 6, id: "minecraft:book" }
+					item: { count: 3, id: "minecolonies:ancienttome" }
 					type: "item"
 				}
 			]
@@ -1197,11 +1197,11 @@
 				{
 					id: "240000000301E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "240000000301E002"
-					item: { count: 64, id: "minecraft:oak_log" }
+					item: { count: 128, id: "minecraft:oak_log" }
 					type: "item"
 				}
 			]
@@ -1237,11 +1237,11 @@
 				{
 					id: "240000000301F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "240000000301F002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 128, id: "minecraft:stone_bricks" }
 					type: "item"
 				}
 			]
@@ -1277,11 +1277,11 @@
 				{
 					id: "2400000003020001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003020002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 6, id: "minecraft:iron_block" }
 					type: "item"
 				}
 			]
@@ -1312,17 +1312,17 @@
 				{
 					id: "2400000003021001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003021002"
-					item: { count: 16, id: "create:andesite_alloy" }
+					item: { count: 8, id: "minecraft:iron_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2400000003021003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634286080L
 					type: "random"
 				}
 			]
@@ -1360,11 +1360,11 @@
 				{
 					id: "2400000003022001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003022002"
-					item: { count: 32, id: "minecraft:coal" }
+					item: { count: 6, id: "minecraft:raw_iron_block" }
 					type: "item"
 				}
 			]
@@ -1399,11 +1399,11 @@
 				{
 					id: "2400000003023001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003023002"
-					item: { count: 64, id: "minecraft:wheat" }
+					item: { count: 48, id: "minecolonies:durum" }
 					type: "item"
 				}
 			]
@@ -1434,16 +1434,16 @@
 				{
 					id: "2400000003024001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2400000003024002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 4, id: "minecraft:hopper" }
 					type: "item"
 				}
 				{
 					id: "2400000003024003"
-					item: { count: 16, id: "create:andesite_alloy" }
+					item: { count: 4, id: "minecraft:redstone_block" }
 					type: "item"
 				}
 			]
@@ -1478,16 +1478,16 @@
 				{
 					id: "2400000003025001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003025002"
-					item: { count: 1, id: "minecraft:leather_boots" }
+					item: { count: 1, id: "minecraft:saddle" }
 					type: "item"
 				}
 				{
 					id: "2400000003025003"
-					item: { count: 16, id: "minecraft:sugar" }
+					item: { count: 6, id: "minecolonies:blockminecoloniesrack" }
 					type: "item"
 				}
 			]
@@ -1521,11 +1521,11 @@
 				{
 					id: "2400000003026001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003026002"
-					item: { count: 4, id: "minecraft:chest" }
+					item: { count: 6, id: "minecolonies:blockminecoloniesrack" }
 					type: "item"
 				}
 			]
@@ -1558,11 +1558,11 @@
 				{
 					id: "2400000003027001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003027002"
-					item: { count: 16, id: "create:andesite_alloy" }
+					item: { count: 2, id: "minecolonies:scroll_area_tp" }
 					type: "item"
 				}
 			]
@@ -1596,11 +1596,11 @@
 				{
 					id: "2400000003028001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003028002"
-					item: { count: 2, id: "functionalstorage:oak_1" }
+					item: { count: 12, id: "minecolonies:blockminecoloniesrack" }
 					type: "item"
 				}
 			]
@@ -1635,16 +1635,16 @@
 				{
 					id: "2400000003029001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003029002"
-					item: { count: 32, id: "minecraft:paper" }
+					item: { count: 24, id: "minecraft:bookshelf" }
 					type: "item"
 				}
 				{
 					id: "2400000003029003"
-					item: { count: 16, id: "minecraft:lapis_lazuli" }
+					item: { count: 2, id: "minecolonies:ancienttome" }
 					type: "item"
 				}
 			]
@@ -1678,11 +1678,11 @@
 				{
 					id: "240000000302A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "240000000302A002"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
+					item: { count: 6, id: "minecraft:lapis_block" }
 					type: "item"
 				}
 			]
@@ -1715,11 +1715,11 @@
 				{
 					id: "240000000302B001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "240000000302B002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 32, id: "ars_nouveau:source_gem" }
 					type: "item"
 				}
 			]
@@ -1754,16 +1754,16 @@
 				{
 					id: "240000000302C001"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "240000000302C002"
-					item: { count: 8, id: "minecraft:nether_wart" }
-					type: "item"
+					xp: 200
 				}
 				{
 					id: "240000000302C003"
-					item: { count: 16, id: "minecraft:glass_bottle" }
+					item: { count: 32, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					id: "240000000302C002"
+					item: { count: 32, id: "minecraft:nether_wart" }
 					type: "item"
 				}
 			]
@@ -1800,16 +1800,16 @@
 				{
 					id: "240000000302D001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "240000000302D002"
-					item: { count: 64, id: "minecraft:arrow" }
+					item: { count: 3, id: "minecolonies:scroll_guard_help" }
 					type: "item"
 				}
 				{
 					id: "240000000302D003"
-					item: { count: 1, id: "minecraft:shield" }
+					item: { count: 2, id: "minecraft:shield" }
 					type: "item"
 				}
 			]
@@ -1842,16 +1842,16 @@
 				{
 					id: "240000000302E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "240000000302E002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 6, id: "minecolonies:scroll_buff" }
 					type: "item"
 				}
 				{
 					id: "240000000302E003"
-					item: { count: 6, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 6, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -1887,11 +1887,11 @@
 				{
 					id: "240000000302F001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "240000000302F002"
-					item: { count: 32, id: "minecraft:iron_ingot" }
+					item: { count: 8, id: "minecraft:iron_block" }
 					type: "item"
 				}
 			]
@@ -1925,17 +1925,17 @@
 				{
 					id: "2400000003030001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003030002"
-					item: { count: 32, id: "minecraft:cooked_beef" }
+					item: { count: 6, id: "minecolonies:scroll_buff" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2400000003030003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634220544L
 					type: "random"
 				}
 			]
@@ -1970,11 +1970,11 @@
 				{
 					id: "2400000003031001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003031002"
-					item: { count: 64, id: "minecraft:stone_brick_wall" }
+					item: { count: 192, id: "minecraft:stone_bricks" }
 					type: "item"
 				}
 			]
@@ -2006,11 +2006,11 @@
 				{
 					id: "2400000003032001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003032002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 6, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -2043,7 +2043,7 @@
 				{
 					id: "2400000003033001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					existence: "MAX_EP"
@@ -2053,7 +2053,7 @@
 				}
 				{
 					id: "2400000003033003"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 1, id: "soberania:selo_de_vassalagem" }
 					type: "item"
 				}
 			]
@@ -2089,11 +2089,11 @@
 				{
 					id: "2400000003034001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2400000003034002"
-					item: { count: 32, id: "minecraft:bread" }
+					item: { count: 4, id: "minecolonies:scroll_buff" }
 					type: "item"
 				}
 			]
@@ -2127,16 +2127,16 @@
 				{
 					id: "2400000003035001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003035002"
-					item: { count: 64, id: "minecraft:glass" }
+					item: { count: 1, id: "tensura:gold_coin" }
 					type: "item"
 				}
 				{
 					id: "2400000003035003"
-					item: { count: 16, id: "create:andesite_alloy" }
+					item: { count: 8, id: "minecolonies:scroll_tp" }
 					type: "item"
 				}
 			]
@@ -2171,17 +2171,17 @@
 				{
 					id: "2400000003036001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003036002"
-					item: { count: 32, id: "minecraft:cooked_beef" }
+					item: { count: 2, id: "tensura:gold_coin" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2400000003036003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634220544L
 					type: "random"
 				}
 			]
@@ -2217,11 +2217,11 @@
 				{
 					id: "2400000003037001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2400000003037002"
-					item: { count: 4, id: "minecraft:white_bed" }
+					item: { count: 4, id: "minecolonies:scroll_area_tp" }
 					type: "item"
 				}
 			]
@@ -2254,17 +2254,17 @@
 				{
 					id: "2400000003038001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003038002"
-					item: { count: 8, id: "ars_nouveau:source_gem" }
+					item: { count: 4, id: "tensura:gold_coin" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2400000003038003"
-					table_id: 720575940379279602L
+					table_id: 8791026472634286080L
 					type: "random"
 				}
 			]
@@ -2300,16 +2300,16 @@
 				{
 					id: "2400000003039001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "2400000003039002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 3, id: "tensura:gold_coin" }
 					type: "item"
 				}
 				{
 					id: "2400000003039003"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 6, id: "minecolonies:scroll_area_tp" }
 					type: "item"
 				}
 			]
@@ -2343,17 +2343,22 @@
 				{
 					id: "240000000303A001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					existence: "MAX_EP"
 					id: "240000000303A002"
 					type: "tensura_ftb:existence_value"
-					value: 100
+					value: 200
 				}
 				{
 					id: "240000000303A003"
-					item: { count: 32, id: "create:andesite_alloy" }
+					item: { count: 8, id: "tensura:gold_coin" }
+					type: "item"
+				}
+				{
+					id: "240000000303A004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
 					type: "item"
 				}
 			]

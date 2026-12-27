@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "mekanism:basic_control_circuit"
+	}
+	id: "7A000000001A0000"
+	loot_size: 1
+	order_index: 35
+	rewards: [
+		{ id: "7A000000001A0001", item: { count: 16, id: "mekanism:alloy_infused" }, weight: 10.0f }
+		{ id: "7A000000001A0002", item: { count: 8, id: "mekanism:basic_control_circuit" }, weight: 10.0f }
+		{ id: "7A000000001A0003", item: { count: 3, id: "mekanism:advanced_control_circuit" }, weight: 7.0f }
+		{ id: "7A000000001A0004", item: { count: 24, id: "mekanism:ingot_osmium" }, weight: 7.0f }
+		{ id: "7A000000001A0005", item: { count: 24, id: "mekanism:ingot_steel" }, weight: 7.0f }
+		{ id: "7A000000001A0006", item: { count: 16, id: "mekanism:enriched_redstone" }, weight: 6.0f }
+		{ id: "7A000000001A0007", item: { count: 1, id: "mekanism:advanced_tier_installer" }, weight: 5.0f }
+		{ id: "7A000000001A0008", item: { count: 3, id: "mekanism:basic_tier_installer" }, weight: 7.0f }
+		{ id: "7A000000001A0009", item: { count: 2, id: "mekanism:energy_tablet" }, weight: 6.0f }
+		{ id: "7A000000001A000A", item: { count: 4, id: "mekanism:steel_casing" }, weight: 6.0f }
+		{ id: "7A000000001A000B", item: { count: 1, id: "mekanism:upgrade_speed" }, weight: 5.0f }
+		{ id: "7A000000001A000C", item: { count: 1, id: "mekanism:configurator" }, weight: 3.0f }
+	]
+	title: "Sucata de Mekanism"
+}

@@ -57,11 +57,11 @@
 				{
 					id: "2200000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "2200000003001002"
-					item: { count: 4, id: "minecraft:item_frame" }
+					item: { count: 2, id: "sophisticatedstorage:basic_tier_upgrade" }
 					type: "item"
 				}
 			]
@@ -94,11 +94,11 @@
 				{
 					id: "2200000003002001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003002002"
-					item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
+					item: { count: 2, id: "sophisticatedbackpacks:upgrade_base" }
 					type: "item"
 				}
 			]
@@ -130,11 +130,11 @@
 				{
 					id: "2200000003003001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003003002"
-					item: { count: 32, id: "minecraft:torch" }
+					item: { count: 1, id: "sophisticatedbackpacks:magnet_upgrade" }
 					type: "item"
 				}
 			]
@@ -164,11 +164,11 @@
 				{
 					id: "2200000003004001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003004002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 1, id: "sophisticatedbackpacks:tool_swapper_upgrade" }
 					type: "item"
 				}
 			]
@@ -198,11 +198,11 @@
 				{
 					id: "2200000003005001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003005002"
-					item: { count: 8, id: "create:andesite_alloy" }
+					item: { count: 1, id: "sophisticatedbackpacks:restock_upgrade" }
 					type: "item"
 				}
 			]
@@ -232,11 +232,11 @@
 				{
 					id: "2200000003006001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003006002"
-					item: { count: 4, id: "ars_nouveau:source_gem" }
+					item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }
 					type: "item"
 				}
 			]
@@ -268,11 +268,11 @@
 				{
 					id: "2200000003007001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003007002"
-					item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+					item: { count: 2, id: "sophisticatedstorage:upgrade_base" }
 					type: "item"
 				}
 			]
@@ -302,11 +302,11 @@
 				{
 					id: "2200000003008001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003008002"
-					item: { count: 8, id: "minecraft:iron_ingot" }
+					item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_2" }
 					type: "item"
 				}
 			]
@@ -336,12 +336,13 @@
 				{
 					id: "2200000003009001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2200000003009002"
-					item: { count: 1, id: "waystones:warp_stone" }
-					type: "item"
+					table_id: 8791026472627273728L
+					type: "random"
 				}
 			]
 			subtitle: "Frágil, este lado para cima"
@@ -374,7 +375,7 @@
 				{
 					id: "220000000300A001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 			]
 			subtitle: "A arrumação mais barata do reino"
@@ -406,11 +407,11 @@
 				{
 					id: "220000000300B001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "220000000300B002"
-					item: { count: 4, id: "minecraft:item_frame" }
+					item: { count: 1, id: "sophisticatedstorage:basic_to_copper_tier_upgrade" }
 					type: "item"
 				}
 			]
@@ -442,11 +443,11 @@
 				{
 					id: "220000000300C001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000300C002"
-					item: { count: 16, id: "minecraft:oak_log" }
+					item: { count: 2, id: "functionalstorage:oak_2" }
 					type: "item"
 				}
 			]
@@ -476,11 +477,11 @@
 				{
 					id: "220000000300D001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000300D002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 4, id: "functionalstorage:oak_4" }
 					type: "item"
 				}
 			]
@@ -511,11 +512,11 @@
 				{
 					id: "220000000300E001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000300E002"
-					item: { count: 16, id: "minecraft:copper_ingot" }
+					item: { count: 3, id: "functionalstorage:copper_upgrade" }
 					type: "item"
 				}
 			]
@@ -545,11 +546,11 @@
 				{
 					id: "220000000300F001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "220000000300F002"
-					item: { count: 4, id: "create:cogwheel" }
+					item: { count: 1, id: "functionalstorage:gold_upgrade" }
 					type: "item"
 				}
 			]
@@ -581,12 +582,12 @@
 				{
 					id: "2200000003010001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2200000003010002"
-					table_id: 720575940379279601L
+					table_id: 8791026472627404800L
 					type: "random"
 				}
 			]
@@ -618,12 +619,13 @@
 				{
 					id: "2200000003011001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2200000003011002"
-					item: { count: 1, id: "minecolonies:blockhutstonemason" }
-					type: "item"
+					table_id: 8791026472627470336L
+					type: "choice"
 				}
 			]
 			subtitle: "Gaveta, controlador. Controlador, gaveta."
@@ -660,11 +662,11 @@
 				{
 					id: "2200000003012001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003012002"
-					item: { count: 8, id: "toms_storage:trim" }
+					item: { count: 2, id: "toms_storage:inventory_cable_connector" }
 					type: "item"
 				}
 			]
@@ -696,12 +698,12 @@
 				{
 					id: "2200000003013001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					exclude_from_claim_all: true
 					id: "2200000003013002"
-					table_id: 720575940379279601L
+					table_id: 8791026472627339264L
 					type: "random"
 				}
 			]
@@ -733,11 +735,11 @@
 				{
 					id: "2200000003014001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003014002"
-					item: { count: 8, id: "minecraft:quartz" }
+					item: { count: 1, id: "toms_storage:inventory_interface" }
 					type: "item"
 				}
 			]
@@ -774,11 +776,11 @@
 				{
 					id: "2200000003015001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003015002"
-					item: { count: 2, id: "create:andesite_funnel" }
+					item: { count: 2, id: "toms_storage:item_filter" }
 					type: "item"
 				}
 			]
@@ -808,11 +810,11 @@
 				{
 					id: "2200000003016001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003016002"
-					item: { count: 2, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "toms_storage:level_emitter" }
 					type: "item"
 				}
 			]
@@ -844,11 +846,11 @@
 				{
 					id: "2200000003017001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2200000003017002"
-					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 1, id: "toms_storage:filing_cabinet" }
 					type: "item"
 				}
 			]
@@ -883,11 +885,11 @@
 				{
 					id: "2200000003018001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003018002"
-					item: { count: 2, id: "create:belt_connector" }
+					item: { count: 16, id: "pipez:item_pipe" }
 					type: "item"
 				}
 			]
@@ -920,11 +922,11 @@
 				{
 					id: "2200000003019001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003019002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 6, id: "minecraft:hopper" }
 					type: "item"
 				}
 			]
@@ -959,11 +961,11 @@
 				{
 					id: "220000000301A001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000301A002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "pipez:improved_upgrade" }
 					type: "item"
 				}
 			]
@@ -994,11 +996,11 @@
 				{
 					id: "220000000301B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "220000000301B002"
-					item: { count: 1, id: "minecolonies:blockhutsmeltery" }
+					item: { count: 2, id: "pipez:advanced_upgrade" }
 					type: "item"
 				}
 			]
@@ -1028,11 +1030,11 @@
 				{
 					id: "220000000301C001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000301C002"
-					item: { count: 2, id: "minecraft:bucket" }
+					item: { count: 24, id: "pipez:fluid_pipe" }
 					type: "item"
 				}
 			]
@@ -1063,11 +1065,11 @@
 				{
 					id: "220000000301D001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000301D002"
-					item: { count: 2, id: "minecraft:redstone_block" }
+					item: { count: 24, id: "pipez:energy_pipe" }
 					type: "item"
 				}
 			]
@@ -1101,11 +1103,11 @@
 				{
 					id: "220000000301E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "220000000301E002"
-					item: { count: 8, id: "minecraft:lapis_lazuli" }
+					item: { count: 2, id: "enderstorage:ender_tank" }
 					type: "item"
 				}
 			]
@@ -1143,11 +1145,11 @@
 				{
 					id: "220000000301F001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000301F002"
-					item: { count: 4, id: "minecraft:oak_sign" }
+					item: { count: 4, id: "minecraft:diamond" }
 					type: "item"
 				}
 			]
@@ -1177,11 +1179,11 @@
 				{
 					id: "2200000003020001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003020002"
-					item: { count: 2, id: "waystones:warp_scroll" }
+					item: { count: 1, id: "waystones:warp_stone" }
 					type: "item"
 				}
 			]
@@ -1214,11 +1216,11 @@
 				{
 					id: "2200000003021001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003021002"
-					item: { count: 4, id: "modularrouters:blank_module" }
+					item: { count: 6, id: "modularrouters:blank_module" }
 					type: "item"
 				}
 			]
@@ -1250,11 +1252,11 @@
 				{
 					id: "2200000003022001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "2200000003022002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 2, id: "modularrouters:speed_upgrade" }
 					type: "item"
 				}
 			]
@@ -1284,11 +1286,11 @@
 				{
 					id: "2200000003023001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003023002"
-					item: { count: 2, id: "create:chute" }
+					item: { count: 1, id: "modularrouters:sender_module_2" }
 					type: "item"
 				}
 			]
@@ -1323,11 +1325,11 @@
 				{
 					id: "2200000003024001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "2200000003024002"
-					item: { count: 1, id: "minecraft:hopper" }
+					item: { count: 2, id: "modularrouters:range_up_augment" }
 					type: "item"
 				}
 			]
@@ -1357,12 +1359,13 @@
 				{
 					id: "2200000003025001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2200000003025002"
-					item: { count: 1, id: "minecolonies:blockhutcrusher" }
-					type: "item"
+					table_id: 8791026472627535872L
+					type: "random"
 				}
 			]
 			subtitle: "Ela não reclama do turno"
@@ -1399,7 +1402,7 @@
 				{
 					id: "2200000003026001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 			]
 			subtitle: "Talvez não"
@@ -1432,11 +1435,11 @@
 				{
 					id: "2200000003027001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003027002"
-					item: { count: 16, id: "minecraft:quartz" }
+					item: { count: 4, id: "laserio:overclocker_card" }
 					type: "item"
 				}
 			]
@@ -1484,11 +1487,11 @@
 				{
 					id: "2200000003028001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "2200000003028002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 2, id: "xnet:advanced_connector_blue" }
 					type: "item"
 				}
 			]
@@ -1536,11 +1539,11 @@
 				{
 					id: "2200000003029001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003029002"
-					item: { count: 2, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "logisticsnetworks:iron_upgrade" }
 					type: "item"
 				}
 			]
@@ -1579,11 +1582,11 @@
 				{
 					id: "220000000302A001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "220000000302A002"
-					item: { count: 8, id: "minecraft:leather" }
+					item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
 					type: "item"
 				}
 			]
@@ -1619,11 +1622,11 @@
 				{
 					id: "220000000302B001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "220000000302B002"
-					item: { count: 4, id: "minecraft:emerald" }
+					item: { count: 6, id: "minecolonies:blockminecoloniesrack" }
 					type: "item"
 				}
 			]
@@ -1656,12 +1659,13 @@
 				{
 					id: "220000000302C001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
+					exclude_from_claim_all: true
 					id: "220000000302C002"
-					item: { count: 16, id: "minecraft:bread" }
-					type: "item"
+					table_id: 8791026472627273728L
+					type: "random"
 				}
 			]
 			subtitle: "O reino pede antes de faltar"
@@ -1692,12 +1696,12 @@
 				{
 					id: "220000000302D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
 					id: "220000000302D002"
-					table_id: 720575940379279602L
+					table_id: 8791026472627273728L
 					type: "random"
 				}
 			]
@@ -1734,11 +1738,11 @@
 				{
 					id: "220000000302E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "220000000302E002"
-					item: { count: 1, id: "minecolonies:blockhutsawmill" }
+					item: { count: 2, id: "sophisticatedstorage:storage_link" }
 					type: "item"
 				}
 			]
@@ -1781,7 +1785,7 @@
 				{
 					id: "220000000302F001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 			]
 			shape: "hexagon"
@@ -1816,11 +1820,11 @@
 				{
 					id: "2200000003030001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003030002"
-					item: { count: 16, id: "minecraft:quartz" }
+					item: { count: 32, id: "ae2:certus_quartz_crystal" }
 					type: "item"
 				}
 			]
@@ -1854,11 +1858,11 @@
 				{
 					id: "2200000003031001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2200000003031002"
-					item: { count: 1, id: "minecolonies:blockhutminer" }
+					item: { count: 16, id: "refinedstorage:silicon" }
 					type: "item"
 				}
 			]

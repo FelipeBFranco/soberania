@@ -41,11 +41,11 @@
 				{
 					id: "4E00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4E00000003001002"
-					item: { count: 16, id: "minecraft:oak_log" }
+					item: { count: 8, id: "silentgear:template_board" }
 					type: "item"
 				}
 			]
@@ -87,11 +87,11 @@
 				{
 					id: "4E00000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4E00000003002002"
-					item: { count: 32, id: "minecraft:paper" }
+					item: { count: 12, id: "silentgear:blueprint_paper" }
 					type: "item"
 				}
 			]
@@ -129,17 +129,17 @@
 				{
 					id: "4E00000003003001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4E00000003003002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 8, id: "silentgear:blueprint_paper" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629501952L
 					type: "random"
 				}
 			]
@@ -174,12 +174,13 @@
 				{
 					id: "4E00000003004001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E00000003004002"
-					item: { count: 2, id: "minecraft:iron_block" }
-					type: "item"
+					table_id: 8791026472629501952L
+					type: "random"
 				}
 			]
 			subtitle: "Martelo, escavadeira e serra"
@@ -211,12 +212,13 @@
 				{
 					id: "4E00000003005001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E00000003005002"
-					item: { count: 8, id: "minecraft:iron_ingot" }
-					type: "item"
+					table_id: 8791026472629501952L
+					type: "random"
 				}
 			]
 			subtitle: "Quebrou, mas ainda gosta de você"
@@ -249,17 +251,17 @@
 				{
 					id: "4E00000003006001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4E00000003006002"
-					item: { count: 8, id: "minecraft:blaze_powder" }
+					item: { count: 8, id: "silentgear:crimson_iron_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629501952L
 					type: "random"
 				}
 			]
@@ -308,12 +310,13 @@
 				{
 					id: "4E00000003007001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E00000003007002"
-					item: { count: 32, id: "minecraft:glowstone_dust" }
-					type: "item"
+					table_id: 8791026472629501952L
+					type: "random"
 				}
 			]
 			subtitle: "Este lingote tirou nota máxima"
@@ -347,12 +350,13 @@
 				{
 					id: "4E00000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E00000003008002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
-					type: "item"
+					table_id: 8791026472629501952L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -386,17 +390,17 @@
 				{
 					id: "4E00000003009001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4E00000003009002"
-					item: { count: 8, id: "minecraft:ender_pearl" }
+					item: { count: 8, id: "silentgear:azure_silver_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629501952L
 					type: "random"
 				}
 			]
@@ -438,12 +442,13 @@
 				{
 					id: "4E0000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E0000000300A002"
-					item: { count: 8, id: "minecraft:emerald" }
-					type: "item"
+					table_id: 8791026472629567488L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -479,11 +484,11 @@
 				{
 					id: "4E0000000300B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4E0000000300B002"
-					item: { count: 16, id: "minecraft:clay" }
+					item: { count: 32, id: "productivemetalworks:fire_brick" }
 					type: "item"
 				}
 			]
@@ -514,7 +519,7 @@
 				{
 					id: "4E0000000300C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4E0000000300C002"
@@ -524,7 +529,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "4E0000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629501952L
 					type: "random"
 				}
 			]
@@ -572,11 +577,11 @@
 				{
 					id: "4E0000000300D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4E0000000300D002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 1, id: "productivemetalworks:gear_cast" }
 					type: "item"
 				}
 			]
@@ -621,11 +626,11 @@
 				{
 					id: "4E0000000300E001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4E0000000300E002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 12, id: "productivemetalworks:meat_ingot" }
 					type: "item"
 				}
 			]
@@ -660,11 +665,11 @@
 				{
 					id: "4E0000000300F001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4E0000000300F002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 1, id: "constructionstick:template_angel" }
 					type: "item"
 				}
 			]
@@ -696,17 +701,17 @@
 				{
 					id: "4E00000003010001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4E00000003010002"
-					item: { count: 32, id: "minecraft:redstone" }
+					item: { count: 4, id: "silentgear:bort" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003010003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629501952L
 					type: "random"
 				}
 			]
@@ -745,17 +750,17 @@
 				{
 					id: "4E00000003011001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4E00000003011002"
-					item: { count: 3, id: "minecraft:diamond" }
+					item: { count: 1, id: "mininggadgets:upgrade_efficiency_2" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003011003"
-					table_id: 720575940379279601L
+					table_id: 8791026472629633024L
 					type: "random"
 				}
 			]
@@ -793,17 +798,17 @@
 				{
 					id: "4E00000003012001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4E00000003012002"
-					item: { count: 8, id: "minecraft:feather" }
+					item: { count: 1, id: "ironjetpacks:elite_coil" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4E00000003012003"
-					table_id: 720575940379279602L
+					table_id: 8791026472629633024L
 					type: "random"
 				}
 			]

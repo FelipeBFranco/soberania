@@ -25,7 +25,7 @@ texto = [
 ]
 depende = ["era1:porta"]
 tarefas = ["avanco tensura:better_smelter"]
-premios = ["xp 100", "item tensura:magic_ore_shard 16", "trouxa"]
+premios = ["xp 200", "item tensura:magic_ore_shard 24", "sorteio tensura_1"]
 icone = "tensura:kiln"
 
 [[q]]
@@ -40,7 +40,7 @@ texto = [
 ]
 depende = ["fornalha"]
 tarefas = ["avanco tensura:magic_ore"]
-premios = ["xp 30", "item minecraft:torch 32"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 6"]
 
 [[q]]
 nome = "magipedra_inferior"
@@ -56,7 +56,7 @@ texto = [
 ]
 depende = ["minerio"]
 tarefas = ["avanco tensura:low_magisteel"]
-premios = ["xp 50", "item minecraft:raw_iron 32"]
+premios = ["xp 100", "item tensura:magic_ore_shard 32"]
 
 [[q]]
 nome = "magipedra_superior"
@@ -70,7 +70,7 @@ texto = [
 ]
 depende = ["magipedra_inferior"]
 tarefas = ["avanco tensura:high_magisteel"]
-premios = ["xp 75", "item tensura:magic_ore_shard 24"]
+premios = ["xp 150", "item tensura:low_magisteel_ingot 12"]
 
 [[q]]
 nome = "magipedra_pura"
@@ -85,7 +85,7 @@ texto = [
 ]
 depende = ["magipedra_superior"]
 tarefas = ["avanco tensura:pure_magisteel"]
-premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
+premios = ["xp 250", "item tensura:high_magisteel_ingot 12", "sorteio tensura_2"]
 
 [[q]]
 nome = "prata"
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["fornalha"]
 tarefas = ["avanco tensura:acquire_silverware"]
-premios = ["xp 30", "item minecraft:bucket"]
+premios = ["xp 60", "item tensura:silver_ingot 16"]
 
 [[q]]
 nome = "mithril"
@@ -111,7 +111,7 @@ texto = [
 ]
 depende = ["prata", "magipedra_superior"]
 tarefas = ["avanco tensura:mithril"]
-premios = ["xp 75", "item tensura:silver_ingot 8"]
+premios = ["xp 150", "item tensura:mithril_ingot 3"]
 
 [[q]]
 nome = "forno_mithril"
@@ -125,7 +125,7 @@ texto = [
 ]
 depende = ["mithril"]
 tarefas = ["avanco tensura:even_better_smelter"]
-premios = ["xp 75", "item minecraft:coal_block 8"]
+premios = ["xp 150", "item tensura:high_quality_magic_crystal 6"]
 
 [[q]]
 nome = "oricalco"
@@ -137,7 +137,7 @@ texto = [
 ]
 depende = ["forno_mithril"]
 tarefas = ["avanco tensura:orichalcum"]
-premios = ["xp 75", "item minecraft:gold_ingot 16"]
+premios = ["xp 150", "item tensura:orichalcum_ingot 3"]
 
 [[q]]
 nome = "forno_oricalco"
@@ -151,7 +151,7 @@ texto = [
 ]
 depende = ["oricalco"]
 tarefas = ["avanco tensura:best_smelter"]
-premios = ["xp 100", "item minecraft:lava_bucket", "trouxa"]
+premios = ["xp 200", "item tensura:pure_magisteel_ingot 4", "sorteio tensura_3"]
 
 # ── A bancada ──
 [[q]]
@@ -166,7 +166,7 @@ texto = [
 ]
 depende = ["fornalha"]
 tarefas = ["item tensura:smithing_bench"]
-premios = ["xp 30", "item minecraft:paper 16"]
+premios = ["xp 60", "item tensura:great_sword_schematic"]
 
 [[q]]
 nome = "esquema"
@@ -180,7 +180,7 @@ texto = [
 ]
 depende = ["bancada"]
 tarefas = ["avanco tensura:start_smithing"]
-premios = ["xp 40", "item minecraft:iron_ingot 16"]
+premios = ["xp 80", "item tensura:low_magisteel_ingot 8"]
 
 [[q]]
 nome = "pedra_magica"
@@ -194,7 +194,7 @@ texto = [
 ]
 depende = ["esquema", "magipedra_inferior"]
 tarefas = ["item tensura:magic_stone 2"]
-premios = ["xp 40", "item tensura:low_quality_magic_crystal 8"]
+premios = ["xp 80", "item tensura:low_magisteel_ingot 6"]
 
 [[q]]
 nome = "arma_que_come"
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["esquema", "magipedra_superior"]
 tarefas = ["item tensura:high_magisteel_long_sword"]
-premios = ["xp 60", "item tensura:medium_quality_magic_crystal 4"]
+premios = ["xp 120", "item tensura:element_core_empty 2"]
 
 [[q]]
 nome = "adamantita"
@@ -226,7 +226,7 @@ texto = [
 ]
 depende = ["arma_que_come", "magipedra_pura"]
 tarefas = ["avanco tensura:adamantite"]
-premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "bolsa"]
+premios = ["xp 300", "item tensura:adamantite_ingot 2", "sorteio tensura_3"]
 opcional = true
 icone = "tensura:adamantite_long_sword"
 
@@ -242,7 +242,7 @@ texto = [
 ]
 depende = ["arma_que_come"]
 tarefas = ["avanco tensura:master_smith"]
-premios = ["xp 150", "item minecraft:anvil", "bolsa"]
+premios = ["xp 300", "item tensura:pure_magisteel_ingot 8", "sorteio tensura_3"]
 opcional = true
 
 # ── O que o metal faz pelo reino ──
@@ -261,7 +261,7 @@ texto = [
 ]
 depende = ["magipedra_pura"]
 tarefas = ["avanco tensura:no_no_square"]
-premios = ["xp 125", "item minecraft:stone_bricks 64", "bolsa"]
+premios = ["xp 250", "item tensura:high_quality_magic_crystal_block", "sorteio tensura_2"]
 icone = "tensura:stone_bricks_magic_engine"
 
 [[q]]
@@ -276,7 +276,7 @@ texto = [
 ]
 depende = ["magipedra_pura", "bancada"]
 tarefas = ["avanco tensura:monster_rider"]
-premios = ["xp 60", "item minecraft:lead 4"]
+premios = ["xp 120", "item tensura:monster_leather_b 8"]
 
 [[q]]
 nome = "nucleo"
@@ -292,7 +292,7 @@ texto = [
 ]
 depende = ["pedra_magica"]
 tarefas = ["item tensura:element_core_empty"]
-premios = ["xp 50", "item tensura:medium_quality_magic_crystal 4"]
+premios = ["xp 100", "opcoes nucleos"]
 
 [[q]]
 nome = "infinito"
@@ -304,7 +304,7 @@ texto = [
 ]
 depende = ["nucleo"]
 tarefas = ["avanco tensura:infinity_cores"]
-premios = ["xp 125", "bolsa"]
+premios = ["xp 250", "sorteio tensura_4"]
 opcional = true
 
 [[q]]
@@ -317,5 +317,5 @@ texto = [
 ]
 depende = ["pedra_magica"]
 tarefas = ["avanco tensura:believe_to_fly"]
-premios = ["xp 60", "item minecraft:feather 16"]
+premios = ["xp 120", "item tensura:monster_leather_a 6"]
 opcional = true

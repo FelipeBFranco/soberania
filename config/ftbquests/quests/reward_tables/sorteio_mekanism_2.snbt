@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "mekanism:ultimate_control_circuit"
+	}
+	id: "7A000000001B0000"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{ id: "7A000000001B0001", item: { count: 12, id: "mekanism:alloy_reinforced" }, weight: 10.0f }
+		{ id: "7A000000001B0002", item: { count: 6, id: "mekanism:alloy_atomic" }, weight: 7.0f }
+		{ id: "7A000000001B0003", item: { count: 4, id: "mekanism:elite_control_circuit" }, weight: 8.0f }
+		{ id: "7A000000001B0004", item: { count: 2, id: "mekanism:ultimate_control_circuit" }, weight: 5.0f }
+		{ id: "7A000000001B0005", item: { count: 1, id: "mekanism:elite_tier_installer" }, weight: 6.0f }
+		{ id: "7A000000001B0006", item: { count: 1, id: "mekanism:ultimate_tier_installer" }, weight: 3.0f }
+		{ id: "7A000000001B0007", item: { count: 3, id: "mekanism:upgrade_speed" }, weight: 6.0f }
+		{ id: "7A000000001B0008", item: { count: 3, id: "mekanism:upgrade_energy" }, weight: 6.0f }
+		{ id: "7A000000001B0009", item: { count: 8, id: "mekanism:ingot_refined_obsidian" }, weight: 6.0f }
+		{ id: "7A000000001B000A", item: { count: 1, id: "mekanism:teleportation_core" }, weight: 4.0f }
+		{ id: "7A000000001B000B", item: { count: 1, id: "mekanism:elite_energy_cube" }, weight: 4.0f }
+		{ id: "7A000000001B000C", item: { count: 2, id: "mekanism:pellet_polonium" }, weight: 3.0f }
+	]
+	title: "Cofre de Mekanism"
+}

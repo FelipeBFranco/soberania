@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "modularrouters:modular_router"
+	}
+	id: "7A00000000050000"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ id: "7A00000000050001", item: { count: 4, id: "modularrouters:speed_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000050002", item: { count: 3, id: "modularrouters:stack_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000050003", item: { count: 2, id: "modularrouters:sender_module_2" }, weight: 7.0f }
+		{ id: "7A00000000050004", item: { count: 1, id: "modularrouters:sender_module_3" }, weight: 3.0f }
+		{ id: "7A00000000050005", item: { count: 1, id: "modularrouters:distributor_module" }, weight: 6.0f }
+		{ id: "7A00000000050006", item: { count: 1, id: "modularrouters:extruder_module_2" }, weight: 4.0f }
+		{ id: "7A00000000050007", item: { count: 1, id: "modularrouters:fluid_module" }, weight: 5.0f }
+		{ id: "7A00000000050008", item: { count: 2, id: "modularrouters:energy_upgrade" }, weight: 4.0f }
+		{ id: "7A00000000050009", item: { count: 1, id: "modularrouters:xp_vacuum_augment" }, weight: 4.0f }
+		{ id: "7A0000000005000A", item: { count: 3, id: "modularrouters:range_up_augment" }, weight: 6.0f }
+	]
+	title: "Peças de roteador"
+}

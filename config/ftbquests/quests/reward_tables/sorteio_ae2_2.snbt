@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "ae2:cell_component_256k"
+	}
+	id: "7A00000000290000"
+	loot_size: 1
+	order_index: 50
+	rewards: [
+		{ id: "7A00000000290001", item: { count: 3, id: "ae2:cell_component_64k" }, weight: 8.0f }
+		{ id: "7A00000000290002", item: { count: 1, id: "ae2:cell_component_256k" }, weight: 6.0f }
+		{ id: "7A00000000290003", item: { count: 1, id: "ae2:256k_crafting_storage" }, weight: 4.0f }
+		{ id: "7A00000000290004", item: { count: 6, id: "ae2:crafting_accelerator" }, weight: 6.0f }
+		{ id: "7A00000000290005", item: { count: 1, id: "ae2:singularity" }, weight: 4.0f }
+		{ id: "7A00000000290006", item: { count: 4, id: "ae2:quantum_ring" }, weight: 4.0f }
+		{ id: "7A00000000290007", item: { count: 16, id: "ae2:wireless_booster" }, weight: 5.0f }
+		{ id: "7A00000000290008", item: { count: 6, id: "ae2:molecular_assembler" }, weight: 6.0f }
+		{ id: "7A00000000290009", item: { count: 6, id: "ae2:pattern_provider" }, weight: 6.0f }
+		{ id: "7A0000000029000A", item: { count: 8, id: "ae2:speed_card" }, weight: 6.0f }
+	]
+	title: "Gaveta funda da rede ME"
+}

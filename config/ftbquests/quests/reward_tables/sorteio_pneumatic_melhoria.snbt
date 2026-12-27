@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "pneumaticcraft:upgrade_matrix"
+	}
+	id: "7A00000000220000"
+	loot_size: 1
+	order_index: 43
+	rewards: [
+		{ id: "7A00000000220001", item: { count: 5, id: "pneumaticcraft:speed_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000220002", item: { count: 6, id: "pneumaticcraft:volume_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000220003", item: { count: 4, id: "pneumaticcraft:range_upgrade" }, weight: 7.0f }
+		{ id: "7A00000000220004", item: { count: 2, id: "pneumaticcraft:dispenser_upgrade" }, weight: 5.0f }
+		{ id: "7A00000000220005", item: { count: 3, id: "pneumaticcraft:item_life_upgrade" }, weight: 4.0f }
+		{ id: "7A00000000220006", item: { count: 1, id: "pneumaticcraft:magnet_upgrade" }, weight: 5.0f }
+		{ id: "7A00000000220007", item: { count: 1, id: "pneumaticcraft:entity_tracker_upgrade" }, weight: 5.0f }
+		{ id: "7A00000000220008", item: { count: 1, id: "pneumaticcraft:block_tracker_upgrade" }, weight: 5.0f }
+		{ id: "7A00000000220009", item: { count: 3, id: "pneumaticcraft:charging_upgrade" }, weight: 5.0f }
+		{ id: "7A0000000022000A", item: { count: 2, id: "pneumaticcraft:armor_upgrade" }, weight: 5.0f }
+		{ id: "7A0000000022000B", item: { count: 1, id: "pneumaticcraft:jet_boots_upgrade_1" }, weight: 4.0f }
+		{ id: "7A0000000022000C", item: { count: 1, id: "pneumaticcraft:security_upgrade" }, weight: 4.0f }
+		{ id: "7A0000000022000D", item: { count: 1, id: "pneumaticcraft:night_vision_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000022000E", item: { count: 1, id: "pneumaticcraft:minigun_upgrade" }, weight: 3.0f }
+	]
+	title: "Melhorias pneumáticas"
+}

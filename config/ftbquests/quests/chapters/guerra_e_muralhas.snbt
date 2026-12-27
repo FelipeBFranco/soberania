@@ -38,17 +38,17 @@
 				{
 					id: "5000000003001001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5000000003001002"
-					item: { count: 64, id: "minecraft:arrow" }
+					item: { count: 4, id: "minecolonies:scroll_guard_help" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5000000003001003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634220544L
 					type: "random"
 				}
 			]
@@ -79,11 +79,11 @@
 				{
 					id: "5000000003002001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5000000003002002"
-					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					item: { count: 3, id: "minecolonies:ancienttome" }
 					type: "item"
 				}
 			]
@@ -116,11 +116,11 @@
 				{
 					id: "5000000003003001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5000000003003002"
-					item: { count: 4, id: "minecraft:iron_block" }
+					item: { count: 6, id: "minecolonies:scroll_guard_help" }
 					type: "item"
 				}
 			]
@@ -153,17 +153,17 @@
 				{
 					id: "5000000003004001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "5000000003004002"
-					item: { count: 4, id: "minecraft:shield" }
+					item: { count: 6, id: "tensura:high_magisteel_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5000000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634286080L
 					type: "random"
 				}
 			]
@@ -196,17 +196,17 @@
 				{
 					id: "5000000003005001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "5000000003005002"
-					item: { count: 128, id: "minecraft:arrow" }
+					item: { count: 64, id: "minecraft:spectral_arrow" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5000000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634286080L
 					type: "random"
 				}
 			]
@@ -239,17 +239,17 @@
 				{
 					id: "5000000003006001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "5000000003006002"
-					item: { count: 1, id: "minecraft:diamond_block" }
+					item: { count: 12, id: "minecolonies:ancienttome" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5000000003006003"
-					table_id: 720575940379279604L
+					table_id: 8791026472634351616L
 					type: "random"
 				}
 			]
@@ -282,11 +282,11 @@
 				{
 					id: "5000000003007001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5000000003007002"
-					item: { count: 64, id: "minecraft:stone_bricks" }
+					item: { count: 1, id: "securitycraft:universal_block_modifier" }
 					type: "item"
 				}
 			]
@@ -316,11 +316,11 @@
 				{
 					id: "5000000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5000000003008002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 1, id: "securitycraft:keycard_reader" }
 					type: "item"
 				}
 			]
@@ -348,11 +348,11 @@
 				{
 					id: "5000000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5000000003009002"
-					item: { count: 32, id: "minecraft:glass" }
+					item: { count: 3, id: "securitycraft:security_camera" }
 					type: "item"
 				}
 			]
@@ -386,17 +386,17 @@
 				{
 					id: "500000000300A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "500000000300A002"
-					item: { count: 4, id: "minecraft:redstone_block" }
+					item: { count: 1, id: "securitycraft:sentry" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "500000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472630288384L
 					type: "random"
 				}
 			]
@@ -425,11 +425,11 @@
 				{
 					id: "500000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "500000000300B002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 4, id: "mffs:blank_card" }
 					type: "item"
 				}
 			]
@@ -464,17 +464,17 @@
 				{
 					id: "500000000300C001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "500000000300C002"
-					item: { count: 4, id: "minecraft:diamond" }
+					item: { count: 8, id: "mffs:scale_module" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "500000000300C003"
-					table_id: 720575940379279602L
+					table_id: 8791026472630353920L
 					type: "random"
 				}
 			]
@@ -515,11 +515,11 @@
 				{
 					id: "500000000300D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "500000000300D002"
-					item: { count: 32, id: "minecraft:paper" }
+					item: { count: 1, id: "mffs:anti_spawn_module" }
 					type: "item"
 				}
 			]
@@ -556,11 +556,11 @@
 				{
 					id: "500000000300E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "500000000300E002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 4, id: "minecraft:netherite_scrap" }
 					type: "item"
 				}
 			]
@@ -595,17 +595,17 @@
 				{
 					id: "500000000300F001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "500000000300F002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 8, id: "cataclysm:black_steel_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "500000000300F003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632713216L
 					type: "random"
 				}
 			]
@@ -638,17 +638,17 @@
 				{
 					id: "5000000003010001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5000000003010002"
-					item: { count: 16, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "minecraft:netherite_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5000000003010003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632713216L
 					type: "random"
 				}
 			]

@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "immersiveengineering:crate"
+	}
+	id: "7A00000000130000"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{ id: "7A00000000130001", item: { count: 6, id: "immersiveengineering:component_steel" }, weight: 10.0f }
+		{ id: "7A00000000130002", item: { count: 10, id: "immersiveengineering:component_iron" }, weight: 9.0f }
+		{ id: "7A00000000130003", item: { count: 12, id: "immersiveengineering:wirecoil_copper" }, weight: 8.0f }
+		{ id: "7A00000000130004", item: { count: 8, id: "immersiveengineering:wirecoil_electrum" }, weight: 6.0f }
+		{ id: "7A00000000130005", item: { count: 48, id: "immersiveengineering:coal_coke" }, weight: 7.0f }
+		{ id: "7A00000000130006", item: { count: 64, id: "immersiveengineering:treated_wood_horizontal" }, weight: 7.0f }
+		{ id: "7A00000000130007", item: { count: 6, id: "immersiveengineering:light_engineering" }, weight: 7.0f }
+		{ id: "7A00000000130008", item: { count: 4, id: "immersiveengineering:rs_engineering" }, weight: 5.0f }
+		{ id: "7A00000000130009", item: { count: 2, id: "immersiveengineering:capacitor_lv" }, weight: 4.0f }
+		{ id: "7A0000000013000A", item: { count: 1, id: "immersiveengineering:sawblade" }, weight: 3.0f }
+		{ id: "7A0000000013000B", item: { count: 4, id: "immersiveengineering:coil_lv" }, weight: 5.0f }
+	]
+	title: "Caixote da engenharia"
+}

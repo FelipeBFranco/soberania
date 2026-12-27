@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "7A00000000080000"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ id: "7A00000000080001", item: { count: 24, id: "ars_nouveau:source_gem" }, weight: 10.0f }
+		{ id: "7A00000000080002", item: { count: 8, id: "ars_nouveau:blank_parchment" }, weight: 8.0f }
+		{ id: "7A00000000080003", item: { count: 16, id: "ars_nouveau:magebloom_fiber" }, weight: 8.0f }
+		{ id: "7A00000000080004", item: { count: 8, id: "ars_nouveau:experience_gem" }, weight: 8.0f }
+		{ id: "7A00000000080005", item: { count: 2, id: "ars_nouveau:greater_experience_gem" }, weight: 6.0f }
+		{ id: "7A00000000080006", item: { count: 2, id: "ars_nouveau:warp_scroll" }, weight: 6.0f }
+		{ id: "7A00000000080007", item: { count: 1, id: "ars_nouveau:starbuncle_charm" }, weight: 4.0f }
+		{ id: "7A00000000080008", item: { count: 1, id: "ars_nouveau:dull_trinket" }, weight: 4.0f }
+		{ id: "7A00000000080009", item: { count: 1, id: "ars_nouveau:ring_of_potential" }, weight: 4.0f }
+		{ id: "7A0000000008000A", item: { count: 16, id: "ars_nouveau:sourceberry_bush" }, weight: 5.0f }
+		{ id: "7A0000000008000B", item: { count: 2, id: "ars_nouveau:arcane_pedestal" }, weight: 5.0f }
+		{ id: "7A0000000008000C", item: { count: 3, id: "ars_nouveau:spell_parchment" }, weight: 5.0f }
+		{ id: "7A0000000008000D", item: { count: 1, id: "ars_nouveau:potion_flask" }, weight: 4.0f }
+	]
+	title: "Saco de aprendiz"
+}

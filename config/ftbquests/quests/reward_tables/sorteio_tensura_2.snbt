@@ -1,0 +1,26 @@
+{
+	icon: {
+		id: "tensura:high_quality_magic_crystal"
+	}
+	id: "7A000000004A0000"
+	loot_size: 1
+	order_index: 83
+	rewards: [
+		{ id: "7A000000004A0001", item: { count: 6, id: "tensura:high_quality_magic_crystal" }, weight: 10.0f }
+		{ id: "7A000000004A0002", item: { count: 12, id: "tensura:high_magisteel_ingot" }, weight: 8.0f }
+		{ id: "7A000000004A0003", item: { count: 2, id: "tensura:pure_magisteel_ingot" }, weight: 6.0f }
+		{ id: "7A000000004A0004", item: { count: 3, id: "tensura:full_potion" }, weight: 7.0f }
+		{ id: "7A000000004A0005", item: { count: 12, id: "tensura:monster_leather_b" }, weight: 6.0f }
+		{ id: "7A000000004A0006", item: { count: 5, id: "tensura:monster_leather_a" }, weight: 5.0f }
+		{ id: "7A000000004A0007", item: { count: 2, id: "tensura:gold_coin" }, weight: 7.0f }
+		{ id: "7A000000004A0008", item: { count: 6, id: "tensura:elemental_essence" }, weight: 5.0f }
+		{ id: "7A000000004A0009", item: { count: 24, id: "tensura:silver_ingot" }, weight: 4.0f }
+		{ id: "7A000000004A000A", item: { count: 2, id: "tensura:mithril_ingot" }, weight: 4.0f }
+		{ id: "7A000000004A000B", item: { count: 2, id: "tensura:element_core_empty" }, weight: 4.0f }
+		{ id: "7A000000004A000C", item: { count: 4, id: "tensura:high_arcane_potion" }, weight: 5.0f }
+		{ id: "7A000000004A000D", item: { count: 1, id: "tensura:grimoire_c" }, weight: 2.0f }
+		{ id: "7A000000004A000E", item: { count: 48, id: "tensura:magic_ore_shard" }, weight: 4.0f }
+		{ existence: "MAX_EP", icon: { id: "tensura:high_quality_magic_crystal" }, id: "7A000000004A000F", title: "+200 Pontos de Existência", type: "tensura_ftb:existence_value", value: 200, weight: 5.0f }
+	]
+	title: "Baú do capitão"
+}

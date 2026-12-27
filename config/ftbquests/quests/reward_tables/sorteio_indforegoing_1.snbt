@@ -1,0 +1,20 @@
+{
+	icon: {
+		id: "industrialforegoing:latex_bucket"
+	}
+	id: "7A00000000180000"
+	loot_size: 1
+	order_index: 33
+	rewards: [
+		{ id: "7A00000000180001", item: { count: 24, id: "industrialforegoing:plastic" }, weight: 10.0f }
+		{ id: "7A00000000180002", item: { count: 2, id: "industrialforegoing:machine_frame_simple" }, weight: 8.0f }
+		{ id: "7A00000000180003", item: { count: 1, id: "industrialforegoing:range_addon_tier_3" }, weight: 6.0f }
+		{ id: "7A00000000180004", item: { count: 1, id: "industrialforegoing:speed_addon_tier_1" }, weight: 7.0f }
+		{ id: "7A00000000180005", item: { count: 1, id: "industrialforegoing:efficiency_addon_tier_1" }, weight: 6.0f }
+		{ id: "7A00000000180006", item: { count: 3, id: "industrialforegoing:pink_slime_ingot" }, weight: 5.0f }
+		{ id: "7A00000000180007", item: { count: 48, id: "industrialforegoing:fertilizer" }, weight: 5.0f }
+		{ id: "7A00000000180008", item: { count: 4, id: "industrialforegoing:machine_frame_pity" }, weight: 6.0f }
+		{ id: "7A00000000180009", item: { count: 1, id: "industrialforegoing:mob_imprisonment_tool" }, weight: 4.0f }
+	]
+	title: "Frasco de látex"
+}

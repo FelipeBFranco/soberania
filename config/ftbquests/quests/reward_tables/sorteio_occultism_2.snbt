@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "occultism:iesnium_ingot"
+	}
+	id: "7A000000003A0000"
+	loot_size: 1
+	order_index: 67
+	rewards: [
+		{ id: "7A000000003A0001", item: { count: 12, id: "occultism:iesnium_ingot" }, weight: 10.0f }
+		{ id: "7A000000003A0002", item: { count: 2, id: "occultism:afrit_essence" }, weight: 6.0f }
+		{ id: "7A000000003A0003", item: { count: 1, id: "occultism:miner_djinni_ores" }, weight: 5.0f }
+		{ id: "7A000000003A0004", item: { count: 2, id: "occultism:storage_stabilizer_tier1" }, weight: 6.0f }
+		{ id: "7A000000003A0005", item: { count: 1, id: "occultism:storage_stabilizer_tier2" }, weight: 4.0f }
+		{ id: "7A000000003A0006", item: { count: 2, id: "occultism:stable_wormhole" }, weight: 5.0f }
+		{ id: "7A000000003A0007", item: { count: 1, id: "occultism:ender_satchel" }, weight: 4.0f }
+		{ id: "7A000000003A0008", item: { count: 1, id: "occultism:marid_essence" }, weight: 2.0f }
+		{ id: "7A000000003A0009", item: { count: 1, id: "occultism:soul_gem" }, weight: 5.0f }
+		{ id: "7A000000003A000A", item: { count: 1, id: "occultism:dimensional_matrix" }, weight: 3.0f }
+		{ id: "7A000000003A000B", item: { count: 1, id: "occultism:ritual_satchel_t1" }, weight: 3.0f }
+	]
+	title: "Oferenda de Marid"
+}

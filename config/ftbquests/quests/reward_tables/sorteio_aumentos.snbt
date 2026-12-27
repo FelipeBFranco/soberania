@@ -1,0 +1,17 @@
+{
+	icon: {
+		id: "mysticalagriculture:tinkering_table"
+	}
+	id: "7A00000000740000"
+	loot_size: 1
+	order_index: 125
+	rewards: [
+		{ id: "7A00000000740001", item: { count: 1, id: "mysticalagriculture:health_boost_ii_augment" }, weight: 1.0f }
+		{ id: "7A00000000740002", item: { count: 1, id: "mysticalagriculture:haste_ii_augment" }, weight: 1.0f }
+		{ id: "7A00000000740003", item: { count: 1, id: "mysticalagriculture:mining_aoe_i_augment" }, weight: 1.0f }
+		{ id: "7A00000000740004", item: { count: 1, id: "mysticalagriculture:night_vision_augment" }, weight: 1.0f }
+		{ id: "7A00000000740005", item: { count: 1, id: "mysticalagriculture:no_fall_damage_augment" }, weight: 1.0f }
+		{ id: "7A00000000740006", item: { count: 1, id: "mysticalagriculture:fire_resistance_augment" }, weight: 1.0f }
+	]
+	title: "Escolha um aumento"
+}

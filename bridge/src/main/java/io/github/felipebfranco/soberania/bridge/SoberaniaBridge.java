@@ -17,6 +17,8 @@ import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
 import io.github.felipebfranco.soberania.bridge.loot.ChestCleaner;
 import io.github.felipebfranco.soberania.bridge.dungeon.DungeonStrength;
+import io.github.felipebfranco.soberania.bridge.fate.FateCommand;
+import io.github.felipebfranco.soberania.bridge.fate.FateTome;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
 import io.github.felipebfranco.soberania.bridge.mission.MissionBoard;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
@@ -103,6 +105,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(ChestCleaner.class);
+        NeoForge.EVENT_BUS.register(FateCommand.class);
+        NeoForge.EVENT_BUS.register(FateTome.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
             AdaptabilityWatch.register();

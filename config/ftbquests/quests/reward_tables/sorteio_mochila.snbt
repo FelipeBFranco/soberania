@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "7A00000000010000"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "7A00000000010001", item: { count: 1, id: "sophisticatedbackpacks:advanced_pickup_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000010002", item: { count: 1, id: "sophisticatedbackpacks:advanced_magnet_upgrade" }, weight: 8.0f }
+		{ id: "7A00000000010003", item: { count: 1, id: "sophisticatedbackpacks:crafting_upgrade" }, weight: 8.0f }
+		{ id: "7A00000000010004", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_1" }, weight: 8.0f }
+		{ id: "7A00000000010005", item: { count: 1, id: "sophisticatedbackpacks:stack_upgrade_tier_2" }, weight: 4.0f }
+		{ id: "7A00000000010006", item: { count: 1, id: "sophisticatedbackpacks:advanced_feeding_upgrade" }, weight: 8.0f }
+		{ id: "7A00000000010007", item: { count: 1, id: "sophisticatedbackpacks:advanced_void_upgrade" }, weight: 6.0f }
+		{ id: "7A00000000010008", item: { count: 1, id: "sophisticatedbackpacks:auto_smelting_upgrade" }, weight: 6.0f }
+		{ id: "7A00000000010009", item: { count: 1, id: "sophisticatedbackpacks:everlasting_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000001000A", item: { count: 1, id: "sophisticatedbackpacks:inception_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000001000B", item: { count: 1, id: "sophisticatedbackpacks:tank_upgrade" }, weight: 5.0f }
+		{ id: "7A0000000001000C", item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }, weight: 3.0f }
+		{ id: "7A0000000001000D", item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }, weight: 1.0f }
+	]
+	title: "Bolso de mochila"
+}

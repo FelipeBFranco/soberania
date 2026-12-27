@@ -66,7 +66,7 @@ LADO = {'south': 'east', 'north': 'west', 'east': 'north', 'west': 'south'}     
 
 class Obra:
     """Volume com origem própria. Colar gira e desloca. Os marcadores (npc) e as áreas acompanham."""
-    def __init__(s): s.b = {}; s.npc = {}; s.voa = set(); s.areas = {}
+    def __init__(s): s.b = {}; s.npc = {}; s.voa = set(); s.areas = {}; s.yaw = {}   # yaw: para onde olha o guarda (0 sul, 90 oeste, 180 norte, 270 leste)
     def por(s, x, y, z, b): s.b[x, y, z] = M(b(x, y, z) if callable(b) else b)
     def ler(s, x, y, z): return s.b.get((x, y, z), AR)
     def livre(s, x, y, z): return s.b.get((x, y, z), AR) == AR

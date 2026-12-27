@@ -1,52 +1,57 @@
 # Capital
 
-A sede da Tecnocracia Stifler: cidade murada de 257×257, montada só por este código, sem planta de terceiros. Ferro (latão, cobre, aço, engrenagens, trem suspenso) e mana (cristal, runas, torres, pontes de luz). O centro é a praça, onde o jogador nasce.
+A sede da Tecnocracia Stifler: cidade murada de 257×337, montada só por este código, sem planta de terceiros. Ferro (latão, cobre, aço, engrenagens, trem suspenso) e mana (cristal, runas, torres, pontes de luz). A praça, onde o jogador nasce, olha de frente para a cidadela do imperador.
 
 ## Arquivos
 - `gerar_capital.py capital.schem`: monta a cidade. Mesmo código, mesmo arquivo, byte a byte. `--rascunho` pula a luz invisível. Escreve também `flutuantes.txt`, a lista dos cristais que flutuam de propósito.
-- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `edificios.py`: os prédios.
+- `pecas.py`: paleta e peças (paredes, telhados, engrenagens, relógio, cristais, móveis). `castelo.py`: cidadela, esplanada e monumentos da praça. `edificios.py`: os outros prédios.
 - `conferir_capital.py capital.schem --registro … --mods … [--cliente …]`: valida sem abrir o jogo; sai com código 1 se reprovar.
-- `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome]`. Precisa do Java 21.
+- `Vistas.java`: desenha a cidade com os modelos e texturas dos jars, de dia e de noite. `java -Xmx6g Vistas.java capital.schem pasta cenas.txt --mods pasta_dos_mods [--so nome,nome] [--skins pasta]`. Com `--skins` os moradores aparecem nos postos, parados; o tridente é um esboço. Precisa do Java 21.
 - `cenas.txt`: as cenas. `nome iso giro px [x0 z0 x1 z1 [y1]] [noite]` (giro 0 a 3), `nome topo px`, `nome olho x y z alvoX alvoY alvoZ [abertura largura altura] [noite]`.
-- `luzes.txt`: luz de cada bloco. `comum.py`: NBT, giro, caminhada, luz. `skins_da_corte.py`: skins do conselheiro e do mago.
+- `luzes.txt`: luz de cada bloco. `comum.py`: NBT, giro, caminhada, luz. `skins_da_corte.py`: skins do conselheiro, do mago e do guarda imperial.
 
 Python 3 puro (testado no 3.12).
 
 ## Medidas
-- Sponge v2, DataVersion 3955, 257 × 120 × 257 (x, y, z). Norte é z = 0.
+- Sponge v2, DataVersion 3955, 257 × 159 × 337 (x, y, z). Norte é z = 0. No código, z vai de -80 a 256: no schem soma-se 80.
 - **Chão: y = 6 dentro do schem; os pés do jogador ficam em y = 7.** Há 6 camadas de fundação abaixo do chão (y 0 a 5).
-- Centro da praça: coluna (128, 128). Lado ímpar, para a simetria ser exata.
-- O tamanho é 1,6 vez o lado da cidade antiga: o muro ainda cabe na distância de visão de quem está na praça, e a cidade mais os 64 blocos de proteção ficam aquém dos 300 que as missões pedem de distância.
+- Centro da praça: coluna (128, 208). Largura ímpar, para a simetria ser exata.
+- Cidadela: 205 de frente, terraço 10 acima da rua, ponta do cristal 150 acima da rua. A rua não pode passar de y 166, senão o castelo bate no teto do mundo; o `CapitalSite` recusa terreno mais alto.
+- **A coluna do centro da praça tem de ficar sem nada em cima:** o jogo põe quem renasce no bloco mais alto dela.
+- Da praça ao limite norte, com os 64 blocos de proteção, dá 272: aquém dos 300 que as missões pedem de distância.
 
 ## Como ela entra no mundo
 O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.
 
-**Mundos antigos:** `capital-160.schem` é a cidade anterior. O mundo guarda a largura da cidade que recebeu, e o mod usa a planta dessa largura; sem isso, `recolar` poria a cidade nova sobre os vizinhos. Não apague esse arquivo. Se a planta mudar de largura outra vez, guarde a atual como `capital-257.schem`.
+**Mundos antigos:** `capital-160x160.schem` e `capital-257x257.schem` são as cidades anteriores. O mundo guarda o tamanho da cidade que recebeu, e o mod usa a planta de mesma largura e comprimento; sem isso, `recolar` poria a cidade nova sobre os vizinhos. Não apague esses arquivos. Ao publicar outra planta, guarde a atual como `capital-257x337.schem` e mude o tamanho da nova: posto de guarda que muda de lugar conta como pessoa nova.
 
 ## Planta
-- Norte: palácio, com a sala do trono e a torre do relógio. Noroeste: academia (santuário, biblioteca, observatório, torres). Nordeste: indústria (casa de força, fábrica, gasômetros, cais).
+- Norte: cidadela. Escadaria de 49 de largura entre dois autômatos, pátio de honra, portal com o relógio, sala do trono, nave da engenharia e da magia, ala das máquinas (oeste) e ala do cristal (leste). Entre ela e a praça, a esplanada. Noroeste: academia (santuário, biblioteca, observatório, torres). Nordeste: indústria (casa de força, fábrica, gasômetros, cais).
 - Oeste: casa da guilda, casas de mago, quartel, taverna. Leste: forja, estação, alquimista, dirigível.
 - Sul: mercado coberto e padaria. Sudoeste: 16 casas. Sudeste: 8 casas e os jardins mecânicos.
-- Muralha com 4 torres de canto, 8 torres de bobina e 4 portões de 7 blocos (x ou z de 125 a 131). Trem suspenso por dentro dela.
+- Muralha com 4 torres de canto, 10 torres de bobina e 4 portões de 7 blocos (x de 125 a 131, z de 205 a 211). Trem suspenso por dentro dela.
 
 ## NPCs
-Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"}`. Posição no schem:
+Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"[, yaw:<graus>]}`. Um id pode se repetir: o primeiro é guardado no mundo como `id`, os outros como `id@x,y,z`, e ninguém vem duas vezes. Com `yaw` (0 sul, 90 oeste, 180 norte, 270 leste) a pessoa monta guarda naquela direção; sem ele, olha para a praça.
 
 | npc | x, y, z | onde |
 |---|---|---|
-| capital | 128, 7, 128 | centro da praça |
-| rei | 128, 14, 33 | estrado do trono |
-| engenheiro | 122, 11, 40 | sala do trono, lado das máquinas |
-| mago_da_corte | 134, 11, 40 | sala do trono, lado do círculo |
-| capitao | 134, 11, 70 | pórtico do palácio |
-| guilda | 64, 7, 100 | balcão da guilda |
-| cambista | 100, 7, 141 | barraca amarela |
-| mercador_de_mapas | 155, 7, 115 | barraca roxa |
-| ferreiro | 191, 7, 110 | forja |
-| alquimista | 190, 7, 149 | laboratório |
-| taverneiro | 79, 7, 151 | taverna |
-| padeiro | 105, 7, 218 | padaria |
-| sacerdote | 51, 8, 49 | santuário |
+| capital | 128, 7, 208 | centro da praça |
+| rei | 128, 22, 51 | estrado do trono |
+| engenheiro | 108, 17, 70 | nave oeste da sala do trono |
+| mago_da_corte | 148, 17, 70 | nave leste da sala do trono |
+| capitao | 135, 17, 112 | pátio de honra |
+| guilda | 64, 7, 180 | balcão da guilda |
+| cambista | 100, 7, 221 | barraca amarela |
+| mercador_de_mapas | 155, 7, 195 | barraca roxa |
+| ferreiro | 191, 7, 190 | forja |
+| alquimista | 190, 7, 229 | laboratório |
+| taverneiro | 79, 7, 231 | taverna |
+| padeiro | 105, 7, 298 | padaria |
+| sacerdote | 51, 8, 129 | santuário |
+| guarda_imperial (24) | | 6 na escadaria, 4 diante do portal, 6 na sala do trono, 8 nos portões |
+
+As falas do guarda são chaves `soberania_bridge.npc.guarda_imperial.*` nos arquivos de idioma do bridge: cada jogador lê na sua língua. Os textos escritos direto no JSON do NPC continuam valendo.
 
 ## Decisões
 - Só blocos decorativos. Nada com tela, inventário, energia ou metal nobre. As portas do Create têm block entity, por isso as portas são de cobre do jogo.

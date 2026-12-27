@@ -5,27 +5,37 @@
 04-geral-nordeste iso 3 7
 05-planta topo 7
 06-geral-noite iso 0 7 noite
-10-palacio iso 0 12 84 18 172 96
-11-academia iso 0 12 20 20 86 90
-12-industria iso 1 12 172 20 240 90
-13-porto-e-estacao iso 0 11 172 90 240 184
-14-guilda-e-casas-de-mago iso 0 13 20 90 86 124
-15-quartel-e-taverna iso 0 13 20 132 90 170
-16-bairro-sudoeste iso 0 12 20 168 88 236
-17-mercado-e-padaria iso 0 12 88 168 122 236
-18-casas-do-sudeste iso 1 13 134 168 172 236
-19-jardins iso 0 12 170 179 240 238
-20-praca iso 0 12 88 88 168 168
-30-chegada-olhando-o-palacio olho 128.5 8.7 146 128 40 60 80 1600 950
-31-chegada-a-noite olho 128.5 8.7 146 128 40 60 80 1600 950 noite
-32-rua-da-academia olho 51.5 8.7 91 50 24 60 85 1600 950
-33-avenida-sul olho 126.5 8.7 214 126 26 150 80 1600 950
-34-industria olho 173.5 24 95 202 9 48 85 1600 950
-35-jardins-a-noite olho 175 8.7 197 212 14 200 85 1600 950 noite
-36-alto-da-muralha olho 34 26 236 120 34 110 80 1600 950
-40-sala-do-trono olho 128.5 13 66 128.5 17 30 80 1600 950
-41-santuario olho 51.5 9.7 68 51 15 40 85 1600 950
-42-biblioteca olho 73.5 8.7 62 73.5 11 30 85 1600 950
-43-casa-de-forca olho 191 8.7 52 191 12 32 85 1600 950
-44-estacao olho 219 20 120 230 20 100 85 1600 950
-45-estufa olho 187 8.7 229 187 13 212 90 1600 950
+11-academia iso 0 12 20 100 86 170
+12-industria iso 1 12 172 100 240 170
+13-porto-e-estacao iso 0 11 172 170 240 264
+14-guilda-e-casas-de-mago iso 0 13 20 170 86 204
+15-quartel-e-taverna iso 0 13 20 212 90 250
+16-bairro-sudoeste iso 0 12 20 248 88 316
+17-mercado-e-padaria iso 0 12 88 248 122 316
+18-casas-do-sudeste iso 1 13 134 248 172 316
+19-jardins iso 0 12 170 259 240 318
+20-praca iso 0 12 88 168 168 248
+32-rua-da-academia olho 51.5 8.7 171 50 24 140 85 1600 950
+33-avenida-sul olho 126.5 8.7 294 126 26 230 80 1600 950
+34-industria olho 173.5 24 175 202 9 128 85 1600 950
+35-jardins-a-noite olho 175 8.7 277 212 14 280 85 1600 950 noite
+36-alto-da-muralha olho 34 26 316 120 34 190 80 1600 950
+41-santuario olho 51.5 9.7 148 51 15 120 85 1600 950
+42-biblioteca olho 73.5 8.7 142 73.5 11 110 85 1600 950
+43-casa-de-forca olho 191 8.7 132 191 12 112 85 1600 950
+44-estacao olho 219 20 200 230 20 180 85 1600 950
+45-estufa olho 187 8.7 309 187 13 292 90 1600 950
+50-praca-olhando-o-castelo olho 128.5 8.7 208.5 128 45 80 85 1600 1000
+51-praca-a-noite olho 128.5 8.7 208.5 128 45 80 85 1600 1000 noite
+52-frente-do-castelo olho 128.5 9 170 128 52 80 85 1600 1000
+53-cidadela iso 0 9 24 20 232 175
+54-sala-do-trono olho 128.5 18.6 101 128.5 29 40 85 1600 1000
+55-trono-de-perto olho 128.5 22.6 62 128.5 24.5 48 85 1600 1000
+56-do-trono-para-a-praca olho 128.5 32 50 128.5 26 110 85 1600 1000
+57-ala-das-maquinas olho 93 24 70 60 24 50 90 1600 1000
+58-ala-do-cristal olho 205 18.6 60 170 25 50 90 1600 1000
+59-guardas-no-portal olho 128.5 18.7 124 128.5 20 100 80 1600 1000
+60-guardas-na-escadaria olho 106 9 160 106.5 8 152 60 1200 1000
+61-guarda-de-perto olho 122.5 18.5 113 122.5 17.8 108 60 1000 1000
+62-guardas-no-portao-sul olho 128.5 9 341 128.5 11 320 75 1600 1000
+63-praca-vista-do-castelo olho 128.5 30 105 128.5 14 220 85 1600 1000

@@ -4,7 +4,8 @@ import collections, glob, json, os, sys, zipfile
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI); sys.dont_write_bytecode = True
 from comum import *
 
-G, L, C = 6, 257, 128
+G, L, LZ, C, CZ = 6, 257, 337, 128, 208      # chão, largura, comprimento e a praça (x, z)
+GUARDA, GUARDAS = 'guarda_imperial', range(16, 29)
 NPCS = ['rei', 'capitao', 'guilda', 'cambista', 'ferreiro', 'padeiro', 'alquimista', 'mercador_de_mapas', 'sacerdote', 'taverneiro', 'engenheiro', 'mago_da_corte']
 MARCA = 'soberania:marcador'; LUZ = 'minecraft:light[level=14,waterlogged=false]'
 PROIBIDO = ('structurize:', 'minecolonies:', 'domum_ornamentum:', 'byzantine', 'stylecolonies', 'tensura', 'mekanism:', 'botania:', 'minecraft:tnt', 'spawner', 'command_block', 'structure_block', 'structure_void', 'jigsaw', 'barrier', 'portal', 'lava', 'minecraft:fire', 'bedrock',
@@ -16,7 +17,7 @@ MOD_OK = {'create': ('_stairs', '_slab', '_bricks', 'cut_', 'pillar', 'framed_gl
           'ars_nouveau': ('sourcestone', 'archwood_planks', 'archwood_leaves', 'archwood_log', 'archwood_stairs', 'archwood_door', 'archwood_slab'), 'astralsorcery': ('marble_',), 'forbidden_arcanus': ('deorum_glass_pane', 'deorum_door'),
           'factory_blocks': ('exhaust', 'metalbox', 'small_pipes', 'factory', 'grate', 'circuit'), 'ars_additions': ('sourcestone_wall',)}
 # propriedades que o blockstate do jar não cita, mas o bloco tem (padrão do jogo para a família; as do Create vistas nas classes)
-NAO_CITA = {'waterlogged': ('_stairs', '_slab', '_wall', '_fence', '_pane', '_bars', '_leaves', '_trapdoor', '_candle', '_seat', 'metal_girder', 'amethyst_cluster', 'campfire', 'chain', 'lantern', ':light', 'lightning_rod', ':rail'), 'facing': ('_bed', '_wall_banner'), 'occupied': ('_bed',), 'part': ('_bed',),
+NAO_CITA = {'waterlogged': ('_stairs', '_slab', '_wall', '_fence', '_pane', '_bars', '_leaves', '_trapdoor', '_candle', '_seat', 'metal_girder', 'amethyst_cluster', 'campfire', 'chain', 'lantern', 'copper_grate', ':light', 'lightning_rod', ':rail'), 'facing': ('_bed', '_wall_banner'), 'occupied': ('_bed',), 'part': ('_bed',),
             'powered': ('_door', '_trapdoor'), 'axis': ('metal_girder',), 'power': (':target',), 'signal_fire': ('campfire',), 'distance': ('_leaves',), 'persistent': ('_leaves',), 'level': (':water',)}
 SEM_ITEM = {'minecraft:air', 'minecraft:water', 'minecraft:light', 'minecraft:water_cauldron'}
 TEM_BE = ('banner', '_bed', 'sign', 'campfire', 'skull', 'beehive', 'comparator', 'decorated_pot', 'chiseled_bookshelf', 'conduit', 'daylight')
@@ -51,7 +52,7 @@ def main():
         print(('ok     ' if ok else 'FALHOU ') + txt + (' ' + str(extra) if extra != '' else ''))
         if not ok: falhas.append(txt)
     d, X, Y, Z, bl = ler_schem(arq); tam = os.path.getsize(arq)
-    linha((X, Z) == (L, L) and len(bl) == X * Y * Z, 'tamanho %dx%dx%d, %d células' % (X, Y, Z, len(bl))); linha(Y <= 160, 'altura cabe: terreno até y %d sem passar do teto do mundo' % (319 - Y + G))
+    linha((X, Z) == (L, LZ) and len(bl) == X * Y * Z, 'tamanho %dx%dx%d, %d células' % (X, Y, Z, len(bl))); linha(Y <= 160, 'altura %d: a rua pode ficar até y %d sem o castelo passar do teto do mundo (o CapitalSite recusa terreno mais alto)' % (Y, 319 - Y + G))
     linha(d['Version'] == 2 and d['DataVersion'] == 3955, 'Sponge v2, DataVersion 3955'); linha(tam < 1e6, 'arquivo de %d KB (limite 1 MB)' % (tam // 1024))
     grade = {(i % X, i // (X * Z), i // X % Z): s for i, s in enumerate(bl) if s != 'minecraft:air'}
     cont = collections.Counter(bl); est = lambda x, y, z: grade.get((x, y, z)); dentro = lambda x, z: 0 <= x < X and 0 <= z < Z
@@ -69,16 +70,27 @@ def main():
     impl = collections.Counter(partir(s)[0].split(':')[1] for s in grade.values() if s.startswith('minecraft:') and any(k in partir(s)[0] for k in TEM_BE) and 'potted' not in s); total = sum(impl.values()) + len(pos)
     linha(total < 400, 'block entities no mundo: %d' % total, dict(impl))
     # marcadores e caminhos
-    mk = {t['npc']: c for c, t in pos.items() if t['Id'] == MARCA}; linha(sorted(mk) == sorted(NPCS + ['capital']) and cont[MARCA] == len(NPCS) + 1, '%d moradores + praça: %d marcadores' % (len(NPCS), len(mk)))
-    linha(mk.get('capital') == (C, G + 1, C), 'marcador da praça no centro da planta', mk.get('capital'))
-    v = caminhar(est, [(C, G + 1, C)], dentro)
+    postos = {c: t for c, t in pos.items() if t['npc'] == GUARDA}
+    mk = {t['npc']: c for c, t in pos.items() if t['Id'] == MARCA and c not in postos}; linha(sorted(mk) == sorted(NPCS + ['capital']) and cont[MARCA] == len(NPCS) + 1 + len(postos), '%d moradores + praça: %d marcadores, sem contar a guarda' % (len(NPCS), len(mk)))
+    ceu = [y for y in range(G + 1, Y) if any(est(C + a, y, CZ + b) not in (None, MARCA) for a in (-1, 0, 1) for b in (-1, 0, 1))]; linha(not ceu, 'céu aberto sobre a chegada (quem renasce cai no bloco mais alto da coluna)', ceu[:3] if ceu else '')
+    linha(mk.get('capital') == (C, G + 1, CZ), 'marcador da praça no centro da planta', mk.get('capital'))
+    v = caminhar(est, [(C, G + 1, CZ)], dentro)
     for n in NPCS:
         c = mk.get(n)
         if not c: linha(False, 'morador ' + n + ' ausente'); continue
-        x, y, z = c; linha(apoio(est(x, y - 1, z)) == 1.0 and est(x, y + 1, z) in (None, LUZ) and c in v, 'morador %-17s %s, relativo ao centro (%+d, %+d, %+d), %s passos da praça' % (n, c, x - C, y - G - 1, z - C, v[c][0] if c in v else 'SEM CAMINHO'))
-    vao = range(C - 3, C + 4); por = {'norte': [(x, G + 1, 0) for x in vao], 'sul': [(x, G + 1, Z - 1) for x in vao], 'oeste': [(0, G + 1, z) for z in vao], 'leste': [(X - 1, G + 1, z) for z in vao]}
+        x, y, z = c; linha(apoio(est(x, y - 1, z)) == 1.0 and est(x, y + 1, z) in (None, LUZ) and c in v, 'morador %-17s %s, relativo ao centro (%+d, %+d, %+d), %s passos da praça' % (n, c, x - C, y - G - 1, z - CZ, v[c][0] if c in v else 'SEM CAMINHO'))
+    maus = [c for c in postos if not (apoio(est(c[0], c[1] - 1, c[2])) == 1.0 and est(c[0], c[1] + 1, c[2]) in (None, LUZ) and c in v)]
+    linha(len(postos) in GUARDAS and not maus, 'guarda: %d postos, todos em chão firme e com caminho a pé' % len(postos), maus if maus else '')
+    def livre(c, yaw):                                   # o guarda não olha para uma parede
+        a, b = {0: (0, 1), 90: (-1, 0), 180: (0, -1), 270: (1, 0)}[yaw]; return all(apoio(est(c[0] + a * k, c[1] + 1, c[2] + b * k)) is None for k in (1, 2, 3))
+    cegos = [c for c, t in postos.items() if t.get('yaw') not in (0, 90, 180, 270) or not livre(c, t['yaw'])]; linha(not cegos, 'guarda: todos têm direção e três blocos livres à frente', cegos if cegos else '')
+    meio = [(C, LZ - 5), (C, 4), (L - 5, CZ), (4, CZ)]; sem = [p for p in meio if sum(abs(c[0] - p[0]) <= 3 and abs(c[2] - p[1]) <= 3 for c in postos) != 2]  # à vista de quem passa, não nas casas ao lado
+    linha(not sem, 'guarda: dois dentro da passagem de cada um dos quatro portões', sem if sem else '')
+    salas = {'sala do trono': (112, 144, 44, 98), 'nave oeste': (100, 109, 44, 98), 'nave leste': (147, 156, 44, 98), 'ala das máquinas': (48, 95, 42, 72), 'ala do cristal': (161, 208, 42, 72), 'pátio de honra': (88, 168, 108, 126)}
+    for n, (x0, x1, z0, z1) in salas.items(): q = sum((x, 17, z) in v for x in range(x0, x1 + 1) for z in range(z0, z1 + 1)); linha(q > (x1 - x0 + 1) * (z1 - z0 + 1) * .4, '%s: %d casas de chão alcançadas a pé' % (n, q))
+    vao, vaz_ = range(C - 3, C + 4), range(CZ - 3, CZ + 4); por = {'norte': [(x, G + 1, 0) for x in vao], 'sul': [(x, G + 1, Z - 1) for x in vao], 'oeste': [(0, G + 1, z) for z in vaz_], 'leste': [(X - 1, G + 1, z) for z in vaz_]}
     for n, cs in por.items(): q = [v[c][0] for c in cs if c in v]; linha(len(q) == 7, 'portão %s: sai da cidade a pé, vão de %d' % (n, len(q)), '%d passos' % min(q) if q else '')
-    muro = caminhar(lambda x, y, z: 'minecraft:stone' if any(z == c[2] and x == c[0] for cs in por.values() for c in cs) and y <= G + 9 else est(x, y, z), [(C, G + 1, C)], dentro)   # tampa os vãos e tenta sair
+    muro = caminhar(lambda x, y, z: 'minecraft:stone' if any(z == c[2] and x == c[0] for cs in por.values() for c in cs) and y <= G + 9 else est(x, y, z), [(C, G + 1, CZ)], dentro)   # tampa os vãos e tenta sair
     fora = sorted({(c[0], c[2]) for c in muro if c[0] in (0, X - 1) or c[2] in (0, Z - 1)}); linha(not fora, 'muralha contínua: com os portões tampados ninguém sai a pé', fora[:4] if fora else '')
     portas = [c for c, s in grade.items() if '_door[' in s and 'half=lower' in s]; semp = [c for c in portas if c not in v]; linha(not semp, '%d portas, todas com acesso a pé' % len(portas), semp if semp else '')
     camas = [c for c, s in grade.items() if '_bed[' in s and 'part=foot' in s]; semc = [c for c in camas if not any((c[0] + a, c[1] + e, c[2] + b) in v for a in (-1, 0, 1) for b in (-1, 0, 1) for e in (0, 1))]; linha(not semc, '%d camas, todas alcançáveis (os andares de cima têm escada que funciona)' % len(camas), semc if semc else '')

@@ -9,7 +9,7 @@ import javax.imageio.ImageIO;
 
 /**
  * Desenha um capital.schem com os modelos e as texturas dos jars, sem abrir o jogo: traçado de raios, sol com sombra, luz de bloco e noite.
- * Uso: java Vistas.java capital.schem pasta_de_saida cenas.txt [--mods pasta] [--cliente 1.21.1.jar] [--so nome,nome]
+ * Uso: java Vistas.java capital.schem pasta_de_saida cenas.txt [--mods pasta] [--cliente 1.21.1.jar] [--so nome,nome] [--skins pasta]
  * Cada linha de cenas.txt: nome tipo parâmetros. Tipos e parâmetros em LEIA.md.
  */
 public class Vistas {
@@ -281,8 +281,33 @@ public class Vistas {
             if (k == null) { Bloco b = bloco(q); if (b.cubo == null) b = bloco("minecraft:oak_planks"); k = l.size(); l.add(b); domum.put(q, k); }
             G[i(c[0], c[1], c[2])] = (short) (int) k;
         }
+        if (skins != null) for (Object o : lista(d.get("BlockEntities"))) {  // moradores: a skin em um boneco parado, no lugar do marcador
+            Map<String, Object> t = obj(o); String id = String.valueOf(t.get("npc")); File f = new File(skins, id + ".png"); if (!f.exists()) continue;
+            int[] c = (int[]) t.get("Pos"); int giro = t.get("yaw") instanceof Integer v ? v : (int) (Math.round(Math.toDegrees(Math.atan2(Z - X / 2 - .5 - c[2], X / 2 - c[0])) - 90 + 720) + 45) / 90 * 90 % 360;
+            for (int k = 0; k < 2; k++) { Bloco b = new Bloco(); b.nome = "vistas:" + id; b.faces = boneco(id, f, giro, k * 16, t.get("yaw") != null); G[i(c[0], c[1] + k, c[2])] = (short) l.size(); l.add(b); }
+        }
         P = l.toArray(Bloco[]::new); luzes();
     }
+    static File skins;
+    /** Corpo do jogador (caixas do modelo, escala 15/16) com as duas camadas da skin; baixo = quanto a célula está acima dos pés. */
+    static Face[] boneco(String id, File arq, int giro, int baixo, boolean arma) throws IOException {
+        String tex = "vistas:npc/" + id; if (!TEX.containsKey(tex)) { BufferedImage im = ImageIO.read(arq); Tex t = new Tex(); t.w = t.h = 64; t.px = im.getRGB(0, 0, 64, 64, null, 0, 64); t.furada = true; TEX.put(tex, t); }
+        List<Object> el = new ArrayList<>(); double q = .9375;               // u v largura altura fundo x y, e a camada de cima
+        int[][] cx = {{0, 0, 8, 8, 8, 4, 24, 0}, {32, 0, 8, 8, 8, 4, 24, 1}, {16, 16, 8, 12, 4, 4, 12, 0}, {16, 32, 8, 12, 4, 4, 12, 1}, {40, 16, 4, 12, 4, 0, 12, 0}, {40, 32, 4, 12, 4, 0, 12, 1}, {32, 48, 4, 12, 4, 12, 12, 0}, {48, 48, 4, 12, 4, 12, 12, 1}, {0, 16, 4, 12, 4, 4, 0, 0}, {0, 32, 4, 12, 4, 4, 0, 1}, {16, 48, 4, 12, 4, 8, 0, 0}, {0, 48, 4, 12, 4, 8, 0, 1}};
+        for (int[] b : cx) {
+            double g = b[7] == 1 ? .28 : 0, u = b[0], v = b[1], w = b[2], h = b[3], p = b[4]; Map<String, Object> f = new LinkedHashMap<>();
+            f.put("south", uv(u + p, v + p, w, h)); f.put("north", uv(u + 2 * p + w, v + p, w, h)); f.put("west", uv(u, v + p, p, h)); f.put("east", uv(u + p + w, v + p, p, h)); f.put("up", uv(u + p, v, w, p)); f.put("down", uv(u + p + w, v, w, p));
+            el.add(new HashMap<>(Map.of("from", List.of(8 + (b[5] - 8 - g) * q, (b[6] - g) * q - baixo, 8 - (p / 2 + g) * q), "to", List.of(8 + (b[5] + w - 8 + g) * q, (b[6] + h + g) * q - baixo, 8 + (p / 2 + g) * q), "faces", f)));
+        }
+        List<Face> l = new ArrayList<>(); MODELOS.put("vistas:b", new Modelo(Map.of("t", tex), el)); montar(l, "vistas:b", 0, giro, "");
+        if (arma) {
+            List<Object> a = new ArrayList<>(); double[][] v = {{1.5, 4, 11, 2.3, 27, 11.8}, {.2, 27, 11, 3.6, 27.8, 11.8}, {.2, 27.8, 11, .9, 30.5, 11.8}, {1.5, 27.8, 11, 2.3, 31.8, 11.8}, {2.9, 27.8, 11, 3.6, 30.5, 11.8}};
+            for (double[] b : v) { Map<String, Object> f = new LinkedHashMap<>(); for (String n : LADOS) f.put(n, new HashMap<>(Map.of("texture", "#t", "uv", List.of(4., 4., 6., 12.)))); a.add(new HashMap<>(Map.of("from", List.of(b[0], b[1] - baixo, b[2]), "to", List.of(b[3], b[4] - baixo, b[5]), "faces", f))); }
+            MODELOS.put("vistas:b", new Modelo(Map.of("t", "minecraft:block/prismarine_bricks"), a)); montar(l, "vistas:b", 0, giro, "");
+        }
+        return l.toArray(Face[]::new);
+    }
+    static Object uv(double u, double v, double w, double h) { return new HashMap<>(Map.of("texture", "#t", "uv", List.of(u / 4, v / 4, (u + w) / 4, (v + h) / 4))); }
     static void luzes() {
         LB = new byte[G.length]; LC = new byte[G.length]; ArrayDeque<Integer> f = new ArrayDeque<>();
         for (int k = 0; k < G.length; k++) if (P[G[k]].luz > 0) { LB[k] = (byte) P[G[k]].luz; f.add(k); }
@@ -388,6 +413,7 @@ public class Vistas {
         if (!c.noite) { double nl = VIZ[l][0] * c.sol[0] + VIZ[l][1] * c.sol[1] + VIZ[l][2] * c.sol[2]; sol = nl > .05 && !sombra(c, hx + VIZ[l][0] * .003, hy + VIZ[l][1] * .003, hz + VIZ[l][2] * .003, x, y, z, borda) ? 1.0 : .64; }
         double k = SOMBRA[l], dia = c.noite ? .10 : lc * sol, n = c.noite ? lc : 0, bl = Math.pow(lb, 1.5);
         double er = Math.max(dia, 0) + n * .02 + bl * (c.noite ? 1.02 : .45) * 1.0, eg = dia + n * .03 + bl * (c.noite ? .88 : .40), eb = dia + n * .09 + bl * (c.noite ? .68 : .32);
+        if (!c.noite) { double cv = lb / (4 - 3 * Math.min(1, lb)), resto = 1 - dia; er = dia + resto * cv; eg = dia + resto * cv * .93; eb = dia + resto * cv * .84; }   // curva de luz do jogo: dentro de casa a lâmpada clareia
         if (!c.noite) { double m = .13; er += m; eg += m; eb += m; } else { er += .015; eg += .02; eb += .05; }
         if (b.luz > 6) k = 1;
         s[0] = r * Math.min(1.15, er * k); s[1] = g * Math.min(1.15, eg * k); s[2] = a * Math.min(1.15, eb * k);
@@ -480,7 +506,7 @@ public class Vistas {
         Map<String, String> op = new HashMap<>(); List<String> pos = new ArrayList<>(); for (int k = 0; k < a.length; k++) if (a[k].startsWith("--")) op.put(a[k].substring(2), a[++k]); else pos.add(a[k]);
         cliente = new File(op.getOrDefault("cliente", System.getProperty("user.home") + "/Documents/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar")); mods = new File(op.getOrDefault("mods", "tools/teste/servidor/mods"));
         for (String l : Files.readAllLines(Path.of(op.getOrDefault("luzes", "tools/capital/luzes.txt")))) { String[] q = l.trim().split("\\s+"); if (q.length == 2 && !l.startsWith("#")) LUZ.put(q[0], Integer.parseInt(q[1])); }
-        chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
+        if (op.containsKey("skins")) skins = new File(op.get("skins")); chao = Integer.parseInt(op.getOrDefault("chao", "6")); long t = System.currentTimeMillis(); carregar(pos.get(0)); System.out.println(X + "x" + Y + "x" + Z + ", " + P.length + " estados, lido em " + (System.currentTimeMillis() - t) + " ms");
         if (!FALTA.isEmpty()) System.out.println("sem desenho no jar: " + FALTA);
         Set<String> so = op.containsKey("so") ? new HashSet<>(Arrays.asList(op.get("so").split(","))) : null; new File(pos.get(1)).mkdirs();
         for (String l : Files.readAllLines(Path.of(pos.get(2)))) {

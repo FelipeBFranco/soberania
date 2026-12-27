@@ -1,5 +1,12 @@
 {
   "item.soberania.fuzil_arcano": "Fuzil Arcano",
+  "item.soberania.grimorio_do_destino": "Grimório do Destino",
+  "item.soberania.grimorio_do_destino.dica": "Segure o botão direito: ele sorteia uma habilidade única que você ainda não tem.",
+  "item.soberania.grimorio_do_destino.dica2": "Se fechar antes da hora, nada se perde.",
+  "item.soberania.grimorio_do_destino.nada": "O Grimório não tem mais nada para lhe ensinar.",
+  "item.soberania.grimorio_do_destino.recusada": "O mundo recusou %s. O Grimório continua inteiro: abra de novo e ele sorteia outra.",
+  "item.soberania.grimorio_do_destino.despertou": "Habilidade única despertada",
+  "item.soberania.grimorio_do_destino.anuncio": "%s abriu o Grimório do Destino e despertou %s!",
   "soberania.skill.domador_das_sombras": "Domador das Sombras",
   "soberania.skill.domador_das_sombras.description": "Toda criatura que você mata deixa a sombra para trás, e ela passa a ser sua. Escolha quem fica nos espaços da Legião das Sombras e invoque uma por uma ou todas de uma vez: elas saem da sua sombra com a força que tinham em vida, seguem você e lutam ao seu lado. Metade do dano que você sofre é dividida entre elas, estejam em campo ou não. Agachado, a tecla da habilidade abre a Legião.",
   "soberania.skill.mode.domador_das_sombras.invocar_todas": "Invocar todas",

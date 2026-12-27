@@ -1,5 +1,12 @@
 {
   "item.soberania.fuzil_arcano": "Arcane Rifle",
+  "item.soberania.grimorio_do_destino": "Grimoire of Fate",
+  "item.soberania.grimorio_do_destino.dica": "Hold right click: it draws a unique skill you do not have yet.",
+  "item.soberania.grimorio_do_destino.dica2": "Close it too soon and nothing is lost.",
+  "item.soberania.grimorio_do_destino.nada": "The Grimoire has nothing left to teach you.",
+  "item.soberania.grimorio_do_destino.recusada": "The world turned down %s. The Grimoire is still whole: open it again for another one.",
+  "item.soberania.grimorio_do_destino.despertou": "Unique skill awakened",
+  "item.soberania.grimorio_do_destino.anuncio": "%s opened the Grimoire of Fate and awakened %s!",
   "soberania.skill.domador_das_sombras": "Shadow Tamer",
   "soberania.skill.domador_das_sombras.description": "Every creature you kill leaves its shadow behind, and that shadow becomes yours. Choose who stands in the slots of the Shadow Legion and summon them one by one or all at once: they rise from your own shadow with the strength they had in life, follow you and fight at your side. Half of the damage you take is shared among them, whether they are out or not. While crouching, the skill key opens the Legion.",
   "soberania.skill.mode.domador_das_sombras.invocar_todas": "Summon all",

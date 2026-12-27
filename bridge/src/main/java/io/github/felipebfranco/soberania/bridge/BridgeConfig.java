@@ -2,6 +2,8 @@ package io.github.felipebfranco.soberania.bridge;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
+import java.util.List;
+
 /** {@code config/soberania_bridge-common.toml}. */
 public final class BridgeConfig {
     private static final ModConfigSpec.Builder BUILDER = new ModConfigSpec.Builder();
@@ -61,6 +63,18 @@ public final class BridgeConfig {
     public static final ModConfigSpec.IntValue GUARDS_PAUSE = BUILDER
         .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
         .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_BARRED = BUILDER
+        .comment("Grimório do Destino: habilidades únicas que ele nunca sorteia. Tire uma daqui e ela volta ao sorteio.")
+        .defineListAllowEmpty("destino.fora_do_sorteio", List.of("soberania:domador_das_sombras", "tensuramoreskills:adaptability"), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_EXTRAS = BUILDER
+        .comment("Habilidades a mais no sorteio, além da lista startingSkills de config/tensura/reincarnation_config.toml, que é a mesma da reencarnação.")
+        .defineListAllowEmpty("destino.a_mais_no_sorteio", List.of(), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.BooleanValue FATE_NEWS = BUILDER
+        .comment("Conta no chat, para todos, qual habilidade o Grimório do Destino deu. Desligado, só quem abriu fica sabendo.")
+        .define("destino.anuncia_no_chat", true);
 
     static final ModConfigSpec SPEC = BUILDER.build();
 

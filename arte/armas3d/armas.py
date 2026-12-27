@@ -10,6 +10,15 @@ FENDAS = [((.6, 10.2), (2.2, 11.4), .16, .02), ((2.2, 11.4), (2.5, 13), .05, -.1
           ((2.0, 20.8), (2.2, 22.6), .05, -.08), ((.6, 24.2), (1.8, 25.2), .14, -.04)]
 VEIAS = [((0, 5), (0, 30), .3, .02)] + [((0, y), (1.9, y + 2.6), .12, -.12) for y in (9, 16.5, 24)]
 
+# as mesmas rachaduras e veias nas outras ferramentas; x vale para os dois lados
+FENDAS_MACHADO = [q for u in (1, -1) for q in (((3.4, 16.5 + u), (4.6, 16.5 + u * 2.9), .16, .04), ((4.6, 16.5 + u * 2.9), (6.4, 16.5 + u * 4.0), .06, -.06), ((4.6, 16.5 + u * 2.9), (5.0, 16.5 + u * 4.8), .06, -.08),
+                  ((6.4, 16.5 + u * 4.0), (6.9, 16.5 + u * 6.2), .02, -.1), ((7.2, 16.5 + u), (7.9, 16.5 + u * 2.6), .14, -.04))]
+FENDAS_PA = [((.6, 17.0), (1.9, 18.2), .14, 0), ((.7, 20.6), (2.0, 21.9), .16, .04), ((2.0, 21.9), (2.9, 21.7), .05, -.08), ((2.0, 21.9), (2.1, 23.6), .05, -.08), ((.6, 24.0), (1.5, 25.0), .12, -.04)]
+FENDAS_PICO = [((3.5, 17.7), (3.9, 19.0), .04, -.1), ((7.0, 16.6), (7.7, 17.9), .08, -.08)]
+VEIAS_MACHADO = [((2, 16), (11.4, 16), .2, -.02)] + [q for u in (1, -1) for q in (((2.8, 16 + u * 1.2), (8.0, 16 + u * 8.0), .14, -.08), ((6.6, 16), (8.6, 16 + u * 1.4), .06, -.1))]
+ARCO_PICO = [(2.3, 17.5), (4.5, 18.2), (7.0, 18.1), (9.6, 16.7), (11.8, 14.2), (13.4, 10.6)]
+VEIAS_PICO = [(a, b, .16 - .04 * i, .12 - .04 * i) for i, (a, b) in enumerate(zip(ARCO_PICO, ARCO_PICO[1:]))]
+
 MATERIAIS = {
     # Stiflerita
     'grafite': M.metal(G, .44), 'grafite_escuro': M.metal(G, .24, forca=.1), 'chapa': M.metal(G, .40, veio=(.9, .22, .9), forca=.2, risco=.07, semente=21),
@@ -17,7 +26,9 @@ MATERIAIS = {
     'ouro_velho': M.metal(O, .56, forca=.2, semente=31), 'ouro_rebite': M.rebites(M.metal(O, .5, forca=.2, semente=31), O, passo=2.4),
     'grafite_rebite': M.rebites(M.metal(G, .5), O, passo=2.6, desvio=0),
     'couro': M.couro, 'brasa': M.fogo(B, .48, forca=.7, luz_=.7), 'brasa_viva': M.fogo(B, .58, forca=.4, luz_=.6),
+    **{f'chapa_{n}': M.rachado(M.metal(G, .40, veio=(.9, .22, .9), forca=.2, risco=.07, semente=21), q) for n, q in (('machado', FENDAS_MACHADO), ('pa', FENDAS_PA), ('pico', FENDAS_PICO))},
     # Velarita
+    'veia_machado': M.cristal(veia=VEIAS_MACHADO), 'veia_pico': M.cristal(veia=VEIAS_PICO),
     'cristal': M.cristal(), 'cristal_veia': M.cristal(veia=VEIAS), 'cristal_claro': M.cristal(claro=.13, luz_=.2), 'fratura': M.gema(M.CIANO, .7), 'energia': M.fogo(M.CIANO, .7, forca=.4, luz_=.6, semente=17),
     'prata': M.metal(M.PRATA, .55, semente=41), 'prata_escura': M.metal(M.PRATA, .28, semente=41), 'cabo_indigo': M.enrolado(M.INDIGO, M.PRATA), 'ciano': M.gema(M.CIANO),
     # Soberânio
@@ -188,8 +199,8 @@ def picareta_de_stiflerita():
     for s, lado in ((-1, 'esquerda'), (1, 'direita')):
         arco = lambda d: [(s * 1.9, 17.2 + d), (s * 5.2, 17.0 + d), (s * 8.6, 15.4 + d * .9), (s * 11.6, 12.4 + d * .5)]
         barra(miolo, [(x, y, h, .75) for (x, y), h in zip(arco(0), (.7, .8, .65, .2))], 'brasa')
-        a = Parte(lado, (s * 2, 17, 0), abre=(0, .45, 0)); barra(a, [(x, y, h, e) for (x, y), h, e in zip(arco(1.35), (.95, 1.0, .85, .3), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 or l == 0 else 'chapa')
-        b = Parte(lado + '_baixo', (s * 2, 17, 0), abre=(0, -.35, 0)); barra(b, [(x, y, h, e) for (x, y), h, e in zip(arco(-1.35), (.8, .85, .7, .25), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 else 'chapa')
+        a = Parte(lado, (s * 2, 17, 0), abre=(0, .45, 0)); barra(a, [(x, y, h, e) for (x, y), h, e in zip(arco(1.35), (.95, 1.0, .85, .3), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 or l == 0 else 'chapa_pico')
+        b = Parte(lado + '_baixo', (s * 2, 17, 0), abre=(0, -.35, 0)); barra(b, [(x, y, h, e) for (x, y), h, e in zip(arco(-1.35), (.8, .85, .7, .25), (1.5, 1.4, 1.1, .3))], lambda l, t: 'gume' if t == 2 else 'chapa_pico')
         fora += [a, b]; barra(c, [(s * 5.3, 14.2, .85, 1.75), (s * 5.7, 19.4, .85, 1.75)], 'ouro_velho')
     return fora
 
@@ -198,7 +209,7 @@ def machado_de_stiflerita():
     c = base_stiflerita(); bloco_da_forja(c, 16.5, 4.0, 6.2)
     c.caixa((3.2, 16.5, 0), (2.6, 4.0, 3.0), 'grafite'); c.caixa((5.0, 16.5, 0), (1.6, 5.0, 3.8), 'ouro_velho')
     miolo = Parte('miolo'); chapa(miolo, [(1.8, 16.0, 17.0, .8), (6, 15.9, 17.1, .7), (10.6, 16.0, 17.0, .4)], 'brasa')
-    m = lambda l, t: {1: 'gume', 2: 'gume', 3: 'gume', 5: 'grafite_escuro', -1: 'grafite_escuro', -2: 'grafite_escuro'}.get(l, 'chapa')
+    m = lambda l, t: {1: 'gume', 2: 'gume', 3: 'gume', 5: 'grafite_escuro', -1: 'grafite_escuro', -2: 'grafite_escuro'}.get(l, 'chapa_machado')
     cima = Parte('cima', (0, 16.5, 0), abre=(0, .55, 0)); crescente(cima, [(17.1, 1.9, 8.4, 11.0, 1.4), (18.8, 1.9, 8.3, 10.9, 1.4), (20.4, 3.4, 8.0, 10.4, 1.3), (22.6, 5.6, 7.8, 9.4, 1.0), (25.2, 6.9, 7.2, 7.5, .3)], m)
     baixo = Parte('baixo', (0, 16.5, 0), abre=(0, -.55, 0)); crescente(baixo, [(6.6, 6.6, 6.9, 7.2, .3), (9.4, 5.2, 7.7, 9.5, 1.0), (12.0, 3.4, 8.0, 10.6, 1.3), (14.2, 1.9, 8.3, 11.0, 1.4), (15.9, 1.9, 8.4, 11.0, 1.4)], m)
     c.caixa((-4.2, 16.5, 0), (1.5, 9.4, 3.5), 'ouro_velho')
@@ -209,7 +220,7 @@ def pa_de_stiflerita():
     c = base_stiflerita(); c.caixa((0, 14.6, 0), (4.6, 3.2, 3.4), 'grafite', chanfro=.5); c.caixa((0, 16.0, 0), (6.4, 1.1, 3.6), 'ouro_velho')
     for s in (-1, 1): c.torno([(0, 1.0), (.4, 1.0), (.7, .6)], 6, lambda l, t: 'brasa_viva' if t or l < 0 else 'ouro_velho', m=rot('x', 90 * s), em=(0, 14.5, s * 1.65))
     miolo = Parte('miolo'); miolo.lamina([(15.8, -.9, -.7, .7, .9, .45), (23.5, -.8, -.6, .6, .8, .45), (26, -.2, -.1, .1, .2, .2)], 'brasa')
-    lado = lambda l, t: {0: 'gume', 4: 'gume', 7: 'gume', 1: 'chapa', 5: 'chapa', -1: 'grafite', -2: 'gume'}.get(l, 'grafite_escuro')
+    lado = lambda l, t: {0: 'gume', 4: 'gume', 7: 'gume', 1: 'chapa_pa', 5: 'chapa_pa', -1: 'grafite', -2: 'gume'}.get(l, 'grafite_escuro')
     e = Parte('esquerda', (0, 16, 0), abre=(-.45, 0, 0))
     e.lamina([(16.2, -3.6, -2.6, -.8, -.55, 1.0), (18.4, -4.4, -3.1, -.6, -.35, 1.0), (22.6, -4.4, -3.0, -.85, -.6, .95), (25.4, -3.2, -2.0, -.55, -.35, .8), (28.0, -.4, -.3, -.12, -.06, .2)], lado, fio=.15)
     for s in (-1, 1): c.caixa((0, 19.2, s * 1.1), (6.8, 1.3, .6), 'ouro_velho'); c.caixa((s * 4.3, 19.2, 0), (1.0, 1.8, 2.2), 'ouro_velho')
@@ -219,7 +230,7 @@ def pa_de_stiflerita():
 def enxada_de_stiflerita():
     c = base_stiflerita(); bloco_da_forja(c, 17.0, 3.8, 4.4); c.caixa((2.6, 17, 0), (1.8, 3.0, 2.8), 'ouro_velho')
     miolo = Parte('miolo'); barra(miolo, [(-1.7, 17.2, .6, .7), (-5.4, 17.0, .6, .7), (-8.6, 15.2, .5, .5), (-10.0, 12.6, .2, .3)], 'brasa')
-    cima = Parte('cima', (0, 17, 0), abre=(0, .4, 0)); barra(cima, [(-1.7, 18.4, .9, 1.4), (-5.6, 18.2, .95, 1.4), (-9.6, 16.0, .8, 1.7), (-11.4, 11.4, .15, 2.0)], lambda l, t: 'gume' if t == 2 else 'chapa')
+    cima = Parte('cima', (0, 17, 0), abre=(0, .4, 0)); barra(cima, [(-1.7, 18.4, .9, 1.4), (-5.6, 18.2, .95, 1.4), (-9.6, 16.0, .8, 1.7), (-11.4, 11.4, .15, 2.0)], lambda l, t: 'gume' if t == 2 else 'chapa_pico')
     baixo = Parte('baixo', (0, 17, 0), abre=(0, -.3, 0)); barra(baixo, [(-1.7, 16.0, .7, 1.4), (-5.2, 15.7, .7, 1.4), (-7.6, 14.3, .5, 1.5), (-9.2, 11.8, .12, 1.8)], lambda l, t: 'gume' if t == 2 else 'chapa')
     barra(c, [(-4.6, 14.5, .7, 1.75), (-4.8, 19.6, .7, 1.75)], 'ouro_velho')
     return [c, miolo, cima, baixo]
@@ -245,17 +256,37 @@ def caco(nome, a, b, w, e, i, ab, vira=0, mat='cristal', **k):
     a, b = np.array([*a, 0.0]), np.array([*b, 0.0]); p = Parte(nome, (a + b) / 2, boia=((0, .22, 0), 90, .17 * i), abre=ab, **k); p.cristal(a, b, w, e, mat, ombro=.35, vira=vira); return p
 
 
+def arco(nome, pontos, de, ate, corte0, corte1, mat, **k):
+    """Um pedaço da lâmina curva de cristal: pontos (x, y, meia altura, meia espessura), do trecho de até ate (0 a 1), com as pontas cortadas na diagonal."""
+    q = np.array(pontos, float); c = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(q[:, :2], axis=0), axis=1))]); c /= c[-1]
+    no = lambda s: np.array([np.interp(s, c, q[:, i]) for i in range(4)])
+    def anel(s, corte):
+        fora = []
+        for n, z in ((1, 0), (.35, 1), (-.35, 1), (-1, 0), (-.35, -1), (.35, -1)):
+            a = no(np.clip(s + corte * n, 0, 1)); d = no(min(s + .06, 1))[:2] - no(max(s - .06, 0))[:2]; d /= np.linalg.norm(d); f = np.array([-d[1], d[0]]) * (-1 if d[0] < 0 else 1)
+            fora.append([*(a[:2] + f * n * a[2]), z * a[3]])
+        return fora
+    S = [de] + [x for x in c if de + .05 < x < ate - .05] + [ate]; p = Parte(nome, (*no((de + ate) / 2)[:2], 0), **k)
+    p.liga([anel(s, corte0 if i == 0 else corte1 if i == len(S) - 1 else 0) for i, s in enumerate(S)], mat); return p
+
+
+# frente e trás com a veia; o corte mostra a fratura acesa
+FACES_ARCO = lambda l, t: {-1: 'fratura', -2: 'fratura', 0: 'cristal_claro', 5: 'cristal_claro', 1: 'veia_pico', 4: 'veia_pico'}.get(l, 'cristal')
+
+
 def picareta_de_velarita():
+    """A lâmina em arco partida em três de cada lado: o mesmo cristal da espada, curvado."""
     f = base_velarita(); garra(f[0], 15.4); f.append(nucleo(16.8))
     for s in (-1, 1):
-        for i, (a, b, w, e) in enumerate((((2.2, 17.6), (7.0, 18.0), 3.2, 2.6), ((6.0, 17.4), (10.6, 15.2), 2.7, 2.1), ((9.6, 14.9), (12.8, 10.6), 2.0, 1.6))):
-            f.append(caco(f'caco{i}{"e" if s < 0 else "d"}', (s * a[0], a[1]), (s * b[0], b[1]), w, e, i, (s * (.5 + .6 * i), .3 + .2 * i, 0), mat='cristal' if i else 'cristal_claro'))
+        pts = [(s * x, y, h, e) for (x, y), h, e in zip(ARCO_PICO, (1.5, 1.9, 2.0, 1.7, 1.15, .04), (1.0, 1.3, 1.35, 1.15, .8, .04))]
+        for i, (a, b, c0, c1) in enumerate(((0, .34, 0, .035), (.39, .68, .035, -.035), (.73, 1, -.035, 0))):
+            f.append(arco(f'arco{i}{"e" if s < 0 else "d"}', pts, a, b, c0, c1, FACES_ARCO, boia=((0, .12 * i + .04, 0), 90, -.12 * i), abre=(s * (.2 + .75 * i), .15 - .35 * i, 0)))
     return f
 
 
 def machado_de_velarita():
     f = base_velarita(); garra(f[0], 14.6); f.append(nucleo(16.0))
-    m = lambda l, t: {1: 'cristal_claro', 2: 'cristal_claro', 3: 'cristal_claro', 5: 'fratura', -1: 'fratura', -2: 'fratura'}.get(l, 'cristal')
+    m = lambda l, t: {1: 'cristal_claro', 2: 'cristal_claro', 3: 'cristal_claro', 5: 'fratura', -1: 'fratura', -2: 'fratura'}.get(l, 'veia_machado')
     for i, (c, ab) in enumerate((([(6.0, 6.6, 6.9, 7.2, .2), (9.0, 4.6, 7.4, 9.6, .9), (12.2, 2.9, 7.8, 10.7, 1.2, .1)], (-.8, -1.0, 0)),
                                  ([(13.1, 2.7, 7.9, 11.0, 1.2, .1), (15.6, 2.7, 8.2, 11.6, 1.25, 0), (17.6, 2.7, 7.9, 11.0, 1.2, -.1)], (-1.6, 0, 0)), ([(18.5, 2.9, 7.8, 10.7, 1.2, -.1), (21.6, 4.6, 7.4, 9.6, .9), (24.8, 6.6, 6.9, 7.2, .2)], (-.8, 1.0, 0)))):
         p = Parte(f'gume{i}', (-6, 16, 0), boia=((-.18, 0, 0), 90, .2 * i), abre=ab); crescente(p, c, m); f.append(p)
@@ -267,7 +298,7 @@ def pa_de_velarita():
     f = base_velarita(12.6); c = f[0]; c.torno([(12.2, 1.3), (13.2, 1.7), (14.0, 1.1)], 8, 'prata')
     for s in (-1, 1): barra(c, [(s * .9, 13.4, .8, .9), (s * 3.2, 14.4, .7, .8), (s * 4.6, 16.6, .1, .1)], 'prata')
     n = Parte('nucleo'); n.torno([(13.6, .55), (22, .45)], 4, 'energia'); f.append(n)
-    face = lambda l, t: {-1: 'fratura', -2: 'fratura', 1: 'cristal', 5: 'cristal', 2: 'cristal', 6: 'cristal'}.get(l, 'cristal_claro')
+    face = lambda l, t: {-1: 'fratura', -2: 'fratura', 1: 'cristal_veia', 5: 'cristal_veia', 2: 'cristal', 6: 'cristal'}.get(l, 'cristal_claro')
     for i, (c, ab) in enumerate((([(15.0, -2.2, -1.0, 1.0, 2.2, .9, 0), (17.6, -3.9, -1.5, 1.5, 3.9, 1.15, 0), (20.4, -4.1, -1.6, 1.6, 4.1, 1.05, .34)], (0, 0, 0)), ([(21.7, -4.1, -1.6, 1.6, 4.1, 1.05, .34), (24.2, -3.3, -1.2, 1.2, 3.3, .9, 0), (28.0, -.08, -.03, .03, .08, .08, 0)], (0, 1.4, 0)))):
         p = Parte(f'lamina{i}', (0, 18, 0), boia=((0, .2 * i + .03, 0), 90, 0), abre=ab); p.lamina(c, face); f.append(p)
     return f
@@ -275,8 +306,9 @@ def pa_de_velarita():
 
 def enxada_de_velarita():
     f = base_velarita(); garra(f[0], 15.4); f.append(nucleo(16.8))
-    for i, (a, b, w, e) in enumerate((((-2.2, 17.8), (-7.4, 18.2), 2.6, 2.4), ((-6.4, 17.6), (-11.6, 12.2), 3.0, 2.6))): f.append(caco(f'caco{i}', a, b, w, e, i, (-.5 - .6 * i, .3, 0), mat='cristal' if i else 'cristal_claro'))
-    f.append(caco('contra', (2.2, 17.4), (5.4, 18.4), 1.8, 1.6, 2, (.6, .3, 0))); return f
+    pts = [(-x, y, h, e) for (x, y), h, e in zip([(2.3, 17.5), (4.6, 18.2), (7.4, 18.0), (9.8, 16.4), (11.2, 14.0), (12.0, 10.8)], (1.4, 1.7, 1.75, 1.5, 1.0, .1), (1.0, 1.3, 1.6, 2.1, 2.5, 2.6))]
+    for i, (a, b, c0, c1) in enumerate(((0, .42, 0, .04), (.47, 1, .04, 0))): f.append(arco(f'arco{i}', pts, a, b, c0, c1, FACES_ARCO, boia=((0, .16 * i + .04, 0), 90, -.12 * i), abre=(-.3 - .9 * i, .1 - .3 * i, 0)))
+    f.append(caco('contra', (2.2, 17.2), (6.0, 18.4), 2.0, 1.8, 2, (.6, .3, 0), mat='cristal_claro')); return f
 
 
 def halo(y, r, gordo=.8, n=12, sobe=1.6):
@@ -343,16 +375,18 @@ def enxada_de_soberanio():
 
 
 def cetro_da_coroa():
-    """Cinco pontas de coroa, cinco ferramentas: elas guardam o cristal da liga, que flutua no meio."""
-    c = Parte('cabo'); haste(c, 14.5, 'grafite', 'cabo_real', 'ouro', base=-6.5, nos=(6.4, 7.6, 12.4)); c.torno([(-9.4, .2), (-8.3, 1.1), (-7.0, 1.1)], 8, 'violeta')
-    c.torno([(13.0, 1.2), (14.0, 2.4), (15.2, 3.3), (16.2, 3.3), (16.8, 2.8)], 10, lambda l, t: 'marfim' if t == 1 else 'ouro')
-    for k in range(5): c.torno([(0, .65), (.4, .6), (.7, .25)], 6, 'violeta', m=rot('y', 72 * k + 36) @ rot('x', 90), em=np.array(rot('y', 72 * k + 36)) @ (0, 15.7, 3.0))
+    """Uma coroa na ponta de um cetro: cinco pontas, cinco ferramentas, em volta do cristal da liga, que flutua no meio."""
+    c = Parte('cabo'); haste(c, 14.0, 'marfim', 'cabo_real', 'ouro', base=-6.5, nos=(8.2,)); c.torno([(-9.4, .2), (-8.3, 1.1), (-7.0, 1.1)], 8, 'violeta')
+    c.torno([(11.6, 1.2), (12.4, 1.7), (13.2, 1.2)], 8, 'ouro_claro')
+    c.torno([(13.0, 1.2), (14.0, 2.4), (15.0, 3.5)], 10, 'ouro_claro'); c.torno([(15.0, 3.7), (16.9, 3.7)], 10, 'marfim'); c.torno([(16.8, 3.95), (17.4, 3.95)], 10, 'ouro_claro'); c.torno([(14.8, 3.95), (15.3, 3.95)], 10, 'ouro_claro')
+    for k in range(5): m = rot('y', 72 * k); c.torno([(0, .8), (.45, .7), (.75, .25)], 6, 'violeta', m=m @ rot('x', 90), em=np.array(m) @ (0, 16.05, 3.5))
     f = [c]
     for k in range(5):
-        m = rot('y', 72 * k); d = m @ np.array([0, 0, 1.0]); p = Parte(f'ponta{k}', d * 3 + (0, 16.4, 0), abre=tuple(d * 1.1 + (0, .3, 0)))
-        p.liga([[(-w, y, z), (0, y, z + .35), (w, y, z), (0, y, z - g)] for y, w, z, g in ((16.0, 1.9, 3.0, .7), (17.6, 1.7, 3.7, .8), (19.4, 1.95, 4.7, .8), (21.4, 1.2, 5.7, .7), (24.4, .05, 6.9, .05))], lambda l, t: ('ouro_claro' if t >= 2 else 'marfim') if l in (0, 1) else 'ouro', m=m); f.append(p)
-    g = Parte('cristal', (0, 23, 0), gira=('y', 140), boia=((0, .35, 0), 90, 0), abre=(0, 1.4, 0)); g.cristal((0, 18.2, 0), (0, 28.6, 0), 4.6, 4.6, 'violeta', ombro=.42); f.append(g)
-    h = halo(23.2, 4.6, .8, 14, 2.2); h.mov['gira'] = ('y', -200); return f + [h]
+        m = rot('y', 72 * k); d = m @ np.array([0, 0, 1.0]); p = Parte(f'ponta{k}', d * 3.5 + (0, 17.2, 0), abre=tuple(d * 1.2 + (0, .3, 0)))
+        # a ponta: marfim por fora, com a quina no meio, e ouro por dentro e na ponta
+        p.liga([[(-w, y, z), (0, y, z + .5), (w, y, z), (0, y, z - g)] for y, w, z, g in ((17.2, 1.9, 3.2, .4), (18.6, 1.55, 3.5, .5), (20.2, 1.8, 3.9, .6), (22.0, 1.25, 4.5, .55), (25.4, .05, 5.5, .05))], lambda l, t: ('ouro_claro' if t == 3 else 'marfim_lamina') if l in (0, 1) else 'ouro_claro', m=m); f.append(p)
+    g = Parte('cristal', (0, 23.4, 0), gira=('y', 140), boia=((0, .35, 0), 90, 0), abre=(0, 1.4, 0)); g.cristal((0, 18.6, 0), (0, 29.4, 0), 4.4, 4.4, 'violeta', ombro=.42); f.append(g)
+    return f + [halo(11.0, 3.2)]
 
 
 FERRAMENTAS = ('espada', 'picareta', 'machado', 'pa', 'enxada')

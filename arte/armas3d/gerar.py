@@ -52,6 +52,6 @@ if __name__ == '__main__':
     for n, partes in P.items():
         grava(ASSETS + f'soberania_bridge/armas3d/{n}.json', malha(n, partes, T.size))
         grava(ASSETS + f'soberania/models/item/{n}.json', {'parent': 'minecraft:item/generated', 'textures': {'layer0': f'soberania:item/{n}'}, 'display': vistas(n)})
-        icones.icone(n, partes, T, B).save(ASSETS + f'soberania/textures/item/{n}.png', optimize=True)
+        icones.icone(n).save(ASSETS + f'soberania/textures/item/{n}.png', optimize=True)
         print(n, 'faces', sum(len(p.faces) for p in partes), 'brilho', sum(f.brilha for p in partes for f in p.faces))
     print('textura', T.size)

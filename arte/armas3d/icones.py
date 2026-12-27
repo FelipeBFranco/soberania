@@ -1,8 +1,6 @@
-"""O ícone de 16 pixels, tirado da própria malha: cada pixel fica com a cor que mais aparece nele, e um contorno escuro fecha a silhueta."""
+"""O ícone de 16 pixels, desenhado à parte: a malha tem detalhe demais para caber. Um contorno escuro fecha a silhueta."""
 import numpy as np
 from PIL import Image
-import ver
-from malha import rot
 
 CONTORNO = {'stiflerita': (15, 16, 22), 'velarita': (24, 9, 44), 'soberanio': (62, 38, 22), 'coroa': (62, 38, 22)}
 
@@ -10,7 +8,7 @@ CONTORNO = {'stiflerita': (15, 16, 22), 'velarita': (24, 9, 44), 'soberanio': (6
 def h(c): return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
 
 
-# As espadas têm detalhe demais para 16 pixels: o ícone é desenhado à parte, na diagonal. s anda do cabo para a ponta, d atravessa a lâmina.
+# As peças ficam na diagonal. s anda do cabo para a ponta, d atravessa a lâmina.
 def _stiflerita(s, d):
     if s <= -12: return 'e8bf62' if d <= 0 else 'ad7629'
     if s <= -8: return ('6a4638' if s % 4 < 2 else '3d2622') if abs(d) <= 1 else None
@@ -43,26 +41,90 @@ def _soberanio(s, d):
     return {0: 'b978fa' if s < 10 else 'fff5d9', -1: 'fffdf2', -2: 'fff5d9', 1: 'f2dba8', 2: 'dcbc84'}[d]
 
 
-ESPADAS = {'espada_de_stiflerita': _stiflerita, 'espada_de_velarita': _velarita, 'espada_de_soberanio': _soberanio}
+# As outras ferramentas: a mesma silhueta nos três metais, com as cores e a marca de cada um.
+# borda clara, borda, corpo, corpo escuro, enfeite claro, enfeite escuro, luz clara, luz, cabo claro, cabo escuro
+CORES = {'stiflerita': ('b4bcc9', '8a93a3', '4c515e', '2d3039', 'e8bf62', 'ad7629', 'ffdc7a', 'f37a17', '6a4638', '3d2622'),
+         'velarita': ('f6ebff', 'dcbcff', '9558e2', '55209a', 'e8edfb', 'a5aed0', '9ef2fb', '22aed4', '564a94', '2d2558'),
+         'soberanio': ('fffdf2', 'fff5d9', 'f2dba8', 'dcbc84', 'ffe68c', 'c78322', 'dcb2ff', '9549e6', 'f2dba8', '6f2cc0')}
 
 
-def icone(nome, partes, T, B, lado=16):
-    if nome in ESPADAS:
-        fora = np.zeros((16, 16, 4), np.uint8)
-        for y in range(1, 15):
-            for x in range(1, 15):
-                c = ESPADAS[nome](x - y, x + y - 15)
-                if c: fora[y, x] = (*h(c), 255)
-        return contorna(fora, nome)
-    K = 16; v = rot('z', -45)
-    pts = np.concatenate([(f.v @ v.T)[:, :2] for p in partes for f in p.faces]); a, b = pts.min(0), pts.max(0); esc = (lado - 2) / max(b - a); c = v.T @ np.array([*(a + b) / 2, 0])
-    chave = (255, 0, 255); g = np.asarray(ver.desenha(partes, T, B, v, esc * K, (lado * K, lado * K), c, fundo=chave, ss=1, claro=1.25)).astype(int)
-    fora = np.zeros((lado, lado, 4), np.uint8)
-    for y in range(lado):
-        for x in range(lado):
-            q = g[y * K:y * K + K, x * K:x * K + K].reshape(-1, 3); q = q[~((q == chave).all(1))]
-            if len(q) < K * K * .42: continue
-            grupos, n = np.unique(q // 40, axis=0, return_counts=True); m = q[(q // 40 == grupos[n.argmax()]).all(1)].mean(0); fora[y, x] = (*m, 255)
+def _cabo(C, s, d, topo):
+    """Cabo na diagonal, com o pomo na ponta de baixo e um anel no meio."""
+    if s > topo or d not in (0, 1) and not (s <= -9 and abs(d) <= 1): return None
+    if s <= -11: return C[6] if d <= 0 else C[7]
+    if s <= -9: return C[4] if d <= 0 else C[5]
+    if s in (-3, -2): return C[4] if d == 0 else C[5]
+    return C[8] if d == 0 else C[9]
+
+
+def _braco(C, metal, x, y, lado):
+    """Meio arco da picareta, em três fios: borda, luz e corpo. x corre do meio (12) para a ponta (3)."""
+    fio = y - 1
+    if not (0 <= fio <= 2 and (5, 3, 6)[fio] <= x <= (10, 12, 12)[fio]): return None
+    if metal == 'velarita' and x in (6, 9): return C[3] if fio == 1 else None
+    if metal == 'stiflerita' and x == 8: return C[4] if lado < 0 else C[5]
+    if fio == 0: return C[4] if metal == 'soberanio' else C[0] if lado < 0 else C[1]
+    if fio == 1: return C[1] if x <= 4 else (C[6] if x % 3 else C[7]) if metal != 'soberanio' else C[0] if lado < 0 else C[2]
+    return C[2] if lado < 0 and metal != 'stiflerita' else C[3] if metal != 'soberanio' else C[7]
+
+
+def _miolo(C, s, d): return (C[6] if d <= 0 else C[7]) if 7 <= s <= 9 and abs(d) <= 1 else (C[4] if d < 0 else C[5]) if 6 <= s <= 10 and abs(d) <= 2 else None
+
+
+def _picareta(C, metal, x, y):
+    return _miolo(C, x - y, x + y - 15) or _braco(C, metal, x, y, -1) or _braco(C, metal, 15 - y, 15 - x, 1) or _cabo(C, x - y, x + y - 15, 8)
+
+
+def _enxada(C, metal, x, y):
+    s, d = x - y, x + y - 15
+    if 3 <= x <= 5 and 2 <= y <= 5 and x - 3 <= 5 - y + 1: return C[0] if x == 3 or y == 5 else C[1] if x == 4 else C[2]
+    return _miolo(C, s, d) or _braco(C, metal, x, y, -1) or (C[4] if d <= 3 else C[5]) * (s in (7, 8, 9) and 3 <= d <= 4) or _cabo(C, s, d, 8)
+
+
+def _machado(C, metal, x, y):
+    s, d = x - y, x + y - 15; r = abs(s - 3); meia = 1.6 - .85 * (d + 2)
+    if -8 <= d <= -2 and r <= meia:
+        if metal == 'velarita' and r == 2 and d > -7: return C[3]
+        if d <= -7 or r + 2 > meia and d <= -4: return C[0] if s >= 3 else C[1]
+        if metal == 'stiflerita' and d == -2: return C[4] if s > 3 else C[5]
+        if r == 0 or metal == 'stiflerita' and r in (2, 3) and d == -5 or r == 1 and d % 2 and metal != 'soberanio': return C[6] if d < -4 else C[7]
+        return C[4] if metal == 'soberanio' and d == -3 else C[2] if s > 3 else C[3]
+    if 1 <= s <= 5 and abs(d) <= 1: return (C[6] if d <= 0 else C[7]) if 2 <= s <= 4 else C[4] if d < 0 else C[5]
+    if 2 <= d <= 3 and 2 <= s <= 4: return C[1] if metal == 'velarita' else C[4] if s > 2 else C[5]
+    return _cabo(C, s, d, 6)
+
+
+def _pa(C, metal, x, y):
+    s, d = x - y, x + y - 15; r = abs(d); largo = 3 if 5 <= s <= 9 else 2 if s in (4, 10) else 13 - s
+    if s in (2, 3) and r <= 2: return C[4] if d <= 0 else C[5]
+    if 4 <= s <= 13 and r <= largo:
+        if metal == 'velarita' and s - d in (7, 8) and r: return C[3]
+        if metal == 'stiflerita' and s == 5: return C[4] if d <= 0 else C[5]
+        if d == 0 and s < 12: return C[6] if s % 4 < 2 else C[7]
+        if r == largo: return C[0] if d < 0 else C[1]
+        return C[7] if metal == 'stiflerita' and s % 4 == 0 else C[2] if d < 0 else C[3]
+    return _cabo(C, s, d, 3)
+
+
+def _cetro(C, metal, x, y):
+    s, d = x - y, x + y - 15; r = abs(d)
+    if 4 <= s <= 13 and r <= (1 if 6 <= s <= 11 else 0): return 'f8ecff' if d < 0 or s >= 12 else C[6] if d == 0 else C[7]
+    if s in (2, 3) and r <= 4: return C[7] if r == 0 else C[6] if r == 3 else C[4] if d < 0 else C[5]
+    if 4 <= s <= 10 and 2 <= r <= 5 and r >= 2 + (s - 4) * .4 and r <= 4.2 + (s - 4) * .25: return C[4] if s >= 8 else C[0] if d < 0 else C[2]
+    if s in (0, 1) and r <= 2: return C[4] if d <= 0 else C[5]
+    return _cabo(C, s, d, 1)
+
+
+DESENHO = {'picareta': _picareta, 'machado': _machado, 'pa': _pa, 'enxada': _enxada, 'cetro': _cetro}
+
+
+def icone(nome):
+    peca, metal = nome.split('_')[0], nome.split('_')[-1].replace('coroa', 'soberanio')
+    cor = {'stiflerita': _stiflerita, 'velarita': _velarita, 'soberanio': _soberanio}[metal]; fora = np.zeros((16, 16, 4), np.uint8)
+    for y in range(1, 15):
+        for x in range(1, 15):
+            c = cor(x - y, x + y - 15) if peca == 'espada' else DESENHO[peca](CORES[metal], metal, x, y)
+            if c: fora[y, x] = (*h(c), 255)
     return contorna(fora, nome)
 
 

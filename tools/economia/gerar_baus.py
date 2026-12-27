@@ -117,6 +117,7 @@ for i, k in sorted(onde.items()): trocas[k].append(i)
 for k in sorted({*trocas, ('geral', 1)}): grava(T / 'troca' / f'{k[0]}_{k[1]}.json', troca(*k))
 L = DADOS / 'soberania/limpeza_de_baus'; L.mkdir(exist_ok=True)
 (L / 'padrao.json').write_text(json.dumps({'trocas': LIXO['trocas'], 'minimo': LIXO['minimo'], 'outros': {'faixa': 1, 'troca': 'soberania:baus/troca/geral_1'},
+    'fixos': [{'item': i, 'quantos': int(n)} for i, n in (x.split() for x in LIXO['fixos'])],
     'lugares': [{'faixa': n, 'troca': f'soberania:baus/troca/{t}_{n}', 'baus': ids} for (t, n), ids in sorted(trocas.items())]}, indent=1) + '\n')
 (DUMP / 'lixo.txt').write_text(''.join(f'{i}\t{c}\n' for c, l in (('sempre', SEMPRE), ('faixa2', DA_2), ('fraco', FRACO)) for i in sorted(l)))
 # As sementes do Herbs and Harvest só existiam em baú: saem de lá e passam a ser vendidas no Mercado do Farming for Blockheads, 1 esmeralda cada

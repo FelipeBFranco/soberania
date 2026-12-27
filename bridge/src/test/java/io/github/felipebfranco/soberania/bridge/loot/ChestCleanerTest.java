@@ -30,6 +30,7 @@ public final class ChestCleanerTest {
         Set<ResourceLocation> seen = new HashSet<>();
         for (ChestCleaner.Place place : rules.places()) for (ResourceLocation chest : place.chests()) check(seen.add(chest), chest + " in one place only");
         check(seen.size() > 700, "the pack's chests are all there");
+        check(rules.fixed().size() > 5, "something to put in the chests that have no table");
         System.out.println("ChestCleanerTest: " + checks + " checks passed");
     }
 

@@ -11,6 +11,8 @@
     "EntityMixin",
     "LootTableMixin",
     "MobMixin",
+    "StructureTemplateAccessor",
+    "StructureTemplateManagerMixin",
     "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",
     "WoodcutterRecipesMixin"

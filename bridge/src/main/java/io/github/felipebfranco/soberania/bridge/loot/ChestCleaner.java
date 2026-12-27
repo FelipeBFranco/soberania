@@ -3,10 +3,15 @@ package io.github.felipebfranco.soberania.bridge.loot;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import io.github.felipebfranco.soberania.bridge.JsonDefinitions;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.nbt.Tag;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.Container;
@@ -14,21 +19,28 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.PotionItem;
 import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.level.block.BarrelBlock;
+import net.minecraft.world.level.block.ChestBlock;
 import net.minecraft.world.level.block.entity.DecoratedPotBlockEntity;
 import net.minecraft.world.level.block.entity.DispenserBlockEntity;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.AddReloadListenerEvent;
+import net.neoforged.neoforge.server.ServerLifecycleHooks;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
 /**
  * Takes the junk (rotten flesh, common seeds and saplings, worn wooden tools...) out of every chest the world fills from a
  * loot table and puts something useful of the same place and tier instead. Runs only when a container is being filled, so mob
- * drops, fishing and broken blocks never reach it. What is junk is said by item tags; the rest comes from
+ * drops, fishing and broken blocks never reach it. Chests whose items are written inside the structure file are cleaned once, when the
+ * file is read. What is junk is said by item tags; the rest comes from
  * {@code data/<ns>/limpeza_de_baus/*.json}, written by tools/economia/gerar_baus.py.
  */
 public final class ChestCleaner {
@@ -46,13 +58,21 @@ public final class ChestCleaner {
             ResourceLocation.CODEC.listOf().optionalFieldOf("baus", List.of()).forGetter(Place::chests)).apply(i, Place::new));
     }
 
+    /** What takes the place of junk in a chest without a loot table. */
+    record Fixed(ResourceLocation item, int count) {
+        static final Codec<Fixed> CODEC = RecordCodecBuilder.create(i -> i.group(
+            ResourceLocation.CODEC.fieldOf("item").forGetter(Fixed::item),
+            Codec.intRange(1, 64).fieldOf("quantos").forGetter(Fixed::count)).apply(i, Fixed::new));
+    }
+
     /** @param swaps at most this many replacements per chest; @param least a chest that lost junk never ends with fewer stacks than this, if it had them */
-    record Rules(int swaps, int least, Place other, List<Place> places) {
+    record Rules(int swaps, int least, Place other, List<Place> places, List<Fixed> fixed) {
         static final Codec<Rules> CODEC = RecordCodecBuilder.create(i -> i.group(
             Codec.intRange(0, 27).fieldOf("trocas").forGetter(Rules::swaps),
             Codec.intRange(0, 27).fieldOf("minimo").forGetter(Rules::least),
             Place.CODEC.fieldOf("outros").forGetter(Rules::other),
-            Place.CODEC.listOf().fieldOf("lugares").forGetter(Rules::places)).apply(i, Rules::new));
+            Place.CODEC.listOf().fieldOf("lugares").forGetter(Rules::places),
+            Fixed.CODEC.listOf().optionalFieldOf("fixos", List.of()).forGetter(Rules::fixed)).apply(i, Rules::new));
     }
 
     private static volatile Rules rules;
@@ -94,6 +114,44 @@ public final class ChestCleaner {
         context.getResolver().get(Registries.LOOT_TABLE, place.swap()).ifPresent(swap -> {
             for (int i = 0; i < swaps; i++) roll(swap.value(), context, loot);
         });
+    }
+
+    /** The structure file was just read and nobody uses it yet: its chests lose the junk here, once, whatever the number of copies in the world. */
+    public static void clean(ResourceLocation structure, List<StructureTemplate.Palette> palettes) {
+        Rules now = rules;
+        MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
+        if (now == null || now.fixed().isEmpty() || server == null || structure.getNamespace().startsWith("soberania") || structure.getPath().startsWith("gametest/")) return;
+        for (StructureTemplate.Palette palette : palettes) {
+            for (StructureTemplate.StructureBlockInfo block : palette.blocks()) {
+                CompoundTag chest = block.nbt();
+                if (chest == null || !chest.contains("Items", Tag.TAG_LIST) || !(block.state().getBlock() instanceof ChestBlock || block.state().getBlock() instanceof BarrelBlock)) continue;
+                clean(chest.getList("Items", Tag.TAG_COMPOUND), Math.floorMod(block.pos().hashCode() + structure.hashCode(), now.fixed().size()), now, server.registryAccess());
+            }
+        }
+    }
+
+    private static void clean(ListTag items, int first, Rules now, HolderLookup.Provider registries) {
+        List<Byte> free = new ArrayList<>();
+        int left = 0;
+        for (Iterator<Tag> each = items.iterator(); each.hasNext(); ) {
+            CompoundTag item = (CompoundTag) each.next();
+            ItemStack stack = ItemStack.parseOptional(registries, item);
+            if (stack.isEmpty() || !isJunk(stack, 1)) {
+                left++;
+                continue;
+            }
+            free.add(item.getByte("Slot"));
+            each.remove();
+        }
+        int swaps = swaps(free.size(), left, now.swaps(), now.least());
+        for (int i = 0; i < swaps; i++) {
+            Fixed fixed = now.fixed().get((first + i) % now.fixed().size());
+            CompoundTag item = new CompoundTag();
+            item.putByte("Slot", free.get(i));
+            item.putString("id", fixed.item().toString());
+            item.putInt("count", fixed.count());
+            items.add(item);
+        }
     }
 
     /** One replacement per stack taken, up to the limit; more only when the chest would look bare. */

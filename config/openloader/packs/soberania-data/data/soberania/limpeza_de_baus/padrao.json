@@ -5,6 +5,56 @@
   "faixa": 1,
   "troca": "soberania:baus/troca/geral_1"
  },
+ "fixos": [
+  {
+   "item": "minecraft:bread",
+   "quantos": 4
+  },
+  {
+   "item": "minecraft:iron_ingot",
+   "quantos": 3
+  },
+  {
+   "item": "minecraft:string",
+   "quantos": 6
+  },
+  {
+   "item": "minecraft:raw_copper",
+   "quantos": 6
+  },
+  {
+   "item": "minecraft:gunpowder",
+   "quantos": 5
+  },
+  {
+   "item": "minecraft:gold_ingot",
+   "quantos": 2
+  },
+  {
+   "item": "minecraft:experience_bottle",
+   "quantos": 2
+  },
+  {
+   "item": "mekanism:raw_osmium",
+   "quantos": 3
+  },
+  {
+   "item": "minecraft:ender_pearl",
+   "quantos": 1
+  },
+  {
+   "item": "minecraft:lapis_lazuli",
+   "quantos": 6
+  },
+  {
+   "item": "minecraft:arrow",
+   "quantos": 12
+  },
+  {
+   "item": "minecraft:golden_carrot",
+   "quantos": 4
+  }
+ ],
  "lugares": [
   {
    "faixa": 2,

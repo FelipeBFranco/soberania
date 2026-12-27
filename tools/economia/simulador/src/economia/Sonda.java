@@ -174,6 +174,12 @@ public class Sonda {
                     ResourceKey<?> k = null; String via = null;
                     if (lootr.isInstance(be)) { k = (ResourceKey<?>) tab.invoke(be); via = "lootr"; }
                     else if (be instanceof net.minecraft.world.RandomizableContainer r) { k = r.getLootTable(); via = "jogo"; }
+                    if (k == null && be instanceof net.minecraft.world.level.block.entity.RandomizableContainerBlockEntity r && (be.getBlockState().getBlock() instanceof net.minecraft.world.level.block.ChestBlock || be.getBlockState().getBlock() instanceof net.minecraft.world.level.block.BarrelBlock)) {
+                        // sem tabela: os itens vieram escritos no arquivo da estrutura
+                        int oc = 0, sj = 0; Map<String, Integer> tem = new TreeMap<>(); for (int q = 0; q < r.getContainerSize(); q++) { var st = r.getItem(q); if (st.isEmpty()) continue; oc++; if (lixo(st, 1)) sj++; tem.merge(BuiltInRegistries.ITEM.getKey(st.getItem()).toString(), st.getCount(), Integer::sum); }
+                        if (oc == 0) continue; total++; if (sj > 0) sujos++;
+                        var o = new JsonObject(); o.addProperty("estrutura", e.getKey()); o.addProperty("tabela", "(itens fixos)"); o.addProperty("via", "arquivo"); o.addProperty("espacos", oc); o.addProperty("lixo", sj); o.add("itens", GSON.toJsonTree(tem)); w.write(GSON.toJson(o)); w.newLine(); continue;
+                    }
                     if (k == null || nesta >= cada || porTabela.merge(k.location().toString(), 1, Integer::sum) > 2) continue;
                     var quem = net.neoforged.neoforge.common.util.FakePlayerFactory.get(n, new com.mojang.authlib.GameProfile(UUID.randomUUID(), "teste" + total)); quem.setPos(Vec3.atCenterOf(be.getBlockPos()));
                     net.minecraft.world.Container c;

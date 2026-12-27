@@ -33,10 +33,10 @@ def vistas(nome):
         return {'rotation': meu_giro, 'translation': [round(float(a), 3) for a in np.array(desloca) + punho], 'scale': [escala] * 3}
     def centro(giro, desloca, escala):
         R = rot('x', giro[0]) @ rot('y', giro[1]) @ rot('z', giro[2]); return {'rotation': giro, 'translation': [round(float(a), 3) for a in np.array(desloca) - R @ (np.array([0, meio, 0.]) * escala)], 'scale': [escala] * 3}
-    t, p = (.70, .56) if espada else (.72, .58)
+    t, p = (.70, .44) if espada else (.72, .47)
     # A vista da esquerda é espelhada pelo jogo: vale o deslocamento já no lado direito.
     return {'thirdperson_righthand': mao((0, -90, 55), (0, 4, .5), .85, t, [0, -90, 10]), 'thirdperson_lefthand': mao((0, -90, 55), (0, 4, .5), .85, t, [0, 90, -10]),
-            'firstperson_righthand': mao((0, -90, 25), (1.13, 3.2, 1.13), .68, p, [0, -90, -20]), 'firstperson_lefthand': mao((0, -90, 25), (1.13, 3.2, 1.13), .68, p, [0, 90, 20]),
+            'firstperson_righthand': mao((0, -90, 25), (1.6, 3.6, -.6), .68, p, [0, -90, -20]), 'firstperson_lefthand': mao((0, -90, 25), (1.6, 3.6, -.6), .68, p, [0, 90, 20]),
             'ground': centro([0, 0, -45], (0, 3, 0), .42), 'fixed': centro([0, 180, -45], (0, 0, 0), .56), 'head': centro([0, 180, 0], (0, 14, 0), .7),
             'gui': {'rotation': [0, 0, 0], 'translation': [0, 0, 0], 'scale': [1, 1, 1]}}
 

@@ -69,7 +69,13 @@ final class CapitalRepair {
     }
 
     static void tick() {
-        if (running == null || !running.work()) return;
+        if (running == null) return;
+        try {
+            if (!running.work()) return;
+        } catch (RuntimeException e) {
+            // Better a city with a crooked door than a server that cannot start.
+            SoberaniaBridge.LOG.error("The capital's repair stopped halfway, it is left for the next start", e);
+        }
         stop();
     }
 

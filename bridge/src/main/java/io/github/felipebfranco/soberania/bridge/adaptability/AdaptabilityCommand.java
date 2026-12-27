@@ -76,6 +76,11 @@ public final class AdaptabilityCommand {
     }
 
     private static int measure(CommandContext<CommandSourceStack> context) {
+        // Bosses too come to the world for an instant, and some of them strike at once.
+        if (context.getSource().getServer().getPlayerCount() > 0) {
+            context.getSource().sendFailure(Component.literal("Só com o servidor vazio: isto traz ao mundo, por um instante, uma criatura de cada espécie."));
+            return 0;
+        }
         try {
             return say(context, AbsorbMeasure.run(context.getSource().getLevel()));
         } catch (IOException e) {

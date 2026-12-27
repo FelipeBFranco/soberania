@@ -73,11 +73,14 @@ public final class BridgeConfig {
         .define("adaptabilidade.uma_vez_por_especie", true);
 
     public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_NOT = BUILDER
-        .comment("Atributos que nunca são absorvidos: ou mudam o corpo do portador, ou o número da criatura não quer dizer o mesmo num jogador.")
+        .comment("Atributos que nunca são absorvidos: ou mudam o corpo e o alcance do portador, ou o número da criatura não quer dizer o mesmo num jogador. Tirar um daqui faz ele ser absorvido das próximas mortes.")
         .defineListAllowEmpty("adaptabilidade.atributos_de_fora", List.of(
             "minecraft:generic.scale", "minecraft:generic.gravity", "minecraft:generic.follow_range", "minecraft:generic.movement_speed",
             "minecraft:generic.flying_speed", "minecraft:generic.step_height", "minecraft:generic.jump_strength", "minecraft:generic.attack_speed",
-            "minecraft:generic.fall_damage_multiplier", "minecraft:generic.burning_time", "neoforge:nametag_distance",
+            "minecraft:generic.fall_damage_multiplier", "minecraft:generic.safe_fall_distance", "minecraft:generic.burning_time",
+            "minecraft:player.entity_interaction_range", "minecraft:player.block_interaction_range", "minecraft:generic.attack_knockback", "minecraft:zombie.spawn_reinforcements",
+            "neoforge:nametag_distance", "neoforge:swim_speed", "manascore_attribute:swim_speed_multiplier", "minecolonies:mc_mob_damage",
+            "tensura:presence_sense", "tensura:presence_sense_radius",
             "tensura:height_multiplier", "tensura:width_multiplier", "tensura:limited_spiritual_max_aura", "tensura:limited_spiritual_max_magicule"),
             () -> "", line -> line instanceof String);
 

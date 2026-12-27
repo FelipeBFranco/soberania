@@ -179,13 +179,13 @@ final class AdaptabilityProof {
 
     private static void kill(LivingEntity victim, DamageSource source) {
         victim.invulnerableTime = 0;
-        victim.hurt(source, Float.MAX_VALUE);
+        victim.hurt(source, 1000);
     }
 
     private boolean hurts(DamageSource source) {
         bearer.setHealth(bearer.getMaxHealth());
         bearer.invulnerableTime = 0;
-        bearer.hurt(source, 4);
+        bearer.hurt(source, bearer.getMaxHealth() / 2);
         boolean hurt = bearer.getHealth() < bearer.getMaxHealth();
         bearer.setHealth(bearer.getMaxHealth());
         bearer.invulnerableTime = 0;

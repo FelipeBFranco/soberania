@@ -3,6 +3,7 @@
   "item.soberania.grimorio_do_destino": "Grimório do Destino",
   "item.soberania.grimorio_do_destino.dica": "Segure o botão direito: ele sorteia uma habilidade única que você ainda não tem.",
   "item.soberania.grimorio_do_destino.dica2": "Se fechar antes da hora, nada se perde.",
+  "item.soberania.grimorio_do_destino.sem_espaco": "Seu inventário está cheio. O Grimório do Destino continua guardado na missão: abra um espaço e resgate de novo.",
   "item.soberania.grimorio_do_destino.nada": "O Grimório não tem mais nada para lhe ensinar.",
   "item.soberania.grimorio_do_destino.recusada": "%s não despertou. %s O Grimório continua inteiro.",
   "item.soberania.grimorio_do_destino.motivo.energia": "Falta Energia da Alma: ela pede %s e você tem %s. Junte mais e abra de novo.",

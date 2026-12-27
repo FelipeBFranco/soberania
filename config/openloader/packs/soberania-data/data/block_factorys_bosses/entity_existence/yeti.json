@@ -8,8 +8,6 @@
   "type": "block_factorys_bosses:yeti",
   "abilities": [
     "tensura:cold_nullification",
-    "tensura:physical_attack_resistance",
-    "tensura:magic_resistance",
     "tensura:abnormal_condition_nullification"
   ],
   "spiritualHealth": 900,

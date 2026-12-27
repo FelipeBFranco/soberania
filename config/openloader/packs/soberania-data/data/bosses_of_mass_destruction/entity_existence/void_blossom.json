@@ -8,8 +8,6 @@
   "type": "bosses_of_mass_destruction:void_blossom",
   "abilities": [
     "tensura:poison_nullification",
-    "tensura:physical_attack_resistance",
-    "tensura:magic_resistance",
     "tensura:abnormal_condition_nullification"
   ],
   "spiritualHealth": 1200,

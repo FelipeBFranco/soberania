@@ -26,5 +26,15 @@
   "soberania.poder.estilhacos.texto": "o golpe fere os inimigos em volta",
   "soberania.poder.prisao": "Prisão de cristal",
   "soberania.poder.prisao.texto": "o quarto golpe prende o alvo",
-  "entity.soberania.efeito_de_metal": "Poder de metal"
+  "entity.soberania.efeito_de_metal": "Poder de metal",
+  "soberania.poder.mais": "Segure Shift para ver o que cada um faz",
+  "soberania.poder.area.2": "5 por 5",
+  "soberania.poder.area5": "Área",
+  "soberania.poder.area5.texto": "agache para quebrar um bloco só",
+  "soberania.poder.experiencia": "Sabedoria",
+  "soberania.poder.experiencia.texto": "blocos dão o dobro de experiência",
+  "soberania.poder.corte": "Corte de luz",
+  "soberania.poder.corte.texto": "golpeie o ar com a força cheia",
+  "soberania.poder.julgamento": "Julgamento",
+  "soberania.poder.julgamento.texto": "no quarto golpe, uma espada de luz cai do céu"
 }

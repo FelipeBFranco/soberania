@@ -24,6 +24,11 @@ public final class ToolSettings {
     final ModConfigSpec.DoubleValue shardRadius;
     final ModConfigSpec.IntValue shardMost;
     final ModConfigSpec.DoubleValue prisonSeconds;
+    final ModConfigSpec.DoubleValue moreExperience;
+    final ModConfigSpec.DoubleValue slashDamage;
+    final ModConfigSpec.IntValue slashRange;
+    final ModConfigSpec.DoubleValue judgementDamage;
+    final ModConfigSpec.DoubleValue judgementRadius;
 
     public ToolSettings(ModConfigSpec.Builder builder) {
         for (ToolPower power : ToolPower.values()) on.put(power, builder.comment(power.words).define("metais.ferramentas." + power.id + ".ligado", true));
@@ -44,5 +49,10 @@ public final class ToolSettings {
         shardRadius = builder.comment("A quantos blocos do alvo eles alcançam.").defineInRange("metais.ferramentas.estilhacos.raio", 3.0, 0.5, 16);
         shardMost = builder.comment("Quantos inimigos eles acertam, no máximo.").defineInRange("metais.ferramentas.estilhacos.maximo", 6, 1, 50);
         prisonSeconds = builder.comment("Por quantos segundos o alvo fica preso.").defineInRange("metais.ferramentas.prisao.segundos", 2.0, 0.1, 30);
+        moreExperience = builder.comment("Por quanto multiplica a experiência dos blocos.").defineInRange("metais.ferramentas.experiencia.vezes", 2.0, 1, 100);
+        slashDamage = builder.comment("Que parte do dano da espada o corte de luz leva.").defineInRange("metais.ferramentas.corte.dano", 0.5, 0, 10);
+        slashRange = builder.comment("Quantos blocos ele voa.").defineInRange("metais.ferramentas.corte.alcance", 16, 2, 48);
+        judgementDamage = builder.comment("Quantas vezes o dano da espada o Julgamento leva a cada inimigo.").defineInRange("metais.ferramentas.julgamento.dano", 1.0, 0, 20);
+        judgementRadius = builder.comment("A quantos blocos de onde ela cai.").defineInRange("metais.ferramentas.julgamento.raio", 4.0, 1, 16);
     }
 }

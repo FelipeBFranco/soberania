@@ -456,6 +456,14 @@ def cristais_de_velarita():
     return f
 
 
+def corte_de_soberanio():
+    """Corte de luz: um crescente fino, com o fio violeta na frente (x negativo) e a cauda aberta."""
+    p = Parte('corte'); n = 12; c = []
+    for i in range(-n, n + 1):
+        y = i * 2.2; frente = 15 - y * y / 58; tras = min(9.5 - y * y / 95, frente - .25); c.append((y, tras, tras + (frente - tras) * .45, frente, max(.08, .9 * (1 - (i / n) ** 2))))
+    crescente(p, c, lambda l, t: {1: 'luz_violeta', 2: 'luz_violeta', 3: 'luz_violeta'}.get(l, 'sol')); return [p]
+
+
 CLAROS = {'marfim': 'marfim_claro', 'marfim_lamina': 'marfim_lamina_clara'}
 
 
@@ -472,4 +480,4 @@ def _clareia(faz):
 ARMAS = {n: globals()[n] if n.startswith('espada') else _clareia(globals()[n]) for n in [f'{f}_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio') for f in FERRAMENTAS] + [f'paxel_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio')] + ['cetro_da_coroa']}
 
 # O que os poderes deixam no mundo por um instante. Só a malha: não são itens.
-EFEITOS = {n: globals()[n] for n in ('cristais_de_velarita',)}
+EFEITOS = {n: globals()[n] for n in ('cristais_de_velarita', 'corte_de_soberanio')}

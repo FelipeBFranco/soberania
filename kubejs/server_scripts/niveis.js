@@ -34,6 +34,6 @@ ServerEvents.recipes(event => {
 // Quem levou Coração não volta a ser Coração na mesa de desmontagem.
 ServerEvents.tags('item', event => {
   event.add('twilightforest:banned_uncraftables', ['soberania:liga_da_coroa', 'soberania:cetro_da_coroa'])
-  ;['stiflerita', 'velarita', 'soberanio'].forEach(m => event.add('twilightforest:banned_uncraftables', 'soberania:decreto_de_' + m))
+  ;['stiflerita', 'velarita', 'soberanio'].forEach(m => event.add('twilightforest:banned_uncraftables', ['soberania:decreto_de_' + m, 'soberania:paxel_de_' + m]))
   ;['allthemodium', 'vibranium', 'unobtainium'].forEach(f => event.add('twilightforest:banned_uncraftables', ['ironfurnaces:' + f + '_furnace', 'ironfurnaces:upgrade_' + f]))
 })

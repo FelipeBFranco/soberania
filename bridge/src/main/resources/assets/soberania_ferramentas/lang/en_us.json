@@ -26,5 +26,15 @@
   "soberania.poder.estilhacos.texto": "blows hurt the enemies around",
   "soberania.poder.prisao": "Crystal prison",
   "soberania.poder.prisao.texto": "the fourth blow holds the target",
-  "entity.soberania.efeito_de_metal": "Metal power"
+  "entity.soberania.efeito_de_metal": "Metal power",
+  "soberania.poder.mais": "Hold Shift to see what each one does",
+  "soberania.poder.area.2": "5 by 5",
+  "soberania.poder.area5": "Area",
+  "soberania.poder.area5.texto": "sneak to break a single block",
+  "soberania.poder.experiencia": "Wisdom",
+  "soberania.poder.experiencia.texto": "blocks give twice the experience",
+  "soberania.poder.corte": "Slash of light",
+  "soberania.poder.corte.texto": "swing at the air at full strength",
+  "soberania.poder.julgamento": "Judgement",
+  "soberania.poder.julgamento.texto": "on the fourth blow, a sword of light falls from the sky"
 }

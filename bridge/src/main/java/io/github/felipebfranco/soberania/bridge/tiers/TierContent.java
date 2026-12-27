@@ -107,7 +107,7 @@ public final class TierContent {
         INGOTS.put(metal, ingot);
         ITEMS.register("decreto_de_" + name, () -> new Item(precious().stacksTo(16)));
 
-        tool("espada_de_" + name, metal, (tier, item) -> new SwordItem(tier, item.attributes(SwordItem.createAttributes(tier, 3, -2.4F))));
+        tool("espada_de_" + name, metal, (tier, item) -> new RoyalSword(tier, item.attributes(SwordItem.createAttributes(tier, 3, -2.4F))));
         tool("picareta_de_" + name, metal, (tier, item) -> new PickaxeItem(tier, item.attributes(PickaxeItem.createAttributes(tier, 1, -2.8F))));
         tool("machado_de_" + name, metal, (tier, item) -> new AxeItem(tier, item.attributes(AxeItem.createAttributes(tier, 5, -3.0F))));
         tool("pa_de_" + name, metal, (tier, item) -> new ShovelItem(tier, item.attributes(ShovelItem.createAttributes(tier, 1.5F, -3.0F))));

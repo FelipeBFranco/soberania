@@ -8,6 +8,7 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
@@ -69,6 +70,12 @@ public final class ManyTool extends DiggerItem {
     /** As a shovel: never from below nor under another block. Sneaking leaves the ground to the hoe, when there is one. */
     private boolean canFlatten(UseOnContext context) {
         return context.getClickedFace() != Direction.DOWN && context.getLevel().getBlockState(context.getClickedPos().above()).isAir() && !(isSword && context.isSecondaryUseActive());
+    }
+
+    @Override
+    public boolean onEntitySwing(ItemStack stack, LivingEntity entity, InteractionHand hand) {
+        SwordPowers.swung(stack, entity, hand);
+        return false;
     }
 
     @Override

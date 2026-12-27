@@ -19,7 +19,7 @@ public final class ToolMode {
     }
 
     private static int widest(ItemStack stack) {
-        return ToolPower.AREA.in(stack) ? 1 : 0;
+        return ToolPower.WIDE.in(stack) ? 2 : ToolPower.AREA.in(stack) ? 1 : 0;
     }
 
     /** Blocks to each side of the one aimed at. */
@@ -46,7 +46,7 @@ public final class ToolMode {
     public static MutableComponent state(ItemStack stack, ToolPower power) {
         return switch (power) {
             case SMELT -> smelts(stack) ? colored("ligado", true) : colored("desligado", false);
-            case AREA -> colored("area." + reach(stack), reach(stack) > 0);
+            case AREA, WIDE -> colored("area." + reach(stack), reach(stack) > 0);
             default -> null;
         };
     }

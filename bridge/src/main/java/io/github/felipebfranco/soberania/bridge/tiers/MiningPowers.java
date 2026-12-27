@@ -88,6 +88,7 @@ public final class MiningPowers {
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onDrops(BlockDropsEvent event) {
         if (event.getState().is(Tags.Blocks.ORES) && ToolMode.smelts(event.getTool())) smelt(event);
+        if (event.getDroppedExperience() > 0 && ToolPower.WISDOM.in(event.getTool())) event.setDroppedExperience((int) Math.round(event.getDroppedExperience() * BridgeConfig.TOOLS.moreExperience.get()));
     }
 
     /** Last of all: whatever drops, comes. */

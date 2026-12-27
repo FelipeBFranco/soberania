@@ -18,7 +18,11 @@ public enum ToolPower {
     MAGNET("ima", RoyalMetal.VELARITA, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: o que cai do bloco vem para quem quebrou."),
     SENSE("faro", RoyalMetal.VELARITA, ToolPower::isPickaxe, "O que tem picareta: depois de minerar um minério, os iguais por perto brilham através da pedra, só para quem minerou."),
     SHARDS("estilhacos", RoyalMetal.VELARITA, ToolPower::isSword, "Espada: o golpe solta estilhaços nos inimigos em volta do alvo."),
-    PRISON("prisao", RoyalMetal.VELARITA, ToolPower::isSword, "Espada: no golpe especial, cristais saem do chão e prendem o alvo. Chefes não ficam presos.");
+    PRISON("prisao", RoyalMetal.VELARITA, ToolPower::isSword, "Espada: no golpe especial, cristais saem do chão e prendem o alvo. Chefes não ficam presos."),
+    WIDE("area5", RoyalMetal.SOBERANIO, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: a área cresce para 5 por 5, e a troca passa também pelo 3 por 3."),
+    WISDOM("experiencia", RoyalMetal.SOBERANIO, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: os blocos dão mais experiência."),
+    SLASH("corte", RoyalMetal.SOBERANIO, ToolPower::isSword, "Espada: o golpe carregado no ar solta um corte de luz que voa e fere os inimigos no caminho. Para na parede e não quebra nada."),
+    JUDGEMENT("julgamento", RoyalMetal.SOBERANIO, ToolPower::isSword, "Espada: no golpe especial, uma espada gigante de luz cai do céu e acerta os inimigos em volta.");
 
     public final String id;
     private final RoyalMetal from;
@@ -37,6 +41,11 @@ public enum ToolPower {
     public boolean in(ItemStack stack) {
         RoyalMetal metal = TierContent.metalOf(stack.getItem());
         return metal != null && metal.compareTo(from) >= 0 && tools.test(stack.getItem()) && BridgeConfig.TOOLS.on.get(this).get();
+    }
+
+    /** Whether it comes from a metal below the tool's own. */
+    public boolean isInheritedBy(ItemStack stack) {
+        return TierContent.metalOf(stack.getItem()) != from;
     }
 
     private static boolean isPickaxe(Item item) {

@@ -15,6 +15,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.InteractionHand;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -26,11 +27,17 @@ import net.neoforged.neoforge.common.damagesource.DamageContainer;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 
 /** The powers of the swords. A blow the game does not let hurt never gets here, and what limits the harm of each blow, as bosses do, has its say after. */
 public final class SwordPowers {
     private static final Map<UUID, Blows> BLOWS = new HashMap<>();
+
+    /** Less than this and the swing was only a wave of the arm. */
+    private static final float CHARGED = 0.9F;
+    /** The last tick each one clicked on a block or on somebody: that swing is not a blow at nothing. */
+    private static final Map<UUID, Long> BUSY = new HashMap<>();
 
     private SwordPowers() {}
 
@@ -73,6 +80,7 @@ public final class SwordPowers {
         if (held) MetalEffect.hold(target, (int) (BridgeConfig.TOOLS.prisonSeconds.get() * 20));
         if (special && ToolPower.HAMMER.in(sword)) crush(player, target, !held);
         if (held) player.level().playSound(null, target.blockPosition(), SoundEvents.AMETHYST_CLUSTER_PLACE, SoundSource.PLAYERS, 1.5F, 0.7F);
+        if (special && ToolPower.JUDGEMENT.in(sword)) MetalEffect.judge(player, target);
         if (first && ToolPower.SHARDS.in(sword)) shards(player, target, event.getNewDamage());
     }
 
@@ -104,13 +112,49 @@ public final class SwordPowers {
         level.sendParticles(ParticleTypes.LAVA, target.getX(), target.getY(0.5), target.getZ(), 8, 0.3, 0.3, 0.3, 0);
     }
 
+    // --- the slash of light ---
+
+    /** The game counts the charge anew right after this, so holding the button does not shoot. A blow that found somebody has already spent it. */
+    static void swung(ItemStack sword, LivingEntity entity, InteractionHand hand) {
+        if (hand != InteractionHand.MAIN_HAND || !(entity instanceof ServerPlayer player) || player.isSpectator() || !ToolPower.SLASH.in(sword)) return;
+        if (player.getAttackStrengthScale(0.5F) < CHARGED || player.level().getGameTime() - BUSY.getOrDefault(player.getUUID(), -10L) <= 1) return;
+        MetalEffect.slash(player);
+        player.level().playSound(null, player.blockPosition(), SoundEvents.PLAYER_ATTACK_SWEEP, SoundSource.PLAYERS, 1, 1.5F);
+    }
+
+    private static void busy(PlayerInteractEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player && ToolPower.SLASH.in(player.getMainHandItem())) BUSY.put(player.getUUID(), player.level().getGameTime());
+    }
+
+    @SubscribeEvent
+    public static void onDig(PlayerInteractEvent.LeftClickBlock event) {
+        busy(event);
+    }
+
+    @SubscribeEvent
+    public static void onUseBlock(PlayerInteractEvent.RightClickBlock event) {
+        busy(event);
+    }
+
+    @SubscribeEvent
+    public static void onUseItem(PlayerInteractEvent.RightClickItem event) {
+        busy(event);
+    }
+
+    @SubscribeEvent
+    public static void onUseEntity(PlayerInteractEvent.EntityInteract event) {
+        busy(event);
+    }
+
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         BLOWS.remove(event.getEntity().getUUID());
+        BUSY.remove(event.getEntity().getUUID());
     }
 
     @SubscribeEvent
     public static void onServerStopped(ServerStoppedEvent event) {
         BLOWS.clear();
+        BUSY.clear();
     }
 }

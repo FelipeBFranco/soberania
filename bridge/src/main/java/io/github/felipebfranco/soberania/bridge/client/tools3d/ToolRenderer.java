@@ -31,8 +31,9 @@ import net.minecraft.world.item.ItemStack;
 final class ToolRenderer extends BlockEntityWithoutLevelRenderer {
     static final ToolRenderer INSTANCE = new ToolRenderer();
 
-    private static final RenderType BODY = RenderType.entityCutout(texture("armas3d"));
-    private static final RenderType GLOW = RenderType.eyes(texture("armas3d_brilho"));
+    static final ResourceLocation TEXTURE = texture("armas3d");
+    static final RenderType BODY = RenderType.entityCutout(TEXTURE);
+    static final RenderType GLOW = RenderType.eyes(texture("armas3d_brilho"));
     @Nullable private static LivingEntity holder;
 
     private Map<Item, ToolMesh> meshes = Map.of();

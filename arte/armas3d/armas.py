@@ -447,6 +447,15 @@ def cetro_da_coroa():
 
 
 FERRAMENTAS = ('espada', 'picareta', 'machado', 'pa', 'enxada')
+def cristais_de_velarita():
+    """Prisão de cristal: cacos que saem do chão em volta do alvo e se fecham sobre ele. A origem é o chão."""
+    f = []; face = lambda l, t: {0: 'cristal_claro', 3: 'fratura'}.get(l, 'cristal')
+    for i, (a, r, h, w, fecha) in enumerate(((0, 9, 25, 6, 4.5), (52, 10, 16, 4.6, 2), (100, 9, 21, 5.4, 3.5), (150, 10, 14, 4.2, 1.5), (192, 9, 23, 5.8, 4), (246, 10, 17, 4.6, 2.5), (300, 9.5, 20, 5.2, 3))):
+        p = Parte(f'cristal{i}'); p.cristal((r, -4, 0), (r - fecha, h, 0), w, w * .85, face, ombro=.45, cauda=.75, m=rot('y', a)); f.append(p)
+        q = Parte(f'broto{i}'); q.cristal((r + 2.4, -2, 0), (r + 4.4, h * .36, 0), w * .55, w * .5, 'cristal_claro', ombro=.4, cauda=.7, m=rot('y', a + 16)); f.append(q)
+    return f
+
+
 CLAROS = {'marfim': 'marfim_claro', 'marfim_lamina': 'marfim_lamina_clara'}
 
 
@@ -461,3 +470,6 @@ def _clareia(faz):
 
 # As três espadas foram aprovadas pelo Felipe em 27/12: forma e cor não mudam.
 ARMAS = {n: globals()[n] if n.startswith('espada') else _clareia(globals()[n]) for n in [f'{f}_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio') for f in FERRAMENTAS] + [f'paxel_de_{m}' for m in ('stiflerita', 'velarita', 'soberanio')] + ['cetro_da_coroa']}
+
+# O que os poderes deixam no mundo por um instante. Só a malha: não são itens.
+EFEITOS = {n: globals()[n] for n in ('cristais_de_velarita',)}

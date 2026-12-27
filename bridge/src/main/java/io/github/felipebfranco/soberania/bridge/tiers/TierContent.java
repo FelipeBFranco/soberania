@@ -14,6 +14,8 @@ import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.AxeItem;
@@ -58,6 +60,10 @@ public final class TierContent {
     private static final DeferredRegister<RecipeSerializer<?>> RECIPES = DeferredRegister.create(Registries.RECIPE_SERIALIZER, NAMESPACE);
     static final DeferredHolder<RecipeSerializer<?>, PaxelRecipe.Serializer> PAXEL_RECIPE = RECIPES.register("paxel", PaxelRecipe.Serializer::new);
 
+    private static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(Registries.ENTITY_TYPE, NAMESPACE);
+    public static final DeferredHolder<EntityType<?>, EntityType<MetalEffect>> EFFECT = ENTITIES.register("efeito_de_metal",
+        () -> EntityType.Builder.<MetalEffect>of(MetalEffect::new, MobCategory.MISC).sized(0.5F, 0.5F).clientTrackingRange(4).updateInterval(20).noSave().noSummon().fireImmune().build("soberania:efeito_de_metal"));
+
     private static final Map<Item, RoyalMetal> TOOLS = new IdentityHashMap<>();
     /** Saved with the player: the gauge of the armor and how long each power still rests. */
     static final DeferredHolder<AttachmentType<?>, AttachmentType<PowerState>> POWERS = ATTACHMENTS.register("poderes_dos_metais", () -> AttachmentType.builder(() -> new PowerState()).serialize(PowerState.CODEC).copyOnDeath().build());
@@ -84,6 +90,7 @@ public final class TierContent {
         ATTACHMENTS.register(modBus);
         COMPONENTS.register(modBus);
         RECIPES.register(modBus);
+        ENTITIES.register(modBus);
     }
 
     private static void add(RoyalMetal metal) {

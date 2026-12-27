@@ -7,6 +7,7 @@ public final class ToolRulesTest {
     public static void main(String[] args) {
         engine();
         blows();
+        area();
         check(ToolRules.shove(2, 0.25) == 1.5 && ToolRules.shove(2, 1) == 0 && ToolRules.shove(2, 3) == 0, "quem resiste não voa");
         System.out.println("Poderes das ferramentas: " + checks + " verificações, todas certas.");
     }
@@ -31,6 +32,24 @@ public final class ToolRulesTest {
             steps++;
         }
         check(steps * 4 == ToolRules.COOLING, "apaga em dois segundos");
+    }
+
+    private static void area() {
+        check(ToolRules.lowest(65, 64, 1) == 64 && ToolRules.lowest(64, 64, 1) == 64 && ToolRules.lowest(65, 64, 2) == 64, "não cava embaixo dos pés");
+        check(ToolRules.lowest(70, 64, 2) == 68, "no alto, em volta da mira");
+        check(ToolRules.lowest(62, 64, 1) == 61, "abaixo dos pés, em volta da mira");
+        // Everything on, then smaller and smaller, then the same with the ore as it is.
+        for (int widest = 0; widest <= 2; widest++) {
+            for (boolean smelts : new boolean[]{true, false}) {
+                int off = 0, states = (widest + 1) * (smelts ? 2 : 1);
+                for (int i = 0; i < states; i++) {
+                    check(ToolRules.reach(widest, off) == widest - i % (widest + 1), "tamanho da área");
+                    check((off & 1) == (smelts && i > widest ? 1 : 0), "fundir");
+                    off = ToolRules.nextMode(smelts, widest, off);
+                }
+                check(off == 0, "volta ao começo");
+            }
+        }
     }
 
     private static void blows() {

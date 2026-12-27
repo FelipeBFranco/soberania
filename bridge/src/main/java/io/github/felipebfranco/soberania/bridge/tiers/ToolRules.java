@@ -63,6 +63,28 @@ final class ToolRules {
         }
     }
 
+    /** The lowest row of a wall of blocks: the one aimed at stays in it, and what the player stands on does not. */
+    static int lowest(int aimed, int feet, int reach) {
+        return aimed >= feet ? Math.max(aimed - reach, feet) : aimed - reach;
+    }
+
+    /** How many of the three bits of {@link ToolMode} each gesture leaves turned off: first a smaller area, and after the smallest the other way of leaving the ore. */
+    static int nextMode(boolean smelts, int widest, int off) {
+        int reach = reach(widest, off);
+        boolean raw = smelts && (off & 1) != 0;
+        if (reach > 0) reach--;
+        else {
+            reach = widest;
+            raw = smelts && !raw;
+        }
+        return (raw ? 1 : 0) | (widest > 0 && reach < 1 ? 2 : 0) | (widest > 1 && reach < 2 ? 4 : 0);
+    }
+
+    /** Blocks to each side: 0 only the one aimed at, 1 three by three, 2 five by five. */
+    static int reach(int widest, int off) {
+        return widest > 1 && (off & 4) == 0 ? 2 : widest > 0 && (off & 2) == 0 ? 1 : 0;
+    }
+
     /** What is left to push somebody who resists it. */
     static double shove(double strength, double resistance) {
         return strength * Math.max(0, 1 - resistance);

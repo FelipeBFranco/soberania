@@ -15,6 +15,15 @@ public final class ToolSettings {
     final ModConfigSpec.DoubleValue hammerDamage;
     final ModConfigSpec.DoubleValue hammerPierce;
     final ModConfigSpec.DoubleValue hammerThrow;
+    final ModConfigSpec.DoubleValue areaHarder;
+    final ModConfigSpec.DoubleValue areaAlways;
+    final ModConfigSpec.IntValue senseRadius;
+    final ModConfigSpec.IntValue senseSeconds;
+    final ModConfigSpec.IntValue senseMost;
+    final ModConfigSpec.DoubleValue shardDamage;
+    final ModConfigSpec.DoubleValue shardRadius;
+    final ModConfigSpec.IntValue shardMost;
+    final ModConfigSpec.DoubleValue prisonSeconds;
 
     public ToolSettings(ModConfigSpec.Builder builder) {
         for (ToolPower power : ToolPower.values()) on.put(power, builder.comment(power.words).define("metais.ferramentas." + power.id + ".ligado", true));
@@ -26,5 +35,14 @@ public final class ToolSettings {
         hammerDamage = builder.comment("Por quanto o golpe de martelo multiplica o dano.").defineInRange("metais.ferramentas.martelo.dano", 2.0, 1, 10);
         hammerPierce = builder.comment("Que parte da proteção da armadura ele ignora: 0 nenhuma, 1 toda.").defineInRange("metais.ferramentas.martelo.fura_armadura", 0.5, 0, 1);
         hammerThrow = builder.comment("Com que força ele arremessa o alvo. 0 não arremessa.").defineInRange("metais.ferramentas.martelo.arremesso", 1.5, 0, 5);
+        areaHarder = builder.comment("Na área, um vizinho só quebra se for no máximo tantas vezes mais duro que o bloco da mira.").defineInRange("metais.ferramentas.area.vezes_mais_duro", 3.0, 1, 100);
+        areaAlways = builder.comment("Até esta dureza ele quebra de qualquer jeito. Pedra tem 1,5, minério na ardósia 4,5 e obsidiana 50.").defineInRange("metais.ferramentas.area.dureza_livre", 5.0, 0, 100);
+        senseRadius = builder.comment("A quantos blocos, para cada lado, o faro acha minério igual. O custo no servidor cresce com o cubo deste número.").defineInRange("metais.ferramentas.faro.raio", 8, 1, 16);
+        senseSeconds = builder.comment("Por quantos segundos eles brilham.").defineInRange("metais.ferramentas.faro.segundos", 6, 1, 60);
+        senseMost = builder.comment("Quantos brilham de uma vez, os mais perto primeiro.").defineInRange("metais.ferramentas.faro.maximo", 48, 1, 256);
+        shardDamage = builder.comment("Que parte do dano do golpe cada estilhaço leva.").defineInRange("metais.ferramentas.estilhacos.dano", 0.25, 0, 5);
+        shardRadius = builder.comment("A quantos blocos do alvo eles alcançam.").defineInRange("metais.ferramentas.estilhacos.raio", 3.0, 0.5, 16);
+        shardMost = builder.comment("Quantos inimigos eles acertam, no máximo.").defineInRange("metais.ferramentas.estilhacos.maximo", 6, 1, 50);
+        prisonSeconds = builder.comment("Por quantos segundos o alvo fica preso.").defineInRange("metais.ferramentas.prisao.segundos", 2.0, 0.1, 30);
     }
 }

@@ -47,11 +47,12 @@ def grava(caminho, dado):
 
 
 if __name__ == '__main__':
-    P = {n: f() for n, f in armas.ARMAS.items()}; T, B = atlas(P, armas.MATERIAIS)
+    P = {n: f() for n, f in armas.ARMAS.items()}; E = {n: f() for n, f in armas.EFEITOS.items()}; T, B = atlas({**P, **E}, armas.MATERIAIS)
     pasta = ASSETS + 'soberania_bridge/textures/item/'; os.makedirs(pasta, exist_ok=True); T.save(pasta + 'armas3d.png', optimize=True); B.convert('RGB').save(pasta + 'armas3d_brilho.png', optimize=True)
     for n, partes in P.items():
         grava(ASSETS + f'soberania_bridge/armas3d/{n}.json', malha(n, partes, T.size))
         grava(ASSETS + f'soberania/models/item/{n}.json', {'parent': 'minecraft:item/generated', 'textures': {'layer0': f'soberania:item/{n}'}, 'display': vistas(n)})
         icones.icone(n).save(ASSETS + f'soberania/textures/item/{n}.png', optimize=True)
         print(n, 'faces', sum(len(p.faces) for p in partes), 'brilho', sum(f.brilha for p in partes for f in p.faces))
+    for n, partes in E.items(): grava(ASSETS + f'soberania_bridge/armas3d/{n}.json', malha(n, partes, T.size))
     print('textura', T.size)

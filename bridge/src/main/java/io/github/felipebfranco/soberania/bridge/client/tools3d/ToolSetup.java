@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.client.tools3d;
 
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.BiConsumer;
@@ -12,6 +13,7 @@ import net.minecraft.world.item.Item;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.ModelEvent;
 import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
@@ -54,6 +56,11 @@ public final class ToolSetup {
     @SubscribeEvent
     public static void onRegisterReloadListeners(RegisterClientReloadListenersEvent event) {
         event.registerReloadListener(ToolRenderer.INSTANCE);
+    }
+
+    @SubscribeEvent
+    public static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event) {
+        event.registerEntityRenderer(TierContent.EFFECT.get(), EffectRenderer::new);
     }
 
     @SubscribeEvent

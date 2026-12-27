@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 import javax.annotation.Nullable;
+import net.minecraft.core.particles.ItemParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -19,6 +20,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.npc.AbstractVillager;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.common.damagesource.DamageContainer;
 import net.neoforged.neoforge.event.entity.living.LivingDamageEvent;
@@ -35,7 +37,8 @@ public final class SwordPowers {
     /** Who strikes with the sword in hand, or null when this is no such blow or the one it hits is to be spared. */
     @Nullable
     private static ServerPlayer striker(DamageSource source, LivingEntity target) {
-        if (!source.is(DamageTypeTags.IS_PLAYER_ATTACK) || !(source.getDirectEntity() instanceof ServerPlayer player) || TierContent.metalOf(player.getMainHandItem().getItem()) == null) return null;
+        // The blows of a power, of these or of the armor, call no other power.
+        if (ArmorPowers.isOwnBlow() || !source.is(DamageTypeTags.IS_PLAYER_ATTACK) || !(source.getDirectEntity() instanceof ServerPlayer player) || TierContent.metalOf(player.getMainHandItem().getItem()) == null) return null;
         return isSpared(player, target) ? null : player;
     }
 
@@ -64,15 +67,33 @@ public final class SwordPowers {
         if (player == null || event.getNewDamage() <= 0) return;
         ItemStack sword = player.getMainHandItem();
         if (ToolPower.FIRE.in(sword)) target.igniteForSeconds(BridgeConfig.TOOLS.fireSeconds.get());
-        if (!ToolPower.HAMMER.in(sword)) return;
-        boolean special = isSpecial(player);
-        BLOWS.get(player.getUUID()).hurt();
-        if (special) hurl(player, target);
+        // What comes next happens once a blow, however many it hits. Whoever is held is not hurled as well.
+        boolean special = isSpecial(player), first = BLOWS.get(player.getUUID()).hurt();
+        boolean held = special && ToolPower.PRISON.in(sword) && target.isAlive() && !Sides.isBoss(target);
+        if (held) MetalEffect.hold(target, (int) (BridgeConfig.TOOLS.prisonSeconds.get() * 20));
+        if (special && ToolPower.HAMMER.in(sword)) crush(player, target, !held);
+        if (held) player.level().playSound(null, target.blockPosition(), SoundEvents.AMETHYST_CLUSTER_PLACE, SoundSource.PLAYERS, 1.5F, 0.7F);
+        if (first && ToolPower.SHARDS.in(sword)) shards(player, target, event.getNewDamage());
     }
 
-    private static void hurl(ServerPlayer player, LivingEntity target) {
+    private static void shards(ServerPlayer player, LivingEntity target, float damage) {
+        double radius = BridgeConfig.TOOLS.shardRadius.get();
+        int left = BridgeConfig.TOOLS.shardMost.get();
+        for (LivingEntity foe : Sides.foesAround(player, target.getBoundingBox().inflate(radius))) {
+            if (foe == target || !ArmorPowers.strike(player, foe, player.damageSources().playerAttack(player), damage * BridgeConfig.TOOLS.shardDamage.get().floatValue())) continue;
+            burst(player.serverLevel(), foe, 4);
+            if (--left == 0) break;
+        }
+        burst(player.serverLevel(), target, 8);
+    }
+
+    private static void burst(ServerLevel level, LivingEntity from, int pieces) {
+        level.sendParticles(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(Items.AMETHYST_SHARD)), from.getX(), from.getY(0.6), from.getZ(), pieces, 0.2, 0.2, 0.2, 0.2);
+    }
+
+    private static void crush(ServerPlayer player, LivingEntity target, boolean hurl) {
         double strength = BridgeConfig.TOOLS.hammerThrow.get();
-        if (strength > 0 && !Sides.isBoss(target)) {
+        if (hurl && strength > 0 && !Sides.isBoss(target)) {
             target.knockback(strength, player.getX() - target.getX(), player.getZ() - target.getZ());
             double up = ToolRules.shove(strength * 0.25, target.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE));
             if (up > 0) target.push(0, up, 0);

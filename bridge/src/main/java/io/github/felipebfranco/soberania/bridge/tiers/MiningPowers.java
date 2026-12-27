@@ -34,6 +34,7 @@ import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.item.crafting.SmeltingRecipe;
 import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.level.block.state.BlockState;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.common.Tags;
@@ -54,7 +55,7 @@ public final class MiningPowers {
 
     private static final int COOLING_STEP = 4;
     /** Ticks before the next change, so that holding the button does not run through all of them. */
-    private static final int SWITCH_PAUSE = 12;
+    private static final int SWITCH_PAUSE = 6;
     private static final RecipeManager.CachedCheck<SingleRecipeInput, SmeltingRecipe> FURNACE = RecipeManager.createCheck(RecipeType.SMELTING);
     private static final Map<UUID, Heat> HEAT = new HashMap<>();
 
@@ -86,7 +87,13 @@ public final class MiningPowers {
     /** Late: Fortune and whatever else adds to the drops comes first. */
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onDrops(BlockDropsEvent event) {
-        if (event.getState().is(Tags.Blocks.ORES) && ToolMode.on(event.getTool(), ToolPower.SMELT)) smelt(event);
+        if (event.getState().is(Tags.Blocks.ORES) && ToolMode.smelts(event.getTool())) smelt(event);
+    }
+
+    /** Last of all: whatever drops, comes. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void onDropped(BlockDropsEvent event) {
+        if (event.getBreaker() instanceof ServerPlayer player && !player.isFakePlayer() && ToolPower.MAGNET.in(event.getTool())) AreaMining.pull(event, player);
     }
 
     /** With Silk Touch the ore is wanted whole. */
@@ -118,6 +125,8 @@ public final class MiningPowers {
         // As a furnace does, the fraction of a point is a chance of one more.
         int whole = (int) experience;
         event.setDroppedExperience(event.getDroppedExperience() + whole + (level.random.nextFloat() < experience - whole ? 1 : 0));
+        // One flame for the whole area, and not one for each ore in it.
+        if (AreaMining.isRunning()) return;
         BlockPos pos = event.getPos();
         level.sendParticles(ParticleTypes.FLAME, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, 6, 0.25, 0.25, 0.25, 0.01);
     }
@@ -129,11 +138,15 @@ public final class MiningPowers {
     public static void onBreak(BlockEvent.BreakEvent event) {
         if (!(event.getPlayer() instanceof ServerPlayer player) || player.isCreative() || player.isFakePlayer()) return;
         ItemStack tool = player.getMainHandItem();
-        if (TierContent.metalOf(tool.getItem()) == null || event.getState().getDestroySpeed(event.getLevel(), event.getPos()) <= 0 || tool.getDestroySpeed(event.getState()) <= 1) return;
+        BlockState state = event.getState();
+        OreSense.gone(player, event.getPos());
+        if (TierContent.metalOf(tool.getItem()) == null || state.getDestroySpeed(event.getLevel(), event.getPos()) <= 0 || tool.getDestroySpeed(state) <= 1) return;
         if (ToolPower.ENGINE.in(tool)) {
             Heat heat = HEAT.computeIfAbsent(player.getUUID(), id -> new Heat());
             if (heat.broke(player.level().getGameTime(), BridgeConfig.TOOLS.engineBlocks.get())) run(player, heat.level());
         }
+        if (state.is(Tags.Blocks.ORES) && ToolPower.SENSE.in(tool)) OreSense.broke(player, event.getPos(), state);
+        if (!AreaMining.isRunning()) AreaMining.broke(player, event.getPos(), state, tool);
     }
 
     @SubscribeEvent
@@ -145,7 +158,14 @@ public final class MiningPowers {
 
     @SubscribeEvent
     public static void onTick(PlayerTickEvent.Post event) {
-        if (HEAT.isEmpty() || !(event.getEntity() instanceof ServerPlayer player)) return;
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        AreaMining.tick(player);
+        OreSense.tick(player);
+        cool(player);
+    }
+
+    private static void cool(ServerPlayer player) {
+        if (HEAT.isEmpty()) return;
         Heat heat = HEAT.get(player.getUUID());
         if (heat == null) return;
         long now = player.level().getGameTime();
@@ -171,6 +191,7 @@ public final class MiningPowers {
 
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
+        OreSense.forget(event.getEntity().getUUID());
         HEAT.remove(event.getEntity().getUUID());
     }
 
@@ -182,6 +203,8 @@ public final class MiningPowers {
 
     @SubscribeEvent
     public static void onServerStopped(ServerStoppedEvent event) {
+        AreaMining.clear();
+        OreSense.clear();
         HEAT.clear();
     }
 }

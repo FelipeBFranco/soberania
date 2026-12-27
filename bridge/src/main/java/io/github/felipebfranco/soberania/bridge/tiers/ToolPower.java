@@ -13,7 +13,12 @@ public enum ToolPower {
     SMELT("funde", RoyalMetal.STIFLERITA, ToolPower::isPickaxe, "O que tem picareta: o minério quebrado já sai fundido. Quem joga liga e desliga agachando e clicando com o botão direito."),
     ENGINE("motor", RoyalMetal.STIFLERITA, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: quanto mais se quebra sem parar, mais rápido fica."),
     FIRE("incendeia", RoyalMetal.STIFLERITA, ToolPower::isSword, "Espada: o golpe incendeia o alvo."),
-    HAMMER("martelo", RoyalMetal.STIFLERITA, ToolPower::isSword, "Espada: o golpe especial tem mais dano, fura parte da armadura e arremessa.");
+    HAMMER("martelo", RoyalMetal.STIFLERITA, ToolPower::isSword, "Espada: o golpe especial tem mais dano, fura parte da armadura e arremessa."),
+    AREA("area3", RoyalMetal.VELARITA, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: quebra 3 por 3. Quem joga liga e desliga agachando e clicando com o botão direito. Agachado, quebra um bloco só."),
+    MAGNET("ima", RoyalMetal.VELARITA, DiggerItem.class::isInstance, "Picareta, machado, pá e enxada: o que cai do bloco vem para quem quebrou."),
+    SENSE("faro", RoyalMetal.VELARITA, ToolPower::isPickaxe, "O que tem picareta: depois de minerar um minério, os iguais por perto brilham através da pedra, só para quem minerou."),
+    SHARDS("estilhacos", RoyalMetal.VELARITA, ToolPower::isSword, "Espada: o golpe solta estilhaços nos inimigos em volta do alvo."),
+    PRISON("prisao", RoyalMetal.VELARITA, ToolPower::isSword, "Espada: no golpe especial, cristais saem do chão e prendem o alvo. Chefes não ficam presos.");
 
     public final String id;
     private final RoyalMetal from;

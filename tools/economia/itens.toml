@@ -570,3 +570,19 @@ assunto = "travas"
 camada = 3
 onde = "nunca"
 itens = "create:mechanical_press ars_nouveau:imbuement_chamber create:brass_hand mekanism:metallurgic_infuser ae2:controller mekanismgenerators:fusion_reactor_controller mekanism:digital_miner ars_nouveau:enchanting_apparatus ars_nouveau:apprentice_spell_book ars_nouveau:archmage_spell_book irons_spellbooks:scroll_forge irons_spellbooks:arcane_anvil occultism:golden_sacrificial_bowl"
+
+# Itens de outras frentes da 0.24, que ainda não estão no despejo do servidor de teste. Valor à mão; some daqui para um [[g]] quando houver despejo novo.
+[[novo]]
+categoria = "materia"
+assunto = "metais do reino"
+camada = 3
+onde = "compra"
+infinito = "mineradora"
+itens = "soberania:stiflerita_bruta=100 soberania:lingote_de_stiflerita=100 soberania:minerio_de_stiflerita=200 soberania:bloco_de_stiflerita=900"
+[[novo]]
+categoria = "materia"
+assunto = "metais do reino"
+camada = 4
+onde = "compra"
+infinito = "mineradora"
+itens = "soberania:velarita_bruta=250 soberania:lingote_de_velarita=250 soberania:minerio_de_velarita=500 soberania:bloco_de_velarita=2250 soberania:soberanio_bruto=750 soberania:lingote_de_soberanio=750 soberania:minerio_de_soberanio=1500 soberania:bloco_de_soberanio=6750"

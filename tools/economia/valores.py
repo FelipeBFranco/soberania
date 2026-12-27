@@ -8,7 +8,7 @@ REC = [json.loads(l) for l in open(D / 'receitas.jsonl')]
 ancora = {}
 TUDO = tomllib.load(open(AQUI / 'ancoras.toml', 'rb')); ANAO, DADO = TUDO.pop('anao'), set(TUDO.pop('precisa_de_dado')['itens'].split())
 for nome, t in TUDO.items(): ancora |= t
-grupos = tomllib.load(open(AQUI / 'itens.toml', 'rb'))['g']
+LISTA = tomllib.load(open(AQUI / 'itens.toml', 'rb')); grupos, NOVOS = LISTA['g'], LISTA.get('novo', [])
 
 # O que sobra de cada minério repetido, pela mesma regra do Almost Unified do pack
 def unificados():
@@ -237,6 +237,11 @@ for g in grupos:
         linhas.append(dict(id=i, mod=i.split(':')[0], categoria=g['categoria'], assunto=g['assunto'], camada=g['camada'], valor=bonito(v), loja=bonito(max(v * (1.5 if g['camada'] < 3 else 1.8), ANAO.get(i, 0) * 1.2)) if 'loja' in onde else '',
             compra=bonito(compra(v, f)) if 'compra' in onde else '', teto_dia={1: 60, 2: 150, 3: 400, 4: 1000}[g['camada']] if 'compra' in onde else '',
             infinito='+'.join(sorted(f)) or 'nao', onde='+'.join(onde) or 'nunca', trava=tem or 'nao', origem=origem[i], pilha=ITENS[i]['max'], dado='sim' if i in DADO else 'nao', anao=ANAO.get(i, '')))
+for g in NOVOS:
+    for i, v in (p.rsplit('=', 1) for p in g['itens'].split()):
+        if i in vistos: continue
+        v = float(v); linhas.append(dict(id=i, mod=i.split(':')[0], categoria=g['categoria'], assunto=g['assunto'], camada=g['camada'], valor=bonito(v), loja='', compra=bonito(compra(v, {g['infinito']})) if 'compra' in g['onde'] else '',
+            teto_dia={1: 60, 2: 150, 3: 400, 4: 1000}[g['camada']] if 'compra' in g['onde'] else '', infinito=g['infinito'], onde=g['onde'], trava='nao', origem='outra frente', pilha=64, dado='nao', anao=''))
 # Comprar tudo na loja, fazer uma receita e vender para a capital não pode dar lucro. Receita com ingrediente que a loja não vende
 # fica de fora: a distância entre loja e compra (de 3 a 6 vezes) cobre o que as máquinas multiplicam no caminho.
 L = {l['id']: l for l in linhas}; preco = {i: float(l['loja']) for i, l in L.items() if l['loja'] != ''} | {i: valor[i] for i in A_VONTADE if i in valor}; custo, de = dict(preco), {}

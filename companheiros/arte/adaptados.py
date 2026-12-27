@@ -134,6 +134,15 @@ class Pet:
 
     # ---- animations
 
+    def act(self, name, frames):
+        """A move that is played once over the gait: only the bones it really turns get a track, so that the legs go on walking."""
+        still = frames[0][1]
+        near = lambda a, b: all(abs(x - y) < 1e-3 for u, v in zip(a, b) for x, y in zip(u, v))
+        rest = ((0, 0, 0), (0, 0, 0))
+        moved = {b for _, p in frames for b in p if not near(p[b][:2], still.get(b, rest)[:2])}
+        self.acts = getattr(self, 'acts', {})
+        self.acts[name] = frames, sorted(moved, key=list(self.m.bones).index)
+
     def add_clip(self, name, frames, loop=True):
         self.frames = getattr(self, 'frames', {})
         self.frames[name] = (frames, loop)
@@ -144,6 +153,8 @@ class Pet:
         bones = sorted({b for frames, _ in self.frames.values() for _, p in frames for b in p}, key=list(m.bones).index)
         for name, (frames, loop) in self.frames.items():
             m.anims[name] = clip(frames, bones, loop)
+        for name, (frames, moved) in self.acts.items():
+            m.anims[name] = clip(frames, moved, False)
         face = {}
         for b, (_, shut, _) in self.lids.items():
             keys = [(0, (0, 0, 0))]
@@ -292,6 +303,88 @@ def sitting(pet, s, rig, drop_by, fold, reach=0.0, front=0.0, neck=0.0, tails=No
     return frames
 
 
+def curve(p, *keys):
+    """Smooth passage through (moment, value) pairs."""
+    for (t0, a), (t1, b) in zip(keys, keys[1:]):
+        if p <= t1:
+            f = max(0.0, (p - t0) / (t1 - t0))
+            return a + (b - a) * f * f * (3 - 2 * f)
+    return keys[-1][1]
+
+
+def biting(pet, s, seconds=.55, jaw=None, reach=2.2):
+    """Draws the neck back and snaps forward."""
+    frames = []
+    for i in range(17):
+        p, pose = i / 16, dict(pet.base)
+        back = curve(p, (0, 0), (.3, 1), (.5, -1), (.7, -.7), (1, 0))
+        put(pose, s.chest, (5 * back, 0, 0))
+        put(pose, s.neck, (16 * back, 0, 0), (0, 0, reach * back))
+        for b in s.ears:
+            put(pose, b, (curve(p, (0, 0), (.35, 22), (.8, 16), (1, 0)), 0, 0))
+        if jaw:
+            put(pose, jaw, (curve(p, (0, 0), (.3, -26), (.48, -24), (.56, 0), (1, 0)), 0, 0))
+        frames.append((seconds * p, pose))
+    pet.act('ataque', frames)
+
+
+def howling(pet, s, seconds=1.5, jaw=None, up=26, down=-14, tail=18):
+    """Its own blow: gathers with the head low, throws it up and comes down on the foe. By half a second it is out."""
+    frames = []
+    for i in range(37):
+        p, pose = i / 36, dict(pet.base)
+        head = curve(p, (0, 0), (.16, down), (.34, up), (.62, up * .8), (.82, down * .4), (1, 0))
+        shake = wave(p, 1.6, 0, 9) * curve(p, (0, 0), (.3, 1), (.62, 1), (.75, 0), (1, 0))
+        put(pose, s.chest, (head * .3, 0, 0))
+        put(pose, s.neck, (head * .75, shake, 0))
+        for b in s.ears:
+            put(pose, b, (curve(p, (0, 0), (.2, 24), (.65, 18), (1, 0)), 0, 0))
+        for chain in s.tails:
+            for k, b in enumerate(chain[:3]):
+                put(pose, b, (-curve(p, (0, 0), (.3, tail), (.65, tail * .8), (1, 0)) / (k + 1), 0, 0))
+        if jaw:
+            put(pose, jaw, (curve(p, (0, 0), (.16, 0), (.32, -30), (.64, -26), (.78, 0), (1, 0)), 0, 0))
+        frames.append((seconds * p, pose))
+    pet.act('especial', frames)
+
+
+def crying(pet, name='cry', start=0.0, end=2.5, seconds=1.5):
+    """Its own blow with the cry the original has, a little faster."""
+    frames, pose0 = [], pet.still(0, name)
+    for i in range(41):
+        p = i / 40
+        pose = dict(pet.base)
+        edge = curve(p, (0, 0), (.08, 1), (.88, 1), (1, 0))
+        for b, now in pet.still(start + (end - start) * p, name).items():
+            put(pose, b, tuple(v * edge for v in now[0]), tuple(v * edge for v in now[1]))
+        frames.append((seconds * p, pose))
+    pet.act('especial', frames)
+
+
+def fainted(pet, s, rig, drop_by, front, hind, folds, neck=-24, tails=(-14,), head=0):
+    """Lying on its belly, the paws ahead, the chin near the ground. Breathes slowly."""
+    m = pet.m
+    still = dict(pet.base)
+    put(still, s.root, pos=(0, -drop_by, 0))
+    put(still, s.neck, (neck, 0, 0))
+    put(still, 'cabeca', (head, 0, 0))
+    for b in s.ears:
+        put(still, b, (28, 0, 0))
+    for chain in s.tails:
+        for i, b in enumerate(chain):
+            put(still, b, ((tails[i] if i < len(tails) else 0), 0, 0))
+    frames = []
+    for i in range(25):
+        p, pose = i / 24, dict(still)
+        put(pose, s.chest, (wave(p, .9), 0, 0))
+        put(pose, s.neck, (wave(p, -.9), 0, 0))
+        rig.settle(pose)
+        for k, ((x, y, z), tilt) in enumerate(rig.feet):
+            rig.reach(pose, k, (y, z - (front if k < 2 else hind)), 0, folds[k // 2], .01)
+        frames.append((4.0 * p, pose))
+    pet.add_clip('desmaiado', frames)
+
+
 # ---------------------------------------------------------------- the six
 
 def lanes(pattern, *pieces):
@@ -321,6 +414,9 @@ def lycanroc():
     f, m.gait_speed['correr'] = rig.gait(.52, 15.5, 5, .36, GALLOP, running(s, .9, bob=.8, lift=(-22, 6, 6)), ((40, -75), (35, -60)), length=5)
     pet.add_clip('correr', f)
     pet.add_clip('sentado', sitting(pet, s, rig, 8.2, (75, -100), 4.5, .5, 4, (24, -12, -26, -12, -8), spread=12))
+    biting(pet, s)
+    howling(pet, s)
+    fainted(pet, s, rig, 8.5, 5, 4, ((60, -110), (70, -120)))
     return report(pet, rig, s), 1.2
 
 
@@ -353,6 +449,9 @@ def arcanine():
     for _, pose in frames:
         dry(0, pose)
     pet.add_clip('sentado', frames)
+    biting(pet, s, jaw='jaw')
+    howling(pet, s, jaw='jaw', up=20, down=-10, tail=10)
+    fainted(pet, s, rig, 10, 6, 5, ((60, -110), (70, -110, 60)))
     return report(pet, rig, s), 1.05
 
 
@@ -379,6 +478,9 @@ def ninetales():
     def up(pose):
         put(pose, 'tails', (-34, 0, 0))
     pet.add_clip('sentado', sitting(pet, s, rig, 8.6, (70, -85, 80), 5, .5, 4, (), spread=12, wag=1.5, extra=up, level=False))
+    biting(pet, s, jaw='jaw')
+    crying(pet, end=2.0)
+    fainted(pet, s, rig, 9, 5, 4, ((50, -90, -20), (70, -110, 60)))
     return report(pet, rig, s), 1.2
 
 
@@ -402,6 +504,9 @@ def espeon():
     f, m.gait_speed['correr'] = rig.gait(.42, 12.5, 4, .36, GALLOP, running(s, 1.6, 10, lift=(-6,)), ((40, -75), (35, -45, 40)))
     pet.add_clip('correr', f)
     pet.add_clip('sentado', sitting(pet, s, rig, 6.6, (70, -95, 85), 4, .3, 2, (10,), chest=-14, spread=10))
+    biting(pet, s, reach=1.6)
+    howling(pet, s, up=20)
+    fainted(pet, s, rig, 6.5, 4, 3, ((60, -110), (70, -110, 60)))
     return report(pet, rig, s), .62
 
 
@@ -417,6 +522,9 @@ def umbreon():
     f, m.gait_speed['correr'] = rig.gait(.42, 12.5, 4, .36, GALLOP, running(s, 1.6, 10, lift=(-14,)), ((40, -75), (35, -45, 40)))
     pet.add_clip('correr', f)
     pet.add_clip('sentado', sitting(pet, s, rig, 6.6, (70, -95, 85), 4, .3, 2, (10,), chest=-14, spread=10))
+    biting(pet, s, reach=1.6)
+    howling(pet, s, up=20)
+    fainted(pet, s, rig, 6.5, 4, 3, ((60, -110), (70, -110, 60)))
     return report(pet, rig, s), .66
 
 
@@ -435,6 +543,9 @@ def litten():
     f, m.gait_speed['correr'] = rig.gait(.44, 8, 2.6, .4, GALLOP, running(s, .7, 9, .9, lift=(4,)), ((40, -60), (30, -60)))
     pet.add_clip('correr', f)
     pet.add_clip('sentado', sitting(pet, s, rig, 4.6, (75, -110), 2, .2, 2, (30,), lean=38, spread=10))
+    biting(pet, s, reach=1.4)
+    crying(pet)
+    fainted(pet, s, rig, 4.2, 3, 2, ((60, -110), (70, -110)))
     return report(pet, rig, s), .8
 
 

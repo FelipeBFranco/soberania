@@ -11,6 +11,70 @@
     {
       "id": "#c:is_swamp",
       "required": false
+    },
+    {
+      "id": "minecraft:forest",
+      "required": false
+    },
+    {
+      "id": "minecraft:cherry_grove",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:skyris_vale",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:sakura_grove",
+      "required": false
+    },
+    {
+      "id": "biomeswevegone:temperate_grove",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:alpha_grove",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:magnolia_woodland",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:willow_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:silver_birch_forest",
+      "required": false
+    },
+    {
+      "id": "regions_unexplored:mauve_hills",
+      "required": false
+    },
+    {
+      "id": "ars_nouveau:archwood_forest",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:cascading_forest",
+      "required": false
+    },
+    {
+      "id": "ars_elemental:flashing_forest",
+      "required": false
+    },
+    {
+      "id": "integrateddynamics:meneglin",
+      "required": false
+    },
+    {
+      "id": "hexerei:willow_swamp",
+      "required": false
+    },
+    {
+      "id": "mortal_cultivation:spirit_forest",
+      "required": false
     }
   ]
 }

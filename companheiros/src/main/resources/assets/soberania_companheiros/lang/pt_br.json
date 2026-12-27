@@ -41,5 +41,12 @@
   "mensagem.soberania_companheiros.ofereca_a_brasa": "Ofereça a sua Brasa do Sol a ele.",
   "mensagem.soberania_companheiros.so_quem_venceu": "Ele só segue quem o venceu.",
   "mensagem.soberania_companheiros.brasa_de_outro": "Esta brasa é de outra pessoa.",
-  "mensagem.soberania_companheiros.aceitou": "O Okami aceitou a brasa e agora é seu."
+  "mensagem.soberania_companheiros.aceitou": "O Okami aceitou a brasa e agora é seu.",
+  "death.attack.soberania_companheiros.companheiro_pedras": "%1$s foi erguido pelas pedras de %2$s",
+  "death.attack.soberania_companheiros.companheiro_fogo": "%1$s virou cinza no sopro de %2$s",
+  "death.attack.soberania_companheiros.companheiro_fogo_azul": "%1$s não escapou das nove chamas de %2$s",
+  "death.attack.soberania_companheiros.companheiro_psiquico": "%1$s teve a mente quebrada por %2$s",
+  "death.attack.soberania_companheiros.companheiro_luar": "%1$s se apagou no luar de %2$s",
+  "death.attack.soberania_companheiros.companheiro_brasa": "%1$s engoliu a brasa de %2$s",
+  "mensagem.soberania_companheiros.desmaiou": "%s caiu desmaiado e se levanta em %s s"
 }

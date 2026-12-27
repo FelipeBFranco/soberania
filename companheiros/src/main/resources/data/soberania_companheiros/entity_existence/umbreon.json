@@ -1,0 +1,8 @@
+{
+  "type": "soberania_companheiros:umbreon",
+  "min_aura": 2400,
+  "max_aura": 3000,
+  "min_magicule": 2400,
+  "max_magicule": 3000,
+  "spiritualHealth": 300
+}

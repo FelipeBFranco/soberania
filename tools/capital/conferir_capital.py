@@ -3,10 +3,13 @@ Uso: python3 -I conferir_capital.py capital.schem --registro registro_dump.json 
 import collections, glob, json, os, sys, zipfile
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI); sys.dont_write_bytecode = True
 from comum import *
+import letreiros
 
 G, L, LZ, C, CZ = 6, 257, 337, 128, 208      # chão, largura, comprimento e a praça (x, z)
 GUARDA, GUARDAS = 'guarda_imperial', range(16, 29)
-NPCS = ['rei', 'capitao', 'guilda', 'cambista', 'ferreiro', 'padeiro', 'alquimista', 'mercador_de_mapas', 'sacerdote', 'taverneiro', 'engenheiro', 'mago_da_corte']
+NPCS = ['rei', 'capitao', 'guilda', 'cambista', 'ferreiro', 'padeiro', 'alquimista', 'mercador_de_mapas', 'sacerdote', 'taverneiro', 'engenheiro', 'mago_da_corte',
+        'feira_construcao', 'feira_sementes', 'feira_pecas', 'feira_mana', 'feira_mantimentos', 'compra_colheitas', 'compra_minerios', 'compra_madeira_pedra', 'compra_espolios', 'compra_curiosidades',
+        'feira_flores', 'feira_criacao', 'feira_armazem', 'feira_reliquias']
 MARCA = 'soberania:marcador'; LUZ = 'minecraft:light[level=14,waterlogged=false]'
 PROIBIDO = ('structurize:', 'minecolonies:', 'domum_ornamentum:', 'byzantine', 'stylecolonies', 'tensura', 'mekanism:', 'botania:', 'minecraft:tnt', 'spawner', 'command_block', 'structure_block', 'structure_void', 'jigsaw', 'barrier', 'portal', 'lava', 'minecraft:fire', 'bedrock',
             'beacon', 'vault', 'dragon_egg', 'gold_block', 'diamond_block', 'emerald_block', 'netherite', 'minecraft:iron_block', 'lapis_block', 'brass_block', 'steel_block', 'storage_', '_ore', 'ancient_debris', 'chest', 'barrel', 'shulker', 'furnace', 'smoker', 'hopper', 'dispenser', 'dropper',
@@ -44,6 +47,36 @@ def blockstates(nomes, mods, cli):
                     for p, t in cond: v[p].add(t)
                     achados[a + ':' + b] = v
     return achados
+# portas e alçapões que o jogador abre com a mão (o BlockSetType deles deixa). Ferro, ouro e deorum só abrem com redstone; porta do Create tem block entity.
+COM_A_MAO = tuple('minecraft:' + n for n in ('oak', 'spruce', 'birch', 'jungle', 'acacia', 'dark_oak', 'mangrove', 'cherry', 'bamboo', 'crimson', 'warped', 'copper', 'exposed_copper', 'weathered_copper', 'oxidized_copper',
+                  'waxed_copper', 'waxed_exposed_copper', 'waxed_weathered_copper', 'waxed_oxidized_copper')) + ('ars_nouveau:archwood',)
+DIREITA = {'north': (1, 0), 'east': (0, 1), 'south': (-1, 0), 'west': (0, -1)}   # à direita de quem entra, olhando para onde a porta olha
+FRENTE = {'north': (0, -1), 'south': (0, 1), 'east': (1, 0), 'west': (-1, 0)}
+def portas_erradas(grade, v):
+    """[(posição, motivo)] de toda porta, portão ou alçapão que não funcionaria no jogo. v: casas alcançadas a pé."""
+    r = []; ler = lambda x, y, z: partir(grade[x, y, z]) if (x, y, z) in grade else (None, {})
+    for (x, y, z), s in sorted(grade.items()):
+        n, p = partir(s)
+        if n.endswith(('_door', '_trapdoor')) and n.rsplit('_', 1)[0] not in COM_A_MAO: r.append(((x, y, z), 'não abre com a mão: ' + n)); continue
+        if n.endswith(('_door', '_trapdoor', '_fence_gate')) and p.get('powered') == 'true': r.append(((x, y, z), 'nasce energizada')); continue
+        if not n.endswith('_door') or p['half'] != 'lower': continue
+        m, q = ler(x, y + 1, z)
+        if m != n or q != {**p, 'half': 'upper'}: r.append(((x, y, z), 'as metades não combinam')); continue
+        if p['open'] != 'false': r.append(((x, y, z), 'nasce aberta'))
+        a, b = DIREITA[p['facing']]; viz = {}
+        for lado, k in (('esquerda', -1), ('direita', 1)):
+            m, q = ler(x + a * k, y, z + b * k)
+            if m and m.endswith('_door'): viz[lado] = (m, q)
+        if len(viz) == 2: r.append(((x, y, z), 'três portas em fila'))
+        for lado, (m, q) in viz.items():
+            meu, dele = ('left', 'right') if lado == 'direita' else ('right', 'left')
+            if m != n or q['facing'] != p['facing'] or q['half'] != p['half']: r.append(((x, y, z), 'par desigual'))
+            elif p['hinge'] != meu or q['hinge'] != dele: r.append(((x, y, z), 'dobradiça no meio do par'))
+        a, b = FRENTE[p['facing']]
+        for lado, k in (('dentro', 1), ('fora', -1)):
+            c = (x + a * k, z + b * k)
+            if not any((c[0], h, c[1]) in v and apoio(grade.get((c[0], y + 1, c[1]))) is None for h in (y, y - 1)): r.append(((x, y, z), 'passagem tapada do lado de ' + lado))
+    return r
 def main():
     arg = sys.argv[1:]; op = {arg[i][2:]: arg[i + 1] for i in range(len(arg) - 1) if arg[i].startswith('--')}
     arq = arg[0]; cli = op.get('cliente', os.path.expanduser('~/Documents/curseforge/minecraft/Install/versions/1.21.1/1.21.1.jar'))
@@ -93,6 +126,8 @@ def main():
     muro = caminhar(lambda x, y, z: 'minecraft:stone' if any(z == c[2] and x == c[0] for cs in por.values() for c in cs) and y <= G + 9 else est(x, y, z), [(C, G + 1, CZ)], dentro)   # tampa os vãos e tenta sair
     fora = sorted({(c[0], c[2]) for c in muro if c[0] in (0, X - 1) or c[2] in (0, Z - 1)}); linha(not fora, 'muralha contínua: com os portões tampados ninguém sai a pé', fora[:4] if fora else '')
     portas = [c for c, s in grade.items() if '_door[' in s and 'half=lower' in s]; semp = [c for c in portas if c not in v]; linha(not semp, '%d portas, todas com acesso a pé' % len(portas), semp if semp else '')
+    ruim = portas_erradas(grade, v); linha(not ruim, 'portas: abrem com a mão, pares com as dobradiças nas pontas, metades iguais, passagem livre dos dois lados', ruim[:8] if ruim else '')
+    mal = letreiros.errados(grade); linha(not mal, '%d letreiros: com texto nas duas línguas, no ar e à vista de quem chega' % len(letreiros.LETREIROS), mal[:8] if mal else '')
     camas = [c for c, s in grade.items() if '_bed[' in s and 'part=foot' in s]; semc = [c for c in camas if not any((c[0] + a, c[1] + e, c[2] + b) in v for a in (-1, 0, 1) for b in (-1, 0, 1) for e in (0, 1))]; linha(not semc, '%d camas, todas alcançáveis (os andares de cima têm escada que funciona)' % len(camas), semc if semc else '')
     # física
     sol = [(c, r) for c in grade for r in [solto(grade, c)] if r]; linha(not sol, 'nenhum bloco solto (flor, porta, cama, lanterna, trilho, tapete)', sol[:5] if sol else '')

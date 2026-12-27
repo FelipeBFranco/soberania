@@ -289,12 +289,13 @@ def luz_teto(o, x0, z0, x1, z1, y, b=LANT_P, passo=7):
 def meios(a, b, passo):
     n = max(1, round((b - a + 1) / passo)); return [a + int((b - a + 1) * (i + .5) / n) for i in range(n)]
 def porta(o, x, y, z, face, mat='create:brass', dupla=False, arco=None):
-    """Porta (ou par) na parede; face = para onde olha quem sai."""
+    """Porta (ou par) na parede; face = para onde olha quem sai. No par, x e z são a folha da esquerda de quem está fora; as dobradiças ficam nas pontas.
+    Só material que abre com a mão: o deorum e as portas de ferro e de ouro só abrem com redstone."""
     mat = {'create:brass': 'waxed_copper', 'create:copper': 'waxed_oxidized_copper', 'create:andesite': 'waxed_weathered_copper', 'create:framed_glass': 'waxed_exposed_copper'}.get(mat, mat)   # as portas do Create têm block entity
     r = LADO[face]; dx, dz = DIR[r]
     for k, h in (((0, 'left'), (1, 'right')) if dupla else ((0, 'left'),)):
-        a, b = x + dx * k, z + dz * k; ho = h if not dupla else ('right' if k == 0 else 'left')
-        for q, half in ((0, 'lower'), (1, 'upper')): o.por(a, y + q, b, '%s_door[facing=%s,half=%s,hinge=%s,open=false,powered=false]' % (mat, OPP[face], half, ho))
+        a, b = x + dx * k, z + dz * k
+        for q, half in ((0, 'lower'), (1, 'upper')): o.por(a, y + q, b, '%s_door[facing=%s,half=%s,hinge=%s,open=false,powered=false]' % (mat, OPP[face], half, h))
         if arco: o.por(a, y + 2, b, arco)
 def lance(o, x, z, y0, n, sobe, mat, larg=1, vao=True, base=None, corrimao=None):
     """Lance de escada de n degraus a partir de (x, y0, z), subindo para 'sobe'; larg cresce para a direita de quem sobe."""

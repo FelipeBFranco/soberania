@@ -1,5 +1,5 @@
-// Sementes do Herbs and Harvest nos baús. O mod soma 58 sementes, cada uma com 35% de chance, a cada baú do jogo base:
-// 20 dos 27 espaços. São 2.436 modificadores, conferidos a cada sorteio do servidor. Aqui eles são desligados;
+// Sementes do Herbs and Harvest nos baús. O mod soma sementes (7 por baú, na medição) a cada baú do jogo base, e muitos já passam
+// dos 27 espaços: o que sobra se perde. São 2.436 modificadores, conferidos a cada sorteio do servidor. Aqui eles são desligados;
 // as sementes voltam, poucas por baú, pelas tabelas soberania:baus/sementes_vila e sementes_masmorra (tools/economia/baus.toml).
 ServerEvents.generateData('last', event => {
   const sementes = 'asparagus_seeds avocado_fruit_sapling barley_seeds basil_seeds bay_leaf_seeds blackberry_seeds blueberry_seeds broccoli_seeds cabbage_seeds cauliflower_seeds celery_seeds cherry_fruit_sapling chive_seeds cilantro_seeds cinnamon_sapling corn_kernels cucumber_seeds dill_seeds eggplant_seeds garlic_clove ginger_root grapes green_bean_seeds green_pepper_seeds lemon_fruit_sapling lemongrass_seeds lettuce_seeds lime_fruit_sapling mint_seeds mustard_seeds oats onion orange_fruit_sapling oregano_seeds parsley_seeds peach_fruit_sapling peanuts pear_fruit_sapling peas peppercorn_seeds pineapple_seeds pinto_beans plum_fruit_sapling radish_seeds raspberry_seeds rice rosemary_seeds rye_seeds sage_seeds squash_seeds strawberry_seeds sweet_potato thistle thyme_seeds tomato_seeds turmeric_root turnip_seeds zucchini_seeds'.split(' ')

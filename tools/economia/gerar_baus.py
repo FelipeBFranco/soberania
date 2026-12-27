@@ -54,17 +54,19 @@ def entradas(grupos, alvo, teto=24):
 def sorteios(r): return r[0] if r[0] == r[1] else {'type': 'minecraft:uniform', 'min': r[0], 'max': r[1]}
 def chance(p): return [{'condition': 'minecraft:random_chance', 'chance': p}]
 
-def tabela(tema, n):
+nome_de = lambda tema, n, enxuta: f'{tema}_{n}' + ('_enxuta' if enxuta else '')
+def tabela(tema, n, enxuta=False):
     F, T = C['faixa'][str(n)], C['tema'][tema]
-    ps = [{'rolls': sorteios(F['tema']), 'entries': entradas(T['itens'], F['tema_vale'])}]
-    if not T.get('so_tema'):
+    ps = [{'rolls': 1, 'entries': entradas(T['itens'], F['tema_vale'] * 2.5)} if enxuta else {'rolls': sorteios(F['tema']), 'entries': entradas(T['itens'], F['tema_vale'])}]
+    if not T.get('so_tema') and not enxuta:
         ps.append({'rolls': sorteios(F['minerio']), 'entries': entradas(C['minerios'][str(n)], F['minerio_vale'])})
         ps.append({'rolls': 1, 'conditions': chance(F['chance_fardo']), 'entries': entradas(C['minerios']['fardo'], F['fardo_vale'], 40)})
+    if not T.get('so_tema'):
         ps.append({'rolls': 1, 'conditions': chance(F['chance_reliquia']), 'entries': entradas(C['reliquias']['todas'] + T.get('reliquias', []) * 2, F['reliquia_vale'])})
         ps.append({'rolls': 1, 'conditions': chance(F['chance_apotheosis']), 'entries': [
             {'type': 'apotheosis:random_affix_item', 'rarities': ['apotheosis:' + r for r in F['raridades']], 'weight': 3, 'quality': 0}, {'type': 'apotheosis:random_gem', 'weight': 2, 'quality': 0}]})
     assert all(p['entries'] for p in ps), (tema, n, 'sorteio vazio')
-    return {'type': 'minecraft:chest', 'pools': [{'bonus_rolls': 0, **p} for p in ps], 'random_sequence': f'soberania:baus/{tema}_{n}'}
+    return {'type': 'minecraft:chest', 'pools': [{'bonus_rolls': 0, **p} for p in ps], 'random_sequence': 'soberania:baus/' + nome_de(tema, n, enxuta)}
 
 TABS = [json.loads(l) for l in open(DUMP / 'loot.jsonl')]; todas = {t['id'] for t in TABS}
 baus = {t['id'] for t in TABS if t['tipo'] == 'minecraft:chest' or 'chest' in t['id']}
@@ -87,9 +89,11 @@ def soma(nome, ids, tab):
     grava(M / f'{nome}.json', {'type': 'neoforge:add_table', 'conditions': [{'condition': 'minecraft:any_of', 'terms': c}], 'table': f'soberania:baus/{tab}'})
     lista.append(f'soberania:baus/{nome}')
 lista, por = [], collections.defaultdict(list)
-for i, k in onde.items(): por[k].append(i)
-for (tema, n), ids in sorted(por.items()):
-    grava(T / f'{tema}_{n}.json', tabela(tema, n)); soma(f'{tema}_{n}', ids, f'{tema}_{n}')
+herda = set(C['herda']['tabelas'])
+for i, k in onde.items():
+    if i not in herda: por[(*k, i in C['enxutos']['tabelas'])].append(i)
+for k, ids in sorted(por.items()):
+    nome = nome_de(*k); grava(T / f'{nome}.json', tabela(*k)); soma(nome, ids, nome)
 # Sementes do Herbs and Harvest, as mesmas que o mod somava aos baús do jogo base
 sem = sorted({p['r'] for p in map(json.loads, open(DUMP / 'sementes.jsonl'))}) if (DUMP / 'sementes.jsonl').exists() else (AQUI / 'sementes.txt').read_text().split()
 ent = [{'type': 'minecraft:item', 'name': i, 'functions': [{'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': 1, 'max': 3}}]} for i in sem]

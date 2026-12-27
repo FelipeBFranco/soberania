@@ -85,7 +85,7 @@ ramo = "Domador das Sombras"
 titulo = "Quem cai, levanta"
 sub = "Do seu lado, desta vez"
 texto = [
-  "Com o &bDomador das Sombras&r, toda criatura que você mata deixa a sombra na sua coleção, de qualquer mod. De cada tipo fica guardada a mais forte.",
+  "Com o &bDomador das Sombras&r, toda criatura que você ou as suas sombras matam deixa a sombra na sua coleção, de qualquer mod. De cada tipo fica guardada a mais forte.",
   "",
   "&eAgachado&r, aperte a tecla da habilidade: abre a &bLegião das Sombras&r. Clique num espaço, em cima, e depois na criatura.",
 ]
@@ -124,7 +124,7 @@ texto = [
   "",
   "Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto.",
   "",
-  "Elas só atacam quem você ataca, ou quem ataca vocês. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas.",
+  "Elas só atacam quem você ataca, ou quem ataca vocês, e reaparecem ao seu lado se passarem de &e100 blocos&r. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas.",
 ]
 depende = ["invocar"]
 tarefas = ["marcar Enchi os meus espaços"]

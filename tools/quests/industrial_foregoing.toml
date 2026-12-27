@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item industrialforegoing:fluid_extractor", "item industrialforegoing:machine_frame_pity"]
-premios = ["xp 100", "item industrialforegoing:conveyor 16"]
+premios = ["xp 200", "item industrialforegoing:conveyor 16"]
 
 [[q]]
 nome = "borracha"
@@ -36,7 +36,7 @@ texto = [
 depende = ["extrator"]
 tarefas = ["item industrialforegoing:latex_processing_unit", "item industrialforegoing:dryrubber 8"]
 sem_receita = "Unidade de Processamento de Látex"
-premios = ["xp 120", "item industrialforegoing:dryrubber 24"]
+premios = ["xp 240", "item industrialforegoing:dryrubber 24"]
 
 [[q]]
 nome = "plastico"
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["borracha"]
 tarefas = ["item industrialforegoing:plastic 32"]
-premios = ["xp 120", "item industrialforegoing:machine_frame_pity 4"]
+premios = ["xp 240", "item industrialforegoing:machine_frame_pity 4"]
 
 [[q]]
 nome = "dissolucao"
@@ -66,7 +66,7 @@ texto = [
 depende = ["plastico", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item industrialforegoing:dissolution_chamber", "item industrialforegoing:machine_frame_simple"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 250", "item industrialforegoing:machine_frame_simple", "sorteio indforegoing_1"]
+premios = ["xp 500", "item industrialforegoing:machine_frame_simple", "sorteio indforegoing_1"]
 
 # ── Lavoura ──
 [[q]]
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["plastico"]
 tarefas = ["item industrialforegoing:plant_sower", "item industrialforegoing:plant_gatherer"]
-premios = ["xp 150", "item industrialforegoing:range_addon_tier_2", "sorteio indforegoing_1"]
+premios = ["xp 300", "item industrialforegoing:range_addon_tier_2", "sorteio indforegoing_1"]
 
 [[q]]
 nome = "biocombustivel"
@@ -96,7 +96,7 @@ texto = [
 ]
 depende = ["plantar"]
 tarefas = ["item industrialforegoing:bioreactor", "item industrialforegoing:biofuel_generator"]
-premios = ["xp 200", "item industrialforegoing:speed_addon_tier_1"]
+premios = ["xp 400", "item industrialforegoing:speed_addon_tier_1"]
 
 [[q]]
 nome = "esgoto"
@@ -111,7 +111,7 @@ texto = [
 depende = ["plantar", "dissolucao"]
 tarefas = ["item industrialforegoing:sewer", "item industrialforegoing:sewage_composter", "item industrialforegoing:plant_fertilizer"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 150", "item industrialforegoing:fertilizer 48"]
+premios = ["xp 300", "item industrialforegoing:fertilizer 48"]
 opcional = true
 
 [[q]]
@@ -127,7 +127,7 @@ texto = [
 depende = ["dissolucao"]
 tarefas = ["item industrialforegoing:hydroponic_bed"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 150", "item industrialforegoing:hydroponic_bed 2"]
+premios = ["xp 300", "item industrialforegoing:hydroponic_bed 2"]
 opcional = true
 
 # ── Rebanho ──
@@ -147,7 +147,7 @@ tarefas = [
   "item industrialforegoing:animal_feeder",
   "item industrialforegoing:animal_baby_separator",
 ]
-premios = ["xp 150", "item industrialforegoing:range_addon_tier_1 3"]
+premios = ["xp 300", "item industrialforegoing:range_addon_tier_1 3"]
 
 [[q]]
 nome = "abate"
@@ -161,7 +161,7 @@ texto = [
 ]
 depende = ["rancho"]
 tarefas = ["item industrialforegoing:mob_slaughter_factory"]
-premios = ["xp 150", "item industrialforegoing:speed_addon_tier_1 2"]
+premios = ["xp 300", "item industrialforegoing:speed_addon_tier_1 2"]
 
 [[q]]
 nome = "slime_rosa"
@@ -177,7 +177,7 @@ texto = [
 depende = ["abate", "dissolucao"]
 tarefas = ["item industrialforegoing:pink_slime_ingot 4", "item industrialforegoing:machine_frame_advanced"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 250", "item industrialforegoing:pink_slime_ingot 6", "sorteio indforegoing_2"]
+premios = ["xp 500", "item industrialforegoing:pink_slime_ingot 6", "sorteio indforegoing_2"]
 
 [[q]]
 nome = "esmagador"
@@ -192,7 +192,7 @@ texto = [
 depende = ["slime_rosa"]
 tarefas = ["item industrialforegoing:mob_crusher"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 250", "item industrialforegoing:range_addon_tier_3", "sorteio indforegoing_1"]
+premios = ["xp 500", "item industrialforegoing:range_addon_tier_3", "sorteio indforegoing_1"]
 
 [[q]]
 nome = "aprisionar"
@@ -206,7 +206,7 @@ texto = [
 ]
 depende = ["plastico"]
 tarefas = ["item industrialforegoing:mob_imprisonment_tool"]
-premios = ["xp 120", "item industrialforegoing:mob_imprisonment_tool 3"]
+premios = ["xp 240", "item industrialforegoing:mob_imprisonment_tool 3"]
 opcional = true
 
 # ── Indústria ──
@@ -223,7 +223,7 @@ texto = [
 depende = ["slime_rosa"]
 tarefas = ["item industrialforegoing:enchantment_extractor", "item industrialforegoing:enchantment_applicator"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 250", "item minecraft:experience_bottle 48", "sorteio indforegoing_1"]
+premios = ["xp 500", "item minecraft:experience_bottle 48", "sorteio indforegoing_1"]
 opcional = true
 
 [[q]]
@@ -239,7 +239,7 @@ texto = [
 depende = ["slime_rosa"]
 tarefas = ["item industrialforegoing:material_stonework_factory"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 200", "sorteio indforegoing_1"]
+premios = ["xp 400", "sorteio indforegoing_1"]
 opcional = true
 
 [[q]]
@@ -255,7 +255,7 @@ texto = [
 depende = ["slime_rosa"]
 tarefas = ["item industrialforegoing:laser_drill 4", "item industrialforegoing:fluid_laser_base"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 250", "item industrialforegoing:processing_addon_tier_1", "sorteio indforegoing_2"]
+premios = ["xp 500", "item industrialforegoing:processing_addon_tier_1", "sorteio indforegoing_2"]
 
 [[q]]
 nome = "eter"
@@ -272,7 +272,7 @@ texto = [
 depende = ["brocas"]
 tarefas = ["item industrialforegoing:stasis_chamber", "item industrialforegoing:machine_frame_supreme"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 500", "item minecraft:nether_star", "sorteio indforegoing_2"]
+premios = ["xp 1000", "item minecraft:nether_star", "sorteio indforegoing_2"]
 
 [[q]]
 nome = "infinito"
@@ -288,7 +288,7 @@ texto = [
 depende = ["slime_rosa"]
 tarefas = ["item industrialforegoing:infinity_drill"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item industrialforegoing:pink_slime_ingot 16", "sorteio indforegoing_2"]
+premios = ["xp 800", "item industrialforegoing:pink_slime_ingot 16", "sorteio indforegoing_2"]
 opcional = true
 
 [[q]]
@@ -305,7 +305,7 @@ texto = [
 depende = ["brocas"]
 tarefas = ["item industrialforegoingsouls:soul_laser_base", "item industrialforegoingsouls:soul_surge"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item industrialforegoingsouls:soul_network_pipe 16", "sorteio indforegoing_2"]
+premios = ["xp 800", "item industrialforegoingsouls:soul_network_pipe 16", "sorteio indforegoing_2"]
 opcional = true
 
 [[q]]
@@ -323,5 +323,5 @@ texto = [
 depende = ["eter"]
 tarefas = ["item industrialforegoing:mycelial_reactor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 800", "item minecraft:nether_star 3", "sorteio indforegoing_2"]
+premios = ["xp 1600", "item minecraft:nether_star 3", "sorteio indforegoing_2"]
 opcional = true

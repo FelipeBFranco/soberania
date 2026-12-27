@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:crepusculo"]
 tarefas = ["avanco twilightforest:magic_map | Fazer o Mapa Mágico"]
-premios = ["xp 120", "item twilightforest:magic_map_focus"]
+premios = ["xp 240", "item twilightforest:magic_map_focus"]
 icone = "twilightforest:magic_map"
 
 [[q]]
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["mapa"]
 tarefas = ["item twilightforest:ironwood_ingot 8"]
-premios = ["xp 120", "item twilightforest:ironwood_ingot 12"]
+premios = ["xp 240", "item twilightforest:ironwood_ingot 12"]
 
 [[q]]
 nome = "colinas"
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["mapa"]
 tarefas = ["avanco twilightforest:hill1 | Vencer numa Colina Oca Pequena", "avanco twilightforest:hill3 | Vencer numa Colina Oca Grande"]
-premios = ["xp 200", "item twilightforest:ore_magnet", "sorteio crepusculo_1"]
+premios = ["xp 400", "item twilightforest:ore_magnet", "sorteio crepusculo_1"]
 icone = "minecraft:lantern"
 
 [[q]]
@@ -65,7 +65,7 @@ texto = [
 ]
 depende = ["mapa"]
 tarefas = ["avanco twilightforest:quest_ram | Completar a missão do carneiro"]
-premios = ["xp 250", "item twilightforest:magic_beans", "sorteio crepusculo_1"]
+premios = ["xp 500", "item twilightforest:magic_beans", "sorteio crepusculo_1"]
 icone = "twilightforest:quest_ram_trophy"
 opcional = true
 
@@ -83,7 +83,7 @@ texto = [
 ]
 depende = ["mapa", "era_2_ferro:naga"]
 tarefas = ["avanco twilightforest:naga_armors | Fazer a túnica e as calças de Naga"]
-premios = ["xp 200", "item twilightforest:naga_scale 8"]
+premios = ["xp 400", "item twilightforest:naga_scale 8"]
 icone = "twilightforest:naga_scale"
 
 [[q]]
@@ -99,7 +99,7 @@ texto = [
 ]
 depende = ["naga", "era_2_ferro:lich"]
 tarefas = ["avanco twilightforest:progress_lich | Derrotar o Lich"]
-premios = ["xp 250", "item twilightforest:charm_of_keeping_2", "sorteio crepusculo_1"]
+premios = ["xp 500", "item twilightforest:charm_of_keeping_2", "sorteio crepusculo_1"]
 icone = "twilightforest:lifedrain_scepter"
 
 [[q]]
@@ -114,7 +114,7 @@ texto = [
 ]
 depende = ["cetro"]
 tarefas = ["avanco twilightforest:progress_labyrinth | Comer o Estrogonofe do Minogumelo"]
-premios = ["xp 300", "item twilightforest:steeleaf_ingot 16", "sorteio crepusculo_1"]
+premios = ["xp 600", "item twilightforest:steeleaf_ingot 16", "sorteio crepusculo_1"]
 icone = "twilightforest:meef_stroganoff"
 
 [[q]]
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["labirinto"]
 tarefas = ["avanco twilightforest:mazebreaker | Achar a Quebra-Labirinto"]
-premios = ["xp 250", "item twilightforest:maze_map_focus 2", "sorteio crepusculo_1"]
+premios = ["xp 500", "item twilightforest:maze_map_focus 2", "sorteio crepusculo_1"]
 icone = "twilightforest:mazebreaker_pickaxe"
 opcional = true
 
@@ -146,7 +146,7 @@ texto = [
 ]
 depende = ["labirinto"]
 tarefas = ["avanco twilightforest:progress_hydra | Derrotar a Hidra"]
-premios = ["xp 500", "item twilightforest:fiery_blood 3", "sorteio crepusculo_2"]
+premios = ["xp 1000", "item twilightforest:fiery_blood 3", "sorteio crepusculo_2"]
 icone = "twilightforest:hydra_trophy"
 
 [[q]]
@@ -161,7 +161,7 @@ texto = [
 ]
 depende = ["cetro"]
 tarefas = ["avanco twilightforest:progress_trophy_pedestal | Pôr um troféu no pedestal", "avanco twilightforest:progress_knights | Derrotar os Cavaleiros Espectrais"]
-premios = ["xp 400", "item twilightforest:knightmetal_ingot 12", "sorteio crepusculo_2"]
+premios = ["xp 800", "item twilightforest:knightmetal_ingot 12", "sorteio crepusculo_2"]
 icone = "twilightforest:knight_phantom_trophy"
 
 [[q]]
@@ -177,7 +177,7 @@ texto = [
 ]
 depende = ["cavaleiros"]
 tarefas = ["avanco twilightforest:progress_ur_ghast | Derrotar a Ur-Ghast"]
-premios = ["xp 500", "item twilightforest:carminite 8", "sorteio crepusculo_2"]
+premios = ["xp 1000", "item twilightforest:carminite 8", "sorteio crepusculo_2"]
 icone = "twilightforest:ur_ghast_trophy"
 
 [[q]]
@@ -192,7 +192,7 @@ texto = [
 ]
 depende = ["cetro"]
 tarefas = ["avanco twilightforest:progress_yeti | Conseguir o pelo do Iéti Alfa"]
-premios = ["xp 350", "item twilightforest:arctic_fur 12", "sorteio crepusculo_1"]
+premios = ["xp 700", "item twilightforest:arctic_fur 12", "sorteio crepusculo_1"]
 icone = "twilightforest:alpha_yeti_trophy"
 
 [[q]]
@@ -208,7 +208,7 @@ texto = [
 ]
 depende = ["ieti"]
 tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]
-premios = ["xp 500", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
+premios = ["xp 1000", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
 icone = "twilightforest:snow_queen_trophy"
 
 # ── Planalto ──
@@ -224,7 +224,7 @@ texto = [
 ]
 depende = ["hidra", "ur_ghast", "rainha"]
 tarefas = ["avanco twilightforest:progress_merge | Derrotar os três grandes"]
-premios = ["xp 600", "item twilightforest:fiery_ingot 8", "sorteio crepusculo_2"]
+premios = ["xp 1200", "item twilightforest:fiery_ingot 8", "sorteio crepusculo_2"]
 icone = "twilightforest:uberous_soil"
 
 [[q]]
@@ -239,7 +239,7 @@ texto = [
 ]
 depende = ["planalto"]
 tarefas = ["avanco twilightforest:beanstalk | Plantar o pé de feijão", "avanco twilightforest:giants | Vencer um gigante nas nuvens"]
-premios = ["xp 500", "item twilightforest:charm_of_keeping_3", "sorteio crepusculo_2"]
+premios = ["xp 1000", "item twilightforest:charm_of_keeping_3", "sorteio crepusculo_2"]
 icone = "twilightforest:magic_beans"
 
 [[q]]
@@ -255,5 +255,5 @@ texto = [
 ]
 depende = ["feijao"]
 tarefas = ["avanco twilightforest:progress_troll | Achar a Lâmpada de Cinzas", "avanco twilightforest:progression_end | Chegar ao Platô Final"]
-premios = ["xp 800", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
+premios = ["xp 1600", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
 icone = "twilightforest:lamp_of_cinders"

@@ -26,7 +26,7 @@ texto = [
 ]
 depende = ["era0:porta"]
 tarefas = ["marcar Vi as nações"]
-premios = ["xp 50", "item tensura:silver_coin 5"]
+premios = ["xp 100", "item tensura:silver_coin 5"]
 opcional = true
 
 [[q]]
@@ -43,7 +43,7 @@ texto = [
 ]
 depende = ["bandeiras"]
 tarefas = ["marcar Respondi a um emissário"]
-premios = ["xp 60", "item tensura:silver_coin 10"]
+premios = ["xp 120", "item tensura:silver_coin 10"]
 icone = "minecraft:writable_book"
 opcional = true
 
@@ -61,7 +61,7 @@ texto = [
 ]
 depende = ["emissario"]
 tarefas = ["item soberania:moeda_de_nacao"]
-premios = ["xp 90", "item tensura:silver_coin 15"]
+premios = ["xp 180", "item tensura:silver_coin 15"]
 icone = "minecraft:lead"
 sem_receita = "pagamento de uma nação"
 opcional = true
@@ -78,7 +78,7 @@ texto = [
 ]
 depende = ["carga"]
 tarefas = ["marcar Visitei um posto de fronteira"]
-premios = ["xp 90", "item minecraft:emerald_block 2"]
+premios = ["xp 180", "item minecraft:emerald_block 2"]
 icone = "minecraft:campfire"
 opcional = true
 
@@ -94,7 +94,7 @@ texto = [
 ]
 depende = ["emissario"]
 tarefas = ["marcar Terminei um trabalho"]
-premios = ["xp 90", "item tensura:silver_coin 20"]
+premios = ["xp 180", "item tensura:silver_coin 20"]
 icone = "minecraft:iron_sword"
 opcional = true
 
@@ -115,7 +115,7 @@ texto = [
 ]
 depende = ["bandeiras"]
 tarefas = ["marcar Li as quatro saídas"]
-premios = ["xp 50"]
+premios = ["xp 100"]
 icone = "minecraft:paper"
 opcional = true
 
@@ -133,7 +133,7 @@ texto = [
 ]
 depende = ["ultimato"]
 tarefas = ["marcar O muro está pronto"]
-premios = ["xp 90", "item tensura:gold_coin 2"]
+premios = ["xp 180", "item tensura:gold_coin 2"]
 icone = "minecraft:crossbow"
 opcional = true
 
@@ -149,7 +149,7 @@ texto = [
 ]
 depende = ["bandeiras"]
 tarefas = ["marcar Combinamos quem manda em quê"]
-premios = ["xp 30", "item tensura:gold_coin"]
+premios = ["xp 60", "item tensura:gold_coin"]
 icone = "minecraft:golden_helmet"
 opcional = true
 
@@ -170,6 +170,6 @@ texto = [
 ]
 depende = ["oficial"]
 tarefas = ["marcar Lutei uma guerra combinada"]
-premios = ["xp 90", "item tensura:gold_coin 4"]
+premios = ["xp 180", "item tensura:gold_coin 4"]
 icone = "minecraft:netherite_sword"
 opcional = true

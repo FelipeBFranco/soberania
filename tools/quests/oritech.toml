@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item oritech:motor 2", "item oritech:magnetic_coil 2"]
-premios = ["xp 100", "item oritech:magnetic_coil 4"]
+premios = ["xp 200", "item oritech:magnetic_coil 4"]
 
 [[q]]
 nome = "gerador"
@@ -35,7 +35,7 @@ texto = [
 ]
 depende = ["motor"]
 tarefas = ["item oritech:basic_generator_block"]
-premios = ["xp 100", "item oritech:energy_pipe 16"]
+premios = ["xp 200", "item oritech:energy_pipe 16"]
 
 [[q]]
 nome = "pulverizador"
@@ -49,7 +49,7 @@ texto = [
 ]
 depende = ["gerador"]
 tarefas = ["item oritech:pulverizer_block"]
-premios = ["xp 120", "item oritech:nickel_ingot 16"]
+premios = ["xp 240", "item oritech:nickel_ingot 16"]
 
 [[q]]
 nome = "nucleo"
@@ -63,7 +63,7 @@ texto = [
 ]
 depende = ["motor"]
 tarefas = ["item oritech:machine_core_1 4"]
-premios = ["xp 100", "item oritech:electrum_ingot 12"]
+premios = ["xp 200", "item oritech:electrum_ingot 12"]
 
 [[q]]
 nome = "montadora"
@@ -78,7 +78,7 @@ texto = [
 ]
 depende = ["nucleo", "gerador"]
 tarefas = ["item oritech:assembler_block"]
-premios = ["xp 200", "item oritech:machine_core_2 2", "sorteio oritech_1"]
+premios = ["xp 400", "item oritech:machine_core_2 2", "sorteio oritech_1"]
 
 # ── Metal ──
 [[q]]
@@ -93,7 +93,7 @@ texto = [
 ]
 depende = ["montadora"]
 tarefas = ["item oritech:foundry_block", "item oritech:adamant_ingot 4"]
-premios = ["xp 150", "item oritech:adamant_ingot 12"]
+premios = ["xp 300", "item oritech:adamant_ingot 12"]
 
 [[q]]
 nome = "centrifuga"
@@ -108,7 +108,7 @@ texto = [
 depende = ["montadora", "pulverizador"]
 tarefas = ["item oritech:centrifuge_block", "item oritech:carbon_fibre_strands 8"]
 sem_receita = "pó de carvão na Centrífuga"
-premios = ["xp 150", "item oritech:carbon_fibre_strands 16"]
+premios = ["xp 300", "item oritech:carbon_fibre_strands 16"]
 
 [[q]]
 nome = "fragmentos"
@@ -123,7 +123,7 @@ texto = [
 ]
 depende = ["centrifuga", "fundicao"]
 tarefas = ["item oritech:fragment_forge_block"]
-premios = ["xp 250", "item oritech:machine_yield_addon 2", "sorteio oritech_1"]
+premios = ["xp 500", "item oritech:machine_yield_addon 2", "sorteio oritech_1"]
 
 [[q]]
 nome = "complementos"
@@ -137,7 +137,7 @@ texto = [
 ]
 depende = ["montadora"]
 tarefas = ["item oritech:machine_speed_addon 2", "item oritech:machine_efficiency_addon"]
-premios = ["xp 150", "item oritech:machine_extender 2"]
+premios = ["xp 300", "item oritech:machine_extender 2"]
 
 # ── Campo ──
 [[q]]
@@ -152,7 +152,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item oritech:hand_drill", "item oritech:chainsaw"]
-premios = ["xp 150", "item oritech:basic_battery 2"]
+premios = ["xp 300", "item oritech:basic_battery 2"]
 opcional = true
 
 [[q]]
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["motosserra"]
 tarefas = ["item oritech:exo_helmet", "item oritech:exo_chestplate", "item oritech:exo_leggings", "item oritech:exo_boots"]
-premios = ["xp 250", "item oritech:exo_jetpack", "sorteio oritech_1"]
+premios = ["xp 500", "item oritech:exo_jetpack", "sorteio oritech_1"]
 icone = "oritech:exo_helmet"
 opcional = true
 
@@ -183,7 +183,7 @@ texto = [
 ]
 depende = ["montadora"]
 tarefas = ["item oritech:treefeller_block"]
-premios = ["xp 150", "item oritech:biosteel_ingot 8"]
+premios = ["xp 300", "item oritech:biosteel_ingot 8"]
 opcional = true
 
 [[q]]
@@ -198,7 +198,7 @@ texto = [
 ]
 depende = ["laser"]
 tarefas = ["item oritech:destroyer_block", "item oritech:machine_frame_block 16"]
-premios = ["xp 250", "item oritech:machine_silk_touch_addon"]
+premios = ["xp 500", "item oritech:machine_silk_touch_addon"]
 opcional = true
 
 # ── Laser ──
@@ -217,7 +217,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item oritech:laser_arm_block", "item oritech:target_designator"]
-premios = ["xp 250", "item oritech:fluxite 12", "sorteio oritech_1"]
+premios = ["xp 500", "item oritech:fluxite 12", "sorteio oritech_1"]
 
 [[q]]
 nome = "forja_atomica"
@@ -233,7 +233,7 @@ texto = [
 depende = ["laser", "fragmentos"]
 tarefas = ["item oritech:atomic_forge_block", "item oritech:processing_unit"]
 sem_receita = "Forja Atômica"
-premios = ["xp 300", "item oritech:enderic_compound 8", "sorteio oritech_2"]
+premios = ["xp 600", "item oritech:enderic_compound 8", "sorteio oritech_2"]
 
 [[q]]
 nome = "extrator"
@@ -249,7 +249,7 @@ texto = [
 ]
 depende = ["forja_atomica"]
 tarefas = ["item oritech:deep_drill_block"]
-premios = ["xp 500", "item oritech:machine_hunter_addon", "sorteio oritech_2"]
+premios = ["xp 1000", "item oritech:machine_hunter_addon", "sorteio oritech_2"]
 
 # ── Longe demais ──
 [[q]]
@@ -265,7 +265,7 @@ texto = [
 ]
 depende = ["forja_atomica"]
 tarefas = ["item oritech:augment_application_block", "item oritech:simple_augment_station"]
-premios = ["xp 400", "item oritech:advanced_battery", "sorteio oritech_2"]
+premios = ["xp 800", "item oritech:advanced_battery", "sorteio oritech_2"]
 
 [[q]]
 nome = "porto"
@@ -281,7 +281,7 @@ texto = [
 depende = ["forja_atomica"]
 tarefas = ["item oritech:drone_port_block 2"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 400", "item oritech:duratium_ingot 4", "sorteio oritech_2"]
+premios = ["xp 800", "item oritech:duratium_ingot 4", "sorteio oritech_2"]
 opcional = true
 
 [[q]]
@@ -297,7 +297,7 @@ texto = [
 ]
 depende = ["forja_atomica"]
 tarefas = ["item oritech:reactor_controller", "item oritech:reactor_rod 4", "item oritech:reactor_vent 8"]
-premios = ["xp 500", "item oritech:uranium_pellet 8", "sorteio oritech_2"]
+premios = ["xp 1000", "item oritech:uranium_pellet 8", "sorteio oritech_2"]
 
 [[q]]
 nome = "acelerador"
@@ -314,5 +314,5 @@ texto = [
 depende = ["reator", "extrator"]
 tarefas = ["item oritech:accelerator_controller", "item oritech:accelerator_ring 16", "item oritech:accelerator_motor 4"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 800", "item oritech:overcharged_crystal", "sorteio oritech_2"]
+premios = ["xp 1600", "item oritech:overcharged_crystal", "sorteio oritech_2"]
 opcional = true

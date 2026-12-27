@@ -24,7 +24,7 @@ texto = [
 ]
 depende = ["era0:liga_andesito"]
 tarefas = ["item create:shaft 8", "item create:cogwheel 4"]
-premios = ["xp 50", "item create:andesite_alloy 16"]
+premios = ["xp 100", "item create:andesite_alloy 16"]
 icone = "create:cogwheel"
 
 [[q]]
@@ -41,7 +41,7 @@ texto = [
 ]
 depende = ["oficina"]
 tarefas = ["item create:hand_crank"]
-premios = ["xp 50", "item create:water_wheel 2"]
+premios = ["xp 100", "item create:water_wheel 2"]
 
 [[q]]
 nome = "engrenagens"
@@ -57,7 +57,7 @@ texto = [
 ]
 depende = ["oficina"]
 tarefas = ["avanco create:shifting_gears | Ligar uma engrenagem grande a uma pequena", "item create:gearbox"]
-premios = ["xp 50", "item create:large_cogwheel 8"]
+premios = ["xp 100", "item create:large_cogwheel 8"]
 icone = "create:large_cogwheel"
 
 [[q]]
@@ -74,7 +74,7 @@ texto = [
 ]
 depende = ["oficina", "era0:prensa"]
 tarefas = ["item create:wrench"]
-premios = ["xp 100", "item create:linear_chassis 4"]
+premios = ["xp 200", "item create:linear_chassis 4"]
 
 [[q]]
 nome = "oculos"
@@ -90,7 +90,7 @@ texto = [
 ]
 depende = ["chave"]
 tarefas = ["item create:goggles", "avanco create:wrench_goggles | Usar os óculos e segurar a chave-inglesa"]
-premios = ["xp 100", "item create:brass_ingot 12"]
+premios = ["xp 200", "item create:brass_ingot 12"]
 
 # ───────────────────────── Força e estresse ─────────────────────────
 
@@ -109,7 +109,7 @@ texto = [
 ]
 depende = ["oficina"]
 tarefas = ["item create:speedometer", "item create:stressometer"]
-premios = ["xp 100", "item create:large_cogwheel 6"]
+premios = ["xp 200", "item create:large_cogwheel 6"]
 
 [[q]]
 nome = "roda_grande"
@@ -125,7 +125,7 @@ texto = [
 ]
 depende = ["medidores", "era0:roda_dagua"]
 tarefas = ["item create:large_water_wheel"]
-premios = ["xp 100", "item create:large_water_wheel 2"]
+premios = ["xp 200", "item create:large_water_wheel 2"]
 
 [[q]]
 nome = "moinho_vento"
@@ -141,7 +141,7 @@ texto = [
 ]
 depende = ["medidores"]
 tarefas = ["item create:windmill_bearing", "avanco create:windmill | Pôr um moinho de vento para girar"]
-premios = ["xp 150", "item create:white_sail 12"]
+premios = ["xp 300", "item create:white_sail 12"]
 icone = "create:windmill_bearing"
 
 [[q]]
@@ -158,7 +158,7 @@ texto = [
 ]
 depende = ["medidores"]
 tarefas = ["item create:clutch", "item create:gearshift"]
-premios = ["xp 50", "item create:gearbox 4"]
+premios = ["xp 100", "item create:gearbox 4"]
 
 [[q]]
 nome = "vapor"
@@ -175,7 +175,7 @@ texto = [
 ]
 depende = ["moinho_vento", "tanque"]
 tarefas = ["item create:steam_engine", "avanco create:steam_engine | Gerar força com um motor a vapor"]
-premios = ["xp 200", "sorteio create_1"]
+premios = ["xp 400", "sorteio create_1"]
 icone = "create:steam_engine"
 
 [[q]]
@@ -192,7 +192,7 @@ texto = [
 ]
 depende = ["vapor", "queimador"]
 tarefas = ["avanco create:steam_engine_maxed | Operar uma caldeira na potência máxima"]
-premios = ["xp 250", "item create:flywheel", "sorteio create_2"]
+premios = ["xp 500", "item create:flywheel", "sorteio create_2"]
 icone = "create:steam_whistle"
 opcional = true
 
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["medidores", "mecanismo"]
 tarefas = ["item create:rotation_speed_controller", "avanco create:speed_controller | Ajustar uma velocidade com o controlador"]
-premios = ["xp 150", "item create:brass_ingot 16"]
+premios = ["xp 300", "item create:brass_ingot 16"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:rotation_speed_controller"
 
@@ -230,7 +230,7 @@ texto = [
 ]
 depende = ["era1:esteiras"]
 tarefas = ["avanco create:belt | Ligar dois eixos com uma esteira", "item create:depot 2"]
-premios = ["xp 50", "item create:belt_connector 6"]
+premios = ["xp 100", "item create:belt_connector 6"]
 icone = "create:belt_connector"
 
 [[q]]
@@ -247,7 +247,7 @@ texto = [
 ]
 depende = ["esteira"]
 tarefas = ["item create:andesite_funnel 4", "avanco create:funnel | Mover um item com um funil"]
-premios = ["xp 100", "item create:andesite_tunnel 4"]
+premios = ["xp 200", "item create:andesite_tunnel 4"]
 icone = "create:andesite_funnel"
 
 [[q]]
@@ -264,7 +264,7 @@ texto = [
 ]
 depende = ["esteira"]
 tarefas = ["item create:chute 4", "avanco create:chute | Mover itens por uma calha"]
-premios = ["xp 50", "item create:smart_chute 2"]
+premios = ["xp 100", "item create:smart_chute 2"]
 icone = "create:chute"
 
 [[q]]
@@ -281,7 +281,7 @@ texto = [
 ]
 depende = ["funil"]
 tarefas = ["item create:item_vault 2"]
-premios = ["xp 100", "item create:item_vault 6"]
+premios = ["xp 200", "item create:item_vault 6"]
 
 [[q]]
 nome = "catapulta"
@@ -297,7 +297,7 @@ texto = [
 ]
 depende = ["funil"]
 tarefas = ["item create:weighted_ejector"]
-premios = ["xp 100", "item create:potato_cannon"]
+premios = ["xp 200", "item create:potato_cannon"]
 opcional = true
 
 [[q]]
@@ -314,7 +314,7 @@ texto = [
 ]
 depende = ["funil", "tubo"]
 tarefas = ["item create:brass_funnel 2", "item create:filter"]
-premios = ["xp 100", "item create:attribute_filter 2"]
+premios = ["xp 200", "item create:attribute_filter 2"]
 icone = "create:brass_funnel"
 
 [[q]]
@@ -331,7 +331,7 @@ texto = [
 ]
 depende = ["funil_latao"]
 tarefas = ["item create:brass_tunnel 2"]
-premios = ["xp 100", "item create:brass_ingot 12"]
+premios = ["xp 200", "item create:brass_ingot 12"]
 
 [[q]]
 nome = "braco"
@@ -348,7 +348,7 @@ texto = [
 ]
 depende = ["funil", "mecanismo"]
 tarefas = ["item create:mechanical_arm", "avanco create:mechanical_arm | Ver o braço entregar o primeiro item"]
-premios = ["xp 200", "item create:electron_tube 8"]
+premios = ["xp 400", "item create:electron_tube 8"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:mechanical_arm"
 
@@ -368,7 +368,7 @@ texto = [
 ]
 depende = ["era0:prensa"]
 tarefas = ["item create:iron_sheet 16", "item create:copper_sheet 8", "item create:golden_sheet 4"]
-premios = ["xp 100", "item create:encased_fan 2"]
+premios = ["xp 200", "item create:encased_fan 2"]
 
 [[q]]
 nome = "bacia"
@@ -384,7 +384,7 @@ texto = [
 ]
 depende = ["placas"]
 tarefas = ["item create:basin", "avanco create:compacting | Compactar algo na bacia com a prensa"]
-premios = ["xp 100", "item create:andesite_casing 8"]
+premios = ["xp 200", "item create:andesite_casing 8"]
 icone = "create:basin"
 
 [[q]]
@@ -402,7 +402,7 @@ texto = [
 ]
 depende = ["bacia"]
 tarefas = ["avanco create:mechanical_mixer | Misturar algo na batedeira", "item create:andesite_alloy 32"]
-premios = ["xp 150", "item create:iron_sheet 24"]
+premios = ["xp 300", "item create:iron_sheet 24"]
 icone = "create:mechanical_mixer"
 
 [[q]]
@@ -419,7 +419,7 @@ texto = [
 ]
 depende = ["era1:serra"]
 tarefas = ["avanco create:saw_processing | Processar algo na serra virada para cima", "item create:shaft 24"]
-premios = ["xp 100", "item create:mechanical_saw 2"]
+premios = ["xp 200", "item create:mechanical_saw 2"]
 icone = "create:mechanical_saw"
 
 [[q]]
@@ -436,7 +436,7 @@ texto = [
 ]
 depende = ["era1:ventilador"]
 tarefas = ["avanco create:fan_processing | Processar algo com o ventilador", "item minecraft:clay_ball 16"]
-premios = ["xp 100", "item create:encased_fan 2"]
+premios = ["xp 200", "item create:encased_fan 2"]
 icone = "minecraft:water_bucket"
 
 [[q]]
@@ -453,7 +453,7 @@ texto = [
 ]
 depende = ["lavagem"]
 tarefas = ["item minecraft:glass 32", "item minecraft:cooked_beef 16"]
-premios = ["xp 100", "item create:encased_fan 3"]
+premios = ["xp 200", "item create:encased_fan 3"]
 icone = "minecraft:lava_bucket"
 
 [[q]]
@@ -471,7 +471,7 @@ texto = [
 ]
 depende = ["bacia", "era1:nether"]
 tarefas = ["item create:blaze_burner"]
-premios = ["xp 150", "item minecraft:blaze_powder 16"]
+premios = ["xp 300", "item minecraft:blaze_powder 16"]
 sem_receita = "captura de Blaze com o Queimador vazio"
 
 [[q]]
@@ -489,7 +489,7 @@ texto = [
 ]
 depende = ["fabricador", "lavagem"]
 tarefas = ["item create:crushing_wheel 2", "avanco create:crushing_wheel | Pôr um par de rodas para girar"]
-premios = ["xp 200", "sorteio create_1"]
+premios = ["xp 400", "sorteio create_1"]
 icone = "create:crushing_wheel"
 
 [[q]]
@@ -506,7 +506,7 @@ texto = [
 ]
 depende = ["trituracao", "queimador", "bica"]
 tarefas = ["item create:blaze_cake 4"]
-premios = ["xp 150", "item create:blaze_burner 2"]
+premios = ["xp 300", "item create:blaze_burner 2"]
 opcional = true
 
 # ───────────────────────── Latão e precisão ─────────────────────────
@@ -525,7 +525,7 @@ texto = [
 ]
 depende = ["oficina"]
 tarefas = ["item create:zinc_ingot 16"]
-premios = ["xp 100", "item create:raw_zinc_block 3"]
+premios = ["xp 200", "item create:raw_zinc_block 3"]
 
 [[q]]
 nome = "latao"
@@ -542,7 +542,7 @@ texto = [
 ]
 depende = ["zinco"]
 tarefas = ["item create:brass_ingot 16", "item create:brass_casing 2"]
-premios = ["xp 200", "sorteio create_1"]
+premios = ["xp 400", "sorteio create_1"]
 icone = "create:brass_ingot"
 
 [[q]]
@@ -559,7 +559,7 @@ texto = [
 ]
 depende = ["latao", "era1:nether"]
 tarefas = ["item create:polished_rose_quartz 2", "item create:electron_tube 4"]
-premios = ["xp 100", "item create:rose_quartz 16"]
+premios = ["xp 200", "item create:rose_quartz 16"]
 
 [[q]]
 nome = "peca"
@@ -578,7 +578,7 @@ texto = [
 ]
 depende = ["era0:liga_andesito"]
 tarefas = ["item soberania:peca_de_mestre"]
-premios = ["xp 200", "item create:brass_ingot 24"]
+premios = ["xp 400", "item create:brass_ingot 24"]
 
 [[q]]
 nome = "implantador"
@@ -595,7 +595,7 @@ texto = [
 ]
 depende = ["latao", "tubo", "peca"]
 tarefas = ["item create:deployer", "avanco create:deployer | Pôr um implantador para trabalhar"]
-premios = ["xp 200", "item create:electron_tube 8"]
+premios = ["xp 400", "item create:electron_tube 8"]
 icone = "create:deployer"
 
 [[q]]
@@ -615,7 +615,7 @@ texto = [
 ]
 depende = ["implantador"]
 tarefas = ["item create:precision_mechanism"]
-premios = ["xp 250", "sorteio create_2", "ep 100"]
+premios = ["xp 500", "sorteio create_2", "ep 100"]
 sem_receita = "montagem em sequência (create:sequenced_assembly/precision_mechanism)"
 
 [[q]]
@@ -632,7 +632,7 @@ texto = [
 ]
 depende = ["latao", "tubo"]
 tarefas = ["item create:mechanical_crafter 9", "avanco create:mechanical_crafter | Pôr fabricadores para funcionar"]
-premios = ["xp 150", "item create:crafter_slot_cover 8"]
+premios = ["xp 300", "item create:crafter_slot_cover 8"]
 icone = "create:mechanical_crafter"
 
 [[q]]
@@ -649,7 +649,7 @@ texto = [
 ]
 depende = ["peca"]
 tarefas = ["item create:schematicannon", "item create:schematic_table"]
-premios = ["xp 150", "item minecraft:gunpowder 32"]
+premios = ["xp 300", "item minecraft:gunpowder 32"]
 opcional = true
 
 # ───────────────────────── Fluidos ─────────────────────────
@@ -668,7 +668,7 @@ texto = [
 ]
 depende = ["placas"]
 tarefas = ["item create:fluid_pipe 8", "avanco create:mechanical_pump_0 | Pôr uma bomba para trabalhar"]
-premios = ["xp 100", "item create:mechanical_pump 2"]
+premios = ["xp 200", "item create:mechanical_pump 2"]
 icone = "create:mechanical_pump"
 
 [[q]]
@@ -685,7 +685,7 @@ texto = [
 ]
 depende = ["cano"]
 tarefas = ["item create:fluid_tank 4"]
-premios = ["xp 100", "item create:fluid_tank 8"]
+premios = ["xp 200", "item create:fluid_tank 8"]
 
 [[q]]
 nome = "dreno"
@@ -701,7 +701,7 @@ texto = [
 ]
 depende = ["cano"]
 tarefas = ["item create:item_drain", "avanco create:drain | Esvaziar um item no dreno"]
-premios = ["xp 100", "item create:smart_fluid_pipe 2"]
+premios = ["xp 200", "item create:smart_fluid_pipe 2"]
 icone = "create:item_drain"
 
 [[q]]
@@ -718,7 +718,7 @@ texto = [
 ]
 depende = ["dreno"]
 tarefas = ["item create:spout", "avanco create:spout | Encher um item na bica"]
-premios = ["xp 150", "item create:fluid_tank 6"]
+premios = ["xp 300", "item create:fluid_tank 6"]
 icone = "create:spout"
 
 [[q]]
@@ -735,7 +735,7 @@ texto = [
 ]
 depende = ["tanque"]
 tarefas = ["item create:hose_pulley", "avanco create:hose_pulley | Drenar ou encher com a roldana"]
-premios = ["xp 150", "item create:fluid_valve 4"]
+premios = ["xp 300", "item create:fluid_valve 4"]
 icone = "create:hose_pulley"
 
 [[q]]
@@ -752,7 +752,7 @@ texto = [
 ]
 depende = ["cano"]
 tarefas = ["item create:copper_backtank", "item create:copper_diving_helmet", "avanco create:diving_suit | Mergulhar com o traje"]
-premios = ["xp 150", "item create:copper_diving_boots"]
+premios = ["xp 300", "item create:copper_diving_boots"]
 icone = "create:copper_diving_helmet"
 opcional = true
 
@@ -772,7 +772,7 @@ texto = [
 ]
 depende = ["placas"]
 tarefas = ["item create:super_glue"]
-premios = ["xp 50", "item create:super_glue 2"]
+premios = ["xp 100", "item create:super_glue 2"]
 
 [[q]]
 nome = "rolamento"
@@ -788,7 +788,7 @@ texto = [
 ]
 depende = ["cola"]
 tarefas = ["item create:mechanical_bearing"]
-premios = ["xp 100", "item create:radial_chassis 8"]
+premios = ["xp 200", "item create:radial_chassis 8"]
 
 [[q]]
 nome = "pistao"
@@ -804,7 +804,7 @@ texto = [
 ]
 depende = ["cola"]
 tarefas = ["item create:mechanical_piston", "item create:piston_extension_pole 8"]
-premios = ["xp 100", "item create:sticker 2"]
+premios = ["xp 200", "item create:sticker 2"]
 
 [[q]]
 nome = "fazenda"
@@ -823,7 +823,7 @@ texto = [
 ]
 depende = ["rolamento"]
 tarefas = ["item create:mechanical_harvester 3", "avanco create:contraption_actors | Montar uma engenhoca que trabalha"]
-premios = ["xp 200", "item create:tree_fertilizer 32"]
+premios = ["xp 400", "item create:tree_fertilizer 32"]
 icone = "create:mechanical_harvester"
 
 [[q]]
@@ -840,7 +840,7 @@ texto = [
 ]
 depende = ["pistao"]
 tarefas = ["item create:mechanical_drill 4", "marcar Minha perfuratriz andou"]
-premios = ["xp 150", "item create:mechanical_plough 3"]
+premios = ["xp 300", "item create:mechanical_plough 3"]
 
 [[q]]
 nome = "interface"
@@ -856,7 +856,7 @@ texto = [
 ]
 depende = ["fazenda"]
 tarefas = ["item create:portable_storage_interface 2", "avanco create:portable_storage_interface | Trocar itens com uma engenhoca"]
-premios = ["xp 150", "item create:gantry_shaft 8"]
+premios = ["xp 300", "item create:gantry_shaft 8"]
 icone = "create:portable_storage_interface"
 
 [[q]]
@@ -873,7 +873,7 @@ texto = [
 ]
 depende = ["cola", "latao"]
 tarefas = ["item create:elevator_pulley", "item create:redstone_contact 3"]
-premios = ["xp 100", "item create:redstone_link 4"]
+premios = ["xp 200", "item create:redstone_link 4"]
 opcional = true
 
 # ───────────────────────── Trens ─────────────────────────
@@ -892,7 +892,7 @@ texto = [
 ]
 depende = ["trituracao", "bica"]
 tarefas = ["item create:sturdy_sheet 4", "item create:railway_casing 2"]
-premios = ["xp 150", "item create:sturdy_sheet 8"]
+premios = ["xp 300", "item create:sturdy_sheet 8"]
 sem_receita = "montagem em sequência (create:sequenced_assembly/sturdy_sheet)"
 
 [[q]]
@@ -909,7 +909,7 @@ texto = [
 ]
 depende = ["chapa_resistente", "implantador"]
 tarefas = ["item create:track 64"]
-premios = ["xp 150", "item create:track 64"]
+premios = ["xp 300", "item create:track 64"]
 sem_receita = "montagem em sequência (create:sequenced_assembly/track)"
 
 [[q]]
@@ -926,7 +926,7 @@ texto = [
 ]
 depende = ["trilhos"]
 tarefas = ["item create:track_station"]
-premios = ["xp 100", "item create:railway_casing 4"]
+premios = ["xp 200", "item create:railway_casing 4"]
 sem_receita = "leva Chapa Resistente, montagem em sequência que o despejo não enxerga"
 
 [[q]]
@@ -944,7 +944,7 @@ texto = [
 ]
 depende = ["estacao", "mecanismo", "cola"]
 tarefas = ["item create:controls", "avanco create:train | Montar um trem"]
-premios = ["xp 250", "sorteio create_2", "ep 100"]
+premios = ["xp 500", "sorteio create_2", "ep 100"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:controls"
 
@@ -962,7 +962,7 @@ texto = [
 ]
 depende = ["trem"]
 tarefas = ["item create:schedule", "avanco create:conductor | Entregar um programa a um maquinista"]
-premios = ["xp 200", "item create:schedule 2"]
+premios = ["xp 400", "item create:schedule 2"]
 sem_receita = "leva Chapa Resistente, montagem em sequência que o despejo não enxerga"
 icone = "create:schedule"
 
@@ -980,7 +980,7 @@ texto = [
 ]
 depende = ["trem"]
 tarefas = ["item create:track_signal 4"]
-premios = ["xp 100", "item create:track_observer 2"]
+premios = ["xp 200", "item create:track_observer 2"]
 sem_receita = "leva Chapa Resistente, montagem em sequência que o despejo não enxerga"
 opcional = true
 
@@ -1000,7 +1000,7 @@ texto = [
 ]
 depende = ["batedeira"]
 tarefas = ["item create:cardboard 16"]
-premios = ["xp 100", "item create:cardboard 48"]
+premios = ["xp 200", "item create:cardboard 48"]
 
 [[q]]
 nome = "empacotadora"
@@ -1016,7 +1016,7 @@ texto = [
 ]
 depende = ["papelao"]
 tarefas = ["item create:packager", "avanco create:packager | Embalar itens de um inventário"]
-premios = ["xp 150", "item create:package_filter 3"]
+premios = ["xp 300", "item create:package_filter 3"]
 icone = "create:packager"
 
 [[q]]
@@ -1033,7 +1033,7 @@ texto = [
 ]
 depende = ["empacotadora", "cofre"]
 tarefas = ["item create:stock_link 2"]
-premios = ["xp 150", "item create:brass_casing 24"]
+premios = ["xp 300", "item create:brass_casing 24"]
 
 [[q]]
 nome = "telegrafo"
@@ -1050,7 +1050,7 @@ texto = [
 ]
 depende = ["conector_estoque"]
 tarefas = ["item create:stock_ticker", "avanco create:stock_ticker | Fazer o primeiro pedido ao estoquista"]
-premios = ["xp 200", "sorteio create_1"]
+premios = ["xp 400", "sorteio create_1"]
 icone = "create:stock_ticker"
 
 [[q]]
@@ -1067,7 +1067,7 @@ texto = [
 ]
 depende = ["empacotadora"]
 tarefas = ["item create:chain_conveyor 2", "item create:package_frogport 2", "avanco create:frogport | Receber uma caixa com a rã"]
-premios = ["xp 200", "item create:chain_conveyor 2"]
+premios = ["xp 400", "item create:chain_conveyor 2"]
 icone = "create:package_frogport"
 
 [[q]]
@@ -1084,7 +1084,7 @@ texto = [
 ]
 depende = ["conector_estoque", "mecanismo"]
 tarefas = ["item create:factory_gauge", "avanco create:factory_gauge | Disparar um pedido automático"]
-premios = ["xp 250", "item create:precision_mechanism 2"]
+premios = ["xp 500", "item create:precision_mechanism 2"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:factory_gauge"
 
@@ -1102,7 +1102,7 @@ texto = [
 ]
 depende = ["empacotadora", "maquinista"]
 tarefas = ["item create:white_postbox 2"]
-premios = ["xp 200", "item create:display_board 6"]
+premios = ["xp 400", "item create:display_board 6"]
 opcional = true
 
 # ───────────────────────── Addons do pack ─────────────────────────
@@ -1121,7 +1121,7 @@ texto = [
 ]
 depende = ["placas"]
 tarefas = ["item createaddition:rolling_mill", "item createaddition:copper_spool 4"]
-premios = ["xp 100", "item createaddition:copper_spool 6"]
+premios = ["xp 200", "item createaddition:copper_spool 6"]
 
 [[q]]
 nome = "alternador"
@@ -1138,7 +1138,7 @@ texto = [
 ]
 depende = ["laminadora", "fabricador"]
 tarefas = ["item createaddition:alternator", "item createaddition:connector 3"]
-premios = ["xp 200", "item createaddition:capacitor 4"]
+premios = ["xp 400", "item createaddition:capacitor 4"]
 
 [[q]]
 nome = "motor_eletrico"
@@ -1154,7 +1154,7 @@ texto = [
 ]
 depende = ["alternador"]
 tarefas = ["item createaddition:electric_motor"]
-premios = ["xp 150", "item createaddition:modular_accumulator 2"]
+premios = ["xp 300", "item createaddition:modular_accumulator 2"]
 opcional = true
 
 [[q]]
@@ -1171,7 +1171,7 @@ texto = [
 ]
 depende = ["dreno", "trituracao"]
 tarefas = ["item create_enchantment_industry:mechanical_grindstone 2", "item create:experience_nugget 16"]
-premios = ["xp 100", "item create:experience_block 4"]
+premios = ["xp 200", "item create:experience_block 4"]
 
 [[q]]
 nome = "encantador"
@@ -1187,7 +1187,7 @@ texto = [
 ]
 depende = ["mo", "queimador"]
 tarefas = ["item create_enchantment_industry:blaze_enchanter", "avanco create_enchantment_industry:blazing_enchantment | Encantar um item com o blaze"]
-premios = ["xp 250", "item create_enchantment_industry:super_experience_block 2"]
+premios = ["xp 500", "item create_enchantment_industry:super_experience_block 2"]
 icone = "create_enchantment_industry:blaze_enchanter"
 sem_receita = "mesa de ferraria (smithing/blaze_enchanter); o modelo vem de baús do Nether"
 opcional = true
@@ -1206,7 +1206,7 @@ texto = [
 ]
 depende = ["funil_latao"]
 tarefas = ["item create_hypertube:hypertube 16", "item create_hypertube:hypertube_entrance 2"]
-premios = ["xp 150", "item create_hypertube:hypertube 32"]
+premios = ["xp 300", "item create_hypertube:hypertube 32"]
 opcional = true
 
 [[q]]
@@ -1223,7 +1223,7 @@ texto = [
 ]
 depende = ["zinco"]
 tarefas = ["item copycats:copycat_block 8"]
-premios = ["xp 50", "item copycats:copycat_block 24"]
+premios = ["xp 100", "item copycats:copycat_block 24"]
 opcional = true
 
 [[q]]
@@ -1240,7 +1240,7 @@ texto = [
 ]
 depende = ["cano", "lavagem"]
 tarefas = ["item create_aquatic_ambitions:prismarine_alloy 8", "item create_aquatic_ambitions:mechanical_conduit"]
-premios = ["xp 200", "item create_aquatic_ambitions:prismarine_alloy 16"]
+premios = ["xp 400", "item create_aquatic_ambitions:prismarine_alloy 16"]
 opcional = true
 
 # ───────────────────────── A serviço do reino ─────────────────────────
@@ -1260,7 +1260,7 @@ texto = [
 ]
 depende = ["funil", "era1:armazem"]
 tarefas = ["marcar Minha esteira chega ao Armazém"]
-premios = ["xp 150", "sorteio create_1"]
+premios = ["xp 300", "sorteio create_1"]
 icone = "minecolonies:blockhutwarehouse"
 
 [[q]]
@@ -1277,7 +1277,7 @@ texto = [
 ]
 depende = ["linha_armazem", "fundicao", "era1:moinho"]
 tarefas = ["item create:wheat_flour 16", "item minecraft:bread 64"]
-premios = ["xp 150", "item create:honeyed_apple 16"]
+premios = ["xp 300", "item create:honeyed_apple 16"]
 icone = "minecraft:bread"
 
 [[q]]
@@ -1294,7 +1294,7 @@ texto = [
 ]
 depende = ["linha_armazem", "fundicao", "serra_vertical"]
 tarefas = ["item minecraft:stone 64", "item minecraft:stone_bricks 128"]
-premios = ["xp 150", "item create:mechanical_drill 4"]
+premios = ["xp 300", "item create:mechanical_drill 4"]
 icone = "minecraft:stone_bricks"
 
 [[q]]
@@ -1311,7 +1311,7 @@ texto = [
 ]
 depende = ["linha_armazem", "rolamento", "era1:lenhador"]
 tarefas = ["item create:mechanical_saw 2", "marcar O bosque trabalha sozinho"]
-premios = ["xp 150", "item create:mechanical_saw 2"]
+premios = ["xp 300", "item create:mechanical_saw 2"]
 icone = "minecraft:oak_sapling"
 
 [[q]]
@@ -1329,7 +1329,7 @@ texto = [
 ]
 depende = ["linha_armazem", "batedeira", "peca"]
 tarefas = ["avanco minecolonies:production/build_blacksmith | Construir a Cabana do Ferreiro", "item create:andesite_alloy 64", "item minecraft:iron_ingot 64"]
-premios = ["xp 200", "item create:andesite_alloy_block 8"]
+premios = ["xp 400", "item create:andesite_alloy_block 8"]
 icone = "minecolonies:blockhutblacksmith"
 
 [[q]]
@@ -1346,7 +1346,7 @@ texto = [
 ]
 depende = ["linha_armazem", "fabricador", "era1:torre"]
 tarefas = ["item minecraft:iron_sword 2", "item minecraft:iron_chestplate 2", "item minecraft:iron_helmet 2"]
-premios = ["xp 150", "item create:potato_cannon"]
+premios = ["xp 300", "item create:potato_cannon"]
 icone = "minecraft:iron_chestplate"
 
 [[q]]
@@ -1363,7 +1363,7 @@ texto = [
 ]
 depende = ["ferreiro"]
 tarefas = ["item minecolonies:blockhutmechanic"]
-premios = ["xp 150", "item create:mechanical_crafter 9"]
+premios = ["xp 300", "item create:mechanical_crafter 9"]
 
 [[q]]
 nome = "reino_a_vapor"
@@ -1381,5 +1381,5 @@ texto = [
 depende = ["pao", "pedra", "madeira", "ferreiro", "arsenal", "mecanico"]
 minimo = 4
 tarefas = ["marcar O reino trabalha sem mim"]
-premios = ["xp 250", "sorteio create_2", "ep 100"]
+premios = ["xp 500", "sorteio create_2", "ep 100"]
 icone = "create:flywheel"

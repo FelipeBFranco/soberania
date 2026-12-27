@@ -22,7 +22,7 @@ texto = [
 ]
 depende = ["semente_e_ovo:rank_s"]
 tarefas = ["avanco tensura:ss_rank"]
-premios = ["xp 800", "item tensura:hihiirokane_ingot 2", "sorteio tensura_4"]
+premios = ["xp 1600", "item tensura:hihiirokane_ingot 2", "sorteio tensura_4"]
 
 [[q]]
 nome = "forma_final"
@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["calamidade"]
 tarefas = ["desperta FINAL_RACE | Chegar à última forma da raça"]
-premios = ["xp 1000", "item tensura:revival_elixir 3", "sorteio tensura_4"]
+premios = ["xp 2000", "item tensura:revival_elixir 3", "sorteio tensura_4"]
 icone = "tensura:labyrinth_crystal"
 
 [[q]]
@@ -57,7 +57,7 @@ texto = [
 ]
 depende = ["calamidade"]
 tarefas = ["avanco tensura:hihiirokane"]
-premios = ["xp 800", "item tensura:hihiirokane_ingot 3", "sorteio tensura_4"]
+premios = ["xp 1600", "item tensura:hihiirokane_ingot 3", "sorteio tensura_4"]
 icone = "tensura:hihiirokane_long_sword"
 
 # ── A última vizinhança ──
@@ -76,7 +76,7 @@ texto = [
 ]
 depende = ["calamidade", "a_guilda:guilda_livre"]
 tarefas = ["avanco tensura_guild:false_alliance"]
-premios = ["xp 1000", "item tensura:gold_coin 10", "sorteio tensura_4"]
+premios = ["xp 2000", "item tensura:gold_coin 10", "sorteio tensura_4"]
 icone = "tensura:gold_coin"
 
 [[q]]
@@ -92,7 +92,7 @@ texto = [
 ]
 depende = ["forma_final", "metal_divino"]
 tarefas = ["item tensura:full_potion 8", "item minecraft:totem_of_undying 2"]
-premios = ["xp 400", "item tensura_boss_structure:night_rose_map"]
+premios = ["xp 800", "item tensura_boss_structure:night_rose_map"]
 minimo = 1
 sem_receita = "refino ou alquimista anão"
 
@@ -110,7 +110,7 @@ texto = [
 ]
 depende = ["preparo_noite"]
 tarefas = ["avanco tensura_neb:queen_of_nightmares"]
-premios = ["xp 2000", "sorteio tensura_4", "grimorio"]
+premios = ["xp 4000", "sorteio tensura_4", "grimorio"]
 icone = "tensura_neb:night_rose"
 
 [[q]]
@@ -127,7 +127,7 @@ texto = [
 ]
 depende = ["calamidade", "inferno_e_cacadas_2:arquidemonio"]
 tarefas = ["mata tno_tensura_extras:diablo"]
-premios = ["xp 2000", "item tensura:daemon_core", "sorteio tensura_4"]
+premios = ["xp 4000", "item tensura:daemon_core", "sorteio tensura_4"]
 opcional = true
 icone = "tensura:daemon_core"
 
@@ -145,7 +145,7 @@ texto = [
 ]
 depende = ["calamidade"]
 tarefas = ["consome minecraft:gold_block 16", "consome tensura:pure_magisteel_block 2", "consome minecraft:red_carpet 32"]
-premios = ["xp 600", "item tensura:gold_coin 12", "sorteio tensura_4"]
+premios = ["xp 1200", "item tensura:gold_coin 12", "sorteio tensura_4"]
 era = 4
 sem_receita = "bloco de nove lingotes"
 
@@ -164,5 +164,5 @@ texto = [
 ]
 depende = ["trono", "rainha", "diretor"]
 tarefas = ["marcar Este mundo sabe quem eu sou"]
-premios = ["xp 2000", "sorteio tensura_4"]
+premios = ["xp 4000", "sorteio tensura_4"]
 minimo = 2

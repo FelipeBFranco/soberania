@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item explorerscompass:explorerscompass"]
-premios = ["xp 100", "item minecraft:spectral_arrow 32"]
+premios = ["xp 200", "item minecraft:spectral_arrow 32"]
 
 [[q]]
 nome = "bussola_da_natureza"
@@ -35,7 +35,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item naturescompass:naturescompass"]
-premios = ["xp 100", "item waystones:warp_dust 12"]
+premios = ["xp 200", "item waystones:warp_dust 12"]
 
 [[q]]
 nome = "obelisco"
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item waystones:waystone", "item waystones:return_scroll 2"]
-premios = ["xp 150", "item waystones:warp_scroll 3", "sorteio viagem"]
+premios = ["xp 300", "item waystones:warp_scroll 3", "sorteio viagem"]
 
 # ── Subsolo ──
 [[q]]
@@ -66,7 +66,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco betterdungeons:small_dungeon | Entrar numa Sala de Monstros"]
-premios = ["xp 100", "item tensura:high_potion 4"]
+premios = ["xp 200", "item tensura:high_potion 4"]
 icone = "minecraft:mossy_cobblestone"
 
 [[q]]
@@ -81,7 +81,7 @@ texto = [
 ]
 depende = ["sala_de_monstros"]
 tarefas = ["avanco betterdungeons:zombie_dungeon | Pisar numa Catacumba"]
-premios = ["xp 150", "item minecraft:golden_apple 4"]
+premios = ["xp 300", "item minecraft:golden_apple 4"]
 icone = "minecraft:zombie_head"
 
 [[q]]
@@ -96,7 +96,7 @@ texto = [
 ]
 depende = ["sala_de_monstros"]
 tarefas = ["avanco betterdungeons:spider_dungeon | Descobrir uma Caverna de Aranhas"]
-premios = ["xp 150", "item tensura:high_potion 4", "item minecraft:milk_bucket"]
+premios = ["xp 300", "item tensura:high_potion 4", "item minecraft:milk_bucket"]
 icone = "minecraft:cobweb"
 
 [[q]]
@@ -112,7 +112,7 @@ texto = [
 depende = ["catacumba", "caverna_de_aranhas"]
 minimo = 1
 tarefas = ["avanco betterdungeons:skeleton_dungeon | Entrar numa Fortaleza dos Mortos-Vivos"]
-premios = ["xp 200", "item minecraft:spectral_arrow 64", "sorteio saque_1"]
+premios = ["xp 400", "item minecraft:spectral_arrow 64", "sorteio saque_1"]
 icone = "minecraft:skeleton_skull"
 
 [[q]]
@@ -127,7 +127,7 @@ texto = [
 ]
 depende = ["bussola", "sala_de_monstros"]
 tarefas = ["estrutura dungeoncrawl:dungeon | Encontrar um calabouço em andares"]
-premios = ["xp 200", "item tensura:high_potion 6", "sorteio saque_1"]
+premios = ["xp 400", "item tensura:high_potion 6", "sorteio saque_1"]
 icone = "minecraft:cracked_stone_bricks"
 
 [[q]]
@@ -142,7 +142,7 @@ texto = [
 ]
 depende = ["bussola_da_natureza"]
 tarefas = ["avanco yungscavebiomes:frosted_caves | Descobrir as Cavernas Geladas", "avanco yungscavebiomes:lost_caves | Pisar nas Cavernas Perdidas"]
-premios = ["xp 200", "item minecraft:golden_carrot 32", "item waystones:warp_dust 16"]
+premios = ["xp 400", "item minecraft:golden_carrot 32", "item waystones:warp_dust 16"]
 icone = "minecraft:packed_ice"
 opcional = true
 
@@ -160,7 +160,7 @@ texto = [
 ]
 depende = ["bussola"]
 tarefas = ["avanco betterdeserttemples:temple_entry | Entrar num templo do deserto"]
-premios = ["xp 150", "item minecraft:gold_block 4"]
+premios = ["xp 300", "item minecraft:gold_block 4"]
 icone = "minecraft:chiseled_sandstone"
 
 [[q]]
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["tumba"]
 tarefas = ["avanco betterdeserttemples:temple_clear | Derrotar o Faraó"]
-premios = ["xp 300", "item minecraft:diamond 12", "sorteio saque_2"]
+premios = ["xp 600", "item minecraft:diamond 12", "sorteio saque_2"]
 icone = "minecraft:gold_block"
 
 [[q]]
@@ -191,7 +191,7 @@ texto = [
 ]
 depende = ["bussola"]
 tarefas = ["avanco dungeons_arise:find_bandit_towers | Encontrar as Torres dos Bandidos"]
-premios = ["xp 200", "item minecraft:emerald_block 3", "sorteio saque_1"]
+premios = ["xp 400", "item minecraft:emerald_block 3", "sorteio saque_1"]
 icone = "minecraft:crossbow"
 
 [[q]]
@@ -207,7 +207,7 @@ texto = [
 depende = ["bandidos", "tumba"]
 minimo = 1
 tarefas = ["avanco dungeons_arise:find_coliseum | Encontrar o Coliseu"]
-premios = ["xp 250", "item tensura:high_potion 6", "sorteio saque_2"]
+premios = ["xp 500", "item tensura:high_potion 6", "sorteio saque_2"]
 icone = "minecraft:iron_sword"
 
 [[q]]
@@ -223,7 +223,7 @@ texto = [
 depende = ["bandidos", "tumba"]
 minimo = 1
 tarefas = ["avanco dungeons_arise:find_undead_pirate_ship | Encontrar o Navio Pirata Morto-Vivo"]
-premios = ["xp 250", "item minecraft:heart_of_the_sea", "sorteio saque_2"]
+premios = ["xp 500", "item minecraft:heart_of_the_sea", "sorteio saque_2"]
 icone = "minecraft:oak_boat"
 
 [[q]]
@@ -239,7 +239,7 @@ texto = [
 depende = ["coliseu", "navio"]
 minimo = 1
 tarefas = ["avanco dungeons_arise:find_illager_fort | Encontrar o Forte Illager"]
-premios = ["xp 300", "item minecraft:totem_of_undying", "sorteio saque_2"]
+premios = ["xp 600", "item minecraft:totem_of_undying", "sorteio saque_2"]
 icone = "minecraft:white_banner"
 era = 2
 
@@ -256,7 +256,7 @@ texto = [
 ]
 depende = ["forte", "farao"]
 tarefas = ["avanco dungeons_arise:find_shiraz_palace | Encontrar o Palácio de Shiraz"]
-premios = ["xp 400", "item minecraft:enchanted_golden_apple", "sorteio saque_2"]
+premios = ["xp 800", "item minecraft:enchanted_golden_apple", "sorteio saque_2"]
 icone = "minecraft:blue_glazed_terracotta"
 era = 2
 
@@ -273,7 +273,7 @@ texto = [
 ]
 depende = ["shiraz"]
 tarefas = ["avanco dungeons_arise:find_keep_kayra | Encontrar a Fortaleza Kayra"]
-premios = ["xp 700", "item minecraft:netherite_upgrade_smithing_template", "sorteio saque_3"]
+premios = ["xp 1400", "item minecraft:netherite_upgrade_smithing_template", "sorteio saque_3"]
 icone = "minecraft:mossy_stone_bricks"
 era = 2
 
@@ -291,7 +291,7 @@ texto = [
 ]
 depende = ["bussola", "era1:nether"]
 tarefas = ["avanco repurposed_structures:city_nether | Entrar numa cidade do Nether"]
-premios = ["xp 250", "item minecraft:netherite_scrap 4", "sorteio saque_2"]
+premios = ["xp 500", "item minecraft:netherite_scrap 4", "sorteio saque_2"]
 icone = "minecraft:nether_bricks"
 
 [[q]]
@@ -306,7 +306,7 @@ texto = [
 ]
 depende = ["cidade_ardente", "era_2_ferro:dimensao"]
 tarefas = ["avanco dungeons_arise:find_aviary | Encontrar o Aviário"]
-premios = ["xp 400", "item minecraft:elytra", "sorteio saque_2"]
+premios = ["xp 800", "item minecraft:elytra", "sorteio saque_2"]
 icone = "minecraft:purpur_pillar"
 era = 2
 opcional = true

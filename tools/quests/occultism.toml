@@ -27,7 +27,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item occultism:datura 4"]
 sem_receita = "plante as sementes que caem do mato"
-premios = ["xp 100", "item occultism:datura_seeds 16"]
+premios = ["xp 200", "item occultism:datura_seeds 16"]
 
 [[q]]
 nome = "fogo_espiritual"
@@ -44,7 +44,7 @@ texto = [
 ]
 depende = ["sonho"]
 tarefas = ["item occultism:otherstone 32"]
-premios = ["xp 100", "item occultism:demons_dream_essence 8"]
+premios = ["xp 200", "item occultism:demons_dream_essence 8"]
 
 [[q]]
 nome = "dicionario"
@@ -58,7 +58,7 @@ texto = [
 ]
 depende = ["sonho"]
 tarefas = ["item occultism:dictionary_of_spirits"]
-premios = ["xp 80", "item occultism:spirit_attuned_gem 3"]
+premios = ["xp 160", "item occultism:spirit_attuned_gem 3"]
 
 [[q]]
 nome = "gema"
@@ -72,7 +72,7 @@ texto = [
 ]
 depende = ["fogo_espiritual"]
 tarefas = ["item occultism:spirit_attuned_gem 2"]
-premios = ["xp 100", "item occultism:otherworld_essence 24"]
+premios = ["xp 200", "item occultism:otherworld_essence 24"]
 
 [[q]]
 nome = "arvore"
@@ -88,7 +88,7 @@ texto = [
 ]
 depende = ["fogo_espiritual"]
 tarefas = ["item occultism:otherworld_ashes 6"]
-premios = ["xp 120", "item occultism:otherworld_ashes 16"]
+premios = ["xp 240", "item occultism:otherworld_ashes 16"]
 
 # ─── Rituais ─────────────────────────────────────────────────────────────────
 
@@ -106,7 +106,7 @@ texto = [
 ]
 depende = ["arvore"]
 tarefas = ["item occultism:chalk_white"]
-premios = ["xp 120", "item occultism:purified_ink 6"]
+premios = ["xp 240", "item occultism:purified_ink 6"]
 
 [[q]]
 nome = "tigelas"
@@ -120,7 +120,7 @@ texto = [
 ]
 depende = ["fogo_espiritual"]
 tarefas = ["item occultism:sacrificial_bowl 4"]
-premios = ["xp 100", "item occultism:large_candle 8"]
+premios = ["xp 200", "item occultism:large_candle 8"]
 
 [[q]]
 nome = "tigela_dourada"
@@ -135,7 +135,7 @@ texto = [
 ]
 depende = ["tigelas", "era_2_ferro:sigilo"]
 tarefas = ["item occultism:golden_sacrificial_bowl"]
-premios = ["xp 200", "item occultism:spirit_attuned_gem 6"]
+premios = ["xp 400", "item occultism:spirit_attuned_gem 6"]
 
 [[q]]
 nome = "livro_foliot"
@@ -152,7 +152,7 @@ texto = [
 depende = ["dicionario", "fogo_espiritual"]
 tarefas = ["item occultism:book_of_binding_bound_foliot"]
 sem_receita = "junte o Livro de Vínculo com o Dicionário na bancada"
-premios = ["xp 120", "item occultism:book_of_binding_empty 3"]
+premios = ["xp 240", "item occultism:book_of_binding_empty 3"]
 
 [[q]]
 nome = "primeiro_ritual"
@@ -170,7 +170,7 @@ texto = [
 ]
 depende = ["giz_branco", "tigela_dourada", "livro_foliot"]
 tarefas = ["avanco occultism:occultism/summon_foliot_crusher | Invocar um Triturador Foliot"]
-premios = ["xp 250", "item occultism:silver_ingot 24", "sorteio occultism_1"]
+premios = ["xp 500", "item occultism:silver_ingot 24", "sorteio occultism_1"]
 
 # ─── Serviçais ───────────────────────────────────────────────────────────────
 
@@ -188,7 +188,7 @@ texto = [
 ]
 depende = ["primeiro_ritual"]
 tarefas = ["avanco occultism:occultism/summon_foliot_transport_items | Invocar um Transportador Foliot"]
-premios = ["xp 150", "item occultism:satchel"]
+premios = ["xp 300", "item occultism:satchel"]
 
 [[q]]
 nome = "zelador"
@@ -203,7 +203,7 @@ texto = [
 ]
 depende = ["transportador"]
 tarefas = ["avanco occultism:occultism/summon_foliot_cleaner | Invocar um Zelador Foliot"]
-premios = ["xp 150", "item occultism:book_of_calling_foliot_lumberjack"]
+premios = ["xp 300", "item occultism:book_of_calling_foliot_lumberjack"]
 
 [[q]]
 nome = "giz_amarelo"
@@ -219,7 +219,7 @@ texto = [
 ]
 depende = ["primeiro_ritual"]
 tarefas = ["item occultism:chalk_gold"]
-premios = ["xp 150", "item occultism:chalk_white_impure 2"]
+premios = ["xp 300", "item occultism:chalk_white_impure 2"]
 
 [[q]]
 nome = "familiar"
@@ -236,7 +236,7 @@ texto = [
 ]
 depende = ["giz_amarelo"]
 tarefas = ["avanco occultism:occultism/familiar_greedy | Invocar o Familiar Ganancioso"]
-premios = ["xp 200", "item occultism:familiar_ring"]
+premios = ["xp 400", "item occultism:familiar_ring"]
 
 # ─── Vínculos ────────────────────────────────────────────────────────────────
 
@@ -252,7 +252,7 @@ texto = [
 ]
 depende = ["giz_amarelo"]
 tarefas = ["item occultism:chalk_purple"]
-premios = ["xp 200", "item occultism:otherworld_essence 24"]
+premios = ["xp 400", "item occultism:otherworld_essence 24"]
 
 [[q]]
 nome = "oculos"
@@ -266,7 +266,7 @@ texto = [
 ]
 depende = ["giz_roxo", "gema"]
 tarefas = ["item occultism:otherworld_goggles"]
-premios = ["xp 200", "item occultism:infused_lenses 2"]
+premios = ["xp 400", "item occultism:infused_lenses 2"]
 
 [[q]]
 nome = "djinni"
@@ -283,7 +283,7 @@ texto = [
 ]
 depende = ["giz_roxo"]
 tarefas = ["item occultism:chalk_light_gray", "item occultism:chalk_lime"]
-premios = ["xp 250", "item occultism:book_of_binding_djinni 2", "sorteio occultism_2"]
+premios = ["xp 500", "item occultism:book_of_binding_djinni 2", "sorteio occultism_2"]
 
 [[q]]
 nome = "picareta"
@@ -299,7 +299,7 @@ texto = [
 ]
 depende = ["djinni", "oculos"]
 tarefas = ["item occultism:infused_pickaxe"]
-premios = ["xp 200", "item occultism:spirit_attuned_gem 6"]
+premios = ["xp 400", "item occultism:spirit_attuned_gem 6"]
 
 [[q]]
 nome = "iesnio"
@@ -313,7 +313,7 @@ texto = [
 ]
 depende = ["picareta"]
 tarefas = ["item occultism:iesnium_ingot 12", "item occultism:iesnium_pickaxe"]
-premios = ["xp 250", "item occultism:iesnium_ingot 6"]
+premios = ["xp 500", "item occultism:iesnium_ingot 6"]
 
 # ─── Armazém e mina ──────────────────────────────────────────────────────────
 
@@ -329,7 +329,7 @@ texto = [
 ]
 depende = ["djinni"]
 tarefas = ["item occultism:dimensional_matrix"]
-premios = ["xp 200", "item occultism:otherstone_pedestal 2"]
+premios = ["xp 400", "item occultism:otherstone_pedestal 2"]
 
 [[q]]
 nome = "atuador"
@@ -346,7 +346,7 @@ texto = [
 ]
 depende = ["matriz", "era_2_ferro:sigilo"]
 tarefas = ["item occultism:storage_controller"]
-premios = ["xp 300", "item occultism:stable_wormhole", "sorteio occultism_2"]
+premios = ["xp 600", "item occultism:stable_wormhole", "sorteio occultism_2"]
 
 [[q]]
 nome = "poco"
@@ -363,4 +363,4 @@ texto = [
 ]
 depende = ["iesnio"]
 tarefas = ["item occultism:dimensional_mineshaft", "item occultism:miner_foliot_unspecialized"]
-premios = ["xp 300", "item occultism:miner_foliot_unspecialized", "sorteio occultism_2"]
+premios = ["xp 600", "item occultism:miner_foliot_unspecialized", "sorteio occultism_2"]

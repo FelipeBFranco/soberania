@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:porta"]
 tarefas = ["marcar Que a mana cante"]
-premios = ["xp 200", "item ars_nouveau:source_gem_block 16"]
+premios = ["xp 400", "item ars_nouveau:source_gem_block 16"]
 
 [[q]]
 nome = "coracao"
@@ -38,7 +38,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["item soberania:coracao_do_reino"]
-premios = ["xp 400", "item tensura:pure_magisteel_ingot 8", "sorteio magia_2"]
+premios = ["xp 800", "item tensura:pure_magisteel_ingot 8", "sorteio magia_2"]
 
 [[q]]
 nome = "duas_escolas"
@@ -56,7 +56,7 @@ texto = [
 depende = ["esc_ars", "esc_pergaminho", "esc_espiritos", "esc_sangue", "esc_bruxaria", "esc_alquimia"]
 minimo = 2
 tarefas = ["marcar Duas escolas de pé"]
-premios = ["xp 400", "item minecraft:experience_bottle 64", "sorteio magia_2"]
+premios = ["xp 800", "item minecraft:experience_bottle 64", "sorteio magia_2"]
 
 [[q]]
 nome = "armazem_que_pensa"
@@ -74,7 +74,7 @@ texto = [
 depende = ["rede_me", "rede_refinada"]
 minimo = 1
 tarefas = ["marcar O armazém responde quando eu chamo"]
-premios = ["xp 400", "item ae2:cell_component_64k", "sorteio ae2_1"]
+premios = ["xp 800", "item ae2:cell_component_64k", "sorteio ae2_1"]
 
 [[q]]
 nome = "duas_fronteiras"
@@ -92,7 +92,7 @@ texto = [
 depende = ["dragao", "outro_lado", "luz_estelar", "fim_do_crepusculo", "sol_do_aether"]
 minimo = 2
 tarefas = ["marcar Duas bandeiras fincadas longe de casa"]
-premios = ["xp 400", "item waystones:warp_stone", "sorteio dimensoes"]
+premios = ["xp 800", "item waystones:warp_stone", "sorteio dimensoes"]
 
 [[q]]
 nome = "prefeitura_5"
@@ -108,7 +108,7 @@ texto = [
 ]
 depende = ["cidade"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
-premios = ["xp 500", "ep 200", "sorteio reino_3"]
+premios = ["xp 1000", "ep 200", "sorteio reino_3"]
 
 [[q]]
 nome = "dois_gigantes"
@@ -126,7 +126,7 @@ texto = [
 depende = ["guardiao_ender", "ignis", "maquina_das_cavernas", "fossil", "leviata"]
 minimo = 2
 tarefas = ["marcar Dois gigantes no chão"]
-premios = ["xp 500", "item tensura:revival_elixir", "sorteio cataclysm_2"]
+premios = ["xp 1000", "item tensura:revival_elixir", "sorteio cataclysm_2"]
 
 [[q]]
 nome = "despertar"
@@ -144,7 +144,7 @@ texto = [
 ]
 depende = ["calamidade"]
 tarefas = ["avanco tensura:higher_form | Despertar como Lorde Demônio ou Herói"]
-premios = ["xp 600", "ep 500", "sorteio tensura_4"]
+premios = ["xp 1200", "ep 500", "sorteio tensura_4"]
 icone = "tensura:high_quality_magic_crystal"
 
 [[q]]
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["coracao", "duas_escolas", "armazem_que_pensa", "duas_fronteiras", "prefeitura_5", "dois_gigantes", "despertar"]
 tarefas = ["marcar Abrir a última porta"]
-premios = ["xp 1000", "sorteio tensura_4", "grimorio"]
+premios = ["xp 2000", "sorteio tensura_4", "grimorio"]
 
 # ── Escolas: duas bastam ──
 [[q]]
@@ -183,7 +183,7 @@ texto = [
 depende = ["mana", "ars_nouveau:quimera"]
 tarefas = ["item ars_nouveau:wilden_tribute"]
 sem_receita = "deixado pela Quimera Wilden"
-premios = ["xp 300", "item ars_nouveau:wilden_tribute", "sorteio ars_2"]
+premios = ["xp 600", "item ars_nouveau:wilden_tribute", "sorteio ars_2"]
 
 [[q]]
 nome = "esc_pergaminho"
@@ -197,7 +197,7 @@ texto = [
 ]
 depende = ["mana", "irons_spells:bussola"]
 tarefas = ["mata irons_spellbooks:dead_king"]
-premios = ["xp 300", "item irons_spellbooks:epic_ink 2", "sorteio irons_2"]
+premios = ["xp 600", "item irons_spellbooks:epic_ink 2", "sorteio irons_2"]
 icone = "irons_spellbooks:necronomicon_spell_book"
 
 [[q]]
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["mana", "occultism:djinni"]
 tarefas = ["item occultism:storage_controller"]
-premios = ["xp 300", "item occultism:iesnium_ingot 6", "sorteio occultism_2"]
+premios = ["xp 600", "item occultism:iesnium_ingot 6", "sorteio occultism_2"]
 
 [[q]]
 nome = "esc_sangue"
@@ -222,7 +222,7 @@ texto = [
 ]
 depende = ["mana", "sangue_e_sombra:nivel_dois"]
 tarefas = ["avanco neovitae:neovitae/first_ritual | Acordar um ritual"]
-premios = ["xp 300", "item neovitae:activation_crystal_weak", "sorteio neovitae_2"]
+premios = ["xp 600", "item neovitae:activation_crystal_weak", "sorteio neovitae_2"]
 icone = "neovitae:master_ritual_stone"
 
 [[q]]
@@ -236,7 +236,7 @@ texto = [
 depende = ["mana", "natureza_e_bruxaria:caldeirao"]
 tarefas = ["item hexerei:willow_broom"]
 sem_receita = "Caldeirão de Mistura"
-premios = ["xp 300", "item hexerei:moon_dust_brush", "sorteio bruxaria"]
+premios = ["xp 600", "item hexerei:moon_dust_brush", "sorteio bruxaria"]
 
 [[q]]
 nome = "esc_alquimia"
@@ -250,7 +250,7 @@ texto = [
 ]
 depende = ["mana", "alquimia_e_arcanos:incubadora"]
 tarefas = ["item theurgy:sulfuric_flux_emitter", "item theurgy:reformation_target_pedestal"]
-premios = ["xp 300", "item theurgy:mercury_crystal 16", "sorteio theurgy"]
+premios = ["xp 600", "item theurgy:mercury_crystal 16", "sorteio theurgy"]
 
 # ── Armazém digital: um basta ──
 [[q]]
@@ -267,7 +267,7 @@ texto = [
 ]
 depende = ["mana", "armazem:rumo_ae2"]
 tarefas = ["item ae2:smooth_sky_stone_block 8", "item ae2:inscriber"]
-premios = ["xp 200", "item ae2:logic_processor 8"]
+premios = ["xp 400", "item ae2:logic_processor 8"]
 
 [[q]]
 nome = "rede_me"
@@ -284,7 +284,7 @@ texto = [
 ]
 depende = ["meteorito", "coracao"]
 tarefas = ["item ae2:controller"]
-premios = ["xp 400", "item ae2:fluix_glass_cable 32", "sorteio ae2_1"]
+premios = ["xp 800", "item ae2:fluix_glass_cable 32", "sorteio ae2_1"]
 
 [[q]]
 nome = "rede_refinada"
@@ -299,7 +299,7 @@ texto = [
 ]
 depende = ["mana", "armazem:rumo_refined", "coracao"]
 tarefas = ["item refinedstorage:controller"]
-premios = ["xp 400", "item refinedstorage:cable 32", "sorteio refined_1"]
+premios = ["xp 800", "item refinedstorage:cable 32", "sorteio refined_1"]
 
 # ── Fronteiras: duas bastam ──
 [[q]]
@@ -314,7 +314,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco minecraft:end/kill_dragon"]
-premios = ["xp 400", "item minecraft:dragon_breath 8", "sorteio cacada"]
+premios = ["xp 800", "item minecraft:dragon_breath 8", "sorteio cacada"]
 icone = "minecraft:dragon_head"
 opcional = true
 
@@ -330,7 +330,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco deeperdarker:main/enter_otherside | Entrar no Outro Lado"]
-premios = ["xp 400", "item deeperdarker:soul_crystal 2", "sorteio dimensoes"]
+premios = ["xp 800", "item deeperdarker:soul_crystal 2", "sorteio dimensoes"]
 icone = "deeperdarker:heart_of_the_deep"
 opcional = true
 
@@ -346,7 +346,7 @@ texto = [
 ]
 depende = ["mana", "era_2_ferro:alem_estrelas"]
 tarefas = ["avanco eternal_starlight:kill_golem | Derrotar o Golem da Luz Estelar"]
-premios = ["xp 400", "item eternal_starlight:aethersent_ingot 12", "sorteio dimensoes"]
+premios = ["xp 800", "item eternal_starlight:aethersent_ingot 12", "sorteio dimensoes"]
 icone = "eternal_starlight:seeking_eye"
 opcional = true
 
@@ -362,7 +362,7 @@ texto = [
 ]
 depende = ["mana", "era_2_ferro:lich"]
 tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]
-premios = ["xp 500", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
+premios = ["xp 1000", "item twilightforest:charm_of_life_2", "sorteio crepusculo_2"]
 icone = "minecraft:blue_ice"
 opcional = true
 
@@ -378,7 +378,7 @@ texto = [
 ]
 depende = ["mana", "era_2_ferro:alem_aether"]
 tarefas = ["avanco aether:gold_dungeon | Vencer a masmorra de ouro"]
-premios = ["xp 500", "item aether:enchanted_gravitite 8", "sorteio aether_2"]
+premios = ["xp 1000", "item aether:enchanted_gravitite 8", "sorteio aether_2"]
 icone = "aether:gold_dungeon_key"
 opcional = true
 
@@ -395,7 +395,7 @@ texto = [
 ]
 depende = ["mana", "oficios_da_colonia:cinquenta"]
 tarefas = ["marcar A universidade terminou a Aldeia"]
-premios = ["xp 200", "item tensura:gold_coin 3"]
+premios = ["xp 400", "item tensura:gold_coin 3"]
 icone = "minecolonies:blockhutuniversity"
 
 [[q]]
@@ -410,7 +410,7 @@ texto = [
 ]
 depende = ["aldeia"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_75"]
-premios = ["xp 400", "item tensura:gold_coin 5", "sorteio reino_3"]
+premios = ["xp 800", "item tensura:gold_coin 5", "sorteio reino_3"]
 icone = "minecolonies:blockhutcitizen"
 
 [[q]]
@@ -425,7 +425,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco minecolonies:production/build_enchanter"]
-premios = ["xp 250", "item minecraft:experience_bottle 48"]
+premios = ["xp 500", "item minecraft:experience_bottle 48"]
 icone = "minecolonies:blockhutenchanter"
 opcional = true
 
@@ -441,7 +441,7 @@ texto = [
 ]
 depende = ["cidade", "oficios_da_colonia:exercito"]
 tarefas = ["avanco minecolonies:military/army_30"]
-premios = ["xp 400", "item minecolonies:ancienttome 6", "sorteio reino_3"]
+premios = ["xp 800", "item minecolonies:ancienttome 6", "sorteio reino_3"]
 icone = "minecolonies:banner_rally_guards"
 opcional = true
 
@@ -458,7 +458,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco cataclysm:kill_ender_guardian"]
-premios = ["xp 500", "item cataclysm:void_core", "sorteio cataclysm_2"]
+premios = ["xp 1000", "item cataclysm:void_core", "sorteio cataclysm_2"]
 icone = "cataclysm:void_eye"
 opcional = true
 
@@ -474,7 +474,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco cataclysm:kill_ignis"]
-premios = ["xp 500", "item cataclysm:ignitium_ingot", "sorteio cataclysm_2"]
+premios = ["xp 1000", "item cataclysm:ignitium_ingot", "sorteio cataclysm_2"]
 icone = "cataclysm:flame_eye"
 opcional = true
 
@@ -490,7 +490,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco cataclysm:kill_harbinger"]
-premios = ["xp 500", "item cataclysm:witherite_ingot 2", "sorteio cataclysm_2"]
+premios = ["xp 1000", "item cataclysm:witherite_ingot 2", "sorteio cataclysm_2"]
 icone = "cataclysm:mech_eye"
 opcional = true
 
@@ -506,7 +506,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco cataclysm:kill_remnant"]
-premios = ["xp 500", "item cataclysm:ancient_metal_ingot 4", "sorteio cataclysm_2"]
+premios = ["xp 1000", "item cataclysm:ancient_metal_ingot 4", "sorteio cataclysm_2"]
 icone = "cataclysm:desert_eye"
 opcional = true
 
@@ -522,7 +522,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco cataclysm:kill_leviathan"]
-premios = ["xp 600", "item cataclysm:lacrima", "sorteio cataclysm_2"]
+premios = ["xp 1200", "item cataclysm:lacrima", "sorteio cataclysm_2"]
 icone = "cataclysm:abyss_eye"
 opcional = true
 
@@ -539,7 +539,7 @@ texto = [
 ]
 depende = ["mana"]
 tarefas = ["avanco tensura:a_rank | Alcançar 10.000 EP"]
-premios = ["xp 300", "item tensura:full_potion 3", "sorteio tensura_2"]
+premios = ["xp 600", "item tensura:full_potion 3", "sorteio tensura_2"]
 icone = "minecraft:diamond_sword"
 
 [[q]]
@@ -554,5 +554,5 @@ texto = [
 ]
 depende = ["monstro_a"]
 tarefas = ["avanco tensura:sa_rank | Alcançar 100.000 EP"]
-premios = ["xp 500", "item tensura:full_potion 4", "sorteio tensura_3"]
+premios = ["xp 1000", "item tensura:full_potion 4", "sorteio tensura_3"]
 icone = "minecraft:netherite_sword"

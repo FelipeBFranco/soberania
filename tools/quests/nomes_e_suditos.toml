@@ -22,7 +22,7 @@ texto = [
 ]
 depende = ["era0:um_nome"]
 tarefas = ["marcar Bater, parar, nomear"]
-premios = ["xp 30", "item tensura:low_potion 4"]
+premios = ["xp 60", "item tensura:low_potion 4"]
 
 [[q]]
 nome = "tres_jeitos"
@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["regra_do_nome"]
 tarefas = ["marcar Vou escolher com calma"]
-premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
+premios = ["xp 60", "item tensura:medium_quality_magic_crystal 4"]
 
 [[q]]
 nome = "domador"
@@ -54,7 +54,7 @@ texto = [
 ]
 depende = ["regra_do_nome"]
 tarefas = ["avanco tensura:monster_tamer"]
-premios = ["xp 80", "item tensura:monster_saddle"]
+premios = ["xp 160", "item tensura:monster_saddle"]
 
 [[q]]
 nome = "slime"
@@ -68,7 +68,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco tensura:tamed_a_slime"]
-premios = ["xp 80", "item tensura:slime_chunk 20"]
+premios = ["xp 160", "item tensura:slime_chunk 20"]
 
 [[q]]
 nome = "slime_cresce"
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["slime"]
 tarefas = ["avanco tensura:grow_a_slime"]
-premios = ["xp 200", "item tensura:slime_chunk 16", "sorteio tensura_1"]
+premios = ["xp 400", "item tensura:slime_chunk 16", "sorteio tensura_1"]
 opcional = true
 
 [[q]]
@@ -100,7 +100,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco tensura:hear_me_direwolves"]
-premios = ["xp 150", "item tensura:monster_saddle", "sorteio tensura_1"]
+premios = ["xp 300", "item tensura:monster_saddle", "sorteio tensura_1"]
 
 [[q]]
 nome = "goblin"
@@ -116,7 +116,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco soberania:suditos/goblin"]
-premios = ["xp 100", "item minecraft:emerald 12"]
+premios = ["xp 200", "item minecraft:emerald 12"]
 
 [[q]]
 nome = "orc"
@@ -130,7 +130,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco soberania:suditos/orc"]
-premios = ["xp 100", "item minecraft:golden_carrot 32"]
+premios = ["xp 200", "item minecraft:golden_carrot 32"]
 
 [[q]]
 nome = "lagarto"
@@ -144,7 +144,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco soberania:suditos/homem_lagarto"]
-premios = ["xp 150", "item tensura:high_potion 3"]
+premios = ["xp 300", "item tensura:high_potion 3"]
 
 [[q]]
 nome = "soberano"
@@ -159,7 +159,7 @@ texto = [
 ]
 depende = ["slime", "lobo", "goblin", "orc", "lagarto"]
 tarefas = ["avanco tensura:ruler_of_monster"]
-premios = ["xp 300", "item tensura:full_potion 2", "sorteio tensura_2"]
+premios = ["xp 600", "item tensura:full_potion 2", "sorteio tensura_2"]
 
 [[q]]
 nome = "selo"
@@ -173,7 +173,7 @@ texto = [
 ]
 depende = ["domador", "era1:taverna"]
 tarefas = ["item soberania:selo_de_vassalagem"]
-premios = ["xp 80", "item tensura:medium_quality_magic_crystal 6"]
+premios = ["xp 160", "item tensura:medium_quality_magic_crystal 6"]
 
 [[q]]
 nome = "juramento"
@@ -190,4 +190,4 @@ texto = [
 ]
 depende = ["selo"]
 tarefas = ["avanco soberania:suditos/juramento"]
-premios = ["xp 200", "item soberania:selo_de_vassalagem 2", "sorteio tensura_2"]
+premios = ["xp 400", "item soberania:selo_de_vassalagem 2", "sorteio tensura_2"]

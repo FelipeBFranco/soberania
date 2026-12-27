@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:porta"]
 tarefas = ["marcar Que o ferro cante"]
-premios = ["xp 100", "item create:andesite_alloy 64"]
+premios = ["xp 200", "item create:andesite_alloy 64"]
 
 [[q]]
 nome = "peca_de_mestre"
@@ -37,7 +37,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["item soberania:peca_de_mestre 2"]
-premios = ["xp 100", "item create:brass_ingot 24"]
+premios = ["xp 200", "item create:brass_ingot 24"]
 
 [[q]]
 nome = "duas_familias"
@@ -54,7 +54,7 @@ texto = [
 depende = ["fam_mekanism", "fam_engenharia", "fam_enderio", "fam_pressao", "fam_quimica"]
 minimo = 2
 tarefas = ["marcar O reino tem fábrica"]
-premios = ["xp 200", "item soberania:peca_de_mestre", "sorteio maquinas"]
+premios = ["xp 400", "item soberania:peca_de_mestre", "sorteio maquinas"]
 
 [[q]]
 nome = "energia"
@@ -70,7 +70,7 @@ texto = [
 depende = ["ger_calor", "ger_alternador", "ger_direto", "ger_dinamo"]
 minimo = 1
 tarefas = ["item pipez:energy_pipe 8 | Oito Tubos de Energia"]
-premios = ["xp 150", "item pipez:energy_pipe 32", "sorteio maquinas"]
+premios = ["xp 300", "item pipez:energy_pipe 32", "sorteio maquinas"]
 
 [[q]]
 nome = "sigilo"
@@ -87,7 +87,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["item soberania:sigilo_arcano"]
-premios = ["xp 150", "item ars_nouveau:source_gem 24", "sorteio magia"]
+premios = ["xp 300", "item ars_nouveau:source_gem 24", "sorteio magia"]
 
 [[q]]
 nome = "dimensao"
@@ -102,7 +102,7 @@ texto = [
 depende = ["alem_aether", "alem_submundo", "alem_colmeia", "alem_estrelas"]
 minimo = 1
 tarefas = ["marcar Eu vi com meus olhos"]
-premios = ["xp 150", "item waystones:warp_stone", "sorteio dimensoes"]
+premios = ["xp 300", "item waystones:warp_stone", "sorteio dimensoes"]
 
 [[q]]
 nome = "prefeitura_4"
@@ -119,7 +119,7 @@ texto = [
 ]
 depende = ["vinte_cinco"]
 tarefas = ["avanco soberania:era2/prefeitura_4 | Prefeitura no nível 4"]
-premios = ["xp 300", "item tensura:gold_coin 3", "sorteio reino_2"]
+premios = ["xp 600", "item tensura:gold_coin 3", "sorteio reino_2"]
 
 [[q]]
 nome = "dois_chefes"
@@ -134,7 +134,7 @@ texto = [
 depende = ["naga", "lich", "wroughtnaut", "frostmaw", "monstruosidade"]
 minimo = 2
 tarefas = ["marcar Dois troféus na parede"]
-premios = ["xp 250", "item tensura:full_potion 3", "sorteio cacada"]
+premios = ["xp 500", "item tensura:full_potion 3", "sorteio cacada"]
 
 [[q]]
 nome = "porta"
@@ -158,7 +158,7 @@ texto = [
 ]
 depende = ["duas_familias", "energia", "sigilo", "dimensao", "prefeitura_4", "dois_chefes"]
 tarefas = ["marcar Abrir o Portão"]
-premios = ["xp 500", "sorteio maquinas", "grimorio"]
+premios = ["xp 1000", "sorteio maquinas", "grimorio"]
 
 # ── Reino ──
 [[q]]
@@ -173,7 +173,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["avanco minecolonies:production/build_miner"]
-premios = ["xp 80", "item minecraft:diamond_pickaxe"]
+premios = ["xp 160", "item minecraft:diamond_pickaxe"]
 
 [[q]]
 nome = "fundicao"
@@ -187,7 +187,7 @@ texto = [
 ]
 depende = ["mineiro"]
 tarefas = ["avanco minecolonies:production/build_smeltery"]
-premios = ["xp 100", "item minecraft:raw_iron_block 6"]
+premios = ["xp 200", "item minecraft:raw_iron_block 6"]
 
 [[q]]
 nome = "vinte_cinco"
@@ -202,7 +202,7 @@ texto = [
 ]
 depende = ["mineiro"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_25"]
-premios = ["xp 150", "item tensura:gold_coin 2", "sorteio reino_2"]
+premios = ["xp 300", "item tensura:gold_coin 2", "sorteio reino_2"]
 
 [[q]]
 nome = "quartel"
@@ -216,7 +216,7 @@ texto = [
 ]
 depende = ["vinte_cinco", "peca_de_mestre"]
 tarefas = ["avanco minecolonies:military/build_barracks"]
-premios = ["xp 150", "item minecolonies:ancienttome 3", "item minecraft:iron_block 6"]
+premios = ["xp 300", "item minecolonies:ancienttome 3", "item minecraft:iron_block 6"]
 opcional = true
 
 [[q]]
@@ -231,7 +231,7 @@ texto = [
 ]
 depende = ["quartel"]
 tarefas = ["avanco minecolonies:military/army_8"]
-premios = ["xp 200", "item minecraft:shield 4", "sorteio reino_2"]
+premios = ["xp 400", "item minecraft:shield 4", "sorteio reino_2"]
 opcional = true
 
 # ── Fábrica: cinco portas de entrada, duas bastam ──
@@ -247,7 +247,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item mekanism:metallurgic_infuser"]
-premios = ["xp 120", "item mekanism:enriched_redstone 8"]
+premios = ["xp 240", "item mekanism:enriched_redstone 8"]
 opcional = true
 
 [[q]]
@@ -260,7 +260,7 @@ texto = [
 ]
 depende = ["fam_mekanism"]
 tarefas = ["item mekanism:basic_control_circuit 4", "item mekanism:steel_casing"]
-premios = ["xp 120", "item mekanism:alloy_infused 16"]
+premios = ["xp 240", "item mekanism:alloy_infused 16"]
 opcional = true
 
 [[q]]
@@ -273,7 +273,7 @@ texto = [
 ]
 depende = ["circuito"]
 tarefas = ["item mekanism:enrichment_chamber"]
-premios = ["xp 150", "item mekanism:upgrade_speed", "sorteio mekanism_1"]
+premios = ["xp 300", "item mekanism:upgrade_speed", "sorteio mekanism_1"]
 opcional = true
 
 [[q]]
@@ -288,7 +288,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item immersiveengineering:workbench"]
-premios = ["xp 120", "item immersiveengineering:component_iron 4"]
+premios = ["xp 240", "item immersiveengineering:component_iron 4"]
 opcional = true
 
 [[q]]
@@ -301,7 +301,7 @@ texto = [
 ]
 depende = ["fam_engenharia"]
 tarefas = ["item immersiveengineering:cokebrick 27", "item immersiveengineering:hammer"]
-premios = ["xp 120", "item immersiveengineering:coal_coke 32"]
+premios = ["xp 240", "item immersiveengineering:coal_coke 32"]
 opcional = true
 
 [[q]]
@@ -316,7 +316,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item enderio:alloy_smelter"]
-premios = ["xp 120", "item enderio:dark_steel_ingot 8"]
+premios = ["xp 240", "item enderio:dark_steel_ingot 8"]
 opcional = true
 
 [[q]]
@@ -333,7 +333,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item pneumaticcraft:pressure_chamber_valve"]
-premios = ["xp 120", "item pneumaticcraft:ingot_iron_compressed 32"]
+premios = ["xp 240", "item pneumaticcraft:ingot_iron_compressed 32"]
 opcional = true
 
 [[q]]
@@ -348,7 +348,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item industrialforegoing:dissolution_chamber"]
-premios = ["xp 120", "item industrialforegoing:plastic 16"]
+premios = ["xp 240", "item industrialforegoing:plastic 16"]
 opcional = true
 
 # ── Energia: um basta ──
@@ -364,7 +364,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["item justdirethings:generatort1"]
-premios = ["xp 100", "item justdirethings:ferricore_ingot 6"]
+premios = ["xp 200", "item justdirethings:ferricore_ingot 6"]
 opcional = true
 
 [[q]]
@@ -379,7 +379,7 @@ texto = [
 ]
 depende = ["fam_mekanism"]
 tarefas = ["item mekanismgenerators:heat_generator"]
-premios = ["xp 100", "item mekanism:basic_energy_cube"]
+premios = ["xp 200", "item mekanism:basic_energy_cube"]
 opcional = true
 
 [[q]]
@@ -394,7 +394,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["item createaddition:alternator"]
-premios = ["xp 120", "item createaddition:capacitor 2"]
+premios = ["xp 240", "item createaddition:capacitor 2"]
 opcional = true
 
 [[q]]
@@ -409,7 +409,7 @@ texto = [
 ]
 depende = ["fam_engenharia"]
 tarefas = ["item immersiveengineering:dynamo", "item immersiveengineering:watermill"]
-premios = ["xp 120", "item immersiveengineering:capacitor_lv"]
+premios = ["xp 240", "item immersiveengineering:capacitor_lv"]
 opcional = true
 
 # ── Além: uma terra basta ──
@@ -426,7 +426,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["dimensao aether:the_aether"]
-premios = ["xp 120", "item aether:ambrosium_shard 24"]
+premios = ["xp 240", "item aether:ambrosium_shard 24"]
 opcional = true
 
 [[q]]
@@ -442,7 +442,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["dimensao undergarden:undergarden"]
-premios = ["xp 120", "item undergarden:cloggrum_ingot 12"]
+premios = ["xp 240", "item undergarden:cloggrum_ingot 12"]
 opcional = true
 
 [[q]]
@@ -458,7 +458,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["dimensao the_bumblezone:the_bumblezone"]
-premios = ["xp 120", "item minecraft:honey_bottle 16"]
+premios = ["xp 240", "item minecraft:honey_bottle 16"]
 opcional = true
 
 [[q]]
@@ -474,7 +474,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["dimensao eternal_starlight:starlight"]
-premios = ["xp 200", "item eternal_starlight:aethersent_ingot 6", "sorteio dimensoes"]
+premios = ["xp 400", "item eternal_starlight:aethersent_ingot 6", "sorteio dimensoes"]
 opcional = true
 
 # ── Caçada: dois bastam ──
@@ -492,7 +492,7 @@ texto = [
 ]
 depende = ["ferro", "era1:crepusculo"]
 tarefas = ["avanco twilightforest:progress_naga"]
-premios = ["xp 150", "item twilightforest:naga_scale 6"]
+premios = ["xp 300", "item twilightforest:naga_scale 6"]
 opcional = true
 
 [[q]]
@@ -507,7 +507,7 @@ texto = [
 ]
 depende = ["naga"]
 tarefas = ["avanco twilightforest:progress_lich"]
-premios = ["xp 200", "item twilightforest:charm_of_life_1", "sorteio crepusculo_1"]
+premios = ["xp 400", "item twilightforest:charm_of_life_1", "sorteio crepusculo_1"]
 opcional = true
 
 [[q]]
@@ -524,7 +524,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["avanco mowziesmobs:kill_ferrous_wroughtnaut"]
-premios = ["xp 200", "item tensura:high_potion 6", "sorteio cacada"]
+premios = ["xp 400", "item tensura:high_potion 6", "sorteio cacada"]
 opcional = true
 
 [[q]]
@@ -539,7 +539,7 @@ texto = [
 ]
 depende = ["ferro"]
 tarefas = ["avanco mowziesmobs:kill_frostmaw"]
-premios = ["xp 200", "item tensura:high_potion 6", "sorteio cacada"]
+premios = ["xp 400", "item tensura:high_potion 6", "sorteio cacada"]
 opcional = true
 
 [[q]]
@@ -554,7 +554,7 @@ texto = [
 ]
 depende = ["ferro", "era1:nether"]
 tarefas = ["avanco cataclysm:kill_monstrosity"]
-premios = ["xp 400", "item minecraft:netherite_ingot 2", "sorteio cataclysm_1"]
+premios = ["xp 800", "item minecraft:netherite_ingot 2", "sorteio cataclysm_1"]
 opcional = true
 
 # ── Magia de entrada ──
@@ -571,7 +571,7 @@ texto = [
 depende = ["ferro"]
 tarefas = ["item irons_spellbooks:arcane_essence 8"]
 sem_receita = "magos e baús de torre"
-premios = ["xp 100", "item irons_spellbooks:arcane_essence 24"]
+premios = ["xp 200", "item irons_spellbooks:arcane_essence 24"]
 opcional = true
 
 [[q]]
@@ -586,7 +586,7 @@ texto = [
 ]
 depende = ["sigilo"]
 tarefas = ["item ars_nouveau:apprentice_spell_book"]
-premios = ["xp 150", "item ars_nouveau:source_gem 16", "sorteio glifo"]
+premios = ["xp 300", "item ars_nouveau:source_gem 16", "sorteio glifo"]
 opcional = true
 
 [[q]]
@@ -599,5 +599,5 @@ texto = [
 ]
 depende = ["sigilo"]
 tarefas = ["item evilcraft:blood_infuser"]
-premios = ["xp 150", "item evilcraft:dark_gem 8"]
+premios = ["xp 300", "item evilcraft:dark_gem 8"]
 opcional = true

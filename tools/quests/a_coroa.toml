@@ -32,7 +32,7 @@ texto = [
 ]
 depende = ["era_2_ferro:porta"]
 tarefas = ["marcar Eu quero a Coroa"]
-premios = ["xp 200", "item minecraft:diamond_block 2"]
+premios = ["xp 400", "item minecraft:diamond_block 2"]
 icone = "soberania:coroa_de_ferro_e_mana"
 
 # ── Regalias do Reino ──
@@ -48,7 +48,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
-premios = ["xp 400", "item minecolonies:scroll_tp 16", "sorteio coroa"]
+premios = ["xp 800", "item minecolonies:scroll_tp 16", "sorteio coroa"]
 
 [[q]]
 nome = "pedra"
@@ -62,7 +62,7 @@ texto = [
 ]
 depende = ["prefeitura"]
 tarefas = ["consome minecraft:stone_bricks 512", "consome minecraft:glass 128"]
-premios = ["xp 300", "item constructionstick:template_angel"]
+premios = ["xp 600", "item constructionstick:template_angel"]
 
 [[q]]
 nome = "salao"
@@ -76,7 +76,7 @@ texto = [
 ]
 depende = ["pedra"]
 tarefas = ["consome minecraft:quartz_block 128", "consome minecraft:gold_block 8", "consome minecraft:bookshelf 32"]
-premios = ["xp 400", "item minecraft:netherite_ingot 4", "sorteio coroa"]
+premios = ["xp 800", "item minecraft:netherite_ingot 4", "sorteio coroa"]
 
 [[q]]
 nome = "regalia_casa"
@@ -91,7 +91,7 @@ texto = [
 ]
 depende = ["salao"]
 tarefas = ["marcar O Palácio está de pé"]
-premios = ["xp 500", "item soberania:regalia_do_reino"]
+premios = ["xp 1000", "item soberania:regalia_do_reino"]
 icone = "soberania:regalia_do_reino"
 
 [[q]]
@@ -106,7 +106,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_50"]
-premios = ["xp 300", "sorteio reino_3"]
+premios = ["xp 600", "sorteio reino_3"]
 
 [[q]]
 nome = "regalia_povo"
@@ -121,7 +121,7 @@ texto = [
 ]
 depende = ["cinquenta"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_75"]
-premios = ["xp 500", "item soberania:regalia_do_reino"]
+premios = ["xp 1000", "item soberania:regalia_do_reino"]
 icone = "soberania:regalia_do_reino"
 
 [[q]]
@@ -136,7 +136,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco minecolonies:military/build_barracks"]
-premios = ["xp 300", "item minecolonies:ancienttome 6"]
+premios = ["xp 600", "item minecolonies:ancienttome 6"]
 
 [[q]]
 nome = "regalia_guarda"
@@ -151,7 +151,7 @@ texto = [
 ]
 depende = ["quartel"]
 tarefas = ["avanco minecolonies:military/army_30"]
-premios = ["xp 500", "item soberania:regalia_do_reino"]
+premios = ["xp 1000", "item soberania:regalia_do_reino"]
 icone = "soberania:regalia_do_reino"
 
 # ── Regalias de Ferro ──
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item mekanismgenerators:fusion_reactor_controller"]
-premios = ["xp 400", "item mekanismgenerators:laser_focus_matrix 2"]
+premios = ["xp 800", "item mekanismgenerators:laser_focus_matrix 2"]
 opcional = true
 sem_receita = "receita soberania:trava/controlador_de_fusao, a etapa química não entra no despejo"
 
@@ -183,7 +183,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item modern_industrialization:fusion_reactor"]
-premios = ["xp 400", "sorteio coroa"]
+premios = ["xp 800", "sorteio coroa"]
 opcional = true
 
 [[q]]
@@ -198,7 +198,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item powah:reactor_nitro 4"]
-premios = ["xp 400", "item powah:crystal_nitro 8"]
+premios = ["xp 800", "item powah:crystal_nitro 8"]
 opcional = true
 
 [[q]]
@@ -214,7 +214,7 @@ texto = [
 ]
 depende = ["fusao", "fusao_mi", "nitro"]
 tarefas = ["consome minecraft:redstone_block 64"]
-premios = ["xp 600", "item soberania:regalia_de_ferro"]
+premios = ["xp 1200", "item soberania:regalia_de_ferro"]
 minimo = 1
 icone = "soberania:regalia_de_ferro"
 
@@ -230,7 +230,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item ae2:controller", "item ae2:pattern_encoding_terminal"]
-premios = ["xp 400", "item ae2:cell_component_256k 2"]
+premios = ["xp 800", "item ae2:cell_component_256k 2"]
 opcional = true
 
 [[q]]
@@ -243,7 +243,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item refinedstorage:controller", "item refinedstorage:autocrafter"]
-premios = ["xp 400", "item refinedstorage:64k_storage_part 2"]
+premios = ["xp 800", "item refinedstorage:64k_storage_part 2"]
 opcional = true
 
 [[q]]
@@ -259,7 +259,7 @@ texto = [
 ]
 depende = ["memoria_me", "memoria_rs"]
 tarefas = ["consome minecraft:chest 64"]
-premios = ["xp 600", "item soberania:regalia_de_ferro"]
+premios = ["xp 1200", "item soberania:regalia_de_ferro"]
 minimo = 1
 icone = "soberania:regalia_de_ferro"
 
@@ -273,7 +273,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco mekanism:digital_miner"]
-premios = ["xp 400", "item mekanism:ultimate_control_circuit 8"]
+premios = ["xp 800", "item mekanism:ultimate_control_circuit 8"]
 opcional = true
 
 [[q]]
@@ -286,7 +286,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item quarryplus:quarry"]
-premios = ["xp 400", "item quarryplus:exp_module"]
+premios = ["xp 800", "item quarryplus:exp_module"]
 opcional = true
 
 [[q]]
@@ -299,7 +299,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item industrialforegoing:ore_laser_base"]
-premios = ["xp 400", "item industrialforegoing:white_laser_lens 4"]
+premios = ["xp 800", "item industrialforegoing:white_laser_lens 4"]
 opcional = true
 sem_receita = "receita soberania:trava/base_do_laser_de_minerio; a etapa com fluido não entra no despejo"
 
@@ -316,7 +316,7 @@ texto = [
 ]
 depende = ["minerador", "pedreira", "laser"]
 tarefas = ["consome minecraft:iron_block 64"]
-premios = ["xp 600", "item soberania:regalia_de_ferro"]
+premios = ["xp 1200", "item soberania:regalia_de_ferro"]
 minimo = 1
 icone = "soberania:regalia_de_ferro"
 
@@ -331,7 +331,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco ars_nouveau:archmage_spell_book"]
-premios = ["xp 400", "item ars_nouveau:source_gem_block 16"]
+premios = ["xp 800", "item ars_nouveau:source_gem_block 16"]
 opcional = true
 
 [[q]]
@@ -344,7 +344,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item irons_spellbooks:dragonskin_spell_book"]
-premios = ["xp 400", "sorteio irons_3"]
+premios = ["xp 800", "sorteio irons_3"]
 opcional = true
 
 [[q]]
@@ -360,7 +360,7 @@ texto = [
 ]
 depende = ["arquimago", "pele_de_dragao"]
 tarefas = ["consome minecraft:book 64"]
-premios = ["xp 600", "item soberania:regalia_de_mana"]
+premios = ["xp 1200", "item soberania:regalia_de_mana"]
 minimo = 1
 icone = "soberania:regalia_de_mana"
 
@@ -374,7 +374,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item occultism:marid_essence"]
-premios = ["xp 400", "item occultism:iesnium_block 2"]
+premios = ["xp 800", "item occultism:iesnium_block 2"]
 opcional = true
 sem_receita = "cai do Marid desvinculado"
 
@@ -388,7 +388,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco neovitae:neovitae/archmage_blood_orb"]
-premios = ["xp 400", "item neovitae:ritual_stone 16"]
+premios = ["xp 800", "item neovitae:ritual_stone 16"]
 opcional = true
 
 [[q]]
@@ -404,7 +404,7 @@ texto = [
 ]
 depende = ["marid", "sangue"]
 tarefas = ["consome minecraft:candle 64"]
-premios = ["xp 600", "item soberania:regalia_de_mana"]
+premios = ["xp 1200", "item soberania:regalia_de_mana"]
 minimo = 1
 icone = "soberania:regalia_de_mana"
 
@@ -421,7 +421,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco tensura:higher_form"]
-premios = ["xp 800", "item soberania:regalia_de_mana"]
+premios = ["xp 1600", "item soberania:regalia_de_mana"]
 icone = "soberania:regalia_de_mana"
 
 # ── Regalias dos Mundos ──
@@ -437,7 +437,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco ad_astra:moon"]
-premios = ["xp 300", "sorteio espaco_2"]
+premios = ["xp 600", "sorteio espaco_2"]
 
 [[q]]
 nome = "regalia_ceu"
@@ -452,7 +452,7 @@ texto = [
 ]
 depende = ["lua"]
 tarefas = ["avanco ad_astra:mars"]
-premios = ["xp 600", "item soberania:regalia_dos_mundos"]
+premios = ["xp 1200", "item soberania:regalia_dos_mundos"]
 icone = "soberania:regalia_dos_mundos"
 
 [[q]]
@@ -465,7 +465,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco bookofdragons:true_bond"]
-premios = ["xp 400", "item bookofdragons:gronckle_iron 16"]
+premios = ["xp 800", "item bookofdragons:gronckle_iron 16"]
 opcional = true
 
 [[q]]
@@ -478,7 +478,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["avanco iceandfire:iceandfire/dragonsteel"]
-premios = ["xp 400", "sorteio dragoes"]
+premios = ["xp 800", "sorteio dragoes"]
 opcional = true
 
 [[q]]
@@ -492,7 +492,7 @@ texto = [
 ]
 depende = ["amigo_alado", "matador"]
 tarefas = ["consome minecraft:saddle", "consome minecraft:cooked_beef 64"]
-premios = ["xp 600", "item soberania:regalia_dos_mundos"]
+premios = ["xp 1200", "item soberania:regalia_dos_mundos"]
 minimo = 1
 icone = "soberania:regalia_dos_mundos"
 
@@ -511,7 +511,7 @@ texto = [
 ]
 depende = ["regalia_casa", "regalia_povo", "regalia_guarda", "regalia_chama", "regalia_memoria", "regalia_braco", "regalia_pagina", "regalia_rito", "regalia_alma", "regalia_ceu", "regalia_asa"]
 tarefas = ["marcar Diga a eles que eu vou"]
-premios = ["xp 600", "item tensura:revival_elixir 2", "item tensura:gold_coin 10"]
+premios = ["xp 1200", "item tensura:revival_elixir 2", "item tensura:gold_coin 10"]
 icone = "minecraft:goat_horn"
 
 [[q]]
@@ -524,7 +524,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco tensura:ruler_of_the_skies"]
-premios = ["xp 600", "item tensura:adamantite_ingot 4"]
+premios = ["xp 1200", "item tensura:adamantite_ingot 4"]
 icone = "tensura:charybdis_scale"
 escondida = true
 
@@ -538,7 +538,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco tensura_neb:lion_king"]
-premios = ["xp 600", "item tensura:monster_leather_special_a 4"]
+premios = ["xp 1200", "item tensura:monster_leather_special_a 4"]
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 escondida = true
 
@@ -552,7 +552,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco cataclysm:kill_ignis"]
-premios = ["xp 600", "item cataclysm:ignitium_ingot 2"]
+premios = ["xp 1200", "item cataclysm:ignitium_ingot 2"]
 icone = "minecraft:blaze_rod"
 escondida = true
 
@@ -566,7 +566,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco cataclysm:kill_leviathan"]
-premios = ["xp 600", "item cataclysm:tidal_claws"]
+premios = ["xp 1200", "item cataclysm:tidal_claws"]
 icone = "minecraft:nautilus_shell"
 escondida = true
 
@@ -580,7 +580,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco cataclysm:kill_scylla"]
-premios = ["xp 600", "item cataclysm:essence_of_the_storm 2"]
+premios = ["xp 1200", "item cataclysm:essence_of_the_storm 2"]
 icone = "minecraft:lightning_rod"
 escondida = true
 
@@ -594,7 +594,7 @@ texto = [
 ]
 depende = ["conselho"]
 tarefas = ["avanco twilightforest:progress_merge"]
-premios = ["xp 600", "item twilightforest:charm_of_life_2"]
+premios = ["xp 1200", "item twilightforest:charm_of_life_2"]
 icone = "twilightforest:hydra_trophy"
 escondida = true
 
@@ -611,7 +611,7 @@ texto = [
 ]
 depende = ["senhor_ceu", "senhor_feras", "senhor_fogo", "senhor_mar", "senhor_tempestade", "senhor_crepusculo"]
 tarefas = ["marcar O Conselho se cala"]
-premios = ["xp 1000", "item soberania:regalia_dos_mundos", "sorteio coroa"]
+premios = ["xp 2000", "item soberania:regalia_dos_mundos", "sorteio coroa"]
 minimo = 3
 icone = "soberania:regalia_dos_mundos"
 
@@ -630,7 +630,7 @@ texto = [
 ]
 depende = ["regalia_batalha"]
 tarefas = ["item create:mechanical_crafter 23"]
-premios = ["xp 400", "item create:mechanical_crafter 9"]
+premios = ["xp 800", "item create:mechanical_crafter 9"]
 
 [[q]]
 nome = "coroa"
@@ -645,7 +645,7 @@ texto = [
 ]
 depende = ["armacao"]
 tarefas = ["item soberania:coroa_de_ferro_e_mana"]
-premios = ["xp 4000", "sorteio coroa", "ep 1000"]
+premios = ["xp 8000", "sorteio coroa", "ep 1000"]
 icone = "soberania:coroa_de_ferro_e_mana"
 
 [[q]]
@@ -663,7 +663,7 @@ texto = [
 ]
 depende = ["coroa"]
 tarefas = ["consome minecraft:cake 32", "consome minecraft:firework_rocket 64", "marcar O reino tem nome, e eu tenho título"]
-premios = ["xp 2000", "sorteio coroa", "grimorio"]
+premios = ["xp 4000", "sorteio coroa", "grimorio"]
 icone = "minecraft:firework_rocket"
 
 [[q]]
@@ -679,4 +679,4 @@ texto = [
 ]
 depende = ["coroacao"]
 tarefas = ["marcar Voltar ao trabalho"]
-premios = ["xp 400", "item tensura:stellar_gold_coin"]
+premios = ["xp 800", "item tensura:stellar_gold_coin"]

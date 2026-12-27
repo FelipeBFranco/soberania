@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco artifacts:amateur_archaeologist | Achar um artefato"]
-premios = ["xp 100", "item relics:relic_experience_bottle 4"]
+premios = ["xp 200", "item relics:relic_experience_bottle 4"]
 icone = "artifacts:umbrella"
 
 [[q]]
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["artefato"]
 tarefas = ["avanco artifacts:chest_slayer | Derrotar um Mímico"]
-premios = ["xp 200", "sorteio artefatos", "item relics:relic_experience_bottle 4"]
+premios = ["xp 400", "sorteio artefatos", "item relics:relic_experience_bottle 4"]
 icone = "minecraft:chest"
 
 [[q]]
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["artefato"]
 tarefas = ["avanco artifacts:adventurous_eater | Comer um artefato"]
-premios = ["xp 100", "item minecraft:golden_apple 6"]
+premios = ["xp 200", "item minecraft:golden_apple 6"]
 icone = "artifacts:everlasting_beef"
 opcional = true
 
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["artefato"]
 tarefas = ["marcar Pesquisei uma habilidade de relíquia"]
-premios = ["xp 150", "item relics:relic_experience_bottle 8", "sorteio reliquias"]
+premios = ["xp 300", "item relics:relic_experience_bottle 8", "sorteio reliquias"]
 icone = "relics:reflective_necklace"
 
 [[q]]
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["constelacao"]
 tarefas = ["marcar Melhorei uma habilidade com pontos"]
-premios = ["xp 200", "item relics:relic_experience_bottle 12", "sorteio reliquias"]
+premios = ["xp 400", "item relics:relic_experience_bottle 12", "sorteio reliquias"]
 icone = "relics:relic_experience_bottle"
 
 # ── Corações ──
@@ -102,7 +102,7 @@ texto = [
 depende = ["artefato", "era1:nether"]
 tarefas = ["item bhc:red_heart_canister", "item bhc:heart_amulet"]
 sem_receita = "corações caem de monstros; o recipiente é de bancada"
-premios = ["xp 250", "item bhc:red_heart 4", "sorteio artefatos"]
+premios = ["xp 500", "item bhc:red_heart 4", "sorteio artefatos"]
 era = 2
 
 [[q]]
@@ -118,7 +118,7 @@ texto = [
 depende = ["recipiente"]
 tarefas = ["item bhc:yellow_heart_canister"]
 sem_receita = "corações caem de monstros; o recipiente é de bancada"
-premios = ["xp 400", "item bhc:yellow_heart 3", "sorteio artefatos"]
+premios = ["xp 800", "item bhc:yellow_heart 3", "sorteio artefatos"]
 era = 2
 
 [[q]]
@@ -135,7 +135,7 @@ texto = [
 depende = ["coracao_amarelo"]
 tarefas = ["item bhc:green_heart_canister", "item bhc:blue_heart_canister"]
 sem_receita = "corações caem de monstros; o recipiente é de bancada"
-premios = ["xp 700", "item bhc:blue_heart 2", "sorteio reliquias"]
+premios = ["xp 1400", "item bhc:blue_heart 2", "sorteio reliquias"]
 era = 3
 
 # ── Relicário ──
@@ -153,7 +153,7 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item reliquary:nebulous_heart 2", "item reliquary:bat_wing 2", "item reliquary:slime_pearl"]
 sem_receita = "cai de Enderman, morcego e slime"
-premios = ["xp 120", "item reliquary:zombie_heart 4"]
+premios = ["xp 240", "item reliquary:zombie_heart 4"]
 
 [[q]]
 nome = "moeda"
@@ -167,7 +167,7 @@ texto = [
 ]
 depende = ["partes"]
 tarefas = ["item reliquary:fortune_coin"]
-premios = ["xp 150", "item reliquary:infernal_claw 2"]
+premios = ["xp 300", "item reliquary:infernal_claw 2"]
 
 [[q]]
 nome = "lagrima"
@@ -181,7 +181,7 @@ texto = [
 ]
 depende = ["partes", "era1:nether"]
 tarefas = ["item reliquary:void_tear"]
-premios = ["xp 200", "item reliquary:slime_pearl 4", "sorteio relicario"]
+premios = ["xp 400", "item reliquary:slime_pearl 4", "sorteio relicario"]
 
 [[q]]
 nome = "cajados"
@@ -195,7 +195,7 @@ texto = [
 ]
 depende = ["lagrima"]
 tarefas = ["item reliquary:ender_staff", "item reliquary:wraith_node"]
-premios = ["xp 250", "item minecraft:ender_pearl 16", "sorteio relicario"]
+premios = ["xp 500", "item minecraft:ender_pearl 16", "sorteio relicario"]
 era = 2
 
 [[q]]
@@ -210,7 +210,7 @@ texto = [
 ]
 depende = ["partes", "era1:nether"]
 tarefas = ["item reliquary:interdiction_torch 2"]
-premios = ["xp 150", "item reliquary:interdiction_torch 6"]
+premios = ["xp 300", "item reliquary:interdiction_torch 6"]
 
 [[q]]
 nome = "anjo"
@@ -225,7 +225,7 @@ texto = [
 ]
 depende = ["partes"]
 tarefas = ["item reliquary:angelheart_vial 2"]
-premios = ["xp 200", "item reliquary:angelheart_vial 2", "sorteio relicario"]
+premios = ["xp 400", "item reliquary:angelheart_vial 2", "sorteio relicario"]
 
 [[q]]
 nome = "pistola"
@@ -239,7 +239,7 @@ texto = [
 ]
 depende = ["lagrima"]
 tarefas = ["item reliquary:handgun"]
-premios = ["xp 250", "item reliquary:magazines/neutral_magazine 16", "sorteio relicario"]
+premios = ["xp 500", "item reliquary:magazines/neutral_magazine 16", "sorteio relicario"]
 opcional = true
 
 [[q]]
@@ -254,5 +254,5 @@ texto = [
 ]
 depende = ["lagrima"]
 tarefas = ["item reliquary:midas_touchstone"]
-premios = ["xp 300", "item minecraft:gold_block 6", "sorteio relicario"]
+premios = ["xp 600", "item minecraft:gold_block 6", "sorteio relicario"]
 era = 2

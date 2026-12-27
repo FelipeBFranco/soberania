@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["avanco farmersdelight:main/craft_knife | Fazer uma faca", "avanco farmersdelight:main/harvest_straw | Colher palha com ela"]
-premios = ["xp 100", "item farmersdelight:beef_stew 6"]
+premios = ["xp 200", "item farmersdelight:beef_stew 6"]
 icone = "farmersdelight:flint_knife"
 
 [[q]]
@@ -36,7 +36,7 @@ texto = [
 ]
 depende = ["faca"]
 tarefas = ["avanco farmersdelight:main/get_fd_seed | Achar uma planta selvagem"]
-premios = ["xp 100", "item farmersdelight:rice 16"]
+premios = ["xp 200", "item farmersdelight:rice 16"]
 icone = "farmersdelight:wild_tomatoes"
 
 [[q]]
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["selvagens"]
 tarefas = ["avanco farmersdelight:main/place_organic_compost | Pôr composto no chão", "avanco farmersdelight:main/get_rich_soil | Pegar Terra Rica"]
-premios = ["xp 120", "item farmersdelight:rich_soil 8"]
+premios = ["xp 240", "item farmersdelight:rich_soil 8"]
 icone = "farmersdelight:rich_soil"
 
 [[q]]
@@ -67,7 +67,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item botanypots:terracotta_hopper_botany_pot 4"]
-premios = ["xp 120", "item botanypots:terracotta_hopper_botany_pot 4", "sorteio sementes_comuns"]
+premios = ["xp 240", "item botanypots:terracotta_hopper_botany_pot 4", "sorteio sementes_comuns"]
 
 [[q]]
 nome = "pomar"
@@ -81,7 +81,7 @@ texto = [
 ]
 depende = ["selvagens"]
 tarefas = ["item productivetrees:sawmill", "marcar Colher uma folha polinizada"]
-premios = ["xp 150", "sorteio mudas", "item productivetrees:pollen_sifter"]
+premios = ["xp 300", "sorteio mudas", "item productivetrees:pollen_sifter"]
 
 # ── Cozinha ──
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["faca"]
 tarefas = ["avanco farmersdelight:main/place_cooking_pot | Pôr a Panela no lugar", "avanco farmersdelight:main/eat_nourishing_food | Comer algo que dê Nutrição"]
-premios = ["xp 150", "item farmersdelight:bone_broth 8", "sorteio comida"]
+premios = ["xp 300", "item farmersdelight:bone_broth 8", "sorteio comida"]
 icone = "farmersdelight:cooking_pot"
 
 [[q]]
@@ -112,7 +112,7 @@ texto = [
 ]
 depende = ["faca"]
 tarefas = ["avanco farmersdelight:main/use_cutting_board | Cortar algo na Tábua"]
-premios = ["xp 100", "item farmersdelight:diamond_knife"]
+premios = ["xp 200", "item farmersdelight:diamond_knife"]
 icone = "farmersdelight:cutting_board"
 
 [[q]]
@@ -127,7 +127,7 @@ texto = [
 ]
 depende = ["panela"]
 tarefas = ["avanco farmersdelight:main/use_skillet | Cozinhar com a Frigideira na mão"]
-premios = ["xp 100", "item farmersdelight:smoked_ham 6"]
+premios = ["xp 200", "item farmersdelight:smoked_ham 6"]
 icone = "farmersdelight:skillet"
 opcional = true
 
@@ -144,7 +144,7 @@ texto = [
 ]
 depende = ["panela", "tabua"]
 tarefas = ["avanco farmersdelight:main/place_feast | Pôr um banquete na mesa"]
-premios = ["xp 250", "item farmersdelight:hamburger 48", "sorteio comida"]
+premios = ["xp 500", "item farmersdelight:hamburger 48", "sorteio comida"]
 icone = "farmersdelight:roast_chicken_block"
 
 [[q]]
@@ -159,7 +159,7 @@ texto = [
 ]
 depende = ["selvagens"]
 tarefas = ["item pamhc2foodcore:cuttingboarditem", "item pamhc2foodcore:mixingbowlitem", "item pamhc2foodcore:saucepanitem", "item pamhc2foodcore:bakewareitem", "item pamhc2foodcore:grinderitem"]
-premios = ["xp 120", "item pamhc2foodcore:cookingoilitem 32", "sorteio sementes_comuns"]
+premios = ["xp 240", "item pamhc2foodcore:cookingoilitem 32", "sorteio sementes_comuns"]
 
 [[q]]
 nome = "herbs"
@@ -173,7 +173,7 @@ texto = [
 ]
 depende = ["selvagens"]
 tarefas = ["item herbsandharvest:butter_churn", "item herbsandharvest:empty_pot"]
-premios = ["xp 120", "item farmersdelight:canvas 8"]
+premios = ["xp 240", "item farmersdelight:canvas 8"]
 opcional = true
 
 # ── Cozinha grande ──
@@ -189,7 +189,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item cookingforblockheads:recipe_book"]
-premios = ["xp 100", "item cookingforblockheads:no_filter_edition"]
+premios = ["xp 200", "item cookingforblockheads:no_filter_edition"]
 
 [[q]]
 nome = "cozinha_planejada"
@@ -204,7 +204,7 @@ texto = [
 ]
 depende = ["livro_de_receitas"]
 tarefas = ["item cookingforblockheads:cooking_table", "item cookingforblockheads:white_fridge", "item cookingforblockheads:white_oven", "item cookingforblockheads:sink"]
-premios = ["xp 250", "item cookingforblockheads:spice_rack 2", "sorteio comida"]
+premios = ["xp 500", "item cookingforblockheads:spice_rack 2", "sorteio comida"]
 
 [[q]]
 nome = "vaca_na_jarra"
@@ -219,7 +219,7 @@ texto = [
 depende = ["cozinha_planejada"]
 tarefas = ["item cookingforblockheads:cow_jar"]
 sem_receita = "bigorna caindo sobre uma vaca em cima de uma Jarra de Leite"
-premios = ["xp 150", "item cookingforblockheads:milk_jar"]
+premios = ["xp 300", "item cookingforblockheads:milk_jar"]
 opcional = true
 
 # ── Pesca ──
@@ -236,7 +236,7 @@ texto = [
 ]
 depende = ["era1:po"]
 tarefas = ["item aquaculture:iron_fishing_rod", "item aquaculture:tackle_box"]
-premios = ["xp 120", "item aquaculture:diamond_hook"]
+premios = ["xp 240", "item aquaculture:diamond_hook"]
 
 [[q]]
 nome = "minhocario"
@@ -251,7 +251,7 @@ texto = [
 depende = ["tralha"]
 tarefas = ["item aquaculture:worm_farm", "item aquaculture:worm 8"]
 sem_receita = "restos orgânicos na Fazenda de Minhocas"
-premios = ["xp 100", "item aquaculture:worm 32"]
+premios = ["xp 200", "item aquaculture:worm 32"]
 opcional = true
 
 [[q]]
@@ -267,7 +267,7 @@ texto = [
 depende = ["tralha"]
 tarefas = ["item aquaculture:neptunium_ingot"]
 sem_receita = "pesca, sobretudo na Recompensa de Netuno"
-premios = ["xp 300", "item aquaculture:neptunium_ingot 3", "sorteio pesca"]
+premios = ["xp 600", "item aquaculture:neptunium_ingot 3", "sorteio pesca"]
 opcional = true
 
 [[q]]
@@ -282,4 +282,4 @@ texto = [
 ]
 depende = ["tralha"]
 tarefas = ["item sushigocrafting:rice_cooker", "item sushigocrafting:roller", "item sushigocrafting:cleaver_knife"]
-premios = ["xp 150", "item sushigocrafting:nori_sheets 24", "sorteio comida"]
+premios = ["xp 300", "item sushigocrafting:nori_sheets 24", "sorteio comida"]

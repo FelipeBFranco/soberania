@@ -22,7 +22,7 @@ texto = [
   "&7Dica: o painel K mostra as suas habilidades. As regras completas estão no Livro da Soberania, no capítulo Mana.&r",
 ]
 tarefas = ["marcar Olhei as minhas habilidades"]
-premios = ["xp 30"]
+premios = ["xp 60"]
 icone = "minecraft:nether_star"
 opcional = true
 
@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["sorteio"]
 tarefas = ["habilidade tensuramoreskills:adaptability"]
-premios = ["xp 90", "item tensura:high_potion 4"]
+premios = ["xp 180", "item tensura:high_potion 4"]
 icone = "minecraft:clock"
 opcional = true
 
@@ -57,7 +57,7 @@ texto = [
 ]
 depende = ["roda"]
 tarefas = ["marcar Completei uma adaptação"]
-premios = ["xp 90", "item tensura:full_potion 2"]
+premios = ["xp 180", "item tensura:full_potion 2"]
 icone = "minecraft:shield"
 opcional = true
 
@@ -76,7 +76,7 @@ texto = [
 ]
 depende = ["quatro_giros"]
 tarefas = ["habilidade tensuramoreskills:adaptability MASTERED"]
-premios = ["xp 200", "sorteio tensura_2"]
+premios = ["xp 400", "sorteio tensura_2"]
 icone = "minecraft:netherite_chestplate"
 opcional = true
 
@@ -93,7 +93,7 @@ texto = [
 ]
 depende = ["sorteio"]
 tarefas = ["habilidade soberania:domador_das_sombras"]
-premios = ["xp 90", "item tensura:high_quality_magic_crystal 2"]
+premios = ["xp 180", "item tensura:high_quality_magic_crystal 2"]
 icone = "minecraft:wither_skeleton_skull"
 opcional = true
 
@@ -111,7 +111,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["marcar Invoquei a minha legião"]
-premios = ["xp 60", "item tensura:medium_quality_magic_crystal 8"]
+premios = ["xp 120", "item tensura:medium_quality_magic_crystal 8"]
 icone = "minecraft:bone"
 opcional = true
 
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["invocar"]
 tarefas = ["marcar Enchi os meus espaços"]
-premios = ["xp 60", "item tensura:full_potion 2"]
+premios = ["xp 120", "item tensura:full_potion 2"]
 icone = "minecraft:shield"
 opcional = true
 
@@ -146,6 +146,6 @@ texto = [
 ]
 depende = ["escudo"]
 tarefas = ["habilidade soberania:domador_das_sombras MASTERED"]
-premios = ["xp 200", "sorteio tensura_2"]
+premios = ["xp 400", "sorteio tensura_2"]
 icone = "minecraft:netherite_sword"
 opcional = true

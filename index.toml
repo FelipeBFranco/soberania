@@ -3214,7 +3214,7 @@ hash = "814fd8f7ada15192269fe3d0b11ca3c244b56f19fe68e5073388c0eda27432be"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/guarda_imperial.json"
-hash = "eda711b054715312174898da69760044f763222c6ef00ee139999fac61e31bdd"
+hash = "bdc0dda0791feda3693184d43a4e4426abef9bc726e764de6bb3465020a069c3"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/npcs/guilda.json"

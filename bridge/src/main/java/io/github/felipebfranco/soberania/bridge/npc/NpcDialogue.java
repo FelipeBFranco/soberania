@@ -45,7 +45,9 @@ public final class NpcDialogue {
             player.displayClientMessage(Component.literal("Esta pessoa não tem nada a dizer (" + npc.npcId() + ")."), true);
             return;
         }
-        showNode(player, npc, definition, NpcDefinition.START);
+        NpcDefinition.Node start = definition.dialogue().get(NpcDefinition.START);
+        if (start != null && npc.hasSayings()) show(player, npc, new NpcDefinition.Node(Sayings.tell(player, definition.sayings()), start.options()));
+        else showNode(player, npc, definition, NpcDefinition.START);
     }
 
     public static void forget(UUID player) {

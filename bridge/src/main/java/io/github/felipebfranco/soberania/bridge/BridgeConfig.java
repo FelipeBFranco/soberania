@@ -42,6 +42,14 @@ public final class BridgeConfig {
         .comment("Só na tela de quem joga: mostra as sombras na borda direita da tela. Quando nada acontece, ela se recolhe.")
         .define("sombras.equipe_na_lateral", true);
 
+    public static final ModConfigSpec.BooleanValue GUARDS_SPEAK = BUILDER
+        .comment("De vez em quando um guarda imperial solta uma frase, acima da cabeça, só para quem está perto. Desligado, eles só falam quando alguém fala com eles.")
+        .define("guardas.falam_sozinhos", true);
+
+    public static final ModConfigSpec.IntValue GUARDS_PAUSE = BUILDER
+        .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
+        .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private BridgeConfig() {}

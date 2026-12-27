@@ -40,6 +40,8 @@ import org.jetbrains.annotations.Nullable;
 public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SKIN = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
     private static final EntityDataAccessor<Boolean> ENTHRONED = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.BOOLEAN);
+    /** What it is saying aloud right now, or nothing. */
+    private static final EntityDataAccessor<String> SAYING = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
     /** Seated, with the wheel above the head. As wide as fits between the arms of the throne, so that whoever stands before it can reach. */
     private static final EntityDimensions SEATED = EntityDimensions.scalable(1.9F, 3.8F).withEyeHeight(2.7F);
     private static final String TAG_NPC = "SoberaniaNpc";
@@ -55,6 +57,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private String title = "";
     /** Where a guard on duty looks when nobody is near. */
     private @Nullable Float post;
+    private int silentAt;
     private @Nullable Player customer;
     private MerchantOffers offers = new MerchantOffers();
 
@@ -82,6 +85,26 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
 
     public boolean isEnthroned() {
         return entityData.get(ENTHRONED);
+    }
+
+    boolean hasSayings() {
+        NpcDefinition definition = definition();
+        return definition != null && !definition.sayings().isEmpty();
+    }
+
+    void say(String text, int ticks) {
+        entityData.set(SAYING, text);
+        silentAt = tickCount + ticks;
+    }
+
+    public String saying() {
+        return entityData.get(SAYING);
+    }
+
+    @Override
+    protected void customServerAiStep() {
+        super.customServerAiStep();
+        if (!saying().isEmpty() && tickCount >= silentAt) entityData.set(SAYING, "");
     }
 
     public @Nullable NpcDefinition definition() {
@@ -134,6 +157,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         super.defineSynchedData(builder);
         builder.define(SKIN, "aldeao");
         builder.define(ENTHRONED, false);
+        builder.define(SAYING, "");
     }
 
     @Override

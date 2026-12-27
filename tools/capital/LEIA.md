@@ -52,7 +52,7 @@ Bloco `soberania:marcador`, block entity `{Id:"soberania:marcador", npc:"<id>"[,
 | sacerdote | 51, 8, 129 | santuário |
 | guarda_imperial (24) | | 6 na escadaria, 4 diante do portal, 6 na sala do trono, 8 nos portões |
 
-As falas do guarda são chaves `soberania_bridge.npc.guarda_imperial.*` nos arquivos de idioma do bridge: cada jogador lê na sua língua. Os textos escritos direto no JSON do NPC continuam valendo.
+As falas do guarda são chaves `soberania_bridge.npc.guarda_imperial.*` nos arquivos de idioma do bridge: cada jogador lê na sua língua. `"sayings"` no JSON é a lista de frases dele: uma é sorteada a cada conversa, no lugar do texto de `start`, e de vez em quando um guarda solta outra sozinho (`guardas.*` no `soberania_bridge-common.toml` muda a pausa ou desliga). Os textos escritos direto no JSON do NPC continuam valendo.
 
 `"pose": "trono"` no JSON senta a pessoa como o imperador: armadura, assento próprio por dentro do trono de pedra e a Roda do Dharma em repouso sobre a cabeça. O corpo fica preso ao lugar e a cabeça só acompanha de leve quem chega.
 

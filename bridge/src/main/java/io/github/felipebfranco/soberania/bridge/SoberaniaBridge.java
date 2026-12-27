@@ -34,6 +34,7 @@ import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinition;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinitions;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
+import io.github.felipebfranco.soberania.bridge.npc.Sayings;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
@@ -68,6 +69,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(VassalEvents.class);
         NeoForge.EVENT_BUS.register(Missions.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
+        NeoForge.EVENT_BUS.register(Sayings.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
         NeoForge.EVENT_BUS.register(Nations.class);

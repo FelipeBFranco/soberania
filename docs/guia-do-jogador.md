@@ -156,7 +156,7 @@ item no corpo ou no inventário.
 ## A Capital
 
 Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero: uma cidade murada de
-engrenagens, cobre e cristal, com a cidadela do imperador, academia de magia, fábricas e um trem suspenso. Lá dentro não
+engrenagens, cobre e cristal, com a cidadela do imperador, academia de magia, fábricas e um trem suspenso. No sul da praça fica a estátua de pedra do Imperador, de mão erguida para o céu: serve de ponto de encontro. Lá dentro não
 nasce monstro, ninguém se fere em briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir
 nem quebrar.
 

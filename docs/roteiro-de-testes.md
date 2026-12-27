@@ -6,6 +6,7 @@ Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). C
 ## 1. Chegada (15 minutos)
 - [ ] O jogo abre sem erro, e você nasce na praça da Capital, de frente para o palácio.
 - [ ] A cidade nova: palácio, academia, fábricas, muralha e trem suspenso. Algum bloco flutuando, porta que não abre ou canto escuro?
+- [ ] A estátua do Imperador, no sul da praça: dá para reconhecer a pose e a Roda do Dharma, de dia e de noite, sem ela esconder o castelo?
 - [ ] Fale com o Imperador Nero, o cambista, um mercador e a guilda. As falas cabem na tela?
 - [ ] O Imperador usa a skin do jogador escolhido, igual à que ele tem no jogo. Sem internet, usa a do pack.
 - [ ] Otto Rendel e Lúcio Arcano estão na sala do trono, um de cada lado do Imperador. A General Valka Ferraz responde pela muralha.

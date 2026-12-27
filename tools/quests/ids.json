@@ -3187,6 +3187,15 @@
     "avanco soberania:rei/5_estandarte": 1
    }
   },
+  "estatua": {
+   "n": 15,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Olhei para cima": 1
+   }
+  },
   "estrada": {
    "n": 6,
    "p": {

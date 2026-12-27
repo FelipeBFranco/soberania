@@ -82,7 +82,7 @@ LIVRO = [
  ]),
  ('capital', 'Império e nações', 'tensura:gold_coin', 'coroa', [
   ('capital', 'A Capital', 'Tecnocracia Stifler', 'create:brass_casing', 0, 0, (1, 1), [], [
-    T('Onde você nasce', 'Em mundo novo, você acorda na praça da **Capital**, sede da **Tecnocracia Stifler**: muralha, engrenagens, cristal e um trem suspenso.' + N + 'Lá dentro não nasce monstro, ninguém se fere em briga de jogador e nada explode. Portas e baús abrem, mas não dá para construir nem quebrar.'),
+    T('Onde você nasce', 'Em mundo novo, você acorda na praça da **Capital**, sede da **Tecnocracia Stifler**: muralha, engrenagens, cristal e um trem suspenso.' + N + 'Ao sul da praça, uma estátua de pedra do **Imperador Nero** ergue a mão para o céu. Ninguém sabe o que há lá em cima, mas todo mundo olha.' + N + 'Lá dentro não nasce monstro, ninguém se fere em briga de jogador e nada explode. Portas e baús abrem, mas não dá para construir nem quebrar.'),
     T('O que há nela', '**Norte:** a ' + ir('cidadela', 'capital/cidadela') + ' do Imperador, a academia e a indústria\\\n**Oeste:** guilda, quartel e taverna\\\n**Leste:** forja, estação e alquimista\\\n**Sul:** mercado e padaria' + N + 'Perdeu-se? **/soberania capital onde**.'),
     T('Mundo antigo', 'A cidade só aparece sozinha em **mundo novo**. Quem já tinha uma Capital continua com a dela.' + N + 'Num mundo sem cidade, quem tem comandos liberados pode erguer uma com **/soberania capital fundar**. Faça uma cópia do mundo antes.')]),
   ('cidadela', 'A cidadela', 'O trono do Imperador Nero', 'create:precision_mechanism', 2, -2, (1, 0), ['capital'], [

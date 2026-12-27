@@ -122,6 +122,24 @@ icone = "minecraft:shield"
 opcional = true
 
 [[q]]
+nome = "estatua"
+ramo = "A corte"
+titulo = "De mão para o céu"
+sub = "Em pedra, ele fica quieto"
+texto = [
+  "Ao sul da praça fica a estátua de pedra do &bImperador Nero&r: uma mão no coração, a outra erguida para o céu, com a &bRoda do Dharma&r sobre a cabeça. O povo deixa flores e velas no pedestal.",
+  "",
+  "Ninguém sabe o que há lá em cima, mas todo mundo olha.",
+  "",
+  "&7Dica: perdeu o grupo na cidade? Marquem encontro embaixo dela.&r",
+]
+depende = ["chegada"]
+tarefas = ["marcar Olhei para cima"]
+premios = ["xp 15"]
+opcional = true
+icone = "minecraft:chiseled_stone_bricks"
+
+[[q]]
 nome = "barreira"
 ramo = "A corte"
 titulo = "Fumaça roxa"

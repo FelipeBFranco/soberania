@@ -73,6 +73,10 @@ public final class ArmorEffects {
 
     private ArmorEffects() {}
 
+    static DustParticleOptions dust(int metal) {
+        return DUST[metal];
+    }
+
     public static void play(MetalEffectPayload payload) {
         ClientLevel level = Minecraft.getInstance().level;
         if (level == null || BLADES.size() > MOST || payload.metal() < 0 || payload.metal() >= LOOSE.length) return;
@@ -113,6 +117,19 @@ public final class ArmorEffects {
                     BLADES.add(new Blade(metal, from, from.add(aside.scale(2.2)), aside.scale(0.25).add(0, 1, 0), 1.5F, 0, 0, 10, false, false));
                 }
                 crumbs(level, metal, middle, 24, 0.9);
+            }
+            case MetalEffectPayload.DECREE -> {
+                Vec3 middle = at.add(0, 1.1, 0);
+                scatter(random, metal, middle, 48, 0.6, 8, 2.2F, 22);
+                for (int i = 0; i < 24; i++) {
+                    float turn = i * Mth.TWO_PI / 24;
+                    Vec3 aside = new Vec3(Mth.cos(turn), 0, Mth.sin(turn)), from = at.add(aside).add(0, 0.5, 0);
+                    BLADES.add(new Blade(metal, from, from.add(aside.scale(7)), new Vec3(0, 1, 0), 2.4F, 0, 3, 20, false, false));
+                    level.addParticle(ParticleTypes.END_ROD, at.x + aside.x, at.y + 0.3, at.z + aside.z, aside.x * 0.35, 0.08, aside.z * 0.35);
+                    level.addParticle(ParticleTypes.END_ROD, at.x + aside.x * 0.4, at.y + i * 0.3, at.z + aside.z * 0.4, 0, 0.12, 0);
+                }
+                crumbs(level, metal, middle, 60, 1.6);
+                level.addParticle(ParticleTypes.FLASH, middle.x, middle.y, middle.z, 0, 0, 0);
             }
             default -> {}
         }

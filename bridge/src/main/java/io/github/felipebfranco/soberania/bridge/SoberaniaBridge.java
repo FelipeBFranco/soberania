@@ -97,6 +97,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(ArmorPowers.class);
         MagicLink.register();
+        modBus.addListener(ArmorPowers::onConfig);
         NeoForge.EVENT_BUS.register(OreSeeding.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {

@@ -55,5 +55,11 @@
   "soberania.armadura.poder.escudo": "Escudo de cristal: segura um golpe a cada %s s e devolve estilhaços",
   "soberania.armadura.poder.passo": "Passo de cristal [%s]: teleporte curto; o cristal que fica explode",
   "key.soberania_bridge.passo_de_cristal": "Passo de cristal (armadura de Velarita)",
-  "key.categories.soberania_bridge": "Soberania"
+  "key.categories.soberania_bridge": "Soberania",
+  "soberania.armadura.poder.voo": "Voa",
+  "soberania.armadura.poder.aura": "Amigos e companheiros por perto ficam mais fortes",
+  "soberania.armadura.poder.coroacao": "Coroação: tudo o que a Ressonância faz, com mais dano e resistência, e os inimigos por perto se ajoelham",
+  "soberania.armadura.poder.decreto": "Decreto Eterno: a cada %s min, o golpe fatal vira vida e uma explosão de luz",
+  "soberania.armadura.decreto": "O Decreto Eterno recusou a morte. Volta em %s min.",
+  "soberania.armadura.decreto.volta": "O Decreto Eterno está de volta."
 }

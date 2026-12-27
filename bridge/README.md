@@ -85,6 +85,15 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Sons:** quatro (`sombra.surgir`, `sombra.surgir_todas`, `sombra.voltar` e `sombra.morta`), próprios, montados por `arte/montar_sons_da_sombra.py` a partir de gravações CC0 do OpenGameArt. A origem está em `sounds/sombra/ORIGEM.md`, que vai no jar.
 - **Para testar** (permissão 2, serve no console): `/soberania sombras <jogador> dar | tirar | estado | colecao | colecionar <tipo> | espaco <n> <tipo ou vazio> | escolher <n> | invocar [n] | recolher [n] | zerar | dano <valor> | matar <n> | maestria <valor> | abrir | prova | relacao <quem> | aliado <quem> | paz`. `prova` testa sozinho as regras de combate, com duas sombras em campo; `relacao` explica de quem é uma criatura; `aliado` finge que ela é de alguém do grupo.
 
+### Armaduras dos metais do reino (`tiers/`, `client/armor3d/`)
+- **Indestrutíveis:** nenhuma das 12 peças gasta; no chão, resistem a fogo, lava, cacto e explosão.
+- **Poderes pelo conjunto inteiro** (`RoyalSet`), conferidos no servidor. Conjunto misturado vale o metal mais fraco. Cada nível soma os do anterior (`ArmorPower`), e cada poder tem a sua chave em `metais.armadura.poderes`; os números ficam em `metais.armadura`.
+- **Um medidor, um estado especial** (`SurgeMeter`): Caldeira na Stiflerita, Ressonância na Velarita, Coroação no Soberânio. O de cima inclui os de baixo. A carga e as esperas ficam gravadas com o jogador (`PowerState`) e sobrevivem à morte e ao reinício.
+- **Quem os poderes ferem:** `Sides`, a régua das armaduras e das ferramentas. Na dúvida, ninguém. Chefe (`metais.vida_de_chefe` ou a tag `c:bosses`) sofre o dano, mas não é arremessado nem se ajoelha.
+- **Magia** (`MagicLink`): Tensura, Ars Nouveau e Iron's Spells. O Iron's confere a mana inteira antes de lançar e só então cobra a metade.
+- **Modelo:** `tools/metais3d/armaduras.py` escreve malha, textura e ícones. No jogo, `RoyalArmorModel` copia a pose que o jogo deu ao corpo e `ArmorMotion` mexe as peças; o brilho é uma segunda passada, com luz cheia. Com mochila ou élitro nas costas, as peças de trás somem. `metais.animacoes` desliga o movimento, `metais.medidor` esconde o medidor.
+- **Teclas:** só o passo de cristal, Shift+V, e só existe para quem está com o conjunto que o tem.
+
 ### Vários jogadores
 - **Loja** (`npc/SoberaniaNpc`): cada cliente ganha um balcão próprio, sem fila.
 - **Guerra combinada** (`nations/KingdomWars`): `/soberania guerra desafiar|aceitar|recusar`. A derrota cancela a morte, então não depende de mod de túmulo.

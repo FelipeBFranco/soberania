@@ -74,13 +74,13 @@ public final class SwordPowers {
         if (player == null || event.getNewDamage() <= 0) return;
         ItemStack sword = player.getMainHandItem();
         if (ToolPower.FIRE.in(sword)) target.igniteForSeconds(BridgeConfig.TOOLS.fireSeconds.get());
-        // What comes next happens once a blow, however many it hits. Whoever is held is not hurled as well.
+        // The one aimed at is hit first, and only it calls the crystals and the sword of light. Whoever is held is not hurled as well.
         boolean special = isSpecial(player), first = BLOWS.get(player.getUUID()).hurt();
-        boolean held = special && ToolPower.PRISON.in(sword) && target.isAlive() && !Sides.isBoss(target);
+        boolean held = special && first && ToolPower.PRISON.in(sword) && target.isAlive() && !Sides.isBoss(target);
         if (held) MetalEffect.hold(target, (int) (BridgeConfig.TOOLS.prisonSeconds.get() * 20));
         if (special && ToolPower.HAMMER.in(sword)) crush(player, target, !held);
         if (held) player.level().playSound(null, target.blockPosition(), SoundEvents.AMETHYST_CLUSTER_PLACE, SoundSource.PLAYERS, 1.5F, 0.7F);
-        if (special && ToolPower.JUDGEMENT.in(sword)) MetalEffect.judge(player, target);
+        if (special && first && ToolPower.JUDGEMENT.in(sword)) MetalEffect.judge(player, target);
         if (first && ToolPower.SHARDS.in(sword)) shards(player, target, event.getNewDamage());
     }
 

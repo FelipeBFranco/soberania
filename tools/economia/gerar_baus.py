@@ -34,9 +34,9 @@ def grupo(texto):
         else: faltam.add(i)
     return sai
 
-def entradas(grupos, alvo, teto=24, fora=frozenset()):
+def entradas(grupos, alvo, teto=24, fora=frozenset(), caro=14):
     """Um sorteio vale, em média, o alvo. Cada grupo tem a mesma chance, menos o que só tem coisa cara, que sai menos"""
-    dentro = [[(i, v, 1 if i in ESP else int(ITENS[i]['pilha'])) for i, v in dict(grupo(g)).items() if v > 0 and alvo / 40 <= v <= alvo * 14 and i not in SEMPRE and i not in FRACO and i not in fora] for g in grupos]
+    dentro = [[(i, v, 1 if i in ESP else int(ITENS[i]['pilha'])) for i, v in dict(grupo(g)).items() if v > 0 and alvo / 40 <= v <= alvo * caro and i not in SEMPRE and i not in FRACO and i not in fora] for g in grupos]
     def monta(t):
         sai = []
         for es in dentro:
@@ -78,7 +78,7 @@ def tabela(tema, n, enxuta=False):
 def troca(tema, n):
     """O que entra no lugar de uma pilha de lixo: uma pilha só, do tema ou minério, de valor baixo para não mudar o total do baú"""
     T = C['tema'][tema]; gs = T['itens'] + ([] if T.get('so_tema') else C['minerios'][str(n)] + C['minerios']['fardo'])
-    es = entradas(gs, C['faixa'][str(n)]['troca_vale'], 16, DA_2); assert es, (tema, n)
+    es = entradas(gs, C['faixa'][str(n)]['troca_vale'], 16, DA_2, 4); assert es, (tema, n)
     return {'type': 'minecraft:chest', 'pools': [{'rolls': 1, 'bonus_rolls': 0, 'entries': es}], 'random_sequence': f'soberania:baus/troca/{tema}_{n}'}
 
 TABS = [json.loads(l) for l in open(DUMP / 'loot.jsonl')]; todas = {t['id'] for t in TABS}

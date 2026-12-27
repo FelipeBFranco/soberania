@@ -5,7 +5,7 @@
 # tema e minerio = quantos sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance de haver o sorteio; troca_vale = a pilha que entra no lugar do lixo
 [faixa.1]
 nome = "simples"
-troca_vale = 2.5
+troca_vale = 4
 tema = [1, 2]
 tema_vale = 8
 minerio = [1, 1]
@@ -18,7 +18,7 @@ chance_apotheosis = 0.05
 raridades = ["common", "uncommon"]
 [faixa.2]
 nome = "média"
-troca_vale = 6
+troca_vale = 8
 tema = [2, 2]
 tema_vale = 20
 minerio = [1, 2]
@@ -31,7 +31,7 @@ chance_apotheosis = 0.10
 raridades = ["uncommon", "rare"]
 [faixa.3]
 nome = "difícil"
-troca_vale = 12
+troca_vale = 15
 tema = [2, 3]
 tema_vale = 45
 minerio = [2, 2]
@@ -44,7 +44,7 @@ chance_apotheosis = 0.22
 raridades = ["rare", "epic"]
 [faixa.4]
 nome = "colossal"
-troca_vale = 30
+troca_vale = 40
 tema = [3, 4]
 tema_vale = 110
 minerio = [2, 3]

@@ -102,6 +102,8 @@ public final class SoberaniaBridge {
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
         PayloadRegistrar registrar = event.registrar("5");
+        registrar.playToClient(ShopPayload.TYPE, ShopPayload.STREAM_CODEC, ShopPayload::handleOnClient);
+        registrar.playToServer(ShopTradePayload.TYPE, ShopTradePayload.STREAM_CODEC, ShopTradePayload::handleOnServer);
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
@@ -114,8 +116,6 @@ public final class SoberaniaBridge {
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
-        registrar.playToClient(ShopPayload.TYPE, ShopPayload.STREAM_CODEC, ShopPayload::handleOnClient);
-        registrar.playToServer(ShopTradePayload.TYPE, ShopTradePayload.STREAM_CODEC, ShopTradePayload::handleOnServer);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

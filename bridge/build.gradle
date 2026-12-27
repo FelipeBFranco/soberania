@@ -167,7 +167,7 @@ publishing {
 }
 
 // Without the game running, plain mains check the shadow legion (its rules, and what it writes to the disk and to the network), the capital's plans, the emperor's model, the guards' lines and the barrier.
-['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest', 'client.EmperorModelTest', 'npc.SayingsTest', 'npc.shop.PricesTest',
+['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest', 'client.EmperorModelTest', 'npc.SayingsTest',
  'capital.barrier.BarrierTest', 'client.HexCellsTest', 'client.DissolveTest', 'client.QuestPageTest'].each { name ->
     var run = tasks.register("run${name.substring(name.lastIndexOf('.') + 1)}", JavaExec) {
         group = 'verification'
@@ -188,6 +188,12 @@ var runLegionLayoutTest = tasks.register('runLegionLayoutTest', JavaExec) {
     mainClass = 'io.github.felipebfranco.soberania.bridge.client.LegionLayoutTest'
 }
 tasks.named('check') { dependsOn runLegionLayoutTest }
+var runPricesTest = tasks.register('runPricesTest', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.npc.shop.PricesTest'
+}
+tasks.named('check') { dependsOn runPricesTest }
 
 // Draws the team panel without the game: gradlew runLegionPanelPreview -Ptelas=screenshots -Psaida=folder -Pfonte=ascii.png
 tasks.register('runLegionPanelPreview', JavaExec) {

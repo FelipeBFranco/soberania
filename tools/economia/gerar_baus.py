@@ -59,6 +59,7 @@ def tabela(tema, n):
     ps = [{'rolls': sorteios(F['tema']), 'entries': entradas(T['itens'], F['tema_vale'])}]
     if not T.get('so_tema'):
         ps.append({'rolls': sorteios(F['minerio']), 'entries': entradas(C['minerios'][str(n)], F['minerio_vale'])})
+        ps.append({'rolls': 1, 'conditions': chance(F['chance_fardo']), 'entries': entradas(C['minerios']['fardo'], F['fardo_vale'], 40)})
         ps.append({'rolls': 1, 'conditions': chance(F['chance_reliquia']), 'entries': entradas(C['reliquias']['todas'] + T.get('reliquias', []) * 2, F['reliquia_vale'])})
         ps.append({'rolls': 1, 'conditions': chance(F['chance_apotheosis']), 'entries': [
             {'type': 'apotheosis:random_affix_item', 'rarities': ['apotheosis:' + r for r in F['raridades']], 'weight': 3, 'quality': 0}, {'type': 'apotheosis:random_gem', 'weight': 2, 'quality': 0}]})

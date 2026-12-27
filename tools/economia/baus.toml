@@ -2,13 +2,15 @@
 # Masmorra nova = uma linha em [[lugar]] com faixa (1 a 4), tema e as tabelas de baú (aceita *). A primeira linha que casa vale.
 
 # Faixa: quanto vale cada sorteio, em bronzes, e quantos sorteios. É aqui que se deixa tudo mais farto ou mais magro.
-# tema/minerio/reliquia = sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance do sorteio existir
+# tema e minerio = quantos sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance de haver o sorteio
 [faixa.1]
 nome = "simples"
 tema = [1, 2]
 tema_vale = 8
 minerio = [1, 1]
 minerio_vale = 7
+chance_fardo = 0.35
+fardo_vale = 7
 chance_reliquia = 0.04
 reliquia_vale = 90
 chance_apotheosis = 0.05
@@ -19,6 +21,8 @@ tema = [2, 2]
 tema_vale = 20
 minerio = [1, 2]
 minerio_vale = 16
+chance_fardo = 0.6
+fardo_vale = 14
 chance_reliquia = 0.10
 reliquia_vale = 130
 chance_apotheosis = 0.10
@@ -29,6 +33,8 @@ tema = [2, 3]
 tema_vale = 45
 minerio = [2, 2]
 minerio_vale = 32
+chance_fardo = 0.85
+fardo_vale = 32
 chance_reliquia = 0.22
 reliquia_vale = 220
 chance_apotheosis = 0.22
@@ -39,6 +45,8 @@ tema = [3, 4]
 tema_vale = 110
 minerio = [2, 3]
 minerio_vale = 75
+chance_fardo = 1.0
+fardo_vale = 65
 chance_reliquia = 0.45
 reliquia_vale = 350
 chance_apotheosis = 0.40
@@ -50,6 +58,9 @@ raridades = ["epic", "mythic"]
 2 = ["materia:minerio", "materia:minerio bruto", "materia:gema", "tensura:minerio magico"]
 3 = ["materia:minerio", "materia:gema", "materia:liga", "materia:metal raro", "tensura:minerio magico", "tensura:metal magico:3"]
 4 = ["materia:gema", "materia:metal raro", "materia:metal supremo", "tensura:metal magico"]
+
+# Fardo: uma pilha grande de minério comum, com o ósmio em primeiro lugar
+fardo = ["mekanism:raw_osmium mekanism:ingot_osmium", "materia:minerio bruto", "materia:minerio"]
 
 # Relíquias que servem a qualquer lugar; cada tema soma as suas
 [reliquias]
@@ -215,7 +226,7 @@ itens = ["comida:prato", "comida:iguaria", "pocao:tensura:1 pocao_cura pocao_reg
 
 [sementes]
 # O Herbs and Harvest põe 58 sementes, cada uma com 35% de chance, em cada baú do jogo base: 20 espaços de 27.
-# O pack corta esses 2.436 modificadores (filtro no pack.mcmeta) e devolve as sementes por aqui: vila, 3 a 5; masmorra, 1 a 2.
+# O pack desliga esses 2.436 modificadores (kubejs/server_scripts/sementes_nos_baus.js) e devolve as sementes por aqui: vila, 3 a 5; masmorra, 1 a 2.
 vila = [3, 5]
 masmorra = [1, 2]
 

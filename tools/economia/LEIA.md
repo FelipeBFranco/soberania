@@ -31,10 +31,10 @@ O pack **soma** recompensa ao que cada mod já põe no baú; nada foi tirado, me
 
 | Faixa | Lugares | Soma média por baú |
 |---|---|---|
-| 1 simples | ruínas, acampamentos, vilas de goblins | 27 bronzes (barril e mantimento: 12) |
-| 2 média | masmorra comum, mina, templo, Nether pequeno | 85 |
-| 3 difícil | tesouro de forte e de navio, bastião, fortaleza, covil de dragão, dimensões | 250 |
-| 4 colossal | cidade antiga, End, torres de mago do Tensura, chefes | 820 |
+| 1 simples | ruínas, acampamentos, vilas de goblins | 30 bronzes (barril e mantimento: 12) |
+| 2 média | masmorra comum, mina, templo, Nether pequeno | 95 |
+| 3 difícil | tesouro de forte e de navio, bastião, fortaleza, covil de dragão, dimensões | 280 |
+| 4 colossal | cidade antiga, End, torres de mago do Tensura, chefes | 890 |
 
 - **Masmorra nova**: uma linha `[[lugar]]` com `faixa`, `tema` e as tabelas (aceita `*`; a primeira que casa vale) e rodar `python -I gerar_baus.py <pasta economia/>`. Tabela de mod ausente pode ficar escrita. `--lista` mostra os baús ainda sem faixa.
 - **Mais farto ou mais magro**: os números de `[faixa.N]`. Tirar tudo de uma faixa: apague os `[[lugar]]` dela.

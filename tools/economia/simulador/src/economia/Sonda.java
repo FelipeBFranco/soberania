@@ -151,6 +151,9 @@ public class Sonda {
                     Arrays.sort(vals); double tot = 0; for (double d : vals) tot += d; long tp = 0; for (int d : pil) tp += d;
                     o.addProperty("media", arr(tot / vezes)); o.addProperty("pior", arr(vals[0])); o.addProperty("p10", arr(vals[vezes / 10])); o.addProperty("mediana", arr(vals[vezes / 2]));
                     o.addProperty("p90", arr(vals[Math.min(vezes - 1, vezes * 9 / 10)])); o.addProperty("melhor", arr(vals[vezes - 1])); o.addProperty("pilhas", arr((double) tp / vezes)); o.addProperty("pilhas_max", Arrays.stream(pil).max().orElse(0));
+                    // Enche um baú de 27 espaços de verdade, como o jogo e o Lootr fazem, e conta quantos ficaram sem lugar vazio
+                    int cheios = 0; for (int r = 0; r < 50; r++) { var c = new net.minecraft.world.SimpleContainer(27); t.fill(c, par, sem.nextLong()); int oc = 0; for (int q = 0; q < 27; q++) if (!c.getItem(q).isEmpty()) oc++; if (oc == 27) cheios++; }
+                    o.addProperty("cheios", cheios / 50d); o.addProperty("transborda", Arrays.stream(pil).filter(q -> q > 27).count() / (double) vezes);
                     var it = new JsonObject(); for (var x : soma.entrySet()) { var a = new JsonArray(); a.add(Math.round(1e4 * x.getValue().vezes / vezes) / 1e4); a.add(arr((double) x.getValue().qtd / vezes)); a.add(x.getValue().max); it.add(x.getKey(), a); }
                     o.add("itens", it); var sv = new JsonArray(); semValor.forEach(sv::add); o.add("sem_valor", sv);
                 } catch (Throwable x) { o.addProperty("erro", x.toString()); }

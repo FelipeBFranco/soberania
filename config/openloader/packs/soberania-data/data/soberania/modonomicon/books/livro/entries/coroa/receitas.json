@@ -1,0 +1,49 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.receitas.nome",
+ "description": "livro.soberania.coroa.receitas.desc",
+ "icon": {
+  "item": "minecraft:crafting_table"
+ },
+ "x": -1,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.receitas.0.title",
+   "text": "livro.soberania.coroa.receitas.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.receitas.1.title",
+   "text": "livro.soberania.coroa.receitas.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.receitas.2.title",
+   "text": "livro.soberania.coroa.receitas.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.receitas.3.title",
+   "text": "livro.soberania.coroa.receitas.3.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.receitas.4.title",
+   "text": "livro.soberania.coroa.receitas.4.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/diferente",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

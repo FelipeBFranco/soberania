@@ -3,7 +3,7 @@
 
 # Soberania: Ferro e Mana
 
-> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Almost 500 mods; needs 12 GB of memory. The shader seen in the images is not included.
+> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Almost 500 mods; needs 12 GB of memory. The shader seen in the images is not included. Free and non-commercial; six pet models are adapted from [Cobblemon](https://cobblemon.com) (Cobblemon Team, [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)), with no affiliation.
 
 **Você reencarna fraco, num mundo hostil. Termina com uma coroa.**
 
@@ -16,6 +16,8 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 - **Evoluir como em Tensura.** Escolha uma raça, junte habilidades, enfrente chefes e desperte.
 - **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics, e ainda Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech e os foguetes do Ad Astra.
 - **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas do Astral Sorcery.
+- **Comandar uma legião de sombras.** Com a habilidade única Domador das Sombras, cada criatura que você mata vira sombra e volta para lutar ao seu lado.
+- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três só querem carinho, e um lobo guarda você.
 - **Explorar.** Biomas novos, Aether, Undergarden, a Floresta do Crepúsculo, a Lua, masmorras, dragões e chefes que cobram caro e pagam bem.
 
 ## O que ele tem de diferente
@@ -33,6 +35,12 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 
 ---
 
+## Créditos
+
 Obrigado aos autores de todos os mods; a lista completa está na aba *Relations*.
+
+- **Bichos de companhia:** modelos, texturas e animações de seis deles são adaptados do [Cobblemon](https://cobblemon.com), do **Cobblemon Team** ([arquivos originais](https://gitlab.com/cable-mc/cobblemon-assets)), sob [Creative Commons Atribuição-NãoComercial 3.0](https://creativecommons.org/licenses/by-nc/3.0/deed.pt-br). Foram modificados para funcionar como animais comuns; os detalhes estão em `CREDITOS.md`, dentro do mod *Soberania Companheiros*. O código do mod é GPL-3.0; os modelos têm essa licença própria.
+- **Sem uso comercial e sem vínculo:** o pack é gratuito e não rende dinheiro a ninguém. Ele não tem vínculo com o Cobblemon nem com os donos dos personagens (Nintendo, Game Freak, Creatures e The Pokémon Company).
+- **Sons do Domador das Sombras:** montados a partir de gravações em domínio público (CC0) do OpenGameArt, [CC0 Deep Monster Roar](https://opengameart.org/content/cc0-deep-monster-roar) e [Horror Hit Soundpack 1](https://opengameart.org/content/horror-hit-soundpack-1).
 
 [Código-fonte e aviso de problemas](https://github.com/FelipeBFranco/soberania)

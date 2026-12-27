@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.ninetales.nome",
+ "description": "livro.soberania.companheiros.ninetales.desc",
+ "icon": {
+  "item": "minecraft:feather"
+ },
+ "x": 5,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 7,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:ninetales",
+   "name": "livro.soberania.companheiros.ninetales.0.name",
+   "text": "livro.soberania.companheiros.ninetales.0.text",
+   "scale": 0.42
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/arcanine",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

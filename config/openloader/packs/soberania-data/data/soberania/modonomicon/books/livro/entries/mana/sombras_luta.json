@@ -1,0 +1,44 @@
+{
+ "category": "mana",
+ "name": "livro.soberania.mana.sombras_luta.nome",
+ "description": "livro.soberania.mana.sombras_luta.desc",
+ "icon": {
+  "item": "minecraft:bone_block"
+ },
+ "x": 3,
+ "y": -3,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 5,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.0.title",
+   "text": "livro.soberania.mana.sombras_luta.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.1.title",
+   "text": "livro.soberania.mana.sombras_luta.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.2.title",
+   "text": "livro.soberania.mana.sombras_luta.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.3.title",
+   "text": "livro.soberania.mana.sombras_luta.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mana/sombras",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

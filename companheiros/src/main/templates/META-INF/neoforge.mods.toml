@@ -1,0 +1,45 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/FelipeBFranco/soberania/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Felipe Franco"
+credits="Modelos, texturas e animações de seis bichos adaptados do Cobblemon, do Cobblemon Team (cobblemon.com), sob CC BY-NC 3.0. Sem vínculo com o Cobblemon. Autores e mudanças em CREDITOS.md, dentro deste jar."
+description='''
+Sete bichos de companhia do modpack Soberania: Ferro e Mana. Lycanroc, Arcanine e Ninetales levam o dono nas
+costas, Espeon, Umbreon e Litten só querem companhia, e o Okami, lobo branco com um disco de fogo, defende o dono com espadas e um escudo.
+O Okami não nasce solto: dorme num templo do Aether, é um chefe de quatro fases, e só quem o vence pode ficar com ele.
+Os personagens são de Nintendo, GAME FREAK, Creatures e The Pokémon Company. Mod não oficial e sem fim lucrativo.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    type="required"
+    versionRange="[4.9.3,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ftbteams"
+    type="optional"
+    versionRange="[2101.1.0,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -30,6 +30,11 @@
    "type": "modonomicon:crafting_recipe",
    "recipe_id_1": "soberania:ponte/selo_de_vassalagem",
    "text": "livro.soberania.reino.vassalos.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.vassalos.3.title",
+   "text": "livro.soberania.reino.vassalos.3.text"
   }
  ],
  "parents": [

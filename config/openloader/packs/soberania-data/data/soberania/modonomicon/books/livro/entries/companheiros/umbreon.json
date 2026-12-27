@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.umbreon.nome",
+ "description": "livro.soberania.companheiros.umbreon.desc",
+ "icon": {
+  "item": "minecraft:glowstone_dust"
+ },
+ "x": 1,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 9,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:umbreon",
+   "name": "livro.soberania.companheiros.umbreon.0.name",
+   "text": "livro.soberania.companheiros.umbreon.0.text",
+   "scale": 0.65
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/espeon",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

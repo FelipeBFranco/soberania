@@ -1,9 +1,18 @@
 # Publicar no CurseForge
 
-O pack leva um mod próprio, e o CurseForge recusa pack com mod que não esteja lá. Por isso são **duas publicações, nesta ordem**.
+O pack leva dois mods próprios, e o CurseForge recusa pack com mod que não esteja lá. Por isso são **três publicações, nesta ordem**: os dois mods e o pack.
 Os arquivos saem em `publicar/` (fora do git) com `python -I tools/preparar_publicacao.py`.
 
-## 1. O mod (Soberania Bridge)
+## Antes de tudo: nada pode render dinheiro
+Os modelos dos bichos são do Cobblemon, de **uso não comercial**. Vale para os dois mods e para o pack:
+- **Programa de recompensas (Rewards Program):** a conta não pode estar participando. Ele é por conta, não achamos opção por projeto. Entrar ou sair é no Authors Console.
+- **Doação:** deixar vazio todo campo de doação ou apoio dos projetos, e não pôr link de Patreon, Ko-fi, Pix ou parecido na descrição.
+- **Servidor:** não cobrar entrada, vaga, item nem vantagem.
+- O crédito da descrição não pode ser cortado. `python -I tools/validar_pack.py` confere as páginas daqui; no site, conferir com os olhos.
+
+## 1. Os mods
+
+### Soberania Bridge
 Em [authors.curseforge.com](https://authors.curseforge.com), com a sua conta: criar projeto → Minecraft → **Mods**.
 
 | Campo | Valor |
@@ -15,10 +24,20 @@ Em [authors.curseforge.com](https://authors.curseforge.com), com a sua conta: cr
 | Arquivo | `soberania_bridge-*.jar`; Minecraft 1.21.1, NeoForge, Java 21, cliente e servidor |
 | Dependências obrigatórias | MineColonies, Tensura: Reincarnated |
 
-Enviar e esperar a aprovação. Depois, anotar o **ID do projeto** (na página do projeto) e o **ID do arquivo** (no endereço do arquivo).
+### Soberania Companheiros
+| Campo | Valor |
+|---|---|
+| Nome | Soberania Companheiros |
+| Resumo e descrição | `publicar/1-mod-companheiros/pagina.md` (o resumo é a segunda linha) |
+| Ícone | `publicar/1-mod-companheiros/icone.png` |
+| Licença | Se houver opção de licença própria (*Custom*), escolher essa e colar a seção "Créditos e licenças" da página: GPL-3.0 no código, CC BY-NC 3.0 nos modelos |
+| Arquivo | `soberania_companheiros-*.jar`; Minecraft 1.21.1, NeoForge, Java 21, cliente e servidor |
+| Dependência obrigatória | GeckoLib |
+
+Enviar os dois e esperar a aprovação. Depois, anotar de cada um o **ID do projeto** (na página do projeto) e o **ID do arquivo** (no endereço do arquivo).
 
 ## 2. O pack
-1. Pôr o mod no `tools/curseforge-mapa.json`: `"soberania_bridge-X.Y.Z.jar": [projeto, arquivo]`, e rodar `python -I tools/preparar_publicacao.py`.
+1. Pôr os dois mods no `tools/curseforge-mapa.json`: `"soberania_bridge-X.Y.Z.jar": [projeto, arquivo]` e o mesmo para o `soberania_companheiros`, e rodar `python -I tools/preparar_publicacao.py`.
    Ele não pode mais avisar "FORA DO CURSEFORGE".
 2. No CurseForge App: criar perfil → **Importar** → `publicar/2-pack/soberania-*-curseforge.zip`. Abrir o jogo uma vez para conferir.
 3. No perfil importado: três pontos → **Share Profile** → exportar `.zip`, marcando `mods`, `config` e `kubejs` (sem `mods`, a lista de mods sai vazia). É **esse** arquivo que sobe:

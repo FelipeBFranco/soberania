@@ -1,0 +1,27 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.bichos.nome",
+ "description": "livro.soberania.companheiros.bichos.desc",
+ "icon": {
+  "item": "minecraft:bone"
+ },
+ "x": -1,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 0,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.bichos.0.title",
+   "text": "livro.soberania.companheiros.bichos.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.bichos.1.title",
+   "text": "livro.soberania.companheiros.bichos.1.text"
+  }
+ ],
+ "parents": []
+}

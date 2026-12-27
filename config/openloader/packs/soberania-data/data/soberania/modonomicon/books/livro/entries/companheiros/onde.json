@@ -1,0 +1,34 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.onde.nome",
+ "description": "livro.soberania.companheiros.onde.desc",
+ "icon": {
+  "item": "minecraft:filled_map"
+ },
+ "x": -3,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.onde.0.title",
+   "text": "livro.soberania.companheiros.onde.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.onde.1.title",
+   "text": "livro.soberania.companheiros.onde.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/bichos",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

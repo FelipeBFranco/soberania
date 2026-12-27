@@ -1,0 +1,44 @@
+{
+ "category": "mana",
+ "name": "livro.soberania.mana.sombras.nome",
+ "description": "livro.soberania.mana.sombras.desc",
+ "icon": {
+  "item": "minecraft:wither_skeleton_skull"
+ },
+ "x": 1,
+ "y": -3,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras.0.title",
+   "text": "livro.soberania.mana.sombras.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras.1.title",
+   "text": "livro.soberania.mana.sombras.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras.2.title",
+   "text": "livro.soberania.mana.sombras.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras.3.title",
+   "text": "livro.soberania.mana.sombras.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mana/habilidades",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

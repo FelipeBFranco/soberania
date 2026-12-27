@@ -1,0 +1,56 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.okami.nome",
+ "description": "livro.soberania.companheiros.okami.desc",
+ "icon": {
+  "item": "minecraft:sunflower"
+ },
+ "x": -3,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 11,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:okami",
+   "name": "livro.soberania.companheiros.okami.0.name",
+   "text": "livro.soberania.companheiros.okami.0.text",
+   "scale": 0.5
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.1.title",
+   "text": "livro.soberania.companheiros.okami.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.2.title",
+   "text": "livro.soberania.companheiros.okami.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.3.title",
+   "text": "livro.soberania.companheiros.okami.3.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.4.title",
+   "text": "livro.soberania.companheiros.okami.4.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.5.title",
+   "text": "livro.soberania.companheiros.okami.5.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/bichos",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

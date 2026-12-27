@@ -1,5 +1,8 @@
 package io.github.felipebfranco.soberania.bridge.npc;
 
+import java.util.EnumSet;
+import net.minecraft.world.entity.ai.goal.Goal;
+import net.minecraft.util.Mth;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.syncher.EntityDataAccessor;
@@ -14,10 +17,12 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EntityDimensions;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.Pose;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
@@ -28,21 +33,32 @@ import net.minecraft.world.item.trading.Merchant;
 import net.minecraft.world.item.trading.MerchantOffer;
 import net.minecraft.world.item.trading.MerchantOffers;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
 
 /** A person of the capital, or an envoy from another nation: stands still, cannot be hurt, talks and sells. What it says comes from its {@link NpcDefinition}. */
 public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private static final EntityDataAccessor<String> SKIN = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
+    private static final EntityDataAccessor<Boolean> ENTHRONED = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.BOOLEAN);
+    /** What it is saying aloud right now, or nothing. */
+    private static final EntityDataAccessor<String> SAYING = SynchedEntityData.defineId(SoberaniaNpc.class, EntityDataSerializers.STRING);
+    /** Seated, with the wheel above the head. As wide as fits between the arms of the throne, so that whoever stands before it can reach. */
+    private static final EntityDimensions SEATED = EntityDimensions.scalable(1.9F, 3.8F).withEyeHeight(2.7F);
     private static final String TAG_NPC = "SoberaniaNpc";
     private static final String TAG_NATION = "SoberaniaNation";
     private static final String TAG_HOST = "SoberaniaHost";
     private static final String TAG_TITLE = "SoberaniaTitle";
+    private static final String TAG_POST = "SoberaniaPost";
 
     private ResourceLocation npcId = ResourceLocation.fromNamespaceAndPath("soberania", "desconhecido");
     /** For an envoy: the nation it speaks for and the one it was sent to. Zero for everyone else. */
     private int nation;
     private int host;
     private String title = "";
+    /** Where a guard on duty looks when nobody is near. */
+    private @Nullable Float post;
+    private int silentAt;
     private @Nullable Player customer;
     private MerchantOffers offers = new MerchantOffers();
 
@@ -68,6 +84,30 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         return entityData.get(SKIN);
     }
 
+    public boolean isEnthroned() {
+        return entityData.get(ENTHRONED);
+    }
+
+    boolean hasSayings() {
+        NpcDefinition definition = definition();
+        return definition != null && !definition.sayings().isEmpty();
+    }
+
+    void say(String text, int ticks) {
+        entityData.set(SAYING, text);
+        silentAt = tickCount + ticks;
+    }
+
+    public String saying() {
+        return entityData.get(SAYING);
+    }
+
+    @Override
+    protected void customServerAiStep() {
+        super.customServerAiStep();
+        if (!saying().isEmpty() && tickCount >= silentAt) entityData.set(SAYING, "");
+    }
+
     public @Nullable NpcDefinition definition() {
         return NpcDefinitions.get(npcId);
     }
@@ -82,6 +122,10 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         this.host = host;
         this.title = title;
         become(id);
+    }
+
+    public void standGuard(float yaw) {
+        post = yaw;
     }
 
     public boolean isEnvoy() {
@@ -100,9 +144,11 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     private void refresh() {
         NpcDefinition definition = definition();
         if (definition == null) return;
-        setCustomName(Component.literal(title.isEmpty() ? definition.name() : title));
+        String name = title.isEmpty() ? definition.name() : title;
+        setCustomName(NpcTexts.isKey(name) ? Component.translatable(name) : Component.literal(name));
         setCustomNameVisible(true);
-        entityData.set(SKIN, definition.skin() + definition.player().map(name -> "@" + name).orElse(""));
+        entityData.set(SKIN, definition.skin() + definition.player().map(player -> "@" + player).orElse(""));
+        entityData.set(ENTHRONED, definition.pose() == NpcDefinition.Posture.ENTHRONED);
         setItemSlot(EquipmentSlot.MAINHAND, definition.hand().map(ItemStack::copy).orElse(ItemStack.EMPTY));
         setDropChance(EquipmentSlot.MAINHAND, 0);
     }
@@ -111,18 +157,67 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
     protected void defineSynchedData(SynchedEntityData.Builder builder) {
         super.defineSynchedData(builder);
         builder.define(SKIN, "aldeao");
+        builder.define(ENTHRONED, false);
+        builder.define(SAYING, "");
+    }
+
+    @Override
+    public void onSyncedDataUpdated(EntityDataAccessor<?> key) {
+        super.onSyncedDataUpdated(key);
+        if (ENTHRONED.equals(key)) refreshDimensions();
+    }
+
+    // On the throne: the size of the seat, the body always to the front, and nothing that would shift it.
+
+    @Override
+    protected EntityDimensions getDefaultDimensions(Pose pose) {
+        return isEnthroned() ? SEATED : super.getDefaultDimensions(pose);
+    }
+
+    /** The seat and the weapon floating by its side reach farther than what can be clicked. */
+    @Override
+    public AABB getBoundingBoxForCulling() {
+        return isEnthroned() ? seen(super.getBoundingBoxForCulling()) : super.getBoundingBoxForCulling();
+    }
+
+    public static AABB seen(AABB seat) {
+        return seat.inflate(4.3, 0, 4.3).expandTowards(0, 2.2, 0);
+    }
+
+    @Override
+    public boolean fudgePositionAfterSizeChange(EntityDimensions before) {
+        return !isEnthroned() && super.fudgePositionAfterSizeChange(before);
+    }
+
+    @Override
+    protected float tickHeadTurn(float yaw, float step) {
+        if (!isEnthroned()) return super.tickHeadTurn(yaw, step);
+        yBodyRot = getYRot();
+        return step;
+    }
+
+    @Override
+    public void travel(Vec3 direction) {
+        if (!isEnthroned()) super.travel(direction);
+    }
+
+    @Override
+    public boolean isPushedByFluid() {
+        return !isEnthroned() && super.isPushedByFluid();
     }
 
     @Override
     protected void registerGoals() {
         goalSelector.addGoal(1, new LookAtPlayerGoal(this, Player.class, 8));
-        goalSelector.addGoal(2, new RandomLookAroundGoal(this));
+        goalSelector.addGoal(2, new KeepWatchGoal());
+        goalSelector.addGoal(3, new RandomLookAroundGoal(this));
     }
 
     @Override
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         tag.putString(TAG_NPC, npcId.toString());
+        if (post != null) tag.putFloat(TAG_POST, post);
         if (isEnvoy()) {
             tag.putInt(TAG_NATION, nation);
             tag.putInt(TAG_HOST, host);
@@ -138,6 +233,7 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         nation = tag.getInt(TAG_NATION);
         host = tag.getInt(TAG_HOST);
         title = tag.getString(TAG_TITLE);
+        post = tag.contains(TAG_POST) ? tag.getFloat(TAG_POST) : null;
         refresh();
     }
 
@@ -146,6 +242,25 @@ public final class SoberaniaNpc extends PathfinderMob implements Merchant {
         if (hand != InteractionHand.MAIN_HAND) return InteractionResult.PASS;
         if (player instanceof ServerPlayer serverPlayer) NpcDialogue.open(serverPlayer, this);
         return InteractionResult.sidedSuccess(level().isClientSide);
+    }
+
+    /** A guard with nobody to look at faces the way of the post again. */
+    private final class KeepWatchGoal extends Goal {
+        KeepWatchGoal() {
+            setFlags(EnumSet.of(Flag.LOOK));
+        }
+
+        @Override
+        public boolean canUse() {
+            return post != null;
+        }
+
+        @Override
+        public void tick() {
+            if (post == null) return;
+            float angle = post * Mth.DEG_TO_RAD;
+            getLookControl().setLookAt(getX() - Mth.sin(angle) * 8, getEyeY(), getZ() + Mth.cos(angle) * 8);
+        }
     }
 
     // Nothing moves or hurts it; /kill and falling out of the world still work.

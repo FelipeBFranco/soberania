@@ -1,0 +1,39 @@
+{
+ "category": "comeco",
+ "name": "livro.soberania.comeco.baus.nome",
+ "description": "livro.soberania.comeco.baus.desc",
+ "icon": {
+  "item": "minecraft:barrel"
+ },
+ "x": -1,
+ "y": 4,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 6,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.baus.0.title",
+   "text": "livro.soberania.comeco.baus.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.baus.1.title",
+   "text": "livro.soberania.comeco.baus.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.comeco.baus.2.title",
+   "text": "livro.soberania.comeco.baus.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "comeco/teclas",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

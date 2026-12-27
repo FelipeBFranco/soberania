@@ -1,0 +1,354 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nacoes_e_reinos"
+	group: "0A000000000000E2"
+	icon: {
+		id: "minecraft:red_banner"
+	}
+	id: "5800000000000000"
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0A0000000000011B"]
+			description: [
+				"Além da Tecnocracia, três nações dividem este mundo: o &bConcílio de Velaris&r, de magos; os &bClãs de Drakmor&r, de bárbaros; e a &bLiga de Ouro de Sarvessa&r, de mercadores."
+				""
+				"Digite &e/soberania mundo&r. A tela mostra o humor de cada uma com você, o que produz, o que falta e quanto vale a moeda dela. As notícias chegam no chat como &b[Mundo]&r."
+				""
+				"&7Dica: elas brigam e enriquecem com você ou sem você. Leia a crônica antes de escolher um lado.&r"
+			]
+			hide_dependency_lines: true
+			id: "5800000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003001001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5800000003001002"
+					item: { count: 8, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Nenhuma delas perguntou se você queria vizinho"
+			tasks: [
+				{
+					id: "5800000002001001"
+					title: "Vi as nações"
+					type: "checkmark"
+				}
+			]
+			title: "Três bandeiras"
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5800000001001000"]
+			description: [
+				"No dia seguinte à fundação da colônia, a nação mais próxima manda um &bemissário&r até a Prefeitura. Ele propõe comércio, aliança, tributo ou paz."
+				""
+				"Clique nele e responda. Só o &edono&r e os &eoficiais&r podem. Sem resposta em três dias ele vai embora, e a corte dele fica ofendida."
+				""
+				"&7Dica: cabem duas alianças, e aliar-se a uma nação incomoda as inimigas dela.&r"
+			]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5800000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003002001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5800000003002002"
+					item: { count: 6, id: "tensura:bronze_coin" }
+					type: "item"
+				}
+			]
+			subtitle: "Três dias, e ele conta"
+			tasks: [
+				{
+					id: "5800000002002001"
+					title: "Respondi a um emissário"
+					type: "checkmark"
+				}
+			]
+			title: "Visita na Prefeitura"
+			x: 0.75d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5800000001002000"]
+			description: [
+				"Com tratado de comércio, o emissário fica. Mande &e64&r do que falta na terra dele e receba na &bmoeda de lá&r. Ou encomende 64 do que eles fazem."
+				""
+				"Um caravaneiro com duas lhamas vem buscar na Prefeitura. A viagem leva dias, e às vezes há bandidos no caminho, que ficam com metade."
+				""
+				"&7Dica: moeda estrangeira só compra de quem a fez. O cambista da Capital troca o resto.&r"
+			]
+			icon: {
+				id: "minecraft:lead"
+			}
+			id: "5800000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003003001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5800000003003002"
+					item: { count: 2, id: "minecraft:lead" }
+					type: "item"
+				}
+			]
+			subtitle: "Sessenta e quatro de boa vontade"
+			tasks: [
+				{
+					id: "5800000002003001"
+					item: { count: 1, id: "soberania:moeda_de_nacao" }
+					type: "item"
+				}
+			]
+			title: "Primeira carga"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5800000001003000"]
+			description: [
+				"Cada nação tem um &bposto de fronteira&r, nas coordenadas de &e/soberania mundo&r. Ele aparece quando alguém chega perto pela primeira vez."
+				""
+				"Com tratado, a carga entregue ali em pessoa paga &eum quarto a mais&r e não encontra bandido."
+			]
+			icon: {
+				id: "minecraft:campfire"
+			}
+			id: "5800000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003004001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5800000003004002"
+					item: { count: 16, id: "minecraft:bread" }
+					type: "item"
+				}
+			]
+			subtitle: "Sem lhama, sem bandido"
+			tasks: [
+				{
+					id: "5800000002004001"
+					title: "Visitei um posto de fronteira"
+					type: "checkmark"
+				}
+			]
+			title: "A porta deles"
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5800000001002000"]
+			description: [
+				"Emissários e guardas de posto dão &btrabalho&r: caçar o que assombra as estradas deles, por moeda de lá. Um por jogador, com &ecinco dias&r de prazo."
+				""
+				"O que um amigo caçar a até 32 blocos de você também conta."
+			]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "5800000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003005001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5800000003005002"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			subtitle: "Pago na moeda da casa"
+			tasks: [
+				{
+					id: "5800000002005001"
+					title: "Terminei um trabalho"
+					type: "checkmark"
+				}
+			]
+			title: "Serviço de estrada"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5800000001001000"]
+			description: [
+				"Ninguém ataca sem avisar. A nação com rancor manda um emissário com um preço em &bpratas&r e &etrês dias&r de prazo. Você tem quatro saídas:"
+				""
+				"- &ePagar&r: duas semanas de trégua."
+				"- &eRegatear&r: uma vez só, e nem todos cedem."
+				"- &eJurar lealdade&r: tributo pequeno por semana, com comércio e proteção."
+				"- &eRecusar&r: suba no muro."
+				""
+				"&7Dica: quem vê que você tem aliados cede no preço com mais facilidade.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "5800000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003006001"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "Com juros e um prazo"
+			tasks: [
+				{
+					id: "5800000002006001"
+					title: "Li as quatro saídas"
+					type: "checkmark"
+				}
+			]
+			title: "A conta chegou"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5800000001006000"]
+			description: [
+				"Recusou? O exército chega ao &ecair da noite&r do dia seguinte. Só colônia já crescida é atacada, no máximo uma vez a cada duas semanas do jogo, e nunca com todo mundo fora."
+				""
+				"Os invasores arrombam portas, mas não quebram a construção. Cada aliado corta o caminho de parte da tropa."
+				""
+				"&7Dica: colônia que ainda não está pronta deixa o exército esperando. Depois de algumas noites, ele desiste.&r"
+			]
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "5800000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003007001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5800000003007002"
+					item: { count: 32, id: "minecraft:arrow" }
+					type: "item"
+				}
+			]
+			subtitle: "Eles têm hora marcada"
+			tasks: [
+				{
+					id: "5800000002007001"
+					title: "O muro está pronto"
+					type: "checkmark"
+				}
+			]
+			title: "Ao cair da noite"
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5800000001001000"]
+			description: [
+				"Prefere governar junto? O dono faz do amigo um &boficial&r, na Prefeitura. Ele constrói, abre baús e responde aos emissários."
+				""
+				"Cada um quer o seu? Cabem vários reinos no mesmo mundo. Na sua terra, quem é de fora não constrói, não quebra, não abre baú e não fere você."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "5800000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003008001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5800000003008002"
+					item: { count: 1, id: "minecraft:cake" }
+					type: "item"
+				}
+			]
+			subtitle: "Reino dividido, no bom sentido"
+			tasks: [
+				{
+					id: "5800000002008001"
+					title: "Combinamos quem manda em quê"
+					type: "checkmark"
+				}
+			]
+			title: "Duas assinaturas"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5800000001008000"]
+			description: [
+				"Reino só briga com reino se os dois aceitarem: &e/soberania guerra desafiar&r, a aposta em pratas (de 0 a 500) e o nome do reino. O outro responde &eaceitar&r ou &erecusar&r em cinco minutos."
+				""
+				"Cada adversário derrotado vale um ponto. Vence quem fizer &6sete&r, ou quem estiver na frente em quinze minutos, e leva as duas apostas."
+				""
+				"Ninguém perde item, nada se quebra, e quem cai acorda na própria Prefeitura."
+				""
+				"&7Dica: comecem com aposta zero. A honra já é bastante coisa para perder.&r"
+			]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "5800000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5800000003009001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5800000003009002"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Com aposta e hora para acabar"
+			tasks: [
+				{
+					id: "5800000002009001"
+					title: "Lutei uma guerra combinada"
+					type: "checkmark"
+				}
+			]
+			title: "Guerra de cavalheiros"
+			x: 7.5d
+			y: 1.75d
+		}
+	]
+	title: "Nações e Reinos"
+}

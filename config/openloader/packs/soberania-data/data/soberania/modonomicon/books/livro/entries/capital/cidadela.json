@@ -1,0 +1,44 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.cidadela.nome",
+ "description": "livro.soberania.capital.cidadela.desc",
+ "icon": {
+  "item": "create:precision_mechanism"
+ },
+ "x": 1,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 1,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.cidadela.0.title",
+   "text": "livro.soberania.capital.cidadela.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.cidadela.1.title",
+   "text": "livro.soberania.capital.cidadela.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.cidadela.2.title",
+   "text": "livro.soberania.capital.cidadela.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.cidadela.3.title",
+   "text": "livro.soberania.capital.cidadela.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/capital",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

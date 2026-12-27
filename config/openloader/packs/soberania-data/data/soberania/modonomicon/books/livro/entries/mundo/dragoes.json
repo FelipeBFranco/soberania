@@ -1,0 +1,44 @@
+{
+ "category": "mundo",
+ "name": "livro.soberania.mundo.dragoes.nome",
+ "description": "livro.soberania.mundo.dragoes.desc",
+ "icon": {
+  "item": "bookofdragons:book_of_dragons"
+ },
+ "x": 3,
+ "y": 1,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dragoes.0.title",
+   "text": "livro.soberania.mundo.dragoes.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dragoes.1.title",
+   "text": "livro.soberania.mundo.dragoes.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dragoes.2.title",
+   "text": "livro.soberania.mundo.dragoes.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.dragoes.3.title",
+   "text": "livro.soberania.mundo.dragoes.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mundo/chefes",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

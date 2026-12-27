@@ -91,7 +91,7 @@ ramo = "A corte"
 titulo = "A corte de Nero"
 sub = "O trono não gira mais"
 texto = [
-  "Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, no castelo ao norte da praça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo.",
+  "Esta cidade é a sede da &bTecnocracia Stifler&r, e quem manda nela é o &bImperador Nero&r, na cidadela ao norte da praça. Ele recebe sentado no trono, de armadura tecnológica, com uma &bRoda do Dharma&r sobre a cabeça. Na sala do trono ficam também &bOtto Rendel&r, para o que tem engrenagem, e &bLúcio Arcano&r, para o que brilha sem motivo.",
   "",
   "A &bGeneral Valka Ferraz&r cuida da muralha e vende equipamento. Ela não ri em serviço, então nem tente.",
   "",
@@ -102,6 +102,60 @@ tarefas = ["marcar Fui apresentado à corte"]
 premios = ["xp 20"]
 opcional = true
 icone = "create:wrench"
+
+[[q]]
+nome = "guarda"
+ramo = "A corte"
+titulo = "O Fuzil Arcano"
+sub = "Olhe com os olhos"
+texto = [
+  "A &bGuarda Imperial&r vigia a escadaria, o portal, o trono e os quatro portões. Ela carrega o &bFuzil Arcano&r, de metal de fábrica e cristal de mana.",
+  "",
+  "Os guardas não atiram: quem barra as criaturas é a &bBarreira do Reino&r. Mas falam bastante. Converse mais de uma vez. O fuzil não tem receita e não está à venda.",
+  "",
+  "&7Dica: perdido no castelo? Clique num guarda e pergunte onde fica o Imperador.&r",
+]
+depende = ["corte"]
+tarefas = ["marcar Cumprimentei um guarda"]
+premios = ["xp 15"]
+icone = "minecraft:shield"
+opcional = true
+
+[[q]]
+nome = "engrenagem"
+ramo = "A corte"
+titulo = "As duas metades"
+sub = "Não gira. Já reclamamos"
+texto = [
+  "Ao sul da praça, meio enterrada na rua, fica a &bEngrenagem das Duas Metades&r: um lado forjado em cobre, o outro crescido em cristal de mana.",
+  "",
+  "De um lado a máquina, do outro a magia, e no meio passa o caminho do Império. É o retrato da &bTecnocracia Stifler&r.",
+  "",
+  "&7Dica: ela tem bancos dos dois lados. Perdeu o grupo na cidade? Marquem encontro ali.&r",
+]
+depende = ["chegada"]
+tarefas = ["marcar Passei pela Engrenagem"]
+premios = ["xp 15"]
+opcional = true
+icone = "create:large_cogwheel"
+
+[[q]]
+nome = "barreira"
+ramo = "A corte"
+titulo = "Fumaça roxa"
+sub = "Era um zumbi"
+texto = [
+  "Em volta da Capital há um véu quase invisível, de favos de luz roxa: a &bBarreira do Reino&r. Criatura maligna que encosta nela brilha e se desfaz em poeira.",
+  "",
+  "Não sobra item nem experiência. Você, seus bichos domados e as sombras do Domador passam sem sentir nada.",
+  "",
+  "&7Dica: para ver acontecer, espere a noite perto dos portões, do lado de dentro.&r",
+]
+depende = ["guarda"]
+tarefas = ["marcar Vi a barreira"]
+premios = ["xp 20"]
+opcional = true
+icone = "minecraft:amethyst_cluster"
 
 [[q]]
 nome = "governo"

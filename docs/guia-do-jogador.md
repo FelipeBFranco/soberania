@@ -66,8 +66,8 @@ e Altar místico (leva um Cristal Mágico de Qualidade Média).
 
 Na primeira vez que você entra num mundo, dois itens aparecem na sua mochila:
 
-- **Livro da Soberania:** explica o pack, a primeira hora, a colônia, as máquinas, a magia e o que fazer depois. Perdeu?
-  Faça outro com um livro, um lingote de ferro e um Cristal Mágico de Baixa Qualidade.
+- **Livro da Soberania:** tudo que este pack criou ou mudou está nele: a primeira hora, o reino, a Capital e as nações, as máquinas, a
+  magia e os poderes raros, os companheiros, as receitas trocadas e a Coroa. Perdeu? Faça outro com um livro, um lingote de ferro e um Cristal Mágico de Baixa Qualidade.
 - **Ampulheta do Renascimento:** segure o botão direito por 3 segundos para apagar a vida atual e escolher raça e
   habilidade de novo. São **duas vezes por jogador** em cada mundo. Você perde raça, habilidades, EP, magia e o ponto de
   retorno da cama; itens, construções e a colônia ficam.
@@ -155,16 +155,21 @@ item no corpo ou no inventário.
 
 ## A Capital
 
-Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero. Lá dentro não
+Em mundo novo, você nasce na praça da **Capital**, sede da **Tecnocracia Stifler**, o império do Imperador Nero: uma cidade murada de
+engrenagens, cobre e cristal, com a cidadela do imperador, academia de magia, fábricas e um trem suspenso. No sul da praça fica a Engrenagem das Duas Metades, metade cobre, metade cristal: serve de ponto de encontro. Lá dentro não
 nasce monstro, ninguém se fere em briga de jogador e explosão não quebra nada. Você pode abrir portas e baús, mas não construir
 nem quebrar.
 
 - **Falar com alguém:** botão direito. Escolha a resposta com o mouse ou com os números do teclado.
-- **Imperador Nero**, no castelo ao norte da praça: cinco missões que levam da primeira espada até a sua própria colônia. São
+- **Imperador Nero**, na cidadela ao norte da praça, sentado no trono, de armadura tecnológica e com uma Roda do Dharma sobre a cabeça: cinco missões que levam da primeira espada até a sua própria colônia. São
   opcionais. Volte a ele para entregar cada uma.
 - **Otto Rendel** e **Lúcio Arcano**, na sala do trono: o conselheiro engenheiro e o mago da corte. Um explica por onde começar com
   máquinas; o outro, com magia e com o despertar.
 - **General Valka Ferraz**, no caminho do castelo: cuida da muralha e dos portões, e vende flechas, escudo e armadura de ferro.
+- **Guarda Imperial**, na escadaria, no portal, na sala do trono e nos portões da muralha: carrega o **Fuzil Arcano**, que não atira, não tem
+  receita e não está à venda. Clique num guarda para saber onde fica o Imperador.
+- **Barreira do Reino**, em volta de toda a Capital: criatura maligna que encosta nela brilha em roxo e se desfaz, sem deixar item nem
+  experiência. Jogadores, moradores, colonos, criaturas com dono e as sombras do Domador passam. Goblins e orcs em paz também.
 - **Mestra Odila**, na casa da guilda: registro de aventureiro e quadro de **contratos**, pagos em moedas.
 - **Caio das Rotas**, na praça: vende o caminho até vilas, torres e ruínas. O lugar aparece com um X no mapa que ele entrega
   e como ponto no seu minimapa. Se ele não achar nada por perto, não cobra.
@@ -193,7 +198,8 @@ emissários passam a usá-lo. Neste guia, "reino" quer dizer a sua colônia, sej
 
 ### Mundo antigo
 
-Mundo criado antes da 0.17 não ganha a cidade sozinho. Quem tem comandos liberados pode erguer uma com
+Mundo criado antes da 0.23 continua com a Capital que já tinha: a cidade nova só aparece em mundo novo. Mundo criado antes da 0.17 não ganha
+a cidade sozinho. Quem tem comandos liberados pode erguer uma com
 `/soberania capital fundar`; faça uma cópia do mundo antes.
 
 ## O mundo em volta
@@ -301,6 +307,45 @@ fere mais e você recupera 30% da vida. Lava, fogo, afogamento, frio e veneno n�
 quando você está com menos de metade da vida. Quedas grandes e explosões ainda matam de uma vez. Contra quem resiste aos seus
 golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de cada lado, ou 6 com a habilidade dominada. Morrer
 apaga tudo, e um dia do jogo sem aquele ataque também.
+
+## Domador das Sombras
+
+Habilidade única, que pode sair no sorteio de quem reencarna. Toda criatura que você mata deixa a sombra para trás, e ela passa a ser sua,
+de qualquer mod. Da mesma criatura fica guardada a mais forte que você matou.
+
+- **Escolher:** agachado, aperte a tecla da habilidade. Abre a **Legião das Sombras**: clique num espaço e depois na criatura. Pode repetir.
+- **Invocar:** em pé, a mesma tecla faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. **Alt** troca o modo, como nas
+  outras habilidades. Cada invocação gasta magículas, e criatura forte custa mais.
+- **Espaços:** são 5. Dominar a habilidade abre 7, e despertar abre 10. Só cabe um chefe por vez.
+- **Na luta:** as sombras seguem você e só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
+- **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
+- **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
+  Esse tempo só corre com você no jogo.
+- As sombras não quebram blocos e não deixam itens nem experiência. Elas voltam sozinhas se você sair, morrer ou trocar de dimensão.
+
+## Companheiros
+
+São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **Espeon**, **Umbreon** e **Litten** só querem companhia; e o
+**Okami** é um chefe do Aether que vira guardião de quem o vence.
+
+| Companheiro | Come | Aceita | O que tem de seu |
+|---|---|---|---|
+| **Lycanroc** | carne ou osso | 1 vez em 3 | montaria que salta mais alto |
+| **Arcanine** | carne ou osso | 1 vez em 4 | montaria mais resistente |
+| **Ninetales** | carne ou osso | 1 vez em 3 | montaria mais rápida |
+| **Espeon** | peixe | 1 vez em 3 | companhia |
+| **Umbreon** | carne ou osso | 1 vez em 3 | companhia; os anéis brilham no escuro |
+| **Litten** | peixe | 1 vez em 3 | companhia |
+
+- **Domar:** clique nele com a comida. Cada tentativa gasta uma. Domado, ele senta. A mesma comida cura e, com dois da mesma espécie, dá filhote.
+- **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.
+- **Montar:** ponha uma sela num adulto. A tesoura tira a sela, e corante pinta a coleira. Segure o pulo para saltar.
+- **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em quatro fases, difíceis de verdade: cada golpe tira uma parte da vida que armadura nenhuma segura. Só quem o vence pode domesticá-lo. Não solta itens, só a Brasa do Sol de cada um, e dá o dobro da experiência do Ender Dragon. Domado, não tem filhotes.
+  Domado, atira espadas de luz em quem ataca você e abre um escudo no golpe. Ele poupa você, os seus bichos e o seu time, e não protege sentado.
+- **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
+
+Os modelos de seis deles vêm do [Cobblemon](https://cobblemon.com), do Cobblemon Team, com licença de uso não comercial. Os créditos completos
+estão na [página do projeto](https://github.com/FelipeBFranco/soberania#créditos).
 
 ## Problemas comuns
 

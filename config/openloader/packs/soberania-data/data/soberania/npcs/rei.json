@@ -2,10 +2,7 @@
   "name": "Imperador Nero",
   "skin": "rei",
   "player": "RuivoBR",
-  "hand": {
-    "id": "minecraft:golden_sword",
-    "count": 1
-  },
+  "pose": "trono",
   "dialogue": {
     "start": {
       "text": "Ah, {player}. Levante-se, aqui ninguém fica de joelhos por muito tempo: dá dor nas costas e atrasa a produção.\n\nA Tecnocracia Stifler abre o portão para qualquer um, de pele, de escama ou de gosma. O que me interessa é o que a pessoa faz.",

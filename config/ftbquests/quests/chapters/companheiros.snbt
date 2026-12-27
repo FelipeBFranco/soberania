@@ -1,0 +1,491 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "companheiros"
+	group: "0A000000000000E2"
+	icon: {
+		id: "minecraft:bone"
+	}
+	id: "5700000000000000"
+	order_index: 61
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo."
+				""
+				"São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
+				""
+				"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
+			]
+			id: "5700000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003001001"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5700000003001002"
+					item: { count: 6, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
+					id: "5700000003001003"
+					item: { count: 6, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "E que não reclame do salário"
+			tasks: [
+				{
+					id: "5700000002001001"
+					title: "Sei o que levar no bolso"
+					type: "checkmark"
+				}
+			]
+			title: "Alguém para andar junto"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001001000"]
+			description: [
+				"Clique nele com a comida certa. Cada tentativa gasta uma, e costuma dar certo em &eumas três&r. O Arcanine é mais difícil: uma em quatro."
+				""
+				"Aceitou, ele senta. &eClique&r com a mão vazia para levantar ou sentar. Comida cura, &ecorante&r pinta a coleira, e dois da mesma espécie dão filhote."
+				""
+				"&7Dica: companheiro não é súdito. Ele não trabalha na colônia, e não adianta explicar.&r"
+			]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "5700000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003002001"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5700000003002002"
+					item: { count: 2, id: "minecraft:red_dye" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele está pensando no assunto"
+			tasks: [
+				{
+					id: "5700000002002001"
+					title: "Tenho um companheiro"
+					type: "checkmark"
+				}
+			]
+			title: "Insista"
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"Lycanroc, Arcanine e Ninetales aceitam &bsela&r. Com ela, clique para montar; &eagachado&r, o clique faz sentar. A &etesoura&r devolve a sela."
+				""
+				"Segure o &epulo&r e solte para saltar. Eles sobem um bloco andando, sofrem metade do dano de queda e nadam com a cabeça para fora."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "5700000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003003001"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5700000003003002"
+					item: { count: 1, id: "minecraft:shears" }
+					type: "item"
+				}
+			]
+			subtitle: "Segure firme, solte no ar"
+			tasks: [
+				{
+					id: "5700000002003001"
+					item: { count: 1, id: "minecraft:saddle" }
+					type: "item"
+				}
+			]
+			title: "Sela e pulo"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca."
+				""
+				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_lycanroc"
+			}
+			id: "5700000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003004001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5700000003004002"
+					item: { count: 8, id: "minecraft:bone" }
+					type: "item"
+				}
+			]
+			subtitle: "Pula primeiro, olha depois"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/lycanroc"
+					criterion: ""
+					id: "5700000002004001"
+					title: "Domar um Lycanroc"
+					type: "advancement"
+				}
+			]
+			title: "Lycanroc"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro."
+				""
+				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_arcanine"
+			}
+			id: "5700000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003005001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5700000003005002"
+					item: { count: 8, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro patas e nenhuma pressa de morrer"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/arcanine"
+					criterion: ""
+					id: "5700000002005001"
+					title: "Domar um Arcanine"
+					type: "advancement"
+				}
+			]
+			title: "Arcanine"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo."
+				""
+				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_ninetales"
+			}
+			id: "5700000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003006001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5700000003006002"
+					item: { count: 8, id: "minecraft:cooked_chicken" }
+					type: "item"
+				}
+			]
+			subtitle: "Nove caudas, nenhum freio"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/ninetales"
+					criterion: ""
+					id: "5700000002006001"
+					title: "Domar um Ninetales"
+					type: "advancement"
+				}
+			]
+			title: "Ninetales"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo."
+				""
+				"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_espeon"
+			}
+			id: "5700000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003007001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5700000003007002"
+					item: { count: 8, id: "minecraft:cod" }
+					type: "item"
+				}
+			]
+			subtitle: "Julga você em silêncio"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/espeon"
+					criterion: ""
+					id: "5700000002007001"
+					title: "Domar um Espeon"
+					type: "advancement"
+				}
+			]
+			title: "Espeon"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia."
+				""
+				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_umbreon"
+			}
+			id: "5700000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003008001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5700000003008002"
+					item: { count: 8, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+			]
+			subtitle: "O abajur mais bonito do reino"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/umbreon"
+					criterion: ""
+					id: "5700000002008001"
+					title: "Domar um Umbreon"
+					type: "advancement"
+				}
+			]
+			title: "Umbreon"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001002000"]
+			description: [
+				"Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa."
+				""
+				"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania_companheiros:ovo_de_litten"
+			}
+			id: "5700000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5700000003009001"
+					type: "xp"
+					xp: 45
+				}
+				{
+					id: "5700000003009002"
+					item: { count: 8, id: "minecraft:salmon" }
+					type: "item"
+				}
+			]
+			subtitle: "Pequeno, preto e sempre com razão"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/litten"
+					criterion: ""
+					id: "5700000002009001"
+					title: "Domar um Litten"
+					type: "advancement"
+				}
+			]
+			title: "Litten"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5700000001001000" "0C0000000101B000"]
+			description: [
+				"O &6Okami&r não anda solto. Ele dorme num &btemplo&r no &bAether&r, e só acorda no altar. É um chefe, com luta longa e em fases."
+				""
+				"É uma luta &edifícil de verdade&r. Vá com a sua melhor arma e armadura, comida, poções e, se puder, amigos. Depois atravesse o portal e procure o templo."
+				""
+				"&7Dica: o caminho e o altar estão no Livro da Soberania, em Companheiros, Okami.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sunflower"
+			}
+			id: "570000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "570000000300A001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "570000000300A002"
+					item: { count: 16, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+			]
+			subtitle: "Limpe os pés antes de entrar"
+			tasks: [
+				{
+					dimension: "aether:the_aether"
+					id: "570000000200A001"
+					type: "dimension"
+				}
+				{
+					id: "570000000200A002"
+					title: "Achei o templo"
+					type: "checkmark"
+				}
+			]
+			title: "O templo no céu"
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["570000000100A000"]
+			description: [
+				"Acorde-o no &baltar&r e lute. Ele tem bastante vida, e a luta muda conforme ela desce: repare no que ele faz antes de cada golpe."
+				""
+				"A vitória é o que abre a porta para domesticá-lo. Osso nenhum resolve isso."
+			]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "570000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "570000000300B001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "570000000300B002"
+					table_id: 720575940379279601L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: "O sol também cai"
+			tasks: [
+				{
+					advancement: "soberania_companheiros:vencer_okami"
+					criterion: ""
+					id: "570000000200B002"
+					title: "Vencer o Okami"
+					type: "advancement"
+				}
+			]
+			title: "&6Vencer o Okami&r"
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["570000000100B000"]
+			description: [
+				"Só quem &evenceu&r o Okami pode &bdomesticá-lo&r. O modo está no Livro da Soberania, em Companheiros, Domesticar o Okami."
+				""
+				"Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe."
+				""
+				"&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r"
+			]
+			icon: {
+				id: "soberania_companheiros:ovo_de_okami"
+			}
+			id: "570000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "570000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "570000000300C002"
+					item: { count: 2, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			subtitle: "Ele escolheu você, depois de perder"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/okami"
+					criterion: ""
+					id: "570000000200C001"
+					title: "Domesticar o Okami"
+					type: "advancement"
+				}
+			]
+			title: "&6O guardião&r"
+			x: 16.5d
+			y: 3.5d
+		}
+	]
+	title: "Companheiros"
+}

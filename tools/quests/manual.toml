@@ -103,6 +103,42 @@ depende = ["teclas_bolso"]
 tarefas = ["marcar Sei onde mudar uma tecla"]
 premios = ["xp 15"]
 
+[[q]]
+nome = "baus_proximos"
+ramo = "Teclas"
+titulo = "Guardar sem abrir"
+sub = "O baú está logo ali, não precisa ir"
+texto = [
+  "Vale para baús, barris e mochilas a até &e10 blocos&r:",
+  "",
+  "- &e[&r guarda o item da mão onde já há um igual. Com &eShift&r, guarda tudo que tem par.",
+  "- &e]&r completa a pilha da mão. Com &eShift&r, as do inventário.",
+  "- &eF12&r acende o baú que tem o item da mão, a até 32 blocos.",
+  "",
+  "No teclado brasileiro, são as teclas do &e´&r e do &e[&r, ao lado do P.",
+  "",
+  "&7Dica: em colônia dos outros não funciona. Eles também pensaram nisso.&r",
+]
+depende = ["teclas_bolso"]
+tarefas = ["marcar Guardei tudo sem abrir um baú"]
+premios = ["xp 25", "item minecraft:chest 4"]
+
+[[q]]
+nome = "roda_atalhos"
+ramo = "Teclas"
+titulo = "A roda"
+sub = "Para o que não coube no teclado"
+texto = [
+  "Segure &e=&r, aponte e clique. A roda tem o que ficou sem tecla: acessórios, terminal sem fio, jato, lista de chefes, equipe e territórios.",
+  "",
+  "Clicar com o &ebotão direito&r numa ação faz dela a favorita, e &e=&r passa a dispará-la direto.",
+  "",
+  "&7Dica: para ver a roda de novo, segure Alt direito e aperte =. Para mudar a lista, procure KeyBind Bundles nos Controles.&r",
+]
+depende = ["baus_proximos"]
+tarefas = ["marcar Abri a roda"]
+premios = ["xp 15"]
+
 # ───────────── Achar receita ─────────────
 
 [[q]]
@@ -144,6 +180,22 @@ texto = ["Você nasceu com dois livros. O &6Livro da Soberania&r explica este pa
 depende = ["emi"]
 tarefas = ["marcar Folheei os dois livros"]
 premios = ["xp 15", "item tensura:low_quality_magic_crystal"]
+
+[[q]]
+nome = "receita_trocada"
+ramo = "Achar receita"
+titulo = "Receita alterada"
+sub = "Não é defeito, é política"
+texto = [
+  "Viu &bSoberania: receita alterada&r embaixo do nome de um item? Ele pede peça de outro pilar: a máquina quer um artesão, o livro de magia quer um papel assinado.",
+  "",
+  "Quase tudo gira em torno de três peças: &6Peça de Mestre&r, &6Sigilo Arcano&r e &6Coração do Reino&r. As duas primeiras saem baratas na colônia.",
+  "",
+  "&7Dica: a lista completa está no Livro da Soberania, em A Coroa, Receitas trocadas.&r",
+]
+depende = ["emi"]
+tarefas = ["marcar Sei onde está a lista"]
+premios = ["xp 15"]
 
 # ───────────── O pack já faz ─────────────
 
@@ -250,6 +302,22 @@ texto = ["Confira nesta ordem:", "", "- &eA hora&r: de noite e em invasão ningu
 depende = ["prancheta"]
 tarefas = ["marcar Conferi a lista"]
 premios = ["xp 25", "item minecraft:gravel 32"]
+
+[[q]]
+nome = "vigia"
+ramo = "Reino"
+titulo = "A lista de reclamações"
+sub = "Agora em ordem e com endereço"
+texto = [
+  "Digite &e/soberania colonos&r. A lista mostra o que cada colono espera de você, por que cada parado está parado e onde alguém fica preso no caminho, com as coordenadas.",
+  "",
+  "Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r.",
+  "",
+  "&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r",
+]
+depende = ["prancheta"]
+tarefas = ["marcar Li a lista da minha colônia"]
+premios = ["xp 25", "item minecraft:paper 8"]
 
 # ───────────── Com amigos ─────────────
 

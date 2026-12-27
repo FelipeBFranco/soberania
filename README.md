@@ -17,6 +17,8 @@ Recrute gente, levante uma vila e transforme tudo em reino, enquanto o seu próp
   uma dúzia de famílias de máquinas: Ender IO, Modern Industrialization, PneumaticCraft, Oritech, até foguete do Ad Astra.
 - **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas
   do Astral Sorcery.
+- **Comandar uma legião de sombras.** Com a habilidade Domador das Sombras, cada criatura que você mata volta para lutar ao seu lado.
+- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três só querem carinho, e um lobo guarda você.
 - **Explorar.** Biomas novos, dimensões (Aether, Undergarden, Floresta do Crepúsculo, a Lua…), masmorras, dragões e chefes que
   cobram caro e pagam bem.
 
@@ -58,13 +60,32 @@ Pastas:
 - `config/openloader/packs/soberania-pt-br/` — tradução PT-BR complementar (MineColonies, Structurize, Domum Ornamentum…).
 - `docs/` — guias para os jogadores.
 - `arte/` — capa, logo e ícone do pack, com os scripts que os geram.
-- `bridge/` — código do mod próprio do pack (Soberania Bridge, GPL-3.0).
+- `bridge/` — código do Soberania Bridge, o mod próprio que liga tudo (GPL-3.0).
+- `companheiros/` — código do Soberania Companheiros, o mod dos bichos (GPL-3.0; os modelos têm licença própria, veja os créditos).
 
 ## Política de versões
 
 Sempre a última versão de cada mod disponível para NeoForge 1.21.1. Atualizações são testadas no servidor antes de
 irem para uma release.
 
-## Créditos de arte
+## Créditos
+
+### Bichos de companhia
+
+Os modelos, texturas e animações de seis dos bichos são adaptados do [Cobblemon](https://cobblemon.com), obra do **Cobblemon Team**
+([arquivos originais](https://gitlab.com/cable-mc/cobblemon-assets)), sob a licença
+[Creative Commons Atribuição-NãoComercial 3.0](https://creativecommons.org/licenses/by-nc/3.0/deed.pt-br). Eles foram modificados para
+funcionar como animais comuns; o que mudou em cada um está em `companheiros/CREDITOS.md`. O lobo guardião é criação nossa.
+
+A GPL-3.0 vale para o código, não para esses modelos. **Eles não podem ter uso comercial**, e por isso o pack é gratuito e não rende dinheiro a
+ninguém. Este projeto não tem vínculo com o Cobblemon nem com os donos dos personagens (Nintendo, Game Freak, Creatures e The Pokémon Company).
+
+### Sons do Domador das Sombras
+
+Montados a partir de gravações em domínio público (CC0) do OpenGameArt:
+[CC0 Deep Monster Roar](https://opengameart.org/content/cc0-deep-monster-roar) e
+[Horror Hit Soundpack 1](https://opengameart.org/content/horror-hit-soundpack-1).
+
+### Telas do livro
 
 As telas do Livro da Soberania partem das texturas do [Modonomicon](https://github.com/klikli-dev/modonomicon) (klikli-dev, Patchouli e Arcana), recoloridas e modificadas, sob a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br).

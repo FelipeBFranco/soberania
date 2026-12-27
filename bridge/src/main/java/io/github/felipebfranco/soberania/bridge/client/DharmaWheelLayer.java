@@ -20,7 +20,7 @@ public final class DharmaWheelLayer extends RenderLayer<AbstractClientPlayer, Pl
     static final float TILT = -9;
 
     private static final float BOB = 0.4F / 16;
-    private static final int LIT = 0xFFFFFFFF;
+    static final int LIT = 0xFFFFFFFF;
     /** The skill is turned off. */
     private static final int DIM = 0xFF858585;
 
@@ -42,9 +42,13 @@ public final class DharmaWheelLayer extends RenderLayer<AbstractClientPlayer, Pl
         // Follows where the head is, not where it looks.
         ModelPart head = getParentModel().head;
         pose.pushPose();
-        pose.translate(head.x / 16, head.y / 16 - ABOVE_NECK + BOB * Mth.sin(age * 0.06F), head.z / 16);
-        pose.mulPose(Axis.XP.rotationDegrees(TILT + 1.5F * Mth.sin(age * 0.041F)));
+        hover(pose, head, age);
         DharmaWheels.draw(wheel, pose, buffers, player.getId(), partialTick, light, skill.isToggled() ? LIT : DIM);
         pose.popPose();
+    }
+
+    static void hover(PoseStack pose, ModelPart head, float age) {
+        pose.translate(head.x / 16, head.y / 16 - ABOVE_NECK + BOB * Mth.sin(age * 0.06F), head.z / 16);
+        pose.mulPose(Axis.XP.rotationDegrees(TILT + 1.5F * Mth.sin(age * 0.041F)));
     }
 }

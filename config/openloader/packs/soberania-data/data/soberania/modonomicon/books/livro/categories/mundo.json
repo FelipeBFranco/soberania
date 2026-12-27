@@ -3,7 +3,7 @@
  "icon": {
   "item": "explorerscompass:explorerscompass"
  },
- "sort_number": 4,
+ "sort_number": 6,
  "display_mode": "node",
  "background": "soberania:textures/gui/livro/fundo_mundo.png",
  "background_width": 512,

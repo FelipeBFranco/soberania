@@ -21,6 +21,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mana.habilidades.1.title",
    "text": "livro.soberania.mana.habilidades.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.habilidades.2.title",
+   "text": "livro.soberania.mana.habilidades.2.text"
   }
  ],
  "parents": [

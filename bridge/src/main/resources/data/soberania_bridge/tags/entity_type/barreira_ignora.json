@@ -1,0 +1,34 @@
+{
+  "values": [
+    "minecraft:armor_stand",
+    "soberania:npc",
+    {
+      "id": "minecolonies:citizen",
+      "required": false
+    },
+    {
+      "id": "minecolonies:visitor",
+      "required": false
+    },
+    {
+      "id": "minecolonies:mercenary",
+      "required": false
+    },
+    {
+      "id": "minecolonies:cavalry_horse",
+      "required": false
+    },
+    {
+      "id": "dummmmmmy:target_dummy",
+      "required": false
+    },
+    {
+      "id": "tensura:training_dummy",
+      "required": false
+    },
+    {
+      "id": "iceandfire:stone_statue",
+      "required": false
+    }
+  ]
+}

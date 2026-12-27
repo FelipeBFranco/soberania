@@ -1,0 +1,217 @@
+titulo = "Companheiros"
+grupo = "pilares"
+icone = "minecraft:bone"
+ordem = 61
+prefixo = "57"
+era = 1
+modo = "flexible"
+laterais = "texto"
+
+# Ramo opcional inteiro. Precisa do mod soberania_companheiros 0.3.0 ou mais novo.
+# Onde cada bicho nasce e os detalhes do Okami NÃO ficam aqui: estão só no topo de tools/gerar_livro.py (NASCIMENTO e OKAMI_*).
+
+[[q]]
+nome = "conhecer"
+ramo = "Primeiro bicho"
+titulo = "Alguém para andar junto"
+sub = "E que não reclame do salário"
+texto = [
+  "Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo.",
+  "",
+  "São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten.",
+  "",
+  "&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r",
+]
+tarefas = ["marcar Sei o que levar no bolso"]
+premios = ["xp 15", "item minecraft:bone 6", "item minecraft:cod 6"]
+forma = "gear"
+opcional = true
+
+[[q]]
+nome = "domar"
+ramo = "Primeiro bicho"
+titulo = "Insista"
+sub = "Ele está pensando no assunto"
+texto = [
+  "Clique nele com a comida certa. Cada tentativa gasta uma, e costuma dar certo em &eumas três&r. O Arcanine é mais difícil: uma em quatro.",
+  "",
+  "Aceitou, ele senta. &eClique&r com a mão vazia para levantar ou sentar. Comida cura, &ecorante&r pinta a coleira, e dois da mesma espécie dão filhote.",
+  "",
+  "&7Dica: companheiro não é súdito. Ele não trabalha na colônia, e não adianta explicar.&r",
+]
+depende = ["conhecer"]
+tarefas = ["marcar Tenho um companheiro"]
+premios = ["xp 25", "item minecraft:red_dye 2"]
+icone = "minecraft:cooked_beef"
+opcional = true
+
+[[q]]
+nome = "sela"
+ramo = "Montarias"
+titulo = "Sela e pulo"
+sub = "Segure firme, solte no ar"
+texto = [
+  "Lycanroc, Arcanine e Ninetales aceitam &bsela&r. Com ela, clique para montar; &eagachado&r, o clique faz sentar. A &etesoura&r devolve a sela.",
+  "",
+  "Segure o &epulo&r e solte para saltar. Eles sobem um bloco andando, sofrem metade do dano de queda e nadam com a cabeça para fora.",
+]
+depende = ["domar"]
+tarefas = ["item minecraft:saddle"]
+premios = ["xp 30", "item minecraft:shears"]
+icone = "minecraft:saddle"
+sem_receita = "baús de masmorra, pesca e troca"
+opcional = true
+
+[[q]]
+nome = "lycanroc"
+ramo = "Montarias"
+titulo = "Lycanroc"
+sub = "Pula primeiro, olha depois"
+texto = [
+  "O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca.",
+  "",
+  "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/lycanroc | Domar um Lycanroc"]
+premios = ["xp 45", "item minecraft:bone 8"]
+icone = "soberania_companheiros:ovo_de_lycanroc"
+opcional = true
+
+[[q]]
+nome = "arcanine"
+ramo = "Montarias"
+titulo = "Arcanine"
+sub = "Quatro patas e nenhuma pressa de morrer"
+texto = [
+  "O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro.",
+  "",
+  "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/arcanine | Domar um Arcanine"]
+premios = ["xp 60", "item minecraft:cooked_beef 8"]
+icone = "soberania_companheiros:ovo_de_arcanine"
+opcional = true
+
+[[q]]
+nome = "ninetales"
+ramo = "Montarias"
+titulo = "Ninetales"
+sub = "Nove caudas, nenhum freio"
+texto = [
+  "O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo.",
+  "",
+  "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/ninetales | Domar um Ninetales"]
+premios = ["xp 45", "item minecraft:cooked_chicken 8"]
+icone = "soberania_companheiros:ovo_de_ninetales"
+opcional = true
+
+[[q]]
+nome = "espeon"
+ramo = "Companhia"
+titulo = "Espeon"
+sub = "Julga você em silêncio"
+texto = [
+  "Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo.",
+  "",
+  "Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/espeon | Domar um Espeon"]
+premios = ["xp 45", "item minecraft:cod 8"]
+icone = "soberania_companheiros:ovo_de_espeon"
+opcional = true
+
+[[q]]
+nome = "umbreon"
+ramo = "Companhia"
+titulo = "Umbreon"
+sub = "O abajur mais bonito do reino"
+texto = [
+  "Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia.",
+  "",
+  "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/umbreon | Domar um Umbreon"]
+premios = ["xp 45", "item minecraft:glowstone_dust 8"]
+icone = "soberania_companheiros:ovo_de_umbreon"
+opcional = true
+
+[[q]]
+nome = "litten"
+ramo = "Companhia"
+titulo = "Litten"
+sub = "Pequeno, preto e sempre com razão"
+texto = [
+  "Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa.",
+  "",
+  "Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
+]
+depende = ["domar"]
+tarefas = ["avanco soberania:companheiros/litten | Domar um Litten"]
+premios = ["xp 45", "item minecraft:salmon 8"]
+icone = "soberania_companheiros:ovo_de_litten"
+opcional = true
+
+[[q]]
+nome = "okami_preparo"
+ramo = "Okami"
+titulo = "O templo no céu"
+sub = "Limpe os pés antes de entrar"
+texto = [
+  "O &6Okami&r não anda solto. Ele dorme num &btemplo&r no &bAether&r, e só acorda no altar. É um chefe, com luta longa e em fases.",
+  "",
+  "É uma luta &edifícil de verdade&r. Vá com a sua melhor arma e armadura, comida, poções e, se puder, amigos. Depois atravesse o portal e procure o templo.",
+  "",
+  "&7Dica: o caminho e o altar estão no Livro da Soberania, em Companheiros, Okami.&r",
+]
+depende = ["conhecer", "era_2_ferro:alem_aether"]
+tarefas = ["dimensao aether:the_aether", "marcar Achei o templo"]
+premios = ["xp 60", "item minecraft:golden_carrot 16"]
+icone = "minecraft:sunflower"
+era = 2
+opcional = true
+
+[[q]]
+nome = "okami_vencer"
+ramo = "Okami"
+titulo = "&6Vencer o Okami&r"
+sub = "O sol também cai"
+texto = [
+  "Acorde-o no &baltar&r e lute. Ele tem bastante vida, e a luta muda conforme ela desce: repare no que ele faz antes de cada golpe.",
+  "",
+  "A vitória é o que abre a porta para domesticá-lo. Osso nenhum resolve isso.",
+]
+depende = ["okami_preparo"]
+tarefas = ["avanco soberania_companheiros:vencer_okami | Vencer o Okami"]
+premios = ["xp 150", "trouxa"]
+icone = "minecraft:blaze_powder"
+forma = "hexagon"
+tamanho = 1.4
+era = 2
+opcional = true
+
+[[q]]
+nome = "okami_amigo"
+ramo = "Okami"
+titulo = "&6O guardião&r"
+sub = "Ele escolheu você, depois de perder"
+texto = [
+  "Só quem &evenceu&r o Okami pode &bdomesticá-lo&r. O modo está no Livro da Soberania, em Companheiros, Domesticar o Okami.",
+  "",
+  "Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe.",
+  "",
+  "&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r",
+]
+depende = ["okami_vencer"]
+tarefas = ["avanco soberania:companheiros/okami | Domesticar o Okami"]
+premios = ["xp 100", "item minecraft:golden_apple 2"]
+icone = "soberania_companheiros:ovo_de_okami"
+forma = "gear"
+era = 2
+opcional = true

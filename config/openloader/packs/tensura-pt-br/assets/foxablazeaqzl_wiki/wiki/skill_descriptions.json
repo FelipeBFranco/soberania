@@ -1,5 +1,5 @@
 {
-  "entry_count": 296,
+  "entry_count": 297,
   "entries": [
     {
       "id": "darkness_transform",
@@ -4799,6 +4799,22 @@
         "en_us": "Um ritual misterioso que inverte a lei do dia e da noite, fazendo o sagrado e o demoníaco trocarem de lugar.\n\nAquisição:\nDomine Reversor + possua Inversão Dia-Noite (perderá Inversão Dia-Noite).\n\nAtiva:\n[Pressionar]: Converte Alinhamento Majin em Alinhamento Sagrado, ou Alinhamento Sagrado em Alinhamento Majin.\n\nRecarga: 600 segundos."
       },
       "ability_type": "misc_magic"
+    },
+    {
+      "id": "domador_das_sombras",
+      "source": "soberania",
+      "namespaces": [
+        "soberania"
+      ],
+      "name": {
+        "zh_cn": "Domador das Sombras",
+        "en_us": "Domador das Sombras"
+      },
+      "description": {
+        "zh_cn": "Toda criatura que você mata deixa a sombra para trás, e ela passa a lutar por você.\n\nPassiva\n[Passiva] Colheita de Sombras: Cada criatura morta entra na Legião das Sombras, de qualquer mod, com a aparência, a força e as habilidades que tinha. Da mesma criatura fica guardada a mais forte.\n\n[Passiva] Espaços da Legião: 5 espaços para escolher quem luta por você. São 7 com a Maestria e 10 depois de despertar. A mesma criatura pode ocupar vários espaços, mas só cabe um chefe por vez.\n\n[Passiva] Escudo de Sombras: Metade do dano sofrido é dividida entre as sombras dos espaços, estejam em campo ou não. A que morre assim fica presa por uma hora ou mais, junto com o espaço dela.\n\nAtiva\n[Ativa - Pressionar] Invocar Todas: Todas as sombras prontas saem de uma vez. Cada uma custa Magículas, conforme a força.\n\n[Ativa - Pressionar] Invocar a Escolhida: Só a sombra do espaço escolhido sai.\n\n[Ativa - Pressionar] Recolher: As sombras em campo voltam para você.\n\n[Agachado - Pressionar] Legião das Sombras: Abre a tela para escolher quem fica em cada espaço.\n\nAs sombras seguem você e só atacam quem você ataca, ou quem ataca você ou elas. A que cai em combate volta em 1 a 10 minutos. A Maestria deixa todas até 50% mais fortes.",
+        "en_us": "Toda criatura que você mata deixa a sombra para trás, e ela passa a lutar por você.\n\nPassiva\n[Passiva] Colheita de Sombras: Cada criatura morta entra na Legião das Sombras, de qualquer mod, com a aparência, a força e as habilidades que tinha. Da mesma criatura fica guardada a mais forte.\n\n[Passiva] Espaços da Legião: 5 espaços para escolher quem luta por você. São 7 com a Maestria e 10 depois de despertar. A mesma criatura pode ocupar vários espaços, mas só cabe um chefe por vez.\n\n[Passiva] Escudo de Sombras: Metade do dano sofrido é dividida entre as sombras dos espaços, estejam em campo ou não. A que morre assim fica presa por uma hora ou mais, junto com o espaço dela.\n\nAtiva\n[Ativa - Pressionar] Invocar Todas: Todas as sombras prontas saem de uma vez. Cada uma custa Magículas, conforme a força.\n\n[Ativa - Pressionar] Invocar a Escolhida: Só a sombra do espaço escolhido sai.\n\n[Ativa - Pressionar] Recolher: As sombras em campo voltam para você.\n\n[Agachado - Pressionar] Legião das Sombras: Abre a tela para escolher quem fica em cada espaço.\n\nAs sombras seguem você e só atacam quem você ataca, ou quem ataca você ou elas. A que cai em combate volta em 1 a 10 minutos. A Maestria deixa todas até 50% mais fortes."
+      },
+      "ability_type": "unique"
     }
   ],
   "ability_type_labels": {
@@ -4852,13 +4868,13 @@
     "intrinsic": 58,
     "common": 16,
     "extra": 80,
-    "unique": 110,
+    "unique": 111,
     "ultimate": 25,
     "battlewill_art": 1,
     "aspectual_magic": 1,
     "spiritual_magic": 1,
     "misc_magic": 2,
     "unknown": 0,
-    "total": 294
+    "total": 295
   }
 }

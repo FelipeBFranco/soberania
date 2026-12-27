@@ -33,6 +33,26 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Destinos** (`destination/`): busca de estruturas em fatias de 12 ms por tick, para não travar o servidor, com mapa marcado e ponto no Xaero.
 - **Guilda** (`compat/GuildCompat`): o quadro do Tensura: Guild abre pelos nossos moradores; os contratos são os de `data/soberania/guild_tasks`.
 
+### Barreira do reino (`capital/barrier/`)
+- Quatro paredes em volta da planta da capital, do fundo do mundo ao céu, 8 blocos para fora da muralha. Só existe no mundo principal e com a capital
+  de pé; cidade antiga usa o próprio tamanho. Config em `soberania_bridge-common.toml`: `barreira.ligada`, `barreira.folga`, `barreira.efeitos`.
+- **Quem encosta e é maligno é vaporizado**: trava, brilha em roxo, desfaz-se dos pés para cima em roxo e dourado e some em 2 segundos. É retirado do
+  mundo, não morto: sem saque, XP, EP nem crédito, sem slime se dividindo nem segunda fase de chefe. Disparo de maligno que venha de fora apaga na
+  parede, pelo caminho inteiro que fez no tick e antes de acertar alguém atrás dela, mesmo que o dono já tenha sumido; e dano de maligno lá fora não alcança quem está dentro. Sem ninguém a 72 blocos, ou com 24 se desfazendo, a criatura some sem espetáculo.
+- **Quem é maligno** (`MalignRule`, com o que `BarrierJudge` lê de cada mod): tudo que o jogo marca como inimigo; categoria de monstro que não seja
+  neutra; e a tag `soberania_bridge:barreira_vaporiza`. Neutra ou bicho só quando chega atacando gente. Quase tudo do Tensura é "monstro" neutro,
+  por isso goblin e lagarto em paz passam e os da lista `tensura:hostile_monster` não.
+- **Quem nunca é**: jogador, morador, colono, guarda e a tag `soberania_bridge:barreira_ignora`; e o que tem jogador no fim da linha de donos
+  (`Masters`: domado, nomeado, súdito, invocado, sombra do Domador), mesmo com o dono fora do jogo, ou está com um jogador montado.
+- **Nascimento**: hostil não nasce dentro, nem por gerador. O que alguém põe de propósito (ovo, comando) aparece e é vaporizado meio segundo depois,
+  tempo para uma invocação receber dono.
+- **Invasão do MineColonies**: o invasor vaporizado conta como abatido, senão a invasão o traria de volta para o mesmo lugar.
+- **Custo**: nada varre o mundo. A criatura entra na vigia ao nascer ou mudar de seção perto da parede (24 blocos), e só as vigiadas têm a posição
+  comparada a cada tick; dono e alvo só são consultados quando ela entra. Há uma única passada geral, quando a barreira sobe ou muda de lugar.
+- **Comando** (nível 2, também pelo console): `/soberania barreira estado`; `testar <tipo>` leva a criatura até a parede e conta o que houve,
+  `testar <tipo> dentro` a põe do lado de dentro e `testar <tipo> meu` a dá para você antes; `flecha`, `flecha rapida` (3 blocos por tick),
+  `flecha orfa` (o esqueleto some antes) e `disparo <tipo>` (projétil de qualquer mod) atiram de fora numa vaca logo atrás da parede; `julgar <quem>` explica o veredito.
+
 ### Nações, emissários e moedas
 - **Simulação** (`nations/core/`): Java puro, um passo por dia do jogo, sem criatura nem chunk. `tools/nacoes/simular.sh` roda centenas de mundos
   fora do jogo para conferir o equilíbrio. Fica salva em `data/soberania_nacoes.dat`.
@@ -50,6 +70,20 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - Não há sincronização própria de quem tem a roda: o ManasCore já manda as habilidades de um jogador a todos que o veem.
 - `compat/AdaptabilityWatch` só lê os números que a habilidade guarda no jogador, e só é ligado se o mod existir. As texturas são de `arte/gerar_roda.py`.
 - Teste: `/soberania roda` e `/soberania roda forte` (nível 2) mostram o giro sem mexer na habilidade.
+
+### Domador das Sombras (habilidade única)
+- Habilidade única de verdade do Tensura, `soberania:domador_das_sombras`, no sorteio de habilidades iniciais (`config/tensura/reincarnation_config.toml`).
+- **Coleção:** toda criatura morta pelo portador entra na Legião das Sombras, de qualquer mod, com aparência, atributos, EP e habilidades. Fica de fora quem está na tag `soberania_bridge:sombra_recusada`, clones e invocados do Tensura. Da mesma criatura fica a mais forte. Cada jogador tem um arquivo próprio nos dados do mundo.
+- **Espaços:** 5, 7 com a habilidade dominada, 10 com o despertar. Um chefe por vez.
+- **Teclas:** Alt troca entre invocar todas, invocar a escolhida e recolher. Agachado, a tecla abre a tela.
+- **Em campo:** segue o dono e só luta com quem ele fere, ou com quem fere ele ou as sombras, na hora e por 30 s desde o último golpe. Se foi uma criatura de alguém, quem a mandou também conta. Não quebra blocos, não deixa itens, XP nem EP, não é domada nem vira vassalo. Volta para a sombra quando o dono sai, morre ou troca de dimensão.
+- **Amigos:** nenhuma sombra fere, mira, empurra ou envenena o portador, as outras sombras, o time e os aliados do FTB Teams, o grupo da guilda, os moradores de colônias amigas, nem animais, súditos e sombras de qualquer um deles. Um golpe sem querer entre amigos não vira briga. `ShadowTies` diz de quem é cada coisa, inclusive flechas, explosões e o que a sombra faz sem assinar.
+- **Guilda:** o "[Free Guild]" do nome é do Tensura: Guild e é uma guilda só, a mesma para todos que se registram; por isso não conta como aliança. Conta o grupo criado dentro dela.
+- **Na tela** (`client/LegionPanel`): peça única colada na borda direita, no meio da altura. Abre quando algo acontece e se recolhe depois de 7 s. Desce só o que precisar para não cobrir minimapa, efeitos e placar, e encosta na ficha de análise do Tensura enquanto ela está aberta. A textura sai de `arte/gerar_lateral.py`; `gradlew runLegionPanelPreview` desenha tudo sem abrir o jogo.
+- **Escudo:** metade do dano do portador é dividida entre as sombras dos espaços. A que morre assim fica presa por uma hora ou mais, junto com o espaço; a que cai em combate volta em 60 a 600 s. O tempo só corre com o portador no jogo.
+- **As contas** ficam em `ShadowRules`, sem nada do Minecraft, e `gradlew check` as confere.
+- **Sons:** quatro (`sombra.surgir`, `sombra.surgir_todas`, `sombra.voltar` e `sombra.morta`), próprios, montados por `arte/montar_sons_da_sombra.py` a partir de gravações CC0 do OpenGameArt. A origem está em `sounds/sombra/ORIGEM.md`, que vai no jar.
+- **Para testar** (permissão 2, serve no console): `/soberania sombras <jogador> dar | tirar | estado | colecao | colecionar <tipo> | espaco <n> <tipo ou vazio> | escolher <n> | invocar [n] | recolher [n] | zerar | dano <valor> | matar <n> | maestria <valor> | abrir | prova | relacao <quem> | aliado <quem> | paz`. `prova` testa sozinho as regras de combate, com duas sombras em campo; `relacao` explica de quem é uma criatura; `aliado` finge que ela é de alguém do grupo.
 
 ### Vários jogadores
 - **Loja** (`npc/SoberaniaNpc`): cada cliente ganha um balcão próprio, sem fila.

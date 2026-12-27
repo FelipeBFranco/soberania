@@ -15,6 +15,7 @@ Liga o **Tensura: Reincarnated** ao **MineColonies**: o monstro que você nomeou
 - **Monstro mais forte, cidadão melhor.** Aptidões, vida e dano saem do EP, da raça e das habilidades.
 - **Ficha do vassalo.** Use o Selo num cidadão vassalo para ver nome, raça, classe, EP e habilidades no chat. O Selo não é gasto.
 - **Trégua.** Os guardas da colônia não atacam súditos do Tensura que pertencem a membros dela.
+- **Domador das Sombras.** Habilidade única do Tensura: cada criatura que você mata vira sombra, e você invoca as que escolher para lutar ao seu lado.
 
 ## Requisitos
 
@@ -40,5 +41,7 @@ StartupEvents.registry('item', event => {
 Depois, crie a receita que quiser.
 
 ---
+
+Sons do Domador das Sombras: montados a partir de gravações em domínio público (CC0) do OpenGameArt, [CC0 Deep Monster Roar](https://opengameart.org/content/cc0-deep-monster-roar) e [Horror Hit Soundpack 1](https://opengameart.org/content/horror-hit-soundpack-1).
 
 Licença: GPL-3.0-only. [Código-fonte e aviso de problemas](https://github.com/FelipeBFranco/soberania/tree/main/bridge)

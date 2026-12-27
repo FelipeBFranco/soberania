@@ -1,0 +1,34 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.domar.nome",
+ "description": "livro.soberania.companheiros.domar.desc",
+ "icon": {
+  "item": "minecraft:cooked_beef"
+ },
+ "x": 1,
+ "y": 0,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 2,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.domar.0.title",
+   "text": "livro.soberania.companheiros.domar.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.domar.1.title",
+   "text": "livro.soberania.companheiros.domar.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/bichos",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

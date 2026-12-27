@@ -29,7 +29,7 @@ public final class DharmaWheels {
     static final ModelLayerLocation MODEL =
         new ModelLayerLocation(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "roda_do_dharma"), "main");
 
-    private static final ResourceLocation TEXTURE = texture("roda_do_dharma");
+    static final ResourceLocation TEXTURE = texture("roda_do_dharma");
     private static final ResourceLocation FLASH = texture("clarao_da_roda");
     private static final SoundEvent TURN_SOUND = sound("gira");
     /** Louder than 1 only means heard from farther. */

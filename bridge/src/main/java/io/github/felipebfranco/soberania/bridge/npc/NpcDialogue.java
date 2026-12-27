@@ -45,7 +45,9 @@ public final class NpcDialogue {
             player.displayClientMessage(Component.literal("Esta pessoa não tem nada a dizer (" + npc.npcId() + ")."), true);
             return;
         }
-        showNode(player, npc, definition, NpcDefinition.START);
+        NpcDefinition.Node start = definition.dialogue().get(NpcDefinition.START);
+        if (start != null && npc.hasSayings()) show(player, npc, new NpcDefinition.Node(Sayings.tell(player, definition.sayings()), start.options()));
+        else showNode(player, npc, definition, NpcDefinition.START);
     }
 
     public static void forget(UUID player) {
@@ -67,7 +69,7 @@ public final class NpcDialogue {
     public static void showChoices(ServerPlayer player, SoberaniaNpc npc, String text, List<Choice> choices) {
         List<Choice> shown = choices.isEmpty() ? List.of(BYE) : choices;
         TALKS.put(player.getUUID(), new Talk(npc.getId(), shown));
-        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), npc.getName().getString(),
+        PacketDistributor.sendToPlayer(player, new DialoguePayload(npc.getId(), NpcTexts.name(npc.getName()),
             text.replace("{player}", player.getGameProfile().getName()), shown.stream().map(Choice::text).toList()));
     }
 

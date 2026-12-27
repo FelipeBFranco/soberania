@@ -3,6 +3,8 @@ package io.github.felipebfranco.soberania.bridge.client;
 import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
 import com.mojang.blaze3d.vertex.PoseStack;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import net.minecraft.client.Minecraft;
+import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.LivingEntity;
@@ -11,9 +13,12 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.event.RenderLivingEvent;
 import net.neoforged.neoforge.client.event.RenderPlayerEvent;
 import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
+import net.neoforged.neoforge.event.entity.player.AttackEntityEvent;
+import net.neoforged.neoforge.event.tick.EntityTickEvent;
 
 @EventBusSubscriber(modid = SoberaniaBridge.MOD_ID, value = Dist.CLIENT)
 public final class ClientEvents {
@@ -61,12 +66,32 @@ public final class ClientEvents {
         ClientVassals.clear();
         ClientWaypoints.clear();
         DharmaWheels.clear();
+        ClientLegion.clear();
+        ShadowScenes.clear();
     }
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
         ClientWaypoints.flush();
         DharmaWheels.tick();
+        ClientLegion.tick();
+        ShadowScenes.tick();
+    }
+
+    /** Motes of mana off the emperor's weapon. */
+    @SubscribeEvent
+    public static void onEntityTick(EntityTickEvent.Post event) {
+        if (event.getEntity() instanceof SoberaniaNpc npc && npc.level().isClientSide && npc.isEnthroned()) EmperorModel.DISASSEMBLER.shed(npc);
+    }
+
+    @SubscribeEvent
+    public static void onAttack(AttackEntityEvent event) {
+        if (event.getEntity().level().isClientSide() && event.getEntity() == Minecraft.getInstance().player) LegionHud.stir();
+    }
+
+    @SubscribeEvent
+    public static void onRenderLevel(RenderLevelStageEvent event) {
+        if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_ENTITIES) ShadowScenes.draw(event);
     }
 
     @SubscribeEvent

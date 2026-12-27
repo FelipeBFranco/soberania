@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.litten.nome",
+ "description": "livro.soberania.companheiros.litten.desc",
+ "icon": {
+  "item": "minecraft:fire_charge"
+ },
+ "x": 3,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 10,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:litten",
+   "name": "livro.soberania.companheiros.litten.0.name",
+   "text": "livro.soberania.companheiros.litten.0.text",
+   "scale": 0.62
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/umbreon",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

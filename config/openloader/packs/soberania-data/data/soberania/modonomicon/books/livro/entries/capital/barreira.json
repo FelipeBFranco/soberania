@@ -1,0 +1,39 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.barreira.nome",
+ "description": "livro.soberania.capital.barreira.desc",
+ "icon": {
+  "item": "minecraft:amethyst_cluster"
+ },
+ "x": 5,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.barreira.0.title",
+   "text": "livro.soberania.capital.barreira.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.barreira.1.title",
+   "text": "livro.soberania.capital.barreira.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.barreira.2.title",
+   "text": "livro.soberania.capital.barreira.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/guardas",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

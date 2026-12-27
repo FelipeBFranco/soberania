@@ -1,0 +1,39 @@
+{
+ "category": "reino",
+ "name": "livro.soberania.reino.vigia.nome",
+ "description": "livro.soberania.reino.vigia.desc",
+ "icon": {
+  "item": "minecolonies:clipboard"
+ },
+ "x": -1,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.vigia.0.title",
+   "text": "livro.soberania.reino.vigia.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.vigia.1.title",
+   "text": "livro.soberania.reino.vigia.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.reino.vigia.2.title",
+   "text": "livro.soberania.reino.vigia.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "reino/colonia",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

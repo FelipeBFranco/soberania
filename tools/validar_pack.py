@@ -1,11 +1,14 @@
 """Pega arquivo quebrado antes de entrar na main (roda em todo pull request). Uso: python -I tools/validar_pack.py
 
-Confere: índice do packwiz em dia, JSON e TOML válidos, mods sem repetição, sintaxe do KubeJS, quests iguais à fonte, nada de sonda de teste nem jar no repositório.
+Confere: índice do packwiz em dia, JSON e TOML válidos, mods sem repetição, sintaxe do KubeJS, quests iguais à fonte, nada de sonda de teste nem jar no repositório,
+mods próprios coerentes, código deles fora do índice e o crédito dos modelos do Cobblemon onde tem que estar.
 """
 import glob, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 sys.stdout.reconfigure(encoding='utf-8')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.dont_write_bytecode = True
+import mods_proprios
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-erros = []
+erros, avisos = mods_proprios.conferir_fonte(), []
 rastreados = [f for f in subprocess.run(['git', 'ls-files', '-z'], capture_output=True, check=True).stdout.decode('utf-8').split('\0') if f and os.path.exists(f)]
 sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
 
@@ -25,6 +28,10 @@ for f, h in indice.items():
     elif f not in rastreados: erros.append(f'index.toml: {f} está no índice mas fora do git')
     elif sha(f) != h: erros.append(f'index.toml: {f} mudou; rode packwiz refresh')
 erros += [f'{f}: fora do índice; rode packwiz refresh' for f in rastreados if f.startswith(('config/', 'kubejs/', 'mods/')) and f not in indice]
+
+for m in mods_proprios.MODS:
+    if n := sum(f.startswith(m + '/') for f in indice): erros.append(f'index.toml: {n} arquivos de {m}/ iriam para os jogadores; ponha {m}/ no .packwizignore')
+    e, a = mods_proprios.conferir_entrada(m); erros += e; avisos += a
 
 jars = {}
 for f in glob.glob('mods/*.pw.toml'):
@@ -51,6 +58,6 @@ for f in glob.glob('config/ftbquests/quests/chapters/*.snbt'):
     for a in set(re.findall(r'advancement: "soberania:([^"]+)"', t)):
         if not os.path.exists(f'config/openloader/packs/soberania-data/data/soberania/advancement/{a}.json'): erros.append(f'{f}: avanço soberania:{a} não existe')
 
-print(*(f'ERRO  {e}' for e in erros), sep='\n')
+print(*(f'aviso: {a}' for a in avisos), *(f'ERRO  {e}' for e in erros), sep='\n')
 print(f'{len(rastreados)} arquivos, {len(indice)} no índice, {len(jars)} mods: ' + (f'{len(erros)} erro(s)' if erros else 'tudo certo'))
 sys.exit(bool(erros))

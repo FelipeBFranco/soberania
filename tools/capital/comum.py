@@ -1,5 +1,5 @@
-"""Peças comuns: NBT, estado de bloco, rotação, blueprint do Structurize, .schem (Sponge v2) e PNG. Só stdlib."""
-import gzip, struct, zipfile, zlib
+"""Peças comuns: NBT, estado de bloco, rotação, .schem (Sponge v2), caminhada, luz e física. Só stdlib."""
+import gzip, os, struct, zlib
 
 # ---------- NBT ----------
 def ler_nbt(d):
@@ -72,6 +72,7 @@ def girar_estado(s, r):
     n, p = partir(s); q = dict(p)
     if p.get('facing') in HOR: q['facing'] = HOR[(HOR.index(p['facing']) + r) % 4]
     if r % 2 and p.get('axis') in ('x', 'z'): q['axis'] = 'z' if p['axis'] == 'x' else 'x'
+    if r % 2 and p.get('x') in ('true', 'false') and p.get('z') in ('true', 'false'): q['x'], q['z'] = p['z'], p['x']   # viga metálica do Create
     if 'rotation' in p: q['rotation'] = str((int(p['rotation']) + 4 * r) % 16)
     if all(h in p for h in HOR):
         for i, h in enumerate(HOR): q[HOR[(i + r) % 4]] = p[h]
@@ -82,40 +83,6 @@ def girar_estado(s, r):
 def girar_pos(x, z, X, Z, r):
     for _ in range(r % 4): x, z, X, Z = Z - 1 - z, x, Z, X
     return x, z
-
-# ---------- blueprint ----------
-class Planta:
-    """Volume de blocos: b[(x,y,z)] = estado, te[(x,y,z)] = dict do block entity."""
-    def __init__(s, X, Y, Z): s.X, s.Y, s.Z, s.b, s.te, s.ancora, s.tags = X, Y, Z, {}, {}, (0, 0, 0), {}
-    def girada(s, r):
-        r %= 4
-        n = Planta(*((s.X, s.Y, s.Z) if r % 2 == 0 else (s.Z, s.Y, s.X)))
-        f = lambda c: (lambda q: (q[0], c[1], q[1]))(girar_pos(c[0], c[2], s.X, s.Z, r))
-        n.b = {f(c): girar_estado(v, r) for c, v in s.b.items()}
-        n.te = {f(c): v for c, v in s.te.items()}
-        n.ancora = f(s.ancora); n.tags = {f(c): v for c, v in s.tags.items()}
-        return n
-_zips = {}
-def ler_blueprint(jar, caminho):
-    if jar not in _zips: _zips[jar] = zipfile.ZipFile(jar)
-    d = ler_nbt(_zips[jar].read('blueprints/minecolonies/%s.blueprint' % caminho))
-    X, Y, Z = d['size_x'], d['size_y'], d['size_z']; pl = Planta(X, Y, Z)
-    pal = [juntar(q['Name'], q.get('Properties', {})) for q in d['palette']]
-    ids = []
-    for v in d['blocks']: ids += [(v >> 16) & 65535, v & 65535]
-    i = 0
-    for y in range(Y):
-        for z in range(Z):
-            for x in range(X):
-                pl.b[x, y, z] = pal[ids[i]]; i += 1
-    a = d.get('optional_data', {}).get('structurize', {}).get('primary_offset', {})
-    pl.ancora = (a.get('x', 0), a.get('y', 0), a.get('z', 0))
-    for t in d['tile_entities']:
-        if 'x' not in t: continue
-        c = (t['x'], t['y'], t['z']); pl.te[c] = t
-        for m in t.get('blueprintDataProvider', {}).get('posTagMap', []):
-            q = m['tagPos']; pl.tags[c[0] + q['x'], c[1] + q['y'], c[2] + q['z']] = [g['tagName'] for g in m['tagNameList']]
-    return pl
 
 # ---------- .schem ----------
 def gravar_schem(arq, X, Y, Z, blocos, bes):
@@ -143,10 +110,6 @@ def ler_schem(arq):
     return d, X, Y, Z, out
 
 # ---------- PNG ----------
-def gravar_png(arq, L, A, rgb):
-    linhas = b''.join(b'\0' + bytes(rgb[y * L * 3:(y + 1) * L * 3]) for y in range(A))
-    ch = lambda t, c: struct.pack('>I', len(c)) + t + c + struct.pack('>I', zlib.crc32(t + c))
-    open(arq, 'wb').write(b'\x89PNG\r\n\x1a\n' + ch(b'IHDR', struct.pack('>IIBBBBB', L, A, 8, 2, 0, 0, 0)) + ch(b'IDAT', zlib.compress(linhas, 6)) + ch(b'IEND', b''))
 def ler_png(d):
     """PNG 8 bits (ou paleta/cinza de 1 a 8 bits), sem entrelaçar -> (L, A, lista de (r,g,b,a))."""
     p = 8; idat = b''; plte = b''; trns = b''
@@ -182,30 +145,35 @@ def ler_png(d):
     return L, A, out
 
 # ---------- andar ----------
-_PASSA = ('air', 'torch', 'sign', 'banner', 'carpet', 'pressure_plate', 'button', 'lever', 'vine', 'ladder', 'rail', 'redstone_wire', 'tripwire', 'light', 'sapling', 'short_grass', 'tall_grass', 'fern',
-          'tulip', 'poppy', 'dandelion', 'orchid', 'allium', 'bluet', 'daisy', 'cornflower', 'lily_of_the_valley', 'rose_bush', 'rose', 'peony', 'lilac', 'sunflower', 'wheat', 'carrots', 'potatoes', 'beetroots', 'dead_bush', 'sugar_cane',
-          'stem', 'roots', 'red_mushroom', 'brown_mushroom', 'blocksubstitution', 'structure_void', 'fence_gate', 'gate_iron', 'gate_wood', 'marcador', 'glow_lichen', 'nether_wart', 'fungus', 'coral_fan', 'hanging', 'crop', 'fire')
-_NAO = ('block', 'planks', 'mushroom_block', 'mushroom_stem', 'potted', 'slab', 'stairs', '_log', '_wood', 'sea_lantern', 'fireworks', 'campfire', 'melon_stem_', 'trapdoor', 'lantern', 'terracotta', 'concrete')
+_FLORES = ('tulip', 'poppy', 'dandelion', 'orchid', 'allium', 'azure_bluet', 'daisy', 'cornflower', 'lily_of_the_valley', 'rose_bush', 'peony', 'lilac', 'sunflower', 'sapling')
+_PASSA = {'air', 'cave_air', 'light', 'marcador', 'structure_void', 'blocksubstitution', 'fire', 'soul_fire', 'short_grass', 'tall_grass', 'fern', 'large_fern', 'dead_bush', 'sugar_cane', 'vine', 'rail', 'powered_rail', 'lever',
+          'redstone_wire', 'tripwire', 'glow_lichen', 'moss_carpet', 'red_mushroom', 'brown_mushroom', 'wheat', 'carrots', 'potatoes', 'beetroots', 'small_amethyst_bud'}
+_FIM = ('_torch', '_carpet', '_pressure_plate', '_button', '_sign', '_banner', 'ladder', '_door', '_sapling', '_roots', '_rail')
+_ALTO = ('chain', 'end_rod', 'lightning_rod', 'amethyst_cluster', 'flower_pot', 'brewing_stand', 'azalea_bush', 'campfire', 'soul_campfire')
 _ap = {}
+def nome_curto(s): return s.split('[')[0].split(':')[-1]
 def apoio(s):
-    """None = dá para atravessar; número = altura do topo em que se pisa (0..1.5) dentro da célula."""
+    """None = dá para atravessar; número = altura do topo em que se pisa (0..1.5) dentro da célula; 9 = nem pisar."""
     if s is None: return None
     if s in _ap: return _ap[s]
     n, p = partir(s); n = n.split(':')[1]; r = 1.0
-    if n in ('air', 'cave_air', 'blocksubstitution', 'marcador', 'moss_carpet', 'fire', 'light') or 'fence_gate' in n: r = None
-    elif 'trapdoor' in n or n == 'panel': r = None if p.get('open') == 'true' and 'trapdoor' in n else 1.0 if p.get('half') == 'top' or p.get('open') == 'true' else None
-    elif n.endswith('door') or n == 'fancy_door': r = None
-    elif 'water' in n and 'cauldron' not in n or n == 'lava' or n == 'powder_snow': r = 9.0
-    elif any(k in n for k in _PASSA) and not any(k in n for k in _NAO): r = None
-    elif 'stairs' in n: r = 1.0
+    if 'trapdoor' in n: r = None if p.get('open') == 'true' or p.get('half') != 'top' else 1.0
+    elif n.startswith('potted_') or n == 'flower_pot' or n in _ALTO or 'candle' in n or 'lantern' in n and n != 'sea_lantern' and 'jack' not in n: r = 9.0 if 'campfire' in n else 1.5
+    elif n in _PASSA or n == 'torch' or n.endswith(_FIM) or n.endswith('fence_gate') or any(n == f or n.endswith('_' + f) for f in _FLORES): r = None
+    elif n in ('water', 'lava', 'powder_snow'): r = 9.0
     elif 'slab' in n: r = .5 if p.get('type') == 'bottom' else 1.0
+    elif n.endswith('_seat'): r = .5
     elif n == 'snow': r = None if p.get('layers') == '1' else 1.0
-    elif 'fence' in n or n.endswith('_wall') or n == 'vanilla_wall_compat': r = 1.5
+    elif n.endswith('_fence') or n.endswith('_wall') or n == 'vanilla_wall_compat': r = 1.5
     elif n.endswith('_bed'): r = .56
-    elif n == 'campfire' or n == 'soul_campfire': r = 9.0
-    elif 'candle' in n or 'potted' in n or n == 'flower_pot' or 'lantern' in n and n != 'sea_lantern' and 'jack' not in n: r = 1.5
     _ap[s] = r
     return r
+_VAZADO = ('glass', 'pane', 'bars', 'window', 'grate', 'leaves', 'ice', 'trapdoor', 'door', 'girder', 'scaffolding', 'cauldron', 'chest', 'bell', 'anvil', 'hopper', 'azalea', 'lectern', 'composter', 'skull', 'cake')
+def cubo_cheio(s):
+    """Cubo inteiro: segura placa e cerca do lado."""
+    if s is None: return False
+    n = nome_curto(s)
+    return apoio(s) == 1.0 and not any(k in n for k in ('stairs', 'slab', 'pane', 'bars', 'trapdoor', 'girder', 'cauldron', 'chest', 'bell', 'anvil', 'hopper', 'azalea', 'lectern', 'composter', 'skull', 'cake', 'farmland', 'dirt_path'))
 def caminhar(estado, inicios, dentro, limite=10 ** 7):
     """Busca em largura a pé: anda 1 bloco, sobe até 1, desce até 3, portas abertas. estado(x,y,z) -> bloco. Devolve {celula dos pés: (distância, anterior)}."""
     livre = lambda x, y, z: apoio(estado(x, y, z)) is None
@@ -235,28 +203,25 @@ def caminhar(estado, inicios, dentro, limite=10 ** 7):
     return vis
 
 # ---------- luz de bloco ----------
-_LUZ = {'lantern': 15, 'glowstone': 15, 'sea_lantern': 15, 'shroomlight': 15, 'jack_o_lantern': 15, 'torch': 14, 'wall_torch': 14, 'soul_torch': 10, 'soul_wall_torch': 10, 'soul_lantern': 10,
-        'end_rod': 14, 'redstone_lamp': 0, 'magma_block': 3, 'fire': 15, 'lava': 15, 'brewing_stand': 1, 'glow_lichen': 7, 'ochre_froglight': 15, 'verdant_froglight': 15, 'pearlescent_froglight': 15}
+_LUZ = {l.split()[0]: int(l.split()[1]) for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'luzes.txt'), encoding='utf-8') if l.strip() and l[0] != '#'}
 _cl = {}
 def luz_emitida(s):
     if s in _cl: return _cl[s]
-    n, p = partir(s); n = n.split(':')[1]; r = _LUZ.get(n, 0)
-    if n == 'light': r = int(p.get('level', 15))
-    elif n == 'campfire': r = 15 if p.get('lit') == 'true' else 0
-    elif n == 'soul_campfire': r = 10 if p.get('lit') == 'true' else 0
-    elif n in ('redstone_torch', 'redstone_wall_torch'): r = 7 if p.get('lit', 'true') == 'true' else 0
+    n, p = partir(s); r = _LUZ.get(n, 0)
+    if n == 'minecraft:light': r = int(p.get('level', 15))
     elif 'candle' in n and p.get('lit') == 'true': r = 3 * int(p.get('candles', 1))
+    elif p.get('lit') == 'false': r = 0
     _cl[s] = r
     return r
 _co = {}
 def custo_luz(s):
-    """Quanto a luz perde ao entrar no bloco; 99 = opaco. Escada, laje e enxaimel contam como opacos (pior caso)."""
+    """Quanto a luz perde ao entrar no bloco; 99 = opaco. Escada e laje contam como opacas (pior caso)."""
     if s is None: return 1
     if s in _co: return _co[s]
-    n, p = partir(s); n = n.split(':')[1]; a = apoio(s)
+    n = nome_curto(s); a = apoio(s)
     if a is None or a in (1.5, .56): r = 1
-    elif 'leaves' in n or n == 'water' or 'ice' in n: r = 2
-    elif any(k in n for k in ('glass', 'pane', 'iron_bars', 'trapdoor', 'cauldron', 'chain', 'ladder', 'campfire', 'lectern', 'chest', 'bell', 'brewing', 'grindstone', 'anvil', 'hopper', 'cobweb', 'lightning_rod', 'end_rod', 'barreldeco', 'cake', 'skull', 'composter', 'panel')): r = 1
+    elif 'leaves' in n or n == 'water' or n.endswith('ice'): r = 2
+    elif n != 'tinted_glass' and any(k in n for k in _VAZADO): r = 1
     else: r = 99
     _co[s] = r
     return r
@@ -279,10 +244,8 @@ def piso_de_monstro(s):
     """O topo do bloco sustenta o nascimento de um monstro?"""
     if s in _cn: return _cn[s]
     n, p = partir(s); n = n.split(':')[1]
-    if apoio(s) != 1.0 or any(k in n for k in ('glass', 'pane', 'leaves', 'iron_bars', 'cauldron', 'chain', 'hopper', 'brewing', 'lectern', 'chest', 'bell', 'rod', 'cobweb', 'cake', 'anvil', 'grindstone', 'skull', 'composter', 'ladder', 'trapdoor', 'panel')) and n != 'glass': r = False
-    elif 'glass' in n: r = False
-    elif 'slab' in n or 'stairs' in n: r = p.get('type') in ('top', 'double') or p.get('half') == 'top'
-    else: r = luz_emitida(s) < 14
+    if 'slab' in n or 'stairs' in n: r = p.get('type') in ('top', 'double') or p.get('half') == 'top'
+    else: r = apoio(s) == 1.0 and not any(k in n for k in _VAZADO) and luz_emitida(s) < 14
     _cn[s] = r
     return r
 def lugares_de_monstro(grade, limites):
@@ -295,7 +258,7 @@ def lugares_de_monstro(grade, limites):
 TERRA = ('grass_block', 'dirt', 'coarse_dirt', 'podzol', 'moss_block', 'farmland', 'rooted_dirt', 'mud', 'mycelium')
 _FLOR = ('short_grass', 'tall_grass', 'fern', 'large_fern', 'tulip', 'poppy', 'dandelion', 'orchid', 'allium', 'bluet', 'daisy', 'cornflower', 'lily_of_the_valley', 'rose_bush', 'peony', 'lilac', 'sunflower', 'sapling', 'azalea')
 OPOSTO = {'north': (0, 1), 'south': (0, -1), 'east': (-1, 0), 'west': (1, 0)}   # onde está o bloco em que a peça de parede se prende
-CAI = ('sand', 'red_sand', 'gravel', 'anvil', 'chipped_anvil', 'damaged_anvil')
+CAI = ('sand', 'red_sand', 'gravel', 'anvil', 'chipped_anvil', 'damaged_anvil', 'pointed_dripstone')
 def solto(grade, c):
     """Motivo pelo qual o bloco em c se soltaria ao receber atualização, ou None."""
     s = grade[c]; n, p = partir(s); n = n.split(':')[1]; x, y, z = c
@@ -306,8 +269,11 @@ def solto(grade, c):
     if n in ('torch', 'redstone_torch', 'soul_torch', 'candle', 'cake') or n.endswith('_candle') or n.endswith('pressure_plate') or 'rail' == n or n.endswith('_sign') and 'rotation' in p and 'hanging' not in n: return None if tem((x, y - 1, z)) else 'sem chão'
     if n.endswith('lantern') and 'hanging' in p: return None if tem((x, y + (1 if p['hanging'] == 'true' else -1), z)) else 'sem apoio'
     if n.endswith('carpet') and 'floating' not in n: return None if base else 'sem chão'
+    if n == 'amethyst_cluster':
+        d = {'up': (0, -1, 0), 'down': (0, 1, 0), 'north': (0, 0, 1), 'south': (0, 0, -1), 'east': (-1, 0, 0), 'west': (1, 0, 0)}[p['facing']]
+        return None if cubo_cheio(grade.get((x + d[0], y + d[1], z + d[2]))) else 'sem apoio'
     if n == 'lily_pad': return None if nb == 'water' else 'sem água'
-    if 'wall_torch' in n or n.endswith('wall_banner') or n.endswith('wall_sign') and 'hanging' not in n or n == 'ladder' or n.endswith('button') and p.get('face') == 'wall' or n == 'lever' and p.get('face') == 'wall':
+    if 'wall_torch' in n or n.endswith('wall_banner') or n.endswith('wall_sign') and 'hanging' not in n or n.endswith('ladder') or n.endswith('button') and p.get('face') == 'wall' or n == 'lever' and p.get('face') == 'wall':
         d = OPOSTO[p['facing']]
         return None if tem((x + d[0], y, z + d[1])) else 'sem parede'
     if n in ('lever',) or n.endswith('button'): return None if tem((x, y + (1 if p.get('face') == 'ceiling' else -1), z)) else 'sem apoio'
@@ -336,3 +302,13 @@ def vazamentos(grade):
             for q in ((x + 1, y, z), (x - 1, y, z), (x, y, z + 1), (x, y, z - 1), (x, y - 1, z)):
                 v = grade.get(q)
                 if v is None or apoio(v) is None and 'sign' not in v and 'door' not in v: yield (x, y, z), q; break
+def ilhas(grade, soltos_ok):
+    """Grupos de blocos que não se ligam ao chão (encostando por face ou aresta) e não estão na lista dos que flutuam de propósito."""
+    viz = [(a, b, c) for a in (-1, 0, 1) for b in (-1, 0, 1) for c in (-1, 0, 1) if 0 < abs(a) + abs(b) + abs(c) < 3]
+    visto = {c for c in grade if c[1] <= 6}; fila = list(visto)
+    while fila:
+        x, y, z = fila.pop()
+        for a, b, c in viz:
+            q = (x + a, y + b, z + c)
+            if q in grade and q not in visto: visto.add(q); fila.append(q)
+    return [c for c, s in grade.items() if c not in visto and c not in soltos_ok and not s.startswith('minecraft:light[')], sum(c not in visto for c in soltos_ok if c in grade)

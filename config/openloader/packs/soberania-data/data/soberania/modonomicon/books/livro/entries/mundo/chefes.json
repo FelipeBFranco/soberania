@@ -16,6 +16,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mundo.chefes.0.title",
    "text": "livro.soberania.mundo.chefes.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mundo.chefes.1.title",
+   "text": "livro.soberania.mundo.chefes.1.text"
   }
  ],
  "parents": [

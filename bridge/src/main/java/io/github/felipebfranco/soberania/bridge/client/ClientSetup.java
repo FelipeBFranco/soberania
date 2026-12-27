@@ -25,6 +25,7 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onRegisterLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
         event.registerLayerDefinition(DharmaWheels.MODEL, DharmaWheelModel::createLayer);
+        EmperorModel.register(event);
     }
 
     /** Also runs again when the resources are reloaded. */
@@ -40,6 +41,7 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
         event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "adaptation"), DharmaWheels::drawHud);
+        event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "legion"), LegionHud::draw);
     }
 
     /** The coin is drawn in grey and takes the color of its nation. */

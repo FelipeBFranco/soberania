@@ -1,0 +1,45 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.coroa.nome",
+ "description": "livro.soberania.coroa.coroa.desc",
+ "icon": {
+  "item": "soberania:coroa_de_ferro_e_mana"
+ },
+ "x": 3,
+ "y": -1,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:coroa_de_ferro_e_mana"
+   },
+   "title": "livro.soberania.coroa.coroa.0.title",
+   "text": "livro.soberania.coroa.coroa.0.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:regalia_do_reino"
+   },
+   "title": "livro.soberania.coroa.coroa.1.title",
+   "text": "livro.soberania.coroa.coroa.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.coroa.2.title",
+   "text": "livro.soberania.coroa.coroa.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/coracao",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

@@ -3121,6 +3121,15 @@
   }
  },
  "capital": {
+  "barreira": {
+   "n": 14,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Vi a barreira": 1
+   }
+  },
   "cambio": {
    "n": 3,
    "p": {
@@ -3168,6 +3177,16 @@
     "marcar Fui apresentado à corte": 1
    }
   },
+  "engrenagem": {
+   "n": 15,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Olhei para cima": 1,
+    "marcar Passei pela Engrenagem": 2
+   }
+  },
   "estandarte": {
    "n": 10,
    "p": {
@@ -3204,6 +3223,15 @@
    },
    "t": {
     "marcar Escolhi o meu governo": 1
+   }
+  },
+  "guarda": {
+   "n": 13,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Cumprimentei um guarda": 1
    }
   },
   "mapas": {
@@ -3294,6 +3322,131 @@
    },
    "t": {
     "marcar Decorei a escada": 1
+   }
+  }
+ },
+ "companheiros": {
+  "arcanine": {
+   "n": 5,
+   "p": {
+    "item minecraft:cooked_beef": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/arcanine": 1
+   }
+  },
+  "conhecer": {
+   "n": 1,
+   "p": {
+    "item minecraft:bone": 2,
+    "item minecraft:cod": 3,
+    "xp": 1
+   },
+   "t": {
+    "marcar Sei o que levar no bolso": 1
+   }
+  },
+  "domar": {
+   "n": 2,
+   "p": {
+    "item minecraft:red_dye": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Tenho um companheiro": 1
+   }
+  },
+  "espeon": {
+   "n": 7,
+   "p": {
+    "item minecraft:cod": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/espeon": 1
+   }
+  },
+  "litten": {
+   "n": 9,
+   "p": {
+    "item minecraft:salmon": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/litten": 1
+   }
+  },
+  "lycanroc": {
+   "n": 4,
+   "p": {
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/lycanroc": 1
+   }
+  },
+  "ninetales": {
+   "n": 6,
+   "p": {
+    "item minecraft:cooked_chicken": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/ninetales": 1
+   }
+  },
+  "okami_amigo": {
+   "n": 12,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/okami": 1
+   }
+  },
+  "okami_preparo": {
+   "n": 10,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "dimensao aether:the_aether": 1,
+    "marcar Achei o templo": 2
+   }
+  },
+  "okami_vencer": {
+   "n": 11,
+   "p": {
+    "trouxa": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania_companheiros:vencer_okami": 2,
+    "marcar Venci o Okami": 1
+   }
+  },
+  "sela": {
+   "n": 3,
+   "p": {
+    "item minecraft:shears": 2,
+    "xp": 1
+   },
+   "t": {
+    "item minecraft:saddle": 1
+   }
+  },
+  "umbreon": {
+   "n": 8,
+   "p": {
+    "item minecraft:glowstone_dust": 2,
+    "xp": 1
+   },
+   "t": {
+    "avanco soberania:companheiros/umbreon": 1
    }
   }
  },
@@ -7855,6 +8008,16 @@
     "marcar Abri uma árvore de receitas": 1
    }
   },
+  "baus_proximos": {
+   "n": 28,
+   "p": {
+    "item minecraft:chest": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Guardei tudo sem abrir um baú": 1
+   }
+  },
   "colono_parado": {
    "n": 23,
    "p": {
@@ -8002,6 +8165,24 @@
     "marcar Peguei os meus prêmios": 1
    }
   },
+  "receita_trocada": {
+   "n": 30,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Sei onde está a lista": 1
+   }
+  },
+  "roda_atalhos": {
+   "n": 29,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Abri a roda": 1
+   }
+  },
   "sem_tecla": {
    "n": 9,
    "p": {
@@ -8099,6 +8280,16 @@
    },
    "t": {
     "marcar Ativei um obelisco": 1
+   }
+  },
+  "vigia": {
+   "n": 31,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Li a lista da minha colônia": 1
    }
   }
  },
@@ -8395,6 +8586,97 @@
     "item mekanismgenerators:rotational_complex": 3,
     "item mekanismgenerators:turbine_blade": 2,
     "item mekanismgenerators:turbine_rotor": 1
+   }
+  }
+ },
+ "nacoes_e_reinos": {
+  "bandeiras": {
+   "n": 1,
+   "p": {
+    "item minecraft:paper": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Vi as nações": 1
+   }
+  },
+  "carga": {
+   "n": 3,
+   "p": {
+    "item minecraft:lead": 2,
+    "xp": 1
+   },
+   "t": {
+    "item soberania:moeda_de_nacao": 1
+   }
+  },
+  "cerco": {
+   "n": 7,
+   "p": {
+    "item minecraft:arrow": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar O muro está pronto": 1
+   }
+  },
+  "emissario": {
+   "n": 2,
+   "p": {
+    "item tensura:bronze_coin": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Respondi a um emissário": 1
+   }
+  },
+  "guerra": {
+   "n": 9,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Lutei uma guerra combinada": 1
+   }
+  },
+  "oficial": {
+   "n": 8,
+   "p": {
+    "item minecraft:cake": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Combinamos quem manda em quê": 1
+   }
+  },
+  "posto": {
+   "n": 4,
+   "p": {
+    "item minecraft:bread": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Visitei um posto de fronteira": 1
+   }
+  },
+  "trabalho": {
+   "n": 5,
+   "p": {
+    "item minecraft:arrow": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Terminei um trabalho": 1
+   }
+  },
+  "ultimato": {
+   "n": 6,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Li as quatro saídas": 1
    }
   }
  },
@@ -10599,6 +10881,87 @@
    },
    "t": {
     "item pneumaticcraft:sentry_turret": 1
+   }
+  }
+ },
+ "poderes_raros": {
+  "domador": {
+   "n": 5,
+   "p": {
+    "item minecraft:bone": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade soberania:domador_das_sombras": 1
+   }
+  },
+  "escudo": {
+   "n": 7,
+   "p": {
+    "item minecraft:shield": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Enchi os meus espaços": 1
+   }
+  },
+  "invocar": {
+   "n": 6,
+   "p": {
+    "item tensura:low_quality_magic_crystal": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Invoquei a minha legião": 1
+   }
+  },
+  "quatro_giros": {
+   "n": 3,
+   "p": {
+    "item minecraft:golden_apple": 2,
+    "xp": 1
+   },
+   "t": {
+    "marcar Completei uma adaptação": 1
+   }
+  },
+  "roda": {
+   "n": 2,
+   "p": {
+    "item minecraft:golden_carrot": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensuramoreskills:adaptability": 1
+   }
+  },
+  "roda_dominada": {
+   "n": 4,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade tensuramoreskills:adaptability": 1
+   }
+  },
+  "sete_espacos": {
+   "n": 8,
+   "p": {
+    "item minecraft:experience_bottle": 2,
+    "xp": 1
+   },
+   "t": {
+    "habilidade soberania:domador_das_sombras": 1
+   }
+  },
+  "sorteio": {
+   "n": 1,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Olhei as minhas habilidades": 1
    }
   }
  },

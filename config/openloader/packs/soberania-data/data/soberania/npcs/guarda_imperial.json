@@ -1,0 +1,53 @@
+{
+  "name": "soberania_bridge.npc.guarda_imperial.nome",
+  "skin": "guarda_imperial",
+  "hand": {
+    "id": "soberania:fuzil_arcano",
+    "count": 1
+  },
+  "sayings": [
+    "soberania_bridge.npc.guarda_imperial.fala",
+    "soberania_bridge.npc.guarda_imperial.frase_1",
+    "soberania_bridge.npc.guarda_imperial.frase_2",
+    "soberania_bridge.npc.guarda_imperial.frase_3",
+    "soberania_bridge.npc.guarda_imperial.frase_4",
+    "soberania_bridge.npc.guarda_imperial.frase_5",
+    "soberania_bridge.npc.guarda_imperial.frase_6",
+    "soberania_bridge.npc.guarda_imperial.frase_7",
+    "soberania_bridge.npc.guarda_imperial.frase_8",
+    "soberania_bridge.npc.guarda_imperial.frase_9",
+    "soberania_bridge.npc.guarda_imperial.frase_10",
+    "soberania_bridge.npc.guarda_imperial.frase_11",
+    "soberania_bridge.npc.guarda_imperial.frase_12",
+    "soberania_bridge.npc.guarda_imperial.frase_13",
+    "soberania_bridge.npc.guarda_imperial.frase_14",
+    "soberania_bridge.npc.guarda_imperial.frase_15",
+    "soberania_bridge.npc.guarda_imperial.frase_16",
+    "soberania_bridge.npc.guarda_imperial.frase_17",
+    "soberania_bridge.npc.guarda_imperial.frase_18",
+    "soberania_bridge.npc.guarda_imperial.frase_19",
+    "soberania_bridge.npc.guarda_imperial.frase_20"
+  ],
+  "dialogue": {
+    "start": {
+      "text": "soberania_bridge.npc.guarda_imperial.fala",
+      "options": [
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.onde",
+          "next": "onde"
+        },
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.tchau"
+        }
+      ]
+    },
+    "onde": {
+      "text": "soberania_bridge.npc.guarda_imperial.ordem",
+      "options": [
+        {
+          "text": "soberania_bridge.npc.guarda_imperial.tchau"
+        }
+      ]
+    }
+  }
+}

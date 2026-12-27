@@ -12,9 +12,13 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-/** An NPC described by {@code data/<ns>/npcs/<id>.json}: looks, dialogue and shop. With {@code player}, it wears that player's skin, whatever it is today. */
-public record NpcDefinition(String name, String skin, Optional<String> player, Optional<ItemStack> hand, Map<String, Node> dialogue,
-                            List<Trade> trades, Optional<ResourceLocation> missions) {
+/**
+ * An NPC described by {@code data/<ns>/npcs/<id>.json}: looks, dialogue and shop. With {@code player}, it wears that player's skin, whatever
+ * it is today. With {@code "pose": "trono"} it sits as the emperor does, in armour, on a seat it brings along.
+ * With {@code sayings}, each talk opens with one of them instead of the text of {@code start}, and it may say one aloud: see {@link Sayings}.
+ */
+public record NpcDefinition(String name, String skin, Optional<String> player, Optional<ItemStack> hand, Posture pose, List<String> sayings,
+                            Map<String, Node> dialogue, List<Trade> trades, Optional<ResourceLocation> missions) {
     public static final String START = "start";
 
     public static final Codec<NpcDefinition> CODEC = RecordCodecBuilder.create(i -> i.group(
@@ -22,6 +26,8 @@ public record NpcDefinition(String name, String skin, Optional<String> player, O
         Codec.STRING.fieldOf("skin").forGetter(NpcDefinition::skin),
         Codec.STRING.optionalFieldOf("player").forGetter(NpcDefinition::player),
         ItemStack.CODEC.optionalFieldOf("hand").forGetter(NpcDefinition::hand),
+        Posture.CODEC.optionalFieldOf("pose", Posture.STANDING).forGetter(NpcDefinition::pose),
+        Codec.STRING.listOf().optionalFieldOf("sayings", List.of()).forGetter(NpcDefinition::sayings),
         Codec.unboundedMap(Codec.STRING, Node.CODEC).fieldOf("dialogue").forGetter(NpcDefinition::dialogue),
         Trade.CODEC.listOf().optionalFieldOf("trades", List.of()).forGetter(NpcDefinition::trades),
         ResourceLocation.CODEC.optionalFieldOf("missions").forGetter(NpcDefinition::missions)
@@ -31,6 +37,22 @@ public record NpcDefinition(String name, String skin, Optional<String> player, O
         MerchantOffers offers = new MerchantOffers();
         for (Trade trade : trades) offers.add(trade.toOffer());
         return offers;
+    }
+
+    public enum Posture implements net.minecraft.util.StringRepresentable {
+        STANDING("em_pe"), ENTHRONED("trono");
+
+        static final Codec<Posture> CODEC = net.minecraft.util.StringRepresentable.fromEnum(Posture::values);
+        private final String id;
+
+        Posture(String id) {
+            this.id = id;
+        }
+
+        @Override
+        public String getSerializedName() {
+            return id;
+        }
     }
 
     /** One line of dialogue and what the player may answer. */

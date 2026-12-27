@@ -3,6 +3,8 @@ package io.github.felipebfranco.soberania.bridge;
 import com.mojang.logging.LogUtils;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
+import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierCommand;
+import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierEvents;
 import io.github.felipebfranco.soberania.bridge.colony.ColonyWatch;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
@@ -21,14 +23,24 @@ import io.github.felipebfranco.soberania.bridge.nations.NationRules;
 import io.github.felipebfranco.soberania.bridge.nations.Nations;
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
+import io.github.felipebfranco.soberania.bridge.network.BarrierAreaPayload;
+import io.github.felipebfranco.soberania.bridge.network.BarrierTouchPayload;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
+import io.github.felipebfranco.soberania.bridge.network.LegionPayload;
+import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
+import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
+import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
+import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
 import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinition;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinitions;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
+import io.github.felipebfranco.soberania.bridge.npc.Sayings;
+import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
+import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.IEventBus;
@@ -46,7 +58,7 @@ import org.slf4j.Logger;
 
 /**
  * The Soberania modpack's own mod: vassals (Tensura and MineColonies, ADR-007) the capital with its people and missions,
- * and the nations that live beyond it.
+ * the nations that live beyond it, and the unique skill Shadow Tamer.
  */
 @Mod(SoberaniaBridge.MOD_ID)
 public final class SoberaniaBridge {
@@ -61,8 +73,11 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(VassalEvents.class);
         NeoForge.EVENT_BUS.register(Missions.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
+        NeoForge.EVENT_BUS.register(Sayings.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
+        NeoForge.EVENT_BUS.register(BarrierEvents.class);
+        NeoForge.EVENT_BUS.register(BarrierCommand.class);
         NeoForge.EVENT_BUS.register(Nations.class);
         NeoForge.EVENT_BUS.register(NationCommand.class);
         NeoForge.EVENT_BUS.register(Governments.class);
@@ -70,6 +85,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Caravans.class);
         NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
+        NeoForge.EVENT_BUS.register(ShadowEvents.class);
+        NeoForge.EVENT_BUS.register(ShadowCommand.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
             AdaptabilityWatch.register();
@@ -81,13 +98,20 @@ public final class SoberaniaBridge {
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("4");
+        PayloadRegistrar registrar = event.registrar("5");
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
         registrar.playToClient(GuildTasksPayload.TYPE, GuildTasksPayload.STREAM_CODEC, GuildTasksPayload::handleOnClient);
         registrar.playToClient(WorldView.TYPE, WorldView.STREAM_CODEC, WorldView::handleOnClient);
         registrar.playToClient(AdaptationPayload.TYPE, AdaptationPayload.STREAM_CODEC, AdaptationPayload::handleOnClient);
+        registrar.playToClient(LegionPayload.TYPE, LegionPayload.STREAM_CODEC, LegionPayload::handleOnClient);
+        registrar.playToClient(LegionStatePayload.TYPE, LegionStatePayload.STREAM_CODEC, LegionStatePayload::handleOnClient);
+        registrar.playToClient(LegionRefusalPayload.TYPE, LegionRefusalPayload.STREAM_CODEC, LegionRefusalPayload::handleOnClient);
+        registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
+        registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
+        registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
+        registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }
 

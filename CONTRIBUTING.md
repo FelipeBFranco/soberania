@@ -27,9 +27,15 @@ Versão é **tag**, não branch. A tag sai sempre da `main`, depois do merge.
 
 - `v0.15.0`: versão normal. Conteúdo novo sobe o número do meio; conserto sobe o último (`v0.15.1`).
 - `v0.15.0-beta.1`: algo arriscado, para testar antes. Sai como *pre-release* no GitHub. Aprovada, vira `v0.15.0`.
-- `bridge-v0.3.0`: versão do mod próprio, que fica em `bridge/`.
+- `bridge-v0.3.0` e `companheiros-v0.2.0`: versões dos mods próprios, que ficam em `bridge/` e `companheiros/`. Saem com
+  `sh tools/publicar_mod.sh <bridge|companheiros> "notas"`, antes do pull request que os põe no pack.
 
 Conserto urgente segue o mesmo caminho: `fix/` a partir da `main` e versão nova.
+
+## Arte e som de fora
+
+Só entra o que a licença deixa, sempre com crédito. Os modelos do Cobblemon, em `companheiros/`, são de **uso não comercial**: enquanto estiverem
+aqui, nada no projeto pode render dinheiro. `tools/mods_proprios.py` barra o jar, o zip e as páginas que saírem sem o crédito e a licença.
 
 ## Quem é de fora
 

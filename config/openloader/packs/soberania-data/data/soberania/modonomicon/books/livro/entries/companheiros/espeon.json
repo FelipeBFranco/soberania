@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.espeon.nome",
+ "description": "livro.soberania.companheiros.espeon.desc",
+ "icon": {
+  "item": "minecraft:cod"
+ },
+ "x": -1,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 8,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:espeon",
+   "name": "livro.soberania.companheiros.espeon.0.name",
+   "text": "livro.soberania.companheiros.espeon.0.text",
+   "scale": 0.65
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/bichos",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

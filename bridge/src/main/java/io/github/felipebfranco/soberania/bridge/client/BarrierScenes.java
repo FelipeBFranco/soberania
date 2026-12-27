@@ -16,6 +16,7 @@ import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.FastColor;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
@@ -49,7 +50,7 @@ public final class BarrierScenes {
     /** If the server never takes it away, it goes back to normal. */
     private static final int LET_GO = BarrierTouchPayload.LASTS + 20;
     private static final int MAX = 24, MAX_WAVES = 12;
-    private static final int RING_SIDES = 32;
+    private static final int RING_SIDES = 32, RING_STEPS = 5;
     private static final double IDLE_FROM = 12, IDLE_RADIUS = 6;
     private static final int SOUND_EVERY = 3;
     /** In shades of gray: the purple is all ours. Made by arte/gerar_barreira.py. */
@@ -340,16 +341,24 @@ public final class BarrierScenes {
             }
         }
 
-        /** A band of light, golden in the middle, that fades to purple on both sides. */
+        /**
+         * A band of light, golden in the middle, that fades to purple on both sides. It fades in steps of one colour each: some shader packs, Complementary
+         * among them, paint a whole triangle with the colour of one corner, and a smooth fade would come out as a row of teeth.
+         */
         void ring(VertexConsumer light, double radius, double thick, double strength) {
-            for (int i = 0; i < RING_SIDES; i++) {
-                double a = i * Math.PI * 2 / RING_SIDES, b = (i + 1) * Math.PI * 2 / RING_SIDES;
+            for (int step = 0; step < RING_STEPS; step++) {
+                double middle = (step + 0.5) / RING_STEPS, shine = strength * (1 - middle);
+                if (shine * 255 < 1) continue;
+                int color = FastColor.ARGB32.lerp((float) middle, GOLD, PURPLE) & 0xFFFFFF;
                 for (int way = -1; way <= 1; way += 2) {
-                    double far = Math.max(0, radius + way * thick * 2.5);
-                    corner(light, u + Math.cos(a) * radius, v + Math.sin(a) * radius, GOLD, strength);
-                    corner(light, u + Math.cos(b) * radius, v + Math.sin(b) * radius, GOLD, strength);
-                    corner(light, u + Math.cos(b) * far, v + Math.sin(b) * far, PURPLE, 0);
-                    corner(light, u + Math.cos(a) * far, v + Math.sin(a) * far, PURPLE, 0);
+                    double near = Math.max(0, radius + way * thick * 2.5 * step / RING_STEPS), far = Math.max(0, radius + way * thick * 2.5 * (step + 1) / RING_STEPS);
+                    for (int i = 0; i < RING_SIDES; i++) {
+                        double a = i * Math.PI * 2 / RING_SIDES, b = (i + 1) * Math.PI * 2 / RING_SIDES;
+                        corner(light, u + Math.cos(a) * near, v + Math.sin(a) * near, color, shine);
+                        corner(light, u + Math.cos(b) * near, v + Math.sin(b) * near, color, shine);
+                        corner(light, u + Math.cos(b) * far, v + Math.sin(b) * far, color, shine);
+                        corner(light, u + Math.cos(a) * far, v + Math.sin(a) * far, color, shine);
+                    }
                 }
             }
         }

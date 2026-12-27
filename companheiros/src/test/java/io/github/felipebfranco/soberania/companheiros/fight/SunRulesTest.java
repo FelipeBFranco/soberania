@@ -19,6 +19,7 @@ public final class SunRulesTest {
         fights();
         spawns();
         orbs();
+        pets();
         System.out.println(checks + " contas conferidas");
     }
 
@@ -241,16 +242,31 @@ public final class SunRulesTest {
     }
 
     /** The formula against a draw like the game's. */
+    private static void pets() {
+        same(0, PetRules.growth(5000, 6000, 0.1, 1), "quem ainda não cresceu");
+        same(0.1, PetRules.growth(12000, 6000, 0.1, 1), "dobrou uma vez");
+        same(0.3, PetRules.growth(48000, 6000, 0.1, 1), "dobrou três vezes");
+        same(1, PetRules.growth(1e12, 6000, 0.1, 1), "o limite vale");
+        same(0, PetRules.growth(100, 0, 0.1, 1), "sem EP de nascença não cresce");
+        same(33, PetRules.meal(3, 220), "comida pouca cura 15%");
+        same(16, PetRules.meal(8, 20), "comida boa cura o dobro do que alimenta");
+        same(18000, PetRules.untilMeeting(15, 30, 0), "menor espera");
+        same(36000, PetRules.untilMeeting(30, 15, 1), "maior espera, mesmo com os limites trocados");
+        double hours = 0;
+        for (int i = 0; i < 1000; i++) hours += PetRules.untilMeeting(15, 30, i / 1000.0) / 72000.0;
+        ok(1000 / hours > 2.4 && 1000 / hours < 2.9, "encontros por hora andando: " + 1000 / hours);
+    }
+
     private static void spawns() {
         Random random = new Random(11);
         int oneIn = 4, chunks = 4_000_000, groups = 0;
         for (int i = 0; i < chunks; i++) {
             boolean open = random.nextInt(oneIn) == 0;
-            while (random.nextFloat() < 0.1F) if (random.nextInt(50) < 2 && open) groups++;
+            while (random.nextFloat() < 0.1F) if (random.nextInt(110) < 2 && open) groups++;
         }
-        double want = SunRules.chunksPerGroup(2, 50, oneIn), got = (double) chunks / groups;
+        double want = SunRules.chunksPerGroup(2, 110, oneIn), got = (double) chunks / groups;
         ok(Math.abs(got / want - 1) < 0.05, "um grupo a cada " + want + " chunks, sorteado " + got);
-        System.out.printf("bichos pequenos: 1 grupo a cada %.0f chunks do bioma; montarias: %.0f%n", want, SunRules.chunksPerGroup(2, 50, 8));
+        System.out.printf("bichos pequenos: 1 grupo a cada %.0f chunks do bioma; montarias: %.0f%n", want, SunRules.chunksPerGroup(2, 110, 8));
     }
 
     private static void same(double want, double got, String what) {

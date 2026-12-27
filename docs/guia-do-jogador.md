@@ -340,7 +340,7 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 - **Domar:** clique nele com a comida. Cada tentativa gasta uma. Domado, ele senta. A mesma comida cura e, com dois da mesma espécie, dá filhote.
 - **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.
 - **Montar:** ponha uma sela num adulto. A tesoura tira a sela, e corante pinta a coleira. Segure o pulo para saltar.
-- **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em fases. Só quem o vence pode domesticá-lo. Não solta itens, só a Brasa do Sol de cada um, e dá o dobro da experiência do Ender Dragon. Domado, não tem filhotes.
+- **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em quatro fases, difíceis de verdade: cada golpe tira uma parte da vida que armadura nenhuma segura. Só quem o vence pode domesticá-lo. Não solta itens, só a Brasa do Sol de cada um, e dá o dobro da experiência do Ender Dragon. Domado, não tem filhotes.
   Domado, atira espadas de luz em quem ataca você e abre um escudo no golpe. Ele poupa você, os seus bichos e o seu time, e não protege sentado.
 - **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
 

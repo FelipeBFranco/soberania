@@ -12,9 +12,9 @@ def ir(texto, destino): return f'[{texto}](entry://soberania:livro/{destino})'
 N = '\\\n\\\n'  # parágrafo
 # Onde nascem os companheiros e como é o Okami: textos só aqui. Mudou no mod, troque e gere de novo.
 NASCIMENTO = 'São **raros**: ande bastante pelo bioma certo.' + N + '**Lycanroc:** encostas e morros\\\n**Arcanine:** savana e ermo\\\n**Ninetales:** planície e savana\\\n**Espeon:** flores, bétulas e pântano\\\n**Umbreon:** taiga e planície nevada\\\n**Litten:** selva' + N + 'Os três de montar são os mais difíceis de achar.'
-OKAMI_TEMPLO = 'No **Aether**, procure uma ilha com um templo claro e um grande **disco de sol**. Eles ficam longe uns dos outros: conte com um voo de várias centenas de blocos. No centro da arena está o altar. Um templo, um Okami.'
-OKAMI_ALTAR = 'Ele dorme ao lado do **Altar do Sol**. Clique no altar e ele acorda: chame os amigos antes. Se todos caírem ou fugirem, ele volta a dormir com a vida cheia. Depois de vencido, o altar descansa **30 minutos**.'
-OKAMI_LUTA = 'São **quatro fases**. Laranja no chão machuca, **azul** protege.' + N + '**1.** Investida e varrida de fogo\\\n**2.** Espadas do céu e ondas: pule\\\n**3.** Quebre o escudo antes que exploda\\\n**4.** O disco vira sol: corra para o azul' + N + 'Ele não morre, se rende. Cada um que lutou ganha uma **Brasa do Sol** e muita experiência.'
+OKAMI_TEMPLO = 'Procure no **Aether** uma ilha alta com um portal vermelho e um enorme **disco de sol**. Conte com um voo de várias centenas de blocos: leve um jeito de voar, ou blocos para a ponte.' + N + 'Suba a escadaria até a arena. O altar fica no centro. Um templo, um Okami.'
+OKAMI_ALTAR = 'O Okami dorme ao lado do **Altar do Sol**. Clique no altar e ele acorda: chame os amigos antes.' + N + 'Se todos caírem ou fugirem, ele volta a dormir com a vida cheia. Depois de vencido, o altar descansa **30 minutos**.'
+OKAMI_LUTA = 'São **quatro fases**. Laranja no chão machuca, **azul** protege.' + N + '**1.** Mordida, investida e varrida\\\n**2.** Espadas do céu e ondas: pule\\\n**3.** Quebre o escudo antes que exploda\\\n**4.** O disco vira sol: corra para o azul' + N + 'Quem voa atrai as espadas. Depois de **10 minutos**, o chão queima.'
 OKAMI_DOMAR = 'Clique no Okami vencido com a **sua** Brasa do Sol. Ele aceita sempre, sem osso e sem sorte, e há **um para cada um que lutou**. Perdeu a brasa? Toque o altar. Depois, carne e osso só curam: ele **não tem filhotes**.'
 # capítulo: (id, nome, ícone, [ (id, nome, descrição, ícone, x, y, forma, pais, páginas) ])   forma: 0 quadrado, 1 estrela, 2 redondo; ouro = principal
 LIVRO = [
@@ -209,19 +209,20 @@ LIVRO = [
   ('arcanine', 'Arcanine', 'O mais resistente', 'minecraft:blaze_powder', 4, -2, (0, 0), ['lycanroc'], [
     E('soberania_companheiros:arcanine', 'Arcanine', 'O mais duro na queda: 70 de vida e couro grosso. Come **carne ou osso**; aceita 1 vez em 4.', .5)]),
   ('ninetales', 'Ninetales', 'O mais rápido', 'minecraft:feather', 6, -2, (0, 0), ['arcanine'], [
-    E('soberania_companheiros:ninetales', 'Ninetales', 'Ninguém corre mais. 40 de vida: corra dos problemas. Come **carne ou osso**; aceita 1 vez em 3.', .55)]),
+    E('soberania_companheiros:ninetales', 'Ninetales', 'Ninguém corre mais. 40 de vida: corra dos problemas. Come **carne ou osso**; aceita 1 vez em 3.', .42)]),
   ('espeon', 'Espeon', 'Gosta de peixe', 'minecraft:cod', 0, 2, (0, 0), ['bichos'], [
-    E('soberania_companheiros:espeon', 'Espeon', 'Companhia tranquila, de pelo lilás. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .9)]),
+    E('soberania_companheiros:espeon', 'Espeon', 'Companhia tranquila, de pelo lilás. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .65)]),
   ('umbreon', 'Umbreon', 'Brilha no escuro', 'minecraft:glowstone_dust', 2, 2, (0, 0), ['espeon'], [
-    E('soberania_companheiros:umbreon', 'Umbreon', 'Os anéis dele brilham à noite. 20 de vida. Come **carne ou osso**; aceita 1 vez em 3.', .9)]),
+    E('soberania_companheiros:umbreon', 'Umbreon', 'Os anéis dele brilham à noite. 20 de vida. Come **carne ou osso**; aceita 1 vez em 3.', .65)]),
   ('litten', 'Litten', 'Pequeno e esquentado', 'minecraft:fire_charge', 4, 2, (0, 0), ['umbreon'], [
-    E('soberania_companheiros:litten', 'Litten', 'Um gato de fogo que não queima nada. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .9)]),
+    E('soberania_companheiros:litten', 'Litten', 'Um gato de fogo que não queima nada. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .62)]),
   ('okami', 'Okami', 'O chefe do Aether', 'minecraft:sunflower', -2, 2, (1, 1), ['bichos'], [
     E('soberania_companheiros:okami', 'Okami', 'O lobo do disco de fogo. É um **chefe**: só quem o vence pode ficar com ele.', .5),
-    T('Prepare-se', 'É coisa de **meio de jogo**: não precisa de tudo, mas não vá com ferro.' + N + 'Leve armadura boa, comida, poções e amigos. A luta é longa e tem fases.' + N + 'O caminho até lá está em ' + ir('Outros mundos', 'mundo/dimensoes') + ': portal de pedra luminosa e um balde de água.'),
-    T('O templo', 'Ele tem um templo só dele, no **Aether**.' + N + OKAMI_TEMPLO),
-    T('O altar', 'O Okami dorme até alguém acordá-lo no **altar** do templo.' + N + OKAMI_ALTAR),
-    T('A luta', OKAMI_LUTA)]),
+    T('Prepare-se', 'É uma luta **difícil de verdade**: vá com a sua melhor arma e a sua melhor armadura.' + N + 'Leve comida, poções e amigos. Conte com cinco a dez minutos.' + N + 'O caminho até lá está em ' + ir('Outros mundos', 'mundo/dimensoes') + ': portal de pedra luminosa e um balde de água.'),
+    T('O templo', OKAMI_TEMPLO),
+    T('O altar', OKAMI_ALTAR),
+    T('A luta', OKAMI_LUTA),
+    T('A vitória', 'Cada golpe tira uma parte da sua vida que **armadura nenhuma segura**: desviar vale mais que aguentar.' + N + 'De fora da arena ninguém fere o Okami, e nela não se constrói durante a luta.' + N + 'Ele não morre, se rende. Cada um que lutou ganha uma **Brasa do Sol** e muita experiência.')]),
   ('okami_amigo', 'Domesticar o Okami', 'Depois da vitória', 'minecraft:golden_apple', -2, 4, (1, 0), ['okami'], [
     T('Só para quem venceu', 'Osso não resolve. O Okami só aceita **quem o derrotou**.' + N + OKAMI_DOMAR),
     T('O guardião', 'Domado, ele luta por você: atira **espadas de luz** em quem ataca você e abre um **escudo** na hora do golpe.' + N + 'Não fere você, a sua equipe nem os bichos dela. **Sentado, ele não protege.**' + N + 'Coleira, cura e ordens são como as dos ' + ir('outros', 'companheiros/cuidar') + '.')]),

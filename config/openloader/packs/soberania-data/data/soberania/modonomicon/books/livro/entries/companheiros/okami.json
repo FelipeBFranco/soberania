@@ -38,6 +38,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.companheiros.okami.4.title",
    "text": "livro.soberania.companheiros.okami.4.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami.5.title",
+   "text": "livro.soberania.companheiros.okami.5.text"
   }
  ],
  "parents": [

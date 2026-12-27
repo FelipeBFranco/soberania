@@ -15,6 +15,8 @@
 | `trava` | `e trava`: porta do reino, nunca de graça; `contem trava`: leva uma dentro, só na loja |
 | `origem` | `ancora` (valor posto à mão) ou a receita de onde saiu a conta |
 | `pilha` | tamanho máximo da pilha |
+| `dado` | `sim`: só presta com um componente dentro (magia, arte, encantamento). Dar o id puro entrega um item vazio; os modelos prontos estão em `[especial]` de `baus.toml` |
+| `anao` | quanto os anões do Tensura já pagam por ele; a `loja` nunca fica abaixo disso |
 
 Item barato: junte unidades até o preço dar moeda inteira (trigo a 0,04 vira 64 por 2 ou 3 bronzes). Prêmio de missão: some `valor × quantidade`; sugestão por missão comum: camada 1 de 8 a 30, camada 2 de 40 a 150, camada 3 de 200 a 600, camada 4 de 1.000 a 3.000; marco, três vezes isso.
 

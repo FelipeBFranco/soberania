@@ -122,7 +122,8 @@ public class Sonda {
         Path alvos = DIR.resolve("tabelas.txt"); Set<String> so = Files.exists(alvos) ? new HashSet<>(Files.readAllLines(alvos)) : null;
         ServerLevel n = s.overworld(); var lr = s.reloadableRegistries().get().registryOrThrow(Registries.LOOT_TABLE);
         List<ResourceKey<LootTable>> ks = new ArrayList<>(lr.registryKeySet()); ks.sort(Comparator.comparing(k -> k.location().toString()));
-        int feitas = 0; Random sem = new Random(24);
+        // Um jogador de mentira, sem sorte e no primeiro nível de mundo: o Apotheosis só sorteia para um jogador
+        var quem = net.neoforged.neoforge.common.util.FakePlayerFactory.getMinecraft(n); int feitas = 0; Random sem = new Random(24);
         try (var w = Files.newBufferedWriter(DIR.resolve("simulado.jsonl"))) {
             for (var k : ks) {
                 String id = k.location().toString(); LootTable t = lr.get(k);
@@ -130,7 +131,7 @@ public class Sonda {
                 if (!filtro.isEmpty() && !id.contains(filtro)) continue;
                 var o = new JsonObject(); o.addProperty("id", id); long ini = System.nanoTime();
                 try {
-                    var par = new LootParams.Builder(n).withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(new BlockPos(0, 64, 0))).create(LootContextParamSets.CHEST);
+                    var par = new LootParams.Builder(n).withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(new BlockPos(0, 64, 0))).withParameter(LootContextParams.THIS_ENTITY, quem).create(LootContextParamSets.CHEST);
                     Map<String, Soma> soma = new TreeMap<>(); double[] vals = new double[vezes]; int[] pil = new int[vezes]; Set<String> semValor = new TreeSet<>();
                     for (int r = 0; r < vezes; r++) {
                         Map<String, Integer> neste = new HashMap<>();

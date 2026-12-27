@@ -301,7 +301,7 @@
 "tensura:pouch_c" = 80
 "tensura:pouch_b" = 250
 "tensura:pouch_a" = 700
-"tensura:battlewill_manual" = 200
+"tensura:battlewill_manual" = 80
 "tensura:magic_tome" = 350
 "tensura:unbound_tome" = 150
 "tensura:grimoire_d" = 40
@@ -1039,7 +1039,7 @@
 "evilcraft:mace_of_distortion" = 160
 "astralsorcery:wand" = 20
 "mortal_cultivation:strength_pill" = 80
-"tensuraenigmatic:ring_of_arcane_source" = 1500
+"tensuraenigmatic:ring_of_arcane_source" = 400
 "tensuraenigmatic:mana_ring" = 300
 "aether:golden_parachute" = 2
 "twilightforest:knightmetal_shield" = 70
@@ -1057,3 +1057,32 @@
 "soberania:regalia_dos_mundos" = 0
 "productivelib:upgrade_productivity" = 60
 "productivelib:upgrade_productivity_2" = 200
+
+# O que os anões do Tensura já pagam por unidade, no melhor caso (DwarfProfession do mod). A loja nunca vende abaixo disso.
+[anao]
+"minecraft:raw_iron" = 4
+"minecraft:raw_copper" = 2.5
+"minecraft:raw_gold" = 5
+"tensura:raw_silver" = 2.5
+"tensura:magic_ore" = 62.5
+"tensura:hipokute_grass" = 25
+"tensura:hipokute_flower" = 125
+"minecraft:flint" = 2
+"minecraft:feather" = 1
+"minecraft:oak_log" = 2.5
+"minecraft:leather" = 1
+"minecraft:blaze_rod" = 3
+"minecraft:ghast_tear" = 5
+"minecraft:magma_cream" = 2.5
+"minecraft:phantom_membrane" = 6.3
+"minecraft:rail" = 3
+"minecraft:book" = 4
+"minecraft:enchanted_book" = 25
+"minecraft:saddle" = 16
+"tensura:slime_core" = 2000
+"tensura:giant_ant_carapace" = 4
+"tensura:armorsaurus_scale" = 4.5
+
+# Só prestam com um dado dentro (magia, arte, molde, mapa). Dar o id puro entrega um item vazio.
+[precisa_de_dado]
+itens = "irons_spellbooks:scroll irons_spellbooks:affinity_ring irons_spellbooks:furled_map irons_jewelry:recipe enderio:loot_capacitor tensura:battlewill_manual tensura:magic_tome minecraft:enchanted_book minecraft:potion apotheosis:gem the_bumblezone:honey_compass tensura_skill_books:skill_study_book astralsorcery:rock_crystal"

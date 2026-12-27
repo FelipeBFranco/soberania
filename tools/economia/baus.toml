@@ -1,0 +1,529 @@
+# Recompensa somada aos baús das masmorras. Depois de mudar: python -I gerar_baus.py <pasta economia/ do servidor de teste>
+# Masmorra nova = uma linha em [[lugar]] com faixa (1 a 4), tema e as tabelas de baú (aceita *). A primeira linha que casa vale.
+
+# Faixa: quanto vale cada sorteio, em bronzes, e quantos sorteios. É aqui que se deixa tudo mais farto ou mais magro.
+# tema/minerio/reliquia = sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance do sorteio existir
+[faixa.1]
+nome = "simples"
+tema = [1, 2]
+tema_vale = 8
+minerio = [1, 1]
+minerio_vale = 7
+chance_reliquia = 0.04
+reliquia_vale = 90
+chance_apotheosis = 0.05
+raridades = ["common", "uncommon"]
+[faixa.2]
+nome = "média"
+tema = [2, 2]
+tema_vale = 20
+minerio = [1, 2]
+minerio_vale = 16
+chance_reliquia = 0.10
+reliquia_vale = 130
+chance_apotheosis = 0.10
+raridades = ["uncommon", "rare"]
+[faixa.3]
+nome = "difícil"
+tema = [2, 3]
+tema_vale = 45
+minerio = [2, 2]
+minerio_vale = 32
+chance_reliquia = 0.22
+reliquia_vale = 220
+chance_apotheosis = 0.22
+raridades = ["rare", "epic"]
+[faixa.4]
+nome = "colossal"
+tema = [3, 4]
+tema_vale = 110
+minerio = [2, 3]
+minerio_vale = 75
+chance_reliquia = 0.45
+reliquia_vale = 350
+chance_apotheosis = 0.40
+raridades = ["epic", "mythic"]
+
+# Minérios de todas as masmorras, por faixa (categoria:assunto[:camada] da tabela de valores, ou ids)
+[minerios]
+1 = ["materia:minerio", "materia:minerio bruto"]
+2 = ["materia:minerio", "materia:minerio bruto", "materia:gema", "tensura:minerio magico"]
+3 = ["materia:minerio", "materia:gema", "materia:liga", "materia:metal raro", "tensura:minerio magico", "tensura:metal magico:3"]
+4 = ["materia:gema", "materia:metal raro", "materia:metal supremo", "tensura:metal magico"]
+
+# Relíquias que servem a qualquer lugar; cada tema soma as suas
+[reliquias]
+todas = ["reliquia:artifacts", "reliquia:relics", "reliquia:reliquary"]
+
+# Item que só presta com um dado dentro: aqui está o dado e quanto vale
+[especial.livro_encantado]
+item = "minecraft:book"
+vale = 25
+funcoes = [{function = "minecraft:enchant_with_levels", levels = {type = "minecraft:uniform", min = 15, max = 30}, options = "#minecraft:on_random_loot"}]
+[especial.livro_encantado_forte]
+item = "minecraft:book"
+vale = 70
+funcoes = [{function = "minecraft:enchant_with_levels", levels = {type = "minecraft:uniform", min = 30, max = 50}, options = "#minecraft:on_random_loot"}]
+[especial.pergaminho]
+item = "irons_spellbooks:scroll"
+vale = 35
+funcoes = [{function = "irons_spellbooks:randomize_spell", quality = {type = "minecraft:uniform", min = 0.0, max = 0.6}}]
+[especial.pergaminho_forte]
+item = "irons_spellbooks:scroll"
+vale = 120
+funcoes = [{function = "irons_spellbooks:randomize_spell", quality = {type = "minecraft:uniform", min = 0.6, max = 1.0}}]
+[especial.anel_de_afinidade]
+item = "irons_spellbooks:affinity_ring"
+vale = 350
+funcoes = [{function = "irons_spellbooks:randomize_ring_enhancement"}]
+[especial.molde_de_joia]
+item = "irons_jewelry:recipe"
+vale = 60
+funcoes = [{function = "irons_jewelry:set_held_pattern", patterns = "#irons_jewelry:generic_lootable"}]
+[especial.molde_de_joia_forte]
+item = "irons_jewelry:recipe"
+vale = 160
+funcoes = [{function = "irons_jewelry:set_held_pattern", patterns = "#irons_jewelry:high_quality_lootable"}]
+[especial.cristal_de_rocha]
+item = "astralsorcery:rock_crystal"
+vale = 20
+funcoes = [{function = "astralsorcery:generate_crystal_properties"}]
+[especial.capacitor]
+item = "enderio:loot_capacitor"
+vale = 60
+funcoes = [{function = "enderio:set_loot_capacitor", range = {type = "minecraft:uniform", min = 1.0, max = 4.0}}]
+[especial.manual_de_combate]
+item = "tensura:battlewill_manual"
+vale = 80
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:low_manual_dwarf_trade"}]
+[especial.manual_de_combate_medio]
+item = "tensura:battlewill_manual"
+vale = 160
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:medium_manual_dwarf_trade"}]
+[especial.manual_de_combate_alto]
+item = "tensura:battlewill_manual"
+vale = 400
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:high_manual_dwarf_trade"}]
+[especial.tomo_basico]
+item = "tensura:magic_tome"
+vale = 120
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:low_basic_tome_dwarf_trade"}]
+[especial.tomo_melhorado]
+item = "tensura:magic_tome"
+vale = 250
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:low_upgraded_tome_dwarf_trade"}]
+[especial.tomo_raro]
+item = "tensura:magic_tome"
+vale = 500
+funcoes = [{function = "tensura:apply_skill_data", tag = "tensura:low_rare_tome_dwarf_trade"}]
+[especial.pocao_forca]
+item = "minecraft:potion"
+vale = 8
+funcoes = [{function = "minecraft:set_potion", id = "minecraft:strong_strength"}]
+[especial.pocao_cura]
+item = "minecraft:potion"
+vale = 8
+funcoes = [{function = "minecraft:set_potion", id = "minecraft:strong_healing"}]
+[especial.pocao_regeneracao]
+item = "minecraft:potion"
+vale = 10
+funcoes = [{function = "minecraft:set_potion", id = "minecraft:strong_regeneration"}]
+[especial.pocao_fogo]
+item = "minecraft:potion"
+vale = 7
+funcoes = [{function = "minecraft:set_potion", id = "minecraft:long_fire_resistance"}]
+[especial.pocao_agua]
+item = "minecraft:potion"
+vale = 7
+funcoes = [{function = "minecraft:set_potion", id = "minecraft:long_water_breathing"}]
+
+# Temas. itens = o que o lugar tem de seu; cada grupo tem a mesma chance de sair. reliquias = as que são dali (além das de todo lugar)
+[tema.deserto]
+nome = "deserto e faraós"
+itens = ["minecraft:gold_ingot minecraft:lapis_lazuli minecraft:turtle_scute", "materia:gema", "manual_de_combate livro_encantado livro_encantado_forte", "iceandfire:deathworm_chitin_yellow cataclysm:koboleton_bone iceandfire:manuscript pocao_fogo", "reliquia:apotheosis", "tensura:gold_gear_schematic tensura:kunai_schematic tensura:japanese_sword_schematic tensura:diamond_gear_schematic tensura:web_gun_schematic", "minecraft:golden_apple minecraft:enchanted_golden_apple iceandfire:ambrosia tensura:enchanted_silver_apple"]
+reliquias = ["cataclysm:khopesh cataclysm:vitality_ankh cataclysm:unbreakable_skull cataclysm:athame cataclysm:sticky_gloves", "artifacts:superstitious_hat artifacts:cross_necklace artifacts:lucky_scarf reliquary:mercy_cross reliquary:midas_touchstone"]
+[tema.mago]
+nome = "torre de mago e biblioteca"
+itens = ["pergaminho pergaminho_forte", "magia:ars nouveau", "magia:iron spells", "magia:outras magias", "magia:occultism", "livro_encantado livro_encantado_forte minecraft:experience_bottle", "tomo_basico tomo_melhorado tomo_raro tensura:unbound_tome tensura:grimoire_d tensura:grimoire_c tensura:grimoire_b tensura:grimoire_a", "tensura:low_arcane_potion tensura:medium_arcane_potion tensura:high_arcane_potion"]
+reliquias = ["anel_de_afinidade irons_spellbooks:cooldown_ring irons_spellbooks:cast_time_ring irons_spellbooks:concentration_amulet irons_spellbooks:lurker_ring", "ars_nouveau:amulet_of_mana_regen ars_nouveau:amulet_of_mana_boost ars_nouveau:ring_of_lesser_discount"]
+[tema.mina]
+nome = "mina"
+itens = ["materia:minerio", "materia:minerio bruto", "materia:gema", "tensura:minerio magico", "minecraft:coal minecraft:experience_bottle minecraft:diamond_pickaxe tensura:low_magisteel_pickaxe tensura:high_magisteel_pickaxe tensura:mithril_pickaxe", "capacitor create:brass_ingot immersiveengineering:component_iron immersiveengineering:component_steel", "materia:metal raro"]
+reliquias = ["artifacts:digging_claws artifacts:pickaxe_heater artifacts:night_vision_goggles artifacts:pocket_piston artifacts:obsidian_skull artifacts:lucky_scarf", "twilightforest:ore_magnet"]
+[tema.guerra]
+nome = "forte, torre e acampamento"
+itens = ["arma:tensura", "livro:tensura", "manual_de_combate manual_de_combate_medio manual_de_combate_alto", "minecraft:gunpowder minecraft:diamond_sword minecraft:diamond_chestplate minecraft:diamond_helmet minecraft:totem_of_undying", "pocao:tensura pocao_forca pocao_cura pocao_regeneracao", "materia:liga", "reliquia:apotheosis"]
+reliquias = ["artifacts:power_glove artifacts:feral_claws artifacts:vampiric_glove artifacts:steadfast_spikes artifacts:thorn_pendant artifacts:shock_pendant", "relics:shield_of_retaliation relics:hunting_belt relics:reflective_necklace"]
+[tema.mortos]
+nome = "cripta e masmorra de mortos-vivos"
+itens = ["minecraft:bone minecraft:skeleton_skull minecraft:zombie_head minecraft:wither_skeleton_skull iceandfire:ectoplasm iceandfire:witherbone iceandfire:dread_shard", "magia:runas e reliquias", "pergaminho pergaminho_forte irons_spellbooks:blood_vial irons_spellbooks:arcane_essence irons_spellbooks:blood_rune irons_spellbooks:necronomicon_spell_book", "livro:tensura", "tensura:low_quality_magic_crystal tensura:medium_quality_magic_crystal tensura:high_quality_magic_crystal tensura:daemon_essence", "forbidden_arcanus:soul forbidden_arcanus:enchanted_soul evilcraft:dark_gem evilcraft:dark_power_gem occultism:soul_gem occultism:afrit_essence", "livro_encantado livro_encantado_forte"]
+reliquias = ["artifacts:withered_bracelet artifacts:vampiric_glove artifacts:cross_necklace artifacts:superstitious_hat", "relics:ghostly_mantle relics:sphere_of_self_sacrifice reliquary:angelheart_vial reliquary:phoenix_down"]
+[tema.floresta]
+nome = "mata, templo e crepúsculo"
+itens = ["mundo:twilight", "monstro:tensura", "magia:ars nouveau", "minecraft:emerald rootsclassic:verdant_sprig rootsclassic:dragons_eye rootsclassic:infernal_bulb naturesaura:gold_leaf naturesaura:token_joy naturesaura:token_fear", "pocao:tensura", "comida:iguaria", "livro_encantado irons_spellbooks:nature_rune irons_spellbooks:druidic_spell_book"]
+reliquias = ["artifacts:rooted_boots artifacts:bunny_hoppers artifacts:cloud_in_a_bottle artifacts:kitty_slippers", "relics:leafy_mantle relics:rider_flute relics:jellyfish_necklace twilightforest:charm_of_life_1 twilightforest:charm_of_keeping_1 twilightforest:charm_of_life_2 twilightforest:charm_of_keeping_2"]
+[tema.gelo]
+nome = "neve e gelo"
+itens = ["twilightforest:arctic_fur twilightforest:ice_bomb twilightforest:alpha_yeti_fur twilightforest:ice_sword", "irons_spellbooks:frozen_bone irons_spellbooks:permafrost_shard irons_spellbooks:icy_fang irons_spellbooks:ice_rune irons_spellbooks:ice_staff reliquary:frozen_core iceandfire:dread_shard iceandfire:ice_dragon_blood", "undergarden:froststeel_ingot eternal_starlight:glacite_shard tensura:water_elemental_shard", "pergaminho pergaminho_forte livro_encantado", "materia:gema", "pocao:tensura"]
+reliquias = ["artifacts:snowshoes artifacts:steadfast_spikes artifacts:scarf_of_invisibility reliquary:ice_magus_rod reliquary:glacial_staff"]
+[tema.mar]
+nome = "navio e fundo do mar"
+itens = ["minecraft:prismarine_crystals minecraft:nautilus_shell minecraft:heart_of_the_sea minecraft:sponge minecraft:trident minecraft:conduit", "minecraft:gold_ingot minecraft:emerald minecraft:diamond tensura:silver_ingot", "reliquary:kraken_shell_fragment reliquary:guardian_spike iceandfire:shiny_scales iceandfire:siren_tear iceandfire:hippocampus_fin cataclysm:crystallized_coral_fragments cataclysm:coral_chunk aquaculture:neptunium_ingot", "tensura:water_elemental_shard tensura:charybdis_scale tensura:cooked_charybdis_meat tensura:serpent_scale", "pocao_agua pocao:tensura", "livro_encantado livro_encantado_forte pergaminho", "arma:tensura"]
+reliquias = ["artifacts:snorkel artifacts:flippers artifacts:charm_of_sinking artifacts:aqua_dashers artifacts:golden_hook artifacts:anglers_hat", "reliquary:kraken_shell reliquary:serpent_staff relics:jellyfish_necklace cataclysm:coral_spear cataclysm:coral_bardiche"]
+[tema.nether]
+nome = "Nether"
+itens = ["minecraft:blaze_rod minecraft:magma_cream minecraft:ghast_tear minecraft:nether_wart minecraft:gold_ingot minecraft:quartz", "minecraft:netherite_scrap minecraft:netherite_ingot minecraft:netherite_upgrade_smithing_template silentgear:crimson_iron_ingot silentgear:blaze_gold_ingot", "irons_spellbooks:cinder_essence irons_spellbooks:fire_rune irons_spellbooks:blaze_spell_book reliquary:molten_core pergaminho pergaminho_forte", "tensura:fire_elemental_shard tensura:gehenna_moth_silk tensura:hell_moth_silk tensura:daemon_essence", "pocao_fogo pocao:tensura", "neovitae:ingot_hellforged occultism:iesnium_ingot occultism:raw_iesnium occultism:afrit_essence", "reliquia:apotheosis", "arma:tensura"]
+reliquias = ["artifacts:strider_shoes artifacts:fire_gauntlet artifacts:flame_pendant artifacts:obsidian_skull cataclysm:blazing_grips", "relics:piglin_mask reliquary:infernal_claws reliquary:infernal_chalice reliquary:pyromancer_staff reliquary:salamander_eye"]
+[tema.fim]
+nome = "End"
+itens = ["minecraft:ender_pearl minecraft:shulker_shell minecraft:dragon_breath minecraft:chorus_fruit minecraft:elytra", "draconicevolution:draconium_ingot draconicevolution:awakened_draconium_ingot draconicevolution:small_chaos_frag enderio:end_steel_ingot", "irons_spellbooks:ender_rune irons_spellbooks:dragonskin irons_spellbooks:ender_upgrade_orb irons_spellbooks:dragonskin_spell_book pergaminho_forte", "tensura:space_elemental_shard tensura:dragon_essence tensura:element_core_space tensura:high_quality_magic_crystal", "livro:tensura", "arma:tensura", "livro_encantado_forte", "ae2:singularity enderio:vibrant_alloy_ingot modern_industrialization:iridium_ingot"]
+reliquias = ["artifacts:warp_drive artifacts:helium_flamingo artifacts:cloud_in_a_bottle", "relics:chorus_staff relics:glitchy_mantle relics:midnight_mantle relics:clot_of_time reliquary:ender_staff reliquary:rending_gale"]
+[tema.oficina]
+nome = "fábrica, ninho mecânico e engenheiro"
+itens = ["maquina:create", "maquina:immersive", "maquina:mekanism", "maquina:enderio capacitor", "maquina:pneumatic", "maquina:modern industrialization", "maquina:oritech maquina:powah", "maquina:just dire things", "materia:liga", "maquina:ae2 maquina:refined"]
+reliquias = ["artifacts:pocket_piston artifacts:universal_attractor artifacts:pickaxe_heater relics:springy_boot relics:kinetic_belt relics:roller_skate"]
+[tema.ceu]
+nome = "Aether e ilhas do céu"
+itens = ["mundo:aether:2", "mundo:aether:3", "tensura:wind_elemental_shard tensura:invisible_feather tensura:dragon_peacock_feather tensura:unicorn_horn", "pergaminho pergaminho_forte livro_encantado", "pocao:tensura", "materia:gema"]
+reliquias = ["mundo:aether:3", "artifacts:cloud_in_a_bottle artifacts:helium_flamingo artifacts:bunny_hoppers artifacts:umbrella"]
+[tema.abismo]
+nome = "cidade antiga e profundezas"
+itens = ["mundo:deeper and darker minecraft:echo_shard", "minecraft:experience_bottle livro_encantado_forte livro_encantado", "mundo:undergarden", "pergaminho pergaminho_forte irons_spellbooks:arcane_rune irons_spellbooks:eldritch_manuscript irons_spellbooks:ancient_knowledge_fragment", "livro:tensura", "tensura:medium_quality_magic_crystal tensura:high_quality_magic_crystal tensura:earth_elemental_shard"]
+reliquias = ["artifacts:scarf_of_invisibility artifacts:night_vision_goggles artifacts:warp_drive relics:midnight_mantle reliquary:twilight_cloak"]
+[tema.estrelas]
+nome = "Eternal Starlight"
+itens = ["mundo:eternal starlight", "cristal_de_rocha astralsorcery:resonating_gem astralsorcery:stardust astralsorcery:starmetal_ingot astralsorcery:illumination_powder", "pergaminho pergaminho_forte livro_encantado", "materia:gema"]
+[tema.espaco]
+nome = "Lua, Marte e além"
+itens = ["maquina:espaco", "ad_astra:etrium_ingot ad_astra:calorite_ingot modern_industrialization:titanium_ingot modern_industrialization:iridium_ingot modern_industrialization:tungsten_ingot", "maquina:mekanism maquina:powah", "materia:liga"]
+[tema.colmeia]
+nome = "Bumblezone"
+itens = ["mundo:bumblezone", "recurso infinito:abelhas", "comida:iguaria", "pocao:tensura"]
+[tema.dragao]
+nome = "covil de dragão e de monstro"
+itens = ["monstro:dragao", "monstro:despojo raro", "mundo:criaturas", "monstro:tensura", "materia:gema", "minecraft:gold_ingot tensura:silver_ingot minecraft:diamond"]
+[tema.chefe]
+nome = "tesouro de chefe"
+itens = ["livro:tensura", "arma:tensura", "pocao:tensura", "reliquia:apotheosis", "monstro:chefe", "tomo_basico tomo_melhorado tomo_raro manual_de_combate_medio manual_de_combate_alto", "util:tensura", "livro_encantado_forte pergaminho_forte molde_de_joia_forte", "recurso infinito:mystical agriculture"]
+[tema.goblin]
+nome = "povos do Tensura"
+itens = ["monstro:tensura", "livro:tensura", "pocao:tensura", "arma:tensura", "util:tensura", "manual_de_combate"]
+[tema.despensa]
+nome = "barris e mantimentos"
+so_tema = true
+itens = ["comida:prato", "comida:iguaria", "pocao:tensura:1 pocao_cura pocao_regeneracao", "comida:colheita", "minecraft:ender_pearl minecraft:experience_bottle util:viagem"]
+
+[sementes]
+# O Herbs and Harvest põe 58 sementes, cada uma com 35% de chance, em cada baú do jogo base: 20 espaços de 27.
+# O pack corta esses 2.436 modificadores (filtro no pack.mcmeta) e devolve as sementes por aqui: vila, 3 a 5; masmorra, 1 a 2.
+vila = [3, 5]
+masmorra = [1, 2]
+
+# ---------------------------------------------------------------- onde
+[fora]
+# cofres de provação (repetíveis: virariam fazenda), geradores, vasos, tabelas de bloco, kits, tabelas que outros mods já somam, e o Templo do Okami (frente companheiros)
+tabelas = ["*:blocks/*", "*:entities/*", "*:spawners/*", "*:pots/*", "*:archaeology/*", "*:inject/*", "*:dispensers/*", "*dispenser*", "*spawner*", "*vault_normal*", "*vault_ominous*", "*_vault", "*vault_treasure", "mns:vaults/*", "*:*/vault", "*:*/vault_ominous", "minecraft:chests/trial_chambers/reward*", "*trial_reward*", "*trial_spawner*", "*consumables*", "irons_spellbooks:chests/additional*", "irons_spellbooks:chests/trial_chambers/*", "forbidden_arcanus:*", "minecraft:chests/village*", "minecraft:chests/spawn_bonus_chest", "*:village/*", "*:chests/village/*", "*villages/*", "*:*/village/*", "soberania*:*", "minecraft:empty", "*/empty", "*pot", "*pot_replacement", "lootr:*", "*reward_ominous*", "aether:chests/dungeon/*/*_config"]
+
+[[lugar]]
+faixa = 1
+tema = "despensa"
+tabelas = ["*barrel*", "*_supply", "*supplies", "repurposed_structures:chests/mansions/*_storage", "formationsoverworld:hobbit_hole/*", "minecolonies:chests/supply*", "*food*", "*mess", "*dwarf_farm", "*fisherman", "*mess_hall", "*cask", "*food_storage", "*trough*", "*supply_cache/*", "*:chest/supply_cache", "*large_carts*", "*:cart"]
+menos = ["dungeons_arise:chests/shiraz_palace/*", "dungeons_arise:chests/infested_temple/*", "dungeons_arise:chests/aviary/*"]
+
+# --- Overworld, jogo base e Repurposed
+[[lugar]]
+faixa = 4
+tema = "abismo"
+tabelas = ["minecraft:chests/ancient_city"]
+[[lugar]]
+faixa = 2
+tema = "abismo"
+tabelas = ["minecraft:chests/ancient_city_ice_box", "repurposed_structures:chests/ancient_cities/*box"]
+[[lugar]]
+faixa = 4
+tema = "abismo"
+tabelas = ["repurposed_structures:chests/ancient_cities/*"]
+[[lugar]]
+faixa = 3
+tema = "guerra"
+tabelas = ["minecraft:chests/woodland_mansion", "repurposed_structures:chests/mansions/*"]
+menos = ["*_storage"]
+[[lugar]]
+faixa = 2
+tema = "deserto"
+tabelas = ["minecraft:chests/desert_pyramid", "repurposed_structures:*pyramids/*", "mostructures:*pyramid*", "yungsextras:*desert/ruins", "minecraft:chests/buried_treasure"]
+menos = ["*/end", "*/nether", "*/icy", "*/snowy", "*/jungle", "*/ocean", "*forest*", "*taiga*", "minecraft:chests/buried_treasure"]
+[[lugar]]
+faixa = 2
+tema = "gelo"
+tabelas = ["*pyramids/icy", "*pyramids/snowy", "minecraft:chests/igloo_chest", "repurposed_structures:chests/igloos/*", "repurposed_structures:chests/dungeons/icy", "repurposed_structures:chests/dungeons/snow", "mostructures:*ice_tower*"]
+[[lugar]]
+faixa = 2
+tema = "floresta"
+tabelas = ["minecraft:chests/jungle_temple", "*pyramids/jungle", "*pyramids/*forest*", "*pyramids/*taiga*", "*pyramids/mushroom", "repurposed_structures:chests/temples/taiga", "repurposed_structures:chests/dungeons/jungle", "repurposed_structures:chests/dungeons/mushroom", "repurposed_structures:chests/dungeons/swamp", "repurposed_structures:chests/dungeons/dark_forest", "mostructures:*jungle*", "betterwitchhuts:*", "mowziesmobs:chests/umvuthana_grove_chest"]
+[[lugar]]
+faixa = 3
+tema = "floresta"
+tabelas = ["betterjungletemples:*treasure*", "repurposed_structures:chests/fortresses/*"]
+[[lugar]]
+faixa = 1
+tema = "floresta"
+tabelas = ["betterjungletemples:*campsite*", "structory_towers:toadstool", "mostructures:mushroom", "mostructures:bunny_*", "irons_spellbooks:chests/wheat"]
+[[lugar]]
+faixa = 2
+tema = "mina"
+tabelas = ["minecraft:chests/abandoned_mineshaft", "repurposed_structures:chests/mineshafts/*", "neovitae:*mines/*", "undergarden:*depleted_mine*", "dungeons_arise:chests/mines_treasure_small", "dungeons_arise:chests/mining_*", "dungeons_arise:chests/mushroom_mines/*", "dungeons_arise:chests/scorched_mines/*"]
+menos = ["*_treasure", "*/end", "*/nether", "*/basalt", "*/crimson", "*/soul", "*/warped"]
+[[lugar]]
+faixa = 3
+tema = "mina"
+tabelas = ["dungeons_arise:chests/mines_treasure_*", "dungeons_arise:chests/mining_*treasure", "dungeons_arise:chests/mushroom_mines/*treasure", "dungeons_arise:chests/scorched_mines/*treasure"]
+[[lugar]]
+faixa = 2
+tema = "mortos"
+tabelas = ["minecraft:chests/simple_dungeon", "repurposed_structures:chests/dungeons/*", "betterdungeons:*", "dungeoncrawl:*stage_*", "irons_spellbooks:chests/catacombs/*", "irons_spellbooks:chests/sewer_loot", "betterstrongholds:*crypt*", "iceandfire:chest/graveyard", "iceandfire:chest/mausoleum_chest", "evilcraft:*dungeon*", "neovitae:*simple_dungeon*", "undergarden:*catacombs*", "hexerei:*dark_coven*"]
+menos = ["*/end", "*/nether", "*/ocean", "*/desert", "*/badlands", "*treasure*", "*stage_5", "*stage_4"]
+[[lugar]]
+faixa = 2
+tema = "deserto"
+tabelas = ["repurposed_structures:chests/dungeons/desert", "repurposed_structures:chests/dungeons/badlands", "betterdeserttemples:*", "repurposed_structures:chests/temples/wasteland"]
+menos = ["*pharaoh*"]
+[[lugar]]
+faixa = 3
+tema = "deserto"
+tabelas = ["betterdeserttemples:*pharaoh*", "cataclysm:chests/desert_treasure"]
+[[lugar]]
+faixa = 3
+tema = "mortos"
+tabelas = ["dungeoncrawl:*", "irons_spellbooks:chests/catacombs/hidden_trough_treasure", "neovitae:*standard_dungeon*", "neovitae:*foreman/treasure", "irons_spellbooks:chests/battleground/burial_loot"]
+[[lugar]]
+faixa = 1
+tema = "guerra"
+tabelas = ["minecraft:chests/pillager_outpost", "repurposed_structures:chests/outposts/*", "mostructures:*castle*", "mostructures:*pillager*", "mostructures:*tower*", "structory_towers:*/basic/*", "structory_towers:*basic*", "*illager_campsite*", "*merchant_campsite*", "*bandit_village*", "kaisyn:outpost/common/armory", "artifacts:chests/campsite_chest", "repurposed_structures:chests/ruins/*", "formationsoverworld:stone_tower/*", "formationsoverworld:campsite", "structory:outcast/*", "structory:harvest/*", "structory:ruin/*"]
+menos = ["*/end", "*/nether*", "*/basalt", "*/crimson", "*/soul", "*/warped", "*treasure", "*illager_high"]
+[[lugar]]
+faixa = 2
+tema = "guerra"
+tabelas = ["structory_towers:*top*", "structory:*treasure*", "structory:*illager_high", "minecraft:chests/stronghold_corridor", "minecraft:chests/stronghold_crossing", "betterstrongholds:*", "*bandit_towers/*", "*illager_fort/*", "*keep_kayra/*", "*thornborn_towers/*", "*illager_windmill/*", "*mushroom_village/*", "*greenwood_pub/*", "*heavenly_rider/*", "mostructures:*treasure*", "mss:arena*", "mss:castle*", "mvs:red_tower/*", "mvs:pillager", "apotheosis:chests/chest_valuable", "structory_towers:sword_portal", "repurposed_structures:chests/cities/overworld", "irons_spellbooks:chests/evoker_fort*", "irons_spellbooks:chests/citadel/*", "minecraft:chests/trial_chambers/*", "cataclysm:chests/abandoned", "dungeons_arise:chests/abandoned_temple/*", "dungeons_arise:chests/monastery/*", "mowziesmobs:chests/monastery_chest"]
+menos = ["*treasure", "*library*", "irons_spellbooks:chests/citadel/citadel_*"]
+[[lugar]]
+faixa = 3
+tema = "guerra"
+tabelas = ["structory:*treasure*", "structory_towers:*treasure*", "mostructures:*treasure*", "betterstrongholds:*treasure*", "*bandit_towers/*treasure", "*illager_fort/*treasure", "*keep_kayra/*treasure", "*thornborn_towers/*treasure", "*illager_windmill/*treasure", "*heavenly_rider/*treasure", "*heavenly_conqueror/*", "*heavenly_challenger/*", "*mushroom_village/*treasure", "mvs:red_tower/treasure", "*typhon/*", "*ceryneian_hind/*", "cataclysm:chests/abandoned_treasure", "*kisegi_sanctuary/*", "*infested_temple/*", "*plague_asylum/*"]
+menos = ["*heavenly_challenger_treasure", "*heavenly_conqueror_treasure"]
+[[lugar]]
+faixa = 4
+tema = "guerra"
+tabelas = ["*heavenly_challenger_treasure", "*heavenly_conqueror_treasure", "dungeons_arise:chests/shiraz_palace/*", "dungeons_arise:chests/illager_fortress*"]
+menos = ["*library", "*rooms", "*gardens", "*supply", "*towers"]
+[[lugar]]
+faixa = 3
+tema = "guerra"
+tabelas = ["dungeons_arise:chests/shiraz_palace/*"]
+menos = ["*library"]
+[[lugar]]
+faixa = 3
+tema = "mago"
+tabelas = ["minecraft:chests/stronghold_library", "*shiraz_palace_library", "*keep_kayra_library*", "*grand_library*", "ars_additions:*", "irons_spellbooks:chests/magic_bookshelf_loot", "irons_spellbooks:chests/generic_magic_treasure", "irons_spellbooks:chests/mangrove_hut/hidden*", "irons_spellbooks:chests/pyromancer_tower/fire_ale_trove", "apotheosis:chests/tome_tower", "twilightforest:chests/tower_library"]
+menos = ["*ruined_portal"]
+[[lugar]]
+faixa = 4
+tema = "mago"
+tabelas = ["tensura:chests/*wizard_tower"]
+[[lugar]]
+faixa = 2
+tema = "mago"
+tabelas = ["irons_spellbooks:chests/*", "*library*", "structory:library/*", "formationsoverworld:witch_tower/*", "villagesandpillages:*witch*", "hexerei:*coven*", "tensura:chests/dwarf_magic_trainer", "tensura:chests/dwarf_library", "astralsorcery:*shrine*"]
+menos = ["irons_spellbooks:chests/*ice*", "irons_spellbooks:chests/battleground/*", "*trap", "*nether*", "*/end*", "twilightforest:*", "ars_additions:*", "*bookshelf*"]
+[[lugar]]
+faixa = 1
+tema = "mago"
+tabelas = ["*bookshelf*", "ars_additions:chests/ruined_portal", "structory:library/junk"]
+[[lugar]]
+faixa = 3
+tema = "gelo"
+tabelas = ["irons_spellbooks:chests/ice_spider_den/*", "irons_spellbooks:chests/impaled_icebreaker/*", "irons_spellbooks:chests/mountain_tower/*", "cataclysm:chests/frosted_prison_treasure"]
+[[lugar]]
+faixa = 1
+tema = "mar"
+tabelas = ["minecraft:chests/shipwreck_map", "minecraft:chests/shipwreck_supply", "minecraft:chests/underwater_ruin_small", "formationsoverworld:raft", "mvs:ocean_tower/common", "*lighthouse*", "*fishing_hut*", "structory:outcast/boat/*"]
+[[lugar]]
+faixa = 2
+tema = "mar"
+tabelas = ["minecraft:chests/shipwreck_treasure", "minecraft:chests/buried_treasure", "minecraft:chests/underwater_ruin_big", "*monuments/*", "betteroceanmonuments:*", "repurposed_structures:chests/dungeons/ocean", "repurposed_structures:chests/temples/ocean", "repurposed_structures:*pyramids/ocean", "repurposed_structures:chests/shipwrecks/*", "*illager_corsair/*", "*illager_galley/*", "*undead_pirate_ship/*", "mostructures:*pirate*", "mvs:ocean_tower/*", "supplementaries:*galleon*", "dungeons_arise_seven_seas:*"]
+menos = ["*treasure", "*/end/*", "*/nether*", "*/crimson/*", "*/warped/*", "repurposed_structures:chests/monuments/nether"]
+[[lugar]]
+faixa = 3
+tema = "mar"
+tabelas = ["minecraft:chests/shipwreck_treasure", "minecraft:chests/buried_treasure", "*illager_corsair/*treasure", "*illager_galley/*treasure", "*undead_pirate_ship/*treasure", "cataclysm:chests/acropolis_treasure", "mvs:ocean_tower/treasure", "supplementaries:*galleon/safe", "dungeons_arise_seven_seas:*treasure"]
+[[lugar]]
+faixa = 3
+tema = "oficina"
+tabelas = ["*mechanical_nest/*", "*foundry/*", "*small_blimp/*", "*aviary/*"]
+menos = ["*foundry_treasure"]
+[[lugar]]
+faixa = 4
+tema = "oficina"
+tabelas = ["*foundry_treasure"]
+[[lugar]]
+faixa = 2
+tema = "oficina"
+tabelas = ["immersiveengineering:chests/engineers_house", "actuallyadditions:*engineer_house", "pneumaticcraft:chests/mechanic_house", "railcraft:chests/component_workshop"]
+[[lugar]]
+faixa = 2
+tema = "floresta"
+tabelas = ["dungeons_arise:chests/jungle_tree_house/*", "dungeons_arise:chests/mushroom_house/*", "dungeons_arise:chests/bathhouse/*", "mvs:jungle_tower", "formationsoverworld:large_temple/rich_chest"]
+# --- Nether
+[[lugar]]
+faixa = 3
+tema = "nether"
+tabelas = ["minecraft:chests/nether_bridge", "minecraft:chests/bastion_*", "betterfortresses:*", "repurposed_structures:chests/bastions/*", "*fortress*", "mns:*", "formationsnether:*", "irons_spellbooks:chests/battleground/*", "repurposed_structures:chests/cities/nether", "repurposed_structures:*pyramids/nether", "tensura:chests/hell_ruins", "hellish_trials:chests/*"]
+menos = ["*treasure*", "*hut", "*remnant", "*/campsite", "*/houses", "*empty*", "*/uncommon", "mns:*ravaged", "*scraps", "*tree", "*rib_cage"]
+[[lugar]]
+faixa = 4
+tema = "nether"
+tabelas = ["minecraft:chests/bastion_treasure", "repurposed_structures:chests/bastions/*treasure", "mns:*treasure", "mns:dragon_arena/epic", "hellish_trials:chests/*treasure", "betterfortresses:*treasure*"]
+[[lugar]]
+faixa = 2
+tema = "nether"
+tabelas = ["mns:*", "formationsnether:*", "minecraft:chests/ruined_portal", "repurposed_structures:chests/*/*nether*", "repurposed_structures:chests/*/basalt", "repurposed_structures:chests/*/crimson", "repurposed_structures:chests/*/warped", "repurposed_structures:chests/*/soul", "repurposed_structures:chests/shipwrecks/*", "repurposed_structures:trapped_chests/temples/warped", "neovitae:chests/simple_dungeon/nether"]
+menos = ["*empty*", "*/end/*"]
+# --- End
+[[lugar]]
+faixa = 4
+tema = "fim"
+tabelas = ["minecraft:chests/end_city_treasure", "mes:mega_ship_treasure", "mes:end_rare", "structory_towers:end_tower", "repurposed_structures:chests/shipwrecks/end/treasure"]
+[[lugar]]
+faixa = 3
+tema = "fim"
+tabelas = ["mes:end_*", "mes:mega_ship_crate", "repurposed_structures:*/end", "repurposed_structures:*/end/*", "repurposed_structures:*end_*"]
+# --- povos e chefes do Tensura
+[[lugar]]
+faixa = 1
+tema = "goblin"
+tabelas = ["tensura:chests/*goblin*", "tensura:chests/orc_*", "tensura:chests/lizardman_*", "tensura:chests/spider_nest"]
+menos = ["*throne"]
+[[lugar]]
+faixa = 2
+tema = "goblin"
+tabelas = ["tensura:chests/lizardman_throne", "tensura:chests/dwarf_smithy", "tensura:chests/dwarf_royal_tower", "tensura:chests/dwarf_dojo"]
+[[lugar]]
+faixa = 3
+tema = "chefe"
+tabelas = ["tensura_boss_structure:*boss_structure_loot"]
+[[lugar]]
+faixa = 4
+tema = "chefe"
+tabelas = ["tensura_boss_structure:*rare_boss_loot", "stextras:*charybdis_reward"]
+# --- outras dimensões
+[[lugar]]
+faixa = 2
+tema = "ceu"
+tabelas = ["aether:chests/dungeon/bronze/bronze_dungeon", "aether:chests/dungeon/silver/silver_dungeon", "aether:chests/ruined_portal"]
+[[lugar]]
+faixa = 3
+tema = "ceu"
+tabelas = ["aether:chests/dungeon/bronze/bronze_dungeon_reward"]
+[[lugar]]
+faixa = 4
+tema = "ceu"
+tabelas = ["aether:chests/dungeon/silver/silver_dungeon_reward", "aether:chests/dungeon/gold/gold_dungeon_reward"]
+[[lugar]]
+faixa = 1
+tema = "floresta"
+tabelas = ["twilightforest:hill_1", "twilightforest:hedge_maze", "twilightforest:*well", "twilightforest:chests/hut_junk", "twilightforest:chests/basement", "twilightforest:foundation_basement", "twilightforest:tree_cache", "twilightforest:fallen_trunk_loot", "twilightforest:labyrinth_dead_end", "twilightforest:chests/suspicious_stew", "twilightforest:chests/just_bones"]
+[[lugar]]
+faixa = 2
+tema = "floresta"
+tabelas = ["twilightforest:hill_*", "twilightforest:labyrinth_room", "twilightforest:labyrinth_vault", "twilightforest:graveyard", "twilightforest:stronghold_*", "twilightforest:chests/tower_*", "twilightforest:chests/casket_loot", "twilightforest:darktower_cache", "twilightforest:darktower_key", "twilightforest:troll_garden"]
+[[lugar]]
+faixa = 3
+tema = "floresta"
+tabelas = ["twilightforest:labyrinth_vault_jackpot", "twilightforest:darktower_boss", "twilightforest:troll_vault*"]
+[[lugar]]
+faixa = 3
+tema = "gelo"
+tabelas = ["twilightforest:aurora_*"]
+[[lugar]]
+faixa = 3
+tema = "abismo"
+tabelas = ["deeperdarker:*", "undergarden:*"]
+menos = ["*depleted_mine*", "*crystallized_amber", "*denizen_camp"]
+[[lugar]]
+faixa = 2
+tema = "abismo"
+tabelas = ["undergarden:*denizen_camp", "undergarden:*catacombs", "undergarden:*depleted_mine*"]
+[[lugar]]
+faixa = 3
+tema = "estrelas"
+tabelas = ["eternal_starlight:*golem_forge", "eternal_starlight:*cursed_garden"]
+[[lugar]]
+faixa = 3
+tema = "espaco"
+tabelas = ["ad_astra:*dungeon*", "ad_astra:*temple*"]
+[[lugar]]
+faixa = 1
+tema = "colmeia"
+tabelas = ["the_bumblezone:structures/*"]
+menos = ["*flower*", "*compass*", "*cash_drawer", "*puzzle*", "*sudoku*", "*reward", "*throne*", "*rare", "*hive_temple", "*captain", "*tips", "*_top"]
+[[lugar]]
+faixa = 2
+tema = "colmeia"
+tabelas = ["the_bumblezone:structures/*throne*", "the_bumblezone:structures/*rare", "the_bumblezone:structures/hive_temple", "the_bumblezone:structures/*captain", "the_bumblezone:structures/*tips", "the_bumblezone:structures/*_top", "the_bumblezone:structures/*puzzle_treasure"]
+[[lugar]]
+faixa = 3
+tema = "dragao"
+tabelas = ["iceandfire:chest/*dragon*", "iceandfire:chest/hydra_cave", "iceandfire:chest/cyclops_cave", "cataclysm:chests/amethyst_nest_chest"]
+menos = ["*roost"]
+[[lugar]]
+faixa = 2
+tema = "dragao"
+tabelas = ["iceandfire:chest/*roost", "bookofdragons:*"]
+# --- Moog's: ruínas pequenas pelo mundo
+[[lugar]]
+faixa = 2
+tema = "guerra"
+tabelas = ["mss:rare", "mvs:rare", "mss:houses_rare", "mvs:houses_rare", "mvs:cathedral_rare", "mss:crystal", "mvs:crystal"]
+[[lugar]]
+faixa = 1
+tema = "guerra"
+tabelas = ["mss:houses_uncommon", "mss:stash", "mss:general", "mvs:houses_uncommon", "mvs:cathedral_*", "mvs:cartographer_tower", "mvs:abandoned", "mss:abandoned", "formationsoverworld:small_house/*", "formationsoverworld:tower_remnant", "formationsoverworld:fountain/rich_chest", "formationsoverworld:graveyard/tomb", "formationsoverworld:*desert_houses", "explorify:*settlement"]
+menos = ["*fireplace"]
+
+# --- mods de masmorra da 0.24 (frente mods-novos); ficam escritos mesmo que o mod não esteja, e não custam nada
+[[lugar]]
+faixa = 4
+tema = "chefe"
+tabelas = ["block_factorys_bosses:chests/dragon_tower", "bosses_of_mass_destruction:chests/lich_tower", "tlc:chests/treasure", "tlc:chests/throne", "sdob:chests/loot_3", "sdob:chests/towerlevel_9lootchest"]
+[[lugar]]
+faixa = 3
+tema = "guerra"
+tabelas = ["block_factorys_bosses:chests/dragon_tower_common", "tlc:chests/dungeon", "tlc:chests/hided", "sdob:chests/loot_2"]
+[[lugar]]
+faixa = 2
+tema = "guerra"
+tabelas = ["tlc:chests/house", "sdob:chests/loot_1"]
+[[lugar]]
+faixa = 2
+tema = "mago"
+tabelas = ["tlc:chests/lab", "tlc:chests/biblio"]
+[[lugar]]
+faixa = 1
+tema = "despensa"
+tabelas = ["tlc:chests/food"]
+[[lugar]]
+faixa = 4
+tema = "nether"
+tabelas = ["block_factorys_bosses:chests/underworld_arena_vault", "bosses_of_mass_destruction:chests/gauntlet"]
+[[lugar]]
+faixa = 3
+tema = "nether"
+tabelas = ["block_factorys_bosses:chests/underworld_arena_rare"]
+[[lugar]]
+faixa = 2
+tema = "nether"
+tabelas = ["block_factorys_bosses:chests/underworld_arena_common"]
+[[lugar]]
+faixa = 4
+tema = "fim"
+tabelas = ["bosses_of_mass_destruction:chests/obsidilith"]

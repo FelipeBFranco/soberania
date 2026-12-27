@@ -6,7 +6,8 @@ AQUI = pathlib.Path(__file__).resolve().parent; D = pathlib.Path(sys.argv[1])
 ITENS = {i['id']: i for i in map(json.loads, open(D / 'itens.jsonl'))}; TAGS = json.load(open(D / 'tags.json'))
 REC = [json.loads(l) for l in open(D / 'receitas.jsonl')]
 ancora = {}
-for nome, t in tomllib.load(open(AQUI / 'ancoras.toml', 'rb')).items(): ancora |= t
+TUDO = tomllib.load(open(AQUI / 'ancoras.toml', 'rb')); ANAO, DADO = TUDO.pop('anao'), set(TUDO.pop('precisa_de_dado')['itens'].split())
+for nome, t in TUDO.items(): ancora |= t
 grupos = tomllib.load(open(AQUI / 'itens.toml', 'rb'))['g']
 
 # O que sobra de cada minério repetido, pela mesma regra do Almost Unified do pack
@@ -233,9 +234,28 @@ for g in grupos:
             semv.append(i)
             continue
         f = farm.get(i, set()) or ({'feito de infinito'} if i in vivos else set())
-        linhas.append(dict(id=i, mod=i.split(':')[0], categoria=g['categoria'], assunto=g['assunto'], camada=g['camada'], valor=bonito(v), loja=bonito(v * (1.5 if g['camada'] < 3 else 1.8)) if 'loja' in onde else '',
+        linhas.append(dict(id=i, mod=i.split(':')[0], categoria=g['categoria'], assunto=g['assunto'], camada=g['camada'], valor=bonito(v), loja=bonito(max(v * (1.5 if g['camada'] < 3 else 1.8), ANAO.get(i, 0) * 1.2)) if 'loja' in onde else '',
             compra=bonito(compra(v, f)) if 'compra' in onde else '', teto_dia={1: 60, 2: 150, 3: 400, 4: 1000}[g['camada']] if 'compra' in onde else '',
-            infinito='+'.join(sorted(f)) or 'nao', onde='+'.join(onde) or 'nunca', trava=tem or 'nao', origem=origem[i], pilha=ITENS[i]['max']))
+            infinito='+'.join(sorted(f)) or 'nao', onde='+'.join(onde) or 'nunca', trava=tem or 'nao', origem=origem[i], pilha=ITENS[i]['max'], dado='sim' if i in DADO else 'nao', anao=ANAO.get(i, '')))
+# Comprar tudo na loja, fazer uma receita e vender para a capital não pode dar lucro. Receita com ingrediente que a loja não vende
+# fica de fora: a distância entre loja e compra (de 3 a 6 vezes) cobre o que as máquinas multiplicam no caminho.
+L = {l['id']: l for l in linhas}; preco = {i: float(l['loja']) for i, l in L.items() if l['loja'] != ''} | {i: valor[i] for i in A_VONTADE if i in valor}; custo, de = dict(preco), {}
+for x in lidas:
+    if x[5]: continue
+    c = 0
+    for a, n in x[4]:
+        v = [preco[i] for i in a if i in preco] if a != ['@bronze'] else [1]
+        if not v: c = None; break
+        c += min(v) * n
+    if c and c / x[3] < custo.get(x[2], 9e9): custo[x[2]] = c / x[3]; de[x[2]] = x[0]
+lucro = [(round(l['compra'] / custo[i], 2), de.get(i), i) for i, l in L.items() if l['compra'] != '' and i in custo and l['compra'] > custo[i] * 1.001]
+corta = {i: custo[i] * .95 for _, _, i in lucro}
+if '--lucro' in sys.argv: print(*sorted(lucro, reverse=True), sep='\n')
+for i, teto in corta.items():
+    l = L[i]
+    if teto >= .4 * l['compra']: l['compra'] = bonito(teto)
+    else: l['compra'] = l['teto_dia'] = ''; l['onde'] = '+'.join(o for o in l['onde'].split('+') if o != 'compra')
+print('davam lucro da loja para a venda e foram acertados:', len(corta), sorted((i, L[i]['compra']) for i in corta)[:40] if len({type(L[i]['compra']) for i in corta}) < 2 else sorted(corta)[:60])
 linhas.sort(key=lambda l: (l['categoria'], l['assunto'], l['camada'], l['valor'], l['id']))
 with open(AQUI / 'valores.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, list(linhas[0]), lineterminator='\n'); w.writeheader(); w.writerows(linhas)
@@ -244,18 +264,6 @@ with open(D / 'valores.txt', 'w') as f:
     for i, v in sorted(valor.items()): f.write(f'{i}\t{v:.4f}\n')
     for i, m in enc.items(): f.write(f'enc:{i}\t{RARO.get(i, 8 if m > 3 else 15)}\n')
     for r, v in dict(common=6, uncommon=20, rare=70, epic=220, mythic=700).items(): f.write(f'raridade:{r}\t{v}\n')
-# Comprar na loja, transformar e vender para a capital nunca pode dar lucro
-L = {l['id']: l for l in linhas}; lucro = []
-for x in lidas:
-    s = L.get(x[2])
-    if not s or s['compra'] == '' or x[5]: continue
-    c = 0
-    for a, n in x[4]:
-        v = [min(L[i]['loja'] if i in L and L[i]['loja'] != '' else valor[i], 9e9) for i in a if i in valor] if a != ['@bronze'] else [1]
-        if not v: c = None; break
-        c += min(v) * n
-    if c and s['compra'] * x[3] > c * 1.001: lucro.append((round(s['compra'] * x[3] / c, 2), x[0], x[2]))
-print('receitas que dão lucro da loja para a venda:', len(lucro), sorted(lucro, reverse=True)[:25])
 print('escolhidos', len(linhas), '| mods', len({l['mod'] for l in linhas}), '| com valor no registro', len(valor), 'de', len(ITENS), '| receitas lidas', len(lidas), 'de', len(REC))
 print('camadas', dict(collections.Counter(l['camada'] for l in linhas)), '| infinitos', sum(l['infinito'] != 'nao' for l in linhas), '| travas', dict(collections.Counter(l['trava'] for l in linhas)))
 for t, l in (('NÃO EXISTE', falta), ('TROCADO PELO UNIFICADO', trocados), ('SEM VALOR (falta âncora)', semv)): print(f'\n{t} ({len(l)}):', *([f'{a} → {b}' for a, b in l] if l and isinstance(l[0], tuple) else l), sep='\n  ' if l and isinstance(l[0], tuple) else ' ')

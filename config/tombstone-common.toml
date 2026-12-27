@@ -1,0 +1,24 @@
+# Tumba com chave (Corail Tombstone). So o que muda do padrao; o jogo completa o resto.
+[player_death]
+	# quem mata outro jogador nao abre a tumba nem leva a experiencia dele
+	pvp_unlock_grave = false
+	pvp_stolen_xp = 0
+	chance_loss_on_death = 0
+	percent_loss_on_death = 0
+	chance_mob_on_grave_recovery = 0
+
+[general]
+	teleport_dim = true
+	# o ciclo de fantasmas do jogo continua o normal
+	knowledge_reduce_phantom_spawn = false
+
+[decorative_grave]
+	allow_grave_gardian = false
+
+[magic_item]
+	# a busca de estrutura do tablete perdido trava o servidor
+	lost_tablet_search_outside_world = false
+	lost_tablet_modded_structure = false
+
+[village_siege]
+	handle_village_siege = false

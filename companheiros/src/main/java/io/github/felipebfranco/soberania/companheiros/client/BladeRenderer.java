@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.companheiros.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import io.github.felipebfranco.soberania.companheiros.entity.LightBlade;
 import net.minecraft.client.renderer.MultiBufferSource;
@@ -10,12 +11,20 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.Mth;
 import org.jetbrains.annotations.Nullable;
+import software.bernie.geckolib.cache.object.BakedGeoModel;
 import software.bernie.geckolib.renderer.GeoEntityRenderer;
 
 class BladeRenderer extends GeoEntityRenderer<LightBlade> {
     BladeRenderer(EntityRendererProvider.Context context) {
         super(context, new FixedModel<>("espada"));
-        withScale(1.3F);
+    }
+
+    /** Only the ones that fall in the temple point straight down, and those are twice as big. */
+    @Override
+    public void preRender(PoseStack poseStack, LightBlade blade, BakedGeoModel model, @Nullable MultiBufferSource buffers, @Nullable VertexConsumer buffer,
+                          boolean isReRender, float partialTick, int light, int overlay, int color) {
+        if (!isReRender) withScale(blade.getXRot() > 89 ? 2.6F : 1.3F);
+        super.preRender(poseStack, blade, model, buffers, buffer, isReRender, partialTick, light, overlay, color);
     }
 
     /** The point of the model looks at -z. */

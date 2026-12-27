@@ -10,8 +10,13 @@ class FixedModel<T extends GeoAnimatable> extends GeoModel<T> {
     private final ResourceLocation model, texture, animations;
 
     FixedModel(String name) {
+        this(name, name);
+    }
+
+    /** The same drawing with another paint. */
+    FixedModel(String name, String paint) {
         model = SoberaniaCompanheiros.id("geo/entity/" + name + ".geo.json");
-        texture = SoberaniaCompanheiros.id("textures/entity/" + name + ".png");
+        texture = SoberaniaCompanheiros.id("textures/entity/" + paint + ".png");
         animations = SoberaniaCompanheiros.id("animations/entity/" + name + ".animation.json");
     }
 

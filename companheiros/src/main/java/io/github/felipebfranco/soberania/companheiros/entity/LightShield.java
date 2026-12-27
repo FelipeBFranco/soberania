@@ -53,6 +53,16 @@ public class LightShield extends Entity implements GeoEntity {
         OPEN.put(body.getUUID(), this);
     }
 
+    /** Only the drawing, around a boss that keeps the count itself. */
+    static LightShield show(SunBoss boss) {
+        LightShield shield = new LightShield(CompanionContent.SHIELD.get(), boss.level());
+        shield.body = boss;
+        shield.left = Integer.MAX_VALUE;
+        shield.entityData.set(PROTECTED, boss.getId());
+        shield.setPos(boss.position());
+        return shield;
+    }
+
     @Nullable
     public static LightShield of(LivingEntity body) {
         return OPEN.get(body.getUUID());

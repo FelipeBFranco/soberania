@@ -77,7 +77,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
             .add(Attributes.MAX_HEALTH, species.health)
             .add(Attributes.ARMOR, species.armor)
             .add(Attributes.MOVEMENT_SPEED, species.speed)
-            .add(Attributes.ATTACK_DAMAGE, species == Species.ALVORADA ? 7 : 2);
+            .add(Attributes.ATTACK_DAMAGE, species == Species.OKAMI ? 7 : 2);
         if (species.ride != null) {
             builder.add(Attributes.STEP_HEIGHT, 1.0).add(Attributes.SAFE_FALL_DISTANCE, 6).add(Attributes.FALL_DAMAGE_MULTIPLIER, 0.5);
         }
@@ -143,7 +143,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
         boolean owner = isTame() && isOwnedBy(player);
         if (level().isClientSide) return owner || isFood(stack) ? InteractionResult.CONSUME : InteractionResult.PASS;
         if (!isTame()) {
-            if (!isFood(stack)) return super.mobInteract(player, hand);
+            if (!isFood(stack) || !tamedByFood()) return super.mobInteract(player, hand);
             usePlayerItem(player, hand, stack);
             tryToTame(player);
             return InteractionResult.SUCCESS;
@@ -168,6 +168,11 @@ public class Companion extends TamableAnimal implements GeoEntity {
         if (result.consumesAction() || !owner || hand != InteractionHand.MAIN_HAND) return result;
         ownerClick(player);
         return InteractionResult.SUCCESS_NO_ITEM_USED;
+    }
+
+    /** False for who is won in some other way. */
+    protected boolean tamedByFood() {
+        return true;
     }
 
     /** The owner used an item on it that the subclass may care about. */

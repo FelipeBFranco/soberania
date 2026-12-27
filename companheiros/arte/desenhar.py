@@ -101,7 +101,7 @@ def save(path, img):
 
 # ---------------------------------------------------------------- sheets
 
-BARE = ('sela', 'coleira', 'medalha')
+BARE = ('sela', 'coleira', 'medalha', 'sol')
 
 
 def rider(m, scale):
@@ -162,19 +162,19 @@ def shot(m, pose, yaw, pitch, size, hidden=BARE, scale=None, center=None, **more
 
 def sheet(name, m, scale, cell=480):
     a = lambda n, f: m.pose(n, m.anims[n]['len'] * f)
-    if name == 'alvorada':
+    if name == 'okami':
         disc, plain = m.pose('disco', .7), a
         a = lambda n, f: {**disc, **plain(n, f)}
     ride = hasattr(m, 'seat')
     if ride:
         rider(m, scale)
-    bare, worn = BARE + ('cavaleiro',), ('sela', 'cavaleiro')
+    bare, worn = BARE + ('cavaleiro',), ('sela', 'cavaleiro', 'sol')
     head = apply(m.transforms(a('parado', 0))['cabeca'], m.bones['cabeca'].pivot)
     out = [shot(m, a('parado', 0), 35, 14, cell, bare), shot(m, a('parado', 0), 90, 4, cell, bare),
            shot(m, a('andar', .1), 75, 8, cell, bare), shot(m, a('correr', .3), 75, 8, cell, bare),
            shot(m, a('sentado', 0), 38, 12, cell, bare)]
     close = add(head, (0, 2, -3))
-    size = 30 if ride or name == 'alvorada' else 22
+    size = 30 if ride or name == 'okami' else 22
     out.append(shot(m, a('parado', 0), 25, 8, cell, worn, cell / size, close, tint=(60, 110, 210)))
     if ride:
         out += [shot(m, a('parado', 0), 50, 20, cell, ('cavaleiro',)), shot(m, a('parado', 0), 70, 8, cell, ())]
@@ -183,8 +183,47 @@ def sheet(name, m, scale, cell=480):
     return grid(out, 4)
 
 
+def boss_sheet(m, cell=520):
+    """The rest, the warnings and the blows of the Okami of the temple, at the moments that matter."""
+    hide, sun = BARE, BARE[:3]
+    calm = ('disco', .7)
+    moments = (('dormindo', 0, calm, 35, hide), ('dormindo', 0, calm, 90, hide), ('deitado', 0, calm, 35, hide), ('atordoado', .3, calm, 50, hide),
+               ('rugido', 1.4, ('disco_dispara', .6), 50, hide), ('mira', .9, calm, 80, hide), ('onda', .95, calm, 80, hide), ('onda', 1.22, calm, 80, hide),
+               ('uivo', 1.0, ('disco_dispara', .6), 70, hide), ('varrida', 1.1, ('disco_varrida', 1.1), 40, hide), ('varrida', 1.4, ('disco_varrida', 1.4), 40, hide),
+               ('parado', 0, ('disco_sol', .4), 40, sun), ('explosao', 1.5, ('disco_explosao', 1.5), 40, sun), ('explosao', 3.0, ('disco_explosao', 3.0), 40, sun))
+    return grid([shot(m, {**m.pose(*disc), **m.pose(name, t)}, yaw, -12, cell, hidden) for name, t, disc, yaw, hidden in moments], 4)
+
+
+def altar_sheet(cell=420):
+    """The altar asleep, awake and beaten, and the ember, with the textures side by side in one sheet."""
+    import altar
+    from nucleo import Model
+    out = []
+    for state in altar.TOPS:
+        m = Model('altar')
+        m.bone('raiz')
+        parts = {'pedra': altar.picture(16, altar.stone), 'ouro': altar.picture(16, altar.gold), 'sol': altar.picture(16, altar.top(*altar.TOPS[state]))}
+        m.tex = [sum((parts[k][y] for k in parts), []) for y in range(16)]
+        for box in altar.altar_model(state)['elements']:
+            a, b = box['from'], box['to']
+            m.cube('raiz', (a[0] - 8, a[1], a[2] - 8), tuple(b[i] - a[i] for i in range(3)), 'altar')
+            for f, face in box['faces'].items():
+                x = list(parts).index(face['texture'][1:]) * 16
+                u, v = (a[0], a[2]) if f in ('up', 'down') else (a[0] if f in ('north', 'south') else a[2], 16 - b[1])
+                w, h = (b[0] - a[0], b[2] - a[2]) if f in ('up', 'down') else (b[0] - a[0] if f in ('north', 'south') else b[2] - a[2], b[1] - a[1])
+                m.bones['raiz'].cubes[-1].uv[f] = (x, 0, 16, 16) if 'uv' in face else (x + u, v, w, h)
+        out.append(shot(m, None, 35, -32, cell, ()))
+    coal = np.empty((cell, cell, 3))
+    coal[:] = GREEN
+    texels = np.asarray(altar.picture(16, altar.ember), dtype=float).repeat(20, axis=0).repeat(20, axis=1)
+    at = (cell - 320) // 2
+    seen = texels[..., 3] > 0
+    coal[at:at + 320, at:at + 320][seen] = texels[..., :3][seen]
+    return grid(out + [coal], 4)
+
+
 def main(out, names):
-    import alvorada
+    import okami
     import gerar
     os.makedirs(out, exist_ok=True)
     pets = gerar.everything()
@@ -193,14 +232,17 @@ def main(out, names):
     for name, (m, scale) in pets.items():
         if names and name not in names:
             continue
-        pose = {**m.pose('parado', 0), **(m.pose('disco', .7) if name == 'alvorada' else {})}
+        pose = {**m.pose('parado', 0), **(m.pose('disco', .7) if name == 'okami' else {})}
         row.append((shot(m, pose, 35, 12, cell), shot(m, pose, 35, 12, cell, scale=cell / 82 * scale)))
         save(os.path.join(out, name + '.png'), sheet(name, m, scale))
+        if name == 'okami':
+            save(os.path.join(out, 'okami-chefe.png'), boss_sheet(m))
         print(name, flush=True)
     if not names:
+        save(os.path.join(out, 'altar-e-brasa.png'), altar_sheet())
         w = cell - 40
         save(os.path.join(out, 'folha.png'), np.concatenate([np.concatenate([r[k][:, 20:20 + w] for r in row], axis=1) for k in (0, 1)]))
-        sword, shield = alvorada.espada()[0], alvorada.escudo()[0]
+        sword, shield = okami.espada()[0], okami.escudo()[0]
         save(os.path.join(out, 'espada-e-escudo.png'), grid([shot(sword, None, 50, 30, cell, ()), shot(shield, None, 20, 12, cell, (), blend=True)], 2))
 
 

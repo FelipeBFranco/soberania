@@ -1,19 +1,38 @@
 package io.github.felipebfranco.soberania.companheiros;
 
+import com.mojang.brigadier.arguments.FloatArgumentType;
+import com.mojang.brigadier.arguments.IntegerArgumentType;
+import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import io.github.felipebfranco.soberania.companheiros.entity.Companion;
 import io.github.felipebfranco.soberania.companheiros.entity.Guardian;
 import io.github.felipebfranco.soberania.companheiros.entity.LightShield;
 import io.github.felipebfranco.soberania.companheiros.entity.Mount;
+import io.github.felipebfranco.soberania.companheiros.entity.SunBoss;
+import io.github.felipebfranco.soberania.companheiros.fight.SunMove;
+import io.github.felipebfranco.soberania.companheiros.fight.SunRules;
+import io.github.felipebfranco.soberania.companheiros.temple.SunAltarEntity;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
+import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.chunk.LevelChunk;
+import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+
+import java.util.HashSet;
+import java.util.Locale;
+import java.util.Set;
+import java.util.UUID;
+import java.util.function.Function;
 
 /** {@code /companheiros}, for admins and for tests from the console. Answers in plain text, readable over RCON. */
 public final class CompanionCommand {
@@ -28,7 +47,122 @@ public final class CompanionCommand {
                 .then(Commands.argument("alvo", EntityArgument.entity()).executes(context -> attack(context, EntityArgument.getEntity(context, "alvo"))))))
             .then(Commands.literal("escudo").then(Commands.argument("guardiao", EntityArgument.entity())
                 .executes(context -> shield(context, null))
-                .then(Commands.argument("protegido", EntityArgument.entity()).executes(context -> shield(context, EntityArgument.getEntity(context, "protegido")))))));
+                .then(Commands.argument("protegido", EntityArgument.entity()).executes(context -> shield(context, EntityArgument.getEntity(context, "protegido"))))))
+            .then(chief()));
+    }
+
+    // ---- the Okami of the temple
+
+    /** Acts on the nearest altar, up to 64 blocks from where the command runs. */
+    private static LiteralArgumentBuilder<CommandSourceStack> chief() {
+        LiteralArgumentBuilder<CommandSourceStack> moves = Commands.literal("golpe");
+        for (SunMove move : SunMove.values()) {
+            if (move != SunMove.NONE && move != SunMove.ROAR && move != SunMove.LEAP) {
+                moves.then(Commands.literal(move.name().toLowerCase(Locale.ROOT)).executes(context -> fighting(context, boss -> boss.force(move) ? "golpe " + move : null)));
+            }
+        }
+        return Commands.literal("chefe")
+            .then(Commands.literal("invocar").executes(CompanionCommand::summon))
+            .then(Commands.literal("fase").then(Commands.argument("n", IntegerArgumentType.integer(1, SunRules.PHASES)).executes(context -> fighting(context, boss -> {
+                boss.toPhase(IntegerArgumentType.getInteger(context, "n"));
+                return "fase " + boss.phase();
+            }))))
+            .then(Commands.literal("vida").then(Commands.argument("n", FloatArgumentType.floatArg(1)).executes(context -> fighting(context, boss -> {
+                boss.toLife(FloatArgumentType.getFloat(context, "n"));
+                return "vida " + boss.getHealth() + "/" + boss.getMaxHealth() + ", fase " + boss.phase();
+            }))))
+            .then(Commands.literal("tempo").then(Commands.argument("segundos", IntegerArgumentType.integer(0)).executes(context -> fighting(context, boss -> {
+                boss.toSeconds(IntegerArgumentType.getInteger(context, "segundos"));
+                return "tempo de luta: " + boss.seconds() + " s";
+            }))))
+            .then(moves)
+            .then(Commands.literal("vencer").executes(CompanionCommand::win))
+            .then(Commands.literal("descansar").executes(CompanionCommand::rest))
+            .then(Commands.literal("estado").executes(CompanionCommand::state));
+    }
+
+    private static SunAltarEntity altar(CommandContext<CommandSourceStack> context) {
+        ServerLevel level = context.getSource().getLevel();
+        Vec3 here = context.getSource().getPosition();
+        ChunkPos middle = new ChunkPos(BlockPos.containing(here));
+        SunAltarEntity nearest = null;
+        for (int x = -4; x <= 4; x++) {
+            for (int z = -4; z <= 4; z++) {
+                if (!(level.getChunkSource().getChunkNow(middle.x + x, middle.z + z) instanceof LevelChunk chunk)) continue;
+                for (BlockEntity each : chunk.getBlockEntities().values()) {
+                    if (each instanceof SunAltarEntity altar && altar.middle().distanceTo(here) <= 64
+                        && (nearest == null || altar.middle().distanceTo(here) < nearest.middle().distanceTo(here))) nearest = altar;
+                }
+            }
+        }
+        return nearest;
+    }
+
+    /** Starts the fight even before the rest is over; without an altar near, puts one where the command runs. */
+    private static int summon(CommandContext<CommandSourceStack> context) {
+        ServerLevel level = context.getSource().getLevel();
+        SunAltarEntity altar = altar(context);
+        if (altar == null) {
+            BlockPos pos = BlockPos.containing(context.getSource().getPosition());
+            if (!level.isLoaded(pos) || !level.getBlockState(pos).canBeReplaced()) return fail(context, "Não há altar a até 64 blocos, nem lugar para um aqui.");
+            level.setBlockAndUpdate(pos, CompanionContent.ALTAR.get().defaultBlockState());
+            altar = level.getBlockEntity(pos) instanceof SunAltarEntity made ? made : null;
+        }
+        if (altar == null || !altar.challenge(level, context.getSource().getPlayer())) return fail(context, "Ele já está lutando, ou o lugar não está carregado.");
+        return tell(context, "lutando no altar em " + altar.getBlockPos().toShortString() + "; sem jogador na arena, ele volta a dormir em 5 segundos");
+    }
+
+    /** The answer is null if the boss refused. */
+    private static int fighting(CommandContext<CommandSourceStack> context, Function<SunBoss, String> order) {
+        SunAltarEntity altar = altar(context);
+        if (altar == null) return fail(context, "Nenhum altar a até 64 blocos.");
+        if (altar.boss() == null || altar.boss().mode() != SunBoss.Mode.FIGHTING) return fail(context, "Ele não está lutando. Use /companheiros chefe invocar.");
+        String answer = order.apply(altar.boss());
+        return answer == null ? fail(context, "Agora não: ele está rugindo.") : tell(context, answer);
+    }
+
+    /** Whoever is in the arena counts as having fought. */
+    private static int win(CommandContext<CommandSourceStack> context) {
+        return fighting(context, boss -> {
+            SunAltarEntity altar = altar(context);
+            Set<UUID> fighters = new HashSet<>(boss.fighters());
+            altar.players().forEach(player -> fighters.add(player.getUUID()));
+            altar.won(fighters);
+            return "vencido por " + fighters.size();
+        });
+    }
+
+    private static int rest(CommandContext<CommandSourceStack> context) {
+        SunAltarEntity altar = altar(context);
+        if (altar == null) return fail(context, "Nenhum altar a até 64 blocos.");
+        altar.rest();
+        return tell(context, "dormindo");
+    }
+
+    private static int state(CommandContext<CommandSourceStack> context) {
+        SunAltarEntity altar = altar(context);
+        if (altar == null) return fail(context, "Nenhum altar a até 64 blocos.");
+        StringBuilder line = new StringBuilder("altar=").append(altar.getBlockPos().toShortString())
+            .append(" estado=").append(altar.status().getSerializedName())
+            .append(" raio=").append(altar.radius())
+            .append(" jogadores=").append(altar.players().size())
+            .append(" espera=").append(altar.wait(context.getSource().getLevel())).append('s')
+            .append(" com_okami_a_receber=").append(altar.owed())
+            .append(" experiencia_a_receber=").append(altar.due());
+        SunBoss boss = altar.boss();
+        if (boss == null || boss.isRemoved()) line.append(" okami=nenhum");
+        else {
+            line.append(" okami=").append(boss.mode()).append(" vida=").append(boss.getHealth()).append('/').append(boss.getMaxHealth())
+                .append(" fase=").append(boss.phase()).append(" golpe=").append(boss.move()).append(" escudo=").append(boss.shield())
+                .append(" segundos=").append(boss.seconds())
+                .append(" dificuldade=").append(CompanionConfig.difficulty()).append(" lutaram=").append(boss.fighters().size()).append(" em=").append(boss.blockPosition().toShortString());
+        }
+        return tell(context, line.toString());
+    }
+
+    private static int tell(CommandContext<CommandSourceStack> context, String what) {
+        context.getSource().sendSuccess(() -> Component.literal(what), true);
+        return 1;
     }
 
     private static int show(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {

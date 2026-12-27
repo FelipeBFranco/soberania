@@ -18,6 +18,9 @@ public final class ClientSetup {
             event.registerEntityRenderer(CompanionContent.type(species).get(), context -> new CompanionRenderer(context, species));
         }
         event.registerEntityRenderer(CompanionContent.BLADE.get(), BladeRenderer::new);
+        event.registerEntityRenderer(CompanionContent.BOSS.get(), BossRenderer::new);
+        event.registerEntityRenderer(CompanionContent.MARK.get(), MarkRenderer::new);
+        event.registerEntityRenderer(CompanionContent.ORB.get(), OrbRenderer::new);
         event.registerEntityRenderer(CompanionContent.SHIELD.get(), ShieldRenderer::new);
     }
 }

@@ -2,6 +2,8 @@ package io.github.felipebfranco.soberania.companheiros;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.resources.ResourceLocation;
+import io.github.felipebfranco.soberania.companheiros.entity.SunHit;
+import io.github.felipebfranco.soberania.companheiros.temple.ArenaEvents;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -20,6 +22,8 @@ public final class SoberaniaCompanheiros {
         CompanionContent.register(modBus);
         NeoForge.EVENT_BUS.register(GuardianEvents.class);
         NeoForge.EVENT_BUS.register(CompanionCommand.class);
+        NeoForge.EVENT_BUS.register(SunHit.Events.class);
+        NeoForge.EVENT_BUS.register(ArenaEvents.class);
     }
 
     public static ResourceLocation id(String path) {

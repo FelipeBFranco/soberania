@@ -11,7 +11,7 @@ from nucleo import Bone, Cube, add, apply, hash3, mix, mul, read_png, rgb, shade
 from rig import GALLOP, WALK, Rig, clip, drop, lowest, put, transpose, wave, wrap
 
 HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cobblemon')
-UNUSED = r'^locator|happy|_sad|angry|hurt|recoil|shocked|ditto|emote|mouth_open|jaw_open'
+UNUSED = r'^locator|happy|_sad|angry|hurt|recoil|shocked|ditto|mouth_open|jaw_open'
 
 
 class Pet:
@@ -304,9 +304,9 @@ def report(pet, rig, s):
     return pet
 
 
-def serrano():
+def lycanroc():
     """Lycanroc, midday form: the mountain dog with stone spikes in its mane."""
-    pet = Pet('serrano', 'lycanroc_midday', 'head_angle', 4.0)
+    pet = Pet('lycanroc', 'lycanroc_midday', 'head_angle', 4.0)
     s = Shape('body', 'hips', 'torso3', 'neck', [['tail', 'tail2', 'tail3', 'tail4', 'tail5']], ('ear_left', 'ear_right'),
               [['leg_front_%s' % k, 'leg_front_%s2' % k, 'foot_front_%s' % k] for k in ('left', 'right')]
               + [['leg_back_%s' % k, 'leg_back_%s2' % k, 'foot_back_%s' % k] for k in ('left', 'right')],
@@ -324,9 +324,9 @@ def serrano():
     return report(pet, rig, s), 1.2
 
 
-def braseiro():
+def arcanine():
     """Arcanine: the big striped dog with a cream mane. Its walk and its run are the original ones."""
-    pet = Pet('braseiro', 'arcanine', 'head', 8.0)
+    pet = Pet('arcanine', 'arcanine', 'head', 8.0)
     s = Shape('body', 'waist', 'upper_torso', 'neck', [['tail', 'tail2', 'tail3', 'tail4']], ('ear_left', 'ear_right'),
               [['leg_front_%s' % k, 'leg_front_%s2' % k, 'foot_front_%s' % k] for k in ('left', 'right')]
               + [['leg_back_%s' % k, 'leg_back_%s2' % k, 'leg_back_%s3' % k, 'foot_back_%s' % k] for k in ('left', 'right')])
@@ -356,9 +356,9 @@ def braseiro():
     return report(pet, rig, s), 1.05
 
 
-def leque():
+def ninetales():
     """Ninetales: the slender cream dog whose nine tails open like a fan."""
-    pet = Pet('leque', 'ninetales', 'head_rotation', 4.0)
+    pet = Pet('ninetales', 'ninetales', 'head_rotation', 4.0)
     m = pet.m
     tails = [[b for b in m.bones if re.fullmatch('tail_%s(_?[0-9]|_rotation)' % k, b)] for k in
              ('middle', 'left1', 'right1', 'left2', 'right2', 'left3', 'right3', 'left4', 'right4')]
@@ -390,9 +390,9 @@ def small(name, source, spine):
     return pet, s
 
 
-def lilas():
+def espeon():
     """Espeon: the lilac cat with a forked tail."""
-    pet, s = small('lilas', 'espeon', ['tail', 'tail2', 'tail3', 'tail4', 'tail5'])
+    pet, s = small('espeon', 'espeon', ['tail', 'tail2', 'tail3', 'tail4', 'tail5'])
     m = pet.m
     pet.collar('neck', (-2.4, 14.9, -8.6), (4.8, 1, 4.8), (-15, 0, 0), (0, 14.7, -8.9))
     rig = Rig(m, pet.base, s.legs, s.twins, s.follow)
@@ -405,9 +405,9 @@ def lilas():
     return report(pet, rig, s), .62
 
 
-def vagalume():
+def umbreon():
     """Umbreon: the black dog with rings that shine in the dark."""
-    pet, s = small('vagalume', 'umbreon', ['tail', 'tail2', 'tail3', 'tail4'])
+    pet, s = small('umbreon', 'umbreon', ['tail', 'tail2', 'tail3', 'tail4'])
     m = pet.m
     pet.collar('neck', (-2.4, 14.4, -8.5), (4.8, 1, 4.8), (-12, 0, 0), (0, 14.2, -8.8))
     rig = Rig(m, pet.base, s.legs, s.twins, s.follow)
@@ -420,9 +420,9 @@ def vagalume():
     return report(pet, rig, s), .66
 
 
-def pimenta():
+def litten():
     """Litten: the black kitten with red stripes. Its walk is the original one."""
-    pet = Pet('pimenta', 'litten', 'head_angle', 8.0, UNUSED + '|claws')
+    pet = Pet('litten', 'litten', 'head_angle', 8.0, UNUSED + '|claws')
     m = pet.m
     legs = [['leg_%s_%s%d' % (e, k, i) for i in (1, 2, 3)] for e in ('front', 'back') for k in ('left', 'right')]
     s = Shape('body', 'torso', 'chest', 'neck', [['tail1', 'tail2', 'tail3', 'tail4', 'tail5']], ('ear_left1', 'ear_right1'), legs,
@@ -438,4 +438,4 @@ def pimenta():
     return report(pet, rig, s), .8
 
 
-ALL = {'serrano': serrano, 'braseiro': braseiro, 'leque': leque, 'lilas': lilas, 'vagalume': vagalume, 'pimenta': pimenta}
+ALL = {'lycanroc': lycanroc, 'arcanine': arcanine, 'ninetales': ninetales, 'espeon': espeon, 'umbreon': umbreon, 'litten': litten}

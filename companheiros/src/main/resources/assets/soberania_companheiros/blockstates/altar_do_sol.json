@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "estado=dormindo": {
+      "model": "soberania_companheiros:block/altar_do_sol_dormindo"
+    },
+    "estado=em_luta": {
+      "model": "soberania_companheiros:block/altar_do_sol_em_luta"
+    },
+    "estado=vencido": {
+      "model": "soberania_companheiros:block/altar_do_sol_vencido"
+    }
+  }
+}

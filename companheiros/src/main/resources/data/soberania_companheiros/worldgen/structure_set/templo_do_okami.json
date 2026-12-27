@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ],
+  "structures": [
+    {
+      "structure": "soberania_companheiros:templo_do_okami",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 28,
+    "salt": 1477301926,
+    "exclusion_zone": {
+      "other_set": "aether:silver_and_gold_dungeons",
+      "chunk_count": 12
+    }
+  }
+}

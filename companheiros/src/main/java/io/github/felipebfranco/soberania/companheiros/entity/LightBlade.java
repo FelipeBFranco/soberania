@@ -27,15 +27,22 @@ import software.bernie.geckolib.animation.AnimationController;
 import software.bernie.geckolib.animation.RawAnimation;
 import software.bernie.geckolib.util.GeckoLibUtil;
 
-/** Hovers by the disc for a moment, then chases its target. Lives a few seconds and is never saved. */
+/**
+ * Hovers by the disc for a moment, then chases its target. The ones of the temple only fall on a spot, point down; there the mark on
+ * the ground is what hurts. Lives a few seconds and is never saved.
+ */
 public class LightBlade extends Projectile implements GeoEntity {
     private static final int LIFE = 80;
     private static final double SPEED = 1.1;
+    private static final int FALL = 5, STUCK = 10;
+    private static final double DROP = 12;
 
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     /** Server only. */
     @Nullable
     private LivingEntity target;
+    @Nullable
+    private Vec3 ground;
     private float side;
     private int delay;
     /** Client only: where the server says it is, and in how many ticks to get there. */
@@ -57,6 +64,17 @@ public class LightBlade extends Projectile implements GeoEntity {
         this.delay = delay;
         setPos(hoverSpot(guardian));
         face(aim(target).subtract(position()));
+        setOldPosAndRot();
+    }
+
+    /** Hits the ground after this many ticks. */
+    LightBlade(SunBoss boss, Vec3 ground, int delay) {
+        this(CompanionContent.BLADE.get(), boss.level());
+        setOwner(boss);
+        this.ground = ground;
+        this.delay = delay;
+        setPos(ground.add(0, DROP, 0));
+        setXRot(90);
         setOldPosAndRot();
     }
 
@@ -82,6 +100,10 @@ public class LightBlade extends Projectile implements GeoEntity {
             if (steps > 0) lerpPositionAndRotationStep(steps--, toX, toY, toZ, toYaw, toPitch);
             return;
         }
+        if (ground != null) {
+            fall(level, ground);
+            return;
+        }
         if (!(getOwner() instanceof Guardian guardian) || target == null || !target.isAlive() || target.level() != level || tickCount > LIFE) {
             fade(level);
             return;
@@ -97,6 +119,14 @@ public class LightBlade extends Projectile implements GeoEntity {
         setDeltaMovement(motion);
         face(motion);
         fly(level, guardian, motion);
+    }
+
+    private void fall(ServerLevel level, Vec3 ground) {
+        int left = delay - tickCount;
+        if (left == FALL) playSound(SoundEvents.TRIDENT_THROW.value(), 0.6F, 0.8F);
+        // The origin is the middle of the blade, which is stuck up to it.
+        if (left < FALL) setPos(ground.add(0, 1 + (DROP - 1) * Math.max(0, left) / FALL, 0));
+        if (left < -STUCK) fade(level);
     }
 
     /** Hits its target or a monster in the way; bystanders are left alone. */

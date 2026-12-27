@@ -100,8 +100,8 @@ configurations {
 }
 
 dependencies {
-    // GeckoLib is required, FTB Teams (with its two libraries) is optional. The jars are the bridge's: see bridge/README.md.
-    compileOnly fileTree(dir: '../bridge/libs', include: ['geckolib-*.jar', 'ftb-teams-*.jar', 'ftb-library-*.jar', 'architectury-*.jar'])
+    // GeckoLib is required; FTB Teams (with its two libraries) and Tensura are optional. The jars are the bridge's: see bridge/README.md.
+    compileOnly fileTree(dir: '../bridge/libs', include: ['geckolib-*.jar', 'ftb-teams-*.jar', 'ftb-library-*.jar', 'architectury-*.jar', 'tensura-neoforge-*.jar'])
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -129,6 +129,15 @@ sourceSets.main.resources.srcDir generateModMetadata
 tasks.named('jar', Jar) {
     from(files('CREDITOS.md', 'LICENSE', 'LICENSE-modelos-CC-BY-NC-3.0.txt'))
 }
+// The arithmetic of the fight does not touch the game; its test is a plain program, run by every build.
+var regras = tasks.register('regras', JavaExec) {
+    description = 'Confere as contas da luta e do nascimento.'
+    classpath = files(sourceSets.main.java.classesDirectory, sourceSets.test.java.classesDirectory)
+    mainClass = 'io.github.felipebfranco.soberania.companheiros.fight.SunRulesTest'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+}
+tasks.named('check') { dependsOn regras }
+tasks.named('test') { enabled = false }
 // To avoid having to run "generateModMetadata" manually, make it run on every project reload
 neoForge.ideSyncTask generateModMetadata
 

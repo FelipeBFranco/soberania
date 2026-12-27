@@ -31,6 +31,7 @@ class CompanionRenderer extends GeoEntityRenderer<Companion> {
                           boolean isReRender, float partialTick, int light, int overlay, int color) {
         show(model, "coleira", pet.isTame());
         show(model, "medalha", pet.isTame());
+        show(model, "sol", false);
         show(model, "sela", pet instanceof Mount mount && mount.isSaddled());
         if (!isReRender) {
             float scale = pet.getAgeScale();
@@ -40,7 +41,7 @@ class CompanionRenderer extends GeoEntityRenderer<Companion> {
         super.preRender(poseStack, pet, model, buffers, buffer, isReRender, partialTick, light, overlay, color);
     }
 
-    private static void show(BakedGeoModel model, String bone, boolean visible) {
+    static void show(BakedGeoModel model, String bone, boolean visible) {
         model.getBone(bone).ifPresent(it -> it.setHidden(!visible));
     }
 
@@ -50,6 +51,14 @@ class CompanionRenderer extends GeoEntityRenderer<Companion> {
                                   boolean isReRender, float partialTick, int light, int overlay, int color) {
         if (!isReRender && bone.getName().equals("coleira")) color = color & 0xFF000000 | pet.collar().getTextureDiffuseColor() & 0xFFFFFF;
         super.renderRecursively(poseStack, pet, bone, type, buffers, buffer, isReRender, partialTick, light, overlay, color);
+    }
+
+    /** Turns the head to where the creature looks. */
+    static void look(GeoBone head, AnimationState<?> state) {
+        EntityModelData look = state.getData(DataTickets.ENTITY_MODEL_DATA);
+        if (look == null) return;
+        head.setRotX(head.getInitialSnapshot().getRotX() + Mth.clamp(look.headPitch(), -40, 40) * Mth.DEG_TO_RAD);
+        head.setRotY(head.getInitialSnapshot().getRotY() + Mth.clamp(look.netHeadYaw(), -60, 60) * Mth.DEG_TO_RAD);
     }
 
     private static final class Model extends FixedModel<Companion> {
@@ -62,11 +71,7 @@ class CompanionRenderer extends GeoEntityRenderer<Companion> {
         public void setCustomAnimations(Companion pet, long id, AnimationState<Companion> state) {
             GeoBone head = getAnimationProcessor().getBone("cabeca");
             if (head == null) return;
-            EntityModelData look = state.getData(DataTickets.ENTITY_MODEL_DATA);
-            if (look != null) {
-                head.setRotX(head.getInitialSnapshot().getRotX() + Mth.clamp(look.headPitch(), -40, 40) * Mth.DEG_TO_RAD);
-                head.setRotY(head.getInitialSnapshot().getRotY() + Mth.clamp(look.netHeadYaw(), -60, 60) * Mth.DEG_TO_RAD);
-            }
+            look(head, state);
             float size = pet.isBaby() ? 1.35F : 1;
             head.setScaleX(size);
             head.setScaleY(size);

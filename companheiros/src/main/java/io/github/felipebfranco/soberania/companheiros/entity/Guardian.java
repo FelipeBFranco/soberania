@@ -2,7 +2,9 @@ package io.github.felipebfranco.soberania.companheiros.entity;
 
 import io.github.felipebfranco.soberania.companheiros.CompanionConfig;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
@@ -11,7 +13,9 @@ import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.OwnerHurtTargetGoal;
+import net.minecraft.world.entity.animal.Animal;
 import net.minecraft.world.entity.monster.Enemy;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 import org.jetbrains.annotations.Nullable;
@@ -44,6 +48,49 @@ public class Guardian extends Companion {
         targetSelector.addGoal(3, new HurtByTargetGoal(this));
     }
 
+    /** Only the sun ember wins it: see SunPact. */
+    @Override
+    protected boolean tamedByFood() {
+        return false;
+    }
+
+    // One for each victory: it never breeds, whatever asks for it. Food only heals it.
+
+    @Override
+    public boolean canFallInLove() {
+        return false;
+    }
+
+    @Override
+    public void setInLove(@Nullable Player player) {}
+
+    @Override
+    public void setInLoveTime(int time) {}
+
+    @Override
+    public boolean isInLove() {
+        return false;
+    }
+
+    @Override
+    public boolean canMate(Animal other) {
+        return false;
+    }
+
+    @Nullable
+    @Override
+    public AgeableMob getBreedOffspring(ServerLevel level, AgeableMob other) {
+        return null;
+    }
+
+    @Override
+    public void spawnChildFromBreeding(ServerLevel level, Animal mate) {}
+
+    @Override
+    public boolean shouldDropExperience() {
+        return false;
+    }
+
     @Override
     protected boolean fleesWhenHurt() {
         return false;
@@ -62,6 +109,8 @@ public class Guardian extends Companion {
     @Override
     protected void customServerAiStep() {
         super.customServerAiStep();
+        // The one way left in is the saved data.
+        resetLove();
         if (bladeCooldown > 0) bladeCooldown--;
         if (shieldCooldown > 0) shieldCooldown--;
         if (isOrderedToSit()) return;

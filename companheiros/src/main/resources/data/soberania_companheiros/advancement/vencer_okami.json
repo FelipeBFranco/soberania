@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "venceu": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

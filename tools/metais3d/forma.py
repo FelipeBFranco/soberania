@@ -33,20 +33,13 @@ class Peca:
     def __init__(s, jogo, nome, membro, vaga, o=(0, 0, 0), g=(0, 0, 0), mov='', i=0, fase=0, mae=None, roda=0):
         if roda: g = graus(vezes(giro(*g), giro(0, roda, 0)))          # antes de tudo, em volta do próprio comprimento: a lasca mostra a quina
         s.nome, s.membro, s.vaga, s.o, s.g, s.mov, s.i, s.fase, s.mae, s.jogo, s.caixas = nome, membro, vaga, o, g, mov, i, fase, mae, jogo, []
-    def caixa(s, x0, x1, y0, y1, z0, z1, mat, *det, fim=None, esc=(1, 1), vai=(0, 0)):
-        """Uma caixa, pintada com o material e depois com cada detalhe, na ordem.
-        fim ('x0', 'y1'...) é a ponta que muda de forma: esc é quanto sobra da largura dela nos outros dois eixos (0 acaba em bico) e vai, para onde ela entorta."""
-        w, h, d = x1 - x0, y1 - y0, z1 - z0; uv, luz = s.jogo.pintar(w, h, d, mat, det); s.jogo.n += 1; g = .02 * (s.jogo.n * 5 % 8)       # g: duas chapas nunca ficam no mesmo plano, que é o que faz a imagem tremer
-        a, b = [x0 - g, y0 - g, z0 - g], [x1 + g, y1 + g, z1 + g]; cantos = [[(a, b)[k[e]][e] for e in range(3)] for k in ((0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0), (0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1))]
-        if fim:
-            e = 'xyz'.index(fim[0]); alvo = (a, b)[int(fim[1])][e]
-            for c in cantos:
-                if c[e] == alvo:
-                    for o, k, v in zip([x for x in range(3) if x != e], esc, vai): m = (a[o] + b[o]) / 2; c[o] = m + (c[o] - m) * k + v
-        s.caixas.append(dict(uv=uv, t=(w, h, d), cantos=[tuple(c) for c in cantos], luz=luz)); return s
+    def caixa(s, x0, x1, y0, y1, z0, z1, mat, *det):
+        """Uma caixa, pintada com o material e depois com cada detalhe, na ordem."""
+        w, h, d = x1 - x0, y1 - y0, z1 - z0; uv, luz = s.jogo.pintar(w, h, d, mat, det)
+        s.jogo.n += 1; s.caixas.append(dict(uv=uv, de=(x0, y0, z0), t=(w, h, d), luz=luz, vira=False, folga=round(.02 * (s.jogo.n * 5 % 8), 2))); return s     # folga: duas chapas nunca ficam no mesmo plano, que é o que faz a imagem tremer
     def espelho(s, nome, membro, mae=None):
         q = Peca(s.jogo, nome, membro, s.vaga, (-s.o[0], s.o[1], s.o[2]), (s.g[0], -s.g[1], -s.g[2]), s.mov, s.i, s.fase, mae)
-        q.caixas = [dict(c, cantos=[(-x - .01, y, z) for x, y, z in c['cantos']]) for c in s.caixas]; return q
+        q.caixas = [dict(c, de=(-c['de'][0] - c['t'][0], c['de'][1], c['de'][2]), vira=True, folga=c['folga'] + .01) for c in s.caixas]; return q
 
 
 class Jogo:
@@ -208,13 +201,12 @@ def ponta(corte, lado='b'):
 MEMBROS = dict(head=(0, 0, 0), body=(0, 0, 0), right_arm=(-5, 2, 0), left_arm=(5, 2, 0), right_leg=(-1.9, 12, 0), left_leg=(1.9, 12, 0))
 SEM_GIRO = giro(0, 0, 0)
 def faces(c):
-    """As seis faces: quatro cantos, os pontos da textura e a direção para fora. O jogo faz a mesma conta (RoyalArmorShape.java)."""
-    (w, h, d), (u, v), k = c['t'], c['uv'], [np.array(p, float) for p in c['cantos']]; meio = sum(k) / 8
-    for (p, q, r, t), u1, v1, u2, v2 in (((5, 4, 0, 1), u + d, v, u + d + w, v + d), ((2, 3, 7, 6), u + d + w, v + d, u + d + 2 * w, v), ((0, 4, 7, 3), u, v + d, u + d, v + d + h),
-                                         ((1, 0, 3, 2), u + d, v + d, u + d + w, v + d + h), ((5, 1, 2, 6), u + d + w, v + d, u + 2 * d + w, v + d + h), ((4, 5, 6, 7), u + 2 * d + w, v + d, u + 2 * d + 2 * w, v + d + h)):
-        pts = [k[p], k[q], k[r], k[t]]; n = np.cross(pts[2] - pts[0], pts[3] - pts[1]); l = np.linalg.norm(n)
-        if l < 1e-6: continue
-        n = n / l; yield pts, ((u2, v1), (u1, v1), (u1, v2), (u2, v2)), n if n @ (sum(pts) / 4 - meio) > 0 else -n
+    (x0, y0, z0), (w, h, d), (u, v) = c['de'], c['t'], c['uv']; g = c.get('folga', 0); x1, y1, z1 = x0 + w + g, y0 + h + g, z0 + d + g; x0 -= g; y0 -= g; z0 -= g
+    if c['vira']: x0, x1 = x1, x0
+    a, b, cc, dd, e, f, g, i = (x0, y0, z0), (x1, y0, z0), (x1, y1, z0), (x0, y1, z0), (x0, y0, z1), (x1, y0, z1), (x1, y1, z1), (x0, y1, z1)
+    for cantos, u1, v1, u2, v2, n in (((f, e, a, b), u + d, v, u + d + w, v + d, (0, -1, 0)), ((cc, dd, i, g), u + d + w, v + d, u + d + 2 * w, v, (0, 1, 0)), ((a, e, i, dd), u, v + d, u + d, v + d + h, (-1, 0, 0)),
+                                     ((b, a, dd, cc), u + d, v + d, u + d + w, v + d + h, (0, 0, -1)), ((f, b, cc, g), u + d + w, v + d, u + 2 * d + w, v + d + h, (1, 0, 0)), ((e, f, g, i), u + 2 * d + w, v + d, u + 2 * d + 2 * w, v + d + h, (0, 0, 1))):
+        yield cantos, ((u2, v1), (u1, v1), (u1, v2), (u2, v2)), (-n[0] if c['vira'] else n[0], n[1], n[2])
 
 
 class Vista:
@@ -226,17 +218,17 @@ class Vista:
         P = (s.m @ (np.array(pts, float) - np.array(s.c)).T).T * s.e; P[:, 0] += s.L / 2; P[:, 1] += s.A / 2; n = np.array(n)
         luz = 1 if brilho else min(1, .4 + .6 * (max(0, n @ s.l0) + max(0, n @ s.l1)))
         if s.escuro and not brilho: luz *= .13
-        H, W = tex.shape[:2]; us, vs = [x[0] * k for x in uvs], [x[1] * k for x in uvs]
-        for tri in ((0, 1, 2), (2, 3, 0)):              # como a placa de vídeo: dois triângulos
-            o, a, b = P[tri[0]], P[tri[1]] - P[tri[0]], P[tri[2]] - P[tri[0]]; det = a[0] * b[1] - a[1] * b[0]
-            if abs(det) < 1e-6: continue
-            T = P[list(tri)]; x0, x1 = max(0, int(T[:, 0].min())), min(s.L, int(T[:, 0].max()) + 2); y0, y1 = max(0, int(T[:, 1].min())), min(s.A, int(T[:, 1].max()) + 2)
-            if x0 >= x1 or y0 >= y1: continue
-            X, Y = np.meshgrid(np.arange(x0, x1) + .5 - o[0], np.arange(y0, y1) + .5 - o[1]); S = (X * b[1] - Y * b[0]) / det; R = (Y * a[0] - X * a[1]) / det
-            ok = (S >= -1e-9) & (R >= -1e-9) & (S + R <= 1 + 1e-9); Z = o[2] + S * a[2] + R * b[2] - (.02 if brilho else 0); ok &= Z < s.z[y0:y1, x0:x1]
-            m = lambda c: np.clip(c[tri[0]] + S * (c[tri[1]] - c[tri[0]]) + R * (c[tri[2]] - c[tri[0]]), min(c), max(c) - 1e-3)
-            cor = tex[np.clip(m(vs), 0, H - 1).astype(int), np.clip(m(us), 0, W - 1).astype(int)]; ok &= cor[..., 3] > 25
-            alvo = s.cor[y0:y1, x0:x1]; alvo[ok] = np.concatenate([np.clip(cor[..., :3] * luz, 0, 255), np.full(cor.shape[:2] + (1,), 255)], -1)[ok]; s.z[y0:y1, x0:x1][ok] = Z[ok]
+        o, a, b = P[0], P[1] - P[0], P[3] - P[0]; det = a[0] * b[1] - a[1] * b[0]
+        if abs(det) < 1e-6: return
+        x0, x1 = max(0, int(P[:, 0].min())), min(s.L, int(P[:, 0].max()) + 2); y0, y1 = max(0, int(P[:, 1].min())), min(s.A, int(P[:, 1].max()) + 2)
+        if x0 >= x1 or y0 >= y1: return
+        X, Y = np.meshgrid(np.arange(x0, x1) + .5 - o[0], np.arange(y0, y1) + .5 - o[1]); S = (X * b[1] - Y * b[0]) / det; T = (Y * a[0] - X * a[1]) / det
+        ok = (S >= 0) & (S <= 1) & (T >= 0) & (T <= 1); Z = o[2] + S * a[2] + T * b[2] - (.02 if brilho else 0); ok &= Z < s.z[y0:y1, x0:x1]
+        (u2, v1), (u1, _), (_, v2), _ = uvs; H, W = tex.shape[:2]
+        U = np.clip(((u2 + (u1 - u2) * S) * k), 0, W - 1e-3); V = np.clip(((v1 + (v2 - v1) * T) * k), 0, H - 1e-3)
+        # na beira exata vale o ponto de dentro
+        U = np.clip(U, min(u1, u2) * k, max(u1, u2) * k - 1e-3); V = np.clip(V, min(v1, v2) * k, max(v1, v2) * k - 1e-3); T4 = tex[V.astype(int), U.astype(int)]; ok &= T4[..., 3] > 25
+        alvo = s.cor[y0:y1, x0:x1]; alvo[ok] = np.concatenate([np.clip(T4[..., :3] * luz, 0, 255), np.full(T4.shape[:2] + (1,), 255)], -1)[ok]; s.z[y0:y1, x0:x1][ok] = Z[ok]
     def caixas(s, lista, m, o, tex, k, brilho=0):
         M = np.array(m); o = np.array(o, float)
         for c in lista:
@@ -252,5 +244,5 @@ class Vista:
             s.caixas(p.caixas, m, o, j.tex, D); s.caixas([c for c in p.caixas if c['luz']], m, o, j.luz, D, 1)
     def corpo(s, pele, pose=None):
         B = [('head', -4, -8, -4, 8, 8, 8, 0, 0), ('body', -4, 0, -2, 8, 12, 4, 16, 16), ('right_arm', -3, -2, -2, 4, 12, 4, 40, 16), ('left_arm', -1, -2, -2, 4, 12, 4, 32, 48), ('right_leg', -2, 0, -2, 4, 12, 4, 0, 16), ('left_leg', -2, 0, -2, 4, 12, 4, 16, 48)]
-        for n, x, y, z, w, h, d, u, v in B: s.caixas([dict(uv=(u, v), t=(w, h, d), cantos=[(x + w * a, y + h * b, z + d * c) for a, b, c in ((0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0), (0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1))])], giro(*(pose or {}).get(n, (0, 0, 0))), MEMBROS[n], pele, 1)
+        for n, x, y, z, w, h, d, u, v in B: s.caixas([dict(uv=(u, v), de=(x, y, z), t=(w, h, d), vira=False)], giro(*(pose or {}).get(n, (0, 0, 0))), MEMBROS[n], pele, 1)
     def imagem(s): return Image.fromarray(s.cor.astype(np.uint8))

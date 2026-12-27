@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "soberania:decreto_de_stiflerita"
+  },
+  "base": {
+    "item": "minecraft:netherite_hoe"
+  },
+  "addition": {
+    "tag": "c:ingots/stiflerita"
+  },
+  "result": {
+    "id": "soberania:enxada_de_stiflerita",
+    "count": 1
+  }
+}

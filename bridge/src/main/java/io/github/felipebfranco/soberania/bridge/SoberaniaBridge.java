@@ -41,6 +41,9 @@ import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
 import io.github.felipebfranco.soberania.bridge.npc.Sayings;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
+import io.github.felipebfranco.soberania.bridge.tiers.OreSeeding;
+import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
+import io.github.felipebfranco.soberania.bridge.tiers.TierEvents;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.IEventBus;
@@ -68,6 +71,7 @@ public final class SoberaniaBridge {
     public SoberaniaBridge(IEventBus modBus, ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, BridgeConfig.SPEC);
         SoberaniaContent.register(modBus);
+        TierContent.register(modBus);
         modBus.addListener(SoberaniaBridge::registerPayloads);
         ColonyLand.register();
         NeoForge.EVENT_BUS.register(VassalEvents.class);
@@ -87,6 +91,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
+        NeoForge.EVENT_BUS.register(TierEvents.class);
+        NeoForge.EVENT_BUS.register(OreSeeding.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
             AdaptabilityWatch.register();

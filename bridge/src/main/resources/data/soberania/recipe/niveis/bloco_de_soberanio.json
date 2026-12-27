@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "c:ingots/soberanio"
+    }
+  },
+  "result": {
+    "id": "soberania:bloco_de_soberanio",
+    "count": 1
+  }
+}

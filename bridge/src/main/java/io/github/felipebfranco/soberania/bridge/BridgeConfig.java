@@ -62,6 +62,22 @@ public final class BridgeConfig {
         .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
         .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
 
+    public static final ModConfigSpec.IntValue STIFLERITA_RARITY = BUILDER
+        .comment("Metais do reino: um em cada quantos chunks tem veio de Stiflerita, no fundo do mundo. 0 não põe nenhum. Vale para os chunks que ainda não receberam os seus.")
+        .defineInRange("metais.stiflerita_a_cada_chunks", 2, 0, 1000);
+
+    public static final ModConfigSpec.IntValue VELARITA_RARITY = BUILDER
+        .comment("O mesmo para a Velarita, no Nether.")
+        .defineInRange("metais.velarita_a_cada_chunks", 3, 0, 1000);
+
+    public static final ModConfigSpec.IntValue SOBERANIO_RARITY = BUILDER
+        .comment("O mesmo para o Soberânio, nas ilhas de fora do End.")
+        .defineInRange("metais.soberanio_a_cada_chunks", 3, 0, 1000);
+
+    public static final ModConfigSpec.IntValue VEINS_PER_TICK = BUILDER
+        .comment("Quantos chunks por tique recebem os veios. Os outros esperam a vez.")
+        .defineInRange("metais.chunks_por_tique", 4, 1, 64);
+
     static final ModConfigSpec SPEC = BUILDER.build();
 
     private BridgeConfig() {}

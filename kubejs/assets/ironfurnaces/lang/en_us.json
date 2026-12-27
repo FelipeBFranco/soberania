@@ -1,0 +1,11 @@
+{
+  "block.ironfurnaces.allthemodium_furnace": "Stiflerite Furnace",
+  "container.ironfurnaces.allthemodium_furnace": "Stiflerite Furnace",
+  "item.ironfurnaces.upgrade_allthemodium": "Netherite to Stiflerite Furnace Upgrade",
+  "block.ironfurnaces.vibranium_furnace": "Velarite Furnace",
+  "container.ironfurnaces.vibranium_furnace": "Velarite Furnace",
+  "item.ironfurnaces.upgrade_vibranium": "Stiflerite to Velarite Furnace Upgrade",
+  "block.ironfurnaces.unobtainium_furnace": "Sovereignium Furnace",
+  "container.ironfurnaces.unobtainium_furnace": "Sovereignium Furnace",
+  "item.ironfurnaces.upgrade_unobtainium": "Velarite to Sovereignium Furnace Upgrade"
+}

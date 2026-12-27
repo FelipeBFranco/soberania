@@ -41,3 +41,4 @@ O pack **soma** recompensa ao que cada mod já põe no baú; nada foi tirado, me
 - **Item novo no tema**: id ou `categoria:assunto[:camada]` da tabela de valores. O gerador escolhe a quantidade e a raridade para o sorteio valer o alvo da faixa.
 - **Fora de propósito**: cofres de provação (o pack os deixa repetir e virariam fazenda), geradores, vasos, casas de vila e o Templo do Okami.
 - **Medir**: `economia simular 2000` no servidor de teste, antes e depois, e `comparar.py`.
+- **Baú que transborda**: o jogo joga fora o que passa de 27 pilhas. Os que já vinham quase cheios estão em `[enxutos]` e ganham menos pilhas, mais valiosas. Os de `[herda]` já copiam o baú do jogo base (Repurposed Structures) e não recebem de novo. A coluna `transborda` da medição mostra quem precisa entrar nessas listas.

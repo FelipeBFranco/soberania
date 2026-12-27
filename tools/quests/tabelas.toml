@@ -1679,7 +1679,7 @@ itens = [
   "tensura:monster_leather_b 5 5",
   "tensura:elemental_essence 2 4",
   "tensura:silver_coin 20 7",
-  "tensura:battlewill_manual 1 5",
+  "tensura:magic_bottle 6 5",
   "tensura:steel_thread 12 5",
   "tensura:low_arcane_potion 5 5",
   "tensura:high_magisteel_ingot 5 4",
@@ -1797,16 +1797,16 @@ itens = [
   "tensura:grimoire_b 1 5",
   "tensura:grimoire_a 1 2",
   "tensura:grimoire_special_a 1 0.5",
-  "tensura:magic_tome 1 4",
+  "tensura:medium_arcane_potion 4 6",
 ]
 
 [grimorios_escolha]
 titulo = "Escolha o que estudar"
-icone = "tensura:magic_tome"
+icone = "tensura:grimoire_c"
 itens = [
-  "tensura:magic_tome 1 1",
   "tensura:grimoire_c 1 1",
-  "tensura:battlewill_manual 1 1",
+  "tensura:medium_arcane_potion 6 1",
+  "tensura:elemental_essence 6 1",
 ]
 
 [pilulas]
@@ -1994,7 +1994,7 @@ itens = [
   "eternal_starlight:crescent_pendant 1 2",
   "deeperdarker:resonarium_plate 4 4",
   "the_bumblezone:royal_jelly_bottle 4 4",
-  "the_bumblezone:honey_compass 1 3",
+  "the_bumblezone:honey_crystal_shards 12 3",
   "waystones:portal_scroll 2 4",
 ]
 

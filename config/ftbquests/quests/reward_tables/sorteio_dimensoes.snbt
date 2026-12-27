@@ -16,7 +16,7 @@
 		{ id: "7A000000005C0008", item: { count: 1, id: "eternal_starlight:crescent_pendant" }, weight: 2.0f }
 		{ id: "7A000000005C0009", item: { count: 4, id: "deeperdarker:resonarium_plate" }, weight: 4.0f }
 		{ id: "7A000000005C000A", item: { count: 4, id: "the_bumblezone:royal_jelly_bottle" }, weight: 4.0f }
-		{ id: "7A000000005C000B", item: { count: 1, id: "the_bumblezone:honey_compass" }, weight: 3.0f }
+		{ id: "7A000000005C000D", item: { count: 12, id: "the_bumblezone:honey_crystal_shards" }, weight: 3.0f }
 		{ id: "7A000000005C000C", item: { count: 2, id: "waystones:portal_scroll" }, weight: 4.0f }
 	]
 	title: "Lembrança de outro mundo"

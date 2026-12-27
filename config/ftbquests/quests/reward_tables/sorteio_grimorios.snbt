@@ -11,7 +11,7 @@
 		{ id: "7A00000000500003", item: { count: 1, id: "tensura:grimoire_b" }, weight: 5.0f }
 		{ id: "7A00000000500004", item: { count: 1, id: "tensura:grimoire_a" }, weight: 2.0f }
 		{ id: "7A00000000500005", item: { count: 1, id: "tensura:grimoire_special_a" }, weight: 0.5f }
-		{ id: "7A00000000500006", item: { count: 1, id: "tensura:magic_tome" }, weight: 4.0f }
+		{ id: "7A00000000500007", item: { count: 4, id: "tensura:medium_arcane_potion" }, weight: 6.0f }
 	]
 	title: "Um grimório"
 }

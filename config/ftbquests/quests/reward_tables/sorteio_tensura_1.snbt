@@ -14,7 +14,7 @@
 		{ id: "7A00000000490006", item: { count: 5, id: "tensura:monster_leather_b" }, weight: 5.0f }
 		{ id: "7A00000000490007", item: { count: 2, id: "tensura:elemental_essence" }, weight: 4.0f }
 		{ id: "7A00000000490008", item: { count: 20, id: "tensura:silver_coin" }, weight: 7.0f }
-		{ id: "7A00000000490009", item: { count: 1, id: "tensura:battlewill_manual" }, weight: 5.0f }
+		{ id: "7A0000000049000E", item: { count: 6, id: "tensura:magic_bottle" }, weight: 5.0f }
 		{ id: "7A0000000049000A", item: { count: 12, id: "tensura:steel_thread" }, weight: 5.0f }
 		{ id: "7A0000000049000B", item: { count: 5, id: "tensura:low_arcane_potion" }, weight: 5.0f }
 		{ id: "7A0000000049000C", item: { count: 5, id: "tensura:high_magisteel_ingot" }, weight: 4.0f }

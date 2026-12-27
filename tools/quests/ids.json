@@ -494,6 +494,7 @@
     "eternal_starlight:crescent_pendant": 8,
     "eternal_starlight:golem_steel_ingot": 7,
     "the_bumblezone:honey_compass": 11,
+    "the_bumblezone:honey_crystal_shards": 13,
     "the_bumblezone:royal_jelly_bottle": 10,
     "twilightforest:steeleaf_ingot": 4,
     "undergarden:froststeel_ingot": 5,
@@ -1130,15 +1131,18 @@
     "tensura:grimoire_c": 2,
     "tensura:grimoire_d": 1,
     "tensura:grimoire_special_a": 5,
-    "tensura:magic_tome": 6
+    "tensura:magic_tome": 6,
+    "tensura:medium_arcane_potion": 7
    },
    "n": 80
   },
   "grimorios_escolha": {
    "e": {
     "tensura:battlewill_manual": 3,
+    "tensura:elemental_essence": 5,
     "tensura:grimoire_c": 2,
-    "tensura:magic_tome": 1
+    "tensura:magic_tome": 1,
+    "tensura:medium_arcane_potion": 4
    },
    "n": 81
   },
@@ -2647,6 +2651,7 @@
     "tensura:high_quality_magic_crystal": 2,
     "tensura:low_arcane_potion": 11,
     "tensura:low_magisteel_ingot": 4,
+    "tensura:magic_bottle": 14,
     "tensura:medium_quality_magic_crystal": 1,
     "tensura:monster_leather_b": 6,
     "tensura:monster_leather_c": 5,

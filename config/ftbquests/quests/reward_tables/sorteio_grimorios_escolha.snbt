@@ -1,14 +1,14 @@
 {
 	icon: {
-		id: "tensura:magic_tome"
+		id: "tensura:grimoire_c"
 	}
 	id: "7A00000000510000"
 	loot_size: 1
 	order_index: 90
 	rewards: [
-		{ id: "7A00000000510001", item: { count: 1, id: "tensura:magic_tome" }, weight: 1.0f }
 		{ id: "7A00000000510002", item: { count: 1, id: "tensura:grimoire_c" }, weight: 1.0f }
-		{ id: "7A00000000510003", item: { count: 1, id: "tensura:battlewill_manual" }, weight: 1.0f }
+		{ id: "7A00000000510004", item: { count: 6, id: "tensura:medium_arcane_potion" }, weight: 1.0f }
+		{ id: "7A00000000510005", item: { count: 6, id: "tensura:elemental_essence" }, weight: 1.0f }
 	]
 	title: "Escolha o que estudar"
 }

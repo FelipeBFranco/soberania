@@ -7,6 +7,32 @@
 		id: "soberania:peca_de_mestre"
 	}
 	id: "0C00000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.99d, x: 1.28d, y: 2.88d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.99d, x: 1.28d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_historia.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.41d, x: 7.0d, y: 2.88d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.41d, x: 7.0d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fabrica.png", order: 2, rotation: 0.0d, width: 1.67d, x: 3.98d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.66d, x: 14.72d, y: 2.88d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.66d, x: 14.72d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_energia.png", order: 2, rotation: 0.0d, width: 1.67d, x: 12.45d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.39d, x: 4.03d, y: 8.3d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.39d, x: 4.03d, y: 6.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_magia.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 6.53d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 11.14d, x: 13.23d, y: 8.3d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 11.14d, x: 13.23d, y: 6.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_alem.png", order: 2, rotation: 0.0d, width: 1.0d, x: 9.18d, y: 6.53d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.38d, x: 2.73d, y: 14.62d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.38d, x: 2.73d, y: 11.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reino.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 11.2d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.0d, x: 9.73d, y: 14.62d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.0d, x: 9.73d, y: 11.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_cacada.png", order: 2, rotation: 0.0d, width: 1.5d, x: 6.81d, y: 11.2d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.69d, x: 15.99d, y: 14.62d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.69d, x: 15.99d, y: 11.2d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_porta.png", order: 2, rotation: 0.0d, width: 1.67d, x: 15.0d, y: 11.2d }
+	]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -18,6 +44,9 @@
 				"São seis metas, na ordem que você quiser: &benergia&r, &bduas famílias de máquina&r, &buma dimensão&r, o &bSigilo Arcano&r, a &bPrefeitura 4&r e &bdois chefes&r. O resto deste capítulo é caminho até elas."
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_block"
+			}
 			id: "0C00000001001000"
 			rewards: [
 				{
@@ -31,8 +60,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.3d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "O reino cresce. O que o alimenta agora é máquina."
 			tasks: [
 				{
@@ -42,8 +71,8 @@
 				}
 			]
 			title: "【História】 Ferro"
-			x: 0.0d
-			y: 0.0d
+			x: 1.28d
+			y: 1.82d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -77,16 +106,19 @@
 				}
 			]
 			title: "【História】 Peça de Mestre"
-			x: 0.0d
-			y: 1.75d
+			x: 1.28d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0C0000000100F000" "0C00000001012000" "0C00000001014000" "0C00000001015000" "0C00000001016000"]
 			description: [
 				"Existem muitas famílias de máquina neste mundo, e cada uma resolve quase tudo do seu jeito. Você não precisa de todas. Precisa de &eduas&r que se completem."
 				""
-				"Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé."
+				"Entre em duas das cinco famílias do quadro Fábrica. Esta quest abre quando a segunda estiver de pé."
 			]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
 			id: "0C00000001003000"
 			min_required_dependencies: 2
 			rewards: [
@@ -118,8 +150,8 @@
 				}
 			]
 			title: "【Marco】 Duas famílias"
-			x: 4.5d
-			y: 1.75d
+			x: 7.0d
+			y: 3.22d
 		}
 		{
 			dependencies: ["0C00000001018000" "0C00000001019000" "0C00000001017000" "0C0000000101A000"]
@@ -161,8 +193,8 @@
 				}
 			]
 			title: "【Marco】 Energia do reino"
-			x: 16.5d
-			y: 1.75d
+			x: 14.72d
+			y: 3.22d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -204,14 +236,17 @@
 				}
 			]
 			title: "【Marco】 Sigilo Arcano"
-			x: 23.25d
-			y: 0.0d
+			x: 3.28d
+			y: 7.89d
 		}
 		{
 			dependencies: ["0C0000000101B000" "0C0000000101C000" "0C0000000101D000" "0C0000000101E000"]
 			description: [
-				"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história."
+				"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do quadro &bAlém&r e volte com história."
 			]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
 			id: "0C00000001006000"
 			min_required_dependencies: 1
 			rewards: [
@@ -243,8 +278,8 @@
 				}
 			]
 			title: "【Marco】 Outro céu"
-			x: 0.0d
-			y: 8.5d
+			x: 13.23d
+			y: 9.39d
 		}
 		{
 			dependencies: ["0C0000000100C000"]
@@ -287,14 +322,17 @@
 				}
 			]
 			title: "【Marco】 Prefeitura 4"
-			x: 8.25d
-			y: 10.25d
+			x: 2.36d
+			y: 15.86d
 		}
 		{
 			dependencies: ["0C0000000101F000" "0C00000001020000" "0C00000001021000" "0C00000001022000" "0C00000001023000"]
 			description: [
-				"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver."
+				"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do quadro Caçada e pendure os troféus onde visita possa ver."
 			]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
 			id: "0C00000001008000"
 			min_required_dependencies: 2
 			rewards: [
@@ -326,15 +364,15 @@
 				}
 			]
 			title: "【Marco】 Dois a menos"
-			x: 12.75d
-			y: 10.25d
+			x: 10.39d
+			y: 15.66d
 		}
 		{
 			dependencies: ["0C00000001003000" "0C00000001004000" "0C00000001005000" "0C00000001006000" "0C00000001007000" "0C00000001008000"]
 			description: [
 				"Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada."
 				""
-				"Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:"
+				"Feche as seis metas, cada uma no fim do seu quadro, e a &6Era III: Mana&r se abre:"
 				"- duas famílias de máquinas e uma fonte de energia"
 				"- o &bSigilo Arcano&r e a &bPrefeitura 4&r"
 				"- um pé em outra dimensão e dois chefes no chão"
@@ -344,6 +382,9 @@
 				"&7Dica: o capítulo da Era III já está no livro. Leia as metas antes de sair correndo.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:iron_door"
+			}
 			id: "0C00000001009000"
 			rewards: [
 				{
@@ -364,7 +405,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Do outro lado não tem parafuso"
 			tasks: [
 				{
@@ -374,8 +415,8 @@
 				}
 			]
 			title: "【Marco】 O Portão"
-			x: 13.0d
-			y: 14.5d
+			x: 15.99d
+			y: 12.81d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -408,8 +449,8 @@
 				}
 			]
 			title: "[Reino] Mina"
-			x: 8.25d
-			y: 6.75d
+			x: 2.36d
+			y: 12.41d
 		}
 		{
 			dependencies: ["0C0000000100A000"]
@@ -441,8 +482,8 @@
 				}
 			]
 			title: "[Reino] Fundição"
-			x: 7.5d
-			y: 8.5d
+			x: 1.61d
+			y: 14.06d
 		}
 		{
 			dependencies: ["0C0000000100A000"]
@@ -470,7 +511,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Alguém abriu uma padaria sem te avisar"
 			tasks: [
 				{
@@ -481,8 +523,8 @@
 				}
 			]
 			title: "[Reino] Vinte e cinco almas"
-			x: 9.0d
-			y: 8.5d
+			x: 3.11d
+			y: 14.06d
 		}
 		{
 			dependencies: ["0C0000000100C000"]
@@ -493,6 +535,7 @@
 				""
 				"&7Veja antes: 【História】 Peça de Mestre.&r"
 			]
+			icon_scale: 0.8d
 			id: "0C0000000100D000"
 			optional: true
 			rewards: [
@@ -512,6 +555,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Guarda sozinho é só um homem com frio"
 			tasks: [
 				{
@@ -522,8 +567,8 @@
 				}
 			]
 			title: "[Reino] Quartel"
-			x: 9.75d
-			y: 10.25d
+			x: 3.86d
+			y: 15.86d
 		}
 		{
 			dependencies: ["0C0000000100D000"]
@@ -532,6 +577,7 @@
 				""
 				"A caçada deste capítulo fica mais leve quando alguém cuida da casa."
 			]
+			icon_scale: 0.8d
 			id: "0C0000000100E000"
 			optional: true
 			rewards: [
@@ -552,6 +598,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Dá para fazer uma fila bonita"
 			tasks: [
 				{
@@ -562,8 +610,8 @@
 				}
 			]
 			title: "[Reino] Oito lanças"
-			x: 9.75d
-			y: 12.0d
+			x: 3.86d
+			y: 17.51d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -573,6 +621,7 @@
 				"Escolha esta se o seu problema é falta de metal."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C0000000100F000"
 			optional: true
 			rewards: [
@@ -587,6 +636,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Família Mekanism"
 			tasks: [
 				{
@@ -596,14 +647,15 @@
 				}
 			]
 			title: "[Ferro] Infusor Metalúrgico"
-			x: 5.25d
-			y: 0.0d
+			x: 4.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C0000000100F000"]
 			description: [
 				"Faça &e4 Circuitos de Controle Básicos&r e uma &bCarcaça de Aço&r no caminho que o Infusor abriu. Quase toda máquina da família começa com esses dois."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001010000"
 			optional: true
 			rewards: [
@@ -618,6 +670,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O corpo e o cérebro"
 			tasks: [
 				{
@@ -633,14 +687,15 @@
 				}
 			]
 			title: "[Ferro] Circuito e carcaça"
-			x: 6.0d
-			y: 1.75d
+			x: 4.0d
+			y: 3.22d
 		}
 		{
 			dependencies: ["0C00000001010000"]
 			description: [
 				"A &bCâmara de Enriquecimento&r tira dois pós de cada minério. O mineiro continua cavando igual, e o Armazém enche em dobro."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001011000"
 			optional: true
 			rewards: [
@@ -661,6 +716,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Matemática que o Ferreiro aprova"
 			tasks: [
 				{
@@ -670,8 +727,8 @@
 				}
 			]
 			title: "[Ferro] Um vira dois"
-			x: 6.0d
-			y: 3.5d
+			x: 4.0d
+			y: 4.87d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -681,6 +738,7 @@
 				"Escolha esta se quer que o reino pareça uma cidade industrial de verdade."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001012000"
 			optional: true
 			rewards: [
@@ -695,6 +753,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Família Immersive Engineering"
 			tasks: [
 				{
@@ -704,14 +764,15 @@
 				}
 			]
 			title: "[Ferro] Bancada do Engenheiro"
-			x: 7.5d
-			y: 0.0d
+			x: 10.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001012000"]
 			description: [
 				"Faça &e27 Tijolos de Coque&r, empilhe num cubo de três por três e bata nele com o Martelo do Engenheiro. O forno troca carvão por &bcoque&r, que queima o dobro e vira aço, e ainda solta creosoto para tratar madeira."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001013000"
 			optional: true
 			rewards: [
@@ -726,6 +787,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Carvão que fez faculdade"
 			tasks: [
 				{
@@ -741,8 +804,8 @@
 				}
 			]
 			title: "[Ferro] Forno de coque"
-			x: 7.5d
-			y: 1.75d
+			x: 10.0d
+			y: 3.22d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -752,6 +815,7 @@
 				"Escolha esta se o seu problema é fio passando no meio da sala."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001014000"
 			optional: true
 			rewards: [
@@ -766,6 +830,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Família Ender IO"
 			tasks: [
 				{
@@ -775,8 +841,8 @@
 				}
 			]
 			title: "[Ferro] Fundidora de Ligas"
-			x: 9.0d
-			y: 0.0d
+			x: 5.5d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -788,6 +854,7 @@
 				"&7Dica: respeite o manômetro. O amarelo é aviso, o vermelho é obra nova.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001015000"
 			optional: true
 			rewards: [
@@ -802,6 +869,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Família PneumaticCraft"
 			tasks: [
 				{
@@ -811,8 +880,8 @@
 				}
 			]
 			title: "[Ferro] Válvula de pressão"
-			x: 10.5d
-			y: 0.0d
+			x: 8.5d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001002000"]
@@ -822,6 +891,7 @@
 				"Escolha esta se o seu problema é gente demais para alimentar."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001016000"
 			optional: true
 			rewards: [
@@ -836,6 +906,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Família Industrial Foregoing"
 			tasks: [
 				{
@@ -845,8 +917,8 @@
 				}
 			]
 			title: "[Ferro] Câmara de Dissolução"
-			x: 12.0d
-			y: 0.0d
+			x: 7.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -856,6 +928,7 @@
 				"É o jeito mais direto de acender a primeira lâmpada."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001017000"
 			optional: true
 			rewards: [
@@ -870,6 +943,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Simples, quente e honesto"
 			tasks: [
 				{
@@ -879,8 +954,8 @@
 				}
 			]
 			title: "[Ferro] Gerador a carvão"
-			x: 15.0d
-			y: 0.0d
+			x: 12.47d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C0000000100F000"]
@@ -890,6 +965,7 @@
 				"&7Dica: uma poça de lava no porão resolve a primeira fábrica inteira. Avise os cidadãos.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001018000"
 			optional: true
 			rewards: [
@@ -904,6 +980,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Lava também paga conta"
 			tasks: [
 				{
@@ -913,8 +991,8 @@
 				}
 			]
 			title: "[Ferro] Gerador de Calor"
-			x: 16.5d
-			y: 0.0d
+			x: 13.97d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -924,6 +1002,7 @@
 				"Ele se monta em &bFabricadores Mecânicos&r e pede um cristal médio de monstro."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001019000"
 			optional: true
 			rewards: [
@@ -938,6 +1017,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A roda d'água arranjou outro emprego"
 			tasks: [
 				{
@@ -947,8 +1028,8 @@
 				}
 			]
 			title: "[Ferro] Alternador"
-			x: 18.0d
-			y: 0.0d
+			x: 15.47d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001012000"]
@@ -958,6 +1039,7 @@
 				"&7Dica: até três rodas cabem no mesmo eixo. Água caindo empurra mais que água passando.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C0000000101A000"
 			optional: true
 			rewards: [
@@ -972,6 +1054,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O rio trabalha de noite"
 			tasks: [
 				{
@@ -986,8 +1070,8 @@
 				}
 			]
 			title: "[Ferro] Dínamo e roda"
-			x: 19.5d
-			y: 0.0d
+			x: 16.97d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -997,6 +1081,10 @@
 				"&7Dica: cair de lá te devolve ao mundo de cima, com toda a altura incluída. Leve paraquedas ou reza.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:glowstone"
+			}
 			id: "0C0000000101B000"
 			optional: true
 			rewards: [
@@ -1011,6 +1099,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Olhe para baixo só uma vez"
 			tasks: [
 				{
@@ -1020,8 +1110,8 @@
 				}
 			]
 			title: "[Mundo] Aether"
-			x: 0.0d
-			y: 6.75d
+			x: 10.98d
+			y: 7.74d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1031,6 +1121,10 @@
 				"Embaixo há uma floresta que nunca viu sol, metais próprios e moradores que acham você colorido demais."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:deepslate"
+			}
 			id: "0C0000000101C000"
 			optional: true
 			rewards: [
@@ -1045,6 +1139,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O porão tem porão"
 			tasks: [
 				{
@@ -1054,8 +1150,8 @@
 				}
 			]
 			title: "[Mundo] Undergarden"
-			x: 1.5d
-			y: 6.75d
+			x: 12.48d
+			y: 7.74d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1065,6 +1161,10 @@
 				"&7Dica: não roube mel na casa delas. A rainha tem memória longa e ferrão curto.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:honeycomb_block"
+			}
 			id: "0C0000000101D000"
 			optional: true
 			rewards: [
@@ -1079,6 +1179,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tire os sapatos, o chão é mel"
 			tasks: [
 				{
@@ -1088,8 +1190,8 @@
 				}
 			]
 			title: "[Mundo] Bumblezone"
-			x: 3.0d
-			y: 6.75d
+			x: 13.98d
+			y: 7.74d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1099,6 +1201,10 @@
 				"Deixe esta para quando as outras parecerem fáceis."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
 			id: "0C0000000101E000"
 			optional: true
 			rewards: [
@@ -1119,6 +1225,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Onde a noite não pede licença"
 			tasks: [
 				{
@@ -1128,8 +1236,8 @@
 				}
 			]
 			title: "[Mundo] Eternal Starlight"
-			x: 4.5d
-			y: 6.75d
+			x: 15.48d
+			y: 7.74d
 		}
 		{
 			dependencies: ["0C00000001001000" "0B00000000000118"]
@@ -1141,6 +1249,7 @@
 				"&7Dica: ela perde o rumo quando bate num escudo. Bata nela nessa hora.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C0000000101F000"
 			optional: true
 			rewards: [
@@ -1155,6 +1264,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Comprida, brava e apaixonada por jardins"
 			tasks: [
 				{
@@ -1165,8 +1276,8 @@
 				}
 			]
 			title: "[Caçada] Naga"
-			x: 12.75d
-			y: 6.75d
+			x: 11.75d
+			y: 12.41d
 		}
 		{
 			dependencies: ["0C0000000101F000"]
@@ -1175,6 +1286,7 @@
 				""
 				"Ele começa atrás de escudos que espada nenhuma fura: &erebata os projéteis dele de volta&r. Depois é briga comum, contra alguém que já morreu uma vez e não gostou."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001020000"
 			optional: true
 			rewards: [
@@ -1195,6 +1307,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ele mora na cobertura"
 			tasks: [
 				{
@@ -1205,8 +1319,8 @@
 				}
 			]
 			title: "[Caçada] O Lich"
-			x: 12.75d
-			y: 8.5d
+			x: 10.48d
+			y: 14.01d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1218,6 +1332,7 @@
 				"&7Dica: a Bússola do Explorador aponta para a câmara.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001021000"
 			optional: true
 			rewards: [
@@ -1238,6 +1353,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A armadura não está vazia"
 			tasks: [
 				{
@@ -1248,8 +1365,8 @@
 				}
 			]
 			title: "[Caçada] Ferrous Wroughtnaut"
-			x: 14.25d
-			y: 6.75d
+			x: 7.48d
+			y: 14.01d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1259,6 +1376,7 @@
 				"Derrote o &bFrostmaw&r. Leve fogo e não fique parado na frente do sopro."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001022000"
 			optional: true
 			rewards: [
@@ -1279,6 +1397,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não acorde quem dorme na neve"
 			tasks: [
 				{
@@ -1289,8 +1409,8 @@
 				}
 			]
 			title: "[Caçada] Frostmaw"
-			x: 15.75d
-			y: 6.75d
+			x: 11.98d
+			y: 14.01d
 		}
 		{
 			dependencies: ["0C00000001001000" "0B00000000000116"]
@@ -1300,6 +1420,7 @@
 				"Quem volta traz matéria-prima para equipamento de outra era. Vá em grupo, com resistência a fogo e um Obelisco perto do portal."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001023000"
 			optional: true
 			rewards: [
@@ -1320,6 +1441,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma máquina de guerra que ninguém desligou"
 			tasks: [
 				{
@@ -1330,8 +1453,8 @@
 				}
 			]
 			title: "[Caçada] Monstruosidade de Netherita"
-			x: 17.25d
-			y: 6.75d
+			x: 8.98d
+			y: 14.01d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -1341,6 +1464,7 @@
 				"Quatro vão para o Sigilo. As outras você vai agradecer por ter."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0C00000001024000"
 			optional: true
 			rewards: [
@@ -1355,6 +1479,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O pó que sobra de quem sabia demais"
 			tasks: [
 				{
@@ -1365,8 +1491,8 @@
 				}
 			]
 			title: "[Mana] Essência Arcana"
-			x: 25.5d
-			y: 0.0d
+			x: 5.53d
+			y: 7.74d
 		}
 		{
 			dependencies: ["0C00000001005000"]
@@ -1375,6 +1501,7 @@
 				""
 				"É a escola do &bArs Nouveau&r passando de curiosidade a ofício."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001025000"
 			optional: true
 			rewards: [
@@ -1395,6 +1522,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O novato ficou no volume um"
 			tasks: [
 				{
@@ -1404,14 +1533,15 @@
 				}
 			]
 			title: "[Mana] Livro de Aprendiz"
-			x: 22.5d
-			y: 1.75d
+			x: 2.53d
+			y: 9.54d
 		}
 		{
 			dependencies: ["0C00000001005000"]
 			description: [
 				"O outro jeito de gastar um Sigilo. O &bInfusor de Sangue&r é a entrada do &bEvilCraft&r, onde a tinta é vermelha e o livro não tem capítulo de ética."
 			]
+			icon_scale: 0.8d
 			id: "0C00000001026000"
 			optional: true
 			rewards: [
@@ -1426,6 +1556,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pergunte menos, limpe mais"
 			tasks: [
 				{
@@ -1435,9 +1567,12 @@
 				}
 			]
 			title: "[Mana] Infusor de Sangue"
-			x: 24.0d
-			y: 1.75d
+			x: 4.03d
+			y: 9.54d
 		}
+	]
+	subtitle: [
+		"O reino vira fábrica. Seis metas, na ordem que você quiser, abrem a Porta."
 	]
 	title: "Era II — Ferro"
 }

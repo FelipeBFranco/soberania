@@ -1,7 +1,8 @@
-titulo = "Espíritos e Labirinto"
-grupo = "tensura"
+titulo = "Espíritos e labirinto — Tensura"
+dica = "A Floresta Anciã, os espíritos e o Colosso Elemental."
+grupo = "mundo"
 icone = "tensura:element_core_empty"
-ordem = 70
+ordem = 6
 prefixo = "37"
 era = 2
 modo = "flexible"
@@ -26,6 +27,7 @@ opcional = true
 nome = "floresta"
 ramo = "A floresta"
 titulo = "A Floresta Anciã"
+icone = "minecraft:dark_oak_sapling"
 sub = "As árvores te ouviram chegar"
 texto = [
   "Rank A na mão, você já pode bater na porta dos espíritos. Ela fica na &bFloresta Anciã&r: troncos do tamanho de torre e hipokute brotando entre as raízes.",
@@ -61,7 +63,7 @@ sub = "Coleção de meteorologia"
 texto = [
   "Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço.",
   "",
-  "Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora.",
+  "Oito iguais acordam um Núcleo Vazio na Forja mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora.",
 ]
 depende = ["feras"]
 tarefas = ["item tensura:earth_elemental_shard 4", "item tensura:fire_elemental_shard 4", "item tensura:water_elemental_shard 4", "item tensura:wind_elemental_shard 4", "item tensura:space_elemental_shard 4"]
@@ -72,6 +74,7 @@ sem_receita = "cai do espírito de cada elemento"
 [[q]]
 nome = "labirinto"
 ramo = "O Labirinto"
+papel = "marco"
 titulo = "&6O Labirinto&r"
 sub = "Entre pela raiz"
 texto = [
@@ -82,8 +85,6 @@ texto = [
 depende = ["floresta"]
 tarefas = ["avanco tensura:labyrinth"]
 premios = ["xp 100", "item minecraft:golden_carrot 16"]
-forma = "hexagon"
-tamanho = 1.3
 icone = "tensura:labyrinth_stone"
 
 [[q]]
@@ -154,6 +155,7 @@ sem_receita = "refino ou alquimista anão"
 [[q]]
 nome = "colosso"
 ramo = "O Labirinto"
+papel = "fim"
 titulo = "&6O Colosso Elemental&r"
 sub = "Cinco elementos e um único mau humor"
 texto = [
@@ -166,24 +168,21 @@ texto = [
 depende = ["preparo"]
 tarefas = ["avanco tensura:spirit_protector"]
 premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
-forma = "gear"
-tamanho = 1.7
 
 [[q]]
 nome = "bencao"
 ramo = "O Labirinto"
+papel = "marco"
 titulo = "&6Abençoado&r"
 sub = "Vieram todos, e ficou apertado"
 texto = [
   "Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto.",
   "",
-  "Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto.",
+  "Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e ovo conta o resto.",
 ]
 depende = ["colosso"]
 tarefas = ["avanco tensura:blessed_one"]
 premios = ["xp 200", "item tensura:elemental_essence 8", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 # ── O reino agradece ──
 [[q]]

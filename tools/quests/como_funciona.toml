@@ -1,18 +1,20 @@
-titulo = "Como Funciona"
-grupo = "tensura"
+titulo = "Como funciona — EP e rank"
+dica = "As regras do Tensura que o jogo não explica: rank, cristais, resistências e súditos."
+grupo = "comeco"
 icone = "tensura:magic_bottle"
-ordem = 5
+ordem = 1
 prefixo = "33"
 era = 0
 modo = "flexible"
 
-# As regras do Tensura que o jogo não explica. Nada aqui tranca nada; "Antes da caçada", em Caça e Rank, continua a conversa.
+# As regras do Tensura que o jogo não explica. Nada aqui tranca nada; "Antes da caçada", em Caça e rank, continua a conversa.
 
 # ── As regras da casa ──
 [[q]]
 nome = "livro_confere"
 ramo = "As regras da casa"
 titulo = "O livro está olhando"
+icone = "minecraft:ender_eye"
 sub = "E anota tudo, até o que você queria esconder"
 texto = [
   "Quase tudo neste livro se marca sozinho: item na mão, monstro no chão, raça nova, habilidade aprendida, despertar.",
@@ -29,6 +31,7 @@ premios = ["xp 15", "item minecraft:bread 8"]
 nome = "tabela"
 ramo = "As regras da casa"
 titulo = "A tabela do medo"
+icone = "minecraft:ladder"
 sub = "Letras que decidem quem corre de quem"
 texto = [
   "Todo ser vivo daqui tem uma letra, e a letra sai do EP máximo:",
@@ -82,6 +85,7 @@ premios = ["xp 40", "item minecraft:experience_bottle 8"]
 nome = "resistencias"
 ramo = "As regras da casa"
 titulo = "Apanhar com método"
+icone = "minecraft:shield"
 sub = "O que não te mata vira currículo"
 texto = [
   "&bResistência&r se aprende sentindo na pele. Levar dano de um tipo ensina a aguentar aquele tipo, desde que a pancada seja boa: arranhão não conta.",
@@ -100,6 +104,7 @@ premios = ["xp 20", "item minecraft:golden_apple"]
 nome = "suditos_contam"
 ramo = "As regras da casa"
 titulo = "A conta do exército"
+icone = "minecraft:name_tag"
 sub = "Quem manda também leva crédito"
 texto = [
   "Quando um súdito seu mata, as quests de &bcaçar&r contam como se fosse você. Pode ficar atrás da linha sem culpa.",

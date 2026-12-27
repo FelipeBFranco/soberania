@@ -1,7 +1,8 @@
-titulo = "Grandes Caçadas I"
-grupo = "tensura"
+titulo = "Grandes caçadas I — até o Ifrit"
+dica = "Slime Supermassivo, Orc do Desastre, Shizu e Ifrit."
+grupo = "mundo"
 icone = "tensura:royal_blood"
-ordem = 80
+ordem = 7
 prefixo = "38"
 era = 2
 modo = "flexible"
@@ -11,6 +12,7 @@ modo = "flexible"
 nome = "quadro"
 ramo = "Antes de sair"
 titulo = "O quadro de caça"
+icone = "minecraft:painting"
 sub = "Lista de quem nunca foi derrotado, por enquanto"
 texto = [
   "Existe monstro, e existe &bnome&r. Estes têm nome: param uma aldeia inteira só de passar perto.",
@@ -43,6 +45,7 @@ sem_receita = "refino, alquimista anão ou baú"
 nome = "preparo_slime"
 ramo = "A gosma"
 titulo = "A Coroa do Rei Slime"
+icone = "minecraft:golden_helmet"
 sub = "Convite com data marcada"
 texto = [
   "O &bSlime Supermassivo&r é raríssimo em campo aberto, um entre mil. Mas existe um jeito mais direto: uma &bCoroa do Rei Slime&r, dessas que dormem em baú de masmorra velha.",
@@ -58,7 +61,9 @@ premios = ["xp 40", "item tensura_boss_structure:slime_king_summon"]
 [[q]]
 nome = "slime"
 ramo = "A gosma"
+papel = "marco"
 titulo = "&6Slime Supermassivo&r"
+icone = "minecraft:slime_block"
 sub = "Gelatina com código postal"
 texto = [
   "Entre cinquenta e cem mil de EP, todos moles. O perigo não é o golpe, é o peso: não fique embaixo.",
@@ -68,8 +73,6 @@ texto = [
 depende = ["preparo_slime"]
 tarefas = ["mata tensura:supermassive_slime"]
 premios = ["xp 150", "item minecraft:slime_ball 32", "bolsa"]
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "gelatina"
@@ -88,7 +91,9 @@ sem_receita = "cai de slimes"
 [[q]]
 nome = "lorde"
 ramo = "A fome"
+papel = "marco"
 titulo = "O Lorde Orc"
+icone = "minecraft:golden_axe"
 sub = "Um banquete andando"
 texto = [
   "De cada mil orcs, um nasce &bLorde&r. Onde ele está, os outros param de fugir. Perto de noventa mil de EP e fome de sobra.",
@@ -100,8 +105,6 @@ texto = [
 depende = ["arsenal"]
 tarefas = ["mata tensura:orc_lord"]
 premios = ["xp 125", "item minecraft:cooked_porkchop 32", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "preparo_orc"
@@ -122,6 +125,7 @@ sem_receita = "refino, alquimista anão ou baú"
 [[q]]
 nome = "orc_desastre"
 ramo = "A fome"
+papel = "marco"
 titulo = "&6Orc do Desastre&r"
 sub = "Ou você, ou o mapa inteiro"
 texto = [
@@ -132,8 +136,6 @@ texto = [
 depende = ["preparo_orc"]
 tarefas = ["avanco tensura:eat_or_be_eaten"]
 premios = ["xp 250", "item tensura:high_quality_magic_crystal 8", "dadiva"]
-forma = "gear"
-tamanho = 1.7
 
 [[q]]
 nome = "povo_orc"
@@ -158,7 +160,7 @@ sub = "Alguém ainda dá aula ali"
 texto = [
   "Existe uma escola na planície, com carteiras no lugar e ninguém nelas. Quase ninguém.",
   "",
-  "O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de Habilidades.",
+  "O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de habilidades.",
 ]
 depende = ["arsenal"]
 tarefas = ["habilidade tensura:heat_resistance"]
@@ -168,7 +170,9 @@ icone = "minecraft:blaze_powder"
 [[q]]
 nome = "shizu"
 ramo = "O fogo"
+papel = "marco"
 titulo = "Shizu"
+icone = "minecraft:blaze_powder"
 sub = "A máscara está rachada"
 texto = [
   "Quase duzentos mil de EP e uma espada que não treme. Ela luta como quem pede desculpas.",
@@ -178,12 +182,11 @@ texto = [
 depende = ["preparo_shizu"]
 tarefas = ["mata tensura:shizu"]
 premios = ["xp 150", "item minecraft:golden_apple 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "ifrit"
 ramo = "O fogo"
+papel = "marco"
 titulo = "&6Ifrit&r"
 sub = "O inquilino"
 texto = [
@@ -194,8 +197,6 @@ texto = [
 depende = ["shizu"]
 tarefas = ["avanco tensura:conqueror_of_flames"]
 premios = ["xp 250", "item tensura:element_core_fire", "dadiva"]
-forma = "gear"
-tamanho = 1.7
 
 [[q]]
 nome = "memorial"

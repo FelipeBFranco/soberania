@@ -19,7 +19,9 @@
     "EntityRenderDispatcherMixin",
     "MapUploadMixin",
     "OverlayHandlerAccessor",
-    "PlayerRendererMixin"
+    "PlayerRendererMixin",
+    "QuestPanelAccessor",
+    "QuestScreenMixin"
   ],
   "server": [
     "DedicatedServerMixin"

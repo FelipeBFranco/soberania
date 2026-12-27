@@ -1,7 +1,8 @@
-titulo = "Alquimia e arcanos"
-grupo = "pilares"
+titulo = "Alquimia e arcanos — Theurgy"
+dica = "Theurgy, Forbidden & Arcanus e Mahou Tsukai: transformar uma coisa em outra."
+grupo = "mana"
 icone = "theurgy:incubator"
-ordem = 44
+ordem = 6
 prefixo = "4D"
 era = 2
 laterais = "texto"
@@ -16,8 +17,6 @@ nome = "varinha"
 ramo = "Espagíria"
 titulo = "A varinha que aponta"
 sub = "Mineração com boa educação"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "Vidro e gravetos fazem a &bVarinha de Adivinhação de Vidro&r, do &bTheurgy&r. &eAgache e clique&r num minério para sintonizar; depois &esegure o botão direito&r e ela procura o bloco mais próximo daquele tipo.",
   "",
@@ -103,10 +102,9 @@ premios = ["xp 75", "item minecraft:raw_iron 8"]
 [[q]]
 nome = "incubadora"
 ramo = "Espagíria"
+papel = "marco"
 titulo = "Incubadora"
 sub = "Junte tudo e finja surpresa"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "A &bIncubadora&r fica sobre o quarto braseiro, com três &brecipientes&r em volta: um de Sal, um de Enxofre e um de Mercúrio. Encha cada um com a sua parte.",
   "",
@@ -121,10 +119,9 @@ premios = ["xp 125", "item minecraft:raw_iron 32", "bolsa"]
 [[q]]
 nome = "reformacao"
 ramo = "Espagíria"
+papel = "marco"
 titulo = "Arranjo de Reformação"
 sub = "Lápis entra, quartzo sai"
-forma = "hexagon"
-tamanho = 1.5
 icone = "theurgy:reformation_target_pedestal"
 texto = [
   "O &bArranjo de Reformação&r troca um enxofre por outro do mesmo tipo e valor. Ele tem um &bPedestal de Fonte&r, com o que você tem de sobra, um &bde Alvo&r, com uma amostra do que falta, e um &bde Resultado&r.",
@@ -144,8 +141,6 @@ nome = "cristal_arcano"
 ramo = "Arcano proibido"
 titulo = "Cristal Arcano"
 sub = "Proibido por quem, ninguém lembra"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "O &bForbidden & Arcanus&r começa cavando. O minério de &bCristal Arcano&r aparece entre as camadas &e-40 e 14&r, e a &bPedra Sombria&r fica bem no fundo, colada na rocha matriz.",
   "",
@@ -204,10 +199,9 @@ premios = ["xp 100", "item minecraft:coal_block 2"]
 [[q]]
 nome = "forja_de_hefesto"
 ramo = "Arcano proibido"
+papel = "marco"
 titulo = "Forja de Hefesto"
 sub = "Sessenta e um blocos de compromisso"
-forma = "hexagon"
-tamanho = 1.5
 icone = "minecraft:smithing_table"
 texto = [
   "Um piso redondo de 9 blocos de Pedra Sombria Polida. No centro, um bloco &bTalhado Dourado&r, com quatro &bArcanos Cinzelados&r encostados nos lados.",
@@ -243,8 +237,6 @@ nome = "circulo_de_sangue"
 ramo = "Círculos de sangue"
 titulo = "Você está qualificado"
 sub = "O currículo é um círculo no chão"
-forma = "gear"
-tamanho = 1.5
 icone = "mahoutsukai:dagger"
 texto = [
   "O &bMahou Tsukai&r tem uma exigência só: sangrar um pouco. Machuque-se com a &bAdaga&r e, logo em seguida, aperte a tecla de desenhar círculo, em &eControles, Mahou Tsukai&r.",
@@ -303,10 +295,9 @@ premios = ["xp 100", "item minecraft:diamond 2"]
 [[q]]
 nome = "caliburn"
 ramo = "Círculos de sangue"
+papel = "marco"
 titulo = "A espada no lago"
 sub = "A dona do lago saiu de férias"
-forma = "hexagon"
-tamanho = 1.5
 icone = "mahoutsukai:caliburn"
 texto = [
   "O círculo de &bConsolidação de Poder&r vira um lago, que cresce gastando a sua mana. Quando chegar ao tamanho máximo, jogue nele uma &eespada encantada&r.",

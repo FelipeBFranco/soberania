@@ -8076,6 +8076,15 @@
     "marcar Fixei uma missão": 1
    }
   },
+  "formas": {
+   "n": 32,
+   "p": {
+    "xp": 1
+   },
+   "t": {
+    "marcar Sei ler uma página": 1
+   }
+  },
   "guias": {
    "n": 13,
    "p": {

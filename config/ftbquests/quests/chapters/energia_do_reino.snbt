@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "energia_do_reino"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "powah:crystal_niotic"
 	}
 	id: "4200000000000000"
-	order_index: 25
+	images: [
+		{ alpha: 80, color: 0, height: 12.68d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.96d, x: 2.12d, y: 5.44d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.96d, x: 2.12d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fornalhas.png", order: 2, rotation: 0.0d, width: 2.25d, x: 1.26d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.68d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.58d, x: 7.9d, y: 5.44d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.58d, x: 7.9d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_powah.png", order: 2, rotation: 0.0d, width: 1.25d, x: 5.49d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.68d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 14.05d, y: 5.44d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 14.05d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_rede.png", order: 2, rotation: 0.0d, width: 1.0d, x: 12.28d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 12.68d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 18.35d, y: 5.44d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 18.35d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reator.png", order: 2, rotation: 0.0d, width: 1.5d, x: 17.89d, y: 0.36d }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -34,8 +48,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Uma fornalha com ambição"
 			tasks: [
 				{
@@ -45,8 +59,8 @@
 				}
 			]
 			title: "Gerador de Cobre"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4200000001001000"]
@@ -77,8 +91,8 @@
 				}
 			]
 			title: "Ferro, depois ouro"
-			x: 0.75d
-			y: 1.75d
+			x: 1.75d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4200000001002000"]
@@ -87,6 +101,7 @@
 				""
 				"É o destino honesto daquele baú de cenouras que ninguém admite ter plantado."
 			]
+			icon_scale: 0.8d
 			id: "4200000001003000"
 			optional: true
 			rewards: [
@@ -101,6 +116,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Sobrou bolo? Sobrou luz."
 			tasks: [
 				{
@@ -110,8 +127,8 @@
 				}
 			]
 			title: "Gerador Culinário"
-			x: 0.0d
-			y: 3.5d
+			x: 1.0d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4200000001002000"]
@@ -148,8 +165,8 @@
 				}
 			]
 			title: "Gerador de Obsidiana"
-			x: 1.5d
-			y: 3.5d
+			x: 2.5d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4200000001004000"]
@@ -158,6 +175,7 @@
 				""
 				"&7Dica: uma bomba no Nether e um tanque de ender resolvem o abastecimento da cidade.&r"
 			]
+			icon_scale: 0.8d
 			id: "4200000001005000"
 			optional: true
 			rewards: [
@@ -172,6 +190,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Lava no copo, por favor"
 			tasks: [
 				{
@@ -181,8 +201,8 @@
 				}
 			]
 			title: "Gerador Magmático"
-			x: 0.75d
-			y: 5.25d
+			x: 1.75d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4200000001004000"]
@@ -191,6 +211,7 @@
 				""
 				"Vale quando matar Wither virou rotina. Até lá, a estrela rende mais num Sinalizador."
 			]
+			icon_scale: 0.8d
 			id: "4200000001006000"
 			optional: true
 			rewards: [
@@ -211,6 +232,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Queimar troféu também é um jeito"
 			tasks: [
 				{
@@ -220,8 +243,8 @@
 				}
 			]
 			title: "Gerador de Estrela do Nether"
-			x: 2.25d
-			y: 5.25d
+			x: 3.25d
+			y: 6.77d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -245,7 +268,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Barro, carvão e um balde de coragem"
 			tasks: [
 				{
@@ -261,8 +284,8 @@
 				}
 			]
 			title: "Pasta Dielétrica"
-			x: 7.5d
-			y: 0.0d
+			x: 7.9d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4200000001007000"]
@@ -293,8 +316,8 @@
 				}
 			]
 			title: "Gerador Térmico"
-			x: 5.25d
-			y: 1.75d
+			x: 5.65d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4200000001007000"]
@@ -305,6 +328,7 @@
 				""
 				"&7Dica: uma Lente de Ender aplicada no painel faz ele enxergar através dos blocos.&r"
 			]
+			icon_scale: 0.8d
 			id: "4200000001009000"
 			optional: true
 			rewards: [
@@ -319,6 +343,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O patrão de folga à noite"
 			tasks: [
 				{
@@ -329,8 +355,8 @@
 				}
 			]
 			title: "Painel Solar"
-			x: 6.75d
-			y: 1.75d
+			x: 7.15d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4200000001007000"]
@@ -361,8 +387,8 @@
 				}
 			]
 			title: "Célula de Energia"
-			x: 8.25d
-			y: 1.75d
+			x: 8.65d
+			y: 3.37d
 		}
 		{
 			dependencies: ["420000000100A000" "0C00000001005000"]
@@ -393,7 +419,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "O raio aprendeu a ter pontaria"
 			tasks: [
 				{
@@ -409,8 +435,8 @@
 				}
 			]
 			title: "Orbe Energizante"
-			x: 8.25d
-			y: 3.5d
+			x: 8.65d
+			y: 5.02d
 		}
 		{
 			dependencies: ["420000000100B000"]
@@ -442,8 +468,8 @@
 				}
 			]
 			title: "Aço Energizado"
-			x: 8.25d
-			y: 5.25d
+			x: 8.65d
+			y: 6.67d
 		}
 		{
 			dependencies: ["420000000100C000"]
@@ -493,8 +519,8 @@
 				}
 			]
 			title: "Três cristais"
-			x: 7.5d
-			y: 7.0d
+			x: 8.28d
+			y: 8.32d
 		}
 		{
 			dependencies: ["4200000001007000"]
@@ -526,8 +552,8 @@
 				}
 			]
 			title: "Uraninita"
-			x: 9.75d
-			y: 1.75d
+			x: 10.15d
+			y: 3.37d
 		}
 		{
 			dependencies: ["420000000100E000" "420000000100C000"]
@@ -556,7 +582,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Trinta e seis blocos e nenhuma planta baixa"
 			tasks: [
 				{
@@ -567,8 +593,8 @@
 				}
 			]
 			title: "Reator do Powah"
-			x: 9.0d
-			y: 7.0d
+			x: 9.78d
+			y: 8.32d
 		}
 		{
 			dependencies: ["420000000100D000"]
@@ -577,6 +603,7 @@
 				""
 				"Ponha mais hastes, e melhores, antes de tentar. Com as iniciais, dá tempo de plantar uma floresta."
 			]
+			icon_scale: 0.8d
 			id: "4200000001010000"
 			optional: true
 			rewards: [
@@ -597,6 +624,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O último degrau tem estrela"
 			tasks: [
 				{
@@ -607,8 +636,8 @@
 				}
 			]
 			title: "Cristal de Nitro"
-			x: 7.5d
-			y: 8.75d
+			x: 8.28d
+			y: 9.97d
 		}
 		{
 			dependencies: ["0C00000001004000"]
@@ -618,6 +647,7 @@
 				"Todo reino descobre, cedo ou tarde, qual máquina estava roubando a luz da escola."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4200000001011000"
 			optional: true
 			rewards: [
@@ -632,6 +662,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O que não se mede, apaga"
 			tasks: [
 				{
@@ -641,8 +673,8 @@
 				}
 			]
 			title: "Medidor de energia"
-			x: 12.75d
-			y: 0.0d
+			x: 12.55d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0C00000001004000"]
@@ -668,6 +700,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Redstone prensada contra o fundo do mundo"
 			tasks: [
 				{
@@ -678,8 +711,8 @@
 				}
 			]
 			title: "Flux"
-			x: 15.0d
-			y: 0.0d
+			x: 14.8d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4200000001012000"]
@@ -708,6 +741,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Cabo é coisa de quem não tem Flux"
 			tasks: [
 				{
@@ -722,8 +756,8 @@
 				}
 			]
 			title: "Plugue e Ponto"
-			x: 15.0d
-			y: 1.75d
+			x: 14.8d
+			y: 3.52d
 		}
 		{
 			dependencies: ["4200000001013000"]
@@ -732,6 +766,7 @@
 				""
 				"Escolha na janela dele quais partes do inventário recebem. Broca, mochila a jato e escudo param de morrer no meio do serviço."
 			]
+			icon_scale: 0.8d
 			id: "4200000001014000"
 			optional: true
 			rewards: [
@@ -752,6 +787,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ferramenta que se carrega no seu bolso"
 			tasks: [
 				{
@@ -761,8 +798,8 @@
 				}
 			]
 			title: "Controlador de Flux"
-			x: 14.25d
-			y: 3.5d
+			x: 14.05d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4200000001013000"]
@@ -771,6 +808,7 @@
 				""
 				"Ponha um e pare de perder o que os painéis fazem ao meio-dia."
 			]
+			icon_scale: 0.8d
 			id: "4200000001015000"
 			optional: true
 			rewards: [
@@ -785,6 +823,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma caixa-d'água para raios"
 			tasks: [
 				{
@@ -794,8 +834,8 @@
 				}
 			]
 			title: "Armazenamento de Flux"
-			x: 15.75d
-			y: 3.5d
+			x: 15.55d
+			y: 5.17d
 		}
 		{
 			dependencies: ["0C00000001004000"]
@@ -834,8 +874,8 @@
 				}
 			]
 			title: "Grafite e urânio"
-			x: 18.75d
-			y: 0.0d
+			x: 18.35d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4200000001016000" "0C00000001002000"]
@@ -866,7 +906,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Três por três por três, e um pouco de fé"
 			tasks: [
 				{
@@ -902,9 +942,12 @@
 				}
 			]
 			title: "O primeiro reator"
-			x: 18.75d
-			y: 1.75d
+			x: 18.35d
+			y: 3.47d
 		}
 	]
-	title: "Energia do reino"
+	subtitle: [
+		"Geradores, baterias, rede sem fio e o primeiro reator."
+	]
+	title: "Energia — Powah e Flux"
 }

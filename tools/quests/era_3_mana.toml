@@ -1,4 +1,5 @@
 titulo = "Era III — Mana"
+dica = "Magia de gente grande, mundos distantes e o seu despertar."
 grupo = "eras"
 icone = "soberania:coracao_do_reino"
 ordem = 3
@@ -9,8 +10,9 @@ laterais = "texto"
 # ── Fio principal ──
 [[q]]
 nome = "mana"
-ramo = "Fio principal"
+ramo = "História"
 titulo = "【História】 Mana"
+icone = "minecraft:amethyst_shard"
 sub = "O que o ferro empurra, a mana convence"
 texto = [
   "As máquinas ficaram para trás do portão, trabalhando. Aqui dentro o ar pesa. Pedra responde, livro reclama, e a noite passou a ter opinião sobre você.",
@@ -20,12 +22,11 @@ texto = [
 depende = ["era_2_ferro:porta"]
 tarefas = ["marcar Que a mana cante"]
 premios = ["xp 100", "item irons_spellbooks:arcane_essence 16"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "coracao"
-ramo = "Fio principal"
+ramo = "História"
+papel = "marco"
 titulo = "【História】 Coração do Reino"
 sub = "Agora ele bate sozinho"
 texto = [
@@ -38,16 +39,17 @@ texto = [
 depende = ["mana"]
 tarefas = ["item soberania:coracao_do_reino"]
 premios = ["xp 200", "item tensura:medium_quality_magic_crystal 8", "bolsa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "duas_escolas"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Escolas"
+papel = "marco"
 titulo = "【Marco】 Duas escolas"
+icone = "minecraft:enchanting_table"
 sub = "Quem lê um livro só vira fanático"
 texto = [
-  "Leve &eduas escolas de magia&r até a meta delas, no ramo Escolas. Uma dá poder, duas dão escolha.",
+  "Leve &eduas escolas de magia&r até a meta delas, no quadro Escolas. Uma dá poder, duas dão escolha.",
   "",
   "Chame alguém do grupo para cuidar de cada uma. Reino em que só o rei faz magia para quando o rei dorme.",
 ]
@@ -55,13 +57,14 @@ depende = ["esc_ars", "esc_pergaminho", "esc_espiritos", "esc_sangue", "esc_brux
 minimo = 2
 tarefas = ["marcar Duas escolas de pé"]
 premios = ["xp 200", "item tensura:high_quality_magic_crystal 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "armazem_que_pensa"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Armazém digital"
+papel = "marco"
 titulo = "【Marco】 O armazém que pensa"
+icone = "minecraft:ender_chest"
 sub = "Peça, e ele fabrica"
 texto = [
   "Ponha de pé &euma rede digital&r, do Applied Energistics 2 ou do Refined Storage. As duas fazem o mesmo: guardam tudo num lugar só e &bfabricam sob encomenda&r.",
@@ -72,16 +75,17 @@ depende = ["rede_me", "rede_refinada"]
 minimo = 1
 tarefas = ["marcar O armazém responde quando eu chamo"]
 premios = ["xp 200", "item minecraft:diamond 4", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "duas_fronteiras"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Fronteiras"
+papel = "marco"
 titulo = "【Marco】 Duas fronteiras"
+icone = "minecraft:end_portal_frame"
 sub = "O mapa acabou. Você não."
 texto = [
-  "Complete &eduas fronteiras&r do ramo Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa.",
+  "Complete &eduas fronteiras&r do quadro Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa.",
   "",
   "Leve um &bAtlas&r e uma Pedra de Warp. Voltar também é uma habilidade.",
 ]
@@ -89,12 +93,12 @@ depende = ["dragao", "outro_lado", "luz_estelar", "fim_do_crepusculo", "sol_do_a
 minimo = 2
 tarefas = ["marcar Duas bandeiras fincadas longe de casa"]
 premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "prefeitura_5"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Colônia"
+papel = "marco"
 titulo = "【Marco】 Prefeitura 5"
 sub = "O último andar"
 texto = [
@@ -105,16 +109,17 @@ texto = [
 depende = ["cidade"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
 premios = ["xp 250", "ep 200", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "dois_gigantes"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Gigantes"
+papel = "marco"
 titulo = "【Marco】 Dois gigantes"
+icone = "minecraft:dragon_head"
 sub = "Eles tinham nome antes de você nascer"
 texto = [
-  "Derrote &edois gigantes&r do ramo Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali.",
+  "Derrote &edois gigantes&r do quadro Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali.",
   "",
   "&7Dica: nenhum deles pode ser duplicado nem chamado por máquina. Cada vitória é uma viagem.&r",
 ]
@@ -122,16 +127,16 @@ depende = ["guardiao_ender", "ignis", "maquina_das_cavernas", "fossil", "leviata
 minimo = 2
 tarefas = ["marcar Dois gigantes no chão"]
 premios = ["xp 250", "item minecraft:enchanted_golden_apple", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "despertar"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Você"
+papel = "marco"
 titulo = "【Marco】 Despertar"
 sub = "Todo mundo percebeu antes de você"
 texto = [
-  "Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão nos capítulos de Tensura.",
+  "Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão na parte Evolução, no capítulo Semente e ovo.",
   "",
   "Quando acontecer, o reino sente junto. Quem estiver ao seu lado, e sob o seu nome, cresce com você.",
   "",
@@ -141,18 +146,19 @@ depende = ["calamidade"]
 tarefas = ["avanco tensura:higher_form | Despertar como Lorde Demônio ou Herói"]
 premios = ["xp 300", "ep 500", "dadiva"]
 icone = "tensura:high_quality_magic_crystal"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "porta"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "A Porta"
+papel = "fim"
 titulo = "【Marco】 Ninguém acima"
+icone = "minecraft:crying_obsidian"
 sub = "Do outro lado só tem céu"
 texto = [
   "Duas escolas, um armazém que responde, a cidade cheia, gigantes no chão e um nome que os espíritos repetem baixo.",
   "",
-  "Feche as sete metas, cada uma no pé do seu ramo, e a &6Era IV: Soberania&r se abre:",
+  "Feche as sete metas, cada uma no fim do seu quadro, e a &6Era IV: Soberania&r se abre:",
   "- o &bCoração do Reino&r e &bduas escolas&r",
   "- o &barmazém digital&r e &bduas fronteiras&r",
   "- a &bPrefeitura 5&r, &bdois gigantes&r e o &bdespertar&r",
@@ -162,8 +168,6 @@ texto = [
 depende = ["coracao", "duas_escolas", "armazem_que_pensa", "duas_fronteiras", "prefeitura_5", "dois_gigantes", "despertar"]
 tarefas = ["marcar Abrir a última porta"]
 premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
-forma = "gear"
-tamanho = 2.0
 
 # ── Escolas: duas bastam ──
 [[q]]
@@ -268,6 +272,7 @@ premios = ["xp 100", "item minecraft:quartz 32"]
 [[q]]
 nome = "rede_me"
 ramo = "Armazém digital"
+papel = "marco"
 titulo = "[Ferro] Controlador ME"
 sub = "O cérebro cabe num bloco"
 texto = [
@@ -280,11 +285,11 @@ texto = [
 depende = ["meteorito", "coracao"]
 tarefas = ["item ae2:controller"]
 premios = ["xp 200", "item ae2:fluix_crystal 8", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "rede_refinada"
 ramo = "Armazém digital"
+papel = "marco"
 titulo = "[Ferro] Controladora do Refined Storage"
 sub = "A mesma ideia, sem canais"
 texto = [
@@ -295,7 +300,6 @@ texto = [
 depende = ["mana", "armazem:rumo_refined", "coracao"]
 tarefas = ["item refinedstorage:controller"]
 premios = ["xp 200", "item refinedstorage:quartz_enriched_iron 16", "trouxa"]
-forma = "hexagon"
 
 # ── Fronteiras: duas bastam ──
 [[q]]
@@ -354,7 +358,7 @@ sub = "O palácio é lindo. A anfitriã, nem tanto."
 texto = [
   "Na &bGeleira&r da Floresta do Crepúsculo há um palácio de gelo com cor de aurora. No topo dele, a &6Rainha da Neve&r.",
   "",
-  "A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo da Floresta do Crepúsculo conta a ordem.",
+  "A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo Crepúsculo, na parte Mundo, conta a ordem.",
 ]
 depende = ["mana", "era_2_ferro:lich"]
 tarefas = ["avanco twilightforest:progress_glacier | Derrotar a Rainha da Neve"]

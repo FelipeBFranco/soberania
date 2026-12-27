@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "industrial_foregoing"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "industrialforegoing:machine_frame_advanced"
 	}
 	id: "4600000000000000"
-	order_index: 29
+	images: [
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.92d, x: 1.25d, y: 3.94d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.92d, x: 1.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_latex.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 5.4d, y: 3.94d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 5.4d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_lavoura.png", order: 2, rotation: 0.0d, width: 1.75d, x: 3.95d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.43d, x: 10.2d, y: 3.94d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.43d, x: 10.2d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_rebanho.png", order: 2, rotation: 0.0d, width: 1.75d, x: 9.35d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.8d, x: 16.7d, y: 3.94d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.8d, x: 16.7d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_industria.png", order: 2, rotation: 0.0d, width: 2.08d, x: 13.69d, y: 0.36d }
+	]
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,8 +46,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "A árvore chora, a fábrica agradece"
 			tasks: [
 				{
@@ -48,8 +62,8 @@
 				}
 			]
 			title: "Extrator de Fluido"
-			x: 0.0d
-			y: 0.0d
+			x: 1.25d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4600000001001000"]
@@ -86,8 +100,8 @@
 				}
 			]
 			title: "Borracha"
-			x: 0.0d
-			y: 1.75d
+			x: 1.25d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4600000001002000"]
@@ -119,8 +133,8 @@
 				}
 			]
 			title: "Plástico"
-			x: 0.0d
-			y: 3.5d
+			x: 1.25d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4600000001003000" "0C00000001002000"]
@@ -149,7 +163,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Mergulhe tudo e espere"
 			tasks: [
 				{
@@ -164,8 +178,8 @@
 				}
 			]
 			title: "Câmara de Dissolução"
-			x: 0.0d
-			y: 5.25d
+			x: 1.25d
+			y: 6.82d
 		}
 		{
 			dependencies: ["4600000001003000"]
@@ -195,6 +209,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Dois vizinhos que nunca brigam"
 			tasks: [
 				{
@@ -209,8 +224,8 @@
 				}
 			]
 			title: "Semear e colher"
-			x: 3.75d
-			y: 0.0d
+			x: 4.65d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4600000001005000"]
@@ -246,8 +261,8 @@
 				}
 			]
 			title: "Biorreator"
-			x: 3.0d
-			y: 1.75d
+			x: 3.9d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4600000001005000"]
@@ -258,6 +273,7 @@
 				""
 				"&7Veja antes: Câmara de Dissolução.&r"
 			]
+			icon_scale: 0.8d
 			id: "4600000001007000"
 			optional: true
 			rewards: [
@@ -272,6 +288,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Alguém tinha que falar disso"
 			tasks: [
 				{
@@ -291,8 +309,8 @@
 				}
 			]
 			title: "O ciclo do estrume"
-			x: 4.5d
-			y: 1.75d
+			x: 5.4d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4600000001004000"]
@@ -302,6 +320,7 @@
 				"Ocupa um bloco. Boa para o que é raro e não para o que é pão."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4600000001008000"
 			optional: true
 			rewards: [
@@ -316,6 +335,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma planta mimada"
 			tasks: [
 				{
@@ -325,8 +346,8 @@
 				}
 			]
 			title: "Cama Hidropônica"
-			x: 6.0d
-			y: 0.0d
+			x: 6.9d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4600000001003000"]
@@ -368,8 +389,8 @@
 				}
 			]
 			title: "O rancho sozinho"
-			x: 9.0d
-			y: 0.0d
+			x: 9.45d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4600000001009000"]
@@ -400,8 +421,8 @@
 				}
 			]
 			title: "Fábrica de Abate"
-			x: 9.0d
-			y: 1.75d
+			x: 9.45d
+			y: 3.17d
 		}
 		{
 			dependencies: ["460000000100A000"]
@@ -432,7 +453,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "É fofo e não deveria ser"
 			tasks: [
 				{
@@ -448,8 +469,8 @@
 				}
 			]
 			title: "Slime rosa"
-			x: 9.0d
-			y: 3.5d
+			x: 9.45d
+			y: 4.82d
 		}
 		{
 			dependencies: ["460000000100B000"]
@@ -486,8 +507,8 @@
 				}
 			]
 			title: "Esmagador de Criaturas"
-			x: 9.0d
-			y: 5.25d
+			x: 9.45d
+			y: 6.47d
 		}
 		{
 			dependencies: ["4600000001003000"]
@@ -497,6 +518,7 @@
 				"É a chave de várias máquinas do mod, e o jeito mais barato de mudar um rebanho de ilha."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "460000000100D000"
 			optional: true
 			rewards: [
@@ -511,6 +533,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma sacola para vizinhos difíceis"
 			tasks: [
 				{
@@ -520,8 +544,8 @@
 				}
 			]
 			title: "Ferramenta de Aprisionamento"
-			x: 10.5d
-			y: 0.0d
+			x: 11.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["460000000100B000"]
@@ -531,6 +555,7 @@
 				"Toda espada velha do quartel vira biblioteca. O Feiticeiro aprova, com inveja."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "460000000100E000"
 			optional: true
 			rewards: [
@@ -551,6 +576,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Reciclagem de botas mágicas"
 			tasks: [
 				{
@@ -566,7 +593,7 @@
 			]
 			title: "Tirar e pôr encantamento"
 			x: 13.5d
-			y: 0.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["460000000100B000"]
@@ -576,6 +603,7 @@
 				"A muralha da capital come pedra aos milhares. Isto aqui não reclama."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "460000000100F000"
 			optional: true
 			rewards: [
@@ -590,6 +618,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pedregulho é um estado de espírito"
 			tasks: [
 				{
@@ -600,7 +630,7 @@
 			]
 			title: "Fábrica de Pedra"
 			x: 15.0d
-			y: 0.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["460000000100B000"]
@@ -644,8 +674,8 @@
 				}
 			]
 			title: "Brocas a Laser"
-			x: 17.25d
-			y: 0.0d
+			x: 17.65d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4600000001010000"]
@@ -674,7 +704,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Ordenhar um Wither. É isso mesmo."
 			tasks: [
 				{
@@ -689,8 +719,8 @@
 				}
 			]
 			title: "Gás éter"
-			x: 16.5d
-			y: 1.75d
+			x: 16.9d
+			y: 3.22d
 		}
 		{
 			dependencies: ["460000000100B000"]
@@ -700,6 +730,7 @@
 				"&eAgache e clique&r para escolher o tamanho do buraco. Existe martelo, serra e tridente da mesma família."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4600000001012000"
 			optional: true
 			rewards: [
@@ -720,6 +751,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O nome é exagero. Por pouco."
 			tasks: [
 				{
@@ -729,8 +762,8 @@
 				}
 			]
 			title: "Broca do Infinito"
-			x: 19.5d
-			y: 0.0d
+			x: 19.9d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4600000001010000"]
@@ -739,6 +772,7 @@
 				""
 				"Fornalha, plantação, máquina: tudo anda mais depressa. O Warden não foi consultado."
 			]
+			icon_scale: 0.8d
 			id: "4600000001013000"
 			optional: true
 			rewards: [
@@ -759,6 +793,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um Defensor preso e uma fábrica apressada"
 			tasks: [
 				{
@@ -773,8 +809,8 @@
 				}
 			]
 			title: "Conduto de Alma"
-			x: 18.0d
-			y: 1.75d
+			x: 18.4d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4600000001011000"]
@@ -804,7 +840,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Todos os cogumelos votaram sim"
 			tasks: [
 				{
@@ -814,9 +850,12 @@
 				}
 			]
 			title: "Reator Micelial"
-			x: 16.5d
-			y: 3.5d
+			x: 16.9d
+			y: 5.27d
 		}
 	]
-	title: "Industrial Foregoing"
+	subtitle: [
+		"Látex, plástico, lavoura e rebanho sem as mãos."
+	]
+	title: "Industrial Foregoing — fazenda"
 }

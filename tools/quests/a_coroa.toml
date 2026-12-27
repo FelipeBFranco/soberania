@@ -1,7 +1,8 @@
-titulo = "A Coroa"
+titulo = "A Coroa — o objetivo final"
+dica = "Doze Regalias, uma Coroa. Comece quando a Porta da Era II se abrir."
 grupo = "eras"
 icone = "soberania:coroa_de_ferro_e_mana"
-ordem = 9
+ordem = 5
 prefixo = "3F"
 era = 4
 modo = "flexible"
@@ -32,11 +33,7 @@ texto = [
 depende = ["era_2_ferro:porta"]
 tarefas = ["marcar Eu quero a Coroa"]
 premios = ["xp 100", "item minecraft:gold_ingot 16"]
-forma = "gear"
-tamanho = 1.8
 icone = "soberania:coroa_de_ferro_e_mana"
-x = 14.25
-y = 2.0
 
 # ── Regalias do Reino ──
 [[q]]
@@ -52,8 +49,6 @@ texto = [
 depende = ["doze"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
 premios = ["xp 200", "item minecraft:quartz_block 32", "bolsa"]
-x = 0.0
-y = 2.5
 
 [[q]]
 nome = "pedra"
@@ -68,8 +63,6 @@ texto = [
 depende = ["prefeitura"]
 tarefas = ["consome minecraft:stone_bricks 512", "consome minecraft:glass 128"]
 premios = ["xp 150", "item minecraft:chiseled_stone_bricks 32"]
-x = 0.0
-y = 4.0
 
 [[q]]
 nome = "salao"
@@ -84,12 +77,11 @@ texto = [
 depende = ["pedra"]
 tarefas = ["consome minecraft:quartz_block 128", "consome minecraft:gold_block 8", "consome minecraft:bookshelf 32"]
 premios = ["xp 200", "item minecraft:lantern 16", "bolsa"]
-x = 0.0
-y = 5.5
 
 [[q]]
 nome = "regalia_casa"
 ramo = "Regalias do Reino"
+papel = "marco"
 titulo = "&6Regalia da Casa&r"
 sub = "A primeira pedra e a última"
 texto = [
@@ -100,11 +92,7 @@ texto = [
 depende = ["salao"]
 tarefas = ["marcar O Palácio está de pé"]
 premios = ["xp 250", "item soberania:regalia_do_reino"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_do_reino"
-x = 0.0
-y = 7.25
 
 [[q]]
 nome = "cinquenta"
@@ -119,12 +107,11 @@ texto = [
 depende = ["doze"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_50"]
 premios = ["xp 150", "item minecraft:bread 64"]
-x = 1.5
-y = 5.5
 
 [[q]]
 nome = "regalia_povo"
 ramo = "Regalias do Reino"
+papel = "marco"
 titulo = "&6Regalia do Povo&r"
 sub = "Setenta e cinco opiniões sobre o imposto"
 texto = [
@@ -135,11 +122,7 @@ texto = [
 depende = ["cinquenta"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_75"]
 premios = ["xp 250", "item soberania:regalia_do_reino"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_do_reino"
-x = 1.5
-y = 7.25
 
 [[q]]
 nome = "quartel"
@@ -154,12 +137,11 @@ texto = [
 depende = ["doze"]
 tarefas = ["avanco minecolonies:military/build_barracks"]
 premios = ["xp 150", "item minecraft:iron_block 4"]
-x = 3.0
-y = 5.5
 
 [[q]]
 nome = "regalia_guarda"
 ramo = "Regalias do Reino"
+papel = "marco"
 titulo = "&6Regalia da Guarda&r"
 sub = "Trinta espadas e nenhuma sua"
 texto = [
@@ -170,11 +152,7 @@ texto = [
 depende = ["quartel"]
 tarefas = ["avanco minecolonies:military/army_30"]
 premios = ["xp 250", "item soberania:regalia_do_reino"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_do_reino"
-x = 3.0
-y = 7.25
 
 # ── Regalias de Ferro ──
 [[q]]
@@ -192,8 +170,6 @@ tarefas = ["item mekanismgenerators:fusion_reactor_controller"]
 premios = ["xp 200", "item mekanism:ultimate_control_circuit 2"]
 opcional = true
 sem_receita = "receita soberania:trava/controlador_de_fusao, a etapa química não entra no despejo"
-x = 5.0
-y = 5.5
 
 [[q]]
 nome = "fusao_mi"
@@ -209,8 +185,6 @@ depende = ["doze"]
 tarefas = ["item modern_industrialization:fusion_reactor"]
 premios = ["xp 200", "item minecraft:copper_block 16"]
 opcional = true
-x = 6.5
-y = 5.5
 
 [[q]]
 nome = "nitro"
@@ -226,12 +200,11 @@ depende = ["doze"]
 tarefas = ["item powah:reactor_nitro 4"]
 premios = ["xp 200", "item minecraft:blue_ice 8"]
 opcional = true
-x = 8.0
-y = 5.5
 
 [[q]]
 nome = "regalia_chama"
 ramo = "Regalias de Ferro"
+papel = "marco"
 titulo = "&6Regalia da Chama&r"
 sub = "Ninguém mais acende vela"
 texto = [
@@ -243,11 +216,7 @@ depende = ["fusao", "fusao_mi", "nitro"]
 tarefas = ["consome minecraft:redstone_block 64"]
 premios = ["xp 300", "item soberania:regalia_de_ferro"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_de_ferro"
-x = 6.5
-y = 7.25
 
 [[q]]
 nome = "memoria_me"
@@ -263,8 +232,6 @@ depende = ["doze"]
 tarefas = ["item ae2:controller", "item ae2:pattern_encoding_terminal"]
 premios = ["xp 200", "item ae2:fluix_crystal 32"]
 opcional = true
-x = 9.5
-y = 5.5
 
 [[q]]
 nome = "memoria_rs"
@@ -278,12 +245,11 @@ depende = ["doze"]
 tarefas = ["item refinedstorage:controller", "item refinedstorage:autocrafter"]
 premios = ["xp 200", "item minecraft:quartz 32"]
 opcional = true
-x = 11.0
-y = 5.5
 
 [[q]]
 nome = "regalia_memoria"
 ramo = "Regalias de Ferro"
+papel = "marco"
 titulo = "&6Regalia da Memória&r"
 sub = "O reino sabe quantos parafusos tem"
 texto = [
@@ -295,11 +261,7 @@ depende = ["memoria_me", "memoria_rs"]
 tarefas = ["consome minecraft:chest 64"]
 premios = ["xp 300", "item soberania:regalia_de_ferro"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_de_ferro"
-x = 10.25
-y = 7.25
 
 [[q]]
 nome = "minerador"
@@ -313,8 +275,6 @@ depende = ["doze"]
 tarefas = ["avanco mekanism:digital_miner"]
 premios = ["xp 200", "item minecraft:diamond 8"]
 opcional = true
-x = 12.5
-y = 5.5
 
 [[q]]
 nome = "pedreira"
@@ -328,8 +288,6 @@ depende = ["doze"]
 tarefas = ["item quarryplus:quarry"]
 premios = ["xp 200", "item minecraft:diamond 8"]
 opcional = true
-x = 14.0
-y = 5.5
 
 [[q]]
 nome = "laser"
@@ -344,12 +302,11 @@ tarefas = ["item industrialforegoing:ore_laser_base"]
 premios = ["xp 200", "item minecraft:diamond 8"]
 opcional = true
 sem_receita = "receita soberania:trava/base_do_laser_de_minerio; a etapa com fluido não entra no despejo"
-x = 15.5
-y = 5.5
 
 [[q]]
 nome = "regalia_braco"
 ramo = "Regalias de Ferro"
+papel = "marco"
 titulo = "&6Regalia do Braço&r"
 sub = "O mineiro foi promovido"
 texto = [
@@ -361,11 +318,7 @@ depende = ["minerador", "pedreira", "laser"]
 tarefas = ["consome minecraft:iron_block 64"]
 premios = ["xp 300", "item soberania:regalia_de_ferro"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_de_ferro"
-x = 14.0
-y = 7.25
 
 # ── Regalias de Mana ──
 [[q]]
@@ -380,8 +333,6 @@ depende = ["doze"]
 tarefas = ["avanco ars_nouveau:archmage_spell_book"]
 premios = ["xp 200", "item ars_nouveau:source_gem 32"]
 opcional = true
-x = 17.5
-y = 5.5
 
 [[q]]
 nome = "pele_de_dragao"
@@ -395,12 +346,11 @@ depende = ["doze"]
 tarefas = ["item irons_spellbooks:dragonskin_spell_book"]
 premios = ["xp 200", "item irons_spellbooks:arcane_essence 32"]
 opcional = true
-x = 19.0
-y = 5.5
 
 [[q]]
 nome = "regalia_pagina"
 ramo = "Regalias de Mana"
+papel = "marco"
 titulo = "&6Regalia da Página&r"
 sub = "O reino escreve os próprios livros"
 texto = [
@@ -412,11 +362,7 @@ depende = ["arquimago", "pele_de_dragao"]
 tarefas = ["consome minecraft:book 64"]
 premios = ["xp 300", "item soberania:regalia_de_mana"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_de_mana"
-x = 18.25
-y = 7.25
 
 [[q]]
 nome = "marid"
@@ -431,8 +377,6 @@ tarefas = ["item occultism:marid_essence"]
 premios = ["xp 200", "item minecraft:prismarine_crystals 16"]
 opcional = true
 sem_receita = "cai do Marid desvinculado"
-x = 20.5
-y = 5.5
 
 [[q]]
 nome = "sangue"
@@ -446,12 +390,11 @@ depende = ["doze"]
 tarefas = ["avanco neovitae:neovitae/archmage_blood_orb"]
 premios = ["xp 200", "item minecraft:golden_apple 4"]
 opcional = true
-x = 22.0
-y = 5.5
 
 [[q]]
 nome = "regalia_rito"
 ramo = "Regalias de Mana"
+papel = "marco"
 titulo = "&6Regalia do Rito&r"
 sub = "As velas foram caras"
 texto = [
@@ -463,30 +406,23 @@ depende = ["marid", "sangue"]
 tarefas = ["consome minecraft:candle 64"]
 premios = ["xp 300", "item soberania:regalia_de_mana"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_de_mana"
-x = 21.25
-y = 7.25
 
 [[q]]
 nome = "regalia_alma"
 ramo = "Regalias de Mana"
+papel = "marco"
 titulo = "&6Regalia da Alma&r"
 sub = "Você, só que de verdade"
 texto = [
   "&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz.",
   "",
-  "É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos.",
+  "É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e ovo&r, na parte Evolução, ensina os dois caminhos.",
 ]
 depende = ["doze"]
 tarefas = ["avanco tensura:higher_form"]
 premios = ["xp 400", "item soberania:regalia_de_mana"]
-forma = "hexagon"
-tamanho = 1.5
 icone = "soberania:regalia_de_mana"
-x = 23.5
-y = 7.25
 
 # ── Regalias dos Mundos ──
 [[q]]
@@ -502,12 +438,11 @@ texto = [
 depende = ["doze"]
 tarefas = ["avanco ad_astra:moon"]
 premios = ["xp 150", "item ad_astra:steel_ingot 16"]
-x = 25.5
-y = 5.5
 
 [[q]]
 nome = "regalia_ceu"
 ramo = "Regalias dos Mundos"
+papel = "marco"
 titulo = "&6Regalia do Céu&r"
 sub = "Bandeira em chão vermelho"
 texto = [
@@ -518,11 +453,7 @@ texto = [
 depende = ["lua"]
 tarefas = ["avanco ad_astra:mars"]
 premios = ["xp 300", "item soberania:regalia_dos_mundos"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_dos_mundos"
-x = 25.5
-y = 7.25
 
 [[q]]
 nome = "amigo_alado"
@@ -536,8 +467,6 @@ depende = ["doze"]
 tarefas = ["avanco bookofdragons:true_bond"]
 premios = ["xp 200", "item minecraft:cooked_salmon 32"]
 opcional = true
-x = 27.0
-y = 5.5
 
 [[q]]
 nome = "matador"
@@ -551,12 +480,11 @@ depende = ["doze"]
 tarefas = ["avanco iceandfire:iceandfire/dragonsteel"]
 premios = ["xp 200", "item minecraft:arrow 64"]
 opcional = true
-x = 28.5
-y = 5.5
 
 [[q]]
 nome = "regalia_asa"
 ramo = "Regalias dos Mundos"
+papel = "marco"
 titulo = "&6Regalia da Asa&r"
 sub = "A sombra no chão agora é sua"
 texto = [
@@ -566,11 +494,7 @@ depende = ["amigo_alado", "matador"]
 tarefas = ["consome minecraft:saddle", "consome minecraft:cooked_beef 64"]
 premios = ["xp 300", "item soberania:regalia_dos_mundos"]
 minimo = 1
-forma = "hexagon"
-tamanho = 1.4
 icone = "soberania:regalia_dos_mundos"
-x = 27.75
-y = 7.25
 
 # ── A última prova ──
 [[q]]
@@ -588,11 +512,7 @@ texto = [
 depende = ["regalia_casa", "regalia_povo", "regalia_guarda", "regalia_chama", "regalia_memoria", "regalia_braco", "regalia_pagina", "regalia_rito", "regalia_alma", "regalia_ceu", "regalia_asa"]
 tarefas = ["marcar Diga a eles que eu vou"]
 premios = ["xp 300", "item minecraft:totem_of_undying", "item minecraft:enchanted_golden_apple"]
-forma = "gear"
-tamanho = 1.6
 icone = "minecraft:goat_horn"
-x = 14.25
-y = 10.0
 
 [[q]]
 nome = "senhor_ceu"
@@ -600,15 +520,13 @@ ramo = "A última prova"
 titulo = "Charybdis"
 sub = "Assinou com os dentes"
 texto = [
-  "A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa.",
+  "A que dorme em caverna e acorda voando. O capítulo Grandes caçadas II conta como despertá-la, e por que não perto de casa.",
 ]
 depende = ["conselho"]
 tarefas = ["avanco tensura:ruler_of_the_skies"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "tensura:charybdis_scale"
 escondida = true
-x = 10.5
-y = 12.0
 
 [[q]]
 nome = "senhor_feras"
@@ -623,8 +541,6 @@ tarefas = ["avanco tensura_neb:lion_king"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 escondida = true
-x = 12.0
-y = 12.0
 
 [[q]]
 nome = "senhor_fogo"
@@ -639,8 +555,6 @@ tarefas = ["avanco cataclysm:kill_ignis"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "minecraft:blaze_rod"
 escondida = true
-x = 13.5
-y = 12.0
 
 [[q]]
 nome = "senhor_mar"
@@ -655,8 +569,6 @@ tarefas = ["avanco cataclysm:kill_leviathan"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "minecraft:nautilus_shell"
 escondida = true
-x = 15.0
-y = 12.0
 
 [[q]]
 nome = "senhor_tempestade"
@@ -671,8 +583,6 @@ tarefas = ["avanco cataclysm:kill_scylla"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "minecraft:lightning_rod"
 escondida = true
-x = 16.5
-y = 12.0
 
 [[q]]
 nome = "senhor_crepusculo"
@@ -687,12 +597,11 @@ tarefas = ["avanco twilightforest:progress_merge"]
 premios = ["xp 300", "item minecraft:golden_apple 8"]
 icone = "twilightforest:hydra_trophy"
 escondida = true
-x = 18.0
-y = 12.0
 
 [[q]]
 nome = "regalia_batalha"
 ramo = "A última prova"
+papel = "marco"
 titulo = "&6Regalia da Batalha&r"
 sub = "Três cadeiras vazias no Conselho"
 texto = [
@@ -704,11 +613,7 @@ depende = ["senhor_ceu", "senhor_feras", "senhor_fogo", "senhor_mar", "senhor_te
 tarefas = ["marcar O Conselho se cala"]
 premios = ["xp 500", "item soberania:regalia_dos_mundos", "dadiva"]
 minimo = 3
-forma = "hexagon"
-tamanho = 1.6
 icone = "soberania:regalia_dos_mundos"
-x = 14.25
-y = 14.0
 
 # ── A coroação ──
 [[q]]
@@ -726,12 +631,11 @@ texto = [
 depende = ["regalia_batalha"]
 tarefas = ["item create:mechanical_crafter 23"]
 premios = ["xp 200", "item minecraft:gold_block 8"]
-x = 14.25
-y = 16.0
 
 [[q]]
 nome = "coroa"
 ramo = "A coroação"
+papel = "fim"
 titulo = "&6A Coroa de Ferro e Mana&r"
 sub = "Pesa exatamente o que custou"
 texto = [
@@ -742,15 +646,12 @@ texto = [
 depende = ["armacao"]
 tarefas = ["item soberania:coroa_de_ferro_e_mana"]
 premios = ["xp 2000", "dadiva", "escolha"]
-forma = "gear"
-tamanho = 2.2
 icone = "soberania:coroa_de_ferro_e_mana"
-x = 14.25
-y = 18.25
 
 [[q]]
 nome = "coroacao"
 ramo = "A coroação"
+papel = "marco"
 titulo = "&6A coroação&r"
 sub = "De pé. Todos."
 texto = [
@@ -763,16 +664,13 @@ texto = [
 depende = ["coroa"]
 tarefas = ["consome minecraft:cake 32", "consome minecraft:firework_rocket 64", "marcar O reino tem nome, e eu tenho título"]
 premios = ["xp 1000", "item minecraft:gold_block 16", "dadiva"]
-forma = "hexagon"
-tamanho = 1.8
 icone = "minecraft:firework_rocket"
-x = 14.25
-y = 20.75
 
 [[q]]
 nome = "amanha"
 ramo = "A coroação"
 titulo = "O dia seguinte"
+icone = "minecraft:clock"
 sub = "A coroa não lava a louça"
 texto = [
   "De manhã um cidadão reclama do telhado, um dragão comeu a cerca e alguém quer saber do imposto. Isso não é o fim do jogo; é o emprego.",
@@ -782,5 +680,3 @@ texto = [
 depende = ["coroacao"]
 tarefas = ["marcar Voltar ao trabalho"]
 premios = ["xp 200", "item minecraft:bread 16"]
-x = 14.25
-y = 22.5

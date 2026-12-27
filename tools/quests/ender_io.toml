@@ -1,7 +1,8 @@
-titulo = "Ender IO"
-grupo = "pilares"
+titulo = "Ender IO — ligas e almas"
+dica = "Ligas, condutores num bloco só, viagem e geradores de monstro."
+grupo = "ferro"
 icone = "enderio:vibrant_crystal"
-ordem = 28
+ordem = 7
 prefixo = "45"
 era = 2
 modo = "flexible"
@@ -24,8 +25,6 @@ depende = ["era_2_ferro:ferro"]
 tarefas = ["item enderio:grains_of_infinity 16"]
 sem_receita = "fogo aceso sobre rocha-mãe ou ardósia"
 premios = ["xp 50", "item minecraft:flint_and_steel"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "chassi"
@@ -45,6 +44,7 @@ premios = ["xp 60", "item minecraft:coal 64"]
 [[q]]
 nome = "fundicao"
 ramo = "Oficina"
+papel = "marco"
 titulo = "Fundição de Ligas"
 sub = "Três entradas, nenhuma desculpa"
 texto = [
@@ -56,8 +56,6 @@ depende = ["chassi", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item enderio:alloy_smelter"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 100", "item minecraft:gold_ingot 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "aco_sombrio"
@@ -121,6 +119,7 @@ premios = ["xp 60", "item minecraft:raw_iron 32"]
 [[q]]
 nome = "aglomerante"
 ramo = "Condutores"
+papel = "marco"
 titulo = "Aglomerante de Condutor"
 sub = "A cola de toda a fiação"
 texto = [
@@ -131,7 +130,6 @@ texto = [
 depende = ["fundicao"]
 tarefas = ["item enderio:conduit_binder 32"]
 premios = ["xp 60", "item minecraft:gravel 32"]
-forma = "hexagon"
 
 [[q]]
 nome = "fachada"
@@ -182,6 +180,7 @@ premios = ["xp 75", "item minecraft:ender_pearl 8"]
 [[q]]
 nome = "cajado"
 ramo = "Viagem"
+papel = "marco"
 titulo = "Cajado de Viagem"
 sub = "A âncora mora na sua mão"
 texto = [
@@ -192,7 +191,6 @@ texto = [
 depende = ["ancora", "vinculador"]
 tarefas = ["item enderio:staff_of_travelling"]
 premios = ["xp 125", "item minecraft:ender_pearl 16", "bolsa"]
-forma = "hexagon"
 
 # ── Almas ──
 [[q]]
@@ -241,6 +239,7 @@ premios = ["xp 100", "item minecraft:rotten_flesh 32", "trouxa"]
 [[q]]
 nome = "vinculador"
 ramo = "Almas"
+papel = "marco"
 titulo = "Vinculador de Almas"
 sub = "Assina-se com um Frasco"
 texto = [
@@ -252,8 +251,6 @@ depende = ["frasco", "fatiar"]
 tarefas = ["item enderio:soul_binder", "item enderio:ender_crystal"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 125", "item minecraft:experience_bottle 16", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "gerador_quebrado"
@@ -273,6 +270,7 @@ premios = ["xp 100", "item minecraft:torch 64"]
 [[q]]
 nome = "gerador_energizado"
 ramo = "Almas"
+papel = "marco"
 titulo = "Gerador Energizado"
 sub = "Monstro com hora marcada"
 texto = [
@@ -283,7 +281,6 @@ texto = [
 depende = ["gerador_quebrado"]
 tarefas = ["item enderio:powered_spawner"]
 premios = ["xp 150", "item minecraft:bone 32", "bolsa"]
-forma = "hexagon"
 
 [[q]]
 nome = "estacao_agricola"

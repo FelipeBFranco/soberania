@@ -2,12 +2,17 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "grande_sabia"
-	group: "0A000000000000E2"
+	group: "0A000000000000E4"
 	icon: {
 		id: "minecraft:soul_lantern"
 	}
 	id: "0A00000000000900"
-	order_index: 0
+	images: [
+		{ alpha: 80, color: 0, height: 7.32d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 2.5d, y: 3.13d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 2.5d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_voz.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 0.36d }
+	]
+	order_index: 6
 	quest_links: [ ]
 	quests: [
 		{
@@ -35,8 +40,8 @@
 				type: "tensura_ftb:ability"
 			}]
 			title: "Ela acordou"
-			x: 0.0d
-			y: 0.0d
+			x: 2.5d
+			y: 1.82d
 		}
 		{
 			dependencies: ["0A00000000000901"]
@@ -46,14 +51,16 @@
 				"É lá que você escolhe se ela fala, se escurece a tela, o volume e o idioma do reconhecimento de voz."
 			]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
 			id: "0A00000000000902"
 			rewards: [{ id: "0A00000000000A02", type: "xp_levels", xp_levels: 5 }]
-			shape: "diamond"
 			subtitle: "Tecla Y"
 			tasks: [{ id: "0A00000000000B02", title: "Abri o console", type: "checkmark" }]
 			title: "O console"
-			x: 0.0d
-			y: 2.0d
+			x: 1.0d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0A00000000000901"]
@@ -63,14 +70,16 @@
 				"Se a aura de algo for muito maior que a sua, você já sabe o que fazer. Correr também é estratégia."
 			]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
 			id: "0A00000000000903"
 			rewards: [{ id: "0A00000000000A03", type: "xp_levels", xp_levels: 5 }]
-			shape: "diamond"
 			subtitle: "Shift + Y"
 			tasks: [{ id: "0A00000000000B03", title: "Li uma criatura", type: "checkmark" }]
 			title: "Leitura"
-			x: 2.0d
-			y: 2.0d
+			x: 2.5d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0A00000000000901"]
@@ -82,14 +91,16 @@
 				"&7A lista completa está no repositório do pack, em docs/. Fale em ambiente silencioso e com a frase como está escrita."
 			]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:note_block"
+			}
 			id: "0A00000000000904"
 			rewards: [{ id: "0A00000000000A04", type: "xp_levels", xp_levels: 5 }]
-			shape: "diamond"
 			subtitle: "Segure e fale"
 			tasks: [{ id: "0A00000000000B04", title: "Conversei com ela", type: "checkmark" }]
 			title: "A voz"
-			x: -2.0d
-			y: 2.0d
+			x: 4.0d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0A00000000000902", "0A00000000000903", "0A00000000000904"]
@@ -107,14 +118,17 @@
 				{ exclude_from_claim_all: true, icon: { id: "minecraft:enchanted_book" }, id: "0A00000000000A05", table_id: 720575940379279604L, type: "random" }
 				{ id: "0A00000000000B05", type: "xp_levels", xp_levels: 15 }
 			]
-			shape: "pentagon"
-			size: 1.25d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Parceira de longa data"
 			tasks: [{ id: "0A00000000000C05", title: "Entendi tudo", type: "checkmark" }]
 			title: "Companheira"
-			x: 0.0d
-			y: 4.0d
+			x: 2.5d
+			y: 5.22d
 		}
 	]
-	title: "A Grande Sábia"
+	subtitle: [
+		"Só para quem tem a habilidade única Grande Sábio: o console, a leitura e a conversa por voz."
+	]
+	title: "A Grande Sábia — a voz"
 }

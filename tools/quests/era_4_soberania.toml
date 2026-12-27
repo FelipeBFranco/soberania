@@ -1,4 +1,5 @@
 titulo = "Era IV — Soberania"
+dica = "Reator, foguete, cem moradores. O último trecho antes da Coroa."
 grupo = "eras"
 icone = "minecraft:nether_star"
 ordem = 4
@@ -9,8 +10,9 @@ laterais = "texto"
 # ── Fio principal ──
 [[q]]
 nome = "soberania"
-ramo = "Fio principal"
+ramo = "História"
 titulo = "【História】 Soberania"
+icone = "minecraft:beacon"
 sub = "Ninguém acima de você. E agora?"
 texto = [
   "Os livros param aqui. Ninguém escreveu o que faz um rei depois que ninguém mais pode com ele.",
@@ -20,16 +22,17 @@ texto = [
 depende = ["era_3_mana:porta"]
 tarefas = ["marcar Que o reino dure"]
 premios = ["xp 200", "item tensura:high_quality_magic_crystal 8"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "fonte_sem_fim"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Recursos"
+papel = "marco"
 titulo = "【Marco】 A fonte que não seca"
+icone = "minecraft:water_bucket"
 sub = "A última picareta vai para o museu"
 texto = [
-  "Ponha &edois&r dos ofícios do ramo Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre.",
+  "Ponha &edois&r dos ofícios do quadro Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre.",
   "",
   "&7Dica: replicador de matéria não existe aqui, de propósito. Riqueza neste reino tem que vir de algum lugar.&r",
 ]
@@ -37,16 +40,17 @@ depende = ["plantar_minerio", "simular", "escavadeira", "laser", "mineradora"]
 minimo = 2
 tarefas = ["marcar Os baús enchem sem mim"]
 premios = ["xp 300", "item minecraft:diamond_block 4", "dadiva"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "sol_no_porao"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Energia"
+papel = "marco"
 titulo = "【Marco】 Um sol no porão"
+icone = "minecraft:sunflower"
 sub = "Não precisa apagar a luz ao sair"
 texto = [
-  "Ligue &eum&r dos reatores do ramo Energia. A conta de luz do reino acaba, e a de juízo aumenta.",
+  "Ligue &eum&r dos reatores do quadro Energia. A conta de luz do reino acaba, e a de juízo aumenta.",
   "",
   "&7Dica: longe da praça. Longe da escola. Longe do seu quarto também.&r",
 ]
@@ -54,12 +58,12 @@ depende = ["fusao", "reator_reforcado"]
 minimo = 1
 tarefas = ["marcar O reator está ligado e a cidade também"]
 premios = ["xp 300", "item minecraft:nether_star", "dadiva"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "cem_almas"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "Cidade"
+papel = "marco"
 titulo = "【Marco】 Cem moradores"
 sub = "Os vizinhos chamam de capital"
 texto = [
@@ -71,13 +75,14 @@ depende = ["vila"]
 tarefas = ["marcar A Prefeitura conta 100 moradores"]
 premios = ["xp 400", "ep 500", "dadiva"]
 icone = "minecolonies:blockhuttownhall"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "alicerce"
-ramo = "Fio principal"
+ramo = "História"
+cartao = "A Porta"
+papel = "fim"
 titulo = "【Marco】 O alicerce"
+icone = "minecraft:netherite_block"
 sub = "Só falta o peso na cabeça"
 texto = [
   "Matéria que não acaba, luz que não apaga, uma bandeira na Lua e cem pessoas que chamam isto de casa.",
@@ -89,8 +94,6 @@ texto = [
 depende = ["fonte_sem_fim", "sol_no_porao", "lua", "cem_almas"]
 tarefas = ["marcar O reino está de pé"]
 premios = ["xp 1000", "item tensura:high_quality_magic_crystal 32", "dadiva"]
-forma = "gear"
-tamanho = 2.0
 
 # ── Recursos: dois bastam ──
 [[q]]
@@ -223,6 +226,7 @@ icone = "ad_astra:tier_1_rocket"
 [[q]]
 nome = "lua"
 ramo = "Estrelas"
+papel = "marco"
 titulo = "【Marco】 Bandeira na Lua"
 sub = "O território ficou mais alto"
 texto = [
@@ -234,8 +238,6 @@ depende = ["foguete"]
 tarefas = ["avanco ad_astra:moon"]
 premios = ["xp 300", "item minecraft:end_rod 16", "dadiva"]
 icone = "ad_astra:launch_pad"
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "ar_de_casa"
@@ -366,6 +368,7 @@ opcional = true
 [[q]]
 nome = "todos_os_gigantes"
 ramo = "Prestígio"
+papel = "marco"
 titulo = "[Caçada] Nenhum gigante de pé"
 sub = "O salão de troféus precisou de reforma"
 texto = [
@@ -377,8 +380,6 @@ depende = ["soberania", "era_3_mana:dois_gigantes"]
 tarefas = ["avanco cataclysm:kill_all_bosses | Derrotar todos os chefes do Cataclysm"]
 premios = ["xp 600", "ep 1000", "dadiva"]
 icone = "minecraft:netherite_sword"
-forma = "pentagon"
-tamanho = 1.5
 opcional = true
 
 [[q]]

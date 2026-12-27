@@ -1,7 +1,8 @@
-titulo = "PneumaticCraft"
-grupo = "pilares"
+titulo = "PneumaticCraft — ar e drones"
+dica = "Ar comprimido, petróleo, circuitos e drones programáveis."
+grupo = "ferro"
 icone = "pneumaticcraft:pressure_gauge"
-ordem = 30
+ordem = 9
 prefixo = "47"
 era = 2
 modo = "flexible"
@@ -24,8 +25,6 @@ depende = ["era_2_ferro:ferro"]
 tarefas = ["item pneumaticcraft:ingot_iron_compressed 32"]
 sem_receita = "ferro no chão perto de uma explosão"
 premios = ["xp 50", "item minecraft:tnt 4"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "compressor"
@@ -47,6 +46,7 @@ premios = ["xp 60", "item minecraft:coal_block 4"]
 [[q]]
 nome = "camara"
 ramo = "Ar"
+papel = "marco"
 titulo = "Câmara de Pressão"
 sub = "Um cubo oco com muita paciência"
 texto = [
@@ -58,8 +58,6 @@ depende = ["compressor", "era_2_ferro:peca_de_mestre"]
 tarefas = ["avanco pneumaticcraft:pressure_chamber | Montar uma Câmara de Pressão"]
 premios = ["xp 125", "item pneumaticcraft:pressure_chamber_glass 8", "trouxa"]
 icone = "pneumaticcraft:pressure_chamber_valve"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "carga"
@@ -158,6 +156,7 @@ opcional = true
 [[q]]
 nome = "amadron"
 ramo = "Circuito"
+papel = "marco"
 titulo = "Tablet Amadron"
 sub = "Entrega em domicílio, por drone"
 texto = [
@@ -169,7 +168,6 @@ depende = ["plastico", "carga"]
 tarefas = ["item pneumaticcraft:amadron_tablet", "item pneumaticcraft:pcb_blueprint"]
 sem_receita = "comprado pelo Tablet Amadron"
 premios = ["xp 100", "item minecraft:emerald 16", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "luz_uv"
@@ -189,6 +187,7 @@ premios = ["xp 100", "item minecraft:redstone_lamp 4"]
 [[q]]
 nome = "circuito"
 ramo = "Circuito"
+papel = "marco"
 titulo = "PCI Finalizada"
 sub = "O cérebro de lata do reino"
 texto = [
@@ -199,8 +198,6 @@ texto = [
 depende = ["luz_uv"]
 tarefas = ["item pneumaticcraft:printed_circuit_board 4"]
 premios = ["xp 125", "item pneumaticcraft:plastic 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "montagem"
@@ -222,6 +219,7 @@ icone = "pneumaticcraft:assembly_controller"
 [[q]]
 nome = "drones_prontos"
 ramo = "Drones"
+papel = "marco"
 titulo = "Drones de serviço"
 sub = "Quatro hélices e uma vocação"
 texto = [
@@ -233,7 +231,6 @@ depende = ["camara"]
 tarefas = ["item pneumaticcraft:harvesting_drone"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 75", "item minecraft:wheat_seeds 32"]
-forma = "hexagon"
 
 [[q]]
 nome = "logistica"
@@ -253,6 +250,7 @@ premios = ["xp 100", "item minecraft:chest 8"]
 [[q]]
 nome = "programar"
 ramo = "Drones"
+papel = "fim"
 titulo = "Programar um drone"
 sub = "Peças de encaixe com consequências"
 texto = [
@@ -265,8 +263,6 @@ tarefas = ["item pneumaticcraft:programmer", "avanco pneumaticcraft:program_dron
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 200", "item pneumaticcraft:programming_puzzle 32", "bolsa"]
 icone = "pneumaticcraft:programmer"
-forma = "gear"
-tamanho = 1.6
 
 # ── Em campo ──
 [[q]]
@@ -304,6 +300,7 @@ opcional = true
 [[q]]
 nome = "armadura"
 ramo = "Em campo"
+papel = "marco"
 titulo = "Armadura Pneumática"
 sub = "A cabine abre pela frente"
 texto = [
@@ -315,7 +312,6 @@ depende = ["circuito"]
 tarefas = ["avanco pneumaticcraft:pneumatic_armor | Vestir a Armadura Pneumática completa"]
 premios = ["xp 200", "item minecraft:diamond 8", "bolsa"]
 icone = "pneumaticcraft:pneumatic_chestplate"
-forma = "hexagon"
 
 [[q]]
 nome = "sentinela"

@@ -35,7 +35,7 @@ O [guia do jogador](docs/guia-do-jogador.md) explica os primeiros passos, as tec
 
 ## Estado
 
-Em desenvolvimento, já jogável. O livro de missões cobre as Eras 0 e I. O balanceamento e as habilidades ativas dos vassalos vêm a seguir.
+Em desenvolvimento, já jogável. O livro de missões vai da Era 0 à Coroa, com um capítulo para cada assunto. O balanceamento e as habilidades ativas dos vassalos vêm a seguir.
 Faça cópia do seu mundo antes de atualizar.
 
 ## Como este repositório funciona

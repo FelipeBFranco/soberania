@@ -7,20 +7,112 @@
 		id: "tensura:race_reset_scroll"
 	}
 	id: "3C00000000000000"
-	order_index: 35
+	images: [
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.08d, x: 1.32d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.08d, x: 1.32d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_vitrine.png", order: 2, rotation: 0.0d, width: 2.0d, x: 1.16d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.5d, x: 4.11d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.5d, x: 4.11d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_harpia.png", order: 2, rotation: 0.0d, width: 1.42d, x: 3.95d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.98d, x: 6.86d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.98d, x: 6.86d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_espectro.png", order: 2, rotation: 0.0d, width: 2.0d, x: 6.74d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.65d, x: 9.67d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.65d, x: 9.67d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_gigante.png", order: 2, rotation: 0.0d, width: 1.67d, x: 9.55d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.9d, x: 13.3d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.9d, x: 13.3d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_pequena_taratect.png", order: 2, rotation: 0.0d, width: 3.92d, x: 13.18d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.31d, x: 17.65d, y: 2.04d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.31d, x: 17.65d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_verme_de_sculk.png", order: 2, rotation: 0.0d, width: 3.33d, x: 17.53d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.47d, x: 1.92d, y: 6.51d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.47d, x: 1.92d, y: 4.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_inseto_mistico.png", order: 2, rotation: 0.0d, width: 3.17d, x: 1.66d, y: 4.83d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.43d, x: 6.13d, y: 6.51d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.43d, x: 6.13d, y: 4.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_lobo_terrivel.png", order: 2, rotation: 0.0d, width: 3.12d, x: 5.87d, y: 4.83d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.97d, x: 10.55d, y: 6.51d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.97d, x: 10.55d, y: 4.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_elemental_menor.png", order: 2, rotation: 0.0d, width: 3.67d, x: 10.3d, y: 4.83d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.72d, x: 14.68d, y: 6.51d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.72d, x: 14.68d, y: 4.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_anjo_menor.png", order: 2, rotation: 0.0d, width: 2.42d, x: 14.42d, y: 4.83d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.3d, x: 18.09d, y: 6.51d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.3d, x: 18.09d, y: 4.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fantasma.png", order: 2, rotation: 0.0d, width: 2.0d, x: 17.83d, y: 4.83d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.04d, x: 1.3d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.04d, x: 1.3d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_esquecido.png", order: 2, rotation: 0.0d, width: 2.17d, x: 1.23d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.46d, x: 4.91d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.46d, x: 4.91d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_humano_restrito.png", order: 2, rotation: 0.0d, width: 3.58d, x: 4.84d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.62d, x: 9.2d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.62d, x: 9.2d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_wyrm_sintonizado.png", order: 2, rotation: 0.0d, width: 3.75d, x: 9.13d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.29d, x: 13.0d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.29d, x: 13.0d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_dragonoide.png", order: 2, rotation: 0.0d, width: 2.42d, x: 12.92d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.62d, x: 15.93d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.62d, x: 15.93d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_errante.png", order: 2, rotation: 0.0d, width: 1.75d, x: 15.85d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.39d, x: 18.48d, y: 10.98d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.39d, x: 18.48d, y: 9.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_macaco.png", order: 2, rotation: 0.0d, width: 1.5d, x: 18.4d, y: 9.3d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.4d, x: 1.03d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.4d, x: 1.03d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_flugel.png", order: 2, rotation: 0.0d, width: 1.5d, x: 0.94d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.55d, x: 3.55d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.55d, x: 3.55d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_maquina.png", order: 2, rotation: 0.0d, width: 1.67d, x: 3.47d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.22d, x: 6.85d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.22d, x: 6.85d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_dragonia_menor.png", order: 2, rotation: 0.0d, width: 3.33d, x: 6.77d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.55d, x: 11.44d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.55d, x: 11.44d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_anao_da_forja_antiga.png", order: 2, rotation: 0.0d, width: 4.67d, x: 11.36d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.3d, x: 15.63d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.3d, x: 15.63d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fada_menor.png", order: 2, rotation: 0.0d, width: 2.42d, x: 15.55d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.4d, x: 18.47d, y: 15.45d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.4d, x: 18.47d, y: 13.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_genasi.png", order: 2, rotation: 0.0d, width: 1.42d, x: 18.35d, y: 13.77d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.89d, x: 1.24d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.89d, x: 1.24d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_tiefling.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 18.24d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.57d, x: 3.98d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.57d, x: 3.98d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_kobold.png", order: 2, rotation: 0.0d, width: 1.5d, x: 3.82d, y: 18.24d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.52d, x: 6.99d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.52d, x: 6.99d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_povo_fatuo.png", order: 2, rotation: 0.0d, width: 2.46d, x: 6.84d, y: 18.24d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.31d, x: 10.74d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.31d, x: 10.74d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_raposa_mistica.png", order: 2, rotation: 0.0d, width: 3.25d, x: 10.59d, y: 18.24d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.57d, x: 14.09d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.57d, x: 14.09d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_pixie.png", order: 2, rotation: 0.0d, width: 1.08d, x: 13.75d, y: 18.24d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.56d, x: 17.55d, y: 19.92d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.56d, x: 17.55d, y: 18.24d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_inseto_do_trono.png", order: 2, rotation: 0.0d, width: 3.5d, x: 17.39d, y: 18.24d }
+	]
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["0A00000000000101"]
 			description: [
-				"O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
+				"&bO caminho da raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
 				""
 				"Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho."
 				""
 				"&7Dica: quer trocar? A Ampulheta do Renascimento resolve, duas vezes por pessoa.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:armor_stand"
+			}
 			id: "3C00000001001000"
 			rewards: [
 				{
@@ -34,6 +126,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Tem de tudo, inclusive macaco"
 			tasks: [
 				{
@@ -43,8 +137,8 @@
 				}
 			]
 			title: "A vitrine das almas"
-			x: 0.0d
-			y: 0.0d
+			x: 1.32d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -78,8 +172,8 @@
 				}
 			]
 			title: "Harpia"
-			x: 3.0d
-			y: 0.0d
+			x: 4.11d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3C00000001002000"]
@@ -110,8 +204,8 @@
 				}
 			]
 			title: "Rainha Harpia"
-			x: 3.0d
-			y: 1.75d
+			x: 4.11d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -145,8 +239,8 @@
 				}
 			]
 			title: "Espectro"
-			x: 6.0d
-			y: 0.0d
+			x: 6.86d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3C00000001004000"]
@@ -177,8 +271,8 @@
 				}
 			]
 			title: "Rei Espectro"
-			x: 6.0d
-			y: 1.75d
+			x: 6.86d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -212,8 +306,8 @@
 				}
 			]
 			title: "Gigante"
-			x: 9.0d
-			y: 0.0d
+			x: 9.67d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3C00000001006000"]
@@ -244,8 +338,8 @@
 				}
 			]
 			title: "Gigante Antigo"
-			x: 9.0d
-			y: 1.75d
+			x: 9.67d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -279,8 +373,8 @@
 				}
 			]
 			title: "Pequena Taratect"
-			x: 12.0d
-			y: 0.0d
+			x: 13.3d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3C00000001008000"]
@@ -312,8 +406,8 @@
 				}
 			]
 			title: "Primeira muda"
-			x: 12.0d
-			y: 1.75d
+			x: 13.3d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -347,8 +441,8 @@
 				}
 			]
 			title: "Verme de sculk"
-			x: 15.0d
-			y: 0.0d
+			x: 17.65d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3C0000000100A000"]
@@ -380,8 +474,8 @@
 				}
 			]
 			title: "A segunda pele"
-			x: 15.0d
-			y: 1.75d
+			x: 17.65d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -415,8 +509,8 @@
 				}
 			]
 			title: "Inseto místico"
-			x: 18.0d
-			y: 0.0d
+			x: 1.92d
+			y: 6.04d
 		}
 		{
 			dependencies: ["3C0000000100C000"]
@@ -448,8 +542,8 @@
 				}
 			]
 			title: "A casta"
-			x: 18.0d
-			y: 1.75d
+			x: 1.92d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -483,8 +577,8 @@
 				}
 			]
 			title: "Lobo-terrível"
-			x: 21.0d
-			y: 0.0d
+			x: 6.13d
+			y: 6.04d
 		}
 		{
 			dependencies: ["3C0000000100E000"]
@@ -516,8 +610,8 @@
 				}
 			]
 			title: "A cor da presa"
-			x: 21.0d
-			y: 1.75d
+			x: 6.13d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -551,8 +645,8 @@
 				}
 			]
 			title: "Elemental menor"
-			x: 24.0d
-			y: 0.0d
+			x: 10.55d
+			y: 6.04d
 		}
 		{
 			dependencies: ["3C00000001010000"]
@@ -583,8 +677,8 @@
 				}
 			]
 			title: "Elemental médio"
-			x: 24.0d
-			y: 1.75d
+			x: 10.55d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -618,8 +712,8 @@
 				}
 			]
 			title: "Anjo menor"
-			x: 27.0d
-			y: 0.0d
+			x: 14.68d
+			y: 6.04d
 		}
 		{
 			dependencies: ["3C00000001012000"]
@@ -650,8 +744,8 @@
 				}
 			]
 			title: "Anjo maior"
-			x: 27.0d
-			y: 1.75d
+			x: 14.68d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -685,8 +779,8 @@
 				}
 			]
 			title: "Fantasma"
-			x: 0.0d
-			y: 5.0d
+			x: 18.09d
+			y: 6.04d
 		}
 		{
 			dependencies: ["3C00000001014000"]
@@ -717,8 +811,8 @@
 				}
 			]
 			title: "Oficial de campo"
-			x: 0.0d
-			y: 6.75d
+			x: 18.09d
+			y: 7.64d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -752,8 +846,8 @@
 				}
 			]
 			title: "Esquecido"
-			x: 3.0d
-			y: 5.0d
+			x: 1.3d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C00000001016000"]
@@ -784,8 +878,8 @@
 				}
 			]
 			title: "Remanescente"
-			x: 3.0d
-			y: 6.75d
+			x: 1.3d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -819,8 +913,8 @@
 				}
 			]
 			title: "Humano restrito"
-			x: 6.0d
-			y: 5.0d
+			x: 4.91d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C00000001018000"]
@@ -851,8 +945,8 @@
 				}
 			]
 			title: "Santo restrito"
-			x: 6.0d
-			y: 6.75d
+			x: 4.91d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -886,8 +980,8 @@
 				}
 			]
 			title: "Wyrm sintonizado"
-			x: 9.0d
-			y: 5.0d
+			x: 9.2d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C0000000101A000"]
@@ -919,8 +1013,8 @@
 				}
 			]
 			title: "Pira ou geleira"
-			x: 9.0d
-			y: 6.75d
+			x: 9.2d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -954,8 +1048,8 @@
 				}
 			]
 			title: "Dragonoide"
-			x: 12.0d
-			y: 5.0d
+			x: 13.0d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C0000000101C000"]
@@ -986,8 +1080,8 @@
 				}
 			]
 			title: "Dragonoide verdadeiro"
-			x: 12.0d
-			y: 6.75d
+			x: 13.0d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1021,8 +1115,8 @@
 				}
 			]
 			title: "Errante"
-			x: 15.0d
-			y: 5.0d
+			x: 15.93d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C0000000101E000"]
@@ -1053,8 +1147,8 @@
 				}
 			]
 			title: "Estabelecimento da Fundação"
-			x: 15.0d
-			y: 6.75d
+			x: 15.93d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1088,8 +1182,8 @@
 				}
 			]
 			title: "Macaco"
-			x: 18.0d
-			y: 5.0d
+			x: 18.48d
+			y: 10.51d
 		}
 		{
 			dependencies: ["3C00000001020000"]
@@ -1120,8 +1214,8 @@
 				}
 			]
 			title: "Macaco espiritual"
-			x: 18.0d
-			y: 6.75d
+			x: 18.48d
+			y: 12.11d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1155,8 +1249,8 @@
 				}
 			]
 			title: "Flügel"
-			x: 21.0d
-			y: 5.0d
+			x: 1.03d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C00000001022000"]
@@ -1187,8 +1281,8 @@
 				}
 			]
 			title: "Flügel superior"
-			x: 21.0d
-			y: 6.75d
+			x: 1.03d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1222,8 +1316,8 @@
 				}
 			]
 			title: "Máquina"
-			x: 24.0d
-			y: 5.0d
+			x: 3.55d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C00000001024000"]
@@ -1255,8 +1349,8 @@
 				}
 			]
 			title: "Função definida"
-			x: 24.0d
-			y: 6.75d
+			x: 3.55d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1290,8 +1384,8 @@
 				}
 			]
 			title: "Dragônia menor"
-			x: 27.0d
-			y: 5.0d
+			x: 6.85d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C00000001026000"]
@@ -1322,13 +1416,13 @@
 				}
 			]
 			title: "Dragônia média"
-			x: 27.0d
-			y: 6.75d
+			x: 6.85d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
 			description: [
-				"Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita."
+				"Não confunda com o anão de O caminho da raça. Este come minério, literalmente, e guarda a receita."
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -1357,8 +1451,8 @@
 				}
 			]
 			title: "Anão da forja antiga"
-			x: 0.0d
-			y: 10.0d
+			x: 11.44d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C00000001028000"]
@@ -1389,8 +1483,8 @@
 				}
 			]
 			title: "Nii Tiruvirugu"
-			x: 0.0d
-			y: 11.75d
+			x: 11.44d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1424,8 +1518,8 @@
 				}
 			]
 			title: "Fada menor"
-			x: 3.0d
-			y: 10.0d
+			x: 15.63d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C0000000102A000"]
@@ -1456,8 +1550,8 @@
 				}
 			]
 			title: "Fada"
-			x: 3.0d
-			y: 11.75d
+			x: 15.63d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1491,8 +1585,8 @@
 				}
 			]
 			title: "Genasi"
-			x: 6.0d
-			y: 10.0d
+			x: 18.47d
+			y: 14.98d
 		}
 		{
 			dependencies: ["3C0000000102C000"]
@@ -1524,8 +1618,8 @@
 				}
 			]
 			title: "O elemento da família"
-			x: 6.0d
-			y: 11.75d
+			x: 18.47d
+			y: 16.58d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1559,8 +1653,8 @@
 				}
 			]
 			title: "Tiefling"
-			x: 9.0d
-			y: 10.0d
+			x: 1.24d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C0000000102E000"]
@@ -1592,8 +1686,8 @@
 				}
 			]
 			title: "A linhagem"
-			x: 9.0d
-			y: 11.75d
+			x: 1.24d
+			y: 21.05d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1627,8 +1721,8 @@
 				}
 			]
 			title: "Kobold"
-			x: 12.0d
-			y: 10.0d
+			x: 3.98d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C00000001030000"]
@@ -1659,8 +1753,8 @@
 				}
 			]
 			title: "Comerciante Kobold"
-			x: 12.0d
-			y: 11.75d
+			x: 3.98d
+			y: 21.05d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1694,8 +1788,8 @@
 				}
 			]
 			title: "Povo-fátuo"
-			x: 15.0d
-			y: 10.0d
+			x: 6.99d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C00000001032000"]
@@ -1726,8 +1820,8 @@
 				}
 			]
 			title: "Fátuo de vendaval"
-			x: 15.0d
-			y: 11.75d
+			x: 6.99d
+			y: 21.05d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1761,8 +1855,8 @@
 				}
 			]
 			title: "Raposa mística"
-			x: 18.0d
-			y: 10.0d
+			x: 10.74d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C00000001034000"]
@@ -1793,8 +1887,8 @@
 				}
 			]
 			title: "Fera de alma"
-			x: 18.0d
-			y: 11.75d
+			x: 10.74d
+			y: 21.05d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1828,8 +1922,8 @@
 				}
 			]
 			title: "Pixie"
-			x: 21.0d
-			y: 10.0d
+			x: 14.09d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C00000001036000"]
@@ -1860,8 +1954,8 @@
 				}
 			]
 			title: "Alto Pixie"
-			x: 21.0d
-			y: 11.75d
+			x: 14.09d
+			y: 21.05d
 		}
 		{
 			dependencies: ["3C00000001001000"]
@@ -1895,8 +1989,8 @@
 				}
 			]
 			title: "Inseto do trono"
-			x: 24.0d
-			y: 10.0d
+			x: 17.55d
+			y: 19.45d
 		}
 		{
 			dependencies: ["3C00000001038000"]
@@ -1927,9 +2021,12 @@
 				}
 			]
 			title: "Insectar"
-			x: 24.0d
-			y: 11.75d
+			x: 17.55d
+			y: 21.05d
 		}
 	]
-	title: "Outras Vidas"
+	subtitle: [
+		"As outras 28 raças: anjo, fada, máquina, raposa. Tudo opcional."
+	]
+	title: "Outras vidas — mais raças"
 }

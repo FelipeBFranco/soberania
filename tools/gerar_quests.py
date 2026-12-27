@@ -1,17 +1,29 @@
 """Gera os capítulos do FTB Quests a partir de tools/quests/*.toml (formato em tools/quests/LEIA.md).
 
-    python3 -I tools/gerar_quests.py              gera config/ftbquests/quests/chapters/*.snbt e o lang
+    python3 -I tools/gerar_quests.py              gera config/ftbquests/quests (capítulos, grupos e lang) e as faixas com o nome dos ramos
     python3 -I tools/gerar_quests.py --conferir   só confere se o que está no repositório bate com a fonte
 
 Os ids ficam em tools/quests/ids.json e nunca são renumerados: id trocado apaga o progresso de quem já joga.
 """
 import glob, json, os, re, subprocess, sys, tomllib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.dont_write_bytecode = True
+import quadros
 sys.stdout.reconfigure(encoding='utf-8')
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 FONTE, SAIDA = os.path.join(RAIZ, 'tools/quests'), os.path.join(RAIZ, 'config/ftbquests/quests')
-GRUPOS = {'eras': '0A000000000000E1', 'pilares': '0A000000000000E2', 'ajuda': '0A000000000000E3', 'tensura': '0A000000000000E4'}
+A_MAO = os.path.join(FONTE, 'a_mao/mapa.toml')
+# Na ordem da barra lateral. São os mesmos nomes do Livro da Soberania e do guia. A cor é do título e das faixas dos capítulos do grupo.
+# O id 0A000000000000E2 era do antigo grupo "Pilares" e não volta a ser usado.
+GRUPOS = {
+    'comeco': ('0A000000000000E3', '&eComece aqui&r', 0xFFE066),
+    'eras': ('0A000000000000E1', '&6Eras — a história&r', 0xFFAA00),
+    'evolucao': ('0A000000000000E4', '&aEvolução — o seu poder&r', 0x55DD66),
+    'reino': ('0A000000000000E5', '&cReino — a sua colônia&r', 0xFF5555),
+    'ferro': ('0A000000000000E6', '&fFerro — máquinas e forja&r', 0xC8D2DC),
+    'mana': ('0A000000000000E7', '&dMana — magia&r', 0xE066FF),
+    'mundo': ('0A000000000000E8', '&bMundo — lugares e bichos&r', 0x55DDFF),
+}
 TABELAS = {'trouxa': 'F1', 'bolsa': 'F2', 'escolha': 'F3', 'dadiva': 'F4'}
-ESPACO_X, ESPACO_Y, FOLGA, LARGURA = 1.5, 1.75, 1.5, 27.0
 
 s = lambda t: '"' + t.replace('\\', '\\\\').replace('"', '\\"') + '"'
 num = lambda v: f'{round(v, 2)}d'
@@ -94,40 +106,28 @@ def numerar(caps, ids):
 def id_de(pref, tipo, n, sub=0): return f'{pref}0000000{tipo}{n:03X}{sub:03X}'
 
 
+def secao(q): return q.get('cartao', q.get('ramo', ''))
+
+
+def tamanho(q): return quadros.PAPEIS[q.get('papel', 'comum')][1]
+
+
+def papeis(c):
+    """Forma por função, igual no livro todo: a primeira abre, e o que é opcional num capítulo que não é todo opcional vira losango."""
+    misto = not all(q.get('opcional') for q in c['q'][1:])
+    for i, q in enumerate(c['q']):
+        if i == 0: q.setdefault('papel', 'abertura')
+        elif q.get('opcional') and misto: q.setdefault('papel', 'opcional')
+
+
 def posicionar(c):
-    """Árvore por ramo: o primeiro pai dentro do ramo manda; ramos lado a lado, quebrando linha quando fica largo."""
-    qs = c['q']; ramos = {}
-    for q in qs: ramos.setdefault(q.get('ramo', ''), []).append(q)
-    cx = cy = alto = 0.0
-    for nome, lista in ramos.items():
-        nomes = {q['nome']: q for q in lista}; filhos = {k: [] for k in nomes}; raizes = []; prof = {}
-        def nivel(k, trilha=()):
-            if k in trilha: raise SystemExit(f"{c['_nome']}: laço de dependência em {k}")
-            if k not in prof: prof[k] = max((nivel(d, trilha + (k,)) + 1 for d in nomes[k].get('depende', []) if d in nomes), default=0)
-            return prof[k]
-        for q in lista:
-            nivel(q['nome']); pais = [d for d in q.get('depende', []) if d in nomes]
-            (filhos[max(pais, key=lambda p: prof[p])] if pais else raizes).append(q['nome'])
-        prox = {}; pos = {}
-        def poe(k):
-            for f in filhos[k]: poe(f)
-            y = prof[k]; x = sum(pos[f] for f in filhos[k]) / len(filhos[k]) if filhos[k] else prox.get(y, 0.0)
-            falta = prox.get(y, 0.0) - x
-            if falta > 0:
-                x += falta
-                def empurra(j):
-                    for f in filhos[j]: pos[f] += falta; prox[prof[f]] = max(prox.get(prof[f], 0.0), pos[f] + 1); empurra(f)
-                empurra(k)
-            pos[k] = x; prox[y] = x + 1
-        for r in raizes:
-            piso = max(prox.values(), default=0.0)
-            for y in range(0, 40): prox[y] = max(prox.get(y, 0.0), piso)
-            poe(r)
-        x0 = min(pos.values()); larg = (max(pos.values()) - x0) * ESPACO_X; fundo = max(prof.values()) * ESPACO_Y
-        if cx > 0 and cx + larg > LARGURA: cx, cy, alto = 0.0, cy + alto + ESPACO_Y + FOLGA, 0.0
-        for k, q in nomes.items():
-            q['_x'], q['_y'] = q.get('x', cx + (pos[k] - x0) * ESPACO_X), q.get('y', cy + prof[k] * ESPACO_Y)
-        cx += larg + ESPACO_X + FOLGA; alto = max(alto, fundo)
+    """Um quadro por ramo (ou por `cartao`). Rode depois de enxugar, para o desenho seguir as linhas que ficaram."""
+    papeis(c); quadro_de = {}
+    for q in c['q']: quadro_de.setdefault(secao(q), []).append(q['nome'])
+    if 'A Porta' in quadro_de: quadro_de['A Porta'] = quadro_de.pop('A Porta')   # a Porta fecha a página
+    Q = {q['nome']: q for q in c['q']}
+    onde, c['_caixas'], c['_medida'] = quadros.pagina(quadro_de, {n: [d for d in q.get('depende', []) if d in Q] for n, q in Q.items()}, {n: tamanho(q) for n, q in Q.items()})
+    for n, q in Q.items(): q['_x'], q['_y'] = onde[n]
 
 
 def enxugar(c):
@@ -153,6 +153,43 @@ def enxugar(c):
         if Q[n].get('depende'): Q[n]['depende'] = deps
 
 
+def fundo(c):
+    return ['\timages: ['] + ['\t\t{ ' + ', '.join(f'{k}: {s(v) if isinstance(v, str) else num(v) if isinstance(v, float) else v}' for k, v in i.items()) + ' }'
+                              for i in quadros.imagens(c['_caixas'], GRUPOS[c['grupo']][2])] + ['\t]']
+
+
+def arrumar_a_mao(nome, m, txt):
+    """Capítulo escrito direto em SNBT: só a posição, a forma, o fundo e a apresentação saem daqui (tools/quests/a_mao/mapa.toml). Texto, tarefas e prêmios ficam como estão."""
+    corte = '\n\t\t{\n'; ini = txt.index('\tquests: ['); cab, corpo = txt[:ini], txt[ini:]
+    corpo = corpo[:corpo.rindex('\n\t\t}\n\t]') + 4]; topo, *blocos = corpo.split(corte)
+    pega = lambda b, k: (re.search(rf'^\t\t\t{k}: (.*)$', b, re.M) or [None, None])[1]
+    Q = {}
+    for b in blocos:
+        i = pega(b, 'id').strip('"'); Q[i[-3:]] = {'nome': i[-3:], '_id': i, '_b': b, 'depende': [x[-3:] for x in re.findall('"(\\w+)"', pega(b, 'dependencies') or '') if x[:-3] == i[:-3]],
+                                                   '_fora': bool(pega(b, 'dependencies')), 'opcional': bool(pega(b, 'optional')), 'escondida': bool(pega(b, 'hide_until_deps_complete'))}
+    def acima(n): return {x for d in Q[n]['depende'] for x in {d} | acima(d)}
+    # só no desenho: a dependência que outra já garante não puxa a missão para o lado. No SNBT ela continua como está
+    direta = {n: [d for d in q['depende'] if not any(d in acima(o) for o in q['depende'] if o != d)] for n, q in Q.items()}
+    for n, q in Q.items(): q['depende'] = direta[n]
+    for r in m['ramo']:
+        for n in r['missoes']: Q[n]['ramo'] = r['nome']
+    if sem := [n for n in Q if 'ramo' not in Q[n]]: raise SystemExit(f'{nome}: missão fora do mapa: {sem}')
+    for p, ns in m.get('papel', {}).items():
+        for n in ns: Q[n]['papel'] = p
+    for n, i in m.get('icone', {}).items(): Q[n]['icone'] = i
+    c = m | {'_nome': nome, 'q': [Q[n] for r in m['ramo'] for n in r['missoes']]}; posicionar(c); saida = []
+    for q in Q.values():
+        b = re.sub(r'^\t\t\t(x|y|shape|size|hide_dependency_lines|icon_scale): .*\n', '', q['_b'], flags=re.M); forma, tam = quadros.PAPEIS[q.get('papel', 'comum')]
+        if q['_fora'] and (not q['depende'] or any(secao(Q[d]) != secao(q) for d in q['depende'])): b = re.sub(r'^\t\t\tid: ', '\t\t\thide_dependency_lines: true\n\\g<0>', b, count=1, flags=re.M)
+        if q.get('icone') and not pega(b, 'icon'): b = re.sub(r'^\t\t\tid: ', f"\t\t\ticon: {{\n\t\t\t\tid: {s(q['icone'])}\n\t\t\t}}\n\\g<0>", b, count=1, flags=re.M)
+        if q.get('papel') == 'opcional': b = re.sub(r'^\t\t\tid: ', f'\t\t\ticon_scale: {num(0.8)}\n\\g<0>', b, count=1, flags=re.M)
+        if forma: b = re.sub(r'^\t\t\tsubtitle: ', f'\t\t\tshape: {s(forma)}\n\t\t\tsize: {num(tam)}\n\\g<0>', b, count=1, flags=re.M)
+        saida.append(re.sub(r'^\t\t\ttitle: .*\n', f"\\g<0>\t\t\tx: {num(q['_x'])}\n\t\t\ty: {num(q['_y'])}\n", b, count=1, flags=re.M))
+    cab = re.sub(r'^\t(autofocus_id|group|order_index|quest_links): .*\n', '', re.sub(r'^\timages: \[\n.*?^\t\]\n', '', cab, flags=re.M | re.S), flags=re.M)
+    cab = re.sub(r'^\tfilename: .*\n', f"\\g<0>\tgroup: {s(GRUPOS[m['grupo']][0])}\n", cab, flags=re.M) + '\n'.join([*fundo(c), f"\torder_index: {m['ordem']}", '\tquest_links: [ ]', ''])
+    return c, cab + corte.join([topo, *saida]) + '\n'.join(['\n\t]', '\tsubtitle: [', f"\t\t{s(m['dica'])}", '\t]', f"\ttitle: {s(m['titulo'])}", '}', ''])
+
+
 def escrever(c, ids, externas, prefixos):
     pref = c['prefixo']; d = ids[c['_nome']]; onde = c['_nome']; L = []
     def ref(dep):
@@ -161,18 +198,21 @@ def escrever(c, ids, externas, prefixos):
         cap, _, q = dep.partition(':')
         if cap in ids and q in ids[cap]: return id_de(prefixos[cap], 1, ids[cap][q]['n'])
         raise SystemExit(f'{onde}: dependência "{dep}" não existe')
-    L += ['{', '\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: {s(onde)}', f"\tgroup: {s(GRUPOS[c['grupo']])}",
-          '\ticon: {', f"\t\tid: {s(c['icone'])}", '\t}', f'\tid: {s(id_de(pref, 0, 0))}', f"\torder_index: {c['ordem']}"]
+    L.append('{')
+    L += ['\tdefault_hide_dependency_lines: false', '\tdefault_quest_shape: ""', f'\tfilename: {s(onde)}', f"\tgroup: {s(GRUPOS[c['grupo']][0])}",
+          '\ticon: {', f"\t\tid: {s(c['icone'])}", '\t}', f'\tid: {s(id_de(pref, 0, 0))}', *fundo(c), f"\torder_index: {c['ordem']}"]
     if c.get('modo'): L.append(f"\tprogression_mode: {s(c['modo'])}")
     L += ['\tquest_links: [ ]', '\tquests: [']
-    ramo_de = {q['nome']: q.get('ramo', '') for q in c['q']}
+    ramo_de = {q['nome']: secao(q) for q in c['q']}
     for q in c['q']:
         e = d[q['nome']]; n = e['n']; deps = q.get('depende', []); o = f"{onde}:{q['nome']}"; L.append('\t\t{')
         if deps: L.append('\t\t\tdependencies: [' + ' '.join(s(ref(x)) for x in deps) + ']')
         L += ['\t\t\tdescription: ['] + [f'\t\t\t\t{s(t)}' for t in q['texto']] + ['\t\t\t]']
         if q.get('escondida'): L.append('\t\t\thide_until_deps_complete: true')
         elif q.get('so_quando_abrir'): L.append('\t\t\thide_until_deps_visible: true')
-        if deps and all(ramo_de.get(x) != q.get('ramo', '') for x in deps): L.append('\t\t\thide_dependency_lines: true')
+        # linha que sai do quadro não aparece: passe o mouse na missão para ver de onde ela vem
+        if any(ramo_de.get(x) != secao(q) for x in deps if x in ramo_de) or deps and not any(x in ramo_de for x in deps): L.append('\t\t\thide_dependency_lines: true')
+        if q.get('papel') == 'opcional': L.append(f'\t\t\ticon_scale: {num(0.8)}')   # o losango corta os cantos do ícone
         if q.get('icone'): L += ['\t\t\ticon: {', f"\t\t\t\tid: {s(q['icone'])}", '\t\t\t}']
         L.append(f'\t\t\tid: {s(id_de(pref, 1, n))}')
         if q.get('minimo'): L.append(f"\t\t\tmin_required_dependencies: {q['minimo']}")
@@ -180,8 +220,8 @@ def escrever(c, ids, externas, prefixos):
         for campo, lista, faz, tipo, nome in (('p', q.get('premios', []), premio, 3, 'rewards'), ('t', q['tarefas'], tarefa, 2, 'tasks')):
             if not lista: continue
             if nome == 'tasks':
-                if q.get('forma'): L.append(f"\t\t\tshape: {s(q['forma'])}")
-                if q.get('tamanho'): L.append(f"\t\t\tsize: {num(float(q['tamanho']))}")
+                forma, tam = quadros.PAPEIS[q.get('papel', 'comum')]
+                if forma: L += [f'\t\t\tshape: {s(forma)}', f'\t\t\tsize: {num(tam)}']
                 if q.get('sub'): L.append(f"\t\t\tsubtitle: {s(q['sub'])}")
             vistos = {}; L.append(f'\t\t\t{nome}: [')
             for x in lista:
@@ -190,7 +230,7 @@ def escrever(c, ids, externas, prefixos):
                 L += ['\t\t\t\t{'] + [f'\t\t\t\t\t{a}: {campos[a]}' for a in sorted(campos)] + ['\t\t\t\t}']
             L.append('\t\t\t]')
         L += [f"\t\t\ttitle: {s(q['titulo'])}", f"\t\t\tx: {num(q['_x'])}", f"\t\t\ty: {num(q['_y'])}", '\t\t}']
-    L += ['\t]', f"\ttitle: {s(c['titulo'])}", '}']
+    L += ['\t]', '\tsubtitle: [', f"\t\t{s(c['dica'])}", '\t]', f"\ttitle: {s(c['titulo'])}", '}']
     return '\n'.join(L) + '\n'
 
 
@@ -205,15 +245,30 @@ def main():
     if len(set(prefixos.values())) < len(caps): raise SystemExit('prefixo repetido entre capítulos')
     erros = []
     if conferir and json.dumps(ids, sort_keys=True) != antes: erros.append('ids.json desatualizado')
-    for c in caps:
-        posicionar(c); enxugar(c); txt = escrever(c, ids, externas, prefixos); f = os.path.join(SAIDA, 'chapters', c['_nome'] + '.snbt')
-        if conferir:
-            if not os.path.exists(f) or open(f, encoding='utf-8').read() != txt: erros.append(f"{c['_nome']}.snbt diferente da fonte")
-        else: open(f, 'w', encoding='utf-8', newline='\n').write(txt)
+    sai = {}; todos = list(caps); lugar = {}
+    for c in caps: enxugar(c); posicionar(c); sai[os.path.join(SAIDA, 'chapters', c['_nome'] + '.snbt')] = escrever(c, ids, externas, prefixos)
+    for nome, m in tomllib.loads(open(A_MAO, encoding='utf-8').read()).items():
+        f = os.path.join(SAIDA, 'chapters', nome + '.snbt'); c, sai[f] = arrumar_a_mao(nome, m, open(f, encoding='utf-8').read()); todos.append(c)
+    for c in todos:
+        if (k := (c['grupo'], c['ordem'])) in lugar: raise SystemExit(f"{c['_nome']} e {lugar[k]}: mesma ordem no grupo {k[0]}")
+        lugar[k] = c['_nome']
+    sai[os.path.join(SAIDA, 'chapter_groups.snbt')] = '\n'.join(['{', '\tchapter_groups: ['] + [f'\t\t{{\n\t\t\tid: {s(i)}\n\t\t\ttitle: {s(n)}\n\t\t}}' for i, n, _ in GRUPOS.values()] + ['\t]', '}', ''])
+    arte = {os.path.join(RAIZ, quadros.TEXTURAS, n): d for n, d in quadros.texturas({b[0] for c in todos for b in c['_caixas']}).items()}
+    velhas = [f for f in glob.glob(glob.escape(os.path.join(RAIZ, quadros.TEXTURAS)) + '/*.png') if f not in arte]
     if conferir:
-        print('\n'.join(erros) or f'{len(caps)} capítulos iguais à fonte'); sys.exit(bool(erros))
+        erros += [f'{os.path.basename(f)} diferente da fonte' for f, txt in sai.items() if not os.path.exists(f) or open(f, encoding='utf-8').read() != txt]
+        erros += [f'{os.path.basename(f)}: faixa diferente da fonte' for f, d in arte.items() if not os.path.exists(f) or quadros.pontos(open(f, 'rb').read()) != quadros.pontos(d)]
+        erros += [f'{os.path.basename(f)}: faixa que nenhum capítulo usa' for f in velhas]
+    else:
+        for f, txt in sai.items(): open(f, 'w', encoding='utf-8', newline='\n').write(txt)
+        os.makedirs(os.path.join(RAIZ, quadros.TEXTURAS), exist_ok=True)
+        for f, d in arte.items():
+            if not os.path.exists(f) or quadros.pontos(open(f, 'rb').read()) != quadros.pontos(d): open(f, 'wb').write(d)
+        for f in velhas: os.remove(f)
+    if conferir:
+        print('\n'.join(erros) or f'{len(todos)} capítulos iguais à fonte'); sys.exit(bool(erros))
     with open(arq, 'w', encoding='utf-8', newline='\n') as h: json.dump(ids, h, ensure_ascii=False, indent=1, sort_keys=True); h.write('\n')
-    print(f"{len(caps)} capítulos, {sum(len(c['q']) for c in caps)} quests geradas")
+    print(f"{len(caps)} capítulos, {sum(len(c['q']) for c in caps)} quests geradas, {len(todos) - len(caps)} capítulos à mão arrumados, {len(arte)} texturas")
     subprocess.run([sys.executable, '-I', os.path.join(RAIZ, 'tools/ftbquests_lang.py')], check=True)
 
 

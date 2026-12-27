@@ -2,12 +2,44 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "oficios_da_colonia"
-	group: "0A000000000000E2"
+	group: "0A000000000000E5"
 	icon: {
 		id: "minecolonies:blockhutbuilder"
 	}
 	id: "2400000000000000"
-	order_index: 5
+	images: [
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.23d, x: 3.1d, y: 3.94d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.23d, x: 3.1d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_guia_de_construcao.png", order: 2, rotation: 0.0d, width: 4.25d, x: 2.12d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.66d, x: 9.45d, y: 3.94d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.66d, x: 9.45d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_construtor_sem_travar.png", order: 2, rotation: 0.0d, width: 5.5d, x: 9.25d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.18d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.93d, x: 16.1d, y: 3.94d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.93d, x: 16.1d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_gente.png", order: 2, rotation: 0.0d, width: 1.25d, x: 13.54d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.11d, x: 2.62d, y: 11.21d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.11d, x: 2.62d, y: 8.63d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_materia_prima.png", order: 2, rotation: 0.0d, width: 3.04d, x: 1.6d, y: 8.63d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.61d, x: 9.75d, y: 11.21d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.61d, x: 9.75d, y: 8.63d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fabricas_do_reino.png", order: 2, rotation: 0.0d, width: 3.92d, x: 7.61d, y: 8.63d }
+		{ alpha: 80, color: 0, height: 6.85d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.11d, x: 16.88d, y: 11.21d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.11d, x: 16.88d, y: 8.63d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_logistica.png", order: 2, rotation: 0.0d, width: 2.08d, x: 15.46d, y: 8.63d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.23d, x: 1.81d, y: 17.73d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.23d, x: 1.81d, y: 14.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_saber.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 14.9d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.15d, x: 6.66d, y: 17.73d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.15d, x: 6.66d, y: 14.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_defesa.png", order: 2, rotation: 0.0d, width: 1.5d, x: 4.97d, y: 14.9d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.46d, x: 12.04d, y: 17.73d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.46d, x: 12.04d, y: 14.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_vassalos_na_colonia.png", order: 2, rotation: 0.0d, width: 4.5d, x: 11.93d, y: 14.9d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.51d, x: 17.14d, y: 17.73d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.51d, x: 17.14d, y: 14.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_populacao_e_marcos.png", order: 2, rotation: 0.0d, width: 4.33d, x: 16.93d, y: 14.9d }
+	]
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -48,8 +80,8 @@
 				}
 			]
 			title: "Escolha o terreno"
-			x: 2.75d
-			y: 0.0d
+			x: 3.9d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2400000001001000"]
@@ -90,8 +122,8 @@
 				}
 			]
 			title: "Reserve o espaço"
-			x: 2.0d
-			y: 1.75d
+			x: 3.15d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2400000001001000"]
@@ -127,8 +159,8 @@
 				}
 			]
 			title: "Escolha um estilo"
-			x: 3.5d
-			y: 1.75d
+			x: 4.65d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2400000001002000" "2400000001003000"]
@@ -170,8 +202,8 @@
 				}
 			]
 			title: "A ordem dos prédios"
-			x: 0.0d
-			y: 3.5d
+			x: 4.9d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2400000001002000"]
@@ -205,8 +237,8 @@
 				}
 			]
 			title: "Ruas que o povo enxerga"
-			x: 2.25d
-			y: 3.5d
+			x: 1.9d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2400000001005000"]
@@ -240,8 +272,8 @@
 				}
 			]
 			title: "Calçada de respeito"
-			x: 1.5d
-			y: 5.25d
+			x: 1.15d
+			y: 6.82d
 		}
 		{
 			dependencies: ["2400000001005000"]
@@ -275,8 +307,8 @@
 				}
 			]
 			title: "Pontes, portas e desníveis"
-			x: 3.0d
-			y: 5.25d
+			x: 2.65d
+			y: 6.82d
 		}
 		{
 			dependencies: ["2400000001002000"]
@@ -310,8 +342,8 @@
 				}
 			]
 			title: "Luz em toda esquina"
-			x: 3.75d
-			y: 3.5d
+			x: 3.4d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2400000001004000" "0B0000000000010C"]
@@ -336,6 +368,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Terra se conquista com torre"
 			tasks: [
 				{
@@ -345,8 +378,8 @@
 				}
 			]
 			title: "Empurre a fronteira"
-			x: 0.0d
-			y: 5.25d
+			x: 4.9d
+			y: 6.82d
 		}
 		{
 			dependencies: ["0B00000000000102"]
@@ -384,8 +417,8 @@
 				}
 			]
 			title: "Leia o guia da cabana"
-			x: 8.25d
-			y: 0.0d
+			x: 9.9d
+			y: 1.57d
 		}
 		{
 			dependencies: ["240000000100A000"]
@@ -418,8 +451,8 @@
 				}
 			]
 			title: "A lista de compras"
-			x: 7.5d
-			y: 1.75d
+			x: 9.15d
+			y: 3.17d
 		}
 		{
 			dependencies: ["240000000100A000"]
@@ -456,8 +489,8 @@
 				}
 			]
 			title: "Ensine uma receita"
-			x: 9.0d
-			y: 1.75d
+			x: 10.65d
+			y: 3.17d
 		}
 		{
 			dependencies: ["240000000100B000"]
@@ -489,8 +522,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ninguém ergue mais alto que a própria casa"
 			tasks: [
 				{
@@ -501,8 +534,8 @@
 				}
 			]
 			title: "Construtor nível 2"
-			x: 6.75d
-			y: 3.5d
+			x: 8.4d
+			y: 4.82d
 		}
 		{
 			dependencies: ["240000000100B000"]
@@ -543,8 +576,8 @@
 				}
 			]
 			title: "Quando ele para"
-			x: 8.25d
-			y: 3.5d
+			x: 9.9d
+			y: 4.82d
 		}
 		{
 			dependencies: ["0B00000000000104"]
@@ -572,8 +605,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Dormir na Taverna tem limite"
 			tasks: [
 				{
@@ -584,8 +615,8 @@
 				}
 			]
 			title: "Um teto para cada um"
-			x: 14.25d
-			y: 0.0d
+			x: 16.1d
+			y: 1.57d
 		}
 		{
 			dependencies: ["240000000100F000"]
@@ -624,8 +655,8 @@
 				}
 			]
 			title: "A pessoa certa no lugar certo"
-			x: 12.0d
-			y: 1.75d
+			x: 13.85d
+			y: 3.17d
 		}
 		{
 			dependencies: ["240000000100F000" "0B00000000000109"]
@@ -662,8 +693,8 @@
 				}
 			]
 			title: "Refeitório"
-			x: 13.5d
-			y: 1.75d
+			x: 15.35d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2400000001011000"]
@@ -705,8 +736,8 @@
 				}
 			]
 			title: "Cardápio variado"
-			x: 12.75d
-			y: 3.5d
+			x: 14.6d
+			y: 4.77d
 		}
 		{
 			dependencies: ["2400000001012000"]
@@ -745,8 +776,8 @@
 				}
 			]
 			title: "Cozinha do Chef"
-			x: 12.75d
-			y: 5.25d
+			x: 14.6d
+			y: 6.37d
 		}
 		{
 			dependencies: ["240000000100F000" "0B0000000000010D"]
@@ -789,8 +820,8 @@
 				}
 			]
 			title: "Hospital"
-			x: 15.0d
-			y: 1.75d
+			x: 16.85d
+			y: 3.17d
 		}
 		{
 			dependencies: ["240000000100F000" "0B0000000000010D"]
@@ -824,8 +855,8 @@
 				}
 			]
 			title: "Escola"
-			x: 16.5d
-			y: 1.75d
+			x: 18.35d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2400000001011000"]
@@ -861,8 +892,8 @@
 				}
 			]
 			title: "O humor do reino"
-			x: 14.25d
-			y: 3.5d
+			x: 16.1d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0B0000000000010A"]
@@ -895,8 +926,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Alguém precisa cavar, e não é você"
 			tasks: [
 				{
@@ -907,8 +936,8 @@
 				}
 			]
 			title: "Mina"
-			x: 19.5d
-			y: 0.0d
+			x: 1.12d
+			y: 9.84d
 		}
 		{
 			dependencies: ["0B00000000000109"]
@@ -946,8 +975,8 @@
 				}
 			]
 			title: "Mais campos"
-			x: 21.75d
-			y: 0.0d
+			x: 3.37d
+			y: 9.84d
 		}
 		{
 			dependencies: ["2400000001017000"]
@@ -984,8 +1013,8 @@
 				}
 			]
 			title: "Pescador"
-			x: 19.5d
-			y: 1.75d
+			x: 1.12d
+			y: 11.44d
 		}
 		{
 			dependencies: ["2400000001018000"]
@@ -1024,8 +1053,8 @@
 				}
 			]
 			title: "Primeiro rebanho"
-			x: 21.0d
-			y: 1.75d
+			x: 2.62d
+			y: 11.44d
 		}
 		{
 			dependencies: ["240000000101A000"]
@@ -1036,6 +1065,7 @@
 				""
 				"&7Dica: junte os cinco num bairro longe das casas e perto dos campos de ração. O vento agradece.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:hay_block"
 			}
@@ -1058,6 +1088,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O reino cheira a progresso"
 			tasks: [
 				{
@@ -1068,8 +1100,8 @@
 				}
 			]
 			title: "Todos os rebanhos"
-			x: 21.0d
-			y: 3.5d
+			x: 2.62d
+			y: 13.04d
 		}
 		{
 			dependencies: ["2400000001018000" "0B0000000000010D"]
@@ -1106,8 +1138,8 @@
 				}
 			]
 			title: "Compostor"
-			x: 22.5d
-			y: 1.75d
+			x: 4.12d
+			y: 11.44d
 		}
 		{
 			dependencies: ["0B0000000000010D"]
@@ -1135,8 +1167,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Oficina se conquista estudando"
 			tasks: [
 				{
@@ -1147,8 +1177,8 @@
 				}
 			]
 			title: "Ligue a Universidade"
-			x: 2.25d
-			y: 8.5d
+			x: 9.0d
+			y: 9.84d
 		}
 		{
 			dependencies: ["240000000101D000" "0B00000000000108"]
@@ -1185,8 +1215,8 @@
 				}
 			]
 			title: "Serraria"
-			x: 0.0d
-			y: 10.25d
+			x: 6.75d
+			y: 11.44d
 		}
 		{
 			dependencies: ["240000000101D000"]
@@ -1225,8 +1255,8 @@
 				}
 			]
 			title: "Pedreiro"
-			x: 1.5d
-			y: 10.25d
+			x: 8.25d
+			y: 11.44d
 		}
 		{
 			dependencies: ["240000000101D000"]
@@ -1265,8 +1295,8 @@
 				}
 			]
 			title: "Ferreiro"
-			x: 3.0d
-			y: 10.25d
+			x: 9.75d
+			y: 11.44d
 		}
 		{
 			dependencies: ["2400000001020000"]
@@ -1297,7 +1327,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Assinada por quem fez"
 			tasks: [
 				{
@@ -1308,8 +1338,8 @@
 				}
 			]
 			title: "Peça de Mestre"
-			x: 2.25d
-			y: 12.0d
+			x: 9.0d
+			y: 13.09d
 		}
 		{
 			dependencies: ["240000000101D000"]
@@ -1348,8 +1378,8 @@
 				}
 			]
 			title: "Fundição"
-			x: 4.5d
-			y: 10.25d
+			x: 11.25d
+			y: 11.44d
 		}
 		{
 			dependencies: ["0B00000000000109"]
@@ -1387,8 +1417,8 @@
 				}
 			]
 			title: "Padaria"
-			x: 6.0d
-			y: 8.5d
+			x: 12.75d
+			y: 9.84d
 		}
 		{
 			dependencies: ["2400000001020000"]
@@ -1427,8 +1457,8 @@
 				}
 			]
 			title: "Mecânico"
-			x: 3.75d
-			y: 12.0d
+			x: 10.5d
+			y: 13.09d
 		}
 		{
 			dependencies: ["0B0000000000010B"]
@@ -1461,8 +1491,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "As pernas do Armazém"
 			tasks: [
 				{
@@ -1473,8 +1501,8 @@
 				}
 			]
 			title: "Entregador"
-			x: 10.5d
-			y: 8.5d
+			x: 16.88d
+			y: 9.84d
 		}
 		{
 			dependencies: ["2400000001025000"]
@@ -1510,8 +1538,8 @@
 				}
 			]
 			title: "Estoque mínimo"
-			x: 9.0d
-			y: 10.25d
+			x: 15.38d
+			y: 11.44d
 		}
 		{
 			dependencies: ["2400000001025000"]
@@ -1548,8 +1576,8 @@
 				}
 			]
 			title: "Correio do reino"
-			x: 10.5d
-			y: 10.25d
+			x: 16.88d
+			y: 11.44d
 		}
 		{
 			dependencies: ["2400000001025000"]
@@ -1586,8 +1614,8 @@
 				}
 			]
 			title: "Armazém maior"
-			x: 12.0d
-			y: 10.25d
+			x: 18.38d
+			y: 11.44d
 		}
 		{
 			dependencies: ["0B0000000000010D"]
@@ -1620,8 +1648,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Silêncio, gente aprendendo"
 			tasks: [
 				{
@@ -1632,8 +1658,8 @@
 				}
 			]
 			title: "Biblioteca"
-			x: 15.75d
-			y: 8.5d
+			x: 1.81d
+			y: 16.11d
 		}
 		{
 			dependencies: ["2400000001029000"]
@@ -1670,8 +1696,8 @@
 				}
 			]
 			title: "Torre do Feiticeiro"
-			x: 15.75d
-			y: 10.25d
+			x: 1.81d
+			y: 17.71d
 		}
 		{
 			dependencies: ["240000000102A000"]
@@ -1682,6 +1708,7 @@
 				""
 				"&7Dica: feito à mão, cada Sigilo pede essência arcana e cristal mágico médio. O Feiticeiro cobra bem menos.&r"
 			]
+			icon_scale: 0.8d
 			id: "240000000102B000"
 			optional: true
 			rewards: [
@@ -1697,6 +1724,7 @@
 				}
 			]
 			shape: "diamond"
+			size: 1.0d
 			subtitle: "Coisa da próxima era"
 			tasks: [
 				{
@@ -1707,8 +1735,8 @@
 				}
 			]
 			title: "Sigilo Arcano"
-			x: 15.0d
-			y: 12.0d
+			x: 1.06d
+			y: 19.31d
 		}
 		{
 			dependencies: ["240000000102A000"]
@@ -1719,6 +1747,7 @@
 				""
 				"&7Dica: a primeira pesquisa quer 3 níveis de Feiticeiro e um Livro arcaico. Ele costuma cair de invasores; guarde os que aparecerem.&r"
 			]
+			icon_scale: 0.8d
 			id: "240000000102C000"
 			optional: true
 			rewards: [
@@ -1738,6 +1767,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não prove nada"
 			tasks: [
 				{
@@ -1748,8 +1779,8 @@
 				}
 			]
 			title: "Torre do Alquimista"
-			x: 16.5d
-			y: 12.0d
+			x: 2.56d
+			y: 19.31d
 		}
 		{
 			dependencies: ["0B0000000000010C"]
@@ -1782,8 +1813,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Guarda parado é estátua"
 			tasks: [
 				{
@@ -1793,8 +1822,8 @@
 				}
 			]
 			title: "Quem vigia o quê"
-			x: 21.0d
-			y: 8.5d
+			x: 6.73d
+			y: 16.11d
 		}
 		{
 			dependencies: ["240000000102D000"]
@@ -1827,6 +1856,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Sinal de que você tem o que roubar"
 			tasks: [
 				{
@@ -1837,8 +1867,8 @@
 				}
 			]
 			title: "A primeira invasão"
-			x: 19.5d
-			y: 10.25d
+			x: 5.23d
+			y: 17.76d
 		}
 		{
 			dependencies: ["240000000102D000" "0B0000000000010D"]
@@ -1875,8 +1905,8 @@
 				}
 			]
 			title: "Quartel"
-			x: 21.0d
-			y: 10.25d
+			x: 6.73d
+			y: 17.76d
 		}
 		{
 			dependencies: ["240000000102F000"]
@@ -1910,7 +1940,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Já dá para chamar de exército"
 			tasks: [
 				{
@@ -1921,8 +1951,8 @@
 				}
 			]
 			title: "Oito espadas"
-			x: 21.0d
-			y: 12.0d
+			x: 6.73d
+			y: 19.56d
 		}
 		{
 			dependencies: ["240000000102D000"]
@@ -1958,8 +1988,8 @@
 				}
 			]
 			title: "Muralha e Guarita"
-			x: 22.5d
-			y: 10.25d
+			x: 8.23d
+			y: 17.76d
 		}
 		{
 			dependencies: ["0B00000000000103"]
@@ -1984,8 +2014,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Contrato, não coleira"
 			tasks: [
 				{
@@ -1995,8 +2023,8 @@
 				}
 			]
 			title: "Selo de Vassalagem"
-			x: 25.5d
-			y: 8.5d
+			x: 12.04d
+			y: 16.11d
 		}
 		{
 			dependencies: ["2400000001032000"]
@@ -2030,6 +2058,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Um goblin entra numa taverna"
 			tasks: [
 				{
@@ -2040,8 +2069,8 @@
 				}
 			]
 			title: "O juramento"
-			x: 25.5d
-			y: 10.25d
+			x: 12.04d
+			y: 17.76d
 		}
 		{
 			dependencies: ["2400000001033000"]
@@ -2077,8 +2106,8 @@
 				}
 			]
 			title: "Um lugar para cada vassalo"
-			x: 25.5d
-			y: 12.0d
+			x: 12.04d
+			y: 19.41d
 		}
 		{
 			dependencies: ["0B00000000000105"]
@@ -2111,8 +2140,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "O reino ganha um centro"
 			tasks: [
 				{
@@ -2123,8 +2150,8 @@
 				}
 			]
 			title: "Prefeitura nível 3"
-			x: 0.0d
-			y: 15.25d
+			x: 16.24d
+			y: 16.11d
 		}
 		{
 			dependencies: ["0B00000000000105"]
@@ -2159,7 +2186,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Você já não sabe o nome de todos"
 			tasks: [
 				{
@@ -2170,8 +2197,8 @@
 				}
 			]
 			title: "Vinte e cinco almas"
-			x: 1.5d
-			y: 15.25d
+			x: 18.29d
+			y: 16.26d
 		}
 		{
 			dependencies: ["2400000001036000" "0B0000000000010D"]
@@ -2207,8 +2234,8 @@
 				}
 			]
 			title: "Pesquisa Posto avançado"
-			x: 1.5d
-			y: 17.0d
+			x: 18.29d
+			y: 17.91d
 		}
 		{
 			dependencies: ["2400000001037000"]
@@ -2242,7 +2269,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Já tem fofoca que você não ouviu"
 			tasks: [
 				{
@@ -2253,8 +2280,8 @@
 				}
 			]
 			title: "Cinquenta almas"
-			x: 1.5d
-			y: 18.75d
+			x: 18.29d
+			y: 19.56d
 		}
 		{
 			dependencies: ["2400000001035000"]
@@ -2296,8 +2323,8 @@
 				}
 			]
 			title: "Prefeitura nível 4"
-			x: 0.0d
-			y: 17.0d
+			x: 16.24d
+			y: 17.71d
 		}
 		{
 			dependencies: ["2400000001039000"]
@@ -2330,8 +2357,8 @@
 					type: "item"
 				}
 			]
-			shape: "pentagon"
-			size: 1.5d
+			shape: "gear"
+			size: 1.8d
 			subtitle: "Capital, com todas as letras"
 			tasks: [
 				{
@@ -2342,9 +2369,12 @@
 				}
 			]
 			title: "Prefeitura nível 5"
-			x: 0.0d
-			y: 18.75d
+			x: 16.24d
+			y: 19.61d
 		}
 	]
-	title: "Ofícios da colônia"
+	subtitle: [
+		"Fundar a colônia, erguer cada prédio e destravar o Construtor."
+	]
+	title: "Ofícios — MineColonies"
 }

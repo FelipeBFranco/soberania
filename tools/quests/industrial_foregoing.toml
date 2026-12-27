@@ -1,7 +1,8 @@
-titulo = "Industrial Foregoing"
-grupo = "pilares"
+titulo = "Industrial Foregoing — fazenda"
+dica = "Látex, plástico, lavoura e rebanho sem as mãos."
+grupo = "ferro"
 icone = "industrialforegoing:machine_frame_advanced"
-ordem = 29
+ordem = 8
 prefixo = "46"
 era = 2
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item industrialforegoing:fluid_extractor", "item industrialforegoing:machine_frame_pity"]
 premios = ["xp 50", "item minecraft:dark_oak_log 32"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "borracha"
@@ -56,6 +55,7 @@ premios = ["xp 60", "item minecraft:iron_ingot 32"]
 [[q]]
 nome = "dissolucao"
 ramo = "Látex"
+papel = "marco"
 titulo = "Câmara de Dissolução"
 sub = "Mergulhe tudo e espere"
 texto = [
@@ -67,13 +67,12 @@ depende = ["plastico", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item industrialforegoing:dissolution_chamber", "item industrialforegoing:machine_frame_simple"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 125", "item industrialforegoing:plastic 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 # ── Lavoura ──
 [[q]]
 nome = "plantar"
 ramo = "Lavoura"
+papel = "marco"
 titulo = "Semear e colher"
 sub = "Dois vizinhos que nunca brigam"
 texto = [
@@ -84,7 +83,6 @@ texto = [
 depende = ["plastico"]
 tarefas = ["item industrialforegoing:plant_sower", "item industrialforegoing:plant_gatherer"]
 premios = ["xp 75", "item minecraft:wheat_seeds 32", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "biocombustivel"
@@ -168,6 +166,7 @@ premios = ["xp 75", "item minecraft:slime_ball 16"]
 [[q]]
 nome = "slime_rosa"
 ramo = "Rebanho"
+papel = "marco"
 titulo = "Slime rosa"
 sub = "É fofo e não deveria ser"
 texto = [
@@ -179,8 +178,6 @@ depende = ["abate", "dissolucao"]
 tarefas = ["item industrialforegoing:pink_slime_ingot 4", "item industrialforegoing:machine_frame_advanced"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 125", "item minecraft:netherite_scrap 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "esmagador"
@@ -263,6 +260,7 @@ premios = ["xp 125", "item minecraft:diamond 4", "trouxa"]
 [[q]]
 nome = "eter"
 ramo = "Indústria"
+papel = "marco"
 titulo = "Gás éter"
 sub = "Ordenhar um Wither. É isso mesmo."
 era = 3
@@ -275,8 +273,6 @@ depende = ["brocas"]
 tarefas = ["item industrialforegoing:stasis_chamber", "item industrialforegoing:machine_frame_supreme"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 250", "item minecraft:nether_star", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "infinito"
@@ -315,6 +311,7 @@ opcional = true
 [[q]]
 nome = "reator_micelial"
 ramo = "Indústria"
+papel = "fim"
 titulo = "Reator Micelial"
 sub = "Todos os cogumelos votaram sim"
 era = 3
@@ -327,6 +324,4 @@ depende = ["eter"]
 tarefas = ["item industrialforegoing:mycelial_reactor"]
 sem_receita = "máquinas do mod: veja no EMI"
 premios = ["xp 400", "item minecraft:nether_star", "dadiva"]
-forma = "gear"
-tamanho = 1.6
 opcional = true

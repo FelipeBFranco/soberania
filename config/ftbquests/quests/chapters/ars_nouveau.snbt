@@ -2,12 +2,53 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ars_nouveau"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "ars_nouveau:novice_spell_book"
 	}
 	id: "2100000000000000"
-	order_index: 20
+	images: [
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.54d, x: 2.8d, y: 3.74d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.54d, x: 2.8d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primeiras_letras.png", order: 2, rotation: 0.0d, width: 3.75d, x: 1.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.42d, x: 9.19d, y: 3.74d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.42d, x: 9.19d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fonte.png", order: 2, rotation: 0.0d, width: 1.25d, x: 6.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.11d, x: 15.38d, y: 3.74d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.11d, x: 15.38d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_imbuicao_e_essencias.png", order: 2, rotation: 0.0d, width: 4.58d, x: 15.03d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.95d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.43d, x: 2.75d, y: 11.71d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.43d, x: 2.75d, y: 8.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_aparato_de_encantamento.png", order: 2, rotation: 0.0d, width: 5.58d, x: 2.69d, y: 8.23d }
+		{ alpha: 80, color: 0, height: 8.95d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.86d, x: 8.42d, y: 11.71d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.86d, x: 8.42d, y: 8.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_glifos_uteis.png", order: 2, rotation: 0.0d, width: 2.75d, x: 7.39d, y: 8.23d }
+		{ alpha: 80, color: 0, height: 8.95d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.78d, x: 14.66d, y: 11.71d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.78d, x: 14.66d, y: 8.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_livros_maiores.png", order: 2, rotation: 0.0d, width: 3.25d, x: 13.02d, y: 8.23d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.49d, x: 4.07d, y: 18.98d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.49d, x: 4.07d, y: 16.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ajudantes.png", order: 2, rotation: 0.0d, width: 2.25d, x: 1.26d, y: 16.3d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.86d, x: 11.47d, y: 18.98d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.86d, x: 11.47d, y: 16.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_rituais.png", order: 2, rotation: 0.0d, width: 1.58d, x: 9.51d, y: 16.3d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.71d, x: 16.41d, y: 18.98d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.71d, x: 16.41d, y: 16.3d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_wilden.png", order: 2, rotation: 0.0d, width: 1.42d, x: 15.72d, y: 16.3d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 10.88d, x: 4.66d, y: 25.3d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 10.88d, x: 4.66d, y: 22.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_automacao_arcana.png", order: 2, rotation: 0.0d, width: 3.92d, x: 1.98d, y: 22.77d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.65d, x: 13.86d, y: 25.3d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.65d, x: 13.86d, y: 22.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_equipamento.png", order: 2, rotation: 0.0d, width: 2.67d, x: 11.17d, y: 22.77d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.39d, x: 4.03d, y: 31.87d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.39d, x: 4.03d, y: 28.94d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primos_do_ars.png", order: 2, rotation: 0.0d, width: 3.0d, x: 1.59d, y: 28.94d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 11.14d, x: 13.23d, y: 31.87d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 11.14d, x: 13.23d, y: 28.94d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_reino.png", order: 2, rotation: 0.0d, width: 4.08d, x: 10.5d, y: 28.94d }
+	]
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -18,7 +59,7 @@
 				""
 				"Segure o Livro de Feitiços de Novato e aperte &eO&r. Clique em &eToque&r, depois em &eQuebrar&r, dê um nome e clique em &eCriar&r. Feche, mire numa pedra e use o &ebotão direito&r. A pedra discorda, mas perde."
 				""
-				"Daqui saem todos os ramos deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia."
+				"Daqui saem todos os quadros deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia."
 				""
 				"&7Dica: falhou? Ou falta mana, ou o feitiço não começa com uma Forma, ou não tem nenhum Efeito.&r"
 			]
@@ -50,8 +91,8 @@
 				}
 			]
 			title: "A primeira frase"
-			x: 1.5d
-			y: 0.0d
+			x: 2.8d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2100000001001000"]
@@ -87,8 +128,8 @@
 				}
 			]
 			title: "Perto, longe e em mim"
-			x: 0.0d
-			y: 1.75d
+			x: 1.3d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2100000001002000"]
@@ -124,8 +165,8 @@
 				}
 			]
 			title: "Dez feitiços num livro"
-			x: 0.0d
-			y: 3.5d
+			x: 1.3d
+			y: 5.37d
 		}
 		{
 			dependencies: ["2100000001001000" "0B00000000000112"]
@@ -152,7 +193,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Mais forte, por favor"
 			tasks: [
 				{
@@ -163,8 +204,8 @@
 				}
 			]
 			title: "O adjetivo"
-			x: 1.5d
-			y: 1.75d
+			x: 2.8d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2100000001001000"]
@@ -206,8 +247,8 @@
 				}
 			]
 			title: "Madeira de mago"
-			x: 3.0d
-			y: 1.75d
+			x: 4.3d
+			y: 3.72d
 		}
 		{
 			dependencies: ["2100000001005000" "0B00000000000113"]
@@ -235,7 +276,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Não é água, não beba"
 			tasks: [
 				{
@@ -246,8 +287,8 @@
 				}
 			]
 			title: "Jarra de Fonte"
-			x: 8.25d
-			y: 0.0d
+			x: 9.56d
+			y: 1.72d
 		}
 		{
 			dependencies: ["2100000001006000"]
@@ -288,8 +329,8 @@
 				}
 			]
 			title: "A horta que rende duas vezes"
-			x: 6.75d
-			y: 1.75d
+			x: 8.06d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2100000001006000"]
@@ -322,8 +363,8 @@
 				}
 			]
 			title: "Fogueira com diploma"
-			x: 8.25d
-			y: 1.75d
+			x: 9.56d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2100000001006000"]
@@ -362,8 +403,8 @@
 				}
 			]
 			title: "Comida para o chão"
-			x: 9.75d
-			y: 1.75d
+			x: 11.06d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2100000001007000"]
@@ -374,6 +415,7 @@
 				""
 				"Faça os dois. O Vitálico ao lado de um curral é quase de graça."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:vitalic_sourcelink"
 			}
@@ -391,6 +433,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Os vínculos de quem já tem estrutura"
 			tasks: [
 				{
@@ -405,8 +449,8 @@
 				}
 			]
 			title: "Vida, morte e poção"
-			x: 6.0d
-			y: 3.5d
+			x: 7.31d
+			y: 4.97d
 		}
 		{
 			dependencies: ["2100000001007000"]
@@ -444,8 +488,8 @@
 				}
 			]
 			title: "Encanamento sem cano"
-			x: 7.5d
-			y: 3.5d
+			x: 8.81d
+			y: 4.97d
 		}
 		{
 			dependencies: ["210000000100B000"]
@@ -456,6 +500,7 @@
 				""
 				"&7Dica: o Coletor faz o contrário do Depositador, e o Teletransportador liga pontos a qualquer distância, com alguma perda além de 30 blocos.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:relay_splitter"
 			}
@@ -473,6 +518,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Divisor e Depositador"
 			tasks: [
 				{
@@ -487,8 +534,8 @@
 				}
 			]
 			title: "Repartir e despejar"
-			x: 7.5d
-			y: 5.25d
+			x: 8.81d
+			y: 6.57d
 		}
 		{
 			dependencies: ["0B00000000000113"]
@@ -526,8 +573,8 @@
 				}
 			]
 			title: "Gema em bloco"
-			x: 13.5d
-			y: 0.0d
+			x: 15.38d
+			y: 1.57d
 		}
 		{
 			dependencies: ["210000000100D000"]
@@ -564,8 +611,8 @@
 				}
 			]
 			title: "Três pedestais"
-			x: 13.5d
-			y: 1.75d
+			x: 15.38d
+			y: 3.17d
 		}
 		{
 			dependencies: ["210000000100E000"]
@@ -601,8 +648,8 @@
 				}
 			]
 			title: "Essência de Manipulação"
-			x: 12.75d
-			y: 3.5d
+			x: 14.63d
+			y: 4.77d
 		}
 		{
 			dependencies: ["210000000100E000"]
@@ -613,7 +660,7 @@
 				"&bFogo&r: isqueiro, tocha e pólvora."
 				"&bÁgua&r: balde de água, bloco de neve e alga."
 				""
-				"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden."
+				"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no quadro Wilden."
 				""
 				"&7Veja antes: Jarra de Fonte.&r"
 			]
@@ -652,8 +699,8 @@
 				}
 			]
 			title: "Terra, fogo e água"
-			x: 14.25d
-			y: 3.5d
+			x: 16.13d
+			y: 4.77d
 		}
 		{
 			dependencies: ["210000000100F000"]
@@ -685,8 +732,8 @@
 				}
 			]
 			title: "Essência de Abjuração"
-			x: 12.75d
-			y: 5.25d
+			x: 14.63d
+			y: 6.37d
 		}
 		{
 			dependencies: ["2100000001010000"]
@@ -732,8 +779,8 @@
 				}
 			]
 			title: "Ar e Conjuração"
-			x: 14.25d
-			y: 5.25d
+			x: 16.13d
+			y: 6.37d
 		}
 		{
 			dependencies: ["210000000100E000"]
@@ -765,8 +812,8 @@
 				}
 			]
 			title: "Núcleo Arcano"
-			x: 18.75d
-			y: 0.0d
+			x: 2.75d
+			y: 9.44d
 		}
 		{
 			dependencies: ["2100000001013000"]
@@ -799,7 +846,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Onde a magia vira oficina"
 			tasks: [
 				{
@@ -809,8 +856,8 @@
 				}
 			]
 			title: "Aparato de Encantamento"
-			x: 18.75d
-			y: 1.75d
+			x: 2.75d
+			y: 11.09d
 		}
 		{
 			dependencies: ["2100000001014000"]
@@ -852,8 +899,8 @@
 				}
 			]
 			title: "Flor de Mago"
-			x: 17.25d
-			y: 3.5d
+			x: 1.25d
+			y: 12.89d
 		}
 		{
 			dependencies: ["2100000001015000"]
@@ -888,8 +935,8 @@
 				}
 			]
 			title: "Pergaminho em Branco"
-			x: 17.25d
-			y: 5.25d
+			x: 1.25d
+			y: 14.54d
 		}
 		{
 			dependencies: ["2100000001014000"]
@@ -914,7 +961,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Isto aqui, para lá"
 			tasks: [
 				{
@@ -924,8 +971,8 @@
 				}
 			]
 			title: "Varinha do Domínio"
-			x: 18.75d
-			y: 3.5d
+			x: 2.75d
+			y: 12.89d
 		}
 		{
 			dependencies: ["2100000001014000"]
@@ -965,8 +1012,8 @@
 				}
 			]
 			title: "Encantar sem roleta"
-			x: 20.25d
-			y: 3.5d
+			x: 4.25d
+			y: 12.89d
 		}
 		{
 			dependencies: ["2100000001004000"]
@@ -1002,8 +1049,8 @@
 				}
 			]
 			title: "Para ver: Luz Mágica"
-			x: 24.75d
-			y: 0.0d
+			x: 8.42d
+			y: 9.44d
 		}
 		{
 			dependencies: ["2100000001019000"]
@@ -1038,8 +1085,8 @@
 				}
 			]
 			title: "Para juntar: Coleta de Itens"
-			x: 23.25d
-			y: 1.75d
+			x: 6.92d
+			y: 11.04d
 		}
 		{
 			dependencies: ["210000000101A000"]
@@ -1076,15 +1123,15 @@
 				}
 			]
 			title: "Para plantar: Colher"
-			x: 23.25d
-			y: 3.5d
+			x: 6.92d
+			y: 12.64d
 		}
 		{
 			dependencies: ["210000000101B000"]
 			description: [
 				"Uma Essência de Terra e um machado de diamante ensinam a derrubar a árvore toda com um toque."
 				""
-				"O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (ramo Equipamento)."
+				"O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (quadro Equipamento)."
 				""
 				"&7Dica: se o feitiço só faz um chiado triste, é falta de mana, não de talento.&r"
 			]
@@ -1114,8 +1161,8 @@
 				}
 			]
 			title: "Para lenhar: Derrubar"
-			x: 23.25d
-			y: 5.25d
+			x: 6.92d
+			y: 14.24d
 		}
 		{
 			dependencies: ["2100000001019000"]
@@ -1156,15 +1203,15 @@
 				}
 			]
 			title: "Para lutar: Incendiar"
-			x: 24.75d
-			y: 1.75d
+			x: 8.42d
+			y: 11.04d
 		}
 		{
 			dependencies: ["210000000101D000"]
 			description: [
 				"Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais."
 				""
-				"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes."
+				"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao quadro Ajudantes."
 				""
 				"&7Veja antes: Essência de Abjuração.&r"
 			]
@@ -1194,8 +1241,8 @@
 				}
 			]
 			title: "Para desfazer: Dissipar"
-			x: 24.75d
-			y: 3.5d
+			x: 8.42d
+			y: 12.64d
 		}
 		{
 			dependencies: ["2100000001019000"]
@@ -1232,8 +1279,8 @@
 				}
 			]
 			title: "Para construir: Bloco Mágico"
-			x: 26.25d
-			y: 1.75d
+			x: 9.92d
+			y: 11.04d
 		}
 		{
 			dependencies: ["210000000101F000"]
@@ -1270,8 +1317,8 @@
 				}
 			]
 			title: "Para subir: Lançar"
-			x: 26.25d
-			y: 3.5d
+			x: 9.92d
+			y: 12.64d
 		}
 		{
 			dependencies: ["2100000001004000" "0B0000000000010A"]
@@ -1283,6 +1330,7 @@
 				"&7Dica: para o sigilo a torre precisa chegar ao nível 2. Já deixe a melhoria na fila do Construtor.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecolonies:blockhutenchanter"
 			}
@@ -1300,6 +1348,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Alguém que escreva por você"
 			tasks: [
 				{
@@ -1310,8 +1360,8 @@
 				}
 			]
 			title: "O feiticeiro da colônia"
-			x: 2.25d
-			y: 8.5d
+			x: 14.59d
+			y: 9.44d
 		}
 		{
 			dependencies: ["2100000001021000"]
@@ -1322,6 +1372,7 @@
 				""
 				"A colônia sai mais barato e ninguém tenta te morder."
 			]
+			icon_scale: 0.8d
 			id: "2100000001022000"
 			optional: true
 			rewards: [
@@ -1336,6 +1387,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O feiticeiro escreve, o mago lê"
 			tasks: [
 				{
@@ -1345,8 +1398,8 @@
 				}
 			]
 			title: "Sigilo Arcano"
-			x: 2.25d
-			y: 10.25d
+			x: 14.59d
+			y: 11.04d
 		}
 		{
 			dependencies: ["2100000001022000"]
@@ -1379,7 +1432,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Nível II destrancado"
 			tasks: [
 				{
@@ -1389,8 +1442,8 @@
 				}
 			]
 			title: "Livro de Feitiços de Mago"
-			x: 2.25d
-			y: 12.0d
+			x: 14.59d
+			y: 12.69d
 		}
 		{
 			dependencies: ["2100000001023000"]
@@ -1403,6 +1456,7 @@
 				""
 				"&7Dica: leve comida boa. Mago de barriga vazia é só um sujeito de vestido.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:glyph_heal"
 			}
@@ -1420,6 +1474,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Paga-se com o estômago"
 			tasks: [
 				{
@@ -1430,8 +1486,8 @@
 				}
 			]
 			title: "Para viver: Curar"
-			x: 0.0d
-			y: 13.75d
+			x: 12.34d
+			y: 14.49d
 		}
 		{
 			dependencies: ["2100000001023000"]
@@ -1442,6 +1498,7 @@
 				""
 				"&7Dica: não teste dentro de casa. O telhado também é bloco.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:glyph_aoe"
 			}
@@ -1459,6 +1516,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um bloco era pouco"
 			tasks: [
 				{
@@ -1469,8 +1528,8 @@
 				}
 			]
 			title: "Para exagerar: AdE"
-			x: 1.5d
-			y: 13.75d
+			x: 13.84d
+			y: 14.49d
 		}
 		{
 			dependencies: ["2100000001023000"]
@@ -1483,6 +1542,7 @@
 				""
 				"&7Veja antes: Terra, fogo e água.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:glyph_smelt"
 			}
@@ -1500,6 +1560,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Quatro alto-fornos num dedo"
 			tasks: [
 				{
@@ -1510,8 +1572,8 @@
 				}
 			]
 			title: "Para forjar: Fundir"
-			x: 3.0d
-			y: 13.75d
+			x: 15.34d
+			y: 14.49d
 		}
 		{
 			dependencies: ["2100000001023000"]
@@ -1546,7 +1608,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Nível III, e um reino inteiro por trás"
 			tasks: [
 				{
@@ -1556,8 +1618,8 @@
 				}
 			]
 			title: "Livro de Arquimago"
-			x: 4.5d
-			y: 13.75d
+			x: 16.84d
+			y: 14.49d
 		}
 		{
 			dependencies: ["2100000001005000"]
@@ -1594,8 +1656,8 @@
 				}
 			]
 			title: "Suborno em pepitas"
-			x: 10.5d
-			y: 8.5d
+			x: 4.44d
+			y: 17.51d
 		}
 		{
 			dependencies: ["2100000001028000"]
@@ -1627,7 +1689,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Um funil com orelhas"
 			tasks: [
 				{
@@ -1642,8 +1704,8 @@
 				}
 			]
 			title: "O carregador"
-			x: 8.25d
-			y: 10.25d
+			x: 2.19d
+			y: 19.16d
 		}
 		{
 			dependencies: ["2100000001028000"]
@@ -1681,8 +1743,8 @@
 				}
 			]
 			title: "A jardineira"
-			x: 9.75d
-			y: 10.25d
+			x: 3.69d
+			y: 19.16d
 		}
 		{
 			dependencies: ["2100000001028000"]
@@ -1720,8 +1782,8 @@
 				}
 			]
 			title: "O pastor que não mata"
-			x: 11.25d
-			y: 10.25d
+			x: 5.19d
+			y: 19.16d
 		}
 		{
 			dependencies: ["2100000001028000"]
@@ -1730,7 +1792,7 @@
 				""
 				"Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto."
 				""
-				"Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria."
+				"Ela fabrica itens comuns e prepara poções inteiras. No quadro A serviço do reino, é ela quem abastece a enfermaria."
 				""
 				"&7Veja antes: Para desfazer: Dissipar, Aparato de Encantamento.&r"
 			]
@@ -1759,8 +1821,8 @@
 				}
 			]
 			title: "A artesã do caldeirão"
-			x: 12.75d
-			y: 10.25d
+			x: 6.69d
+			y: 19.16d
 		}
 		{
 			dependencies: ["2100000001029000"]
@@ -1771,6 +1833,7 @@
 				""
 				"O número de baús depende de quantos &bBookwyrms&r moram nele. O amuleto deles vem do Ritual do Despertar com Livro e Pena jogado em cima."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:storage_lectern"
 			}
@@ -1788,6 +1851,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Púlpito de Armazenamento"
 			tasks: [
 				{
@@ -1797,8 +1862,8 @@
 				}
 			]
 			title: "Todos os baús numa tela"
-			x: 7.5d
-			y: 12.0d
+			x: 1.44d
+			y: 20.81d
 		}
 		{
 			dependencies: ["2100000001029000"]
@@ -1811,6 +1876,7 @@
 				""
 				"&7Dica: a tecla de chamar e dispensar familiar vem sem atribuição. Escolha uma nos Controles.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:ritual_binding"
 			}
@@ -1828,6 +1894,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Companhia com benefícios"
 			tasks: [
 				{
@@ -1838,8 +1906,8 @@
 				}
 			]
 			title: "Um familiar"
-			x: 9.0d
-			y: 12.0d
+			x: 2.94d
+			y: 20.81d
 		}
 		{
 			dependencies: ["210000000100E000" "2100000001005000"]
@@ -1868,7 +1936,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Fogo, tábua e paciência"
 			tasks: [
 				{
@@ -1884,8 +1952,8 @@
 				}
 			]
 			title: "O primeiro ritual"
-			x: 17.25d
-			y: 8.5d
+			x: 11.47d
+			y: 17.66d
 		}
 		{
 			dependencies: ["210000000102F000"]
@@ -1929,8 +1997,8 @@
 				}
 			]
 			title: "Vaca em conserva"
-			x: 15.75d
-			y: 10.25d
+			x: 9.97d
+			y: 19.31d
 		}
 		{
 			dependencies: ["210000000102F000"]
@@ -1969,8 +2037,8 @@
 				}
 			]
 			title: "Despertar"
-			x: 17.25d
-			y: 10.25d
+			x: 11.47d
+			y: 19.31d
 		}
 		{
 			dependencies: ["210000000102F000"]
@@ -1983,6 +2051,7 @@
 				""
 				"&7Dica: o voo é curto fora do alcance. Confira a altura antes de ir ver o vizinho.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:ritual_flight"
 			}
@@ -2000,6 +2069,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Sem andaime, sem asa"
 			tasks: [
 				{
@@ -2010,8 +2081,8 @@
 				}
 			]
 			title: "Voo de obra"
-			x: 18.75d
-			y: 10.25d
+			x: 12.97d
+			y: 19.31d
 		}
 		{
 			dependencies: ["2100000001004000"]
@@ -2040,7 +2111,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Chifre, asa e má vontade"
 			tasks: [
 				{
@@ -2055,8 +2126,8 @@
 				}
 			]
 			title: "Os Wilden"
-			x: 21.75d
-			y: 8.5d
+			x: 16.41d
+			y: 17.66d
 		}
 		{
 			dependencies: ["2100000001033000"]
@@ -2069,6 +2140,7 @@
 				""
 				"&7Dica: faça isso longe da colônia. Os cidadãos não assinaram para isso.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:ritual_wilden_summon"
 			}
@@ -2086,6 +2158,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O ritual e o terceiro troféu"
 			tasks: [
 				{
@@ -2101,8 +2175,8 @@
 				}
 			]
 			title: "Se a toca não vem a você"
-			x: 21.75d
-			y: 10.25d
+			x: 16.41d
+			y: 19.31d
 		}
 		{
 			dependencies: ["2100000001034000"]
@@ -2138,7 +2212,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Os três, costurados"
 			tasks: [
 				{
@@ -2155,8 +2229,8 @@
 				}
 			]
 			title: "A Quimera"
-			x: 21.75d
-			y: 12.0d
+			x: 16.41d
+			y: 20.96d
 		}
 		{
 			dependencies: ["2100000001016000"]
@@ -2193,8 +2267,8 @@
 				}
 			]
 			title: "Feitiço por escrito"
-			x: 1.5d
-			y: 17.0d
+			x: 4.14d
+			y: 23.98d
 		}
 		{
 			dependencies: ["2100000001036000"]
@@ -2221,7 +2295,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Um ejetor que estudou"
 			tasks: [
 				{
@@ -2231,8 +2305,8 @@
 				}
 			]
 			title: "Torreta de Feitiços"
-			x: 0.75d
-			y: 18.75d
+			x: 3.39d
+			y: 25.63d
 		}
 		{
 			dependencies: ["2100000001037000"]
@@ -2268,8 +2342,8 @@
 				}
 			]
 			title: "De segundo em segundo"
-			x: 0.0d
-			y: 20.5d
+			x: 2.64d
+			y: 27.28d
 		}
 		{
 			dependencies: ["2100000001037000"]
@@ -2306,8 +2380,8 @@
 				}
 			]
 			title: "Magia em curva"
-			x: 1.5d
-			y: 20.5d
+			x: 4.14d
+			y: 27.28d
 		}
 		{
 			dependencies: ["2100000001036000"]
@@ -2345,8 +2419,8 @@
 				}
 			]
 			title: "Cuidado onde pisa"
-			x: 2.25d
-			y: 18.75d
+			x: 4.89d
+			y: 25.63d
 		}
 		{
 			dependencies: ["2100000001016000"]
@@ -2384,8 +2458,8 @@
 				}
 			]
 			title: "Um lugar no bolso"
-			x: 3.75d
-			y: 17.0d
+			x: 6.54d
+			y: 23.98d
 		}
 		{
 			dependencies: ["210000000103B000"]
@@ -2415,7 +2489,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "A estrada que ninguém precisa varrer"
 			tasks: [
 				{
@@ -2426,8 +2500,8 @@
 				}
 			]
 			title: "Portal de Teletransporte"
-			x: 3.75d
-			y: 18.75d
+			x: 6.54d
+			y: 25.63d
 		}
 		{
 			dependencies: ["2100000001015000"]
@@ -2469,8 +2543,8 @@
 				}
 			]
 			title: "Vestido para a ocasião"
-			x: 7.5d
-			y: 17.0d
+			x: 13.11d
+			y: 23.98d
 		}
 		{
 			dependencies: ["210000000103D000"]
@@ -2501,8 +2575,8 @@
 				}
 			]
 			title: "Mesa de Alteração"
-			x: 7.5d
-			y: 18.75d
+			x: 13.11d
+			y: 25.58d
 		}
 		{
 			dependencies: ["210000000103E000"]
@@ -2539,8 +2613,8 @@
 				}
 			]
 			title: "O primeiro fio"
-			x: 6.75d
-			y: 20.5d
+			x: 12.36d
+			y: 27.18d
 		}
 		{
 			dependencies: ["210000000103E000"]
@@ -2551,6 +2625,7 @@
 				""
 				"&7Veja antes: Jarra de Fonte.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:blaze_rod"
 			}
@@ -2568,6 +2643,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Armadura de nível 2"
 			tasks: [
 				{
@@ -2577,8 +2654,8 @@
 				}
 			]
 			title: "Mais bolsos na mesma roupa"
-			x: 8.25d
-			y: 20.5d
+			x: 13.86d
+			y: 27.18d
 		}
 		{
 			dependencies: ["2100000001014000"]
@@ -2615,8 +2692,8 @@
 				}
 			]
 			title: "Desconto de mago"
-			x: 9.75d
-			y: 17.0d
+			x: 15.36d
+			y: 23.98d
 		}
 		{
 			dependencies: ["2100000001041000"]
@@ -2627,6 +2704,7 @@
 				""
 				"Arco, besta, escudo e vara de pesca têm versões iguais. Escolha pela distância em que você gosta de discutir."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:enchanters_sword"
 			}
@@ -2644,6 +2722,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Espada do Encantador"
 			tasks: [
 				{
@@ -2653,8 +2733,8 @@
 				}
 			]
 			title: "Aço com opinião"
-			x: 9.75d
-			y: 18.75d
+			x: 15.36d
+			y: 25.58d
 		}
 		{
 			dependencies: ["2100000001010000"]
@@ -2691,8 +2771,8 @@
 				}
 			]
 			title: "Escolha um elemento"
-			x: 12.75d
-			y: 17.0d
+			x: 1.03d
+			y: 30.15d
 		}
 		{
 			dependencies: ["2100000001043000"]
@@ -2705,6 +2785,7 @@
 				""
 				"&7Veja antes: A Quimera, Ar e Conjuração.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_elemental:mark_of_mastery"
 			}
@@ -2722,6 +2803,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tudo o que você aprendeu, numa câmara"
 			tasks: [
 				{
@@ -2731,8 +2814,8 @@
 				}
 			]
 			title: "Marca da Maestria"
-			x: 12.75d
-			y: 18.75d
+			x: 1.03d
+			y: 31.75d
 		}
 		{
 			dependencies: ["2100000001005000"]
@@ -2744,6 +2827,7 @@
 				"&7Dica: a Bússola do Explorador também conhece estas ruínas.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_nouveau:gilded_sourcestone_large_bricks"
 			}
@@ -2761,6 +2845,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ars Additions"
 			tasks: [
 				{
@@ -2771,8 +2857,8 @@
 				}
 			]
 			title: "Alguém já passou por aqui"
-			x: 14.25d
-			y: 17.0d
+			x: 2.53d
+			y: 30.15d
 		}
 		{
 			dependencies: ["2100000001029000" "0A0000000000010D"]
@@ -2784,6 +2870,7 @@
 				"Boa para a oficina no alto da montanha, onde água corrente seria uma obra à parte."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_creo:starbuncle_wheel"
 			}
@@ -2801,6 +2888,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ars Creo"
 			tasks: [
 				{
@@ -2810,8 +2899,8 @@
 				}
 			]
 			title: "Energia renovável e fofa"
-			x: 15.75d
-			y: 17.0d
+			x: 4.03d
+			y: 30.15d
 		}
 		{
 			dependencies: ["2100000001037000"]
@@ -2823,6 +2912,7 @@
 				"Com o Livro de Mago (Era II) entram &bPrensar&r e &bPolir&r, que fazem o papel das máquinas sobre itens no chão ou num Depósito."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_technica:glyph_insert"
 			}
@@ -2840,6 +2930,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ars Technica"
 			tasks: [
 				{
@@ -2850,8 +2942,8 @@
 				}
 			]
 			title: "Do chão para o baú"
-			x: 17.25d
-			y: 17.0d
+			x: 5.53d
+			y: 30.15d
 		}
 		{
 			dependencies: ["2100000001029000"]
@@ -2863,6 +2955,7 @@
 				"&7Dica: clique com o botão esquerdo no ar para esquecer o alvo guardado.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "ars_controle:remote"
 			}
@@ -2880,6 +2973,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ars Controle"
 			tasks: [
 				{
@@ -2889,8 +2984,8 @@
 				}
 			]
 			title: "Varinha à distância"
-			x: 18.75d
-			y: 17.0d
+			x: 7.03d
+			y: 30.15d
 		}
 		{
 			dependencies: ["2100000001019000" "0B0000000000010B"]
@@ -2926,8 +3021,8 @@
 				}
 			]
 			title: "Iluminação pública"
-			x: 0.0d
-			y: 23.75d
+			x: 9.48d
+			y: 31.8d
 		}
 		{
 			dependencies: ["210000000102C000"]
@@ -2965,8 +3060,8 @@
 				}
 			]
 			title: "Farmácia do reino"
-			x: 1.5d
-			y: 23.75d
+			x: 10.98d
+			y: 30.15d
 		}
 		{
 			dependencies: ["210000000104A000"]
@@ -3000,8 +3095,8 @@
 				}
 			]
 			title: "Ar de primeira"
-			x: 1.5d
-			y: 25.5d
+			x: 10.98d
+			y: 31.8d
 		}
 		{
 			dependencies: ["2100000001029000" "2100000001016000" "0B0000000000010B"]
@@ -3043,8 +3138,8 @@
 				}
 			]
 			title: "Entrega no Armazém"
-			x: 3.0d
-			y: 23.75d
+			x: 12.48d
+			y: 31.8d
 		}
 		{
 			dependencies: ["210000000102F000" "2100000001010000"]
@@ -3073,7 +3168,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Ritual do Santuário"
 			tasks: [
 				{
@@ -3084,8 +3179,8 @@
 				}
 			]
 			title: "Noite sem visitas"
-			x: 4.5d
-			y: 23.75d
+			x: 13.98d
+			y: 31.8d
 		}
 		{
 			dependencies: ["2100000001037000" "0B0000000000010C"]
@@ -3128,8 +3223,8 @@
 				}
 			]
 			title: "A muralha que responde"
-			x: 6.0d
-			y: 23.75d
+			x: 15.48d
+			y: 31.8d
 		}
 		{
 			dependencies: ["2100000001031000" "0B0000000000010C"]
@@ -3166,15 +3261,15 @@
 				}
 			]
 			title: "Sentinela de raiz"
-			x: 7.5d
-			y: 23.75d
+			x: 16.98d
+			y: 31.8d
 		}
 		{
 			dependencies: ["2100000001049000" "210000000104B000" "210000000104C000" "210000000104D000" "210000000104E000" "210000000104F000"]
 			description: [
 				"Luz na rua, remédio na jarra, itens no Armazém, noites calmas, sentinelas no portão. Com três dessas obras prontas, a colônia já não te chama de sujeito do livro: chama de &6mago da corte&r."
 				""
-				"Volte aos ramos abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome."
+				"Volte aos quadros abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome."
 				""
 				"O reino agradece. Em silêncio, mas agradece."
 			]
@@ -3203,7 +3298,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.8d
 			subtitle: "O cargo não tem salário"
 			tasks: [
 				{
@@ -3213,9 +3308,12 @@
 				}
 			]
 			title: "Mago da corte"
-			x: 1.5d
-			y: 27.25d
+			x: 13.23d
+			y: 33.85d
 		}
 	]
-	title: "Ars Nouveau"
+	subtitle: [
+		"Monte os seus feitiços, encha as jarras de Fonte e ponha ajudantes para trabalhar."
+	]
+	title: "Ars Nouveau — feitiços e Fonte"
 }

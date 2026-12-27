@@ -2,12 +2,29 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ender_io"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "enderio:vibrant_crystal"
 	}
 	id: "4500000000000000"
-	order_index: 28
+	images: [
+		{ alpha: 80, color: 0, height: 10.93d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.93d, x: 2.54d, y: 4.69d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.93d, x: 2.54d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_oficina.png", order: 2, rotation: 0.0d, width: 1.58d, x: 0.98d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.93d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.53d, x: 7.42d, y: 4.69d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.53d, x: 7.42d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_condutores.png", order: 2, rotation: 0.0d, width: 2.5d, x: 6.85d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.93d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.78d, x: 10.95d, y: 4.69d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.78d, x: 10.95d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_viagem.png", order: 2, rotation: 0.0d, width: 1.42d, x: 10.67d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.93d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.62d, x: 14.52d, y: 4.69d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.62d, x: 14.52d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_almas.png", order: 2, rotation: 0.0d, width: 1.25d, x: 13.38d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 2.88d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 19.25d, x: 8.25d, y: 11.01d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 19.25d, x: 8.25d, y: 10.13d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_conforto.png", order: 2, rotation: 0.0d, width: 2.0d, x: 1.16d, y: 10.13d }
+	]
+	order_index: 7
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -34,8 +51,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Pôr fogo no chão, com método"
 			tasks: [
 				{
@@ -46,8 +63,8 @@
 				}
 			]
 			title: "Grãos do Infinito"
-			x: 1.5d
-			y: 0.0d
+			x: 2.54d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4500000001001000"]
@@ -84,8 +101,8 @@
 				}
 			]
 			title: "Chassis do Vazio"
-			x: 1.5d
-			y: 1.75d
+			x: 2.54d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4500000001002000" "0C00000001002000"]
@@ -114,7 +131,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Três entradas, nenhuma desculpa"
 			tasks: [
 				{
@@ -124,8 +141,8 @@
 				}
 			]
 			title: "Fundição de Ligas"
-			x: 1.5d
-			y: 3.5d
+			x: 2.54d
+			y: 5.22d
 		}
 		{
 			dependencies: ["4500000001003000"]
@@ -157,8 +174,8 @@
 				}
 			]
 			title: "Aço Sombrio"
-			x: 0.0d
-			y: 5.25d
+			x: 1.04d
+			y: 6.87d
 		}
 		{
 			dependencies: ["4500000001003000"]
@@ -196,8 +213,8 @@
 				}
 			]
 			title: "Energética e Vibrante"
-			x: 1.5d
-			y: 5.25d
+			x: 2.54d
+			y: 6.87d
 		}
 		{
 			dependencies: ["4500000001005000"]
@@ -240,8 +257,8 @@
 				}
 			]
 			title: "Capacitores"
-			x: 1.5d
-			y: 7.0d
+			x: 2.54d
+			y: 8.47d
 		}
 		{
 			dependencies: ["4500000001003000"]
@@ -272,8 +289,8 @@
 				}
 			]
 			title: "Triturador SAG"
-			x: 3.0d
-			y: 5.25d
+			x: 4.04d
+			y: 6.87d
 		}
 		{
 			dependencies: ["4500000001003000"]
@@ -297,6 +314,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A cola de toda a fiação"
 			tasks: [
 				{
@@ -307,8 +325,8 @@
 				}
 			]
 			title: "Aglomerante de Condutor"
-			x: 6.0d
-			y: 0.0d
+			x: 6.67d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4500000001008000"]
@@ -317,6 +335,7 @@
 				""
 				"O decorador do reino chora de alegria. É a primeira vez."
 			]
+			icon_scale: 0.8d
 			id: "4500000001009000"
 			optional: true
 			rewards: [
@@ -331,6 +350,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O que os olhos não veem"
 			tasks: [
 				{
@@ -346,8 +367,8 @@
 				}
 			]
 			title: "Fachada de Condutor"
-			x: 6.0d
-			y: 1.75d
+			x: 6.67d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4500000001006000"]
@@ -384,8 +405,8 @@
 				}
 			]
 			title: "Banco de Capacitores"
-			x: 7.5d
-			y: 0.0d
+			x: 8.32d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4500000001008000"]
@@ -418,8 +439,8 @@
 				}
 			]
 			title: "Âncora de Viagem"
-			x: 10.5d
-			y: 0.0d
+			x: 10.95d
+			y: 1.57d
 		}
 		{
 			dependencies: ["450000000100B000"]
@@ -450,6 +471,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A âncora mora na sua mão"
 			tasks: [
 				{
@@ -459,8 +481,8 @@
 				}
 			]
 			title: "Cajado de Viagem"
-			x: 10.5d
-			y: 1.75d
+			x: 10.95d
+			y: 3.22d
 		}
 		{
 			dependencies: ["4500000001003000"]
@@ -498,8 +520,8 @@
 				}
 			]
 			title: "Lingote de Almário"
-			x: 14.25d
-			y: 0.0d
+			x: 14.33d
+			y: 1.57d
 		}
 		{
 			dependencies: ["450000000100D000"]
@@ -531,8 +553,8 @@
 				}
 			]
 			title: "Frasco de Alma"
-			x: 13.5d
-			y: 1.75d
+			x: 13.58d
+			y: 3.17d
 		}
 		{
 			dependencies: ["450000000100D000"]
@@ -576,8 +598,8 @@
 				}
 			]
 			title: "Fatiar e Emendar"
-			x: 15.0d
-			y: 1.75d
+			x: 15.08d
+			y: 3.17d
 		}
 		{
 			dependencies: ["450000000100E000" "450000000100F000"]
@@ -606,7 +628,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Assina-se com um Frasco"
 			tasks: [
 				{
@@ -621,8 +643,8 @@
 				}
 			]
 			title: "Vinculador de Almas"
-			x: 13.5d
-			y: 3.5d
+			x: 13.96d
+			y: 4.82d
 		}
 		{
 			dependencies: ["4500000001010000"]
@@ -653,8 +675,8 @@
 				}
 			]
 			title: "Gerador Quebrado"
-			x: 13.5d
-			y: 5.25d
+			x: 13.96d
+			y: 6.47d
 		}
 		{
 			dependencies: ["4500000001011000"]
@@ -683,6 +705,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Monstro com hora marcada"
 			tasks: [
 				{
@@ -692,8 +715,8 @@
 				}
 			]
 			title: "Gerador Energizado"
-			x: 13.5d
-			y: 7.0d
+			x: 13.96d
+			y: 8.12d
 		}
 		{
 			dependencies: ["450000000100F000"]
@@ -702,6 +725,7 @@
 				""
 				"Junte ao Refeitório da colônia por um condutor de itens e o cozinheiro nunca mais vai ao campo."
 			]
+			icon_scale: 0.8d
 			id: "4500000001013000"
 			optional: true
 			rewards: [
@@ -722,6 +746,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma fazenda com um só empregado, e ele é uma caixa"
 			tasks: [
 				{
@@ -731,8 +757,8 @@
 				}
 			]
 			title: "Estação Agrícola"
-			x: 15.0d
-			y: 3.5d
+			x: 15.46d
+			y: 4.82d
 		}
 		{
 			dependencies: ["450000000100D000" "4500000001005000"]
@@ -742,6 +768,7 @@
 				"É também o caixa do Vinculador e do Encantador, que cobram em experiência."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4500000001014000"
 			optional: true
 			rewards: [
@@ -756,6 +783,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Poupança com juros morais"
 			tasks: [
 				{
@@ -765,8 +794,8 @@
 				}
 			]
 			title: "Obelisco de XP"
-			x: 18.0d
-			y: 0.0d
+			x: 6.75d
+			y: 11.34d
 		}
 		{
 			dependencies: ["4500000001004000"]
@@ -776,6 +805,7 @@
 				"A Mesa de Encantamentos é loteria. Isto é encomenda."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4500000001015000"
 			optional: true
 			rewards: [
@@ -790,6 +820,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Sem sorteio, sem reza"
 			tasks: [
 				{
@@ -799,8 +831,8 @@
 				}
 			]
 			title: "Encantador"
-			x: 19.5d
-			y: 0.0d
+			x: 8.25d
+			y: 11.34d
 		}
 		{
 			dependencies: ["4500000001005000"]
@@ -810,6 +842,7 @@
 				"Desligue perto de máquina com esteira. O ferreiro não achou graça."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4500000001016000"
 			optional: true
 			rewards: [
@@ -824,6 +857,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tudo vem até você"
 			tasks: [
 				{
@@ -833,9 +868,12 @@
 				}
 			]
 			title: "Eletroímã"
-			x: 21.0d
-			y: 0.0d
+			x: 9.75d
+			y: 11.34d
 		}
 	]
-	title: "Ender IO"
+	subtitle: [
+		"Ligas, condutores num bloco só, viagem e geradores de monstro."
+	]
+	title: "Ender IO — ligas e almas"
 }

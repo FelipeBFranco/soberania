@@ -2,12 +2,47 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "create:cogwheel"
 	}
 	id: "2000000000000000"
-	order_index: 10
+	images: [
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.85d, x: 2.51d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.85d, x: 2.51d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primeiros_passos.png", order: 2, rotation: 0.0d, width: 3.75d, x: 1.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.6d, x: 8.68d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.6d, x: 8.68d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_forca_e_estresse.png", order: 2, rotation: 0.0d, width: 3.83d, x: 7.36d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.78d, x: 15.67d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.78d, x: 15.67d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_transporte.png", order: 2, rotation: 0.0d, width: 2.5d, x: 13.7d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.28d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.25d, x: 3.96d, y: 12.8d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.25d, x: 3.96d, y: 8.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_processar.png", order: 2, rotation: 0.0d, width: 2.25d, x: 1.26d, y: 8.33d }
+		{ alpha: 80, color: 0, height: 11.28d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.77d, x: 10.8d, y: 12.8d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.77d, x: 10.8d, y: 8.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_latao_e_precisao.png", order: 2, rotation: 0.0d, width: 3.75d, x: 10.23d, y: 8.33d }
+		{ alpha: 80, color: 0, height: 11.28d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.21d, x: 16.34d, y: 12.8d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.21d, x: 16.34d, y: 8.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_fluidos.png", order: 2, rotation: 0.0d, width: 1.67d, x: 14.69d, y: 8.33d }
+		{ alpha: 80, color: 0, height: 10.47d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.43d, x: 3.18d, y: 22.52d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.43d, x: 3.18d, y: 18.4d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_engenhocas.png", order: 2, rotation: 0.0d, width: 2.5d, x: 1.37d, y: 18.4d }
+		{ alpha: 80, color: 0, height: 10.47d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.5d, x: 9.12d, y: 22.52d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.5d, x: 9.12d, y: 18.4d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_trens.png", order: 2, rotation: 0.0d, width: 1.25d, x: 7.6d, y: 18.4d }
+		{ alpha: 80, color: 0, height: 10.47d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.3d, x: 15.44d, y: 22.52d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.3d, x: 15.44d, y: 18.4d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_logistica.png", order: 2, rotation: 0.0d, width: 2.08d, x: 13.08d, y: 18.4d }
+		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 10.94d, x: 4.69d, y: 31.59d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 10.94d, x: 4.69d, y: 27.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_addons_do_pack.png", order: 2, rotation: 0.0d, width: 3.33d, x: 1.73d, y: 27.77d }
+		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 10.76d, x: 14.39d, y: 31.59d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 10.76d, x: 14.39d, y: 27.77d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_reino.png", order: 2, rotation: 0.0d, width: 4.08d, x: 11.83d, y: 27.77d }
+	]
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -16,7 +51,7 @@
 			description: [
 				"No Create nada funciona com botão: funciona com &bgiro&r. Uma coisa gira, um &bEixo&r leva o giro em linha reta, uma &bEngrenagem&r passa o giro para a engrenagem do lado, e a máquina da ponta trabalha."
 				""
-				"Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os ramos ao lado podem ser feitos na ordem que você quiser."
+				"Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os quadros ao lado podem ser feitos na ordem que você quiser."
 				""
 				"&7Dica: passe o mouse sobre qualquer peça do Create e segure W. Abre uma animação que mostra como usar. Quando este livro não bastar, ela basta.&r"
 			]
@@ -55,8 +90,8 @@
 				}
 			]
 			title: "Abra a oficina"
-			x: 1.5d
-			y: 0.0d
+			x: 2.51d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2000000001001000"]
@@ -89,8 +124,8 @@
 				}
 			]
 			title: "Manivela"
-			x: 0.0d
-			y: 1.75d
+			x: 1.01d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2000000001001000"]
@@ -99,7 +134,7 @@
 				""
 				"Encadeie pares e você escolhe a velocidade que quiser. Para virar a esquina sem ocupar meia parede, faça também uma &bCaixa de Transmissão&r: ela leva o giro para os quatro lados."
 				""
-				"&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o ramo de força.&r"
+				"&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o quadro Força e estresse.&r"
 			]
 			icon: {
 				id: "create:large_cogwheel"
@@ -133,8 +168,8 @@
 				}
 			]
 			title: "Grande gira pequena"
-			x: 1.5d
-			y: 1.75d
+			x: 2.51d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2000000001001000" "0A0000000000010E"]
@@ -167,8 +202,8 @@
 				}
 			]
 			title: "Chave-inglesa"
-			x: 3.0d
-			y: 1.75d
+			x: 4.01d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2000000001004000"]
@@ -208,8 +243,8 @@
 				}
 			]
 			title: "Óculos de Engenheiro"
-			x: 3.0d
-			y: 3.5d
+			x: 4.01d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2000000001001000"]
@@ -235,6 +270,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Estresse não é só seu"
 			tasks: [
 				{
@@ -249,8 +285,8 @@
 				}
 			]
 			title: "Por que tudo parou?"
-			x: 8.25d
-			y: 0.0d
+			x: 8.68d
+			y: 1.72d
 		}
 		{
 			dependencies: ["2000000001006000" "0A0000000000010D"]
@@ -283,8 +319,8 @@
 				}
 			]
 			title: "Roda d'Água Grande"
-			x: 6.0d
-			y: 1.75d
+			x: 6.43d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2000000001006000"]
@@ -327,8 +363,8 @@
 				}
 			]
 			title: "Moinho de vento"
-			x: 7.5d
-			y: 1.75d
+			x: 7.93d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2000000001006000"]
@@ -366,8 +402,8 @@
 				}
 			]
 			title: "Ligar, desligar, inverter"
-			x: 9.0d
-			y: 1.75d
+			x: 9.43d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2000000001008000"]
@@ -397,8 +433,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.25d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O reino ferve"
 			tasks: [
 				{
@@ -415,8 +451,8 @@
 				}
 			]
 			title: "Motor a Vapor"
-			x: 7.5d
-			y: 3.5d
+			x: 7.93d
+			y: 5.02d
 		}
 		{
 			dependencies: ["200000000100A000"]
@@ -429,6 +465,7 @@
 				""
 				"&7Dica: é um projeto grande e não tranca nada. Automatize a comida dos blazes com um Braço Mecânico ou um Implantador antes de crescer.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "create:steam_whistle"
 			}
@@ -451,6 +488,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não encoste na caldeira"
 			tasks: [
 				{
@@ -462,8 +501,8 @@
 				}
 			]
 			title: "Pressão máxima"
-			x: 7.5d
-			y: 5.25d
+			x: 7.93d
+			y: 6.67d
 		}
 		{
 			dependencies: ["2000000001006000"]
@@ -508,8 +547,8 @@
 				}
 			]
 			title: "Velocidade sob medida"
-			x: 10.5d
-			y: 1.75d
+			x: 10.93d
+			y: 3.37d
 		}
 		{
 			dependencies: ["0B00000000000110"]
@@ -554,8 +593,8 @@
 				}
 			]
 			title: "Ligue os pontos"
-			x: 16.5d
-			y: 0.0d
+			x: 16.34d
+			y: 1.57d
 		}
 		{
 			dependencies: ["200000000100D000"]
@@ -599,8 +638,8 @@
 				}
 			]
 			title: "Funil"
-			x: 15.75d
-			y: 1.75d
+			x: 15.59d
+			y: 3.17d
 		}
 		{
 			dependencies: ["200000000100D000"]
@@ -644,8 +683,8 @@
 				}
 			]
 			title: "Calha"
-			x: 17.25d
-			y: 1.75d
+			x: 17.09d
+			y: 3.17d
 		}
 		{
 			dependencies: ["200000000100E000"]
@@ -679,8 +718,8 @@
 				}
 			]
 			title: "Cofre de Itens"
-			x: 13.5d
-			y: 3.5d
+			x: 13.34d
+			y: 4.82d
 		}
 		{
 			dependencies: ["200000000100E000"]
@@ -691,6 +730,7 @@
 				""
 				"&7Dica: se o alvo for um baú, ela espera ter espaço antes de atirar. O alvo precisa estar em linha reta, não de lado.&r"
 			]
+			icon_scale: 0.8d
 			id: "2000000001011000"
 			optional: true
 			rewards: [
@@ -705,6 +745,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Entrega expressa"
 			tasks: [
 				{
@@ -714,8 +756,8 @@
 				}
 			]
 			title: "Catapulta"
-			x: 15.0d
-			y: 3.5d
+			x: 14.84d
+			y: 4.82d
 		}
 		{
 			dependencies: ["200000000100E000"]
@@ -759,8 +801,8 @@
 				}
 			]
 			title: "Só passa quem está na lista"
-			x: 16.5d
-			y: 3.5d
+			x: 16.34d
+			y: 4.82d
 		}
 		{
 			dependencies: ["2000000001012000"]
@@ -794,8 +836,8 @@
 				}
 			]
 			title: "Túnel de Latão"
-			x: 16.5d
-			y: 5.25d
+			x: 16.34d
+			y: 6.47d
 		}
 		{
 			dependencies: ["200000000100E000"]
@@ -824,7 +866,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Funcionário do mês"
 			tasks: [
 				{
@@ -841,8 +884,8 @@
 				}
 			]
 			title: "Braço Mecânico"
-			x: 18.0d
-			y: 3.5d
+			x: 17.84d
+			y: 4.82d
 		}
 		{
 			dependencies: ["0A0000000000010E"]
@@ -851,7 +894,7 @@
 				""
 				"Junte 16 de &bferro&r, 8 de &bcobre&r e 4 de &bouro&r. O reino também lucra: a Peça de Mestre feita à mão leva chapa de ferro."
 				""
-				"&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o ramo de força antes de culpar a prensa.&r"
+				"&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o quadro Força e estresse antes de culpar a prensa.&r"
 			]
 			hide_dependency_lines: true
 			id: "2000000001015000"
@@ -889,8 +932,8 @@
 				}
 			]
 			title: "Chapas aos montes"
-			x: 21.75d
-			y: 0.0d
+			x: 2.11d
+			y: 9.54d
 		}
 		{
 			dependencies: ["2000000001015000"]
@@ -933,8 +976,8 @@
 				}
 			]
 			title: "Bacia"
-			x: 21.75d
-			y: 1.75d
+			x: 2.11d
+			y: 11.19d
 		}
 		{
 			dependencies: ["2000000001016000"]
@@ -962,6 +1005,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Mexa até virar liga"
 			tasks: [
 				{
@@ -979,8 +1023,8 @@
 				}
 			]
 			title: "Batedeira Mecânica"
-			x: 21.0d
-			y: 3.5d
+			x: 1.31d
+			y: 12.99d
 		}
 		{
 			dependencies: ["0B0000000000010F"]
@@ -1025,8 +1069,8 @@
 				}
 			]
 			title: "Serra de pé"
-			x: 24.0d
-			y: 0.0d
+			x: 6.76d
+			y: 9.54d
 		}
 		{
 			dependencies: ["0B00000000000111"]
@@ -1071,8 +1115,8 @@
 				}
 			]
 			title: "Lavar em massa"
-			x: 26.25d
-			y: 0.0d
+			x: 4.36d
+			y: 9.54d
 		}
 		{
 			dependencies: ["2000000001019000"]
@@ -1115,8 +1159,8 @@
 				}
 			]
 			title: "Fundir e defumar"
-			x: 25.5d
-			y: 1.75d
+			x: 3.61d
+			y: 11.19d
 		}
 		{
 			dependencies: ["2000000001016000" "0B00000000000116"]
@@ -1141,6 +1185,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Mal-humorado, porém pontual"
 			tasks: [
 				{
@@ -1150,8 +1195,8 @@
 				}
 			]
 			title: "Queimador de Blaze"
-			x: 22.5d
-			y: 3.5d
+			x: 2.91d
+			y: 12.99d
 		}
 		{
 			dependencies: ["2000000001019000"]
@@ -1180,7 +1225,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Não ponha a mão"
 			tasks: [
 				{
@@ -1198,8 +1244,8 @@
 				}
 			]
 			title: "Rodas Moedoras"
-			x: 27.0d
-			y: 1.75d
+			x: 5.11d
+			y: 11.19d
 		}
 		{
 			dependencies: ["200000000101C000" "200000000101B000"]
@@ -1210,8 +1256,9 @@
 				""
 				"&7Veja antes: Bica.&r"
 				""
-				"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r"
+				"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este quadro ensinou.&r"
 			]
+			icon_scale: 0.8d
 			id: "200000000101D000"
 			optional: true
 			rewards: [
@@ -1226,6 +1273,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Receita de família"
 			tasks: [
 				{
@@ -1236,8 +1285,8 @@
 				}
 			]
 			title: "Bolo de Blaze"
-			x: 22.5d
-			y: 5.25d
+			x: 4.01d
+			y: 14.64d
 		}
 		{
 			dependencies: ["2000000001001000"]
@@ -1272,8 +1321,8 @@
 				}
 			]
 			title: "Zinco"
-			x: 0.75d
-			y: 8.5d
+			x: 11.64d
+			y: 9.69d
 		}
 		{
 			dependencies: ["200000000101E000"]
@@ -1301,8 +1350,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A segunda era das máquinas"
 			tasks: [
 				{
@@ -1319,8 +1368,8 @@
 				}
 			]
 			title: "Latão"
-			x: 0.75d
-			y: 10.25d
+			x: 11.64d
+			y: 11.49d
 		}
 		{
 			dependencies: ["200000000101F000" "0B00000000000116"]
@@ -1360,8 +1409,8 @@
 				}
 			]
 			title: "Tubo de Elétron"
-			x: 0.75d
-			y: 12.0d
+			x: 11.64d
+			y: 13.14d
 		}
 		{
 			dependencies: ["0A0000000000010C"]
@@ -1388,8 +1437,8 @@
 					type: "item"
 				}
 			]
-			shape: "diamond"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Isto máquina nenhuma faz"
 			tasks: [
 				{
@@ -1399,8 +1448,8 @@
 				}
 			]
 			title: "Peça de Mestre"
-			x: 3.0d
-			y: 8.5d
+			x: 10.01d
+			y: 9.69d
 		}
 		{
 			dependencies: ["2000000001020000" "2000000001021000"]
@@ -1427,7 +1476,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Uma cópia sua, sem opinião"
 			tasks: [
 				{
@@ -1444,8 +1494,8 @@
 				}
 			]
 			title: "Mão de Latão"
-			x: 0.0d
-			y: 13.75d
+			x: 10.61d
+			y: 14.79d
 		}
 		{
 			dependencies: ["2000000001022000"]
@@ -1478,8 +1528,8 @@
 					value: 100
 				}
 			]
-			shape: "gear"
-			size: 1.75d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Montagem em sequência"
 			tasks: [
 				{
@@ -1489,8 +1539,8 @@
 				}
 			]
 			title: "Mecanismo de Precisão"
-			x: 0.0d
-			y: 15.5d
+			x: 10.61d
+			y: 16.59d
 		}
 		{
 			dependencies: ["2000000001020000"]
@@ -1534,8 +1584,8 @@
 				}
 			]
 			title: "Fabricador Mecânico"
-			x: 1.5d
-			y: 13.75d
+			x: 12.11d
+			y: 14.79d
 		}
 		{
 			dependencies: ["2000000001021000"]
@@ -1546,6 +1596,7 @@
 				""
 				"&7Dica: montou uma linha que funciona? Salve o esquema. A segunda fábrica sai em minutos, e a terceira, sem você olhar.&r"
 			]
+			icon_scale: 0.8d
 			id: "2000000001025000"
 			optional: true
 			rewards: [
@@ -1560,6 +1611,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Construção à queima-roupa"
 			tasks: [
 				{
@@ -1574,8 +1627,8 @@
 				}
 			]
 			title: "Canhão de Esquemas"
-			x: 3.0d
-			y: 10.25d
+			x: 9.49d
+			y: 11.49d
 		}
 		{
 			dependencies: ["2000000001015000"]
@@ -1620,15 +1673,15 @@
 				}
 			]
 			title: "Cano e bomba"
-			x: 7.5d
-			y: 8.5d
+			x: 16.34d
+			y: 9.54d
 		}
 		{
 			dependencies: ["2000000001026000"]
 			description: [
 				"&bTanques de Fluidos&r encostados viram um tanque só: base de até 3 por 3 e 32 blocos de altura. Cano entra e sai por qualquer lado."
 				""
-				"Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no ramo de força."
+				"Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no quadro Força e estresse."
 				""
 				"&7Dica: balde não funciona no tanque. Para encher à mão, despeje num Dreno de Itens e deixe a bomba levar.&r"
 			]
@@ -1655,8 +1708,8 @@
 				}
 			]
 			title: "Tanque de Fluidos"
-			x: 6.0d
-			y: 10.25d
+			x: 14.84d
+			y: 11.14d
 		}
 		{
 			dependencies: ["2000000001026000"]
@@ -1699,8 +1752,8 @@
 				}
 			]
 			title: "Dreno de Itens"
-			x: 7.5d
-			y: 10.25d
+			x: 16.34d
+			y: 11.14d
 		}
 		{
 			dependencies: ["2000000001028000"]
@@ -1743,8 +1796,8 @@
 				}
 			]
 			title: "Bica"
-			x: 7.5d
-			y: 12.0d
+			x: 16.34d
+			y: 12.74d
 		}
 		{
 			dependencies: ["2000000001027000"]
@@ -1787,8 +1840,8 @@
 				}
 			]
 			title: "Roldana de Mangueira"
-			x: 6.0d
-			y: 12.0d
+			x: 14.84d
+			y: 12.74d
 		}
 		{
 			dependencies: ["2000000001026000"]
@@ -1799,6 +1852,7 @@
 				""
 				"&7Dica: as Botas de mergulho fazem você andar no fundo em vez de boiar. De quebra, esteira nenhuma carrega quem está com elas.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "create:copper_diving_helmet"
 			}
@@ -1816,6 +1870,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O fundo do rio tem dono"
 			tasks: [
 				{
@@ -1837,8 +1893,8 @@
 				}
 			]
 			title: "Traje de mergulho"
-			x: 9.0d
-			y: 10.25d
+			x: 17.84d
+			y: 11.14d
 		}
 		{
 			dependencies: ["2000000001015000"]
@@ -1872,8 +1928,8 @@
 				}
 			]
 			title: "Super Cola"
-			x: 13.5d
-			y: 8.5d
+			x: 3.26d
+			y: 19.61d
 		}
 		{
 			dependencies: ["200000000102C000"]
@@ -1906,8 +1962,8 @@
 				}
 			]
 			title: "Rolamento Mecânico"
-			x: 12.0d
-			y: 10.25d
+			x: 1.76d
+			y: 21.21d
 		}
 		{
 			dependencies: ["200000000102C000"]
@@ -1946,8 +2002,8 @@
 				}
 			]
 			title: "Pistão Mecânico"
-			x: 13.5d
-			y: 10.25d
+			x: 3.26d
+			y: 21.21d
 		}
 		{
 			dependencies: ["200000000102D000"]
@@ -1976,7 +2032,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O espantalho perdeu o emprego"
 			tasks: [
 				{
@@ -1994,8 +2051,8 @@
 				}
 			]
 			title: "Fazenda que se colhe"
-			x: 12.0d
-			y: 12.0d
+			x: 1.76d
+			y: 22.86d
 		}
 		{
 			dependencies: ["200000000102E000"]
@@ -2034,8 +2091,8 @@
 				}
 			]
 			title: "Perfuratriz"
-			x: 13.5d
-			y: 12.0d
+			x: 3.26d
+			y: 22.86d
 		}
 		{
 			dependencies: ["200000000102F000"]
@@ -2079,8 +2136,8 @@
 				}
 			]
 			title: "Descarregar em movimento"
-			x: 12.0d
-			y: 13.75d
+			x: 1.76d
+			y: 24.51d
 		}
 		{
 			dependencies: ["200000000102C000"]
@@ -2093,6 +2150,7 @@
 				""
 				"&7Dica: um Controle de Engenhoca dentro da cabine deixa escolher o andar com a roda do mouse.&r"
 			]
+			icon_scale: 0.8d
 			id: "2000000001032000"
 			optional: true
 			rewards: [
@@ -2107,6 +2165,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Escada é para quem não estudou"
 			tasks: [
 				{
@@ -2122,15 +2182,15 @@
 				}
 			]
 			title: "Elevador"
-			x: 15.0d
-			y: 10.25d
+			x: 4.76d
+			y: 21.21d
 		}
 		{
 			dependencies: ["200000000101C000" "2000000001029000"]
 			description: [
 				"Trem pesa. Triture &eobsidiana&r nas Rodas Moedoras, encha o pó de lava na Bica e prense duas vezes, nesta ordem. É uma montagem em sequência que dispensa implantador."
 				""
-				"Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste ramo."
+				"Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste quadro."
 				""
 				"&7Dica: a bica gasta meio balde de lava de cada vez. Um tanque cheio ao lado evita a viagem.&r"
 			]
@@ -2164,8 +2224,8 @@
 				}
 			]
 			title: "Chapa Resistente"
-			x: 18.75d
-			y: 8.5d
+			x: 9.12d
+			y: 19.61d
 		}
 		{
 			dependencies: ["2000000001033000"]
@@ -2201,8 +2261,8 @@
 				}
 			]
 			title: "Trilhos de trem"
-			x: 18.75d
-			y: 10.25d
+			x: 9.12d
+			y: 21.21d
 		}
 		{
 			dependencies: ["2000000001034000"]
@@ -2235,8 +2295,8 @@
 				}
 			]
 			title: "Estação de Trem"
-			x: 18.75d
-			y: 12.0d
+			x: 9.12d
+			y: 22.81d
 		}
 		{
 			dependencies: ["2000000001035000"]
@@ -2272,8 +2332,8 @@
 					value: 100
 				}
 			]
-			shape: "gear"
-			size: 1.75d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Todos a bordo"
 			tasks: [
 				{
@@ -2290,8 +2350,8 @@
 				}
 			]
 			title: "O primeiro trem"
-			x: 18.75d
-			y: 13.75d
+			x: 9.12d
+			y: 24.46d
 		}
 		{
 			dependencies: ["2000000001036000"]
@@ -2334,8 +2394,8 @@
 				}
 			]
 			title: "Contrate um maquinista"
-			x: 18.0d
-			y: 15.5d
+			x: 8.38d
+			y: 26.11d
 		}
 		{
 			dependencies: ["2000000001036000"]
@@ -2346,6 +2406,7 @@
 				""
 				"&7Dica: trem programado não cruza sinal pelo lado errado. Em via de mão dupla, ponha um sinal virado para cada direção. Trem dirigido por jogador ignora tudo isso.&r"
 			]
+			icon_scale: 0.8d
 			id: "2000000001038000"
 			optional: true
 			rewards: [
@@ -2360,6 +2421,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Prefira não testar sem sinal"
 			tasks: [
 				{
@@ -2370,8 +2433,8 @@
 				}
 			]
 			title: "Dois trens, uma linha"
-			x: 19.5d
-			y: 15.5d
+			x: 9.88d
+			y: 26.11d
 		}
 		{
 			dependencies: ["2000000001017000"]
@@ -2406,8 +2469,8 @@
 				}
 			]
 			title: "Papelão"
-			x: 24.75d
-			y: 8.5d
+			x: 15.89d
+			y: 19.61d
 		}
 		{
 			dependencies: ["2000000001039000"]
@@ -2450,8 +2513,8 @@
 				}
 			]
 			title: "Empacotadora"
-			x: 24.75d
-			y: 10.25d
+			x: 15.89d
+			y: 21.21d
 		}
 		{
 			dependencies: ["200000000103A000"]
@@ -2487,8 +2550,8 @@
 				}
 			]
 			title: "Conector de Estoque"
-			x: 23.25d
-			y: 12.0d
+			x: 14.39d
+			y: 22.81d
 		}
 		{
 			dependencies: ["200000000103B000"]
@@ -2516,8 +2579,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O balcão do reino"
 			tasks: [
 				{
@@ -2534,8 +2597,8 @@
 				}
 			]
 			title: "Telégrafo de Estoque"
-			x: 22.5d
-			y: 13.75d
+			x: 13.64d
+			y: 24.46d
 		}
 		{
 			dependencies: ["200000000103A000"]
@@ -2585,8 +2648,8 @@
 				}
 			]
 			title: "Rã-Porto"
-			x: 24.75d
-			y: 12.0d
+			x: 15.89d
+			y: 22.81d
 		}
 		{
 			dependencies: ["200000000103B000"]
@@ -2631,8 +2694,8 @@
 				}
 			]
 			title: "Controlador de Estoque"
-			x: 24.0d
-			y: 13.75d
+			x: 15.14d
+			y: 24.46d
 		}
 		{
 			dependencies: ["200000000103A000"]
@@ -2645,6 +2708,7 @@
 				""
 				"&7Dica: qualquer cor serve no jogo, mas a missão pede a branca. Um corante branco troca a cor de outra que você já tenha.&r"
 			]
+			icon_scale: 0.8d
 			id: "200000000103F000"
 			optional: true
 			rewards: [
@@ -2659,6 +2723,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "De uma cidade à outra"
 			tasks: [
 				{
@@ -2669,8 +2735,8 @@
 				}
 			]
 			title: "Correio ferroviário"
-			x: 26.25d
-			y: 12.0d
+			x: 17.39d
+			y: 22.81d
 		}
 		{
 			dependencies: ["2000000001015000"]
@@ -2710,8 +2776,8 @@
 				}
 			]
 			title: "Laminadora"
-			x: 0.0d
-			y: 18.75d
+			x: 1.69d
+			y: 28.98d
 		}
 		{
 			dependencies: ["2000000001040000"]
@@ -2737,7 +2803,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Giro vira raio"
 			tasks: [
 				{
@@ -2753,8 +2820,8 @@
 				}
 			]
 			title: "Alternador"
-			x: 0.0d
-			y: 20.5d
+			x: 1.69d
+			y: 30.63d
 		}
 		{
 			dependencies: ["2000000001041000"]
@@ -2765,6 +2832,7 @@
 				""
 				"&7Dica: não ligue um alternador num motor que gira o próprio alternador. A conta não fecha: o alternador só devolve parte do que recebe.&r"
 			]
+			icon_scale: 0.8d
 			id: "2000000001042000"
 			optional: true
 			rewards: [
@@ -2779,6 +2847,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Raio vira giro"
 			tasks: [
 				{
@@ -2788,8 +2858,8 @@
 				}
 			]
 			title: "Motor Elétrico"
-			x: 0.0d
-			y: 22.25d
+			x: 1.69d
+			y: 32.28d
 		}
 		{
 			dependencies: ["2000000001028000" "200000000101C000"]
@@ -2830,8 +2900,8 @@
 				}
 			]
 			title: "Experiência líquida"
-			x: 1.5d
-			y: 18.75d
+			x: 3.34d
+			y: 28.98d
 		}
 		{
 			dependencies: ["2000000001043000"]
@@ -2844,6 +2914,7 @@
 				""
 				"&7Dica: trocando a mesa de encantamento por uma bigorna, sai o Forjador Blaze, que une encantamentos sem encarecer o conserto.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "create_enchantment_industry:blaze_enchanter"
 			}
@@ -2861,6 +2932,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ele também sabe magia"
 			tasks: [
 				{
@@ -2877,8 +2950,8 @@
 				}
 			]
 			title: "Encantador Blaze"
-			x: 1.5d
-			y: 20.5d
+			x: 3.34d
+			y: 30.58d
 		}
 		{
 			dependencies: ["2000000001012000"]
@@ -2890,6 +2963,7 @@
 				"&7Dica: a entrada só funciona a partir de 16 RPM, e quanto mais rápido ela gira, mais rápido você vai. Comece devagar. Sério.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "2000000001045000"
 			optional: true
 			rewards: [
@@ -2904,6 +2978,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Prenda a respiração"
 			tasks: [
 				{
@@ -2920,8 +2996,8 @@
 				}
 			]
 			title: "Hipertubo"
-			x: 3.0d
-			y: 18.75d
+			x: 4.84d
+			y: 28.98d
 		}
 		{
 			dependencies: ["200000000101E000"]
@@ -2933,6 +3009,7 @@
 				"&7Dica: errou o material? A chave-inglesa devolve o imitador ao estado original.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "2000000001046000"
 			optional: true
 			rewards: [
@@ -2947,6 +3024,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Parece pedra, mas é zinco"
 			tasks: [
 				{
@@ -2957,8 +3036,8 @@
 				}
 			]
 			title: "Blocos imitadores"
-			x: 4.5d
-			y: 18.75d
+			x: 6.34d
+			y: 28.98d
 		}
 		{
 			dependencies: ["2000000001026000" "2000000001019000"]
@@ -2970,6 +3049,7 @@
 				"&7Dica: o primeiro aqueduto ainda sai do jeito antigo, com oito conchas de náutilo e um Coração do Mar. Leve o traje de mergulho.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "2000000001047000"
 			optional: true
 			rewards: [
@@ -2984,6 +3064,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O mar dentro de casa"
 			tasks: [
 				{
@@ -2999,15 +3081,15 @@
 				}
 			]
 			title: "Gaiola de Aqueduto"
-			x: 6.0d
-			y: 18.75d
+			x: 7.84d
+			y: 28.98d
 		}
 		{
 			dependencies: ["200000000100E000" "0B0000000000010B"]
 			description: [
 				"Leve a ponta de uma esteira até o &bArmazém&r e termine-a com um funil virado para uma das &ePrateleiras&r. O que a sua máquina fizer cai no estoque da colônia, e os Entregadores levam a quem pediu."
 				""
-				"&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste ramo é só escolher o que vai passar nessa esteira."
+				"&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste quadro é só escolher o que vai passar nessa esteira."
 				""
 				"&7Dica: não quebre nem mude de lugar as prateleiras do prédio, ou os Entregadores deixam de enxergá-las. E ponha um filtro: Armazém cheio de pedregulho não atende ninguém.&r"
 			]
@@ -3029,7 +3111,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "A fábrica encontra a cidade"
 			tasks: [
 				{
@@ -3039,8 +3121,8 @@
 				}
 			]
 			title: "Linha direta ao Armazém"
-			x: 12.0d
-			y: 18.75d
+			x: 14.31d
+			y: 29.13d
 		}
 		{
 			dependencies: ["2000000001048000" "0B0000000000010E"]
@@ -3085,8 +3167,8 @@
 				}
 			]
 			title: "A linha do pão"
-			x: 9.0d
-			y: 20.5d
+			x: 15.81d
+			y: 30.93d
 		}
 		{
 			dependencies: ["2000000001048000"]
@@ -3131,8 +3213,8 @@
 				}
 			]
 			title: "Pedreira do Construtor"
-			x: 10.5d
-			y: 20.5d
+			x: 11.31d
+			y: 30.93d
 		}
 		{
 			dependencies: ["2000000001048000" "0B00000000000108"]
@@ -3176,8 +3258,8 @@
 				}
 			]
 			title: "Bosque mecânico"
-			x: 12.0d
-			y: 20.5d
+			x: 14.31d
+			y: 30.93d
 		}
 		{
 			dependencies: ["2000000001048000"]
@@ -3206,7 +3288,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Peça de Mestre em série"
 			tasks: [
 				{
@@ -3230,8 +3313,8 @@
 				}
 			]
 			title: "O Ferreiro agradece"
-			x: 13.5d
-			y: 20.5d
+			x: 17.31d
+			y: 30.93d
 		}
 		{
 			dependencies: ["2000000001048000" "0B0000000000010C"]
@@ -3282,8 +3365,8 @@
 				}
 			]
 			title: "Arsenal da guarda"
-			x: 15.0d
-			y: 20.5d
+			x: 12.81d
+			y: 30.93d
 		}
 		{
 			dependencies: ["200000000104C000"]
@@ -3316,15 +3399,15 @@
 				}
 			]
 			title: "Contrate um Mecânico"
-			x: 13.5d
-			y: 22.25d
+			x: 17.06d
+			y: 32.58d
 		}
 		{
 			dependencies: ["2000000001049000" "200000000104A000" "200000000104B000" "200000000104C000" "200000000104D000" "200000000104E000"]
 			description: [
 				"Pão, pedra, madeira, armas, Peças de Mestre: cada linha que você ligou é um pedido que nunca mais vai chegar à sua mesa."
 				""
-				"Complete pelo menos &e4&r das missões deste ramo e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r."
+				"Complete pelo menos &e4&r das missões deste quadro e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r."
 				""
 				"&7Dica: daqui saem três estradas. Mekanism e companhia querem a sua energia, a magia quer as suas chapas de ouro, e a Era II quer tudo ao mesmo tempo.&r"
 			]
@@ -3353,7 +3436,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Sente-se. Você merece."
 			tasks: [
 				{
@@ -3363,9 +3446,12 @@
 				}
 			]
 			title: "Um reino que anda sozinho"
-			x: 13.5d
-			y: 24.0d
+			x: 14.81d
+			y: 34.48d
 		}
 	]
-	title: "Create"
+	subtitle: [
+		"Rodas, esteiras, latão e ferrovia. A primeira fábrica do reino."
+	]
+	title: "Create — engrenagens e trens"
 }

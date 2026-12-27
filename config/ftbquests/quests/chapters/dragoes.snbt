@@ -2,12 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "dragoes"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "bookofdragons:book_of_dragons"
 	}
 	id: "2500000000000000"
-	order_index: 60
+	images: [
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.32d, x: 2.28d, y: 3.04d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.32d, x: 2.28d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primeiros_encontros.png", order: 2, rotation: 0.0d, width: 4.5d, x: 2.23d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.26d, x: 6.78d, y: 3.04d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.26d, x: 6.78d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_confianca.png", order: 2, rotation: 0.0d, width: 2.17d, x: 6.19d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.12d, x: 12.06d, y: 3.04d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.12d, x: 12.06d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_nos_ares.png", order: 2, rotation: 0.0d, width: 1.92d, x: 10.13d, y: 0.36d }
+	]
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -34,6 +45,7 @@
 				}
 			]
 			shape: "gear"
+			size: 1.5d
 			subtitle: "E ela já viu você"
 			tasks: [
 				{
@@ -44,8 +56,8 @@
 				}
 			]
 			title: "Tem coisa no céu"
-			x: 0.0d
-			y: 0.0d
+			x: 2.28d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2500000001001000"]
@@ -78,8 +90,8 @@
 				}
 			]
 			title: "O homem do norte"
-			x: 0.0d
-			y: 1.75d
+			x: 2.28d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2500000001002000"]
@@ -112,8 +124,8 @@
 				}
 			]
 			title: "Leitura obrigatória"
-			x: 0.0d
-			y: 3.5d
+			x: 2.28d
+			y: 5.17d
 		}
 		{
 			dependencies: ["2500000001001000"]
@@ -149,8 +161,8 @@
 				}
 			]
 			title: "Escute o bicho"
-			x: 3.75d
-			y: 0.0d
+			x: 6.71d
+			y: 1.57d
 		}
 		{
 			dependencies: ["2500000001004000"]
@@ -182,7 +194,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Alimentar duas vezes por dia"
 			tasks: [
 				{
@@ -193,8 +205,8 @@
 				}
 			]
 			title: "Meu primeiro dragão"
-			x: 3.75d
-			y: 1.75d
+			x: 6.71d
+			y: 3.22d
 		}
 		{
 			dependencies: ["2500000001005000"]
@@ -227,8 +239,8 @@
 				}
 			]
 			title: "Vem cá"
-			x: 3.0d
-			y: 3.5d
+			x: 5.96d
+			y: 5.02d
 		}
 		{
 			dependencies: ["2500000001005000"]
@@ -259,6 +271,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Mil pontos de amizade não se compram"
 			tasks: [
 				{
@@ -269,8 +282,8 @@
 				}
 			]
 			title: "Laço de verdade"
-			x: 4.5d
-			y: 3.5d
+			x: 7.46d
+			y: 5.02d
 		}
 		{
 			dependencies: ["2500000001005000" "0C00000001001000"]
@@ -295,6 +308,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Oito segundos parecem oito anos"
 			tasks: [
 				{
@@ -305,8 +319,8 @@
 				}
 			]
 			title: "Aguente firme"
-			x: 7.5d
-			y: 0.0d
+			x: 10.16d
+			y: 1.72d
 		}
 		{
 			dependencies: ["2500000001008000"]
@@ -339,8 +353,8 @@
 				}
 			]
 			title: "O reino visto de cima"
-			x: 7.5d
-			y: 1.75d
+			x: 10.16d
+			y: 3.37d
 		}
 		{
 			dependencies: ["2500000001009000"]
@@ -373,8 +387,8 @@
 				}
 			]
 			title: "Barriga para cima"
-			x: 7.5d
-			y: 3.5d
+			x: 10.16d
+			y: 4.97d
 		}
 		{
 			dependencies: ["2500000001001000"]
@@ -409,8 +423,8 @@
 				}
 			]
 			title: "A casa deles"
-			x: 9.0d
-			y: 0.0d
+			x: 11.81d
+			y: 1.57d
 		}
 		{
 			dependencies: ["250000000100B000"]
@@ -434,7 +448,6 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
 			subtitle: "Presente de dragão não se recusa"
 			tasks: [
 				{
@@ -445,8 +458,8 @@
 				}
 			]
 			title: "Trocas de pele"
-			x: 9.0d
-			y: 1.75d
+			x: 11.81d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2500000001005000" "0C00000001001000"]
@@ -480,7 +493,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Quando você ouve, já passou"
 			tasks: [
 				{
@@ -491,9 +504,12 @@
 				}
 			]
 			title: "A sombra sem barulho"
-			x: 10.5d
-			y: 0.0d
+			x: 13.71d
+			y: 1.97d
 		}
 	]
-	title: "Dragões"
+	subtitle: [
+		"Do primeiro avistamento ao voo. Tudo opcional."
+	]
+	title: "Dragões — achar e montar"
 }

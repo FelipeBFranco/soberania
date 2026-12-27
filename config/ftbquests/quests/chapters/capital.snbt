@@ -2,11 +2,22 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "capital"
-	group: "0A000000000000E1"
+	group: "0A000000000000E5"
 	icon: {
 		id: "tensura:gold_coin"
 	}
 	id: "2600000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.58d, x: 3.25d, y: 4.79d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.58d, x: 3.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_cidade.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 9.4d, y: 4.79d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 9.4d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_corte.png", order: 2, rotation: 0.0d, width: 1.67d, x: 7.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.9d, x: 14.83d, y: 4.79d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.9d, x: 14.83d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_imperador.png", order: 2, rotation: 0.0d, width: 5.08d, x: 14.78d, y: 0.36d }
+	]
 	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
@@ -34,6 +45,7 @@
 				}
 			]
 			shape: "gear"
+			size: 1.5d
 			subtitle: "Você acordou no lugar certo"
 			tasks: [
 				{
@@ -45,8 +57,8 @@
 				}
 			]
 			title: "Portão aberto"
-			x: 2.25d
-			y: 0.0d
+			x: 3.25d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -55,6 +67,9 @@
 				""
 				"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
 			]
+			icon: {
+				id: "minecraft:player_head"
+			}
 			id: "2600000001002000"
 			optional: true
 			rewards: [
@@ -78,8 +93,8 @@
 				}
 			]
 			title: "Doze rostos"
-			x: 0.0d
-			y: 1.75d
+			x: 1.0d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -106,8 +121,8 @@
 				}
 			]
 			title: "Dez, vinte e cinco, dez"
-			x: 1.5d
-			y: 1.75d
+			x: 2.5d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -116,6 +131,9 @@
 				""
 				"Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer."
 			]
+			icon: {
+				id: "minecraft:paper"
+			}
 			id: "2600000001004000"
 			optional: true
 			rewards: [
@@ -139,8 +157,8 @@
 				}
 			]
 			title: "Papel no quadro"
-			x: 3.0d
-			y: 1.75d
+			x: 4.0d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -167,8 +185,8 @@
 				}
 			]
 			title: "O homem que foi e voltou"
-			x: 4.5d
-			y: 1.75d
+			x: 5.5d
+			y: 3.57d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -201,8 +219,8 @@
 				}
 			]
 			title: "A corte de Nero"
-			x: 8.25d
-			y: 0.0d
+			x: 8.65d
+			y: 1.57d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -234,8 +252,8 @@
 				}
 			]
 			title: "O Fuzil Arcano"
-			x: 7.5d
-			y: 1.75d
+			x: 7.9d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -268,8 +286,8 @@
 				}
 			]
 			title: "As duas metades"
-			x: 10.5d
-			y: 0.0d
+			x: 10.9d
+			y: 1.57d
 		}
 		{
 			dependencies: ["260000000100D000"]
@@ -301,8 +319,8 @@
 				}
 			]
 			title: "Fumaça roxa"
-			x: 7.5d
-			y: 3.5d
+			x: 7.9d
+			y: 4.77d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -334,8 +352,8 @@
 				}
 			]
 			title: "O nome na porta"
-			x: 9.0d
-			y: 1.75d
+			x: 9.4d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -365,8 +383,8 @@
 				}
 			]
 			title: "A estrada é de todos"
-			x: 13.5d
-			y: 0.0d
+			x: 14.83d
+			y: 1.57d
 		}
 		{
 			dependencies: ["2600000001006000"]
@@ -393,8 +411,8 @@
 				}
 			]
 			title: "Celeiro vazio"
-			x: 13.5d
-			y: 1.75d
+			x: 14.83d
+			y: 3.17d
 		}
 		{
 			dependencies: ["2600000001007000"]
@@ -423,8 +441,8 @@
 				}
 			]
 			title: "Os vizinhos"
-			x: 13.5d
-			y: 3.5d
+			x: 14.83d
+			y: 4.77d
 		}
 		{
 			dependencies: ["2600000001008000"]
@@ -451,8 +469,8 @@
 				}
 			]
 			title: "Terra própria"
-			x: 13.5d
-			y: 5.25d
+			x: 14.83d
+			y: 6.37d
 		}
 		{
 			dependencies: ["2600000001009000"]
@@ -477,6 +495,7 @@
 				}
 			]
 			shape: "gear"
+			size: 1.8d
 			subtitle: "Dois governos nesta estrada"
 			tasks: [
 				{
@@ -488,9 +507,12 @@
 				}
 			]
 			title: "O estandarte cinza"
-			x: 13.5d
-			y: 7.0d
+			x: 14.83d
+			y: 8.27d
 		}
 	]
-	title: "A Capital"
+	subtitle: [
+		"A cidade onde tudo começa, a corte de Nero e os serviços do Imperador."
+	]
+	title: "A Capital — Nero e a cidade"
 }

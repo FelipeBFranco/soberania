@@ -2,12 +2,29 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "pneumaticcraft"
-	group: "0A000000000000E2"
+	group: "0A000000000000E6"
 	icon: {
 		id: "pneumaticcraft:pressure_gauge"
 	}
 	id: "4700000000000000"
-	order_index: 30
+	images: [
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.11d, x: 2.62d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.11d, x: 2.62d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ar.png", order: 2, rotation: 0.0d, width: 0.5d, x: 0.51d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.91d, x: 6.88d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.91d, x: 6.88d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_petroleo.png", order: 2, rotation: 0.0d, width: 2.0d, x: 6.79d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.78d, x: 9.72d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.78d, x: 9.72d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_circuito.png", order: 2, rotation: 0.0d, width: 1.83d, x: 9.62d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.83d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.88d, x: 13.41d, y: 3.79d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.88d, x: 13.41d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_drones.png", order: 2, rotation: 0.0d, width: 1.5d, x: 12.26d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 3.23d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 18.08d, x: 7.75d, y: 9.36d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 18.08d, x: 7.75d, y: 8.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_em_campo.png", order: 2, rotation: 0.0d, width: 1.92d, x: 1.12d, y: 8.33d }
+	]
+	order_index: 9
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -34,8 +51,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Pela primeira vez, exploda de propósito"
 			tasks: [
 				{
@@ -46,8 +63,8 @@
 				}
 			]
 			title: "Ferro Comprimido"
-			x: 0.75d
-			y: 0.0d
+			x: 1.94d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4700000001001000"]
@@ -91,8 +108,8 @@
 				}
 			]
 			title: "Compressor de Ar"
-			x: 0.75d
-			y: 1.75d
+			x: 1.94d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4700000001002000" "0C00000001002000"]
@@ -124,7 +141,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Um cubo oco com muita paciência"
 			tasks: [
 				{
@@ -136,8 +153,8 @@
 				}
 			]
 			title: "Câmara de Pressão"
-			x: 0.0d
-			y: 3.5d
+			x: 1.19d
+			y: 5.22d
 		}
 		{
 			dependencies: ["4700000001002000"]
@@ -178,8 +195,8 @@
 				}
 			]
 			title: "Estação de Carga"
-			x: 1.5d
-			y: 3.5d
+			x: 2.69d
+			y: 5.22d
 		}
 		{
 			dependencies: ["470000000100C000"]
@@ -211,8 +228,8 @@
 				}
 			]
 			title: "Compressor de Fluxo"
-			x: 3.0d
-			y: 0.0d
+			x: 4.19d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4700000001002000"]
@@ -249,8 +266,8 @@
 				}
 			]
 			title: "Petróleo"
-			x: 6.0d
-			y: 0.0d
+			x: 6.88d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4700000001006000"]
@@ -286,8 +303,8 @@
 				}
 			]
 			title: "Refinaria"
-			x: 6.0d
-			y: 1.75d
+			x: 6.88d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4700000001007000"]
@@ -334,8 +351,8 @@
 				}
 			]
 			title: "Plástico"
-			x: 6.0d
-			y: 3.5d
+			x: 6.88d
+			y: 4.77d
 		}
 		{
 			dependencies: ["4700000001008000"]
@@ -344,6 +361,7 @@
 				""
 				"Entram em quase toda máquina do mod. Mais rápido e mais ar gasto, claro."
 			]
+			icon_scale: 0.8d
 			id: "4700000001009000"
 			optional: true
 			rewards: [
@@ -358,6 +376,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Óleo nas juntas e ninguém range"
 			tasks: [
 				{
@@ -368,8 +388,8 @@
 				}
 			]
 			title: "Melhorias de Velocidade"
-			x: 6.0d
-			y: 5.25d
+			x: 6.88d
+			y: 6.37d
 		}
 		{
 			dependencies: ["4700000001008000" "4700000001004000"]
@@ -399,6 +419,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Entrega em domicílio, por drone"
 			tasks: [
 				{
@@ -413,8 +434,8 @@
 				}
 			]
 			title: "Tablet Amadron"
-			x: 9.0d
-			y: 0.0d
+			x: 9.72d
+			y: 1.72d
 		}
 		{
 			dependencies: ["470000000100A000"]
@@ -458,8 +479,8 @@
 				}
 			]
 			title: "Luz e ácido"
-			x: 9.0d
-			y: 1.75d
+			x: 9.72d
+			y: 3.37d
 		}
 		{
 			dependencies: ["470000000100B000"]
@@ -488,7 +509,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O cérebro de lata do reino"
 			tasks: [
 				{
@@ -499,8 +520,8 @@
 				}
 			]
 			title: "PCI Finalizada"
-			x: 9.0d
-			y: 3.5d
+			x: 9.72d
+			y: 5.02d
 		}
 		{
 			dependencies: ["470000000100C000"]
@@ -547,8 +568,8 @@
 				}
 			]
 			title: "Linha de montagem"
-			x: 9.0d
-			y: 5.25d
+			x: 9.72d
+			y: 6.67d
 		}
 		{
 			dependencies: ["4700000001003000"]
@@ -572,6 +593,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Quatro hélices e uma vocação"
 			tasks: [
 				{
@@ -581,8 +603,8 @@
 				}
 			]
 			title: "Drones de serviço"
-			x: 12.75d
-			y: 0.0d
+			x: 13.21d
+			y: 1.72d
 		}
 		{
 			dependencies: ["470000000100E000"]
@@ -618,8 +640,8 @@
 				}
 			]
 			title: "Logística"
-			x: 12.0d
-			y: 1.75d
+			x: 12.36d
+			y: 3.77d
 		}
 		{
 			dependencies: ["470000000100E000"]
@@ -653,7 +675,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Peças de encaixe com consequências"
 			tasks: [
 				{
@@ -670,8 +692,8 @@
 				}
 			]
 			title: "Programar um drone"
-			x: 13.5d
-			y: 1.75d
+			x: 14.06d
+			y: 3.77d
 		}
 		{
 			dependencies: ["4700000001008000" "4700000001004000"]
@@ -681,6 +703,7 @@
 				"Barulhenta, pesada e absolutamente necessária."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4700000001011000"
 			optional: true
 			rewards: [
@@ -695,6 +718,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Os vizinhos vão adorar"
 			tasks: [
 				{
@@ -704,8 +729,8 @@
 				}
 			]
 			title: "Britadeira"
-			x: 16.5d
-			y: 0.0d
+			x: 5.35d
+			y: 9.54d
 		}
 		{
 			dependencies: ["4700000001008000"]
@@ -715,6 +740,7 @@
 				"Se faltar pressão no meio do caminho, aproveite a vista."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4700000001012000"
 			optional: true
 			rewards: [
@@ -729,6 +755,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Térreo: masmorra. Primeiro: trono."
 			tasks: [
 				{
@@ -744,8 +772,8 @@
 				}
 			]
 			title: "Elevador"
-			x: 18.0d
-			y: 0.0d
+			x: 6.85d
+			y: 9.54d
 		}
 		{
 			dependencies: ["470000000100C000"]
@@ -778,6 +806,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "A cabine abre pela frente"
 			tasks: [
 				{
@@ -789,8 +818,8 @@
 				}
 			]
 			title: "Armadura Pneumática"
-			x: 19.5d
-			y: 0.0d
+			x: 8.5d
+			y: 9.69d
 		}
 		{
 			dependencies: ["4700000001008000"]
@@ -800,6 +829,7 @@
 				"&7Dica: o filtro de alvos importa. Escreva só monstros, a menos que o vizinho mereça.&r"
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4700000001014000"
 			optional: true
 			rewards: [
@@ -814,6 +844,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Uma minigun com emprego fixo"
 			tasks: [
 				{
@@ -823,9 +855,12 @@
 				}
 			]
 			title: "Torreta Sentinela"
-			x: 21.0d
-			y: 0.0d
+			x: 10.15d
+			y: 9.54d
 		}
 	]
-	title: "PneumaticCraft"
+	subtitle: [
+		"Ar comprimido, petróleo, circuitos e drones programáveis."
+	]
+	title: "PneumaticCraft — ar e drones"
 }

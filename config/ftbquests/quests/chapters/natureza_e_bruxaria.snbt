@@ -2,12 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "natureza_e_bruxaria"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "hexerei:mixing_cauldron"
 	}
 	id: "4C00000000000000"
-	order_index: 43
+	images: [
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.88d, x: 2.95d, y: 4.79d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.88d, x: 2.95d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_bruxaria.png", order: 2, rotation: 0.0d, width: 1.92d, x: 1.12d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.01d, x: 8.88d, y: 4.79d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.01d, x: 8.88d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_aura_natural.png", order: 2, rotation: 0.0d, width: 2.92d, x: 7.85d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.68d, x: 13.0d, y: 4.79d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.68d, x: 13.0d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_raizes.png", order: 2, rotation: 0.0d, width: 1.42d, x: 12.76d, y: 0.36d }
+	]
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -49,8 +60,8 @@
 				}
 			]
 			title: "Sálvia no mato"
-			x: 0.75d
-			y: 0.0d
+			x: 3.62d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4C00000001001000"]
@@ -90,8 +101,8 @@
 				}
 			]
 			title: "Vizinhança suspeita"
-			x: 0.0d
-			y: 1.75d
+			x: 4.38d
+			y: 3.72d
 		}
 		{
 			dependencies: ["4C00000001001000"]
@@ -121,7 +132,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Mexa, não sacuda"
 			tasks: [
 				{
@@ -131,8 +142,8 @@
 				}
 			]
 			title: "Caldeirão de Mistura"
-			x: 1.5d
-			y: 1.75d
+			x: 2.88d
+			y: 3.72d
 		}
 		{
 			dependencies: ["4C00000001003000"]
@@ -176,8 +187,8 @@
 				}
 			]
 			title: "Casa sem visitas"
-			x: 0.0d
-			y: 3.5d
+			x: 1.0d
+			y: 5.37d
 		}
 		{
 			dependencies: ["4C00000001003000"]
@@ -220,8 +231,8 @@
 				}
 			]
 			title: "Exército de corvos"
-			x: 1.5d
-			y: 3.5d
+			x: 2.5d
+			y: 5.37d
 		}
 		{
 			dependencies: ["4C00000001003000"]
@@ -260,8 +271,8 @@
 				}
 			]
 			title: "Três pulinhos"
-			x: 3.0d
-			y: 3.5d
+			x: 4.0d
+			y: 5.37d
 		}
 		{
 			dependencies: ["4C00000001002000" "4C00000001006000" "0C00000001005000"]
@@ -291,8 +302,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Habilitação categoria V"
 			tasks: [
 				{
@@ -308,8 +319,8 @@
 				}
 			]
 			title: "Vassoura de Salgueiro"
-			x: 3.0d
-			y: 5.25d
+			x: 4.75d
+			y: 7.02d
 		}
 		{
 			dependencies: ["4C00000001007000"]
@@ -318,6 +329,7 @@
 				""
 				"Há bolsas maiores, ponteira que atravessa lava e outra que voa debaixo d'água. Escolha conforme o tipo de besteira que você pretende fazer."
 			]
+			icon_scale: 0.8d
 			id: "4C00000001008000"
 			optional: true
 			rewards: [
@@ -332,6 +344,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Nove espaços e um apito"
 			tasks: [
 				{
@@ -341,8 +355,8 @@
 				}
 			]
 			title: "Vassoura com bagageiro"
-			x: 3.0d
-			y: 7.0d
+			x: 4.75d
+			y: 8.67d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -367,8 +381,8 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Dinheiro dá em árvore, sim"
 			tasks: [
 				{
@@ -379,8 +393,8 @@
 				}
 			]
 			title: "Árvore brilhante"
-			x: 6.75d
-			y: 0.0d
+			x: 8.05d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4C00000001009000"]
@@ -420,8 +434,8 @@
 				}
 			]
 			title: "Ritual da Floresta"
-			x: 6.75d
-			y: 1.75d
+			x: 8.05d
+			y: 3.37d
 		}
 		{
 			dependencies: ["4C0000000100A000"]
@@ -430,6 +444,7 @@
 				""
 				"Barra pela metade é o normal. Abaixo disso, a terra começa a sofrer com o que você tira dela; acima, as plantações agradecem."
 			]
+			icon_scale: 0.8d
 			id: "4C0000000100B000"
 			optional: true
 			rewards: [
@@ -444,6 +459,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Agora dá para ver o estrago"
 			tasks: [
 				{
@@ -453,8 +470,8 @@
 				}
 			]
 			title: "Olho ambiental"
-			x: 6.0d
-			y: 3.5d
+			x: 7.3d
+			y: 4.97d
 		}
 		{
 			dependencies: ["4C0000000100A000"]
@@ -485,8 +502,8 @@
 				}
 			]
 			title: "Token da alegria"
-			x: 7.5d
-			y: 3.5d
+			x: 8.8d
+			y: 4.97d
 		}
 		{
 			dependencies: ["4C0000000100C000"]
@@ -517,7 +534,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Uma bacia para o que não se vê"
 			tasks: [
 				{
@@ -533,8 +550,8 @@
 				}
 			]
 			title: "Altar natural"
-			x: 7.5d
-			y: 5.25d
+			x: 8.8d
+			y: 6.62d
 		}
 		{
 			dependencies: ["4C0000000100D000"]
@@ -573,8 +590,8 @@
 				}
 			]
 			title: "Devolver o que tirou"
-			x: 6.0d
-			y: 7.0d
+			x: 7.3d
+			y: 8.42d
 		}
 		{
 			dependencies: ["4C0000000100D000"]
@@ -583,6 +600,7 @@
 				""
 				"Com ele no inventário, &efique parado e agachado&r com uma ferramenta do botânico na mão e ela se conserta aos poucos."
 			]
+			icon_scale: 0.8d
 			id: "4C0000000100F000"
 			optional: true
 			rewards: [
@@ -597,6 +615,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Bateria de clorofila"
 			tasks: [
 				{
@@ -606,8 +626,8 @@
 				}
 			]
 			title: "Cache de aura"
-			x: 7.5d
-			y: 7.0d
+			x: 8.8d
+			y: 8.42d
 		}
 		{
 			dependencies: ["4C0000000100D000"]
@@ -638,7 +658,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Eles aceitam pagamento em ferro"
 			tasks: [
 				{
@@ -653,8 +673,8 @@
 				}
 			]
 			title: "Oferenda aos deuses"
-			x: 9.0d
-			y: 7.0d
+			x: 10.3d
+			y: 8.42d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -677,8 +697,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Uma em quarenta, e paciência"
 			tasks: [
 				{
@@ -694,8 +712,8 @@
 				}
 			]
 			title: "Raiz Antiga"
-			x: 12.0d
-			y: 0.0d
+			x: 13.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4C00000001011000"]
@@ -736,8 +754,8 @@
 				}
 			]
 			title: "Moer feitiço"
-			x: 12.0d
-			y: 1.75d
+			x: 13.0d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4C00000001012000"]
@@ -767,7 +785,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.25d
+			size: 1.3d
 			subtitle: "Um graveto com carreira"
 			tasks: [
 				{
@@ -782,8 +800,8 @@
 				}
 			]
 			title: "Imbuidor"
-			x: 12.0d
-			y: 3.5d
+			x: 13.0d
+			y: 4.82d
 		}
 		{
 			dependencies: ["4C00000001013000"]
@@ -794,6 +812,7 @@
 				""
 				"&7Dica: cada ritual tem seu desenho de pedras na Tabuleta.&r"
 			]
+			icon_scale: 0.8d
 			id: "4C00000001014000"
 			optional: true
 			rewards: [
@@ -814,6 +833,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pedras em pé, incenso aceso"
 			tasks: [
 				{
@@ -835,9 +856,12 @@
 				}
 			]
 			title: "Altar de Conjuração"
-			x: 12.0d
-			y: 5.25d
+			x: 13.0d
+			y: 6.47d
 		}
 	]
-	title: "Natureza e bruxaria"
+	subtitle: [
+		"Hexerei, Nature's Aura e Roots: caldeirão, vassoura e aura."
+	]
+	title: "Natureza e bruxaria — Hexerei"
 }

@@ -2,12 +2,32 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "twilight_forest"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "twilightforest:twilight_portal_miniature_structure"
 	}
 	id: "5400000000000000"
-	order_index: 51
+	images: [
+		{ alpha: 80, color: 0, height: 5.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.93d, x: 2.54d, y: 2.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.93d, x: 2.54d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mateiro.png", order: 2, rotation: 0.0d, width: 1.67d, x: 1.01d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.78d, x: 6.68d, y: 2.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.78d, x: 6.68d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_chefes.png", order: 2, rotation: 0.0d, width: 1.5d, x: 6.43d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.33d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.36d, x: 10.13d, y: 2.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.36d, x: 10.13d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_pantano.png", order: 2, rotation: 0.0d, width: 1.75d, x: 9.32d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.47d, x: 2.35d, y: 8.16d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.47d, x: 2.35d, y: 5.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_floresta_sombria.png", order: 2, rotation: 0.0d, width: 3.83d, x: 1.94d, y: 5.33d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.51d, x: 6.59d, y: 8.16d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.51d, x: 6.59d, y: 5.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_neve.png", order: 2, rotation: 0.0d, width: 1.0d, x: 5.82d, y: 5.33d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.09d, x: 10.25d, y: 8.16d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.09d, x: 10.25d, y: 5.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_planalto.png", order: 2, rotation: 0.0d, width: 2.0d, x: 9.65d, y: 5.33d }
+	]
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,7 +55,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Um corvo pagou por ele. Com a pena."
 			tasks: [
@@ -48,8 +68,8 @@
 				}
 			]
 			title: "Mapa Mágico"
-			x: 1.5d
-			y: 0.0d
+			x: 2.54d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5400000001001000"]
@@ -81,8 +101,8 @@
 				}
 			]
 			title: "Madeira-ferro"
-			x: 0.0d
-			y: 1.75d
+			x: 1.04d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5400000001001000"]
@@ -131,8 +151,8 @@
 				}
 			]
 			title: "Colinas Ocas"
-			x: 1.5d
-			y: 1.75d
+			x: 2.54d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5400000001001000"]
@@ -141,6 +161,7 @@
 				""
 				"O Pastor do reino tem tinta de sobra. Leve tudo numa viagem só."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "twilightforest:quest_ram_trophy"
 			}
@@ -164,6 +185,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Dezesseis lãs e um olhar pidão"
 			tasks: [
 				{
@@ -175,8 +198,8 @@
 				}
 			]
 			title: "Carneiro de Missão"
-			x: 3.0d
-			y: 1.75d
+			x: 4.04d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5400000001001000" "0C0000000101F000"]
@@ -203,6 +226,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O couro que abriu a porta"
 			tasks: [
 				{
@@ -214,8 +238,8 @@
 				}
 			]
 			title: "Escama de Naga"
-			x: 6.0d
-			y: 0.0d
+			x: 6.68d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5400000001005000" "0C00000001020000"]
@@ -247,6 +271,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Herança de quem não morreu direito"
 			tasks: [
 				{
@@ -258,8 +283,8 @@
 				}
 			]
 			title: "Quatro cetros"
-			x: 6.0d
-			y: 1.75d
+			x: 6.68d
+			y: 3.52d
 		}
 		{
 			dependencies: ["5400000001006000"]
@@ -302,8 +327,8 @@
 				}
 			]
 			title: "Labirinto do Pântano"
-			x: 9.75d
-			y: 0.0d
+			x: 10.06d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5400000001007000"]
@@ -312,6 +337,7 @@
 				""
 				"Guarde o foco: com uma &6Peça de Mestre&r, ele vira a &bBancada de desfabricação&r, que devolve os ingredientes de um item."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "twilightforest:mazebreaker_pickaxe"
 			}
@@ -335,6 +361,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Trapacear também é cartografia"
 			tasks: [
 				{
@@ -346,8 +374,8 @@
 				}
 			]
 			title: "Quebra-Labirinto"
-			x: 9.0d
-			y: 1.75d
+			x: 9.31d
+			y: 3.22d
 		}
 		{
 			dependencies: ["5400000001007000"]
@@ -378,8 +406,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Corte uma. Não, não corte."
 			tasks: [
 				{
@@ -391,8 +419,8 @@
 				}
 			]
 			title: "Hidra"
-			x: 10.5d
-			y: 1.75d
+			x: 10.81d
+			y: 3.22d
 		}
 		{
 			dependencies: ["5400000001006000"]
@@ -442,8 +470,8 @@
 				}
 			]
 			title: "Fortaleza dos Cavaleiros"
-			x: 13.5d
-			y: 0.0d
+			x: 2.35d
+			y: 6.54d
 		}
 		{
 			dependencies: ["540000000100A000"]
@@ -474,8 +502,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Chora. Desvie das lágrimas."
 			tasks: [
 				{
@@ -487,8 +515,8 @@
 				}
 			]
 			title: "Ur-Ghast"
-			x: 13.5d
-			y: 1.75d
+			x: 2.35d
+			y: 8.19d
 		}
 		{
 			dependencies: ["5400000001006000"]
@@ -531,8 +559,8 @@
 				}
 			]
 			title: "Iéti Alfa"
-			x: 16.5d
-			y: 0.0d
+			x: 6.59d
+			y: 6.54d
 		}
 		{
 			dependencies: ["540000000100C000"]
@@ -563,8 +591,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Todos os andares são o errado"
 			tasks: [
 				{
@@ -576,8 +604,8 @@
 				}
 			]
 			title: "Palácio Aurora"
-			x: 16.5d
-			y: 1.75d
+			x: 6.59d
+			y: 8.19d
 		}
 		{
 			dependencies: ["5400000001009000" "540000000100B000" "540000000100D000"]
@@ -609,8 +637,6 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.7d
 			subtitle: "A chuva ácida pediu demissão"
 			tasks: [
 				{
@@ -622,8 +648,8 @@
 				}
 			]
 			title: "Céu limpo"
-			x: 19.5d
-			y: 0.0d
+			x: 10.25d
+			y: 6.54d
 		}
 		{
 			dependencies: ["540000000100E000"]
@@ -672,8 +698,8 @@
 				}
 			]
 			title: "Pé de feijão"
-			x: 19.5d
-			y: 1.75d
+			x: 10.25d
+			y: 8.14d
 		}
 		{
 			dependencies: ["540000000100F000"]
@@ -705,7 +731,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Jardinagem definitiva"
 			tasks: [
 				{
@@ -724,9 +750,12 @@
 				}
 			]
 			title: "Lâmpada de Cinzas"
-			x: 19.5d
-			y: 3.5d
+			x: 10.25d
+			y: 10.04d
 		}
 	]
-	title: "Floresta do Crepúsculo"
+	subtitle: [
+		"A Floresta do Crepúsculo e os chefes dela, na ordem certa."
+	]
+	title: "Crepúsculo — Twilight Forest"
 }

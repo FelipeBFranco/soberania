@@ -1,20 +1,32 @@
 {
 	chapter_groups: [
 		{
+			id: "0A000000000000E3"
+			title: "&eComece aqui&r"
+		}
+		{
 			id: "0A000000000000E1"
-			title: "Eras"
+			title: "&6Eras — a história&r"
 		}
 		{
 			id: "0A000000000000E4"
-			title: "Evolução"
+			title: "&aEvolução — o seu poder&r"
 		}
 		{
-			id: "0A000000000000E2"
-			title: "Pilares"
+			id: "0A000000000000E5"
+			title: "&cReino — a sua colônia&r"
 		}
 		{
-			id: "0A000000000000E3"
-			title: "Ajuda"
+			id: "0A000000000000E6"
+			title: "&fFerro — máquinas e forja&r"
+		}
+		{
+			id: "0A000000000000E7"
+			title: "&dMana — magia&r"
+		}
+		{
+			id: "0A000000000000E8"
+			title: "&bMundo — lugares e bichos&r"
 		}
 	]
 }

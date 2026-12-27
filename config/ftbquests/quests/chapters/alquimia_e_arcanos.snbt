@@ -2,12 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "alquimia_e_arcanos"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "theurgy:incubator"
 	}
 	id: "4D00000000000000"
-	order_index: 44
+	images: [
+		{ alpha: 80, color: 0, height: 13.15d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 2.5d, y: 5.64d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 2.5d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_espagiria.png", order: 2, rotation: 0.0d, width: 2.08d, x: 1.19d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.15d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.32d, x: 7.25d, y: 5.64d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.32d, x: 7.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_arcano_proibido.png", order: 2, rotation: 0.0d, width: 3.5d, x: 7.2d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.15d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.07d, x: 11.67d, y: 5.64d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.07d, x: 11.67d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_circulos_de_sangue.png", order: 2, rotation: 0.0d, width: 4.25d, x: 11.62d, y: 0.36d }
+	]
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -45,8 +56,8 @@
 				}
 			]
 			title: "A varinha que aponta"
-			x: 1.5d
-			y: 0.0d
+			x: 2.5d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4D00000001001000"]
@@ -78,8 +89,8 @@
 				}
 			]
 			title: "Quatro braseiros"
-			x: 1.5d
-			y: 1.75d
+			x: 2.5d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4D00000001002000"]
@@ -116,8 +127,8 @@
 				}
 			]
 			title: "Sal, o corpo"
-			x: 0.0d
-			y: 3.5d
+			x: 1.0d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4D00000001002000"]
@@ -154,8 +165,8 @@
 				}
 			]
 			title: "Mercúrio, o espírito"
-			x: 1.5d
-			y: 3.5d
+			x: 2.5d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4D00000001002000"]
@@ -194,8 +205,8 @@
 				}
 			]
 			title: "Sal amoníaco"
-			x: 3.0d
-			y: 3.5d
+			x: 4.0d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4D00000001005000"]
@@ -232,8 +243,8 @@
 				}
 			]
 			title: "Enxofre, a alma"
-			x: 3.0d
-			y: 5.25d
+			x: 4.0d
+			y: 6.77d
 		}
 		{
 			dependencies: ["4D00000001003000" "4D00000001004000" "4D00000001006000"]
@@ -263,8 +274,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Junte tudo e finja surpresa"
 			tasks: [
 				{
@@ -289,8 +300,8 @@
 				}
 			]
 			title: "Incubadora"
-			x: 3.0d
-			y: 7.0d
+			x: 2.5d
+			y: 8.42d
 		}
 		{
 			dependencies: ["4D00000001007000"]
@@ -324,7 +335,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Lápis entra, quartzo sai"
 			tasks: [
 				{
@@ -349,8 +360,8 @@
 				}
 			]
 			title: "Arranjo de Reformação"
-			x: 3.0d
-			y: 8.75d
+			x: 2.5d
+			y: 10.22d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -375,8 +386,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "Proibido por quem, ninguém lembra"
 			tasks: [
 				{
@@ -393,8 +402,8 @@
 				}
 			]
 			title: "Cristal Arcano"
-			x: 6.75d
-			y: 0.0d
+			x: 7.33d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4D00000001009000"]
@@ -428,8 +437,8 @@
 				}
 			]
 			title: "Pó de Mundabitur"
-			x: 6.75d
-			y: 1.75d
+			x: 7.33d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4D0000000100A000"]
@@ -459,8 +468,8 @@
 				}
 			]
 			title: "Barra de Deorum"
-			x: 6.0d
-			y: 3.5d
+			x: 6.58d
+			y: 4.77d
 		}
 		{
 			dependencies: ["4D0000000100A000"]
@@ -469,6 +478,7 @@
 				""
 				"Use Mundabitur no núcleo e o cubo vira um forno só. Ele assa mais rápido e dá resíduos que viram material extra."
 			]
+			icon_scale: 0.8d
 			id: "4D0000000100C000"
 			optional: true
 			rewards: [
@@ -483,6 +493,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um forno do tamanho de um quarto"
 			tasks: [
 				{
@@ -497,8 +509,8 @@
 				}
 			]
 			title: "Clibano"
-			x: 7.5d
-			y: 3.5d
+			x: 8.08d
+			y: 4.77d
 		}
 		{
 			dependencies: ["4D0000000100B000"]
@@ -532,7 +544,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Sessenta e um blocos de compromisso"
 			tasks: [
 				{
@@ -554,8 +566,8 @@
 				}
 			]
 			title: "Forja de Hefesto"
-			x: 6.0d
-			y: 5.25d
+			x: 6.58d
+			y: 6.42d
 		}
 		{
 			dependencies: ["4D0000000100D000"]
@@ -600,8 +612,8 @@
 				}
 			]
 			title: "Pedestais e martelo"
-			x: 6.0d
-			y: 7.0d
+			x: 6.58d
+			y: 8.07d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -629,8 +641,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
 			subtitle: "O currículo é um círculo no chão"
 			tasks: [
 				{
@@ -642,8 +652,8 @@
 				}
 			]
 			title: "Você está qualificado"
-			x: 10.5d
-			y: 0.0d
+			x: 11.67d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4D0000000100F000"]
@@ -674,8 +684,8 @@
 				}
 			]
 			title: "Compêndio de Conhecimento"
-			x: 10.5d
-			y: 1.75d
+			x: 11.67d
+			y: 3.17d
 		}
 		{
 			dependencies: ["4D00000001010000"]
@@ -717,8 +727,8 @@
 				}
 			]
 			title: "Catalisadores em pó"
-			x: 10.5d
-			y: 3.5d
+			x: 11.67d
+			y: 4.77d
 		}
 		{
 			dependencies: ["4D00000001011000"]
@@ -749,8 +759,8 @@
 				}
 			]
 			title: "Cópia não autorizada"
-			x: 10.5d
-			y: 5.25d
+			x: 11.67d
+			y: 6.37d
 		}
 		{
 			dependencies: ["4D00000001012000"]
@@ -784,7 +794,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "A dona do lago saiu de férias"
 			tasks: [
 				{
@@ -796,9 +806,12 @@
 				}
 			]
 			title: "A espada no lago"
-			x: 10.5d
-			y: 7.0d
+			x: 11.67d
+			y: 8.02d
 		}
 	]
-	title: "Alquimia e arcanos"
+	subtitle: [
+		"Theurgy, Forbidden & Arcanus e Mahou Tsukai: transformar uma coisa em outra."
+	]
+	title: "Alquimia e arcanos — Theurgy"
 }

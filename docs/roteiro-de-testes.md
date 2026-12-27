@@ -49,7 +49,9 @@ Para acelerar em mundo de teste: `/soberania mundo passar 1` (só operador) faz 
 - [ ] Um cerco, com a colônia já crescida. Foi difícil demais, fácil demais?
 
 ## 5. Missões (30 minutos)
-- [ ] Os capítulos abrem, e os ícones não ficam uns sobre os outros.
+- [ ] Os capítulos abrem. Cada quadro tem fundo e nome legível, e as missões ficam dentro dele.
+- [ ] Na barra lateral, as sete partes aparecem na ordem e com cor. Parar o mouse num capítulo mostra uma frase sobre ele.
+- [ ] Um capítulo comprido, como o Create, abre pelo começo, e não pelo meio.
 - [ ] Com o mundo recém-criado, as Eras II, III e IV já aparecem no livro, trancadas.
 - [ ] Missão de item, de monstro, de raça, de habilidade e de despertar se completa sozinha, sem clicar em nada.
 - [ ] O ritmo dos prêmios está bom, ou pobre, ou exagerado?

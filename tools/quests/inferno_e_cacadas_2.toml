@@ -1,7 +1,8 @@
-titulo = "Inferno e Grandes Caçadas II"
-grupo = "tensura"
+titulo = "Grandes caçadas II — o Inferno"
+dica = "O Portão do Inferno, os demônios e os nomes que pesam: Carrion, Hinata, Gazel e Charybdis."
+grupo = "mundo"
 icone = "tensura:daemon_core"
-ordem = 100
+ordem = 8
 prefixo = "3A"
 era = 3
 modo = "flexible"
@@ -12,6 +13,7 @@ laterais = "texto"
 nome = "portao"
 ramo = "O portão de baixo"
 titulo = "O Portão do Inferno"
+icone = "minecraft:obsidian"
 sub = "Bata antes de entrar. Ou não."
 texto = [
   "Ninguém constrói um portal desses: ele já existe, em ruína, em campo aberto, savana, terra vermelha ou deserto. É &emuito raro&r.",
@@ -27,6 +29,7 @@ premios = ["xp 100", "item minecraft:obsidian 16"]
 [[q]]
 nome = "inferno"
 ramo = "O portão de baixo"
+papel = "marco"
 titulo = "&6O Inferno&r"
 sub = "Faz jus ao nome"
 texto = [
@@ -37,8 +40,6 @@ texto = [
 depende = ["portao"]
 tarefas = ["avanco tensura:hell"]
 premios = ["xp 150", "item minecraft:fire_charge 8", "trouxa"]
-forma = "hexagon"
-tamanho = 1.4
 icone = "tensura:dead_end_rainbow"
 
 [[q]]
@@ -88,6 +89,7 @@ premios = ["xp 125", "item tensura:magic_stone 2", "trouxa"]
 [[q]]
 nome = "subdito"
 ramo = "O portão de baixo"
+papel = "marco"
 titulo = "&6Alguém do outro lado&r"
 sub = "Contrato lido, assinado e fumegante"
 texto = [
@@ -98,13 +100,13 @@ texto = [
 depende = ["corpo"]
 tarefas = ["avanco tensura:hella_cool"]
 premios = ["xp 200", "item soberania:selo_de_vassalagem 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "arquidemonio"
 ramo = "O portão de baixo"
+papel = "marco"
 titulo = "Arquidemônio"
+icone = "minecraft:netherite_sword"
 sub = "Educado, bem vestido e letal"
 texto = [
   "Vença um &bArquidemônio&r. Eles vêm em sete linhagens, cada uma de uma cor, todas convencidas de que são a principal.",
@@ -114,12 +116,11 @@ texto = [
 depende = ["essencia"]
 tarefas = ["mata tensura:arch_daemon"]
 premios = ["xp 200", "item tensura:daemon_essence 8", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 
 [[q]]
 nome = "arco_iris"
 ramo = "O portão de baixo"
+papel = "marco"
 titulo = "Sete cores"
 sub = "O álbum mais caro do mundo"
 texto = [
@@ -129,7 +130,6 @@ depende = ["subdito", "arquidemonio"]
 tarefas = ["avanco tensura:rainbow_in_hell"]
 premios = ["xp 400", "item tensura:daemon_core 2", "dadiva"]
 opcional = true
-forma = "gear"
 
 [[q]]
 nome = "embaixada"
@@ -149,6 +149,7 @@ premios = ["xp 150", "item minecraft:lodestone", "bolsa"]
 [[q]]
 nome = "arena"
 ramo = "Nomes que pesam"
+papel = "marco"
 titulo = "A arena do rei slime"
 sub = "Ele nem está bravo"
 texto = [
@@ -161,8 +162,6 @@ texto = [
 depende = ["era_2_ferro:porta", "grandes_cacadas_1:orc_desastre"]
 tarefas = ["avanco tensura_neb:monster_ruler"]
 premios = ["xp 250", "item tensura:slime_core 2", "bolsa"]
-forma = "hexagon"
-tamanho = 1.3
 icone = "tensura_boss_structure:rimuru_arena_map"
 
 [[q]]
@@ -183,6 +182,7 @@ sem_receita = "refino, alquimista anão ou baú"
 [[q]]
 nome = "carrion"
 ramo = "Nomes que pesam"
+papel = "marco"
 titulo = "&6Carrion, Rei das Feras&r"
 sub = "Ele sorriu. É mau sinal."
 texto = [
@@ -193,8 +193,6 @@ texto = [
 depende = ["preparo_feras"]
 tarefas = ["avanco tensura_neb:lion_king"]
 premios = ["xp 350", "item tensura:high_quality_magic_crystal 12", "dadiva"]
-forma = "gear"
-tamanho = 1.4
 icone = "tensura_neb:white_tiger_azure_dragon_halberd"
 
 [[q]]
@@ -215,6 +213,7 @@ sem_receita = "refino ou alquimista anão"
 [[q]]
 nome = "hinata"
 ramo = "Nomes que pesam"
+papel = "marco"
 titulo = "&6A Santa do Ocidente&r"
 sub = "Um duelo sem vilão"
 texto = [
@@ -225,8 +224,6 @@ texto = [
 depende = ["preparo_hinata"]
 tarefas = ["avanco tensura:great_saint_of_the_west"]
 premios = ["xp 350", "item minecraft:enchanted_golden_apple", "dadiva"]
-forma = "gear"
-tamanho = 1.4
 icone = "minecraft:golden_sword"
 
 [[q]]
@@ -249,6 +246,7 @@ icone = "tensura:gold_coin"
 [[q]]
 nome = "gazel"
 ramo = "Nomes que pesam"
+papel = "marco"
 titulo = "&6O Rei Herói&r"
 sub = "Treino de rei"
 texto = [
@@ -259,14 +257,13 @@ texto = [
 depende = ["amigo_do_rei"]
 tarefas = ["avanco tensura:hero_king"]
 premios = ["xp 400", "item tensura:orichalcum_ingot 8", "dadiva"]
-forma = "gear"
-tamanho = 1.4
 icone = "tensura:orichalcum_long_sword"
 
 [[q]]
 nome = "preparo_charybdis"
 ramo = "Nomes que pesam"
 titulo = "A caverna que respira"
+icone = "minecraft:pointed_dripstone"
 sub = "Não acorde o teto"
 texto = [
   "Debaixo de planície, gelo, deserto ou terra vermelha há uma caverna com um &bnúcleo&r no meio. Ele se alimenta: tudo que morre a até uns dezesseis blocos dele entrega o EP a ele, e não a você.",
@@ -282,6 +279,7 @@ premios = ["xp 100", "item minecraft:arrow 64", "item tensura:high_potion 4"]
 [[q]]
 nome = "charybdis"
 ramo = "Nomes que pesam"
+papel = "marco"
 titulo = "&6Charybdis&r"
 sub = "O céu tem dentes"
 texto = [
@@ -294,8 +292,6 @@ texto = [
 depende = ["preparo_charybdis"]
 tarefas = ["avanco tensura:ruler_of_the_skies"]
 premios = ["xp 500", "item tensura:high_quality_magic_crystal 16", "dadiva"]
-forma = "gear"
-tamanho = 1.5
 icone = "tensura:charybdis_scale"
 
 [[q]]

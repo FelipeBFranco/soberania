@@ -1,7 +1,8 @@
-titulo = "Apotheosis"
-grupo = "pilares"
+titulo = "Apotheosis — encantamentos"
+dica = "Saque com afixo, gemas, Níveis de Mundo e encantamento até o nível 100."
+grupo = "mana"
 icone = "apothic_enchanting:hellshelf"
-ordem = 45
+ordem = 7
 prefixo = "51"
 era = 2
 modo = "flexible"
@@ -22,8 +23,6 @@ depende = ["era1:po"]
 tarefas = ["avanco apotheosis:progression/haven | Achar o primeiro item com afixo"]
 premios = ["xp 50", "item minecraft:iron_ingot 16"]
 icone = "minecraft:iron_sword"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "po_de_gema"
@@ -57,6 +56,7 @@ premios = ["xp 75", "item minecraft:amethyst_shard 16", "trouxa"]
 [[q]]
 nome = "reforja"
 ramo = "Saque com nome"
+papel = "marco"
 titulo = "Bancada de Reforja"
 sub = "Role os dados na sua própria espada"
 texto = [
@@ -67,12 +67,12 @@ texto = [
 depende = ["po_de_gema"]
 tarefas = ["item apotheosis:simple_reforging_table"]
 premios = ["xp 100", "item minecraft:diamond 2", "trouxa"]
-forma = "hexagon"
 
 # ── Níveis de Mundo ──
 [[q]]
 nome = "fronteira"
 ramo = "Níveis de Mundo"
+papel = "marco"
 titulo = "Nível: Fronteira"
 sub = "O mundo pergunta se você tem certeza"
 texto = [
@@ -84,8 +84,6 @@ depende = ["afixo", "era_2_ferro:ferro"]
 tarefas = ["avanco apotheosis:progression/frontier | Liberar a Fronteira"]
 premios = ["xp 125", "item minecraft:golden_apple 4", "bolsa"]
 icone = "minecraft:iron_chestplate"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "ascensao"
@@ -105,6 +103,7 @@ icone = "minecraft:diamond_chestplate"
 [[q]]
 nome = "cume"
 ramo = "Níveis de Mundo"
+papel = "marco"
 titulo = "Nível: Cume"
 sub = "O Wither é só o porteiro"
 texto = [
@@ -118,26 +117,23 @@ premios = ["xp 350", "item minecraft:diamond_block 2", "dadiva"]
 icone = "minecraft:netherite_chestplate"
 era = 3
 opcional = true
-forma = "gear"
-tamanho = 1.6
 
 # ── Estantes ──
 [[q]]
 nome = "tres_numeros"
 ramo = "Estantes"
+papel = "marco"
 titulo = "Eterna, Quanta e Arcana"
 sub = "Encantar agora tem painel"
 texto = [
   "A mesa mostra três números. &bEterna&r é o nível que ela alcança. &bQuanta&r é o tamanho do acaso, para bem e para mal. &bArcana&r traz encantamentos mais raros.",
   "",
-  "Cada estante mexe em um deles. As comuns param cedo; o resto do ramo é sobre as que não param.",
+  "Cada estante mexe em um deles. As comuns param cedo; o resto do quadro é sobre as que não param.",
 ]
 depende = ["era1:po"]
 tarefas = ["avanco apothic_enchanting:30ench | Encantar um item no nível 30"]
 premios = ["xp 60", "item minecraft:lapis_lazuli 32"]
 icone = "minecraft:enchanting_table"
-forma = "hexagon"
-tamanho = 1.4
 
 [[q]]
 nome = "estantes_vivas"
@@ -157,6 +153,7 @@ icone = "apothic_enchanting:seashelf"
 [[q]]
 nome = "infusao"
 ramo = "Estantes"
+papel = "marco"
 titulo = "Infusão"
 sub = "Encante a própria estante"
 texto = [
@@ -168,7 +165,6 @@ depende = ["estantes_vivas"]
 tarefas = ["item apothic_enchanting:infused_hellshelf 2"]
 sem_receita = "infusão na mesa de encantamentos"
 premios = ["xp 125", "item minecraft:blaze_rod 8", "trouxa"]
-forma = "hexagon"
 
 [[q]]
 nome = "biblioteca"
@@ -218,6 +214,7 @@ icone = "apothic_enchanting:deepshelf"
 [[q]]
 nome = "nivel_cem"
 ramo = "Estantes"
+papel = "fim"
 titulo = "Encantamento nível 100"
 sub = "O dragão emprestou a biblioteca"
 texto = [
@@ -230,13 +227,12 @@ tarefas = ["avanco apothic_enchanting:100ench | Encantar um item no nível 100"]
 premios = ["xp 400", "item minecraft:enchanted_golden_apple", "dadiva"]
 icone = "apothic_enchanting:draconic_endshelf"
 era = 3
-forma = "gear"
-tamanho = 1.7
 
 # ── Geradores ──
 [[q]]
 nome = "gerador"
 ramo = "Geradores"
+papel = "marco"
 titulo = "Gerador na mochila"
 sub = "Leve a masmorra para casa"
 texto = [
@@ -248,7 +244,6 @@ depende = ["tres_numeros"]
 tarefas = ["avanco apothic_spawners:root | Recolher um gerador com Toque de Seda"]
 premios = ["xp 75", "item minecraft:bone 32"]
 icone = "minecraft:spawner"
-forma = "hexagon"
 
 [[q]]
 nome = "runas"

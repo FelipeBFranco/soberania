@@ -7,6 +7,26 @@
 		id: "minecolonies:blockhutbuilder"
 	}
 	id: "0A00000000000200"
+	images: [
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.78d, x: 2.05d, y: 4.79d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.78d, x: 2.05d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_historia.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.43d, x: 6.4d, y: 4.79d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.43d, x: 6.4d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_reino.png", order: 2, rotation: 0.0d, width: 1.17d, x: 5.3d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.68d, x: 9.85d, y: 4.79d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.68d, x: 9.85d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ferro.png", order: 2, rotation: 0.0d, width: 1.25d, x: 9.54d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.24d, x: 1.82d, y: 12.01d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.24d, x: 1.82d, y: 10.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mana.png", order: 2, rotation: 0.0d, width: 1.0d, x: 0.73d, y: 10.33d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.24d, x: 5.85d, y: 12.01d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.24d, x: 5.85d, y: 10.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_mundo.png", order: 2, rotation: 0.0d, width: 1.25d, x: 4.87d, y: 10.33d }
+		{ alpha: 80, color: 0, height: 4.75d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.42d, x: 9.53d, y: 12.01d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.42d, x: 9.53d, y: 10.33d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_porta.png", order: 2, rotation: 0.0d, width: 1.67d, x: 9.08d, y: 10.33d }
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -22,6 +42,7 @@
 			icon: {
 				id: "minecolonies:blockhutbuilder"
 			}
+			hide_dependency_lines: true
 			id: "0B00000000000101"
 			rewards: [
 				{ id: "0B00000000000401", type: "xp", xp: 30 }
@@ -32,8 +53,8 @@
 			subtitle: "A colônia vira vila"
 			tasks: [{ id: "0B00000000000201", title: "Entrar na Era I", type: "checkmark" }]
 			title: "【História】 Pó"
-			x: 0.0d
-			y: 0.0d
+			x: 2.05d
+			y: 1.82d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -57,8 +78,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Cabana do Construtor"
-			x: 0.0d
-			y: 2.0d
+			x: 1.3d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0B00000000000102"]
@@ -83,8 +104,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Taverna"
-			x: 0.0d
-			y: 4.0d
+			x: 1.3d
+			y: 5.22d
 		}
 		{
 			dependencies: ["0B00000000000103"]
@@ -108,8 +129,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Cinco almas"
-			x: 0.0d
-			y: 6.0d
+			x: 1.3d
+			y: 6.87d
 		}
 		{
 			dependencies: ["0B00000000000104"]
@@ -128,7 +149,7 @@
 				{ id: "0B00000000000605", type: "xp", xp: 60 }
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Gente que lembra o seu nome"
 			tasks: [{
 				advancement: "minecolonies:minecolonies/colony_population_10"
@@ -137,8 +158,8 @@
 				type: "advancement"
 			}]
 			title: "【Marco】 Dez almas"
-			x: 0.0d
-			y: 8.5d
+			x: 1.3d
+			y: 8.52d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -160,8 +181,8 @@
 				type: "advancement"
 			}]
 			title: "【História】 Rank C"
-			x: 3.0d
-			y: 2.0d
+			x: 2.8d
+			y: 3.57d
 		}
 		{
 			dependencies: ["0B00000000000106"]
@@ -180,7 +201,7 @@
 				{ id: "0B00000000000607", type: "xp", xp: 60 }
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Os outros já ouviram falar"
 			tasks: [{
 				existence: "MAX_EP"
@@ -189,8 +210,8 @@
 				value: 5000L
 			}]
 			title: "【Marco】 Cinco mil"
-			x: 3.0d
-			y: 8.5d
+			x: 2.8d
+			y: 5.22d
 		}
 		{
 			dependencies: ["0B00000000000102"]
@@ -201,6 +222,7 @@
 				""
 				"&7Dica: use a Ferramenta da Floresta para marcar a área de corte. Sem área, ele vai procurar árvore na casa do vizinho."
 			]
+			hide_dependency_lines: true
 			id: "0B00000000000108"
 			rewards: [
 				{ id: "0B00000000000408", item: { count: 1, id: "minecraft:iron_axe" }, type: "item" }
@@ -214,8 +236,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Lenhador"
-			x: -4.0d
-			y: 2.0d
+			x: 5.65d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0B00000000000108"]
@@ -239,8 +261,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Fazendeiro"
-			x: -4.0d
-			y: 4.0d
+			x: 5.65d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0B00000000000109"]
@@ -264,8 +286,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Pedido atendido"
-			x: -4.0d
-			y: 6.0d
+			x: 5.65d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0B0000000000010A"]
@@ -287,8 +309,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Armazém"
-			x: -4.0d
-			y: 8.0d
+			x: 5.65d
+			y: 6.37d
 		}
 		{
 			dependencies: ["0B00000000000104"]
@@ -299,6 +321,7 @@
 				""
 				"&7Dica: o Cetro de Guarda define a área de patrulha. Coloque a torre perto da entrada da vila."
 			]
+			hide_dependency_lines: true
 			id: "0B0000000000010C"
 			rewards: [
 				{ id: "0B0000000000040C", item: { count: 1, id: "minecraft:iron_sword" }, type: "item" }
@@ -314,8 +337,8 @@
 				type: "advancement"
 			}]
 			title: "[Reino] Torre de Guarda"
-			x: -2.0d
-			y: 8.0d
+			x: 7.15d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0B0000000000010B"]
@@ -324,12 +347,15 @@
 				""
 				"Fabrique a cabana da Universidade. As pesquisas dela são a árvore tecnológica do seu reino."
 			]
+			icon_scale: 0.8d
 			id: "0B0000000000010D"
 			optional: true
 			rewards: [
 				{ id: "0B0000000000040D", item: { count: 16, id: "minecraft:paper" }, type: "item" }
 				{ id: "0B0000000000050D", type: "xp", xp: 40 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A árvore do reino"
 			tasks: [{
 				id: "0B0000000000020D"
@@ -337,8 +363,8 @@
 				type: "item"
 			}]
 			title: "[Reino] Universidade (opcional)"
-			x: -4.0d
-			y: 10.0d
+			x: 5.65d
+			y: 7.97d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -347,9 +373,13 @@
 				""
 				"Construa um Moinho e ligue-o ao eixo."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0B0000000000010E"
 			optional: true
 			rewards: [{ id: "0B0000000000040E", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Tudo vira pó"
 			tasks: [{
 				id: "0B0000000000020E"
@@ -357,8 +387,8 @@
 				type: "item"
 			}]
 			title: "[Ferro] Moinho (opcional)"
-			x: 4.0d
-			y: 2.0d
+			x: 9.85d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0B0000000000010E"]
@@ -367,9 +397,12 @@
 				""
 				"Construa uma."
 			]
+			icon_scale: 0.8d
 			id: "0B0000000000010F"
 			optional: true
 			rewards: [{ id: "0B0000000000040F", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não distingue tronco de perna"
 			tasks: [{
 				id: "0B0000000000020F"
@@ -377,8 +410,8 @@
 				type: "item"
 			}]
 			title: "[Ferro] Serra Mecânica (opcional)"
-			x: 4.0d
-			y: 4.0d
+			x: 9.85d
+			y: 3.17d
 		}
 		{
 			dependencies: ["0B0000000000010F"]
@@ -387,20 +420,23 @@
 				""
 				"Faça 4 Esteiras e 8 Revestimentos de Andesito."
 			]
+			icon_scale: 0.8d
 			id: "0B00000000000110"
 			optional: true
 			rewards: [
 				{ id: "0B00000000000410", item: { count: 16, id: "create:andesite_alloy" }, type: "item" }
 				{ id: "0B00000000000510", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Máquina sem logística é barulho"
 			tasks: [
 				{ count: 4L, id: "0B00000000000210", item: { count: 1, id: "create:belt_connector" }, type: "item" }
 				{ count: 8L, id: "0B00000000000310", item: { count: 1, id: "create:andesite_casing" }, type: "item" }
 			]
 			title: "[Ferro] Esteiras (opcional)"
-			x: 4.0d
-			y: 6.0d
+			x: 9.85d
+			y: 4.77d
 		}
 		{
 			dependencies: ["0B00000000000110"]
@@ -409,12 +445,15 @@
 				""
 				"Construa um Ventilador Revestido. Teste soprando por cima de uma fogueira um monte de carne crua."
 			]
+			icon_scale: 0.8d
 			id: "0B00000000000111"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000411", table_id: 720575940379279601L, type: "random" }
 				{ id: "0B00000000000511", type: "xp", xp: 40 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A primeira fábrica"
 			tasks: [{
 				id: "0B00000000000211"
@@ -422,8 +461,8 @@
 				type: "item"
 			}]
 			title: "[Ferro] Ventilador (opcional)"
-			x: 4.0d
-			y: 8.0d
+			x: 9.85d
+			y: 6.37d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -432,9 +471,13 @@
 				""
 				"Construa uma Mesa do Escriba."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0B00000000000112"
 			optional: true
 			rewards: [{ id: "0B00000000000412", type: "xp", xp: 30 }]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Onde se aprende glifo"
 			tasks: [{
 				id: "0B00000000000212"
@@ -442,8 +485,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Mesa do Escriba (opcional)"
-			x: 7.5d
-			y: 2.0d
+			x: 1.07d
+			y: 11.54d
 		}
 		{
 			dependencies: ["0B00000000000112"]
@@ -452,12 +495,15 @@
 				""
 				"Construa uma. Ela consome Source de um jarro por perto."
 			]
+			icon_scale: 0.8d
 			id: "0B00000000000113"
 			optional: true
 			rewards: [
 				{ id: "0B00000000000413", item: { count: 4, id: "ars_nouveau:source_gem" }, type: "item" }
 				{ id: "0B00000000000513", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pedra comum, alma nova"
 			tasks: [{
 				id: "0B00000000000213"
@@ -465,8 +511,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Câmara de Imbuição (opcional)"
-			x: 7.5d
-			y: 4.0d
+			x: 1.07d
+			y: 13.14d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -475,12 +521,16 @@
 				""
 				"Construa uma Mesa de Inscrição. Os pergaminhos se acham em baús de masmorra ou se compram de magos."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0B00000000000114"
 			optional: true
 			rewards: [
 				{ id: "0B00000000000414", item: { count: 1, id: "irons_spellbooks:copper_spell_book" }, type: "item" }
 				{ id: "0B00000000000514", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "A outra escola"
 			tasks: [{
 				id: "0B00000000000214"
@@ -488,8 +538,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Mesa de Inscrição (opcional)"
-			x: 10.5d
-			y: 2.0d
+			x: 2.57d
+			y: 11.54d
 		}
 		{
 			dependencies: ["0B00000000000114"]
@@ -498,6 +548,7 @@
 				""
 				"Consiga um pergaminho qualquer. Masmorras, ruínas e vendedores errantes são boas apostas."
 			]
+			icon_scale: 0.8d
 			id: "0B00000000000115"
 			optional: true
 			rewards: [
@@ -505,6 +556,8 @@
 				{ exclude_from_claim_all: true, id: "0B00000000000515", table_id: 720575940379279601L, type: "random" }
 				{ id: "0B00000000000615", type: "xp", xp: 40 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Um feitiço pronto"
 			tasks: [{
 				id: "0B00000000000215"
@@ -512,8 +565,8 @@
 				type: "item"
 			}]
 			title: "[Mana] Pergaminho (opcional)"
-			x: 10.5d
-			y: 4.0d
+			x: 2.57d
+			y: 13.14d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -522,12 +575,16 @@
 				""
 				"Atravesse um portal para o Nether. Leve a poção da recompensa da próxima vez; desta, vá com coragem."
 			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0B00000000000116"
 			optional: true
 			rewards: [
 				{ id: "0B00000000000416", item: { components: { "minecraft:potion_contents": { potion: "minecraft:long_fire_resistance" } }, count: 2, id: "minecraft:potion" }, type: "item" }
 				{ id: "0B00000000000516", type: "xp", xp: 30 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Mais quente e mal-humorado"
 			tasks: [{
 				advancement: "minecraft:story/enter_the_nether"
@@ -536,8 +593,8 @@
 				type: "advancement"
 			}]
 			title: "[Mundo] O Nether (opcional)"
-			x: -7.5d
-			y: 2.0d
+			x: 5.1d
+			y: 11.54d
 		}
 		{
 			dependencies: ["0B00000000000116"]
@@ -546,12 +603,18 @@
 				""
 				"Encontre uma &bFortaleza do Nether&r."
 			]
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
+			icon_scale: 0.8d
 			id: "0B00000000000117"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000417", table_id: 720575940379279602L, type: "random" }
 				{ id: "0B00000000000517", type: "xp", xp: 40 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Corredores e baús"
 			tasks: [{
 				id: "0B00000000000217"
@@ -559,8 +622,8 @@
 				type: "structure"
 			}]
 			title: "[Mundo] Fortaleza (opcional)"
-			x: -7.5d
-			y: 4.0d
+			x: 5.1d
+			y: 13.14d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -569,12 +632,19 @@
 				""
 				"Entre na Floresta do Crepúsculo."
 			]
+			icon: {
+				id: "twilightforest:twilight_portal_miniature_structure"
+			}
+			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "0B00000000000118"
 			optional: true
 			rewards: [
 				{ exclude_from_claim_all: true, id: "0B00000000000418", table_id: 720575940379279602L, type: "random" }
 				{ id: "0B00000000000518", type: "xp", xp: 40 }
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Noite eterna"
 			tasks: [{
 				dimension: "twilightforest:twilight_forest"
@@ -582,8 +652,8 @@
 				type: "dimension"
 			}]
 			title: "[Mundo] Floresta do Crepúsculo (opcional)"
-			x: -10.5d
-			y: 2.0d
+			x: 6.6d
+			y: 11.54d
 		}
 		{
 			dependencies: ["0B00000000000105", "0B00000000000107", "0B0000000000010C"]
@@ -597,6 +667,7 @@
 			icon: {
 				id: "minecraft:cobblestone_wall"
 			}
+			hide_dependency_lines: true
 			id: "0B00000000000119"
 			rewards: [
 				{ id: "0B00000000000419", item: { count: 1, id: "minecolonies:blockhutbarracks" }, type: "item" }
@@ -605,7 +676,7 @@
 				{ id: "0B00000000000719", type: "xp", xp: 100 }
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "Quem conta casas"
 			tasks: [
 				{
@@ -626,9 +697,12 @@
 				}
 			]
 			title: "【Marco】 Muralhas"
-			x: 1.5d
-			y: 11.0d
+			x: 9.53d
+			y: 11.94d
 		}
+	]
+	subtitle: [
+		"A colônia nasce: Construtor, taverna, dez moradores e a primeira muralha."
 	]
 	title: "Era I — Pó"
 }

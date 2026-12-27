@@ -1,7 +1,8 @@
-titulo = "Iron's Spells"
-grupo = "pilares"
+titulo = "Iron's Spells — pergaminhos"
+dica = "Pergaminhos, livros de feitiço, bigorna arcana e o Rei Morto."
+grupo = "mana"
 icone = "irons_spellbooks:diamond_spell_book"
-ordem = 40
+ordem = 1
 prefixo = "49"
 era = 1
 laterais = "texto"
@@ -16,8 +17,6 @@ nome = "pergaminho"
 ramo = "Aprendiz"
 titulo = "Magia de segunda mão"
 sub = "Achado não é roubado, exceto quando é"
-forma = "gear"
-tamanho = 1.5
 icone = "irons_spellbooks:scroll"
 texto = [
   "O &bIron's Spells&r é a magia de quem vai na frente da tropa: bola de fogo, raio, escudo, cura. Ela começa com &bpergaminhos&r, que estão em baús pelo mundo e no bolso de magos.",
@@ -108,6 +107,7 @@ premios = ["xp 60", "item minecraft:chain 8"]
 nome = "torres"
 ramo = "Aprendiz"
 titulo = "Visita ao mago"
+icone = "minecraft:blaze_rod"
 sub = "Ele não estava esperando ninguém"
 texto = [
   "Há torres de &bPiromante&r em campos e florestas, torres de &bCriomante&r nas montanhas e nas terras geladas, e cabanas de &bApotecário&r nos pântanos.",
@@ -153,10 +153,9 @@ premios = ["xp 75", "item minecraft:gold_ingot 8"]
 [[q]]
 nome = "forja"
 ramo = "Ofício"
+papel = "marco"
 titulo = "Forja de Pergaminhos"
 sub = "Chega de garimpar baú"
-forma = "hexagon"
-tamanho = 1.5
 era = 2
 texto = [
   "Ardósia profunda polida, obsidiana chorona e um &bSigilo Arcano&r. Na forja, três coisas fazem um feitiço: &epapel&r, &etinta&r e um &efoco&r.",
@@ -222,10 +221,9 @@ premios = ["xp 125", "item minecraft:diamond 2", "bolsa"]
 [[q]]
 nome = "bigorna"
 ramo = "Ofício"
+papel = "marco"
 titulo = "Bigorna Arcana"
 sub = "Bater em papel até ele melhorar"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Ametista, um diamante, ardósia profunda, uma bigorna e uma &bPeça de Mestre&r. Um pergaminho mais a tinta do nível seguinte sobe um nível.",
   "",
@@ -320,10 +318,9 @@ premios = ["xp 100", "item minecraft:lantern 8"]
 [[q]]
 nome = "rei_morto"
 ramo = "Reis e almas"
+papel = "marco"
 titulo = "O Rei Morto"
 sub = "Longa morte ao rei"
-forma = "pentagon"
-tamanho = 1.75
 era = 2
 icone = "irons_spellbooks:necronomicon_spell_book"
 texto = [
@@ -340,10 +337,9 @@ premios = ["xp 250", "item minecraft:golden_apple 4", "dadiva"]
 [[q]]
 nome = "convocador"
 ramo = "Reis e almas"
+papel = "fim"
 titulo = "Um eco na Cidadela"
 sub = "Chame, e ele responde"
-forma = "pentagon"
-tamanho = 1.75
 era = 3
 icone = "irons_spellbooks:cinderous_soulcaller"
 texto = [

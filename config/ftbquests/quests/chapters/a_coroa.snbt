@@ -7,7 +7,30 @@
 		id: "soberania:coroa_de_ferro_e_mana"
 	}
 	id: "3F00000000000000"
-	order_index: 9
+	images: [
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.98d, x: 2.56d, y: 3.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.98d, x: 2.56d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_chamado.png", order: 2, rotation: 0.0d, width: 2.17d, x: 1.23d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 8.72d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.88d, x: 9.76d, y: 3.74d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.88d, x: 9.76d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_regalias_do_reino.png", order: 2, rotation: 0.0d, width: 3.92d, x: 7.51d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 16.33d, x: 7.0d, y: 10.01d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 16.33d, x: 7.0d, y: 8.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_regalias_de_ferro.png", order: 2, rotation: 0.0d, width: 4.0d, x: 2.01d, y: 8.23d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 14.68d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 12.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_regalias_de_mana.png", order: 2, rotation: 0.0d, width: 3.75d, x: 1.91d, y: 12.9d }
+		{ alpha: 80, color: 0, height: 4.98d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.18d, x: 11.35d, y: 14.68d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.18d, x: 11.35d, y: 12.9d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_regalias_dos_mundos.png", order: 2, rotation: 0.0d, width: 4.5d, x: 10.93d, y: 12.9d }
+		{ alpha: 80, color: 0, height: 9.42d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 11.84d, x: 5.08d, y: 21.25d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 11.84d, x: 5.08d, y: 17.57d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_ultima_prova.png", order: 2, rotation: 0.0d, width: 3.25d, x: 1.69d, y: 17.57d }
+		{ alpha: 80, color: 0, height: 9.42d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.02d, x: 12.28d, y: 21.25d }
+		{ alpha: 70, color: 16755200, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.02d, x: 12.28d, y: 17.57d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_coroacao.png", order: 2, rotation: 0.0d, width: 2.42d, x: 11.89d, y: 17.57d }
+	]
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -43,7 +66,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.8d
+			size: 1.5d
 			subtitle: "Uma coroa que ninguém pode te dar"
 			tasks: [
 				{
@@ -53,8 +76,8 @@
 				}
 			]
 			title: "&6Doze Regalias&r"
-			x: 14.25d
-			y: 2.0d
+			x: 2.56d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -93,8 +116,8 @@
 				}
 			]
 			title: "A Prefeitura no topo"
-			x: 0.0d
-			y: 2.5d
+			x: 7.96d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3F00000001002000"]
@@ -134,8 +157,8 @@
 				}
 			]
 			title: "A pedra do Palácio"
-			x: 0.0d
-			y: 4.0d
+			x: 7.96d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3F00000001003000"]
@@ -188,8 +211,8 @@
 				}
 			]
 			title: "O grande salão"
-			x: 0.0d
-			y: 5.5d
+			x: 7.96d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3F00000001004000"]
@@ -215,7 +238,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "A primeira pedra e a última"
 			tasks: [
 				{
@@ -225,8 +248,8 @@
 				}
 			]
 			title: "&6Regalia da Casa&r"
-			x: 0.0d
-			y: 7.25d
+			x: 7.96d
+			y: 6.42d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -259,8 +282,8 @@
 				}
 			]
 			title: "Cinquenta almas"
-			x: 1.5d
-			y: 5.5d
+			x: 9.76d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3F00000001006000"]
@@ -286,7 +309,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Setenta e cinco opiniões sobre o imposto"
 			tasks: [
 				{
@@ -297,8 +320,8 @@
 				}
 			]
 			title: "&6Regalia do Povo&r"
-			x: 1.5d
-			y: 7.25d
+			x: 9.76d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -331,8 +354,8 @@
 				}
 			]
 			title: "Quem segura a noite"
-			x: 3.0d
-			y: 5.5d
+			x: 11.56d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3F00000001008000"]
@@ -358,7 +381,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Trinta espadas e nenhuma sua"
 			tasks: [
 				{
@@ -369,8 +392,8 @@
 				}
 			]
 			title: "&6Regalia da Guarda&r"
-			x: 3.0d
-			y: 7.25d
+			x: 11.56d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -380,6 +403,7 @@
 				"Monte a base e ligue. Depois não olhe direto."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000100A000"
 			optional: true
 			rewards: [
@@ -394,6 +418,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O seguro não cobre"
 			tasks: [
 				{
@@ -403,8 +429,8 @@
 				}
 			]
 			title: "Uma estrela na garagem"
-			x: 5.0d
-			y: 5.5d
+			x: 1.75d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -414,6 +440,7 @@
 				"Longo, caro e digno de fotografia na parede do Palácio."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000100B000"
 			optional: true
 			rewards: [
@@ -428,6 +455,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Mesma ideia, outra papelada"
 			tasks: [
 				{
@@ -437,8 +466,8 @@
 				}
 			]
 			title: "A estrela escravizada"
-			x: 6.5d
-			y: 5.5d
+			x: 3.25d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -448,6 +477,7 @@
 				"Um reator inteiro usa dezenas de blocos. Quatro mostram que você chegou ao último degrau; o resto é paciência."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000100C000"
 			optional: true
 			rewards: [
@@ -462,6 +492,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Para quem prefere cristal a plasma"
 			tasks: [
 				{
@@ -472,8 +504,8 @@
 				}
 			]
 			title: "Luz sem estrela"
-			x: 8.0d
-			y: 5.5d
+			x: 4.75d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F0000000100A000" "3F0000000100B000" "3F0000000100C000"]
@@ -500,7 +532,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Ninguém mais acende vela"
 			tasks: [
 				{
@@ -512,8 +544,8 @@
 				}
 			]
 			title: "&6Regalia da Chama&r"
-			x: 6.5d
-			y: 7.25d
+			x: 3.25d
+			y: 11.09d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -523,6 +555,7 @@
 				"O primeiro Controlador custa um Coração do Reino. Os seguintes, não."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000100E000"
 			optional: true
 			rewards: [
@@ -537,6 +570,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Prateleira nenhuma, resposta para tudo"
 			tasks: [
 				{
@@ -551,8 +586,8 @@
 				}
 			]
 			title: "O armazém que responde"
-			x: 9.5d
-			y: 5.5d
+			x: 6.25d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -560,6 +595,7 @@
 				"Segundo caminho da memória: a &bControladora&r do Refined Storage e um autofabricador. Pede um Coração do Reino e devolve as suas noites."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000100F000"
 			optional: true
 			rewards: [
@@ -574,6 +610,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Menos canais, menos lágrimas"
 			tasks: [
 				{
@@ -588,8 +626,8 @@
 				}
 			]
 			title: "O armazém que obedece"
-			x: 11.0d
-			y: 5.5d
+			x: 7.75d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F0000000100E000" "3F0000000100F000"]
@@ -616,7 +654,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O reino sabe quantos parafusos tem"
 			tasks: [
 				{
@@ -628,8 +666,8 @@
 				}
 			]
 			title: "&6Regalia da Memória&r"
-			x: 10.25d
-			y: 7.25d
+			x: 7.0d
+			y: 11.09d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -637,6 +675,7 @@
 				"Primeiro caminho do braço: a &bMineradora Digital&r. Diga o que quer, e ela tira só isso, sem abrir cratera."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001011000"
 			optional: true
 			rewards: [
@@ -651,6 +690,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ela não reclama de poeira"
 			tasks: [
 				{
@@ -661,8 +702,8 @@
 				}
 			]
 			title: "A melhor amiga do buraco"
-			x: 12.5d
-			y: 5.5d
+			x: 9.25d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -670,6 +711,7 @@
 				"Segundo caminho do braço: a &bescavadeira&r. Nada de sutileza; ela desce até a rocha e volta com o chão no colo. Longe da vila, por favor."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001012000"
 			optional: true
 			rewards: [
@@ -684,6 +726,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Com placa e tudo"
 			tasks: [
 				{
@@ -693,8 +737,8 @@
 				}
 			]
 			title: "O buraco oficial"
-			x: 14.0d
-			y: 5.5d
+			x: 10.75d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -702,6 +746,7 @@
 				"Terceiro caminho do braço: a &bBase de Laser de Minério&r. Brocas em volta, lente no meio, e o metal aparece sem ninguém descer uma escada."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001013000"
 			optional: true
 			rewards: [
@@ -716,6 +761,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Minério sem mina"
 			tasks: [
 				{
@@ -725,8 +772,8 @@
 				}
 			]
 			title: "Luz que cava"
-			x: 15.5d
-			y: 5.5d
+			x: 12.25d
+			y: 9.44d
 		}
 		{
 			dependencies: ["3F00000001011000" "3F00000001012000" "3F00000001013000"]
@@ -753,7 +800,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O mineiro foi promovido"
 			tasks: [
 				{
@@ -765,8 +812,8 @@
 				}
 			]
 			title: "&6Regalia do Braço&r"
-			x: 14.0d
-			y: 7.25d
+			x: 10.75d
+			y: 11.09d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -774,6 +821,7 @@
 				"Primeiro caminho da página: o &bLivro de Feitiços de Arquimago&r. Leva um Coração do Reino e abre todos os glifos que sobraram."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001015000"
 			optional: true
 			rewards: [
@@ -788,6 +836,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O último da estante"
 			tasks: [
 				{
@@ -798,8 +848,8 @@
 				}
 			]
 			title: "O livro de Arquimago"
-			x: 17.5d
-			y: 5.5d
+			x: 1.0d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -807,6 +857,7 @@
 				"Segundo caminho da página: o &bLivro de Feitiços de Pele de Dragão&r, para quem lança magia de pergaminho. O couro vem do Fim, de alguém que ainda estava usando."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001016000"
 			optional: true
 			rewards: [
@@ -821,6 +872,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Não puxe pelo marcador"
 			tasks: [
 				{
@@ -830,8 +883,8 @@
 				}
 			]
 			title: "O livro que rosna"
-			x: 19.0d
-			y: 5.5d
+			x: 2.5d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F00000001015000" "3F00000001016000"]
@@ -858,7 +911,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O reino escreve os próprios livros"
 			tasks: [
 				{
@@ -870,8 +923,8 @@
 				}
 			]
 			title: "&6Regalia da Página&r"
-			x: 18.25d
-			y: 7.25d
+			x: 1.75d
+			y: 15.76d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -879,6 +932,7 @@
 				"Primeiro caminho do rito: chame um &bMarid desvinculado&r pelo Occultism e sobreviva à visita. A &bEssência&r é o que ele deixa quando vai embora contrariado."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001018000"
 			optional: true
 			rewards: [
@@ -893,6 +947,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Sirva algo gelado"
 			tasks: [
 				{
@@ -902,8 +958,8 @@
 				}
 			]
 			title: "O convidado das águas"
-			x: 20.5d
-			y: 5.5d
+			x: 4.0d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -911,6 +967,7 @@
 				"Segundo caminho do rito: o &bOrbe Senhor da Vida&r, do Neo Vitae. Vem de um altar de sangue grande e de uma relação madura com agulhas."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F00000001019000"
 			optional: true
 			rewards: [
@@ -925,6 +982,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Doação mensal, sem lanche"
 			tasks: [
 				{
@@ -935,8 +994,8 @@
 				}
 			]
 			title: "O orbe do Senhor"
-			x: 22.0d
-			y: 5.5d
+			x: 5.5d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F00000001018000" "3F00000001019000"]
@@ -963,7 +1022,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "As velas foram caras"
 			tasks: [
 				{
@@ -975,15 +1034,15 @@
 				}
 			]
 			title: "&6Regalia do Rito&r"
-			x: 21.25d
-			y: 7.25d
+			x: 4.75d
+			y: 15.76d
 		}
 		{
 			dependencies: ["3F00000001001000"]
 			description: [
 				"&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz."
 				""
-				"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos."
+				"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e ovo&r, na parte Evolução, ensina os dois caminhos."
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -1003,7 +1062,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Você, só que de verdade"
 			tasks: [
 				{
@@ -1014,8 +1073,8 @@
 				}
 			]
 			title: "&6Regalia da Alma&r"
-			x: 23.5d
-			y: 7.25d
+			x: 7.15d
+			y: 14.26d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -1048,8 +1107,8 @@
 				}
 			]
 			title: "Um passo pequeno"
-			x: 25.5d
-			y: 5.5d
+			x: 9.85d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F0000000101C000"]
@@ -1075,7 +1134,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Bandeira em chão vermelho"
 			tasks: [
 				{
@@ -1086,8 +1145,8 @@
 				}
 			]
 			title: "&6Regalia do Céu&r"
-			x: 25.5d
-			y: 7.25d
+			x: 9.85d
+			y: 15.76d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -1095,6 +1154,7 @@
 				"Primeiro caminho da asa: o &bvínculo verdadeiro&r com um dragão inteligente. Não se força; se convive. O capítulo Dragões acompanha você."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000101E000"
 			optional: true
 			rewards: [
@@ -1109,6 +1169,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Ele escolheu ficar"
 			tasks: [
 				{
@@ -1119,8 +1181,8 @@
 				}
 			]
 			title: "Confiança"
-			x: 27.0d
-			y: 5.5d
+			x: 11.5d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F00000001001000"]
@@ -1128,6 +1190,7 @@
 				"Segundo caminho da asa: vença uma &bfera de guerra&r, daquelas que queimam aldeia por esporte, e faça &baço de dragão&r com o sangue dela."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "3F0000000101F000"
 			optional: true
 			rewards: [
@@ -1142,6 +1205,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Este não quis amizade"
 			tasks: [
 				{
@@ -1152,8 +1217,8 @@
 				}
 			]
 			title: "O outro tipo de conversa"
-			x: 28.5d
-			y: 5.5d
+			x: 13.0d
+			y: 14.11d
 		}
 		{
 			dependencies: ["3F0000000101E000" "3F0000000101F000"]
@@ -1178,7 +1243,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "A sombra no chão agora é sua"
 			tasks: [
 				{
@@ -1196,8 +1261,8 @@
 				}
 			]
 			title: "&6Regalia da Asa&r"
-			x: 27.75d
-			y: 7.25d
+			x: 12.25d
+			y: 15.76d
 		}
 		{
 			dependencies: ["3F00000001005000" "3F00000001007000" "3F00000001009000" "3F0000000100D000" "3F00000001010000" "3F00000001014000" "3F00000001017000" "3F0000000101A000" "3F0000000101B000" "3F0000000101D000" "3F00000001020000"]
@@ -1230,8 +1295,6 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
 			subtitle: "Chegou a carta. Estava queimada."
 			tasks: [
 				{
@@ -1241,13 +1304,13 @@
 				}
 			]
 			title: "O Conselho dos Senhores"
-			x: 14.25d
-			y: 10.0d
+			x: 5.08d
+			y: 18.78d
 		}
 		{
 			dependencies: ["3F00000001021000"]
 			description: [
-				"A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa."
+				"A que dorme em caverna e acorda voando. O capítulo Grandes caçadas II conta como despertá-la, e por que não perto de casa."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -1276,8 +1339,8 @@
 				}
 			]
 			title: "Charybdis"
-			x: 10.5d
-			y: 12.0d
+			x: 1.33d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001021000"]
@@ -1311,8 +1374,8 @@
 				}
 			]
 			title: "Carrion"
-			x: 12.0d
-			y: 12.0d
+			x: 2.83d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001021000"]
@@ -1346,8 +1409,8 @@
 				}
 			]
 			title: "Ignis"
-			x: 13.5d
-			y: 12.0d
+			x: 4.33d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001021000"]
@@ -1381,8 +1444,8 @@
 				}
 			]
 			title: "O Leviatã"
-			x: 15.0d
-			y: 12.0d
+			x: 5.83d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001021000"]
@@ -1416,8 +1479,8 @@
 				}
 			]
 			title: "Scylla"
-			x: 16.5d
-			y: 12.0d
+			x: 7.33d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001021000"]
@@ -1451,8 +1514,8 @@
 				}
 			]
 			title: "Os três do Crepúsculo"
-			x: 18.0d
-			y: 12.0d
+			x: 8.82d
+			y: 20.38d
 		}
 		{
 			dependencies: ["3F00000001022000" "3F00000001023000" "3F00000001024000" "3F00000001025000" "3F00000001026000" "3F00000001027000"]
@@ -1485,7 +1548,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.6d
+			size: 1.3d
 			subtitle: "Três cadeiras vazias no Conselho"
 			tasks: [
 				{
@@ -1495,8 +1558,8 @@
 				}
 			]
 			title: "&6Regalia da Batalha&r"
-			x: 14.25d
-			y: 14.0d
+			x: 5.08d
+			y: 22.03d
 		}
 		{
 			dependencies: ["3F00000001028000"]
@@ -1531,8 +1594,8 @@
 				}
 			]
 			title: "A armação"
-			x: 14.25d
-			y: 16.0d
+			x: 12.28d
+			y: 18.78d
 		}
 		{
 			dependencies: ["3F00000001029000"]
@@ -1565,7 +1628,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.2d
+			size: 1.8d
 			subtitle: "Pesa exatamente o que custou"
 			tasks: [
 				{
@@ -1575,8 +1638,8 @@
 				}
 			]
 			title: "&6A Coroa de Ferro e Mana&r"
-			x: 14.25d
-			y: 18.25d
+			x: 12.28d
+			y: 20.68d
 		}
 		{
 			dependencies: ["3F0000000102A000"]
@@ -1610,7 +1673,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.8d
+			size: 1.3d
 			subtitle: "De pé. Todos."
 			tasks: [
 				{
@@ -1634,8 +1697,8 @@
 				}
 			]
 			title: "&6A coroação&r"
-			x: 14.25d
-			y: 20.75d
+			x: 12.28d
+			y: 22.73d
 		}
 		{
 			dependencies: ["3F0000000102B000"]
@@ -1644,6 +1707,9 @@
 				""
 				"O mundo continua grande, e agora tem um rei que sabe disso. Obrigado por ter construído alguma coisa aqui."
 			]
+			icon: {
+				id: "minecraft:clock"
+			}
 			id: "3F0000000102C000"
 			rewards: [
 				{
@@ -1666,9 +1732,12 @@
 				}
 			]
 			title: "O dia seguinte"
-			x: 14.25d
-			y: 22.5d
+			x: 12.28d
+			y: 24.38d
 		}
 	]
-	title: "A Coroa"
+	subtitle: [
+		"Doze Regalias, uma Coroa. Comece quando a Porta da Era II se abrir."
+	]
+	title: "A Coroa — o objetivo final"
 }

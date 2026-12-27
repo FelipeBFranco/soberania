@@ -1,7 +1,8 @@
-titulo = "Sangue e sombra"
-grupo = "pilares"
+titulo = "Sangue e sombra — Neo Vitae"
+dica = "Neo Vitae e EvilCraft: altar, runas, rituais e gemas sombrias."
+grupo = "mana"
 icone = "neovitae:ara_vitae"
-ordem = 42
+ordem = 4
 prefixo = "4B"
 era = 2
 laterais = "texto"
@@ -16,8 +17,6 @@ nome = "altar"
 ramo = "Altar da Vida"
 titulo = "Altar da Vida"
 sub = "A magia que cobra à vista"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "Outras escolas gastam mana. O &bNeo Vitae&r gasta você. O &bAltar da Vida&r é uma bacia de ardósia profunda, ouro e uma fornalha, e transforma sangue em &bEssência da Vida&r (EV).",
   "",
@@ -32,10 +31,9 @@ premios = ["xp 50", "item minecraft:cooked_beef 16"]
 [[q]]
 nome = "orbe"
 ramo = "Altar da Vida"
+papel = "marco"
 titulo = "O primeiro corte"
 sub = "Um diamante e um pouco de tontura"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Ponha um &ediamante&r no altar vazio e fique por perto. Sem essência guardada, ele puxa o que falta de quem estiver ao lado sem um orbe. Dói, mas não mata.",
   "",
@@ -85,10 +83,9 @@ premios = ["xp 50", "item minecraft:deepslate 32"]
 [[q]]
 nome = "runas"
 ramo = "Altar da Vida"
+papel = "marco"
 titulo = "Oito runas em roda"
 sub = "Altar de nível 1"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Oito &bRunas Vazias&r em anel em volta do altar e ele sobe para o &6nível 1&r. Cada runa leva ardósia profunda, uma Tábula Rasa e o orbe, que volta para a sua mão.",
   "",
@@ -155,10 +152,9 @@ premios = ["xp 75", "item minecraft:obsidian 16"]
 [[q]]
 nome = "nivel_dois"
 ramo = "Altar da Vida"
+papel = "marco"
 titulo = "Orbe Feiticeiro"
 sub = "O anel de fora"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "O &6nível 2&r pede um segundo anel de runas, mais largo e um bloco abaixo do primeiro, com pilares nos cantos. O guia do mod mostra o desenho e aponta o que falta.",
   "",
@@ -258,10 +254,9 @@ premios = ["xp 60", "item minecraft:iron_ingot 16"]
 [[q]]
 nome = "forja_do_inferno"
 ramo = "Espírito"
+papel = "marco"
 titulo = "Forja do Fogo do Inferno"
 sub = "O ferreiro pediu demissão"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "A &bForja do Fogo do Inferno&r é o segundo pilar da escola. Leva ferro, ardósia profunda e uma Tábula Rasa.",
   "",
@@ -356,10 +351,9 @@ premios = ["xp 100", "item minecraft:diamond 2"]
 [[q]]
 nome = "primeiro_ritual"
 ramo = "Rituais"
+papel = "marco"
 titulo = "O círculo acorda"
 sub = "Primeiro ritual"
-forma = "gear"
-tamanho = 1.5
 icone = "neovitae:master_ritual_stone"
 texto = [
   "Escolha um ritual no Adivinhador, monte em volta da Pedra Mestra e bata nela com o &bCristal de Ativação&r. Se a Alma tiver essência para pagar a partida, o círculo acorda e fica trabalhando.",
@@ -379,10 +373,9 @@ premios = ["xp 150", "item tensura:medium_quality_magic_crystal 2", "dadiva"]
 [[q]]
 nome = "gema_sombria"
 ramo = "Gemas sombrias"
+papel = "marco"
 titulo = "Gema Sombria"
 sub = "Brilha pouco e observa muito"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "O &bEvilCraft&r começa numa pedra. O &bMinério Sombrio&r aparece mais ou menos onde aparece redstone, e pede picareta de ferro ou melhor.",
   "",
@@ -478,10 +471,9 @@ premios = ["xp 75", "item minecraft:flint_and_steel"]
 [[q]]
 nome = "infusor"
 ramo = "Gemas sombrias"
+papel = "marco"
 titulo = "Infusor de Sangue"
 sub = "Mergulhe e espere"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Oito fragmentos em volta de uma Gema de Poder fazem o &bNúcleo de Infusão&r. Com pedregulho e um &bSigilo Arcano&r, ele vira o &bInfusor de Sangue&r.",
   "",
@@ -548,7 +540,6 @@ ramo = "Gemas sombrias"
 titulo = "Confinamento Eterno"
 sub = "Despejo ao contrário"
 opcional = true
-forma = "diamond"
 texto = [
   "Mire um espírito com o &bFoco da Vingança&r até ele congelar e deixe uma &bCaixa de Confinamento Eterno&r aberta por perto. Ela puxa e fecha.",
   "",

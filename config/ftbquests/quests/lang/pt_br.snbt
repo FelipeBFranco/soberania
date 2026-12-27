@@ -1,66 +1,222 @@
 {
 	file.0000000000000001.title: "&6&lSoberania: Ferro e Mana"
+	chapter.0A00000000000100.chapter_subtitle: [
+		"Os primeiros dias: raça, abrigo, o primeiro súdito e a primeira casa. Comece por aqui."
+	]
 	chapter.0A00000000000100.title: "Era 0 — Despertar"
+	chapter.0A00000000000200.chapter_subtitle: [
+		"A colônia nasce: Construtor, taverna, dez moradores e a primeira muralha."
+	]
 	chapter.0A00000000000200.title: "Era I — Pó"
-	chapter.0A00000000000900.title: "A Grande Sábia"
+	chapter.0A00000000000900.chapter_subtitle: [
+		"Só para quem tem a habilidade única Grande Sábio: o console, a leitura e a conversa por voz."
+	]
+	chapter.0A00000000000900.title: "A Grande Sábia — a voz"
+	chapter.0C00000000000000.chapter_subtitle: [
+		"O reino vira fábrica. Seis metas, na ordem que você quiser, abrem a Porta."
+	]
 	chapter.0C00000000000000.title: "Era II — Ferro"
-	chapter.2000000000000000.title: "Create"
-	chapter.2100000000000000.title: "Ars Nouveau"
-	chapter.2200000000000000.title: "Armazém e logística"
-	chapter.2300000000000000.title: "Manual do reencarnado"
-	chapter.2400000000000000.title: "Ofícios da colônia"
-	chapter.2500000000000000.title: "Dragões"
-	chapter.2600000000000000.title: "A Capital"
-	chapter.3000000000000000.title: "Caça e Rank"
-	chapter.3100000000000000.title: "Nomes e Súditos"
-	chapter.3200000000000000.title: "O Caminho da Raça"
-	chapter.3300000000000000.title: "Como Funciona"
-	chapter.3400000000000000.title: "Forja Mágica"
-	chapter.3500000000000000.title: "A Guilda"
-	chapter.3600000000000000.title: "Escola de Habilidades"
-	chapter.3700000000000000.title: "Espíritos e Labirinto"
-	chapter.3800000000000000.title: "Grandes Caçadas I"
-	chapter.3900000000000000.title: "Semente e Ovo"
-	chapter.3A00000000000000.title: "Inferno e Grandes Caçadas II"
-	chapter.3B00000000000000.title: "Soberano"
-	chapter.3C00000000000000.title: "Outras Vidas"
-	chapter.3F00000000000000.title: "A Coroa"
+	chapter.2000000000000000.chapter_subtitle: [
+		"Rodas, esteiras, latão e ferrovia. A primeira fábrica do reino."
+	]
+	chapter.2000000000000000.title: "Create — engrenagens e trens"
+	chapter.2100000000000000.chapter_subtitle: [
+		"Monte os seus feitiços, encha as jarras de Fonte e ponha ajudantes para trabalhar."
+	]
+	chapter.2100000000000000.title: "Ars Nouveau — feitiços e Fonte"
+	chapter.2200000000000000.chapter_subtitle: [
+		"Mochila, gavetas, terminal, canos e roteadores. Serve desde o primeiro dia."
+	]
+	chapter.2200000000000000.title: "Armazém — baús, canos e redes"
+	chapter.2300000000000000.chapter_subtitle: [
+		"Como ler este livro, as teclas, as receitas e o que fazer quando algo dá errado."
+	]
+	chapter.2300000000000000.title: "Manual do reencarnado — ajuda"
+	chapter.2400000000000000.chapter_subtitle: [
+		"Fundar a colônia, erguer cada prédio e destravar o Construtor."
+	]
+	chapter.2400000000000000.title: "Ofícios — MineColonies"
+	chapter.2500000000000000.chapter_subtitle: [
+		"Do primeiro avistamento ao voo. Tudo opcional."
+	]
+	chapter.2500000000000000.title: "Dragões — achar e montar"
+	chapter.2600000000000000.chapter_subtitle: [
+		"A cidade onde tudo começa, a corte de Nero e os serviços do Imperador."
+	]
+	chapter.2600000000000000.title: "A Capital — Nero e a cidade"
+	chapter.3000000000000000.chapter_subtitle: [
+		"O que caçar em cada degrau, do primeiro abate ao Rank A."
+	]
+	chapter.3000000000000000.title: "Caça e rank — juntar EP"
+	chapter.3100000000000000.chapter_subtitle: [
+		"Nomear monstros, criar um séquito e levar gente para a colônia."
+	]
+	chapter.3100000000000000.title: "Nomes e súditos — seu séquito"
+	chapter.3200000000000000.chapter_subtitle: [
+		"As raças do Tensura e como cada uma evolui. O resto do caminho só aparece na sua."
+	]
+	chapter.3200000000000000.title: "O caminho da raça — evoluir"
+	chapter.3300000000000000.chapter_subtitle: [
+		"As regras do Tensura que o jogo não explica: rank, cristais, resistências e súditos."
+	]
+	chapter.3300000000000000.title: "Como funciona — EP e rank"
+	chapter.3400000000000000.chapter_subtitle: [
+		"Magipedra, armas que crescem com você e o Motor Mágico."
+	]
+	chapter.3400000000000000.title: "Forja mágica — Tensura"
+	chapter.3500000000000000.chapter_subtitle: [
+		"Contratos da guilda de aventureiros e encomendas dos anões. Rende moeda."
+	]
+	chapter.3500000000000000.title: "A guilda — contratos e anões"
+	chapter.3600000000000000.chapter_subtitle: [
+		"Magia do Tensura, treino do corpo e como dominar uma habilidade."
+	]
+	chapter.3600000000000000.title: "Escola de habilidades — magia"
+	chapter.3700000000000000.chapter_subtitle: [
+		"A Floresta Anciã, os espíritos e o Colosso Elemental."
+	]
+	chapter.3700000000000000.title: "Espíritos e labirinto — Tensura"
+	chapter.3800000000000000.chapter_subtitle: [
+		"Slime Supermassivo, Orc do Desastre, Shizu e Ifrit."
+	]
+	chapter.3800000000000000.title: "Grandes caçadas I — até o Ifrit"
+	chapter.3900000000000000.chapter_subtitle: [
+		"De Especial A a Verdadeiro Lorde Demônio ou Verdadeiro Herói."
+	]
+	chapter.3900000000000000.title: "Semente e ovo — o despertar"
+	chapter.3A00000000000000.chapter_subtitle: [
+		"O Portão do Inferno, os demônios e os nomes que pesam: Carrion, Hinata, Gazel e Charybdis."
+	]
+	chapter.3A00000000000000.title: "Grandes caçadas II — o Inferno"
+	chapter.3B00000000000000.chapter_subtitle: [
+		"O fim da estrada do Tensura: Especial S, Metal Divino e o trono."
+	]
+	chapter.3B00000000000000.title: "Soberano — o último degrau"
+	chapter.3C00000000000000.chapter_subtitle: [
+		"As outras 28 raças: anjo, fada, máquina, raposa. Tudo opcional."
+	]
+	chapter.3C00000000000000.title: "Outras vidas — mais raças"
+	chapter.3F00000000000000.chapter_subtitle: [
+		"Doze Regalias, uma Coroa. Comece quando a Porta da Era II se abrir."
+	]
+	chapter.3F00000000000000.title: "A Coroa — o objetivo final"
+	chapter.4000000000000000.chapter_subtitle: [
+		"Magia de gente grande, mundos distantes e o seu despertar."
+	]
 	chapter.4000000000000000.title: "Era III — Mana"
+	chapter.4100000000000000.chapter_subtitle: [
+		"Reator, foguete, cem moradores. O último trecho antes da Coroa."
+	]
 	chapter.4100000000000000.title: "Era IV — Soberania"
-	chapter.4200000000000000.title: "Energia do reino"
-	chapter.4300000000000000.title: "Engenharia pesada"
-	chapter.4400000000000000.title: "Mekanism"
-	chapter.4500000000000000.title: "Ender IO"
-	chapter.4600000000000000.title: "Industrial Foregoing"
-	chapter.4700000000000000.title: "PneumaticCraft"
-	chapter.4800000000000000.title: "Oritech"
-	chapter.4900000000000000.title: "Iron's Spells"
-	chapter.4A00000000000000.title: "Occultism"
-	chapter.4B00000000000000.title: "Sangue e sombra"
-	chapter.4C00000000000000.title: "Natureza e bruxaria"
-	chapter.4D00000000000000.title: "Alquimia e arcanos"
-	chapter.4E00000000000000.title: "Ferramentas e forja"
-	chapter.4F00000000000000.title: "Campo e cozinha"
-	chapter.5000000000000000.title: "Guerra e muralhas"
-	chapter.5100000000000000.title: "Apotheosis"
-	chapter.5200000000000000.title: "Relíquias"
-	chapter.5300000000000000.title: "Ruínas da superfície"
-	chapter.5400000000000000.title: "Floresta do Crepúsculo"
-	chapter.5500000000000000.title: "Aether"
-	chapter.5600000000000000.title: "Undergarden"
-	chapter.5700000000000000.title: "Companheiros"
-	chapter.5800000000000000.title: "Nações e Reinos"
-	chapter.5900000000000000.title: "Poderes Raros"
-	chapter_group.0A000000000000E1.title: "Eras"
-	chapter_group.0A000000000000E2.title: "Pilares"
-	chapter_group.0A000000000000E3.title: "Ajuda"
-	chapter_group.0A000000000000E4.title: "Evolução"
+	chapter.4200000000000000.chapter_subtitle: [
+		"Geradores, baterias, rede sem fio e o primeiro reator."
+	]
+	chapter.4200000000000000.title: "Energia — Powah e Flux"
+	chapter.4300000000000000.chapter_subtitle: [
+		"Immersive Engineering, Railcraft e Steve's Carts: máquinas grandes e ferrovia."
+	]
+	chapter.4300000000000000.title: "Engenharia pesada — Immersive"
+	chapter.4400000000000000.chapter_subtitle: [
+		"Multiplicar minério, ligas, teletransporte, fissão e MekaSuit."
+	]
+	chapter.4400000000000000.title: "Mekanism — minério e átomo"
+	chapter.4500000000000000.chapter_subtitle: [
+		"Ligas, condutores num bloco só, viagem e geradores de monstro."
+	]
+	chapter.4500000000000000.title: "Ender IO — ligas e almas"
+	chapter.4600000000000000.chapter_subtitle: [
+		"Látex, plástico, lavoura e rebanho sem as mãos."
+	]
+	chapter.4600000000000000.title: "Industrial Foregoing — fazenda"
+	chapter.4700000000000000.chapter_subtitle: [
+		"Ar comprimido, petróleo, circuitos e drones programáveis."
+	]
+	chapter.4700000000000000.title: "PneumaticCraft — ar e drones"
+	chapter.4800000000000000.chapter_subtitle: [
+		"Máquinas de laser, exotraje, melhorias no corpo e acelerador."
+	]
+	chapter.4800000000000000.title: "Oritech — lasers e aumentos"
+	chapter.4900000000000000.chapter_subtitle: [
+		"Pergaminhos, livros de feitiço, bigorna arcana e o Rei Morto."
+	]
+	chapter.4900000000000000.title: "Iron's Spells — pergaminhos"
+	chapter.4A00000000000000.chapter_subtitle: [
+		"Rituais que chamam espíritos para trabalhar, minerar e guardar itens."
+	]
+	chapter.4A00000000000000.title: "Occultism — espíritos"
+	chapter.4B00000000000000.chapter_subtitle: [
+		"Neo Vitae e EvilCraft: altar, runas, rituais e gemas sombrias."
+	]
+	chapter.4B00000000000000.title: "Sangue e sombra — Neo Vitae"
+	chapter.4C00000000000000.chapter_subtitle: [
+		"Hexerei, Nature's Aura e Roots: caldeirão, vassoura e aura."
+	]
+	chapter.4C00000000000000.title: "Natureza e bruxaria — Hexerei"
+	chapter.4D00000000000000.chapter_subtitle: [
+		"Theurgy, Forbidden & Arcanus e Mahou Tsukai: transformar uma coisa em outra."
+	]
+	chapter.4D00000000000000.title: "Alquimia e arcanos — Theurgy"
+	chapter.4E00000000000000.chapter_subtitle: [
+		"Ferramentas do seu jeito, ligas, fundição e ajuda para construir."
+	]
+	chapter.4E00000000000000.title: "Ferramentas — Silent Gear"
+	chapter.4F00000000000000.chapter_subtitle: [
+		"Farmer's Delight, vasos, pesca e cozinha para alimentar a colônia."
+	]
+	chapter.4F00000000000000.title: "Campo e cozinha — comida"
+	chapter.5000000000000000.chapter_subtitle: [
+		"Tropa, trancas, campo de força e campanha para proteger o reino."
+	]
+	chapter.5000000000000000.title: "Guerra e muralhas — defesa"
+	chapter.5100000000000000.chapter_subtitle: [
+		"Saque com afixo, gemas, Níveis de Mundo e encantamento até o nível 100."
+	]
+	chapter.5100000000000000.title: "Apotheosis — encantamentos"
+	chapter.5200000000000000.chapter_subtitle: [
+		"Artefatos de baú, relíquias que sobem de nível e corações extras."
+	]
+	chapter.5200000000000000.title: "Relíquias — artefatos"
+	chapter.5300000000000000.chapter_subtitle: [
+		"O que há para explorar sem sair deste mundo, da catacumba à fortaleza."
+	]
+	chapter.5300000000000000.title: "Ruínas — masmorras e tumbas"
+	chapter.5400000000000000.chapter_subtitle: [
+		"A Floresta do Crepúsculo e os chefes dela, na ordem certa."
+	]
+	chapter.5400000000000000.title: "Crepúsculo — Twilight Forest"
+	chapter.5500000000000000.chapter_subtitle: [
+		"Ilhas flutuantes, moas e três masmorras."
+	]
+	chapter.5500000000000000.title: "Aether — ilhas no céu"
+	chapter.5600000000000000.chapter_subtitle: [
+		"O mundo debaixo do mundo: metais novos e Corredores Esquecidos."
+	]
+	chapter.5600000000000000.title: "Undergarden — jardim de baixo"
+	chapter.5700000000000000.chapter_subtitle: [
+		"Bichos para domar, montar e levar junto. E o Okami, no templo do céu."
+	]
+	chapter.5700000000000000.title: "Companheiros — bichos amigos"
+	chapter.5800000000000000.chapter_subtitle: [
+		"Emissários, comércio, ultimatos e guerra com as nações vizinhas."
+	]
+	chapter.5800000000000000.title: "Nações e reinos — diplomacia"
+	chapter.5900000000000000.chapter_subtitle: [
+		"A Adaptabilidade, com a Roda do Dharma, e o Domador das Sombras. Tudo opcional."
+	]
+	chapter.5900000000000000.title: "Poderes raros — roda e sombras"
+	chapter_group.0A000000000000E1.title: "&6Eras — a história&r"
+	chapter_group.0A000000000000E3.title: "&eComece aqui&r"
+	chapter_group.0A000000000000E4.title: "&aEvolução — o seu poder&r"
+	chapter_group.0A000000000000E5.title: "&cReino — a sua colônia&r"
+	chapter_group.0A000000000000E6.title: "&fFerro — máquinas e forja&r"
+	chapter_group.0A000000000000E7.title: "&dMana — magia&r"
+	chapter_group.0A000000000000E8.title: "&bMundo — lugares e bichos&r"
 	quest.0A00000000000101.quest_desc: [
 		"Você morreu. Nada pessoal: acontece com todo mundo, só que com você aconteceu primeiro. E agora acordou aqui, num corpo que não escolheu, num mundo em que tudo tem Magicules, até a pedra."
 		""
 		"Este livro é o seu mapa. Ele está dividido em &eEras&r: cada uma termina numa &6Porta&r, uma missão grande que abre a próxima. A Era 0 termina quando você tiver um súdito, dois mil pontos de existência e um lugar para chamar de casa."
 		""
-		"Os ramos &e[Reino]&r, &e[Ferro]&r, &e[Mana]&r e &e[Mundo]&r são as quatro coisas que este pack é. Comece por onde der vontade: as missões marcadas como &e(opcional)&r dão recompensa, mas não trancam nada."
+		"Os quadros &cReino&r, &fFerro&r, &dMana&r e &bMundo&r são as quatro coisas que este pack é. Comece por onde der vontade: as missões marcadas como &e(opcional)&r dão recompensa, mas não trancam nada."
 		""
 		"Dentro desta mochila tem pão, tochas e uma Pedra de Teletransporte. É pouco. Era para ser."
 	]
@@ -523,7 +679,7 @@
 	quest.0C00000001003000.quest_desc: [
 		"Existem muitas famílias de máquina neste mundo, e cada uma resolve quase tudo do seu jeito. Você não precisa de todas. Precisa de &eduas&r que se completem."
 		""
-		"Entre em duas das cinco famílias do ramo Fábrica. Esta quest abre quando a segunda estiver de pé."
+		"Entre em duas das cinco famílias do quadro Fábrica. Esta quest abre quando a segunda estiver de pé."
 	]
 	quest.0C00000001003000.quest_subtitle: "Fábrica é teimosia com telhado"
 	quest.0C00000001003000.title: "【Marco】 Duas famílias"
@@ -544,7 +700,7 @@
 	quest.0C00000001005000.quest_subtitle: "O ferro abre a porta. Isto abre a outra"
 	quest.0C00000001005000.title: "【Marco】 Sigilo Arcano"
 	quest.0C00000001006000.quest_desc: [
-		"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do ramo &bAlém&r e volte com história."
+		"Um rei que só conhece o próprio quintal governa um quintal. Pise em &euma das terras&r do quadro &bAlém&r e volte com história."
 	]
 	quest.0C00000001006000.quest_subtitle: "O reino tem fronteira. Você, não"
 	quest.0C00000001006000.title: "【Marco】 Outro céu"
@@ -558,14 +714,14 @@
 	quest.0C00000001007000.quest_subtitle: "Agora com sala de espera"
 	quest.0C00000001007000.title: "【Marco】 Prefeitura 4"
 	quest.0C00000001008000.quest_desc: [
-		"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do ramo Caçada e pendure os troféus onde visita possa ver."
+		"Reino que cresce esbarra em quem já estava aqui. Derrote &edois chefes&r do quadro Caçada e pendure os troféus onde visita possa ver."
 	]
 	quest.0C00000001008000.quest_subtitle: "O bairro ficou mais calmo"
 	quest.0C00000001008000.title: "【Marco】 Dois a menos"
 	quest.0C00000001009000.quest_desc: [
 		"Energia, fábrica, magia, muralha e troféu. O que era vila agora aparece em mapa, e mapa cai em mão errada."
 		""
-		"Feche as seis metas, cada uma no pé do seu ramo, e a &6Era III: Mana&r se abre:"
+		"Feche as seis metas, cada uma no fim do seu quadro, e a &6Era III: Mana&r se abre:"
 		"- duas famílias de máquinas e uma fonte de energia"
 		"- o &bSigilo Arcano&r e a &bPrefeitura 4&r"
 		"- um pé em outra dimensão e dois chefes no chão"
@@ -782,7 +938,7 @@
 	quest.2000000001001000.quest_desc: [
 		"No Create nada funciona com botão: funciona com &bgiro&r. Uma coisa gira, um &bEixo&r leva o giro em linha reta, uma &bEngrenagem&r passa o giro para a engrenagem do lado, e a máquina da ponta trabalha."
 		""
-		"Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os ramos ao lado podem ser feitos na ordem que você quiser."
+		"Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os quadros ao lado podem ser feitos na ordem que você quiser."
 		""
 		"&7Dica: passe o mouse sobre qualquer peça do Create e segure W. Abre uma animação que mostra como usar. Quando este livro não bastar, ela basta.&r"
 	]
@@ -802,7 +958,7 @@
 		""
 		"Encadeie pares e você escolhe a velocidade que quiser. Para virar a esquina sem ocupar meia parede, faça também uma &bCaixa de Transmissão&r: ela leva o giro para os quatro lados."
 		""
-		"&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o ramo de força.&r"
+		"&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o quadro Força e estresse.&r"
 	]
 	quest.2000000001003000.quest_subtitle: "Velocidade se fabrica"
 	quest.2000000001003000.title: "Grande gira pequena"
@@ -974,7 +1130,7 @@
 		""
 		"Junte 16 de &bferro&r, 8 de &bcobre&r e 4 de &bouro&r. O reino também lucra: a Peça de Mestre feita à mão leva chapa de ferro."
 		""
-		"&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o ramo de força antes de culpar a prensa.&r"
+		"&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o quadro Força e estresse antes de culpar a prensa.&r"
 	]
 	quest.2000000001015000.quest_subtitle: "Baque, baque, baque"
 	quest.2000000001015000.title: "Chapas aos montes"
@@ -1050,7 +1206,7 @@
 		""
 		"&7Veja antes: Bica.&r"
 		""
-		"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r"
+		"&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este quadro ensinou.&r"
 	]
 	quest.200000000101D000.quest_subtitle: "Receita de família"
 	quest.200000000101D000.title: "Bolo de Blaze"
@@ -1142,7 +1298,7 @@
 	quest.2000000001027000.quest_desc: [
 		"&bTanques de Fluidos&r encostados viram um tanque só: base de até 3 por 3 e 32 blocos de altura. Cano entra e sai por qualquer lado."
 		""
-		"Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no ramo de força."
+		"Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no quadro Força e estresse."
 		""
 		"&7Dica: balde não funciona no tanque. Para encher à mão, despeje num Dreno de Itens e deixe a bomba levar.&r"
 	]
@@ -1254,7 +1410,7 @@
 	quest.2000000001033000.quest_desc: [
 		"Trem pesa. Triture &eobsidiana&r nas Rodas Moedoras, encha o pó de lava na Bica e prense duas vezes, nesta ordem. É uma montagem em sequência que dispensa implantador."
 		""
-		"Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste ramo."
+		"Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste quadro."
 		""
 		"&7Dica: a bica gasta meio balde de lava de cada vez. Um tanque cheio ao lado evita a viagem.&r"
 	]
@@ -1457,7 +1613,7 @@
 	quest.2000000001048000.quest_desc: [
 		"Leve a ponta de uma esteira até o &bArmazém&r e termine-a com um funil virado para uma das &ePrateleiras&r. O que a sua máquina fizer cai no estoque da colônia, e os Entregadores levam a quem pediu."
 		""
-		"&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste ramo é só escolher o que vai passar nessa esteira."
+		"&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste quadro é só escolher o que vai passar nessa esteira."
 		""
 		"&7Dica: não quebre nem mude de lugar as prateleiras do prédio, ou os Entregadores deixam de enxergá-las. E ponha um filtro: Armazém cheio de pedregulho não atende ninguém.&r"
 	]
@@ -1530,7 +1686,7 @@
 	quest.200000000104F000.quest_desc: [
 		"Pão, pedra, madeira, armas, Peças de Mestre: cada linha que você ligou é um pedido que nunca mais vai chegar à sua mesa."
 		""
-		"Complete pelo menos &e4&r das missões deste ramo e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r."
+		"Complete pelo menos &e4&r das missões deste quadro e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r."
 		""
 		"&7Dica: daqui saem três estradas. Mekanism e companhia querem a sua energia, a magia quer as suas chapas de ouro, e a Era II quer tudo ao mesmo tempo.&r"
 	]
@@ -1541,7 +1697,7 @@
 		""
 		"Segure o Livro de Feitiços de Novato e aperte &eO&r. Clique em &eToque&r, depois em &eQuebrar&r, dê um nome e clique em &eCriar&r. Feche, mire numa pedra e use o &ebotão direito&r. A pedra discorda, mas perde."
 		""
-		"Daqui saem todos os ramos deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia."
+		"Daqui saem todos os quadros deste capítulo: Fonte para as máquinas, glifos novos, ajudantes, rituais e, no fim, um mago a serviço da colônia."
 		""
 		"&7Dica: falhou? Ou falta mana, ou o feitiço não começa com uma Forma, ou não tem nenhum Efeito.&r"
 	]
@@ -1692,7 +1848,7 @@
 		"&bFogo&r: isqueiro, tocha e pólvora."
 		"&bÁgua&r: balde de água, bloco de neve e alga."
 		""
-		"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no ramo Wilden."
+		"Terra colhe e derruba, fogo queima e funde, água congela. A quarta, de &bAr&r, pede asa de um bicho que ainda não te conhece: ela mora no quadro Wilden."
 		""
 		"&7Veja antes: Jarra de Fonte.&r"
 	]
@@ -1801,7 +1957,7 @@
 	quest.210000000101C000.quest_desc: [
 		"Uma Essência de Terra e um machado de diamante ensinam a derrubar a árvore toda com um toque."
 		""
-		"O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (ramo Equipamento)."
+		"O preço está na mana: &bDerrubar&r gasta 150, e a sua reserva começa em 100. Cada glifo aprendido soma 15, então aprenda alguns baratos antes, ou vista algo que aumente a mana (quadro Equipamento)."
 		""
 		"&7Dica: se o feitiço só faz um chiado triste, é falta de mana, não de talento.&r"
 	]
@@ -1817,7 +1973,7 @@
 	quest.210000000101E000.quest_desc: [
 		"Uma Essência de Abjuração e três baldes de leite. &bDissipar&r apaga os efeitos de poção do alvo: use em Si Mesmo contra veneno, ou em um inimigo que bebeu força demais."
 		""
-		"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao ramo dos Ajudantes."
+		"Também manda seus ajudantes de volta para o amuleto e esvazia Jarras de Contenção. E faz uma certa bruxa ferida desaparecer, o que interessa ao quadro Ajudantes."
 		""
 		"&7Veja antes: Essência de Abjuração.&r"
 	]
@@ -1959,7 +2115,7 @@
 		""
 		"Com muda, esmeralda, bancada e suporte de poções você faz o amuleto. Use-o num &ecaldeirão&r, clique nele com o item que quer fabricado e deixe baús com material e uma jarra de Fonte por perto."
 		""
-		"Ela fabrica itens comuns e prepara poções inteiras. No ramo A serviço do reino, é ela quem abastece a enfermaria."
+		"Ela fabrica itens comuns e prepara poções inteiras. No quadro A serviço do reino, é ela quem abastece a enfermaria."
 		""
 		"&7Veja antes: Para desfazer: Dissipar, Aparato de Encantamento.&r"
 	]
@@ -2295,7 +2451,7 @@
 	quest.2100000001050000.quest_desc: [
 		"Luz na rua, remédio na jarra, itens no Armazém, noites calmas, sentinelas no portão. Com três dessas obras prontas, a colônia já não te chama de sujeito do livro: chama de &6mago da corte&r."
 		""
-		"Volte aos ramos abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome."
+		"Volte aos quadros abertos quando quiser. O Livro de Mago espera a Era II; o de Arquimago, a Era III; e a Quimera espera você, sem pressa e com fome."
 		""
 		"O reino agradece. Em silêncio, mas agradece."
 	]
@@ -2784,13 +2940,19 @@
 	quest.2200000001031000.quest_subtitle: "Ferro com um toque de quartzo"
 	quest.2200000001031000.title: "Rumo ao Refined Storage"
 	quest.2300000001001000.quest_desc: [
-		"A tecla &eL&r abre este livro. À esquerda ficam os capítulos; no meio, as missões, ligadas por linhas."
+		"A tecla &eL&r abre este livro. À esquerda ficam os capítulos, em sete partes:"
 		""
-		"As &6Eras&r são a estrada principal. Os &6Pilares&r (máquinas, magia, armazém) são os ramais: entre quando precisar. Este manual é para consultar quando algo não fizer sentido."
+		"- &eComece aqui&r: este manual e as regras do jogo."
+		"- &6Eras&r: a história. É a estrada principal."
+		"- &aEvolução&r: a sua raça, o seu rank e os seus poderes."
+		"- &cReino&r: a Capital, a sua colônia e os vizinhos."
+		"- &fFerro&r: armazém, máquinas, energia e forja."
+		"- &dMana&r: as escolas de magia."
+		"- &bMundo&r: lugares, bichos e chefes."
 		""
-		"Leia uma missão, marque a caixa embaixo, pegue o prêmio e siga a linha."
+		"&6Siga as Eras, uma por vez.&r Quando uma delas pedir algo que você não conhece, abra a parte com aquele nome. Pare o mouse em cima de um capítulo e ele diz o que tem dentro."
 		""
-		"&7Dica: não existe ordem errada neste capítulo. Vá direto ao ramo da sua dúvida.&r"
+		"Marque a caixa embaixo, pegue o prêmio e vá para a &6Era 0 — Despertar&r. Este manual fica aqui para quando algo não fizer sentido."
 	]
 	quest.2300000001001000.quest_subtitle: "Morrer foi a parte fácil"
 	quest.2300000001001000.title: "Comece por aqui"
@@ -3101,10 +3263,22 @@
 		""
 		"Toda manhã, se houver algo a resolver, o dono e os oficiais recebem uma linha no chat com &e[Ver]&r."
 		""
-		"&7Dica: comece sempre por aqui. A outra missão deste ramo é para quando a lista não bastar.&r"
+		"&7Dica: comece sempre por aqui. A outra missão deste quadro é para quando a lista não bastar.&r"
 	]
 	quest.230000000101F000.quest_subtitle: "Agora em ordem e com endereço"
 	quest.230000000101F000.title: "A lista de reclamações"
+	quest.2300000001020000.quest_desc: [
+		"Cada quadro é um assunto, com o nome em cima. Dentro dele, siga as linhas de cima para baixo. Entre quadros, comece pelo que quiser."
+		""
+		"- &eEngrenagem&r: onde o capítulo começa. A maior é onde ele termina."
+		"- &eHexágono&r: marco, uma conquista que vale parar para fazer."
+		"- &eCírculo&r: um passo comum."
+		"- &eLosango&r: opcional. Dá prêmio e não tranca nada."
+		""
+		"&7Dica: há missão que espera algo de outro quadro, e aí a linha não aparece. Pare o mouse em cima dela para ver de onde vem.&r"
+	]
+	quest.2300000001020000.quest_subtitle: "Cada forma quer dizer uma coisa"
+	quest.2300000001020000.title: "Como ler uma página"
 	quest.2400000001001000.quest_desc: [
 		"Procure um lugar &bplano&r, com água e árvores por perto. A Prefeitura fica no meio: a colônia nasce com 4 chunks para cada lado dela, e nada pode ser construído fora da fronteira."
 		""
@@ -4435,7 +4609,7 @@
 	quest.3400000001012000.quest_desc: [
 		"Couro de Monstro (C), pepitas de Magipedra Pura e Fio de Aço viram uma &bSela de Monstro&r, na Bancada de Ferraria. É ela que aguenta as feras elementais, Serpente Emplumada, Gato Alado e companhia, depois que uma delas aceitar você."
 		""
-		"&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e Labirinto.&r"
+		"&7Dica: Fio de Aço cai da Aranha Negra. As feras elementais estão no capítulo Espíritos e labirinto.&r"
 	]
 	quest.3400000001012000.quest_subtitle: "O estábulo ficou pequeno"
 	quest.3400000001012000.title: "Sela de Monstro"
@@ -4444,7 +4618,7 @@
 		""
 		"Núcleo se encaixa em arma mágica. O de fogo também atiça o Forno."
 		""
-		"&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e Labirinto mostra onde eles moram.&r"
+		"&7Dica: fragmento elemental cai de espírito. O capítulo Espíritos e labirinto mostra onde eles moram.&r"
 	]
 	quest.3400000001013000.quest_subtitle: "O elemento, mas com alça"
 	quest.3400000001013000.title: "Núcleo Elementar"
@@ -4582,7 +4756,7 @@
 	quest.3600000001002000.quest_desc: [
 		"Pedra Mágica, Magipedra Inferior e um graveto, com o esquema certo, dão um &bCajado Inferior&r. O instrutor anão também vende."
 		""
-		"O cajado &bcresce com o que você mata&r, igual às armas da Forja Mágica. Escolha um e fique com ele."
+		"O cajado &bcresce com o que você mata&r, igual às armas da Forja mágica. Escolha um e fique com ele."
 	]
 	quest.3600000001002000.quest_subtitle: "Pau com opinião"
 	quest.3600000001002000.title: "Cajado Mágico"
@@ -4640,7 +4814,7 @@
 	quest.360000000100A000.quest_desc: [
 		"&bResistência contra Calor&r pede golpes mais pesados que veneno, e mais deles."
 		""
-		"Há um Espírito de fogo e um lugar inteiro de areia vermelha nos próximos capítulos. Chegue com isto pronto."
+		"Há um Espírito de fogo e um lugar inteiro de areia vermelha à sua espera, na parte Mundo. Chegue com isto pronto."
 		""
 		"&7Dica: resistência aprendida ainda pode ser dominada, e a maestria leva um dia à Anulação.&r"
 	]
@@ -4725,7 +4899,7 @@
 	quest.3700000001004000.quest_desc: [
 		"Junte &e4 fragmentos de cada&r: terra, fogo, água, vento e espaço."
 		""
-		"Oito iguais acordam um Núcleo Vazio na Forja Mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
+		"Oito iguais acordam um Núcleo Vazio na Forja mágica. Quatro de cada mostram que você sabe onde achar todos, e é isso que importa agora."
 	]
 	quest.3700000001004000.quest_subtitle: "Coleção de meteorologia"
 	quest.3700000001004000.title: "Um de cada"
@@ -4780,7 +4954,7 @@
 	quest.370000000100B000.quest_desc: [
 		"Volte ao Caminho de Oração e reze &emais uma vez&r. Espíritos Maiores de todos os elementos te aceitam, e um de luz ou de trevas vem junto."
 		""
-		"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e Ovo conta o resto."
+		"Guarde bem esta lembrança. Há quem carregue, com isso, um &bovo&r que ainda não chocou. O capítulo Semente e ovo conta o resto."
 	]
 	quest.370000000100B000.quest_subtitle: "Vieram todos, e ficou apertado"
 	quest.370000000100B000.title: "&6Abençoado&r"
@@ -4861,7 +5035,7 @@
 	quest.380000000100A000.quest_desc: [
 		"Existe uma escola na planície, com carteiras no lugar e ninguém nelas. Quase ninguém."
 		""
-		"O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de Habilidades."
+		"O que mora ali carrega fogo dentro. Aprenda &bResistência contra Calor&r antes de pegar o mapa; está na Escola de habilidades."
 	]
 	quest.380000000100A000.quest_subtitle: "Alguém ainda dá aula ali"
 	quest.380000000100A000.title: "A escola vazia"
@@ -4919,7 +5093,7 @@
 	quest.3900000001005000.quest_desc: [
 		"Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta."
 		""
-		"O Inferno abre no capítulo seguinte e tem fila de voluntários."
+		"O Inferno abre em Grandes caçadas II e tem fila de voluntários."
 	]
 	quest.3900000001005000.quest_subtitle: "Você já não conta em voz alta"
 	quest.3900000001005000.title: "Cinco mil almas"
@@ -4949,7 +5123,7 @@
 	quest.3900000001009000.quest_desc: [
 		"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
 		""
-		"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
+		"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e labirinto tem o caminho inteiro."
 	]
 	quest.3900000001009000.quest_subtitle: "Reza que alguém escuta"
 	quest.3900000001009000.title: "Cinco vozes"
@@ -5155,7 +5329,7 @@
 	quest.3B00000001002000.quest_subtitle: "O espelho desistiu de adivinhar"
 	quest.3B00000001002000.title: "Forma final"
 	quest.3B00000001003000.quest_desc: [
-		"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo."
+		"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja mágica, se teve juízo."
 		""
 		"A partir daí ela é sua, de um jeito que ninguém rouba."
 		""
@@ -5208,7 +5382,7 @@
 	quest.3B00000001009000.quest_subtitle: "De poça a país"
 	quest.3B00000001009000.title: "&6Soberano&r"
 	quest.3C00000001001000.quest_desc: [
-		"O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
+		"&bO caminho da raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa."
 		""
 		"Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho."
 		""
@@ -5407,7 +5581,7 @@
 	quest.3C00000001027000.quest_subtitle: "Voz mais grossa"
 	quest.3C00000001027000.title: "Dragônia média"
 	quest.3C00000001028000.quest_desc: [
-		"Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita."
+		"Não confunda com o anão de O caminho da raça. Este come minério, literalmente, e guarda a receita."
 	]
 	quest.3C00000001028000.quest_subtitle: "Baixinho com bigorna própria"
 	quest.3C00000001028000.title: "Anão da forja antiga"
@@ -5672,7 +5846,7 @@
 	quest.3F0000000101B000.quest_desc: [
 		"&bDesperte&r: Verdadeiro Lorde Demônio ou Verdadeiro Herói, tanto faz."
 		""
-		"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e Ovo&r, na trilha do Tensura, ensina os dois caminhos."
+		"É a única Regalia que ninguém do reino pode fazer por você, e a única que muda quem vai usar a Coroa. O capítulo &bSemente e ovo&r, na parte Evolução, ensina os dois caminhos."
 	]
 	quest.3F0000000101B000.quest_subtitle: "Você, só que de verdade"
 	quest.3F0000000101B000.title: "&6Regalia da Alma&r"
@@ -5715,7 +5889,7 @@
 	quest.3F00000001021000.quest_subtitle: "Chegou a carta. Estava queimada."
 	quest.3F00000001021000.title: "O Conselho dos Senhores"
 	quest.3F00000001022000.quest_desc: [
-		"A que dorme em caverna e acorda voando. O capítulo Inferno e Grandes Caçadas II conta como despertá-la, e por que não perto de casa."
+		"A que dorme em caverna e acorda voando. O capítulo Grandes caçadas II conta como despertá-la, e por que não perto de casa."
 	]
 	quest.3F00000001022000.quest_subtitle: "Assinou com os dentes"
 	quest.3F00000001022000.title: "Charybdis"
@@ -5800,7 +5974,7 @@
 	quest.4000000001002000.quest_subtitle: "Agora ele bate sozinho"
 	quest.4000000001002000.title: "【História】 Coração do Reino"
 	quest.4000000001003000.quest_desc: [
-		"Leve &eduas escolas de magia&r até a meta delas, no ramo Escolas. Uma dá poder, duas dão escolha."
+		"Leve &eduas escolas de magia&r até a meta delas, no quadro Escolas. Uma dá poder, duas dão escolha."
 		""
 		"Chame alguém do grupo para cuidar de cada uma. Reino em que só o rei faz magia para quando o rei dorme."
 	]
@@ -5814,7 +5988,7 @@
 	quest.4000000001004000.quest_subtitle: "Peça, e ele fabrica"
 	quest.4000000001004000.title: "【Marco】 O armazém que pensa"
 	quest.4000000001005000.quest_desc: [
-		"Complete &eduas fronteiras&r do ramo Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa."
+		"Complete &eduas fronteiras&r do quadro Fronteiras. Cada uma tem sua lei, seu ar e sua recompensa que não existe em casa."
 		""
 		"Leve um &bAtlas&r e uma Pedra de Warp. Voltar também é uma habilidade."
 	]
@@ -5828,14 +6002,14 @@
 	quest.4000000001006000.quest_subtitle: "O último andar"
 	quest.4000000001006000.title: "【Marco】 Prefeitura 5"
 	quest.4000000001007000.quest_desc: [
-		"Derrote &edois gigantes&r do ramo Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali."
+		"Derrote &edois gigantes&r do quadro Gigantes. Não são chefes de masmorra: são motivos pelos quais ninguém morava ali."
 		""
 		"&7Dica: nenhum deles pode ser duplicado nem chamado por máquina. Cada vitória é uma viagem.&r"
 	]
 	quest.4000000001007000.quest_subtitle: "Eles tinham nome antes de você nascer"
 	quest.4000000001007000.title: "【Marco】 Dois gigantes"
 	quest.4000000001008000.quest_desc: [
-		"Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão nos capítulos de Tensura."
+		"Há um ponto em que juntar poder deixa de bastar e é preciso virar outra coisa: &6Lorde Demônio&r ou &6Herói&r. O caminho, os testes e o preço estão na parte Evolução, no capítulo Semente e ovo."
 		""
 		"Quando acontecer, o reino sente junto. Quem estiver ao seu lado, e sob o seu nome, cresce com você."
 		""
@@ -5846,7 +6020,7 @@
 	quest.4000000001009000.quest_desc: [
 		"Duas escolas, um armazém que responde, a cidade cheia, gigantes no chão e um nome que os espíritos repetem baixo."
 		""
-		"Feche as sete metas, cada uma no pé do seu ramo, e a &6Era IV: Soberania&r se abre:"
+		"Feche as sete metas, cada uma no fim do seu quadro, e a &6Era IV: Soberania&r se abre:"
 		"- o &bCoração do Reino&r e &bduas escolas&r"
 		"- o &barmazém digital&r e &bduas fronteiras&r"
 		"- a &bPrefeitura 5&r, &bdois gigantes&r e o &bdespertar&r"
@@ -5942,7 +6116,7 @@
 	quest.4000000001016000.quest_desc: [
 		"Na &bGeleira&r da Floresta do Crepúsculo há um palácio de gelo com cor de aurora. No topo dele, a &6Rainha da Neve&r."
 		""
-		"A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo da Floresta do Crepúsculo conta a ordem."
+		"A floresta só deixa você chegar lá depois dos outros chefes, um ramo de cada vez. O capítulo Crepúsculo, na parte Mundo, conta a ordem."
 	]
 	quest.4000000001016000.quest_subtitle: "O palácio é lindo. A anfitriã, nem tanto."
 	quest.4000000001016000.title: "[Mundo] A Rainha da Neve"
@@ -6038,14 +6212,14 @@
 	quest.4100000001001000.quest_subtitle: "Ninguém acima de você. E agora?"
 	quest.4100000001001000.title: "【História】 Soberania"
 	quest.4100000001002000.quest_desc: [
-		"Ponha &edois&r dos ofícios do ramo Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre."
+		"Ponha &edois&r dos ofícios do quadro Recursos para trabalhar. Cada um transforma um Coração do Reino em matéria para sempre."
 		""
 		"&7Dica: replicador de matéria não existe aqui, de propósito. Riqueza neste reino tem que vir de algum lugar.&r"
 	]
 	quest.4100000001002000.quest_subtitle: "A última picareta vai para o museu"
 	quest.4100000001002000.title: "【Marco】 A fonte que não seca"
 	quest.4100000001003000.quest_desc: [
-		"Ligue &eum&r dos reatores do ramo Energia. A conta de luz do reino acaba, e a de juízo aumenta."
+		"Ligue &eum&r dos reatores do quadro Energia. A conta de luz do reino acaba, e a de juízo aumenta."
 		""
 		"&7Dica: longe da praça. Longe da escola. Longe do seu quarto também.&r"
 	]
@@ -8714,7 +8888,7 @@
 	quest.5100000001008000.quest_desc: [
 		"A mesa mostra três números. &bEterna&r é o nível que ela alcança. &bQuanta&r é o tamanho do acaso, para bem e para mal. &bArcana&r traz encantamentos mais raros."
 		""
-		"Cada estante mexe em um deles. As comuns param cedo; o resto do ramo é sobre as que não param."
+		"Cada estante mexe em um deles. As comuns param cedo; o resto do quadro é sobre as que não param."
 	]
 	quest.5100000001008000.quest_subtitle: "Encantar agora tem painel"
 	quest.5100000001008000.title: "Eterna, Quanta e Arcana"
@@ -8849,7 +9023,7 @@
 	quest.5200000001009000.quest_desc: [
 		"Com o &bReliquary&r, cada monstro larga uma peça só sua: &bCoração Nebuloso&r do Enderman, &bPérola de Slime&r, &bNúcleo Fundido&r do Blaze."
 		""
-		"Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste ramo se faz com essas partes."
+		"Deixe um baú só para isso ao lado do Quartel. Tudo no resto deste quadro se faz com essas partes."
 	]
 	quest.5200000001009000.quest_subtitle: "Agora o Enderman também tem coração"
 	quest.5200000001009000.title: "Partes de monstro"
@@ -9828,6 +10002,7 @@
 	reward.230000000201D001.title: "Abri a roda"
 	reward.230000000201E001.title: "Sei onde está a lista"
 	reward.230000000201F001.title: "Li a lista da minha colônia"
+	reward.2300000002020001.title: "Sei ler uma página"
 	reward.2400000002001001.title: "Escolhi o lugar do reino"
 	reward.2400000002002001.title: "Marquei os lotes no chão"
 	reward.2400000002003001.title: "Escolhi o estilo da colônia"
@@ -10222,6 +10397,7 @@
 	task.230000000201D001.title: "Abri a roda"
 	task.230000000201E001.title: "Sei onde está a lista"
 	task.230000000201F001.title: "Li a lista da minha colônia"
+	task.2300000002020001.title: "Sei ler uma página"
 	task.2400000002001001.title: "Escolhi o lugar do reino"
 	task.2400000002002001.title: "Marquei os lotes no chão"
 	task.2400000002003001.title: "Escolhi o estilo da colônia"

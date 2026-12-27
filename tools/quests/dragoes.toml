@@ -1,7 +1,8 @@
-titulo = "Dragões"
-grupo = "pilares"
+titulo = "Dragões — achar e montar"
+dica = "Do primeiro avistamento ao voo. Tudo opcional."
+grupo = "mundo"
 icone = "bookofdragons:book_of_dragons"
-ordem = 60
+ordem = 2
 prefixo = "25"
 era = 1
 modo = "flexible"
@@ -23,7 +24,6 @@ texto = [
 tarefas = ["avanco bookofdragons:we_have_dragons"]
 premios = ["xp 50", "item minecraft:cod 16"]
 opcional = true
-forma = "gear"
 
 [[q]]
 nome = "mercador"
@@ -75,6 +75,7 @@ opcional = true
 [[q]]
 nome = "primeiro_dragao"
 ramo = "Confiança"
+papel = "marco"
 titulo = "Meu primeiro dragão"
 sub = "Alimentar duas vezes por dia"
 texto = [
@@ -88,8 +89,6 @@ depende = ["o_que_ele_pede"]
 tarefas = ["avanco bookofdragons:dragon_tamer"]
 premios = ["xp 100", "ep 500", "item minecraft:golden_apple"]
 opcional = true
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "apito"
@@ -109,6 +108,7 @@ opcional = true
 [[q]]
 nome = "vinculo"
 ramo = "Confiança"
+papel = "marco"
 titulo = "Laço de verdade"
 sub = "Mil pontos de amizade não se compram"
 texto = [
@@ -120,11 +120,11 @@ depende = ["primeiro_dragao"]
 tarefas = ["avanco bookofdragons:true_bond"]
 premios = ["xp 100", "ep 1000", "bolsa"]
 opcional = true
-forma = "hexagon"
 
 [[q]]
 nome = "aguente_firme"
 ramo = "Nos ares"
+papel = "marco"
 titulo = "Aguente firme"
 sub = "Oito segundos parecem oito anos"
 texto = [
@@ -136,7 +136,6 @@ depende = ["primeiro_dragao", "era_2_ferro:ferro"]
 tarefas = ["avanco bookofdragons:dragon_rider"]
 premios = ["xp 100", "item minecraft:saddle"]
 opcional = true
-forma = "hexagon"
 
 [[q]]
 nome = "primeiro_voo"
@@ -197,11 +196,11 @@ depende = ["ninho"]
 tarefas = ["avanco bookofdragons:scale_collector"]
 premios = ["xp 150", "dadiva"]
 opcional = true
-forma = "diamond"
 
 [[q]]
 nome = "sombra"
 ramo = "Nos ares"
+papel = "fim"
 titulo = "A sombra sem barulho"
 sub = "Quando você ouve, já passou"
 texto = [
@@ -215,5 +214,3 @@ depende = ["primeiro_dragao", "era_2_ferro:ferro"]
 tarefas = ["avanco bookofdragons:lightning_and_death"]
 premios = ["xp 200", "ep 3000", "dadiva"]
 opcional = true
-forma = "gear"
-tamanho = 2.0

@@ -2,12 +2,23 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "aether"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "aether:aether_grass_block"
 	}
 	id: "5500000000000000"
-	order_index: 52
+	images: [
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.96d, x: 2.12d, y: 4.94d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.96d, x: 2.12d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_ilhas.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.43d, x: 6.55d, y: 4.94d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.43d, x: 6.55d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_bichos.png", order: 2, rotation: 0.0d, width: 1.42d, x: 5.56d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 10.25d, y: 4.94d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 10.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_masmorras.png", order: 2, rotation: 0.0d, width: 2.25d, x: 10.11d, y: 0.36d }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,8 +43,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Cuidado com o degrau de mil metros"
 			tasks: [
 				{
@@ -49,8 +60,8 @@
 				}
 			]
 			title: "Terra no céu"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5500000001001000"]
@@ -88,8 +99,8 @@
 				}
 			]
 			title: "Paraquedas"
-			x: 0.0d
-			y: 1.75d
+			x: 1.0d
+			y: 3.72d
 		}
 		{
 			dependencies: ["5500000001001000"]
@@ -121,6 +132,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Reza com combustível"
 			tasks: [
 				{
@@ -139,8 +151,8 @@
 				}
 			]
 			title: "Altar"
-			x: 1.5d
-			y: 1.75d
+			x: 2.5d
+			y: 3.72d
 		}
 		{
 			dependencies: ["5500000001003000"]
@@ -149,6 +161,7 @@
 				""
 				"Serve também para fabricar aernuvens. Meia fábrica de paraquedas, portanto."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "aether:ice_ring"
 			}
@@ -166,6 +179,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Joia gelada, dedo dormente"
 			tasks: [
 				{
@@ -184,8 +199,8 @@
 				}
 			]
 			title: "Congelador"
-			x: 0.75d
-			y: 3.5d
+			x: 1.75d
+			y: 5.37d
 		}
 		{
 			dependencies: ["5500000001003000"]
@@ -234,8 +249,8 @@
 				}
 			]
 			title: "Gravitita"
-			x: 2.25d
-			y: 3.5d
+			x: 3.25d
+			y: 5.37d
 		}
 		{
 			dependencies: ["5500000001001000"]
@@ -272,8 +287,8 @@
 				}
 			]
 			title: "Phyg"
-			x: 5.25d
-			y: 0.0d
+			x: 5.8d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5500000001006000"]
@@ -305,6 +320,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Paciência em casca"
 			tasks: [
 				{
@@ -323,8 +339,8 @@
 				}
 			]
 			title: "Ovo de Moa"
-			x: 5.25d
-			y: 1.75d
+			x: 5.8d
+			y: 3.22d
 		}
 		{
 			dependencies: ["5500000001007000"]
@@ -333,6 +349,7 @@
 				""
 				"Quem chega à masmorra de prata montado num desses não precisa explicar nada a ninguém."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "aether:black_moa_egg"
 			}
@@ -356,6 +373,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Oito pulos sem tocar no chão"
 			tasks: [
 				{
@@ -367,8 +386,8 @@
 				}
 			]
 			title: "Moa Negro"
-			x: 5.25d
-			y: 3.5d
+			x: 5.8d
+			y: 4.87d
 		}
 		{
 			dependencies: ["5500000001001000"]
@@ -378,6 +397,7 @@
 				"É o manual desta dimensão. A Bibliotecária já pediu uma cópia."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "aether:book_of_lore"
 			}
@@ -395,6 +415,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Põe um item, lê a fofoca"
 			tasks: [
 				{
@@ -406,8 +428,8 @@
 				}
 			]
 			title: "Livro de lore"
-			x: 6.75d
-			y: 0.0d
+			x: 7.45d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5500000001003000"]
@@ -439,8 +461,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Bata na parede. Ela bate de volta."
 			tasks: [
 				{
@@ -452,8 +474,8 @@
 				}
 			]
 			title: "Masmorra de Bronze"
-			x: 9.75d
-			y: 0.0d
+			x: 10.25d
+			y: 1.72d
 		}
 		{
 			dependencies: ["550000000100A000"]
@@ -491,8 +513,8 @@
 				}
 			]
 			title: "Dez medalhas"
-			x: 9.75d
-			y: 1.75d
+			x: 10.25d
+			y: 3.37d
 		}
 		{
 			dependencies: ["550000000100B000"]
@@ -523,8 +545,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ela avisou que não pegaria leve"
 			tasks: [
 				{
@@ -536,8 +558,8 @@
 				}
 			]
 			title: "Rainha Valquíria"
-			x: 9.75d
-			y: 3.5d
+			x: 10.25d
+			y: 5.02d
 		}
 		{
 			dependencies: ["550000000100C000"]
@@ -569,7 +591,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.7d
+			size: 1.8d
 			subtitle: "O problema de brigar com o meio-dia"
 			tasks: [
 				{
@@ -581,8 +603,8 @@
 				}
 			]
 			title: "Espírito do Sol"
-			x: 9.75d
-			y: 5.25d
+			x: 10.25d
+			y: 7.07d
 		}
 		{
 			dependencies: ["550000000100D000"]
@@ -591,6 +613,7 @@
 				""
 				"Um rei que tem casa em dois mundos começa a desconfiar que existem mais."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -608,6 +631,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Primeira noite em muito tempo"
 			tasks: [
 				{
@@ -619,9 +644,12 @@
 				}
 			]
 			title: "Descanso merecido"
-			x: 9.75d
-			y: 7.0d
+			x: 10.25d
+			y: 8.97d
 		}
 	]
-	title: "Aether"
+	subtitle: [
+		"Ilhas flutuantes, moas e três masmorras."
+	]
+	title: "Aether — ilhas no céu"
 }

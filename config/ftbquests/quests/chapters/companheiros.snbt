@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "companheiros"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "minecraft:bone"
 	}
 	id: "5700000000000000"
-	order_index: 61
+	images: [
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.98d, x: 1.71d, y: 3.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.98d, x: 1.71d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_primeiro_bicho.png", order: 2, rotation: 0.0d, width: 3.17d, x: 1.66d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.58d, x: 7.06d, y: 3.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.58d, x: 7.06d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_montarias.png", order: 2, rotation: 0.0d, width: 2.17d, x: 5.04d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 13.21d, y: 3.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 13.21d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_companhia.png", order: 2, rotation: 0.0d, width: 2.17d, x: 11.94d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 17.51d, y: 3.29d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 17.51d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_okami.png", order: 2, rotation: 0.0d, width: 1.17d, x: 16.91d, y: 0.36d }
+	]
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -19,6 +33,9 @@
 				""
 				"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
 			]
+			icon: {
+				id: "minecraft:lead"
+			}
 			id: "5700000001001000"
 			optional: true
 			rewards: [
@@ -39,6 +56,7 @@
 				}
 			]
 			shape: "gear"
+			size: 1.5d
 			subtitle: "E que não reclame do salário"
 			tasks: [
 				{
@@ -48,8 +66,8 @@
 				}
 			]
 			title: "Alguém para andar junto"
-			x: 0.0d
-			y: 0.0d
+			x: 1.71d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5700000001001000"]
@@ -86,8 +104,8 @@
 				}
 			]
 			title: "Insista"
-			x: 0.0d
-			y: 1.75d
+			x: 1.71d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -123,8 +141,8 @@
 				}
 			]
 			title: "Sela e pulo"
-			x: 3.0d
-			y: 0.0d
+			x: 4.81d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -162,8 +180,8 @@
 				}
 			]
 			title: "Lycanroc"
-			x: 4.5d
-			y: 0.0d
+			x: 6.31d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -201,8 +219,8 @@
 				}
 			]
 			title: "Arcanine"
-			x: 6.0d
-			y: 0.0d
+			x: 7.81d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -240,8 +258,8 @@
 				}
 			]
 			title: "Ninetales"
-			x: 7.5d
-			y: 0.0d
+			x: 9.31d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -279,8 +297,8 @@
 				}
 			]
 			title: "Espeon"
-			x: 10.5d
-			y: 0.0d
+			x: 11.71d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -318,8 +336,8 @@
 				}
 			]
 			title: "Umbreon"
-			x: 12.0d
-			y: 0.0d
+			x: 13.21d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001002000"]
@@ -357,8 +375,8 @@
 				}
 			]
 			title: "Litten"
-			x: 13.5d
-			y: 0.0d
+			x: 14.71d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5700000001001000" "0C0000000101B000"]
@@ -401,8 +419,8 @@
 				}
 			]
 			title: "O templo no céu"
-			x: 16.5d
-			y: 0.0d
+			x: 17.51d
+			y: 1.57d
 		}
 		{
 			dependencies: ["570000000100A000"]
@@ -430,7 +448,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O sol também cai"
 			tasks: [
 				{
@@ -442,8 +460,8 @@
 				}
 			]
 			title: "&6Vencer o Okami&r"
-			x: 16.5d
-			y: 1.75d
+			x: 17.51d
+			y: 3.22d
 		}
 		{
 			dependencies: ["570000000100B000"]
@@ -472,6 +490,7 @@
 				}
 			]
 			shape: "gear"
+			size: 1.8d
 			subtitle: "Ele escolheu você, depois de perder"
 			tasks: [
 				{
@@ -483,9 +502,12 @@
 				}
 			]
 			title: "&6O guardião&r"
-			x: 16.5d
-			y: 3.5d
+			x: 17.51d
+			y: 5.27d
 		}
 	]
-	title: "Companheiros"
+	subtitle: [
+		"Bichos para domar, montar e levar junto. E o Okami, no templo do céu."
+	]
+	title: "Companheiros — bichos amigos"
 }

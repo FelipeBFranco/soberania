@@ -1,7 +1,8 @@
-titulo = "Escola de Habilidades"
-grupo = "tensura"
+titulo = "Escola de habilidades — magia"
+dica = "Magia do Tensura, treino do corpo e como dominar uma habilidade."
+grupo = "evolucao"
 icone = "tensura:magic_tome"
-ordem = 60
+ordem = 7
 prefixo = "36"
 era = 2
 modo = "flexible"
@@ -31,7 +32,7 @@ sub = "Pau com opinião"
 texto = [
   "Pedra Mágica, Magipedra Inferior e um graveto, com o esquema certo, dão um &bCajado Inferior&r. O instrutor anão também vende.",
   "",
-  "O cajado &bcresce com o que você mata&r, igual às armas da Forja Mágica. Escolha um e fique com ele.",
+  "O cajado &bcresce com o que você mata&r, igual às armas da Forja mágica. Escolha um e fique com ele.",
 ]
 depende = ["tomo"]
 tarefas = ["avanco tensura:wanderful"]
@@ -151,7 +152,7 @@ sub = "O Inferno exige roupa adequada"
 texto = [
   "&bResistência contra Calor&r pede golpes mais pesados que veneno, e mais deles.",
   "",
-  "Há um Espírito de fogo e um lugar inteiro de areia vermelha nos próximos capítulos. Chegue com isto pronto.",
+  "Há um Espírito de fogo e um lugar inteiro de areia vermelha à sua espera, na parte Mundo. Chegue com isto pronto.",
   "",
   "&7Dica: resistência aprendida ainda pode ser dominada, e a maestria leva um dia à Anulação.&r",
 ]
@@ -194,6 +195,7 @@ icone = "minecraft:ender_eye"
 [[q]]
 nome = "sabio"
 ramo = "Domínio"
+papel = "marco"
 titulo = "Sábio"
 sub = "A cabeça vira ferramenta"
 texto = [
@@ -207,11 +209,11 @@ depende = ["dominar"]
 tarefas = ["habilidade tensura:sage"]
 premios = ["xp 125", "item minecraft:experience_bottle 24", "bolsa"]
 icone = "minecraft:enchanted_book"
-forma = "hexagon"
 
 [[q]]
 nome = "unica"
 ramo = "Domínio"
+papel = "marco"
 titulo = "&6Dominar uma Única&r"
 sub = "Só existe uma, e é sua"
 texto = [
@@ -222,8 +224,6 @@ texto = [
 depende = ["dominar"]
 tarefas = ["avanco tensura:master_unique_skill"]
 premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "bolsa"]
-forma = "hexagon"
-tamanho = 1.4
 
 # ── A farmácia do reino ──
 [[q]]

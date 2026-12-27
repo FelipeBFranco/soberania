@@ -1,7 +1,8 @@
-titulo = "Create"
-grupo = "pilares"
+titulo = "Create — engrenagens e trens"
+dica = "Rodas, esteiras, latão e ferrovia. A primeira fábrica do reino."
+grupo = "ferro"
 icone = "create:cogwheel"
-ordem = 10
+ordem = 1
 prefixo = "20"
 era = 1
 laterais = "texto"
@@ -17,15 +18,13 @@ sub = "Comece por aqui"
 texto = [
   "No Create nada funciona com botão: funciona com &bgiro&r. Uma coisa gira, um &bEixo&r leva o giro em linha reta, uma &bEngrenagem&r passa o giro para a engrenagem do lado, e a máquina da ponta trabalha.",
   "",
-  "Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os ramos ao lado podem ser feitos na ordem que você quiser.",
+  "Faça 8 Eixos e 4 Engrenagens. É com isso que se liga qualquer máquina deste capítulo, e os quadros ao lado podem ser feitos na ordem que você quiser.",
   "",
   "&7Dica: passe o mouse sobre qualquer peça do Create e segure W. Abre uma animação que mostra como usar. Quando este livro não bastar, ela basta.&r",
 ]
 depende = ["era0:liga_andesito"]
 tarefas = ["item create:shaft 8", "item create:cogwheel 4"]
 premios = ["xp 25", "item minecraft:dried_kelp 12"]
-forma = "gear"
-tamanho = 1.5
 icone = "create:cogwheel"
 
 [[q]]
@@ -54,7 +53,7 @@ texto = [
   "",
   "Encadeie pares e você escolhe a velocidade que quiser. Para virar a esquina sem ocupar meia parede, faça também uma &bCaixa de Transmissão&r: ela leva o giro para os quatro lados.",
   "",
-  "&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o ramo de força.&r",
+  "&7Dica: mais rápido quer dizer máquina mais rápida e também mais pesada para quem empurra. Veja o quadro Força e estresse.&r",
 ]
 depende = ["oficina"]
 tarefas = ["avanco create:shifting_gears | Ligar uma engrenagem grande a uma pequena", "item create:gearbox"]
@@ -98,6 +97,7 @@ premios = ["xp 50", "item ars_nouveau:source_gem 4"]
 [[q]]
 nome = "medidores"
 ramo = "Força e estresse"
+papel = "marco"
 titulo = "Por que tudo parou?"
 sub = "Estresse não é só seu"
 texto = [
@@ -110,7 +110,6 @@ texto = [
 depende = ["oficina"]
 tarefas = ["item create:speedometer", "item create:stressometer"]
 premios = ["xp 50", "item minecraft:redstone 16"]
-forma = "hexagon"
 
 [[q]]
 nome = "roda_grande"
@@ -164,6 +163,7 @@ premios = ["xp 25", "item minecraft:lever 4"]
 [[q]]
 nome = "vapor"
 ramo = "Força e estresse"
+papel = "marco"
 titulo = "Motor a Vapor"
 sub = "O reino ferve"
 texto = [
@@ -176,8 +176,6 @@ texto = [
 depende = ["moinho_vento", "tanque"]
 tarefas = ["item create:steam_engine", "avanco create:steam_engine | Gerar força com um motor a vapor"]
 premios = ["xp 100", "trouxa"]
-forma = "gear"
-tamanho = 1.25
 icone = "create:steam_engine"
 
 [[q]]
@@ -338,6 +336,7 @@ premios = ["xp 50", "item minecraft:name_tag"]
 [[q]]
 nome = "braco"
 ramo = "Transporte"
+papel = "marco"
 titulo = "Braço Mecânico"
 sub = "Funcionário do mês"
 texto = [
@@ -352,7 +351,6 @@ tarefas = ["item create:mechanical_arm", "avanco create:mechanical_arm | Ver o b
 premios = ["xp 100", "item irons_spellbooks:arcane_essence 8"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:mechanical_arm"
-forma = "gear"
 
 # ───────────────────────── Processar ─────────────────────────
 
@@ -366,7 +364,7 @@ texto = [
   "",
   "Junte 16 de &bferro&r, 8 de &bcobre&r e 4 de &bouro&r. O reino também lucra: a Peça de Mestre feita à mão leva chapa de ferro.",
   "",
-  "&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o ramo de força antes de culpar a prensa.&r",
+  "&7Dica: prensa é das máquinas mais pesadas. Se a roda d'água não der conta, olhe o quadro Força e estresse antes de culpar a prensa.&r",
 ]
 depende = ["era0:prensa"]
 tarefas = ["item create:iron_sheet 16", "item create:copper_sheet 8", "item create:golden_sheet 4"]
@@ -392,6 +390,7 @@ icone = "create:basin"
 [[q]]
 nome = "batedeira"
 ramo = "Processar"
+papel = "marco"
 titulo = "Batedeira Mecânica"
 sub = "Mexa até virar liga"
 texto = [
@@ -405,7 +404,6 @@ depende = ["bacia"]
 tarefas = ["avanco create:mechanical_mixer | Misturar algo na batedeira", "item create:andesite_alloy 32"]
 premios = ["xp 75", "item minecolonies:blockhutstonemason"]
 icone = "create:mechanical_mixer"
-forma = "hexagon"
 
 [[q]]
 nome = "serra_vertical"
@@ -461,6 +459,7 @@ icone = "minecraft:lava_bucket"
 [[q]]
 nome = "queimador"
 ramo = "Processar"
+papel = "marco"
 titulo = "Queimador de Blaze"
 sub = "Mal-humorado, porém pontual"
 texto = [
@@ -474,11 +473,11 @@ depende = ["bacia", "era1:nether"]
 tarefas = ["item create:blaze_burner"]
 premios = ["xp 75", "item tensura:low_quality_magic_crystal 4"]
 sem_receita = "captura de Blaze com o Queimador vazio"
-forma = "hexagon"
 
 [[q]]
 nome = "trituracao"
 ramo = "Processar"
+papel = "marco"
 titulo = "Rodas Moedoras"
 sub = "Não ponha a mão"
 texto = [
@@ -492,7 +491,6 @@ depende = ["fabricador", "lavagem"]
 tarefas = ["item create:crushing_wheel 2", "avanco create:crushing_wheel | Pôr um par de rodas para girar"]
 premios = ["xp 100", "item minecolonies:blockhutminer"]
 icone = "create:crushing_wheel"
-forma = "gear"
 
 [[q]]
 nome = "bolo_blaze"
@@ -504,7 +502,7 @@ texto = [
   "",
   "Com um &bBolo de Blaze&r, o queimador passa de quente para &esuperaquecido&r. Com esse calor, a batedeira derrete pedregulho em lava.",
   "",
-  "&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este ramo ensinou.&r",
+  "&7Dica: faça a linha inteira automática. É um ótimo exercício, porque junta quase tudo o que este quadro ensinou.&r",
 ]
 depende = ["trituracao", "queimador", "bica"]
 tarefas = ["item create:blaze_cake 4"]
@@ -532,6 +530,7 @@ premios = ["xp 50", "item minecraft:copper_ingot 16"]
 [[q]]
 nome = "latao"
 ramo = "Latão e precisão"
+papel = "marco"
 titulo = "Latão"
 sub = "A segunda era das máquinas"
 texto = [
@@ -544,8 +543,6 @@ texto = [
 depende = ["zinco"]
 tarefas = ["item create:brass_ingot 16", "item create:brass_casing 2"]
 premios = ["xp 100", "trouxa"]
-forma = "gear"
-tamanho = 1.5
 icone = "create:brass_ingot"
 
 [[q]]
@@ -567,6 +564,7 @@ premios = ["xp 50", "item minecraft:redstone 32"]
 [[q]]
 nome = "peca"
 ramo = "Latão e precisão"
+papel = "marco"
 titulo = "Peça de Mestre"
 sub = "Isto máquina nenhuma faz"
 texto = [
@@ -581,12 +579,11 @@ texto = [
 depende = ["era0:liga_andesito"]
 tarefas = ["item soberania:peca_de_mestre"]
 premios = ["xp 100", "item minecraft:iron_ingot 16"]
-forma = "diamond"
-tamanho = 1.5
 
 [[q]]
 nome = "implantador"
 ramo = "Latão e precisão"
+papel = "marco"
 titulo = "Mão de Latão"
 sub = "Uma cópia sua, sem opinião"
 texto = [
@@ -600,11 +597,11 @@ depende = ["latao", "tubo", "peca"]
 tarefas = ["item create:deployer", "avanco create:deployer | Pôr um implantador para trabalhar"]
 premios = ["xp 100", "item tensura:low_quality_magic_crystal 8"]
 icone = "create:deployer"
-forma = "gear"
 
 [[q]]
 nome = "mecanismo"
 ramo = "Latão e precisão"
+papel = "marco"
 titulo = "Mecanismo de Precisão"
 sub = "Montagem em sequência"
 texto = [
@@ -619,8 +616,6 @@ texto = [
 depende = ["implantador"]
 tarefas = ["item create:precision_mechanism"]
 premios = ["xp 125", "bolsa", "ep 100"]
-forma = "gear"
-tamanho = 1.75
 sem_receita = "montagem em sequência (create:sequenced_assembly/precision_mechanism)"
 
 [[q]]
@@ -684,7 +679,7 @@ sub = "Uma caixa d'água de respeito"
 texto = [
   "&bTanques de Fluidos&r encostados viram um tanque só: base de até 3 por 3 e 32 blocos de altura. Cano entra e sai por qualquer lado.",
   "",
-  "Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no ramo de força.",
+  "Faça 4. É também o tamanho mínimo da caldeira do Motor a Vapor, que está esperando no quadro Força e estresse.",
   "",
   "&7Dica: balde não funciona no tanque. Para encher à mão, despeje num Dreno de Itens e deixe a bomba levar.&r",
 ]
@@ -814,6 +809,7 @@ premios = ["xp 50", "item tensura:low_quality_magic_crystal 2"]
 [[q]]
 nome = "fazenda"
 ramo = "Engenhocas"
+papel = "marco"
 titulo = "Fazenda que se colhe"
 sub = "O espantalho perdeu o emprego"
 texto = [
@@ -829,7 +825,6 @@ depende = ["rolamento"]
 tarefas = ["item create:mechanical_harvester 3", "avanco create:contraption_actors | Montar uma engenhoca que trabalha"]
 premios = ["xp 100", "item minecolonies:blockhutbaker"]
 icone = "create:mechanical_harvester"
-forma = "gear"
 
 [[q]]
 nome = "perfuratriz"
@@ -891,7 +886,7 @@ sub = "Obsidiana, só que útil"
 texto = [
   "Trem pesa. Triture &eobsidiana&r nas Rodas Moedoras, encha o pó de lava na Bica e prense duas vezes, nesta ordem. É uma montagem em sequência que dispensa implantador.",
   "",
-  "Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste ramo.",
+  "Faça 4 &bChapas Resistentes&r. Aplicadas num Revestimento de Latão com o botão direito, elas viram &bRevestimento de Trem&r, a base de tudo neste quadro.",
   "",
   "&7Dica: a bica gasta meio balde de lava de cada vez. Um tanque cheio ao lado evita a viagem.&r",
 ]
@@ -937,6 +932,7 @@ sem_receita = "leva Chapa Resistente, montagem em sequência que o despejo não 
 [[q]]
 nome = "trem"
 ramo = "Trens"
+papel = "marco"
 titulo = "O primeiro trem"
 sub = "Todos a bordo"
 texto = [
@@ -951,8 +947,6 @@ tarefas = ["item create:controls", "avanco create:train | Montar um trem"]
 premios = ["xp 125", "bolsa", "ep 100"]
 sem_receita = "leva Mecanismo de Precisão, montagem em sequência que o despejo não enxerga"
 icone = "create:controls"
-forma = "gear"
-tamanho = 1.75
 
 [[q]]
 nome = "maquinista"
@@ -1044,6 +1038,7 @@ premios = ["xp 75", "item minecraft:gold_ingot 4"]
 [[q]]
 nome = "telegrafo"
 ramo = "Logística"
+papel = "marco"
 titulo = "Telégrafo de Estoque"
 sub = "O balcão do reino"
 texto = [
@@ -1057,8 +1052,6 @@ depende = ["conector_estoque"]
 tarefas = ["item create:stock_ticker", "avanco create:stock_ticker | Fazer o primeiro pedido ao estoquista"]
 premios = ["xp 100", "trouxa"]
 icone = "create:stock_ticker"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "ra_porto"
@@ -1133,6 +1126,7 @@ premios = ["xp 50", "item minecraft:copper_ingot 16"]
 [[q]]
 nome = "alternador"
 ramo = "Addons do pack"
+papel = "marco"
 titulo = "Alternador"
 sub = "Giro vira raio"
 texto = [
@@ -1145,7 +1139,6 @@ texto = [
 depende = ["laminadora", "fabricador"]
 tarefas = ["item createaddition:alternator", "item createaddition:connector 3"]
 premios = ["xp 100", "item minecraft:redstone_block 4"]
-forma = "gear"
 
 [[q]]
 nome = "motor_eletrico"
@@ -1255,12 +1248,13 @@ opcional = true
 [[q]]
 nome = "linha_armazem"
 ramo = "A serviço do reino"
+papel = "marco"
 titulo = "Linha direta ao Armazém"
 sub = "A fábrica encontra a cidade"
 texto = [
   "Leve a ponta de uma esteira até o &bArmazém&r e termine-a com um funil virado para uma das &ePrateleiras&r. O que a sua máquina fizer cai no estoque da colônia, e os Entregadores levam a quem pediu.",
   "",
-  "&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste ramo é só escolher o que vai passar nessa esteira.",
+  "&6É aqui que os dois pilares se dão as mãos.&r Todo o resto deste quadro é só escolher o que vai passar nessa esteira.",
   "",
   "&7Dica: não quebre nem mude de lugar as prateleiras do prédio, ou os Entregadores deixam de enxergá-las. E ponha um filtro: Armazém cheio de pedregulho não atende ninguém.&r",
 ]
@@ -1268,8 +1262,6 @@ depende = ["funil", "era1:armazem"]
 tarefas = ["marcar Minha esteira chega ao Armazém"]
 premios = ["xp 75", "item minecolonies:blockhutdeliveryman"]
 icone = "minecolonies:blockhutwarehouse"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "pao"
@@ -1325,6 +1317,7 @@ icone = "minecraft:oak_sapling"
 [[q]]
 nome = "ferreiro"
 ramo = "A serviço do reino"
+papel = "marco"
 titulo = "O Ferreiro agradece"
 sub = "Peça de Mestre em série"
 texto = [
@@ -1338,7 +1331,6 @@ depende = ["linha_armazem", "batedeira", "peca"]
 tarefas = ["avanco minecolonies:production/build_blacksmith | Construir a Cabana do Ferreiro", "item create:andesite_alloy 64", "item minecraft:iron_ingot 64"]
 premios = ["xp 100", "item tensura:low_quality_magic_crystal 8"]
 icone = "minecolonies:blockhutblacksmith"
-forma = "gear"
 
 [[q]]
 nome = "arsenal"
@@ -1376,12 +1368,13 @@ premios = ["xp 75", "item minecraft:redstone 32"]
 [[q]]
 nome = "reino_a_vapor"
 ramo = "A serviço do reino"
+papel = "fim"
 titulo = "Um reino que anda sozinho"
 sub = "Sente-se. Você merece."
 texto = [
   "Pão, pedra, madeira, armas, Peças de Mestre: cada linha que você ligou é um pedido que nunca mais vai chegar à sua mesa.",
   "",
-  "Complete pelo menos &e4&r das missões deste ramo e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r.",
+  "Complete pelo menos &e4&r das missões deste quadro e marque aqui. Depois suba na torre mais alta e escute. Esse barulho de engrenagem é o seu reino &6respirando&r.",
   "",
   "&7Dica: daqui saem três estradas. Mekanism e companhia querem a sua energia, a magia quer as suas chapas de ouro, e a Era II quer tudo ao mesmo tempo.&r",
 ]
@@ -1390,5 +1383,3 @@ minimo = 4
 tarefas = ["marcar O reino trabalha sem mim"]
 premios = ["xp 125", "bolsa", "ep 100"]
 icone = "create:flywheel"
-forma = "gear"
-tamanho = 2.0

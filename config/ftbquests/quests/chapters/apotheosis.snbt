@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "apotheosis"
-	group: "0A000000000000E2"
+	group: "0A000000000000E7"
 	icon: {
 		id: "apothic_enchanting:hellshelf"
 	}
 	id: "5100000000000000"
-	order_index: 45
+	images: [
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.26d, x: 1.82d, y: 4.94d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.26d, x: 1.82d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_saque_com_nome.png", order: 2, rotation: 0.0d, width: 3.33d, x: 1.73d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.23d, x: 5.86d, y: 4.94d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.23d, x: 5.86d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_niveis_de_mundo.png", order: 2, rotation: 0.0d, width: 3.42d, x: 5.81d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.96d, x: 10.2d, y: 4.94d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.96d, x: 10.2d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_estantes.png", order: 2, rotation: 0.0d, width: 2.0d, x: 9.24d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.52d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 15.23d, y: 4.94d }
+		{ alpha: 70, color: 14706431, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 15.23d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_geradores.png", order: 2, rotation: 0.0d, width: 2.25d, x: 13.99d, y: 0.36d }
+	]
+	order_index: 7
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,8 +49,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Uma espada com nome e sobrenome"
 			tasks: [
 				{
@@ -48,8 +62,8 @@
 				}
 			]
 			title: "Item com afixo"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5100000001001000"]
@@ -86,8 +100,8 @@
 				}
 			]
 			title: "Pó de Gema"
-			x: 0.75d
-			y: 1.75d
+			x: 1.75d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5100000001002000"]
@@ -129,8 +143,8 @@
 				}
 			]
 			title: "Gemas no encaixe"
-			x: 0.0d
-			y: 3.5d
+			x: 1.0d
+			y: 5.22d
 		}
 		{
 			dependencies: ["5100000001002000"]
@@ -159,6 +173,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Role os dados na sua própria espada"
 			tasks: [
 				{
@@ -168,8 +183,8 @@
 				}
 			]
 			title: "Bancada de Reforja"
-			x: 1.5d
-			y: 3.5d
+			x: 2.5d
+			y: 5.22d
 		}
 		{
 			dependencies: ["5100000001001000" "0C00000001001000"]
@@ -202,7 +217,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "O mundo pergunta se você tem certeza"
 			tasks: [
 				{
@@ -214,8 +229,8 @@
 				}
 			]
 			title: "Nível: Fronteira"
-			x: 4.5d
-			y: 0.0d
+			x: 5.86d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5100000001005000"]
@@ -257,8 +272,8 @@
 				}
 			]
 			title: "Nível: Ascensão"
-			x: 4.5d
-			y: 1.75d
+			x: 5.86d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5100000001006000"]
@@ -290,8 +305,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O Wither é só o porteiro"
 			tasks: [
 				{
@@ -303,15 +318,15 @@
 				}
 			]
 			title: "Nível: Cume"
-			x: 4.5d
-			y: 3.5d
+			x: 5.86d
+			y: 5.02d
 		}
 		{
 			dependencies: ["0B00000000000101"]
 			description: [
 				"A mesa mostra três números. &bEterna&r é o nível que ela alcança. &bQuanta&r é o tamanho do acaso, para bem e para mal. &bArcana&r traz encantamentos mais raros."
 				""
-				"Cada estante mexe em um deles. As comuns param cedo; o resto do ramo é sobre as que não param."
+				"Cada estante mexe em um deles. As comuns param cedo; o resto do quadro é sobre as que não param."
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -331,7 +346,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Encantar agora tem painel"
 			tasks: [
 				{
@@ -343,8 +358,8 @@
 				}
 			]
 			title: "Eterna, Quanta e Arcana"
-			x: 9.0d
-			y: 0.0d
+			x: 10.58d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5100000001008000" "0B00000000000116"]
@@ -393,8 +408,8 @@
 				}
 			]
 			title: "Estante Infernal e Marinha"
-			x: 8.25d
-			y: 1.75d
+			x: 9.83d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5100000001009000"]
@@ -423,6 +438,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Encante a própria estante"
 			tasks: [
 				{
@@ -433,8 +449,8 @@
 				}
 			]
 			title: "Infusão"
-			x: 8.25d
-			y: 3.5d
+			x: 9.83d
+			y: 5.02d
 		}
 		{
 			dependencies: ["510000000100A000"]
@@ -471,8 +487,8 @@
 				}
 			]
 			title: "Biblioteca de Encantamentos"
-			x: 7.5d
-			y: 5.25d
+			x: 9.08d
+			y: 6.67d
 		}
 		{
 			dependencies: ["5100000001008000"]
@@ -481,6 +497,7 @@
 				""
 				"Com a Biblioteca ao lado, todo saque encantado vira ponto."
 			]
+			icon_scale: 0.8d
 			id: "510000000100C000"
 			optional: true
 			rewards: [
@@ -495,6 +512,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O livro que come a sua espada"
 			tasks: [
 				{
@@ -504,8 +523,8 @@
 				}
 			]
 			title: "Tomo da Desmontagem"
-			x: 9.75d
-			y: 1.75d
+			x: 11.33d
+			y: 3.37d
 		}
 		{
 			dependencies: ["510000000100A000"]
@@ -547,8 +566,8 @@
 				}
 			]
 			title: "Estante das Profundezas"
-			x: 9.0d
-			y: 5.25d
+			x: 10.58d
+			y: 6.67d
 		}
 		{
 			dependencies: ["510000000100D000"]
@@ -580,7 +599,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.7d
+			size: 1.8d
 			subtitle: "O dragão emprestou a biblioteca"
 			tasks: [
 				{
@@ -592,8 +611,8 @@
 				}
 			]
 			title: "Encantamento nível 100"
-			x: 9.0d
-			y: 7.0d
+			x: 10.58d
+			y: 8.57d
 		}
 		{
 			dependencies: ["5100000001008000"]
@@ -620,6 +639,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Leve a masmorra para casa"
 			tasks: [
 				{
@@ -631,8 +651,8 @@
 				}
 			]
 			title: "Gerador na mochila"
-			x: 14.25d
-			y: 0.0d
+			x: 15.23d
+			y: 1.72d
 		}
 		{
 			dependencies: ["510000000100F000"]
@@ -676,8 +696,8 @@
 				}
 			]
 			title: "Runas de Gerador"
-			x: 12.75d
-			y: 1.75d
+			x: 13.73d
+			y: 3.37d
 		}
 		{
 			dependencies: ["510000000100F000"]
@@ -719,8 +739,8 @@
 				}
 			]
 			title: "Captura"
-			x: 14.25d
-			y: 1.75d
+			x: 15.23d
+			y: 3.37d
 		}
 		{
 			dependencies: ["510000000100F000"]
@@ -729,6 +749,7 @@
 				""
 				"É a melhor forma de treinar uma companhia sem esperar a próxima invasão. Afaste-se demais e o portal se fecha."
 			]
+			icon_scale: 0.8d
 			id: "5100000001012000"
 			optional: true
 			rewards: [
@@ -749,6 +770,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Chame a encrenca pelo nome"
 			tasks: [
 				{
@@ -758,9 +781,12 @@
 				}
 			]
 			title: "Pérola de Portal"
-			x: 15.75d
-			y: 1.75d
+			x: 16.73d
+			y: 3.37d
 		}
 	]
-	title: "Apotheosis"
+	subtitle: [
+		"Saque com afixo, gemas, Níveis de Mundo e encantamento até o nível 100."
+	]
+	title: "Apotheosis — encantamentos"
 }

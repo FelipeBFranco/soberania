@@ -2,12 +2,20 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "inferno_e_cacadas_2"
-	group: "0A000000000000E4"
+	group: "0A000000000000E8"
 	icon: {
 		id: "tensura:daemon_core"
 	}
 	id: "3A00000000000000"
-	order_index: 100
+	images: [
+		{ alpha: 80, color: 0, height: 13.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.13d, x: 2.2d, y: 5.83d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.13d, x: 2.2d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_portao_de_baixo.png", order: 2, rotation: 0.0d, width: 3.92d, x: 1.98d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.62d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.88d, x: 7.75d, y: 5.83d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.88d, x: 7.75d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_nomes_que_pesam.png", order: 2, rotation: 0.0d, width: 3.58d, x: 6.64d, y: 0.36d }
+	]
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -21,6 +29,9 @@
 				"&7Dica: marque o lugar no mapa. Você vai voltar mais vezes do que gostaria.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:obsidian"
+			}
 			id: "3A00000001001000"
 			rewards: [
 				{
@@ -34,6 +45,8 @@
 					type: "item"
 				}
 			]
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Bata antes de entrar. Ou não."
 			tasks: [
 				{
@@ -43,8 +56,8 @@
 				}
 			]
 			title: "O Portão do Inferno"
-			x: 0.75d
-			y: 0.0d
+			x: 1.75d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3A00000001001000"]
@@ -76,7 +89,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Faz jus ao nome"
 			tasks: [
 				{
@@ -87,8 +100,8 @@
 				}
 			]
 			title: "&6O Inferno&r"
-			x: 0.75d
-			y: 1.75d
+			x: 1.75d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3A00000001002000"]
@@ -97,6 +110,7 @@
 				""
 				"O reino precisa de um mapa disso. Alguém precisa fazer o mapa. Olhe em volta."
 			]
+			icon_scale: 0.8d
 			id: "3A00000001003000"
 			optional: true
 			rewards: [
@@ -117,6 +131,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O guia desistiu no segundo dia"
 			tasks: [
 				{
@@ -127,8 +143,8 @@
 				}
 			]
 			title: "Turismo profano"
-			x: 0.0d
-			y: 3.5d
+			x: 1.0d
+			y: 5.37d
 		}
 		{
 			dependencies: ["3A00000001002000"]
@@ -160,8 +176,8 @@
 				}
 			]
 			title: "Essência de Demônio"
-			x: 1.5d
-			y: 3.5d
+			x: 2.5d
+			y: 5.37d
 		}
 		{
 			dependencies: ["3A00000001004000"]
@@ -199,8 +215,8 @@
 				}
 			]
 			title: "Construindo um corpo"
-			x: 0.75d
-			y: 5.25d
+			x: 1.75d
+			y: 7.02d
 		}
 		{
 			dependencies: ["3A00000001005000"]
@@ -229,7 +245,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "Contrato lido, assinado e fumegante"
 			tasks: [
 				{
@@ -240,8 +256,8 @@
 				}
 			]
 			title: "&6Alguém do outro lado&r"
-			x: 0.75d
-			y: 7.0d
+			x: 1.75d
+			y: 8.82d
 		}
 		{
 			dependencies: ["3A00000001004000"]
@@ -250,6 +266,9 @@
 				""
 				"&7Dica: um em cada vinte não é um Arquidemônio comum. É bem pior, e tem quest própria no capítulo Soberano.&r"
 			]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
 			id: "3A00000001007000"
 			rewards: [
 				{
@@ -281,8 +300,8 @@
 				}
 			]
 			title: "Arquidemônio"
-			x: 2.25d
-			y: 5.25d
+			x: 3.25d
+			y: 7.02d
 		}
 		{
 			dependencies: ["3A00000001006000" "3A00000001007000"]
@@ -309,7 +328,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O álbum mais caro do mundo"
 			tasks: [
 				{
@@ -320,8 +340,8 @@
 				}
 			]
 			title: "Sete cores"
-			x: 0.0d
-			y: 8.75d
+			x: 2.88d
+			y: 10.62d
 		}
 		{
 			dependencies: ["3A00000001006000"]
@@ -367,8 +387,8 @@
 				}
 			]
 			title: "Embaixada de baixo"
-			x: 1.5d
-			y: 8.75d
+			x: 1.38d
+			y: 10.62d
 		}
 		{
 			dependencies: ["0C00000001009000" "3800000001008000"]
@@ -414,8 +434,8 @@
 				}
 			]
 			title: "A arena do rei slime"
-			x: 5.25d
-			y: 0.0d
+			x: 5.95d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3A0000000100A000" "3700000001007000"]
@@ -453,8 +473,8 @@
 				}
 			]
 			title: "O reino das feras"
-			x: 5.25d
-			y: 1.75d
+			x: 5.95d
+			y: 3.37d
 		}
 		{
 			dependencies: ["3A0000000100B000"]
@@ -485,8 +505,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ele sorriu. É mau sinal."
 			tasks: [
 				{
@@ -497,8 +517,8 @@
 				}
 			]
 			title: "&6Carrion, Rei das Feras&r"
-			x: 5.25d
-			y: 3.5d
+			x: 5.95d
+			y: 5.02d
 		}
 		{
 			dependencies: ["3A0000000100C000"]
@@ -535,8 +555,8 @@
 				}
 			]
 			title: "A igreja no caminho"
-			x: 5.25d
-			y: 5.25d
+			x: 5.95d
+			y: 6.67d
 		}
 		{
 			dependencies: ["3A0000000100D000"]
@@ -567,8 +587,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Um duelo sem vilão"
 			tasks: [
 				{
@@ -579,8 +599,8 @@
 				}
 			]
 			title: "&6A Santa do Ocidente&r"
-			x: 5.25d
-			y: 7.0d
+			x: 5.95d
+			y: 8.32d
 		}
 		{
 			dependencies: ["350000000100D000"]
@@ -625,8 +645,8 @@
 				}
 			]
 			title: "Reputação cem"
-			x: 6.75d
-			y: 0.0d
+			x: 7.75d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3A0000000100F000"]
@@ -657,8 +677,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Treino de rei"
 			tasks: [
 				{
@@ -669,8 +689,8 @@
 				}
 			]
 			title: "&6O Rei Herói&r"
-			x: 6.75d
-			y: 1.75d
+			x: 7.75d
+			y: 3.22d
 		}
 		{
 			dependencies: ["0C00000001009000" "3900000001001000"]
@@ -682,6 +702,9 @@
 				"&7Dica: escolha a hora. Leve os monstros até o núcleo quando o grupo estiver pronto, e corra dez segundos antes.&r"
 			]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:pointed_dripstone"
+			}
 			id: "3A00000001011000"
 			rewards: [
 				{
@@ -709,8 +732,8 @@
 				}
 			]
 			title: "A caverna que respira"
-			x: 8.25d
-			y: 0.0d
+			x: 9.55d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3A00000001011000"]
@@ -743,8 +766,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O céu tem dentes"
 			tasks: [
 				{
@@ -755,8 +778,8 @@
 				}
 			]
 			title: "&6Charybdis&r"
-			x: 8.25d
-			y: 1.75d
+			x: 9.55d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3A00000001012000" "340000000100C000"]
@@ -793,9 +816,12 @@
 				}
 			]
 			title: "Escama por escama"
-			x: 8.25d
-			y: 3.5d
+			x: 9.55d
+			y: 4.87d
 		}
 	]
-	title: "Inferno e Grandes Caçadas II"
+	subtitle: [
+		"O Portão do Inferno, os demônios e os nomes que pesam: Carrion, Hinata, Gazel e Charybdis."
+	]
+	title: "Grandes caçadas II — o Inferno"
 }

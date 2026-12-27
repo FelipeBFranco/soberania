@@ -1,7 +1,8 @@
-titulo = "Ruínas da superfície"
-grupo = "pilares"
+titulo = "Ruínas — masmorras e tumbas"
+dica = "O que há para explorar sem sair deste mundo, da catacumba à fortaleza."
+grupo = "mundo"
 icone = "explorerscompass:explorerscompass"
-ordem = 50
+ordem = 0
 prefixo = "53"
 era = 1
 modo = "flexible"
@@ -21,8 +22,6 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item explorerscompass:explorerscompass"]
 premios = ["xp 50", "item minecraft:bread 16"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "bussola_da_natureza"
@@ -41,6 +40,7 @@ premios = ["xp 50", "item minecraft:oak_sapling 8"]
 [[q]]
 nome = "obelisco"
 ramo = "Rumo"
+papel = "marco"
 titulo = "Obelisco"
 sub = "Ir a pé é para quem tem tempo"
 texto = [
@@ -51,12 +51,12 @@ texto = [
 depende = ["era1:po"]
 tarefas = ["item waystones:waystone", "item waystones:return_scroll 2"]
 premios = ["xp 75", "item waystones:warp_scroll 2", "trouxa"]
-forma = "hexagon"
 
 # ── Subsolo ──
 [[q]]
 nome = "sala_de_monstros"
 ramo = "Subsolo"
+papel = "marco"
 titulo = "Sala de monstros"
 sub = "Reformada, mobiliada e habitada"
 texto = [
@@ -68,7 +68,6 @@ depende = ["era1:po"]
 tarefas = ["avanco betterdungeons:small_dungeon | Entrar numa Sala de Monstros"]
 premios = ["xp 50", "item minecraft:torch 64"]
 icone = "minecraft:mossy_cobblestone"
-forma = "hexagon"
 
 [[q]]
 nome = "catacumba"
@@ -151,6 +150,7 @@ opcional = true
 [[q]]
 nome = "tumba"
 ramo = "Superfície"
+papel = "marco"
 titulo = "Uma tumba antiga"
 sub = "O dono ainda recebe visitas"
 texto = [
@@ -162,11 +162,11 @@ depende = ["bussola"]
 tarefas = ["avanco betterdeserttemples:temple_entry | Entrar num templo do deserto"]
 premios = ["xp 75", "item minecraft:sandstone 32"]
 icone = "minecraft:chiseled_sandstone"
-forma = "hexagon"
 
 [[q]]
 nome = "farao"
 ramo = "Superfície"
+papel = "marco"
 titulo = "Sono Eterno"
 sub = "Desta vez, eterno mesmo"
 texto = [
@@ -178,7 +178,6 @@ depende = ["tumba"]
 tarefas = ["avanco betterdeserttemples:temple_clear | Derrotar o Faraó"]
 premios = ["xp 150", "item minecraft:gold_ingot 32", "bolsa"]
 icone = "minecraft:gold_block"
-forma = "diamond"
 
 [[q]]
 nome = "bandidos"
@@ -247,6 +246,7 @@ era = 2
 [[q]]
 nome = "shiraz"
 ramo = "Superfície"
+papel = "marco"
 titulo = "Palácio de Shiraz"
 sub = "Mil e uma noites, todas perigosas"
 texto = [
@@ -259,11 +259,11 @@ tarefas = ["avanco dungeons_arise:find_shiraz_palace | Encontrar o Palácio de S
 premios = ["xp 200", "item minecraft:diamond 8", "bolsa"]
 icone = "minecraft:blue_glazed_terracotta"
 era = 2
-forma = "hexagon"
 
 [[q]]
 nome = "kayra"
 ramo = "Superfície"
+papel = "fim"
 titulo = "Fortaleza Kayra"
 sub = "Toda lenda tem um endereço"
 texto = [
@@ -276,13 +276,12 @@ tarefas = ["avanco dungeons_arise:find_keep_kayra | Encontrar a Fortaleza Kayra"
 premios = ["xp 350", "item minecraft:diamond_block 2", "dadiva"]
 icone = "minecraft:mossy_stone_bricks"
 era = 2
-forma = "gear"
-tamanho = 1.8
 
 # ── Longe ──
 [[q]]
 nome = "cidade_ardente"
 ramo = "Além do portal"
+papel = "marco"
 titulo = "Cidade do Nether"
 sub = "Imóveis baratos, vizinhança quente"
 texto = [
@@ -294,7 +293,6 @@ depende = ["bussola", "era1:nether"]
 tarefas = ["avanco repurposed_structures:city_nether | Entrar numa cidade do Nether"]
 premios = ["xp 125", "item minecraft:magma_cream 8", "trouxa"]
 icone = "minecraft:nether_bricks"
-forma = "hexagon"
 
 [[q]]
 nome = "aviario"

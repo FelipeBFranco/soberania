@@ -1,7 +1,8 @@
-titulo = "Occultism"
-grupo = "pilares"
+titulo = "Occultism — espíritos"
+dica = "Rituais que chamam espíritos para trabalhar, minerar e guardar itens."
+grupo = "mana"
 icone = "occultism:golden_sacrificial_bowl"
-ordem = 41
+ordem = 3
 prefixo = "4A"
 era = 2
 laterais = "texto"
@@ -16,8 +17,6 @@ nome = "sonho"
 ramo = "O véu"
 titulo = "Sonho do Demônio"
 sub = "Não vai no refeitório"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "Quebre &emato&r pelo campo até cair a semente do &bSonho do Demônio&r, e plante como trigo. Ela é a porta do &bOccultism&r, a escola que trabalha com espíritos.",
   "",
@@ -126,10 +125,9 @@ premios = ["xp 50", "item minecraft:copper_ingot 8"]
 [[q]]
 nome = "tigela_dourada"
 ramo = "Rituais"
+papel = "marco"
 titulo = "Tigela Ritualística Dourada"
 sub = "O centro de tudo"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Sete lingotes de ouro, uma Tigela de Sacrifício e um &bSigilo Arcano&r. Neste reino, chamar espírito exige carimbo.",
   "",
@@ -159,10 +157,9 @@ premios = ["xp 60", "item minecraft:blue_dye 8"]
 [[q]]
 nome = "primeiro_ritual"
 ramo = "Rituais"
+papel = "marco"
 titulo = "O primeiro ritual"
 sub = "Contrata-se triturador"
-forma = "gear"
-tamanho = 1.5
 icone = "occultism:book_of_binding_bound_foliot"
 texto = [
   "Desenhe o &bCírculo de Aviar&r em volta da tigela dourada: 24 sinais de giz e 4 velas. O Dicionário projeta o molde no chão.",
@@ -274,10 +271,9 @@ premios = ["xp 100", "item minecraft:leather 8"]
 [[q]]
 nome = "djinni"
 ramo = "Vínculos"
+papel = "marco"
 titulo = "O andar de cima"
 sub = "Djinni não aceita giz branco"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "Os &bDjinni&r são maiores, mais úteis e mais exigentes. O círculo deles pede dois gizes novos.",
   "",
@@ -338,10 +334,9 @@ premios = ["xp 100", "item minecraft:ender_pearl 4"]
 [[q]]
 nome = "atuador"
 ramo = "Armazém e mina"
+papel = "marco"
 titulo = "Armazém entre mundos"
 sub = "Um baú com endereço em outra dimensão"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "A &bBase do Atuador&r leva um pedestal de OutraPedra, cobre, ouro e um &bSigilo Arcano&r. Com a Matriz em cima, você tem um armazém enorme em um bloco.",
   "",
@@ -356,10 +351,9 @@ premios = ["xp 150", "item minecraft:chest 8", "dadiva"]
 [[q]]
 nome = "poco"
 ramo = "Armazém e mina"
+papel = "marco"
 titulo = "Poço de Mina Dimensional"
 sub = "Mineração por procuração"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Um bloco de iésnio, um cristal sintonizado, OutraPedra e ouro abrem um &bpoço&r por onde só passam espíritos.",
   "",

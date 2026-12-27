@@ -7,7 +7,15 @@
 		id: "tensura:hihiirokane_long_sword"
 	}
 	id: "3B00000000000000"
-	order_index: 110
+	images: [
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.55d, x: 1.95d, y: 3.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.55d, x: 1.95d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_ultimo_degrau.png", order: 2, rotation: 0.0d, width: 3.5d, x: 1.8d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.93d, x: 7.7d, y: 3.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.93d, x: 7.7d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_caminho_do_trono.png", order: 2, rotation: 0.0d, width: 4.17d, x: 6.39d, y: 0.36d }
+	]
+	order_index: 9
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -50,8 +58,8 @@
 				}
 			]
 			title: "&6Especial S&r"
-			x: 0.75d
-			y: 0.0d
+			x: 1.95d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3B00000001001000"]
@@ -85,7 +93,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O espelho desistiu de adivinhar"
 			tasks: [
 				{
@@ -96,13 +104,13 @@
 				}
 			]
 			title: "Forma final"
-			x: 0.0d
-			y: 1.75d
+			x: 1.15d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3B00000001001000"]
 			description: [
-				"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja Mágica, se teve juízo."
+				"Adamantita ou Oricalco que bebem &esetecentos e cinquenta mil&r de EP viram &bMetal Divino&r. É a mesma arma que você carrega desde a Forja mágica, se teve juízo."
 				""
 				"A partir daí ela é sua, de um jeito que ninguém rouba."
 				""
@@ -131,7 +139,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "A espada sobreviveu a você três vezes"
 			tasks: [
 				{
@@ -142,8 +150,8 @@
 				}
 			]
 			title: "Metal Divino"
-			x: 1.5d
-			y: 1.75d
+			x: 2.75d
+			y: 3.72d
 		}
 		{
 			dependencies: ["3B00000001001000" "350000000100F000"]
@@ -177,8 +185,6 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
 			subtitle: "Ele nunca parou de sorrir"
 			tasks: [
 				{
@@ -189,8 +195,8 @@
 				}
 			]
 			title: "O diretor simpático"
-			x: 4.5d
-			y: 0.0d
+			x: 5.3d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3B00000001002000" "3B00000001003000"]
@@ -230,8 +236,8 @@
 				}
 			]
 			title: "A rosa noturna"
-			x: 6.0d
-			y: 0.0d
+			x: 6.8d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3B00000001005000"]
@@ -262,8 +268,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.9d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Cinco milhões, e boceja"
 			tasks: [
 				{
@@ -274,8 +280,8 @@
 				}
 			]
 			title: "&6A Rainha dos Pesadelos&r"
-			x: 6.0d
-			y: 1.75d
+			x: 6.8d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3B00000001001000" "3A00000001007000"]
@@ -308,8 +314,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.5d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Já estava esperando na porta"
 			tasks: [
 				{
@@ -320,8 +326,8 @@
 				}
 			]
 			title: "O mordomo de preto"
-			x: 7.5d
-			y: 0.0d
+			x: 9.95d
+			y: 1.72d
 		}
 		{
 			dependencies: ["3B00000001001000"]
@@ -375,8 +381,8 @@
 				}
 			]
 			title: "O trono"
-			x: 10.5d
-			y: 0.0d
+			x: 8.3d
+			y: 3.22d
 		}
 		{
 			dependencies: ["3B00000001008000" "3B00000001006000" "3B00000001004000"]
@@ -385,6 +391,9 @@
 				""
 				"O Tensura não tem mais nada a te ensinar. Falta a &6Coroa&r, e ela não pede só poder: pede ferro, mana, mundos e povo. Procure o capítulo &bA Coroa&r."
 			]
+			icon: {
+				id: "soberania:coroa_de_ferro_e_mana"
+			}
 			id: "3B00000001009000"
 			min_required_dependencies: 2
 			rewards: [
@@ -401,7 +410,7 @@
 				}
 			]
 			shape: "gear"
-			size: 2.0d
+			size: 1.8d
 			subtitle: "De poça a país"
 			tasks: [
 				{
@@ -411,9 +420,12 @@
 				}
 			]
 			title: "&6Soberano&r"
-			x: 10.5d
-			y: 1.75d
+			x: 6.8d
+			y: 5.27d
 		}
 	]
-	title: "Soberano"
+	subtitle: [
+		"O fim da estrada do Tensura: Especial S, Metal Divino e o trono."
+	]
+	title: "Soberano — o último degrau"
 }

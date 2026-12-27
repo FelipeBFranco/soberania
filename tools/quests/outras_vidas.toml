@@ -1,12 +1,13 @@
-titulo = "Outras Vidas"
-grupo = "tensura"
+titulo = "Outras vidas — mais raças"
+dica = "As outras 28 raças: anjo, fada, máquina, raposa. Tudo opcional."
+grupo = "evolucao"
 icone = "tensura:race_reset_scroll"
-ordem = 35
+ordem = 1
 prefixo = "3C"
 era = 0
 modo = "flexible"
 
-# Continuação de "O Caminho da Raça" para as raças que vieram com os outros mods, e para as três do Tensura que faltavam lá.
+# Continuação de "O caminho da raça" para as raças que vieram com os outros mods, e para as três do Tensura que faltavam lá.
 # Tudo opcional: nada fora daqui depende deste capítulo. Cada raça mostra uma placa; o passo seguinte só aparece para quem é dela.
 
 # ── A vitrine ──
@@ -14,9 +15,10 @@ modo = "flexible"
 nome = "vitrine"
 ramo = "A vitrine"
 titulo = "A vitrine das almas"
+icone = "minecraft:armor_stand"
 sub = "Tem de tudo, inclusive macaco"
 texto = [
-  "O &bCaminho da Raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa.",
+  "&bO caminho da raça&r fala das famílias mais conhecidas. Aqui moram as outras: anjo, verme, fada, máquina, raposa.",
   "",
   "Cada placa é uma raça que dá para escolher ao nascer. &eClique na tarefa&r da sua e o próximo passo aparece. As outras servem para você julgar o vizinho.",
   "",
@@ -584,7 +586,7 @@ ramo = "Anão da forja antiga"
 titulo = "Anão da forja antiga"
 sub = "Baixinho com bigorna própria"
 texto = [
-  "Não confunda com o anão do Caminho da Raça. Este come minério, literalmente, e guarda a receita.",
+  "Não confunda com o anão de O caminho da raça. Este come minério, literalmente, e guarda a receita.",
 ]
 depende = ["vitrine"]
 tarefas = ["raca tennogamenolife:dwarf"]

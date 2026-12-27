@@ -7,7 +7,21 @@
 		id: "tensura:royal_blood"
 	}
 	id: "3900000000000000"
-	order_index: 90
+	images: [
+		{ alpha: 80, color: 0, height: 13.03d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 5.59d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_encruzilhada.png", order: 2, rotation: 0.0d, width: 3.33d, x: 1.73d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.03d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 5.36d, y: 5.59d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 5.36d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_semente.png", order: 2, rotation: 0.0d, width: 2.17d, x: 5.19d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.03d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 8.56d, y: 5.59d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 8.56d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_ovo.png", order: 2, rotation: 0.0d, width: 1.17d, x: 7.96d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 13.03d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.08d, x: 12.11d, y: 5.59d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.08d, x: 12.11d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_reino_acorda.png", order: 2, rotation: 0.0d, width: 3.25d, x: 12.05d, y: 0.36d }
+	]
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -38,8 +52,8 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Cem mil. Agora o silêncio é por sua causa."
 			tasks: [
 				{
@@ -50,8 +64,8 @@
 				}
 			]
 			title: "&6Especial A&r"
-			x: 0.0d
-			y: 0.0d
+			x: 1.78d
+			y: 1.82d
 		}
 		{
 			dependencies: ["3900000001001000"]
@@ -62,6 +76,9 @@
 				""
 				"&7Dica: veja o seu alinhamento antes de planejar o mês. O painel da tecla K é o lugar.&r"
 			]
+			icon: {
+				id: "minecraft:compass"
+			}
 			id: "3900000001002000"
 			rewards: [
 				{
@@ -84,8 +101,8 @@
 				}
 			]
 			title: "De que lado você está"
-			x: 0.0d
-			y: 1.75d
+			x: 1.78d
+			y: 3.57d
 		}
 		{
 			dependencies: ["3900000001002000"]
@@ -127,8 +144,8 @@
 				}
 			]
 			title: "A Semente"
-			x: 3.0d
-			y: 0.0d
+			x: 5.36d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3900000001003000"]
@@ -165,15 +182,15 @@
 				}
 			]
 			title: "Mil almas"
-			x: 3.0d
-			y: 1.75d
+			x: 5.36d
+			y: 3.17d
 		}
 		{
 			dependencies: ["3900000001004000"]
 			description: [
 				"Metade. Se está demorando, você está caçando pequeno: um único monstro de cem mil EP rende mais que uma noite de floresta."
 				""
-				"O Inferno abre no capítulo seguinte e tem fila de voluntários."
+				"O Inferno abre em Grandes caçadas II e tem fila de voluntários."
 			]
 			hide_until_deps_complete: true
 			icon: {
@@ -209,8 +226,8 @@
 				}
 			]
 			title: "Cinco mil almas"
-			x: 3.0d
-			y: 3.5d
+			x: 5.36d
+			y: 4.77d
 		}
 		{
 			dependencies: ["3900000001005000"]
@@ -222,6 +239,9 @@
 				"&7Dica: quem não tem nome não ganha nada. Última chance de resolver isso.&r"
 			]
 			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
 			id: "3900000001006000"
 			rewards: [
 				{
@@ -244,8 +264,8 @@
 				}
 			]
 			title: "A corte reunida"
-			x: 3.0d
-			y: 5.25d
+			x: 5.36d
+			y: 6.37d
 		}
 		{
 			dependencies: ["3900000001006000"]
@@ -288,8 +308,8 @@
 				}
 			]
 			title: "Dez mil almas"
-			x: 3.0d
-			y: 7.0d
+			x: 5.36d
+			y: 7.97d
 		}
 		{
 			dependencies: ["3900000001007000"]
@@ -333,15 +353,15 @@
 				}
 			]
 			title: "&6Verdadeiro Lorde Demônio&r"
-			x: 3.0d
-			y: 8.75d
+			x: 5.36d
+			y: 9.87d
 		}
 		{
 			dependencies: ["3900000001002000"]
 			description: [
 				"O Ovo se forma em quem tem contrato com &bEspíritos Maiores&r dos cinco elementos comuns."
 				""
-				"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e Labirinto tem o caminho inteiro."
+				"Rezando no Labirinto, um a um, leva semanas. Vencendo o &bColosso Elemental&r, eles vêm de uma vez. O capítulo Espíritos e labirinto tem o caminho inteiro."
 			]
 			hide_dependency_lines: true
 			icon: {
@@ -405,8 +425,8 @@
 				}
 			]
 			title: "Cinco vozes"
-			x: 6.0d
-			y: 0.0d
+			x: 8.56d
+			y: 1.57d
 		}
 		{
 			dependencies: ["3900000001009000"]
@@ -448,8 +468,8 @@
 				}
 			]
 			title: "O Ovo do Herói"
-			x: 6.0d
-			y: 1.75d
+			x: 8.56d
+			y: 3.17d
 		}
 		{
 			dependencies: ["390000000100A000"]
@@ -489,8 +509,8 @@
 				}
 			]
 			title: "O rival certo"
-			x: 6.0d
-			y: 3.5d
+			x: 8.56d
+			y: 4.77d
 		}
 		{
 			dependencies: ["390000000100B000"]
@@ -534,8 +554,8 @@
 				}
 			]
 			title: "&6Verdadeiro Herói&r"
-			x: 6.0d
-			y: 5.25d
+			x: 8.56d
+			y: 6.67d
 		}
 		{
 			dependencies: ["3900000001008000" "390000000100C000"]
@@ -565,8 +585,6 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
 			subtitle: "Os dois caminhos davam aqui"
 			tasks: [
 				{
@@ -577,8 +595,8 @@
 				}
 			]
 			title: "&6Desperto&r"
-			x: 9.75d
-			y: 0.0d
+			x: 12.11d
+			y: 1.57d
 		}
 		{
 			dependencies: ["390000000100D000"]
@@ -624,8 +642,8 @@
 				}
 			]
 			title: "Feriado nacional"
-			x: 9.0d
-			y: 1.75d
+			x: 11.36d
+			y: 3.17d
 		}
 		{
 			dependencies: ["390000000100D000"]
@@ -663,9 +681,12 @@
 				}
 			]
 			title: "Rank S"
-			x: 10.5d
-			y: 1.75d
+			x: 12.86d
+			y: 3.17d
 		}
 	]
-	title: "Semente e Ovo"
+	subtitle: [
+		"De Especial A a Verdadeiro Lorde Demônio ou Verdadeiro Herói."
+	]
+	title: "Semente e ovo — o despertar"
 }

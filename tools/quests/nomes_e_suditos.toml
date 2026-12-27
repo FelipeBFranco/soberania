@@ -1,7 +1,8 @@
-titulo = "Nomes e Súditos"
-grupo = "tensura"
+titulo = "Nomes e súditos — seu séquito"
+dica = "Nomear monstros, criar um séquito e levar gente para a colônia."
+grupo = "evolucao"
 icone = "minecraft:name_tag"
-ordem = 20
+ordem = 3
 prefixo = "31"
 era = 0
 modo = "flexible"
@@ -10,6 +11,7 @@ modo = "flexible"
 nome = "regra_do_nome"
 ramo = "Fazer súditos"
 titulo = "Quem se curva"
+icone = "minecraft:name_tag"
 sub = "Existe etiqueta para isso"
 texto = [
   "Um monstro só aceita nome de quem respeita. Deixe-o com &emenos de 25% da vida&r, mire nele e aperte &eN&r. Se você for cem vezes mais forte, ele nem espera a surra.",
@@ -26,6 +28,7 @@ premios = ["xp 15", "item minecraft:lead 2"]
 nome = "tres_jeitos"
 ramo = "Fazer súditos"
 titulo = "Subjugar, Evoluir ou Dotar"
+icone = "minecraft:lead"
 sub = "Quanto de você vai junto com o nome"
 texto = [
   "Na tela do nome há três escolhas. &bSubjugar&r custa metade do EP do alvo em Magicules. &bEvoluir&r custa uma vez e meia, com uma chance em cinco de encolher o seu máximo para sempre. &bDotar&r custa nove vezes e faz um campeão; aí a chance de perda é de metade.",
@@ -41,6 +44,7 @@ premios = ["xp 15", "item tensura:medium_quality_magic_crystal"]
 [[q]]
 nome = "domador"
 ramo = "Fazer súditos"
+papel = "marco"
 titulo = "Domador de Monstros"
 sub = "O primeiro da fila"
 texto = [
@@ -51,7 +55,6 @@ texto = [
 depende = ["regra_do_nome"]
 tarefas = ["avanco tensura:monster_tamer"]
 premios = ["xp 40", "item minecraft:cooked_beef 16"]
-forma = "hexagon"
 
 [[q]]
 nome = "slime"
@@ -85,6 +88,7 @@ opcional = true
 [[q]]
 nome = "lobo"
 ramo = "Raças do reino"
+papel = "marco"
 titulo = "Ouçam-me, Lobos Temíveis"
 sub = "Convença o líder e leve a alcateia"
 texto = [
@@ -97,7 +101,6 @@ texto = [
 depende = ["domador"]
 tarefas = ["avanco tensura:hear_me_direwolves"]
 premios = ["xp 75", "item minecraft:beef 32", "trouxa"]
-forma = "diamond"
 
 [[q]]
 nome = "goblin"
@@ -146,6 +149,7 @@ premios = ["xp 75", "item minecraft:cooked_salmon 32"]
 [[q]]
 nome = "soberano"
 ramo = "Raças do reino"
+papel = "fim"
 titulo = "&6Soberano dos Monstros&r"
 sub = "Cinco povos, uma bandeira"
 texto = [
@@ -156,8 +160,6 @@ texto = [
 depende = ["slime", "lobo", "goblin", "orc", "lagarto"]
 tarefas = ["avanco tensura:ruler_of_monster"]
 premios = ["xp 150", "item tensura:high_quality_magic_crystal 4", "bolsa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "selo"
@@ -176,6 +178,7 @@ premios = ["xp 40", "item minecraft:gold_ingot 4"]
 [[q]]
 nome = "juramento"
 ramo = "Do monstro ao cidadão"
+papel = "marco"
 titulo = "&6O juramento&r"
 sub = "Só neste reino monstro paga imposto"
 texto = [
@@ -188,5 +191,3 @@ texto = [
 depende = ["selo"]
 tarefas = ["avanco soberania:suditos/juramento"]
 premios = ["xp 100", "item soberania:selo_de_vassalagem 2", "trouxa"]
-forma = "hexagon"
-tamanho = 1.3

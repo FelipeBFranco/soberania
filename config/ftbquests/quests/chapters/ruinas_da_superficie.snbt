@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ruinas_da_superficie"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "explorerscompass:explorerscompass"
 	}
 	id: "5300000000000000"
-	order_index: 50
+	images: [
+		{ alpha: 80, color: 0, height: 3.46d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 19.25d, x: 8.25d, y: 1.48d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 19.25d, x: 8.25d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_rumo.png", order: 2, rotation: 0.0d, width: 1.0d, x: 0.73d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.87d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.78d, x: 3.33d, y: 8.46d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.78d, x: 3.33d, y: 3.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_subsolo.png", order: 2, rotation: 0.0d, width: 1.75d, x: 1.05d, y: 3.73d }
+		{ alpha: 80, color: 0, height: 11.87d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.2d, x: 9.72d, y: 8.46d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.2d, x: 9.72d, y: 3.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_superficie.png", order: 2, rotation: 0.0d, width: 2.33d, x: 8.36d, y: 3.73d }
+		{ alpha: 80, color: 0, height: 11.87d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.34d, x: 14.64d, y: 8.46d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.34d, x: 14.64d, y: 3.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_alem_do_portal.png", order: 2, rotation: 0.0d, width: 3.33d, x: 14.51d, y: 3.73d }
+	]
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -32,7 +46,7 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Aponta para problemas"
 			tasks: [
@@ -43,8 +57,8 @@
 				}
 			]
 			title: "Bússola do Explorador"
-			x: 0.0d
-			y: 0.0d
+			x: 6.6d
+			y: 1.82d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -76,8 +90,8 @@
 				}
 			]
 			title: "Bússola da Natureza"
-			x: 1.5d
-			y: 0.0d
+			x: 8.35d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -107,6 +121,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Ir a pé é para quem tem tempo"
 			tasks: [
 				{
@@ -122,8 +137,8 @@
 				}
 			]
 			title: "Obelisco"
-			x: 3.0d
-			y: 0.0d
+			x: 10.0d
+			y: 1.72d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -150,6 +165,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Reformada, mobiliada e habitada"
 			tasks: [
 				{
@@ -161,8 +177,8 @@
 				}
 			]
 			title: "Sala de monstros"
-			x: 7.5d
-			y: 0.0d
+			x: 2.58d
+			y: 5.09d
 		}
 		{
 			dependencies: ["5300000001004000"]
@@ -198,8 +214,8 @@
 				}
 			]
 			title: "Catacumba"
-			x: 6.0d
-			y: 1.75d
+			x: 1.08d
+			y: 6.74d
 		}
 		{
 			dependencies: ["5300000001004000"]
@@ -240,8 +256,8 @@
 				}
 			]
 			title: "Caverna de Aranhas"
-			x: 7.5d
-			y: 1.75d
+			x: 2.58d
+			y: 6.74d
 		}
 		{
 			dependencies: ["5300000001005000" "5300000001006000"]
@@ -284,8 +300,8 @@
 				}
 			]
 			title: "Fortaleza dos Mortos-Vivos"
-			x: 6.0d
-			y: 3.5d
+			x: 1.83d
+			y: 8.34d
 		}
 		{
 			dependencies: ["5300000001004000"]
@@ -328,8 +344,8 @@
 				}
 			]
 			title: "Dungeon Crawl"
-			x: 9.0d
-			y: 1.75d
+			x: 4.08d
+			y: 6.74d
 		}
 		{
 			dependencies: ["5300000001002000"]
@@ -339,6 +355,7 @@
 				"As duas têm blocos que não existem em outro lugar. O Pedreiro vai pedir amostras."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:packed_ice"
 			}
@@ -361,6 +378,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Duas maneiras de se perder"
 			tasks: [
 				{
@@ -379,8 +398,8 @@
 				}
 			]
 			title: "Cavernas de gelo e areia"
-			x: 10.5d
-			y: 0.0d
+			x: 5.58d
+			y: 4.94d
 		}
 		{
 			dependencies: ["5300000001001000"]
@@ -407,6 +426,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "O dono ainda recebe visitas"
 			tasks: [
 				{
@@ -418,8 +438,8 @@
 				}
 			]
 			title: "Uma tumba antiga"
-			x: 13.5d
-			y: 0.0d
+			x: 9.3d
+			y: 5.09d
 		}
 		{
 			dependencies: ["530000000100A000"]
@@ -450,7 +470,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Desta vez, eterno mesmo"
 			tasks: [
 				{
@@ -462,8 +483,8 @@
 				}
 			]
 			title: "Sono Eterno"
-			x: 13.5d
-			y: 1.75d
+			x: 8.3d
+			y: 6.89d
 		}
 		{
 			dependencies: ["5300000001001000"]
@@ -506,8 +527,8 @@
 				}
 			]
 			title: "Torres dos Bandidos"
-			x: 15.75d
-			y: 0.0d
+			x: 10.8d
+			y: 5.09d
 		}
 		{
 			dependencies: ["530000000100C000" "530000000100A000"]
@@ -550,8 +571,8 @@
 				}
 			]
 			title: "Coliseu"
-			x: 15.0d
-			y: 1.75d
+			x: 9.8d
+			y: 6.89d
 		}
 		{
 			dependencies: ["530000000100C000" "530000000100A000"]
@@ -594,8 +615,8 @@
 				}
 			]
 			title: "Navio dos mortos"
-			x: 16.5d
-			y: 1.75d
+			x: 11.3d
+			y: 6.89d
 		}
 		{
 			dependencies: ["530000000100D000" "530000000100E000"]
@@ -638,8 +659,8 @@
 				}
 			]
 			title: "Forte Illager"
-			x: 15.0d
-			y: 3.5d
+			x: 10.55d
+			y: 8.54d
 		}
 		{
 			dependencies: ["530000000100F000" "530000000100B000"]
@@ -671,6 +692,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Mil e uma noites, todas perigosas"
 			tasks: [
 				{
@@ -682,8 +704,8 @@
 				}
 			]
 			title: "Palácio de Shiraz"
-			x: 15.0d
-			y: 5.25d
+			x: 9.42d
+			y: 10.19d
 		}
 		{
 			dependencies: ["5300000001010000"]
@@ -727,8 +749,8 @@
 				}
 			]
 			title: "Fortaleza Kayra"
-			x: 15.0d
-			y: 7.0d
+			x: 9.42d
+			y: 12.24d
 		}
 		{
 			dependencies: ["5300000001001000" "0B00000000000116"]
@@ -761,6 +783,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Imóveis baratos, vizinhança quente"
 			tasks: [
 				{
@@ -772,8 +795,8 @@
 				}
 			]
 			title: "Cidade do Nether"
-			x: 19.5d
-			y: 0.0d
+			x: 14.64d
+			y: 5.09d
 		}
 		{
 			dependencies: ["5300000001012000" "0C00000001006000"]
@@ -782,6 +805,7 @@
 				""
 				"Pérolas, bloco para fazer ponte e nada de olhar para Enderman no meio da luta."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "minecraft:purpur_pillar"
 			}
@@ -805,6 +829,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Os pássaros foram embora. Sobrou o resto."
 			tasks: [
 				{
@@ -816,9 +842,12 @@
 				}
 			]
 			title: "Aviário"
-			x: 19.5d
-			y: 1.75d
+			x: 14.64d
+			y: 6.74d
 		}
 	]
-	title: "Ruínas da superfície"
+	subtitle: [
+		"O que há para explorar sem sair deste mundo, da catacumba à fortaleza."
+	]
+	title: "Ruínas — masmorras e tumbas"
 }

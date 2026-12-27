@@ -1,7 +1,8 @@
-titulo = "Ofícios da colônia"
-grupo = "pilares"
+titulo = "Ofícios — MineColonies"
+dica = "Fundar a colônia, erguer cada prédio e destravar o Construtor."
+grupo = "reino"
 icone = "minecolonies:blockhutbuilder"
-ordem = 5
+ordem = 1
 prefixo = "24"
 era = 1
 laterais = "texto"
@@ -25,8 +26,6 @@ depende = ["era0:ferramenta_construcao"]
 tarefas = ["marcar Escolhi o lugar do reino"]
 premios = ["xp 25", "item minecraft:bread 16"]
 icone = "minecraft:grass_block"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "reserva"
@@ -157,6 +156,7 @@ premios = ["xp 25", "item minecraft:torch 32"]
 [[q]]
 nome = "fronteira"
 ramo = "Guia de construção"
+papel = "marco"
 titulo = "Empurre a fronteira"
 sub = "Terra se conquista com torre"
 texto = [
@@ -169,7 +169,6 @@ texto = [
 depende = ["ordem", "era1:torre"]
 tarefas = ["item minecolonies:blockhutguardtower"]
 premios = ["xp 50", "item minecraft:stone_bricks 64"]
-forma = "hexagon"
 
 # ───────────────────────── O Construtor sem travar ─────────────────────────
 
@@ -226,6 +225,7 @@ icone = "minecraft:torch"
 [[q]]
 nome = "construtor_dois"
 ramo = "O Construtor sem travar"
+papel = "marco"
 titulo = "Construtor nível 2"
 sub = "Ninguém ergue mais alto que a própria casa"
 texto = [
@@ -239,8 +239,6 @@ depende = ["pergaminho"]
 tarefas = ["avanco minecolonies:minecolonies/build_builder_2"]
 premios = ["xp 75", "item minecraft:iron_ingot 16", "item minecolonies:blockhutbuilder"]
 icone = "minecolonies:blockhutbuilder"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "colono_parado"
@@ -282,8 +280,6 @@ depende = ["era1:cinco_almas"]
 tarefas = ["avanco minecolonies:minecolonies/build_citizen"]
 premios = ["xp 50", "item minecraft:white_bed 2"]
 icone = "minecolonies:blockhutcitizen"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "habilidades"
@@ -426,8 +422,6 @@ depende = ["era1:pedido"]
 tarefas = ["avanco minecolonies:production/build_miner"]
 premios = ["xp 75", "item minecraft:ladder 32", "item minecraft:torch 32"]
 icone = "minecolonies:blockhutminer"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "campos"
@@ -532,8 +526,6 @@ depende = ["era1:universidade"]
 tarefas = ["avanco soberania:oficios/universidade"]
 premios = ["xp 50", "item minecraft:book 6"]
 icone = "minecolonies:blockhutuniversity"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "serraria"
@@ -589,6 +581,7 @@ icone = "minecolonies:blockhutblacksmith"
 [[q]]
 nome = "peca_mestre"
 ramo = "Fábricas do reino"
+papel = "marco"
 titulo = "Peça de Mestre"
 sub = "Assinada por quem fez"
 texto = [
@@ -601,8 +594,6 @@ texto = [
 depende = ["ferreiro"]
 tarefas = ["item soberania:peca_de_mestre 2"]
 premios = ["xp 125", "item create:andesite_alloy 16", "trouxa"]
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "fundicao"
@@ -672,8 +663,6 @@ depende = ["era1:armazem"]
 tarefas = ["avanco minecolonies:production/build_delivery_person"]
 premios = ["xp 75", "item minecraft:leather_boots", "item minecraft:sugar 16"]
 icone = "minecolonies:blockhutdeliveryman"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "estoque_minimo"
@@ -744,8 +733,6 @@ depende = ["era1:universidade"]
 tarefas = ["avanco minecolonies:production/build_library"]
 premios = ["xp 75", "item minecraft:paper 32", "item minecraft:lapis_lazuli 16"]
 icone = "minecolonies:blockhutlibrary"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "feiticeiro"
@@ -780,7 +767,6 @@ depende = ["feiticeiro"]
 tarefas = ["item soberania:sigilo_arcano 2"]
 premios = ["xp 125", "item tensura:low_quality_magic_crystal 8"]
 opcional = true
-forma = "diamond"
 
 [[q]]
 nome = "alquimista"
@@ -817,12 +803,11 @@ depende = ["era1:torre"]
 tarefas = ["marcar Meus guardas têm ordens"]
 premios = ["xp 50", "item minecraft:arrow 64", "item minecraft:shield"]
 icone = "minecolonies:blockhutguardtower"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "invasao"
 ramo = "Defesa"
+papel = "marco"
 titulo = "A primeira invasão"
 sub = "Sinal de que você tem o que roubar"
 texto = [
@@ -836,7 +821,6 @@ depende = ["patrulha"]
 tarefas = ["avanco soberania:era1/invasor"]
 premios = ["xp 100", "item minecraft:golden_apple 2", "item tensura:low_quality_magic_crystal 6"]
 icone = "minecraft:iron_sword"
-forma = "hexagon"
 
 [[q]]
 nome = "quartel"
@@ -858,6 +842,7 @@ icone = "minecolonies:blockhutbarracks"
 [[q]]
 nome = "exercito"
 ramo = "Defesa"
+papel = "marco"
 titulo = "Oito espadas"
 sub = "Já dá para chamar de exército"
 texto = [
@@ -871,8 +856,6 @@ depende = ["quartel"]
 tarefas = ["avanco minecolonies:military/army_8"]
 premios = ["xp 125", "item minecraft:cooked_beef 32", "trouxa"]
 icone = "minecolonies:banner_rally_guards"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "muralha"
@@ -907,12 +890,11 @@ texto = [
 depende = ["era1:taverna"]
 tarefas = ["item soberania:selo_de_vassalagem"]
 premios = ["xp 50", "item tensura:low_quality_magic_crystal 4"]
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "juramento"
 ramo = "Vassalos na colônia"
+papel = "marco"
 titulo = "O juramento"
 sub = "Um goblin entra numa taverna"
 texto = [
@@ -926,7 +908,6 @@ depende = ["selo"]
 tarefas = ["avanco soberania:suditos/juramento"]
 premios = ["xp 100", "ep 100", "item ars_nouveau:source_gem 4"]
 icone = "tensura:low_quality_magic_crystal"
-forma = "hexagon"
 
 [[q]]
 nome = "vassalo_oficio"
@@ -963,12 +944,11 @@ depende = ["era1:dez_almas"]
 tarefas = ["avanco soberania:era1/prefeitura_3"]
 premios = ["xp 125", "item minecraft:glass 64", "item create:andesite_alloy 16"]
 icone = "minecolonies:blockhuttownhall"
-forma = "gear"
-tamanho = 1.5
 
 [[q]]
 nome = "vinte_cinco"
 ramo = "População e marcos"
+papel = "marco"
 titulo = "Vinte e cinco almas"
 sub = "Você já não sabe o nome de todos"
 texto = [
@@ -982,8 +962,6 @@ depende = ["era1:dez_almas"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_25"]
 premios = ["xp 125", "item minecraft:cooked_beef 32", "trouxa"]
 icone = "minecraft:bell"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "posto_avancado"
@@ -1005,6 +983,7 @@ icone = "minecolonies:blockhutuniversity"
 [[q]]
 nome = "cinquenta"
 ramo = "População e marcos"
+papel = "marco"
 titulo = "Cinquenta almas"
 sub = "Já tem fofoca que você não ouviu"
 texto = [
@@ -1018,8 +997,6 @@ depende = ["posto_avancado"]
 tarefas = ["avanco minecolonies:minecolonies/colony_population_50"]
 premios = ["xp 125", "item ars_nouveau:source_gem 8", "bolsa"]
 icone = "minecraft:goat_horn"
-forma = "hexagon"
-tamanho = 1.5
 
 [[q]]
 nome = "prefeitura_quatro"
@@ -1041,6 +1018,7 @@ icone = "minecolonies:blockhuttownhall"
 [[q]]
 nome = "prefeitura_cinco"
 ramo = "População e marcos"
+papel = "fim"
 titulo = "Prefeitura nível 5"
 sub = "Capital, com todas as letras"
 texto = [
@@ -1054,5 +1032,3 @@ depende = ["prefeitura_quatro"]
 tarefas = ["avanco minecolonies:minecolonies/build_town_hall_5"]
 premios = ["xp 125", "ep 100", "item create:andesite_alloy 32"]
 icone = "minecolonies:blockhuttownhall"
-forma = "pentagon"
-tamanho = 1.5

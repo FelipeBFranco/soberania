@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "campo_e_cozinha"
-	group: "0A000000000000E2"
+	group: "0A000000000000E5"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "4F00000000000000"
-	order_index: 7
+	images: [
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.3d, x: 2.7d, y: 3.04d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.3d, x: 2.7d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_horta.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.08d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.4d, x: 9.4d, y: 3.04d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.4d, x: 9.4d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_cozinha.png", order: 2, rotation: 0.0d, width: 1.67d, x: 6.81d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.88d, x: 2.95d, y: 9.36d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.88d, x: 2.95d, y: 6.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_cozinha_planejada.png", order: 2, rotation: 0.0d, width: 4.08d, x: 2.05d, y: 6.83d }
+		{ alpha: 80, color: 0, height: 6.73d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.82d, x: 9.65d, y: 9.36d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.82d, x: 9.65d, y: 6.83d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_pesca.png", order: 2, rotation: 0.0d, width: 1.25d, x: 7.14d, y: 6.83d }
+	]
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,8 +49,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "Serve para capim e para porco"
 			tasks: [
 				{
@@ -55,8 +69,8 @@
 				}
 			]
 			title: "Faca"
-			x: 0.75d
-			y: 0.0d
+			x: 1.8d
+			y: 1.82d
 		}
 		{
 			dependencies: ["4F00000001001000"]
@@ -92,8 +106,8 @@
 				}
 			]
 			title: "Plantas do mato"
-			x: 0.75d
-			y: 1.75d
+			x: 1.8d
+			y: 3.57d
 		}
 		{
 			dependencies: ["4F00000001002000"]
@@ -136,8 +150,8 @@
 				}
 			]
 			title: "Terra Rica"
-			x: 0.0d
-			y: 3.5d
+			x: 1.05d
+			y: 5.17d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -167,6 +181,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Uma horta em cima da estante"
 			tasks: [
 				{
@@ -177,8 +192,8 @@
 				}
 			]
 			title: "Vasos de Botânica"
-			x: 3.0d
-			y: 0.0d
+			x: 4.2d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4F00000001002000"]
@@ -219,8 +234,8 @@
 				}
 			]
 			title: "Cruzar árvores"
-			x: 1.5d
-			y: 3.5d
+			x: 2.55d
+			y: 5.17d
 		}
 		{
 			dependencies: ["4F00000001001000"]
@@ -253,7 +268,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.4d
+			size: 1.3d
 			subtitle: "O cheiro já faz metade do serviço"
 			tasks: [
 				{
@@ -272,8 +287,8 @@
 				}
 			]
 			title: "Panela no fogo"
-			x: 6.75d
-			y: 0.0d
+			x: 7.33d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4F00000001001000"]
@@ -310,8 +325,8 @@
 				}
 			]
 			title: "Tábua de corte"
-			x: 9.0d
-			y: 0.0d
+			x: 8.83d
+			y: 1.72d
 		}
 		{
 			dependencies: ["4F00000001006000"]
@@ -320,6 +335,7 @@
 				""
 				"Também serve de arma. O barulho compensa o dano."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "farmersdelight:skillet"
 			}
@@ -337,6 +353,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Cozinha e bate. Não ao mesmo tempo."
 			tasks: [
 				{
@@ -348,8 +366,8 @@
 				}
 			]
 			title: "Frigideira"
-			x: 6.0d
-			y: 1.75d
+			x: 6.85d
+			y: 3.77d
 		}
 		{
 			dependencies: ["4F00000001006000" "4F00000001007000"]
@@ -381,7 +399,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 1.8d
 			subtitle: "Para o reino inteiro, ou só para você"
 			tasks: [
 				{
@@ -393,8 +411,8 @@
 				}
 			]
 			title: "Banquete"
-			x: 7.5d
-			y: 1.75d
+			x: 8.55d
+			y: 3.77d
 		}
 		{
 			dependencies: ["4F00000001002000"]
@@ -451,8 +469,8 @@
 				}
 			]
 			title: "Utensílios do Pam's"
-			x: 10.5d
-			y: 0.0d
+			x: 10.45d
+			y: 1.57d
 		}
 		{
 			dependencies: ["4F00000001002000"]
@@ -462,6 +480,7 @@
 				"Dois bons começos: a &bBatedeira&r, que faz manteiga, e a &bPanela vazia&r."
 			]
 			hide_dependency_lines: true
+			icon_scale: 0.8d
 			id: "4F0000000100B000"
 			optional: true
 			rewards: [
@@ -476,6 +495,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Manteiga se faz com o braço"
 			tasks: [
 				{
@@ -490,8 +511,8 @@
 				}
 			]
 			title: "O manual do colono"
-			x: 12.0d
-			y: 0.0d
+			x: 11.95d
+			y: 1.57d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -523,8 +544,8 @@
 				}
 			]
 			title: "Livro de receitas"
-			x: 15.0d
-			y: 0.0d
+			x: 2.95d
+			y: 8.04d
 		}
 		{
 			dependencies: ["4F0000000100C000"]
@@ -553,7 +574,7 @@
 				}
 			]
 			shape: "hexagon"
-			size: 1.5d
+			size: 1.3d
 			subtitle: "Tudo encostado, tudo conversando"
 			tasks: [
 				{
@@ -578,8 +599,8 @@
 				}
 			]
 			title: "Cozinha planejada"
-			x: 15.0d
-			y: 1.75d
+			x: 2.95d
+			y: 9.69d
 		}
 		{
 			dependencies: ["4F0000000100D000"]
@@ -588,6 +609,7 @@
 				""
 				"Funciona. Não pergunte como. Leite na cozinha para sempre, e um silêncio esquisito no curral."
 			]
+			icon_scale: 0.8d
 			id: "4F0000000100E000"
 			optional: true
 			rewards: [
@@ -602,6 +624,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Pedimos desculpas à vaca"
 			tasks: [
 				{
@@ -611,8 +635,8 @@
 				}
 			]
 			title: "Vaca na Jarra"
-			x: 15.0d
-			y: 3.5d
+			x: 2.95d
+			y: 11.34d
 		}
 		{
 			dependencies: ["0B00000000000101"]
@@ -636,6 +660,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Quem mente sobre peixe começa aqui"
 			tasks: [
 				{
@@ -650,8 +675,8 @@
 				}
 			]
 			title: "Tralha de pesca"
-			x: 19.5d
-			y: 0.0d
+			x: 9.65d
+			y: 8.19d
 		}
 		{
 			dependencies: ["4F0000000100F000"]
@@ -660,6 +685,7 @@
 				""
 				"É a primeira pecuária que cabe dentro de casa sem ninguém reclamar."
 			]
+			icon_scale: 0.8d
 			id: "4F00000001010000"
 			optional: true
 			rewards: [
@@ -674,6 +700,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O menor rebanho do reino"
 			tasks: [
 				{
@@ -689,8 +717,8 @@
 				}
 			]
 			title: "Fazenda de Minhocas"
-			x: 18.0d
-			y: 1.75d
+			x: 8.15d
+			y: 9.84d
 		}
 		{
 			dependencies: ["4F0000000100F000"]
@@ -699,6 +727,7 @@
 				""
 				"Ferramentas e armaduras dele foram feitas para quem trabalha molhado. Pesque com sorte, ou muito."
 			]
+			icon_scale: 0.8d
 			id: "4F00000001011000"
 			optional: true
 			rewards: [
@@ -719,6 +748,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "O mar também paga imposto"
 			tasks: [
 				{
@@ -728,8 +759,8 @@
 				}
 			]
 			title: "Netúnio"
-			x: 19.5d
-			y: 1.75d
+			x: 9.65d
+			y: 9.84d
 		}
 		{
 			dependencies: ["4F0000000100F000"]
@@ -776,9 +807,12 @@
 				}
 			]
 			title: "Itamae"
-			x: 21.0d
-			y: 1.75d
+			x: 11.15d
+			y: 9.84d
 		}
 	]
-	title: "Campo e cozinha"
+	subtitle: [
+		"Farmer's Delight, vasos, pesca e cozinha para alimentar a colônia."
+	]
+	title: "Campo e cozinha — comida"
 }

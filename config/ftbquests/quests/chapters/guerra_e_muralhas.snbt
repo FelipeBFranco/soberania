@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "guerra_e_muralhas"
-	group: "0A000000000000E2"
+	group: "0A000000000000E5"
 	icon: {
 		id: "minecolonies:banner_rally_guards"
 	}
 	id: "5000000000000000"
-	order_index: 8
+	images: [
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.17d, x: 3.5d, y: 3.19d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.17d, x: 3.5d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_tropa.png", order: 2, rotation: 0.0d, width: 1.25d, x: 0.84d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.08d, x: 9.15d, y: 3.19d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.08d, x: 9.15d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_trancas.png", order: 2, rotation: 0.0d, width: 1.75d, x: 8.45d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.15d, x: 13.08d, y: 3.19d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.15d, x: 13.08d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_campo_de_forca.png", order: 2, rotation: 0.0d, width: 3.33d, x: 13.03d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.43d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 2.82d, x: 16.46d, y: 3.19d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 2.82d, x: 16.46d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_campanha.png", order: 2, rotation: 0.0d, width: 2.0d, x: 16.41d, y: 0.36d }
+	]
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -38,7 +52,7 @@
 					type: "random"
 				}
 			]
-			shape: "hexagon"
+			shape: "gear"
 			size: 1.5d
 			subtitle: "Assobie e venham todos"
 			tasks: [
@@ -49,8 +63,8 @@
 				}
 			]
 			title: "Bandeira de Reunião"
-			x: 0.0d
-			y: 0.0d
+			x: 1.25d
+			y: 1.82d
 		}
 		{
 			dependencies: ["240000000102E000"]
@@ -83,8 +97,8 @@
 				}
 			]
 			title: "Espólio de invasor"
-			x: 1.5d
-			y: 0.0d
+			x: 3.0d
+			y: 1.57d
 		}
 		{
 			dependencies: ["240000000102F000"]
@@ -121,8 +135,8 @@
 				}
 			]
 			title: "Torres do Quartel"
-			x: 3.75d
-			y: 0.0d
+			x: 5.25d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5000000001003000"]
@@ -164,8 +178,8 @@
 				}
 			]
 			title: "Academia de Combate"
-			x: 3.0d
-			y: 1.75d
+			x: 4.5d
+			y: 3.17d
 		}
 		{
 			dependencies: ["5000000001003000"]
@@ -207,8 +221,8 @@
 				}
 			]
 			title: "Arquearia"
-			x: 4.5d
-			y: 1.75d
+			x: 6.0d
+			y: 3.17d
 		}
 		{
 			dependencies: ["5000000001004000" "5000000001005000"]
@@ -240,7 +254,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.7d
+			size: 1.8d
 			subtitle: "Os vizinhos passaram a dar bom-dia"
 			tasks: [
 				{
@@ -252,8 +266,8 @@
 				}
 			]
 			title: "Guarnição completa"
-			x: 3.0d
-			y: 3.5d
+			x: 5.25d
+			y: 5.07d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -277,6 +291,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Picareta nenhuma discute"
 			tasks: [
 				{
@@ -286,8 +301,8 @@
 				}
 			]
 			title: "Bloco reforçado"
-			x: 8.25d
-			y: 0.0d
+			x: 9.15d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5000000001007000"]
@@ -318,8 +333,8 @@
 				}
 			]
 			title: "Porta com senha"
-			x: 7.5d
-			y: 1.75d
+			x: 8.4d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5000000001007000"]
@@ -356,8 +371,8 @@
 				}
 			]
 			title: "Câmeras"
-			x: 9.0d
-			y: 1.75d
+			x: 9.9d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5000000001009000"]
@@ -394,8 +409,8 @@
 				}
 			]
 			title: "Sentinela"
-			x: 9.0d
-			y: 3.5d
+			x: 9.9d
+			y: 4.97d
 		}
 		{
 			dependencies: ["0C00000001004000"]
@@ -419,6 +434,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Muralha que se liga na tomada"
 			tasks: [
 				{
@@ -433,8 +449,8 @@
 				}
 			]
 			title: "Fortron"
-			x: 12.0d
-			y: 0.0d
+			x: 13.08d
+			y: 1.72d
 		}
 		{
 			dependencies: ["500000000100B000"]
@@ -462,8 +478,8 @@
 					type: "random"
 				}
 			]
-			shape: "gear"
-			size: 1.6d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Uma bolha com opiniões fortes"
 			tasks: [
 				{
@@ -484,8 +500,8 @@
 				}
 			]
 			title: "Projetor de Campo de Força"
-			x: 12.0d
-			y: 1.75d
+			x: 13.08d
+			y: 3.52d
 		}
 		{
 			dependencies: ["500000000100C000"]
@@ -521,8 +537,8 @@
 				}
 			]
 			title: "Identificador Biométrico"
-			x: 12.0d
-			y: 3.5d
+			x: 13.08d
+			y: 5.17d
 		}
 		{
 			dependencies: ["0B00000000000116" "240000000102E000"]
@@ -549,6 +565,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Reconhecimento, não turismo"
 			tasks: [
 				{
@@ -560,8 +577,8 @@
 				}
 			]
 			title: "Forja das Almas"
-			x: 15.0d
-			y: 0.0d
+			x: 16.46d
+			y: 1.72d
 		}
 		{
 			dependencies: ["500000000100E000"]
@@ -603,8 +620,8 @@
 				}
 			]
 			title: "Prisão do Gelo"
-			x: 15.0d
-			y: 1.75d
+			x: 16.46d
+			y: 3.37d
 		}
 		{
 			dependencies: ["500000000100F000"]
@@ -635,7 +652,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Bate como quem fecha porta"
 			tasks: [
 				{
@@ -647,9 +665,12 @@
 				}
 			]
 			title: "Golem do End"
-			x: 15.0d
-			y: 3.5d
+			x: 16.46d
+			y: 5.02d
 		}
 	]
-	title: "Guerra e muralhas"
+	subtitle: [
+		"Tropa, trancas, campo de força e campanha para proteger o reino."
+	]
+	title: "Guerra e muralhas — defesa"
 }

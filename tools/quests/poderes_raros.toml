@@ -1,7 +1,8 @@
-titulo = "Poderes Raros"
-grupo = "tensura"
+titulo = "Poderes raros — roda e sombras"
+dica = "A Adaptabilidade, com a Roda do Dharma, e o Domador das Sombras. Tudo opcional."
+grupo = "evolucao"
 icone = "minecraft:wither_skeleton_skull"
-ordem = 65
+ordem = 5
 prefixo = "59"
 era = 0
 modo = "flexible"
@@ -28,6 +29,7 @@ opcional = true
 [[q]]
 nome = "roda"
 ramo = "Adaptabilidade"
+papel = "marco"
 titulo = "A Roda do Dharma"
 sub = "Oito raios e nenhuma pressa"
 texto = [
@@ -39,7 +41,6 @@ depende = ["sorteio"]
 tarefas = ["habilidade tensuramoreskills:adaptability"]
 premios = ["xp 45", "item minecraft:golden_carrot 8"]
 icone = "minecraft:clock"
-forma = "hexagon"
 opcional = true
 
 [[q]]
@@ -63,6 +64,7 @@ opcional = true
 [[q]]
 nome = "roda_dominada"
 ramo = "Adaptabilidade"
+papel = "fim"
 titulo = "Seis lugares"
 sub = "Memória de elefante, por um dia"
 texto = [
@@ -76,12 +78,12 @@ depende = ["quatro_giros"]
 tarefas = ["habilidade tensuramoreskills:adaptability MASTERED"]
 premios = ["xp 100", "item minecraft:experience_bottle 16"]
 icone = "minecraft:netherite_chestplate"
-forma = "gear"
 opcional = true
 
 [[q]]
 nome = "domador"
 ramo = "Domador das Sombras"
+papel = "marco"
 titulo = "Quem cai, levanta"
 sub = "Do seu lado, desta vez"
 texto = [
@@ -93,7 +95,6 @@ depende = ["sorteio"]
 tarefas = ["habilidade soberania:domador_das_sombras"]
 premios = ["xp 45", "item minecraft:bone 16"]
 icone = "minecraft:wither_skeleton_skull"
-forma = "hexagon"
 opcional = true
 
 [[q]]
@@ -135,6 +136,7 @@ opcional = true
 [[q]]
 nome = "sete_espacos"
 ramo = "Domador das Sombras"
+papel = "fim"
 titulo = "Sete lugares na fila"
 sub = "E dez para quem despertar"
 texto = [
@@ -146,5 +148,4 @@ depende = ["escudo"]
 tarefas = ["habilidade soberania:domador_das_sombras MASTERED"]
 premios = ["xp 100", "item minecraft:experience_bottle 16"]
 icone = "minecraft:netherite_sword"
-forma = "gear"
 opcional = true

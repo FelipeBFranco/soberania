@@ -2,12 +2,26 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "undergarden"
-	group: "0A000000000000E2"
+	group: "0A000000000000E8"
 	icon: {
 		id: "undergarden:catalyst"
 	}
 	id: "5600000000000000"
-	order_index: 53
+	images: [
+		{ alpha: 80, color: 0, height: 5.22d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.26d, x: 1.82d, y: 2.24d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.26d, x: 1.82d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_raizes.png", order: 2, rotation: 0.0d, width: 1.42d, x: 0.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.22d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.61d, x: 6.02d, y: 2.24d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.61d, x: 6.02d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_metal.png", order: 2, rotation: 0.0d, width: 1.25d, x: 4.89d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.08d, x: 1.75d, y: 8.16d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.08d, x: 1.75d, y: 5.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_esquecidos.png", order: 2, rotation: 0.0d, width: 2.42d, x: 1.34d, y: 5.23d }
+		{ alpha: 80, color: 0, height: 7.67d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.78d, x: 5.95d, y: 8.16d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.78d, x: 5.95d, y: 5.23d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_profundezas.png", order: 2, rotation: 0.0d, width: 2.75d, x: 5.38d, y: 5.23d }
+	]
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
@@ -35,8 +49,8 @@
 					type: "item"
 				}
 			]
-			shape: "hexagon"
-			size: 1.4d
+			shape: "gear"
+			size: 1.5d
 			subtitle: "O sol nunca ouviu falar daqui"
 			tasks: [
 				{
@@ -55,8 +69,8 @@
 				}
 			]
 			title: "Jardim de baixo"
-			x: 0.75d
-			y: 0.0d
+			x: 1.82d
+			y: 1.82d
 		}
 		{
 			dependencies: ["5600000001001000"]
@@ -92,8 +106,8 @@
 				}
 			]
 			title: "Jerimum Deprimido"
-			x: 0.0d
-			y: 1.75d
+			x: 1.07d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5600000001001000"]
@@ -102,6 +116,7 @@
 				""
 				"Um aquário na sala do trono impressiona mais que cabeça de dragão. E não cheira. Quase."
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "undergarden:gwibling_bucket"
 			}
@@ -119,6 +134,8 @@
 					type: "item"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Meio boi, meio peixe, inteiro fofo"
 			tasks: [
 				{
@@ -130,8 +147,8 @@
 				}
 			]
 			title: "Boixinho"
-			x: 1.5d
-			y: 1.75d
+			x: 2.58d
+			y: 3.57d
 		}
 		{
 			dependencies: ["5600000001001000"]
@@ -164,6 +181,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Pesado, teimoso, resistente"
 			tasks: [
 				{
@@ -182,8 +200,8 @@
 				}
 			]
 			title: "Obstrúmio"
-			x: 4.5d
-			y: 0.0d
+			x: 5.28d
+			y: 1.72d
 		}
 		{
 			dependencies: ["5600000001004000"]
@@ -219,8 +237,8 @@
 				}
 			]
 			title: "Comércio com um Pedrudo"
-			x: 4.5d
-			y: 1.75d
+			x: 5.28d
+			y: 3.37d
 		}
 		{
 			dependencies: ["5600000001001000"]
@@ -264,8 +282,8 @@
 				}
 			]
 			title: "Tocha de Fragmento"
-			x: 6.0d
-			y: 0.0d
+			x: 6.92d
+			y: 1.57d
 		}
 		{
 			dependencies: ["5600000001004000"]
@@ -298,6 +316,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Quem esqueceu, esqueceu lá dentro"
 			tasks: [
 				{
@@ -316,8 +335,8 @@
 				}
 			]
 			title: "Corredores Esquecidos"
-			x: 9.75d
-			y: 0.0d
+			x: 1.75d
+			y: 6.59d
 		}
 		{
 			dependencies: ["5600000001007000"]
@@ -348,8 +367,8 @@
 					type: "random"
 				}
 			]
-			shape: "diamond"
-			size: 1.4d
+			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Fora de garantia"
 			tasks: [
 				{
@@ -361,8 +380,8 @@
 				}
 			]
 			title: "Guardião Esquecido"
-			x: 9.75d
-			y: 1.75d
+			x: 1.75d
+			y: 8.39d
 		}
 		{
 			dependencies: ["5600000001008000"]
@@ -409,8 +428,8 @@
 				}
 			]
 			title: "Ferramentas Esquecidas"
-			x: 9.0d
-			y: 3.5d
+			x: 1.0d
+			y: 10.04d
 		}
 		{
 			dependencies: ["5600000001008000"]
@@ -421,6 +440,7 @@
 				""
 				"&7Veja antes: Jerimum Deprimido.&r"
 			]
+			icon_scale: 0.8d
 			icon: {
 				id: "undergarden:carved_gloomgourd"
 			}
@@ -444,6 +464,8 @@
 					type: "random"
 				}
 			]
+			shape: "diamond"
+			size: 1.0d
 			subtitle: "Agora é sua. Boa sorte."
 			tasks: [
 				{
@@ -455,8 +477,8 @@
 				}
 			]
 			title: "Máquina Esquecida"
-			x: 10.5d
-			y: 3.5d
+			x: 2.5d
+			y: 10.04d
 		}
 		{
 			dependencies: ["5600000001009000" "5600000001006000"]
@@ -489,6 +511,7 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.3d
 			subtitle: "Havia um motivo para a barreira"
 			tasks: [
 				{
@@ -500,8 +523,8 @@
 				}
 			]
 			title: "Cada vez mais fundo"
-			x: 14.25d
-			y: 0.0d
+			x: 5.75d
+			y: 6.59d
 		}
 		{
 			dependencies: ["560000000100B000"]
@@ -543,8 +566,8 @@
 				}
 			]
 			title: "Antídoto"
-			x: 13.5d
-			y: 1.75d
+			x: 4.9d
+			y: 8.64d
 		}
 		{
 			dependencies: ["560000000100C000"]
@@ -586,8 +609,8 @@
 				}
 			]
 			title: "Infusor"
-			x: 13.5d
-			y: 3.5d
+			x: 4.9d
+			y: 10.54d
 		}
 		{
 			dependencies: ["560000000100B000"]
@@ -619,7 +642,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.6d
+			size: 1.8d
 			subtitle: "Eles chegaram primeiro"
 			tasks: [
 				{
@@ -631,9 +654,12 @@
 				}
 			]
 			title: "Acampamento dos Cidadãos"
-			x: 15.0d
-			y: 1.75d
+			x: 6.6d
+			y: 8.64d
 		}
 	]
-	title: "Undergarden"
+	subtitle: [
+		"O mundo debaixo do mundo: metais novos e Corredores Esquecidos."
+	]
+	title: "Undergarden — jardim de baixo"
 }

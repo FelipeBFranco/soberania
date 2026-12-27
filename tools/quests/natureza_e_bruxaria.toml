@@ -1,7 +1,8 @@
-titulo = "Natureza e bruxaria"
-grupo = "pilares"
+titulo = "Natureza e bruxaria — Hexerei"
+dica = "Hexerei, Nature's Aura e Roots: caldeirão, vassoura e aura."
+grupo = "mana"
 icone = "hexerei:mixing_cauldron"
-ordem = 43
+ordem = 5
 prefixo = "4C"
 era = 2
 laterais = "texto"
@@ -16,8 +17,6 @@ nome = "salvia"
 ramo = "Bruxaria"
 titulo = "Sálvia no mato"
 sub = "Toda bruxa começa capinando"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "Quebre mato até aparecer a &bSemente de Sálvia&r e plante. É a erva de limpeza das bruxas, e também o ingrediente do livro delas.",
   "",
@@ -48,10 +47,9 @@ premios = ["xp 60", "item minecraft:lily_pad 8"]
 [[q]]
 nome = "caldeirao"
 ramo = "Bruxaria"
+papel = "marco"
 titulo = "Caldeirão de Mistura"
 sub = "Mexa, não sacuda"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Um caldeirão comum, ferro, duas tochas e um &bCristal Mágico de Baixa Qualidade&r, tirado de monstro. É a bancada, o fogão e a adega da bruxa.",
   "",
@@ -114,10 +112,9 @@ premios = ["xp 60", "item minecraft:glass_bottle 4"]
 [[q]]
 nome = "vassoura"
 ramo = "Bruxaria"
+papel = "marco"
 titulo = "Vassoura de Salgueiro"
 sub = "Habilitação categoria V"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "Troncos de salgueiro, ouro, mandrágora, trigo, uma garrafa de sangue e um &bSigilo Arcano&r, tudo num balde de água no caldeirão.",
   "",
@@ -150,10 +147,9 @@ premios = ["xp 75", "item minecraft:leather 16"]
 [[q]]
 nome = "folha_de_ouro"
 ramo = "Aura natural"
+papel = "marco"
 titulo = "Árvore brilhante"
 sub = "Dinheiro dá em árvore, sim"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "O &bNature's Aura&r trabalha com a força que já está no lugar. Comece com uma &bFibra Brilhante&r, de folhas, pepitas de ouro e mato, e use nas folhas de uma árvore.",
   "",
@@ -216,10 +212,9 @@ premios = ["xp 75", "item minecraft:apple 8"]
 [[q]]
 nome = "altar_natural"
 ramo = "Aura natural"
+papel = "marco"
 titulo = "Altar natural"
 sub = "Uma bacia para o que não se vê"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Pedra, ouro, folha dourada e o Token da alegria no ritual dão o &bAltar natural&r. Ele fica no meio de uma base de madeira e tijolos de pedra, com colunas coroadas por &bTijolos de pedra dourada&r. O livro mostra em 3D.",
   "",
@@ -268,10 +263,9 @@ premios = ["xp 75", "item minecraft:stone 32"]
 [[q]]
 nome = "oferenda"
 ramo = "Aura natural"
+papel = "marco"
 titulo = "Oferenda aos deuses"
 sub = "Eles aceitam pagamento em ferro"
-forma = "hexagon"
-tamanho = 1.5
 texto = [
   "Cerque a &bMesa de oferendas&r com flores, como no livro. Deixe ferro infuso na tigela e jogue por perto um &bEspírito do chamado&r, feito de aura engarrafada, diamante, ferro infuso e ouro contaminado.",
   "",
@@ -291,8 +285,6 @@ nome = "raiz_antiga"
 ramo = "Raízes"
 titulo = "Raiz Antiga"
 sub = "Uma em quarenta, e paciência"
-forma = "gear"
-tamanho = 1.5
 texto = [
   "De vez em quando, mato alto solta uma &bRaiz Antiga&r. Com pedra e sementes de trigo ela vira a &bTabuleta Rúnica&r, o guia do &bRoots Classic&r.",
   "",
@@ -320,10 +312,9 @@ premios = ["xp 60", "item minecraft:sunflower 4"]
 [[q]]
 nome = "cajado"
 ramo = "Raízes"
+papel = "marco"
 titulo = "Imbuidor"
 sub = "Um graveto com carreira"
-forma = "hexagon"
-tamanho = 1.25
 texto = [
   "O &bImbuidor&r passa o pó para um graveto e devolve um &bCajado&r. &eSegure o botão direito&r por um segundo e solte para lançar.",
   "",

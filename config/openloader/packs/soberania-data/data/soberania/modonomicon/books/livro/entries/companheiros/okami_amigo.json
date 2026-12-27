@@ -1,0 +1,34 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.okami_amigo.nome",
+ "description": "livro.soberania.companheiros.okami_amigo.desc",
+ "icon": {
+  "item": "minecraft:golden_apple"
+ },
+ "x": -3,
+ "y": 4,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 12,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami_amigo.0.title",
+   "text": "livro.soberania.companheiros.okami_amigo.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.okami_amigo.1.title",
+   "text": "livro.soberania.companheiros.okami_amigo.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/okami",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

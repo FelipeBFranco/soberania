@@ -1,0 +1,44 @@
+{
+ "category": "mana",
+ "name": "livro.soberania.mana.adaptabilidade.nome",
+ "description": "livro.soberania.mana.adaptabilidade.desc",
+ "icon": {
+  "item": "minecraft:clock"
+ },
+ "x": -1,
+ "y": -3,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 3,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.adaptabilidade.0.title",
+   "text": "livro.soberania.mana.adaptabilidade.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.adaptabilidade.1.title",
+   "text": "livro.soberania.mana.adaptabilidade.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.adaptabilidade.2.title",
+   "text": "livro.soberania.mana.adaptabilidade.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.adaptabilidade.3.title",
+   "text": "livro.soberania.mana.adaptabilidade.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "mana/habilidades",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

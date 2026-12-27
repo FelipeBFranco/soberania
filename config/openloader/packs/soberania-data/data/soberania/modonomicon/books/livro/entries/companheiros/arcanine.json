@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.arcanine.nome",
+ "description": "livro.soberania.companheiros.arcanine.desc",
+ "icon": {
+  "item": "minecraft:blaze_powder"
+ },
+ "x": 3,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 6,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:arcanine",
+   "name": "livro.soberania.companheiros.arcanine.0.name",
+   "text": "livro.soberania.companheiros.arcanine.0.text",
+   "scale": 0.5
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/lycanroc",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

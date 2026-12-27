@@ -1,0 +1,39 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.nacoes.nome",
+ "description": "livro.soberania.capital.nacoes.desc",
+ "icon": {
+  "item": "minecraft:red_banner"
+ },
+ "x": -1,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 7,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.nacoes.0.title",
+   "text": "livro.soberania.capital.nacoes.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.nacoes.1.title",
+   "text": "livro.soberania.capital.nacoes.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.nacoes.2.title",
+   "text": "livro.soberania.capital.nacoes.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/capital",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

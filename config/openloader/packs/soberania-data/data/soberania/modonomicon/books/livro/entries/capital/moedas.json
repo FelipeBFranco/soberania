@@ -1,0 +1,34 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.moedas.nome",
+ "description": "livro.soberania.capital.moedas.desc",
+ "icon": {
+  "item": "tensura:silver_coin"
+ },
+ "x": 3,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.moedas.0.title",
+   "text": "livro.soberania.capital.moedas.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.moedas.1.title",
+   "text": "livro.soberania.capital.moedas.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/moradores",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

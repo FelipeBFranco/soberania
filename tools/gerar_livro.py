@@ -1,6 +1,6 @@
 """Gera o Livro da Soberania (Modonomicon): dados em soberania-data e textos em soberania-pt-br. Uso: python tools/gerar_livro.py
 Edite os textos AQUI, nunca nos JSON. Página de texto cabe ~300 letras com título; com imagem, ~110."""
-import json, os, shutil
+import json, os, re, shutil
 R = os.path.dirname(os.path.abspath(__file__)) + '/../config/openloader/packs/'
 D = R + 'soberania-data/data/soberania/modonomicon/books/livro/'; L = R + 'soberania-pt-br/assets/soberania/lang/'
 T = lambda titulo, texto: {'type': 'text', 'title': titulo, 'text': texto}
@@ -10,6 +10,12 @@ def C(receita, texto='', segunda=None): return {'type': 'crafting_recipe', 'reci
 def E(ent, nome, texto, escala=.8): return {'type': 'entity', 'entity_id': ent, 'name': nome, 'text': texto, 'scale': escala}
 def ir(texto, destino): return f'[{texto}](entry://soberania:livro/{destino})'
 N = '\\\n\\\n'  # parágrafo
+# O que ainda não está decidido sobre os companheiros mora SÓ aqui (e em nenhuma missão). Troque o texto e gere de novo.
+NASCIMENTO = 'A_DEFINIR_NASCIMENTO'       # onde nascem Lycanroc, Arcanine, Ninetales, Espeon, Umbreon e Litten (página de texto, ~300 letras)
+OKAMI_TEMPLO = 'A_DEFINIR_OKAMI'          # como é o templo e em que parte do Aether procurar (~200 letras)
+OKAMI_ALTAR = 'A_DEFINIR_OKAMI'           # o que se faz no altar para acordá-lo (~200 letras)
+OKAMI_LUTA = 'A_DEFINIR_OKAMI'            # as fases da luta e o que ele solta (~300 letras)
+OKAMI_DOMAR = 'A_DEFINIR_OKAMI'           # como se domestica depois da vitória (~200 letras)
 # capítulo: (id, nome, ícone, [ (id, nome, descrição, ícone, x, y, forma, pais, páginas) ])   forma: 0 quadrado, 1 estrela, 2 redondo; ouro = principal
 LIVRO = [
  ('comeco', 'Comece aqui', 'soberania:livro_da_soberania', 'comeco', [
@@ -34,6 +40,19 @@ LIVRO = [
   ('tomo', 'O Tomo dos Guias', 'O outro livro da sua mochila', 'akashictome:tome', 2, 2, (0, 1), ['bem_vindo'], [
     I('akashictome:tome', 'Tomo dos Guias', 'Os **manuais dos mods**, num livro só. Clique com o botão direito e escolha.' + N + 'Para voltar ao Tomo, bata no ar com o livro na mão.'),
     T('Não leia tudo', 'São mais de quarenta manuais. Ninguém precisa ler todos.' + N + 'Abra o de um mod **quando for mexer nele**. Este livro aqui, o da Soberania, é o que mostra o caminho.' + N + 'Perdeu o Tomo? Um livro e uma estante fazem outro.')]),
+  ('comodidades', 'O que o pack já faz', 'Menos trabalho para você', 'minecraft:chest', -2, 2, (0, 1), ['bem_vindo'], [
+    T('Sem apertar nada', '**Morreu?** Os itens ficam num túmulo, no lugar da morte.' + N + '**Ferramenta quebrou?** Outra igual sai do inventário para a sua mão.' + N + '**Tem um ímã?** Os itens do chão vêm até você. **;** liga e desliga (**Ç** no teclado brasileiro).'),
+    T('Com um clique', '**Organizar:** botão do meio do mouse, com o baú aberto.' + N + '**Colher:** botão direito na planta madura. Ela continua plantada.' + N + '**Árvore e veio inteiros:** segure a **crase** e quebre um bloco.' + N + 'Veja também ' + ir('Baús próximos', 'comeco/baus') + '.')]),
+  ('baus', 'Baús próximos', 'Guardar sem abrir nada', 'minecraft:barrel', 0, 4, (0, 0), ['teclas'], [
+    T('Duas teclas', 'Valem para baús, barris e mochilas a até **10 blocos** de você.' + N + '**[** guarda o item da mão onde já existe um igual\\\n**]** completa a pilha da mão' + N + 'No teclado brasileiro, são as teclas do **´** e do **[**, ao lado do **P**.'),
+    T('Com Shift e Ctrl', '**Shift + [** guarda tudo que já tem um igual. A barra rápida fica com você.' + N + '**Shift + ]** completa as pilhas já começadas.' + N + '**Ctrl + [** guarda mesmo sem igual. Perto de máquinas evite: elas também contam como baú.'),
+    T('Onde foi parar?', '**F12** acende os baús que têm o item da mão, a até 32 blocos. Verde é igual; azul é do mesmo tipo.' + N + 'Com uma tela aberta, vale o item sob o mouse.' + N + 'Em terra ou colônia dos outros não funciona: só para quem pode abrir os baús de lá.')]),
+  ('roda', 'Roda de atalhos', 'Para o que não tem tecla', 'minecraft:compass', 2, 4, (0, 1), ['baus'], [
+    T('Segure o =', 'Segure **=**, aponte e clique. A roda traz o que ficou sem tecla: acessórios, armadura cosmética, terminal sem fio, jato, lista de chefes, equipe e territórios.' + N + 'Algumas ações só funcionam com o item no corpo ou no inventário.'),
+    T('Do seu jeito', '**Botão direito** numa ação faz dela a favorita: **=** passa a dispará-la direto.' + N + 'Para ver a roda de novo, segure **Alt direito** e aperte **=**.' + N + 'Para mudar a lista: Opções, Controles, Teclas, *KeyBind Bundles*, **Editar**.')]),
+  ('amigos', 'Jogar com amigos', 'Um mundo, vários reinos', 'minecraft:cake', -2, 4, (0, 0), ['comodidades'], [
+    T('Abrir a casa', 'Quem tem o computador mais forte abre o mundo e escolhe **Abrir para LAN**. Todos precisam da **mesma versão** do pack.' + N + 'Quer jogar no reino do amigo? Ele faz de você **oficial**, na Prefeitura. Quer o seu? Funde outro: cabem vários.'),
+    T('Paz por padrão', 'Na sua colônia, quem é de fora não constrói, não abre baú e não fere você.' + N + 'Invasão só vem com o dono ou um oficial no jogo.' + N + 'Para brigar de verdade existe ' + ir('a guerra combinada', 'capital/guerra') + '.')]),
  ]),
  ('reino', 'Reino', 'minecolonies:blockhuttownhall', 'reino', [
   ('colonia', 'Fundar a colônia', 'Do acampamento à vila', 'minecolonies:blockhuttownhall', 0, 0, (1, 1), [], [
@@ -46,12 +65,68 @@ LIVRO = [
   ('vassalos', 'Vassalos', 'Seu monstro vira cidadão', 'soberania:selo_de_vassalagem', 4, 0, (1, 1), ['nomear'], [
     F('vassalos', 'Só existe aqui: o monstro que você nomeou vira morador da sua colônia.'),
     T('O juramento', '**1.** Tenha uma colônia com Taverna.' + N + '**2.** Leve o monstro nomeado para dentro dela.' + N + '**3.** Use o Selo nele. Ele jura lealdade e aparece na Taverna.' + N + '**4.** Contrate. Ele trabalha como qualquer cidadão, **com a cara que tinha**.'),
-    C('soberania:ponte/selo_de_vassalagem', 'Uma receita faz dois Selos.')]),
+    C('soberania:ponte/selo_de_vassalagem', 'Uma receita faz dois Selos.'),
+    T('A ficha dele', 'Clique com um Selo num vassalo que já é cidadão: aparecem nome, raça, classe, EP e habilidades. O Selo **não é gasto**.' + N + 'Os guardas da colônia deixam em paz os seus súditos.' + N + '**Dragão não jura:** o Selo se recusa. Veja ' + ir('Dragões', 'mundo/dragoes') + '.')]),
   ('oficios', 'Artesãos do reino', 'O que só a colônia faz barato', 'soberania:peca_de_mestre', 2, 1, (0, 0), ['colonia'], [
     I('soberania:peca_de_mestre', 'Peça de Mestre', 'O **Ferreiro** faz com ferro e liga de andesito, depois da pesquisa na Universidade. Abre a Mão de Latão, o Infusor Metalúrgico e mais.'),
     I('soberania:sigilo_arcano', 'Sigilo Arcano', 'O **Feiticeiro** no nível 2 faz com papel, lápis-lazúli e Gema de Fonte. Abre o Livro de Mago, a Forja de Pergaminhos e mais.'),
     T('Encomende', 'Use a **Caixa postal** da colônia para pedir.' + N + 'Quanto maior o nível da cabana, mais peças por encomenda.' + N + 'Sem colônia também dá, à mão, mas pede o cristal de um monstro com 3.000 EP ou mais.'),
     I('mekanism:steel_casing', 'O Mecânico', 'No nível 2, a **Cabana do Mecânico** monta o miolo das máquinas do Mekanism, do Ender IO e do Industrial Foregoing.' + N + 'Saem **dois** pelo preço de um. Se vai montar fábrica, contrate um.')]),
+  ('vigia', 'Colono parado?', 'A lista do que eles esperam', 'minecolonies:clipboard', 0, 2, (0, 0), ['colonia'], [
+    T('Pergunte ao reino', 'Digite **/soberania colonos**. A lista mostra:\n\n- o que cada um espera de você\n- por que cada parado está parado\n- onde alguém fica preso, com as coordenadas\n\nDe manhã, se houver algo a resolver, o dono e os oficiais recebem um aviso com **[Ver]**.'),
+    T('Chuva não é desculpa', 'Aqui os colonos **trabalham na chuva**. O que para todo mundo é noite e invasão.' + N + 'Sem motivo na lista? Olhe o ícone sobre a cabeça dele e abra a **Prancheta**: pedido em aberto é item faltando.'),
+    T('O caminho', 'Ligue as cabanas com **estrada**: caminho de terra, cascalho, tijolos de pedra, tábuas ou os caminhos do Macaw\'s. Pedregulho não conta.' + N + 'Ponte com **3 blocos** de largura e porta comum. Porta de garagem e portão duplo, para eles, são parede.')]),
+  ('terra', 'A sua terra', 'Onde fundar e quem manda', 'minecraft:oak_fence_gate', 0, -2, (0, 1), ['colonia'], [
+    T('Longe do centro', 'A colônia precisa ficar a **250 blocos** ou mais do ponto onde se nasce. A partir da praça da ' + ir('Capital', 'capital/capital') + ', conte uns 300.' + N + 'Quem não é da colônia não constrói, não quebra, não abre baú nem reivindica o terreno. Explosão não tira bloco.'),
+    T('O que vem junto', 'Fundou? O mundo nota:\n\n- você escolhe ' + ir('o seu governo', 'capital/governo') + '\n- uma nação manda ' + ir('um emissário', 'capital/emissario') + '\n- com o tempo, alguém pode mandar ' + ir('um ultimato', 'capital/ultimato') + '\n\nO tempo do reino só corre com alguém dele no jogo.')]),
+ ]),
+ ('capital', 'Império e nações', 'tensura:gold_coin', 'coroa', [
+  ('capital', 'A Capital', 'Tecnocracia Stifler', 'create:brass_casing', 0, 0, (1, 1), [], [
+    T('Onde você nasce', 'Em mundo novo, você acorda na praça da **Capital**, sede da **Tecnocracia Stifler**: muralha, engrenagens, cristal e um trem suspenso.' + N + 'Lá dentro não nasce monstro, ninguém se fere em briga de jogador e nada explode. Portas e baús abrem, mas não dá para construir nem quebrar.'),
+    T('O que há nela', '**Norte:** a ' + ir('cidadela', 'capital/cidadela') + ' do Imperador, a academia e a indústria\\\n**Oeste:** guilda, quartel e taverna\\\n**Leste:** forja, estação e alquimista\\\n**Sul:** mercado e padaria' + N + 'Perdeu-se? **/soberania capital onde**.'),
+    T('Mundo antigo', 'A cidade só aparece sozinha em **mundo novo**. Quem já tinha uma Capital continua com a dela.' + N + 'Num mundo sem cidade, quem tem comandos liberados pode erguer uma com **/soberania capital fundar**. Faça uma cópia do mundo antes.')]),
+  ('cidadela', 'A cidadela', 'O trono do Imperador Nero', 'create:precision_mechanism', 2, -2, (1, 0), ['capital'], [
+    T('Ao norte da praça', 'Atravesse a esplanada, suba a escadaria entre os dois autômatos e passe pelo portal do relógio. O trono fica no fim do **tapete roxo**.' + N + 'A nave de um lado é da engenharia; a do outro, da magia. Pode entrar: o castelo está aberto a quem vem em paz.'),
+    T('Imperador Nero', 'Ele recebe **sentado no trono**, de armadura tecnológica, com a **Roda do Dharma** girando sobre a cabeça.' + N + 'Dá os ' + ir('cinco serviços', 'capital/servicos') + ', registra ' + ir('o seu governo', 'capital/governo') + ' e fala das ' + ir('outras nações', 'capital/nacoes') + '.' + N + 'A mesma roda pode ser sua: ' + ir('Adaptabilidade', 'mana/adaptabilidade') + '.'),
+    T('A corte', '**Otto Rendel**, conselheiro engenheiro: por onde começar com máquinas.' + N + '**Lúcio Arcano**, mago da corte: por onde começar com magia, e o que é o despertar.' + N + 'Os dois ficam na sala do trono.')]),
+  ('guardas', 'A Guarda Imperial', 'O Fuzil Arcano', 'minecraft:shield', 4, -2, (0, 0), ['cidadela'], [
+    T('Quem vigia', 'São vinte e quatro: na escadaria, no portal, na sala do trono e nos quatro portões.' + N + 'Clique em um para conversar. Ele diz onde fica o Imperador.' + N + 'Quem manda neles é a **General Valka Ferraz**, no pátio do castelo. Ela vende flechas, escudo e armadura de ferro.'),
+    T('O Fuzil Arcano', 'É a arma da Guarda: metal de fábrica e cristal de mana.' + N + 'Os guardas **não atiram**. Quem protege a cidade é a própria proteção dela, que não deixa ninguém ferir nem quebrar.' + N + 'O fuzil não tem receita e não se compra. É do uniforme.')]),
+  ('moradores', 'Moradores e lojas', 'Quem vende o quê', 'minecraft:emerald', 2, 0, (0, 0), ['capital'], [
+    T('Conversar', 'Clique com o **botão direito**. Responda com o mouse ou com os números do teclado.' + N + 'Várias pessoas podem falar e comprar com o mesmo morador ao mesmo tempo.' + N + 'Eles vendem, mas **não compram**: moeda vem de serviço, contrato e aventura.'),
+    T('No comércio', '**Bruna do Malho**, ferreira\\\n**Seu Anselmo**, padeiro\\\n**Zuleica**, alquimista: poções\\\n**Dona Firmina**, taverneira: comida e boatos\\\n**Tobias**, ' + ir('cambista', 'capital/moedas') + N + '**Irmão Lauro**, o sacerdote, explica o que houve com o seu corpo.'),
+    T('Caio das Rotas', 'Na praça, ele vende o caminho até vilas, torres e ruínas.' + N + 'Você recebe um **mapa com um X** e um ponto no minimapa. Se ele não achar nada por perto, não cobra.')]),
+  ('moedas', 'Moedas', 'Quanto vale cada uma', 'tensura:silver_coin', 4, 0, (0, 1), ['moradores'], [
+    T('A conta', '**10 bronzes** = 1 prata\\\n**25 pratas** = 1 ouro\\\n**10 ouros** = 1 estelar' + N + 'O cambista fica com uma moeda a mais para juntar pequenas numa grande. Desfazer é de graça.'),
+    T('Moeda dos outros', 'Cada ' + ir('nação', 'capital/nacoes') + ' tem a sua. Ela só serve para comprar de lá, ou para trocar no cambista da Capital.' + N + 'O valor sobe e desce com a sorte da nação. Veja quanto vale hoje em **/soberania mundo**.')]),
+  ('servicos', 'Serviços e contratos', 'Trabalho pago em moeda', 'minecraft:writable_book', 6, 0, (0, 0), ['moedas'], [
+    T('Os cinco serviços', 'O Imperador tem cinco pedidos, um depois do outro:\n\n- limpar a estrada\n- encher o celeiro\n- visitar a vila vizinha\n- fundar a sua colônia\n- derrubar um posto de saqueadores\n\nSão opcionais. Volte a ele para entregar cada um.'),
+    T('A guilda', 'No balcão da casa da guilda, **Mestra Odila** registra aventureiros e mostra os **contratos**: entrega, caça e visita, do rank F ao S.' + N + 'Pegue um papel, cumpra e volte para receber.' + N + 'Na caça, o que um amigo derruba a até 32 blocos também conta.')]),
+  ('governo', 'O seu governo', 'Rei, Imperatriz ou Engenheiro', 'minecraft:white_banner', 0, -2, (0, 1), ['capital'], [
+    T('Quatro nomes', '**Reino:** Rei, Rainha\\\n**Império:** Imperador, Imperatriz\\\n**Teocracia:** Sumo Sacerdote, Suma Sacerdotisa\\\n**Tecnocracia:** Grão-Engenheiro, Grã-Engenheira' + N + 'É só o nome: nenhum é mais forte. Sem escolha, fica Reino.'),
+    T('Como escolher', 'O chat pergunta quando você funda a colônia. Clique no título.' + N + 'Para mudar depois: **/soberania governo**, ou fale com o Imperador. Só quem fundou escolhe.' + N + 'O título aparece nas notícias, e os emissários passam a usá-lo.')]),
+  ('nacoes', 'Três bandeiras', 'Elas vivem sem você', 'minecraft:red_banner', 0, 2, (1, 1), ['capital'], [
+    T('Os vizinhos', '**Concílio de Velaris:** magos. Costumam cumprir o que assinam.' + N + '**Clãs de Drakmor:** bárbaros. São os mais rápidos a mandar um exército.' + N + '**Liga de Ouro de Sarvessa:** mercadores. Preferem comprar você a brigar com você.'),
+    T('O mundo anda', 'As nações brigam, enriquecem e trocam de governante, com você ou sem você. As notícias chegam no chat como **[Mundo]**.' + N + '**/soberania mundo** mostra cada uma: o humor com você, o que produz, o que falta, o valor da moeda e onde fica o ' + ir('posto', 'capital/posto') + '.'),
+    T('Elas lembram', 'Cada nação guarda o que você fez, de bom e de ruim.' + N + 'Aliar-se a uma incomoda as inimigas dela. Cabem **duas alianças** ao mesmo tempo: escolha bem.')]),
+  ('emissario', 'O emissário', 'Alguém bate à porta', 'minecraft:paper', 2, 2, (0, 0), ['nacoes'], [
+    T('Quem é esse?', 'Um dia depois da fundação, a nação mais próxima manda alguém até a sua **Prefeitura**.' + N + 'Ele propõe comércio, aliança, tributo ou paz. Responde o **dono** ou um **oficial**.' + N + 'Ele espera **três dias**. Ir embora sem resposta deixa a corte dele ofendida.'),
+    T('Com tratado', 'Aceitou comércio? O emissário fica morando perto da Prefeitura e cuida das ' + ir('cargas', 'capital/cargas') + ' e dos ' + ir('trabalhos', 'capital/posto') + '.' + N + 'Paz assinada vale 30 dias. Aliado ajuda quando vem um ' + ir('cerco', 'capital/cerco') + '.')]),
+  ('cargas', 'Cargas e caravana', 'Comércio com lhamas', 'minecraft:lead', 4, 2, (0, 0), ['emissario'], [
+    T('Mandar e encomendar', 'Fale com o emissário que ficou:' + N + '**Mandar carga:** 64 do que falta lá. Pagam na moeda deles.' + N + '**Encomendar:** 64 do que eles fazem. Você paga na moeda deles.' + N + 'Uma carga por vez em cada sentido.'),
+    T('A viagem', 'Um caravaneiro com **duas lhamas** vem à Prefeitura buscar ou trazer.' + N + 'Leva dias, e às vezes há bandidos: eles ficam com metade. Em tempo de guerra é mais comum.' + N + 'Quer evitar? Leve em mãos até o ' + ir('posto', 'capital/posto') + '.')]),
+  ('posto', 'Posto e trabalhos', 'A porta de cada nação', 'minecraft:campfire', 6, 2, (0, 1), ['cargas'], [
+    T('Posto de fronteira', 'Cada nação tem um, nas coordenadas de **/soberania mundo**. Ele aparece quando alguém chega perto pela primeira vez.' + N + 'Com tratado, a carga entregue ali em pessoa paga **um quarto a mais** e não encontra bandido.'),
+    T('Trabalho', 'Emissários e guardas de posto pagam, na moeda deles, por caçar o que assombra as estradas.' + N + 'Um trabalho por jogador, com **cinco dias** de prazo. O que um amigo caçar a até 32 blocos de você também conta.')]),
+  ('ultimato', 'Ultimato', 'Pagar, regatear ou jurar', 'minecraft:iron_sword', 2, 4, (0, 0), ['emissario'], [
+    T('Ninguém ataca sem avisar', 'A nação com rancor manda um emissário com um preço em pratas e **três dias** de prazo.' + N + '**Pagar:** duas semanas de trégua.' + N + '**Regatear:** uma vez só. Cede quem está em guerra, tem palavra ou vê que você tem aliados.' + N + '**Recusar:** prepare o ' + ir('muro', 'capital/cerco') + '.'),
+    T('Jurar lealdade', 'Você vira vassalo da nação: paga um tributo pequeno por semana e ganha **comércio e proteção**.' + N + 'Deixar de pagar quebra o juramento e faz um inimigo que não esquece.' + N + 'O contrário também existe: os ' + ir('seus vassalos', 'reino/vassalos') + '.')]),
+  ('cerco', 'O cerco', 'Ao cair da noite', 'minecraft:crossbow', 4, 4, (0, 0), ['ultimato'], [
+    T('Quando vem', 'Recusou o ultimato? O exército chega ao **cair da noite** do dia seguinte. A notícia avisa.' + N + 'Só colônia já crescida é atacada, no máximo uma vez a cada duas semanas do jogo, e nunca com todo mundo fora.' + N + 'Eles arrombam portas, mas não quebram a construção.'),
+    T('Como aguentar', '- Torre de Guarda e Quartel com gente dentro\n- muro, luz e portão fechado\n- vassalos fortes por perto\n- **aliados:** cada um corta o caminho de parte da tropa\n\nSe a colônia não estava pronta, o exército espera algumas noites e desiste.')]),
+  ('guerra', 'Guerra entre reinos', 'Só com o aceite dos dois', 'minecraft:netherite_sword', 0, 4, (0, 0), ['nacoes'], [
+    T('O desafio', '**/soberania guerra desafiar** *pratas reino*' + N + 'O outro responde com **/soberania guerra aceitar** ou **recusar**, em 5 minutos. Os dois apostam a mesma prata, de 0 a 500.' + N + 'Aceitou? Um minuto para se preparar.'),
+    T('A luta', 'Cada adversário derrotado vale **um ponto**. Vence quem fizer **7**, ou quem estiver na frente em 15 minutos, e leva tudo.' + N + 'Ninguém perde item: quem cai acorda na própria Prefeitura. Nada se quebra, e a Capital fica de fora.')]),
  ]),
  ('ferro', 'Ferro', 'create:cogwheel', 'ferro', [
   ('create', 'Primeiras máquinas', 'Água, eixo e engrenagem', 'create:water_wheel', 0, 0, (1, 1), [], [
@@ -80,13 +155,69 @@ LIVRO = [
     T('Evoluir', 'Cada raça tem um caminho próprio: goblin vira hobgoblin, orc vira orc superior, e assim por diante.' + N + 'No painel **K** você vê o que falta para a próxima forma.' + N + 'Lá longe esperam dois títulos: **Herói Verdadeiro** e **Lorde Demônio Verdadeiro**.')]),
   ('habilidades', 'Habilidades', 'Use até virar parte de você', 'minecraft:enchanted_book', 2, -1, (0, 0), ['ep'], [
     T('De onde vêm', '**Resistências:** apanhando.' + N + '**Comuns e Extras:** usando o corpo, lutando e estudando.' + N + '**Intrínsecas:** da raça.' + N + '**Únicas:** raras. Uma vem no nascimento; as outras são conquista ou muita sorte.'),
-    T('Maestria', 'Toda habilidade tem uma barra. Quanto mais usa, mais enche, e cheia ela melhora.' + N + 'Coloque as preferidas em **Z**, **X** e **C** pelo painel **K**.' + N + 'Quem tem o **Grande Sábio** ganha uma conselheira com voz própria: aperte **Y**.')]),
+    T('Maestria', 'Toda habilidade tem uma barra. Quanto mais usa, mais enche, e cheia ela melhora.' + N + 'Coloque as preferidas em **Z**, **X** e **C** pelo painel **K**.' + N + 'Algumas únicas mudam o jogo: ' + ir('Grande Sábio', 'mana/sabia') + ', ' + ir('Adaptabilidade', 'mana/adaptabilidade') + ' e ' + ir('Domador das Sombras', 'mana/sombras') + '.')]),
+  ('sabia', 'A Grande Sábia', 'A voz na sua cabeça', 'minecraft:amethyst_shard', 4, -1, (0, 0), ['habilidades'], [
+    T('Quem é ela', 'Quem tem a única **Grande Sábio** ganha uma conselheira. Ela anuncia cada habilidade nova e lê as criaturas para você.' + N + '**Y** abre o console dela.\\\n**Shift + Y** lê quem está em volta.'),
+    T('Fale com ela', 'Segure a tecla **\'** e diga uma frase. No teclado brasileiro, é a tecla do **~**.' + N + 'Ela só entende as **frases exatas** da lista. A lista completa está no guia do pack.')]),
+  ('adaptabilidade', 'Adaptabilidade', 'A Roda do Dharma', 'minecraft:clock', 0, -3, (1, 0), ['habilidades'], [
+    T('A roda', 'Quem tem a única **Adaptabilidade** carrega a **Roda do Dharma** sobre a cabeça. Os outros também a veem. Com a habilidade desligada, ela fica apagada.' + N + 'O ' + ir('Imperador Nero', 'capital/cidadela') + ' tem uma igual.'),
+    T('Cada golpe ensina', 'Com ela ligada, cada tipo de ataque é aprendido **separado**.' + N + 'A cada golpe repetido a roda gira: o próximo machuca **25 por cento menos**, e um pouco da vida volta.' + N + 'No **quarto giro**, aquele ataque não fere mais, e volta quase um terço da vida.'),
+    T('Até a lava', 'Lava, fogo, afogamento, frio, fome e veneno não matam antes de a roda terminar.' + N + 'Com menos de **metade da vida**, ela gira em dobro.' + N + 'Queda grande, explosão e raio ainda matam de uma vez. Não se empolgue.'),
+    T('Para atacar também', 'Contra quem resiste aos seus golpes, cada giro fura mais **um quarto** da defesa.' + N + 'Cabem **4** adaptações completas de cada lado, ou **6** com a habilidade dominada.' + N + 'Morrer apaga tudo. Um dia do jogo sem aquele ataque também.')]),
+  ('sombras', 'Domador das Sombras', 'Quem você mata fica seu', 'minecraft:wither_skeleton_skull', 2, -3, (1, 0), ['habilidades'], [
+    T('A Legião', 'Habilidade única, do sorteio de quem reencarna.' + N + 'Toda criatura que **você** mata, de qualquer mod, deixa a sombra na sua coleção. De cada tipo fica a **mais forte**.' + N + 'Ficam de fora o Dragão do Fim, moradores, cidadãos, clones e invocações.'),
+    T('Escolher', '**Agachado**, aperte a tecla da habilidade. Abre a **Legião das Sombras**: clique num espaço, em cima, e depois na criatura. Pode repetir a mesma.' + N + 'Os números do teclado escolhem o espaço. O botão direito só mostra a ficha.'),
+    T('Invocar', '**Em pé**, a mesma tecla faz o que o modo diz:\n\n- invocar todas\n- invocar a escolhida\n- recolher\n\n**Alt** troca o modo. Cada invocação gasta magículas, e criatura forte custa mais. Mantê-las em campo não custa nada.'),
+    T('Espaços', '**5** no começo\\\n**7** com a habilidade dominada\\\n**10** depois de despertar como Herói ou Lorde Demônio' + N + 'Só cabe **um chefe** por vez.' + N + 'Invocar e lutar com elas dá maestria, e a maestria deixa todas até **uma vez e meia** mais fortes.')]),
+  ('sombras_luta', 'Sombras na luta', 'Escudo, amigos e espera', 'minecraft:bone_block', 4, -3, (0, 0), ['sombras'], [
+    T('Quem elas atacam', 'Só quem **você** ataca, ou quem ataca você ou elas.' + N + 'Nunca ferem você, a sua equipe e os aliados dela, o seu grupo da guilda, a gente das colônias que conhecem você, nem os bichos, súditos e sombras deles. Nem por engano.'),
+    T('O escudo', '**Metade** do dano que você sofre é dividida entre as sombras dos espaços, em campo ou não. Você sente a outra metade.' + N + 'Por isso vale encher os espaços, mesmo com criatura simples.'),
+    T('Quando uma cai', '**Em combate:** volta em 1 a 10 minutos, conforme a vida dela.' + N + '**Pelo seu dano, no escudo:** ela **e o espaço** ficam presos por uma hora ou mais, até três.' + N + 'Esse tempo só corre com você no jogo.'),
+    T('A barra do lado', 'No meio da borda direita ficam as sombras: vida, quem caiu e quanto falta. Quando nada acontece, ela se recolhe sozinha.' + N + 'Sombras não quebram blocos e não deixam item nem experiência. Elas voltam se você sair, morrer ou trocar de dimensão.')]),
   ('feiticos', 'Feitiços', 'Três jeitos de fazer magia', 'ars_nouveau:novice_spell_book', 2, 1, (0, 0), ['ep'], [
     T('Escolha o seu', '**Ars Nouveau:** você monta o feitiço com peças, como uma frase. *Projétil + Dano* já mata zumbi.' + N + '**Iron\'s Spells:** feitiços prontos em pergaminhos e grimórios. Ache em masmorras e lance com **G**.' + N + '**Occultism:** desenhe um círculo com giz e chame espíritos para trabalhar.'),
     I('ars_nouveau:novice_spell_book', 'Livro de Novato', 'O começo do Ars. As peças novas se aprendem na Mesa do Escriba. Abra o livro com **O**.')]),
-  ('antigas', 'Artes antigas', 'Rituais, bruxaria e estrelas', 'hexerei:mixing_cauldron', 4, 0, (0, 1), ['feiticos'], [
+  ('antigas', 'Artes antigas', 'Rituais, bruxaria e estrelas', 'hexerei:mixing_cauldron', 4, 1, (0, 1), ['feiticos'], [
     T('Para quem quer mais', '**Hexerei:** caldeirão, ervas e uma vassoura que voa.' + N + '**Nature\'s Aura:** a força do próprio terreno. Gaste demais e a terra sente.' + N + '**Astral Sorcery:** magia feita de noite, com a luz das constelações.'),
     T('As mais escuras', '**EvilCraft:** poder tirado de sangue.' + N + '**Forbidden Arcanus:** a forja de Hefesto e as almas.' + N + '**Mahou Tsukai:** círculos, espadas projetadas e olhos místicos.' + N + 'O manual de cada uma está no **Tomo dos Guias**.')]),
+ ]),
+ ('companheiros', 'Companheiros', 'minecraft:bone', 'mundo', [
+  ('bichos', 'Sete companheiros', 'Quem anda com você', 'minecraft:bone', 0, 0, (1, 1), [], [
+    T('Quem são', '**Montarias:** Lycanroc, Arcanine e Ninetales.' + N + '**Companhia:** Espeon, Umbreon e Litten.' + N + '**O guardião:** Okami. Esse não se conquista com petisco: ele é um ' + ir('chefe do Aether', 'companheiros/okami') + '.' + N + 'São mais enfeite do que arma. E são raros.'),
+    T('Outros bichos', 'Companheiro não é súdito: ele não trabalha na colônia nem precisa de nome mágico.' + N + 'Quer quem trabalhe? Veja ' + ir('Vassalos', 'reino/vassalos') + '. Quer quem voe? Veja ' + ir('Dragões', 'mundo/dragoes') + '.')]),
+  ('onde', 'Onde encontrar', 'Não é em qualquer esquina', 'minecraft:filled_map', -2, 0, (0, 1), ['bichos'], [
+    T('Onde cada um vive', NASCIMENTO),
+    T('Como procurar', 'A **Bússola da Natureza** aponta para qualquer bioma. Leve a comida certa e um Obelisco ou Pedra de Teletransporte para a volta.' + N + 'O **Okami** não anda solto: ele espera no templo dele. Veja ' + ir('Okami', 'companheiros/okami') + '.')]),
+  ('domar', 'Domar', 'Comida e paciência', 'minecraft:cooked_beef', 2, 0, (0, 0), ['bichos'], [
+    T('O jeito', 'Chegue perto e clique nele com a comida certa. Cada tentativa **gasta uma**. Coração quer dizer sim; fumaça, tente de novo.' + N + '**Carne ou osso:** Lycanroc, Arcanine, Ninetales e Umbreon.' + N + '**Peixe:** Espeon e Litten.'),
+    T('A chance', 'Em cada tentativa:' + N + '**1 em 3:** Lycanroc, Ninetales, Espeon, Umbreon e Litten\\\n**1 em 4:** Arcanine' + N + 'Leve umas dez comidas e não vai faltar. Aceitou, ele senta e espera a sua ordem.' + N + 'O Okami tem ' + ir('outro caminho', 'companheiros/okami_amigo') + '.')]),
+  ('cuidar', 'Cuidar', 'Sentar, curar e filhotes', 'minecraft:red_dye', 4, 0, (0, 1), ['domar'], [
+    T('Todo dia', '**Clique** com a mão vazia: senta ou levanta. Sentado, ele não sai do lugar.' + N + '**Comida** cura quem está ferido.' + N + '**Corante** muda a cor da coleira.' + N + 'Os pequenos fogem quando se machucam. Não são de briga.'),
+    T('Filhotes', 'Dê comida a dois da **mesma espécie**, domados e com a vida cheia. O filhote nasce seu e herda a coleira.')]),
+  ('montaria', 'Montar', 'Uma sela e pronto', 'minecraft:saddle', 0, -2, (0, 0), ['bichos'], [
+    I('minecraft:saddle', 'A sela', 'Clique com ela num adulto seu. Depois, **botão direito monta** e **agachado, ele senta**. A **tesoura** tira a sela e devolve.'),
+    T('Na estrada', 'Só o dono guia. **Segure o pulo** e solte para saltar.' + N + 'Os três sobem um bloco sem pular, sofrem metade do dano de queda e nadam com a cabeça para fora.' + N + 'Compare: ' + ir('Lycanroc', 'companheiros/lycanroc') + ', ' + ir('Arcanine', 'companheiros/arcanine') + ' e ' + ir('Ninetales', 'companheiros/ninetales') + '.')]),
+  ('lycanroc', 'Lycanroc', 'O que salta mais alto', 'minecraft:rabbit_foot', 2, -2, (0, 0), ['montaria'], [
+    E('soberania_companheiros:lycanroc', 'Lycanroc', 'O melhor salto dos três. 50 de vida. Come **carne ou osso**; aceita 1 vez em 3.', .6)]),
+  ('arcanine', 'Arcanine', 'O mais resistente', 'minecraft:blaze_powder', 4, -2, (0, 0), ['lycanroc'], [
+    E('soberania_companheiros:arcanine', 'Arcanine', 'O mais duro na queda: 70 de vida e couro grosso. Come **carne ou osso**; aceita 1 vez em 4.', .5)]),
+  ('ninetales', 'Ninetales', 'O mais rápido', 'minecraft:feather', 6, -2, (0, 0), ['arcanine'], [
+    E('soberania_companheiros:ninetales', 'Ninetales', 'Ninguém corre mais. 40 de vida: corra dos problemas. Come **carne ou osso**; aceita 1 vez em 3.', .55)]),
+  ('espeon', 'Espeon', 'Gosta de peixe', 'minecraft:cod', 0, 2, (0, 0), ['bichos'], [
+    E('soberania_companheiros:espeon', 'Espeon', 'Companhia tranquila, de pelo lilás. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .9)]),
+  ('umbreon', 'Umbreon', 'Brilha no escuro', 'minecraft:glowstone_dust', 2, 2, (0, 0), ['espeon'], [
+    E('soberania_companheiros:umbreon', 'Umbreon', 'Os anéis dele brilham à noite. 20 de vida. Come **carne ou osso**; aceita 1 vez em 3.', .9)]),
+  ('litten', 'Litten', 'Pequeno e esquentado', 'minecraft:fire_charge', 4, 2, (0, 0), ['umbreon'], [
+    E('soberania_companheiros:litten', 'Litten', 'Um gato de fogo que não queima nada. 20 de vida. Come **peixe**; aceita 1 vez em 3.', .9)]),
+  ('okami', 'Okami', 'O chefe do Aether', 'minecraft:sunflower', -2, 2, (1, 1), ['bichos'], [
+    E('soberania_companheiros:okami', 'Okami', 'O lobo do disco de fogo. É um **chefe**: só quem o vence pode ficar com ele.', .5),
+    T('Prepare-se', 'É coisa de **meio de jogo**: não precisa de tudo, mas não vá com ferro.' + N + 'Leve armadura boa, comida, poções e amigos. A luta é longa e tem fases.' + N + 'O caminho até lá está em ' + ir('Outros mundos', 'mundo/dimensoes') + ': portal de pedra luminosa e um balde de água.'),
+    T('O templo', 'Ele tem um templo só dele, no **Aether**.' + N + OKAMI_TEMPLO),
+    T('O altar', 'O Okami dorme até alguém acordá-lo no **altar** do templo.' + N + OKAMI_ALTAR),
+    T('A luta', OKAMI_LUTA)]),
+  ('okami_amigo', 'Domesticar o Okami', 'Depois da vitória', 'minecraft:golden_apple', -2, 4, (1, 0), ['okami'], [
+    T('Só para quem venceu', 'Osso não resolve. O Okami só aceita **quem o derrotou**.' + N + OKAMI_DOMAR),
+    T('O guardião', 'Domado, ele luta por você: atira **espadas de luz** em quem ataca você e abre um **escudo** na hora do golpe.' + N + 'Não fere você, a sua equipe nem os bichos dela. **Sentado, ele não protege.**' + N + 'Coleira, cura e ordens são como as dos ' + ir('outros', 'companheiros/cuidar') + '.')]),
  ]),
  ('mundo', 'Mundo', 'explorerscompass:explorerscompass', 'mundo', [
   ('explorar', 'Sair de casa', 'Bússolas, ruínas e mapas', 'explorerscompass:explorerscompass', 0, 0, (1, 1), [], [
@@ -98,21 +229,50 @@ LIVRO = [
     T('Lá em cima, lá embaixo', '**Aether:** um portal de pedra luminosa aceso com um **balde de água**. Ilhas no céu e masmorras de bronze, prata e ouro.' + N + '**Undergarden:** um portal de tijolos de pedra aceso com o **Catalisador**. Um jardim escuro debaixo de tudo.'),
     T('Os estranhos', '**Bumblezone:** jogue uma pérola do ender numa colmeia. Sim, é o mundo das abelhas. Seja educado.' + N + '**Outro Lado:** depois do Guardião, nas cidades antigas.' + N + '**Eternal Starlight:** uma noite que nunca acaba, cheia de chefes.')]),
   ('chefes', 'Chefes', 'Quando se achar forte', 'minecraft:wither_skeleton_skull', 2, 1, (0, 0), ['explorar'], [
-    T('Meça antes', 'Aqui os chefes dos outros mods também têm **EP** e rendem poder de verdade ao cair.' + N + 'O **Cataclysm** traz os maiores. Procure as estruturas deles com a Bússola do Explorador.' + N + 'Viu terra queimada ou congelada? É ninho de **dragão**.' + N + 'Leve súditos fortes: eles lutam ao seu lado.')]),
+    T('Meça antes', 'Aqui os chefes dos outros mods também têm **EP** e rendem poder de verdade ao cair.' + N + 'O **Cataclysm** traz os maiores. Procure as estruturas deles com a Bússola do Explorador.' + N + 'Viu terra queimada ou congelada? É ninho de ' + ir('dragão', 'mundo/dragoes') + '.' + N + 'Leve súditos fortes: eles lutam ao seu lado.'),
+    T('O chefe da casa', 'O Aether guarda um chefe que só existe aqui: o ' + ir('Okami', 'companheiros/okami') + ', num templo só dele. Quem vence pode levá-lo para casa.')]),
+  ('dragoes', 'Dragões', 'Duas famílias bem diferentes', 'bookofdragons:book_of_dragons', 4, 1, (0, 0), ['chefes'], [
+    T('Feras de guerra', 'As do **Ice and Fire** são enormes e agressivas. As selvagens **quebram blocos**; a domada, não.' + N + 'Elas nascem de ovo. Para ter uma, você cria desde pequena.'),
+    T('Companheiros', 'Os do **Book of Dragons** se conquistam por confiança: guarde a arma, tire a armadura e atenda ao que ele pede.' + N + 'Não queimam nem quebram o mapa. As espécies chegam aos poucos, conforme os dias passam.' + N + 'O capítulo **Dragões** das missões (**L**) mostra o caminho.'),
+    T('A Fúria da Noite', 'Ronda a partir do **dia 5** do mundo, de noite, em região fria e alta. São no máximo duas no mundo inteiro.'),
+    T('Em casa', 'Dragão **não jura vassalagem**, mas os guardas da colônia deixam em paz o dragão domado de quem é da casa.' + N + '**No voo:** o sopro é o botão esquerdo; a seta para cima é a segunda habilidade; a da direita agarra; a de baixo, duas vezes, desmonta.')]),
+  ('regras', 'O que mudou no mundo', 'Monstros, metais e cópias', 'minecraft:spawner', 0, 2, (0, 1), ['explorar'], [
+    T('Todo mundo tem EP', 'As criaturas de **todos os mods** têm EP, e não só as do Tensura. Dá para medir qualquer uma antes de brigar.' + N + 'Chefe e monstro do Tensura **não podem** ser copiados, capturados nem postos em gerador. Gente de colônia também não.'),
+    T('Um metal só', 'Metal repetido virou um só: o aço, o estanho e a prata de um mod servem em todos.' + N + 'Máquina que copia item não tem receita aqui. O que é raro continua raro.' + N + 'Veja a lista em ' + ir('Receitas trocadas', 'coroa/receitas') + '.')]),
  ]),
  ('coroa', 'A Coroa', 'soberania:coracao_do_reino', 'coroa', [
   ('diferente', 'O que só tem aqui', 'Por que não é só mais um pack', 'minecraft:nether_star', 0, 0, (1, 1), [], [
     T('Tudo se encaixa', '**Você nasce monstro**, ou humano, elfo, slime, e evolui.' + N + '**Seu monstro vira cidadão**, com nome, rosto e emprego.' + N + '**A colônia abastece as máquinas e a magia**, e elas devolvem o favor.' + N + '**Todo inimigo tem EP**, de um coelho a um chefe.'),
-    T('Receitas trocadas', 'Algumas receitas pedem peças de outro pilar. Quem só faz máquina uma hora precisa de um mago, e o contrário também.' + N + 'O item avisa: *Soberania: receita alterada*. Na dúvida, passe o mouse e aperte **R**.')]),
+    T('Receitas trocadas', 'Algumas receitas pedem peças de outro pilar. Quem só faz máquina uma hora precisa de um mago, e o contrário também.' + N + 'O item avisa: *Soberania: receita alterada*. Na dúvida, passe o mouse e aperte **R**.' + N + 'A lista está em ' + ir('Receitas trocadas', 'coroa/receitas') + '.')]),
+  ('receitas', 'Receitas trocadas', 'O que pede peça de outro pilar', 'minecraft:crafting_table', 0, -2, (0, 0), ['diferente'], [
+    T('Peça de Mestre', 'Entra na primeira máquina de cada família:\n\n- Mão de Latão e Canhão de Esquemas\n- Infusor Metalúrgico e Bancada do Engenheiro\n- Fundidora de Ligas e Câmara de Dissolução\n- Bigorna Arcana, Controlador de Gavetas\n- Quartel e Academia de Combate'),
+    T('Sigilo Arcano', '- Livro de Mago, do Ars\n- Forja de Pergaminhos\n- Tigela Ritualística Dourada\n- Terminal de Criação e Placa de Teleporte\n- Teleportador do Mekanism\n- Infusor de Sangue e Orbe Energizante\n- Mesa de Vínculo\n- a vassoura de salgueiro'),
+    T('Coração do Reino', '- Controladores do ME e do Refined Storage\n- Mineradora Digital e Quarry Plus\n- reatores de fusão\n- Livro de Arquimago\n- tudo de ' + ir('Recurso sem fim', 'ferro/sem_fim') + '\n- a maior sala do Compact Machines\n\nVeja ' + ir('como fazer', 'coroa/coracao') + '.'),
+    T('Cristal Mágico', '**Baixa qualidade:** Prensa Mecânica, Câmara de Imbuição, caldeirão do Hexerei e mesa de inscrição.' + N + '**Média qualidade:** Reconstrutor Atômico, Alternador e Altar místico.' + N + 'O cristal sai de ' + ir('monstro com EP', 'mana/ep') + '.'),
+    T('Na colônia', '**Torre de Guarda e Ferreiro:** liga de andesito\\\n**Mecânico:** engrenagem\\\n**Armazém:** gaveta\\\n**Universidade:** Gema de Fonte\\\n**Alquimista:** Grama Hipokute' + N + 'Sem receita: replicadores de item e a Advanced Quarry.')]),
   ('coracao', 'Coração do Reino', 'O encontro dos quatro pilares', 'soberania:coracao_do_reino', 2, -1, (1, 0), ['diferente'], [
     I('soberania:coracao_do_reino', 'Coração do Reino', 'Junta o Ferreiro, o Feiticeiro e o cristal de um monstro com **9.000 EP** ou mais.'),
     T('O que ele abre', 'É a melhor meta de longo prazo: pede colônia, máquina, magia e força. Com ele você faz:\n\n- Controlador ME\n- Mineradora Digital\n- Reator de Fusão\n- Livro de Arquimago\n- tudo que está em [Recurso sem fim](entry://soberania:livro/ferro/sem_fim)')]),
+  ('coroa', 'Coroa de Ferro e Mana', 'O fim da estrada', 'soberania:coroa_de_ferro_e_mana', 4, -1, (1, 1), ['coracao'], [
+    I('soberania:coroa_de_ferro_e_mana', 'A Coroa', 'A peça final do pack. **Não dá poder nenhum**: ela só prova que você passou por tudo.'),
+    I('soberania:regalia_do_reino', 'As Regalias', 'São quatro tipos: do **Reino**, de **Ferro**, de **Mana** e dos **Mundos**. Três de cada. Só saem do capítulo **A Coroa**, nas missões (**L**).'),
+    T('Montar', 'Junte as doze Regalias, um ' + ir('Coração do Reino', 'coroa/coracao') + ', Magisteel Puro e blocos de ouro.' + N + 'A receita é grande demais para a bancada: use os **Fabricadores Mecânicos** do Create.')]),
   ('ideias', 'Cardápio de ideias', 'Para quando bater o tédio', 'minecraft:cake', 2, 1, (0, 0), ['diferente'], [
     T('Uma noite', '- achar um Obelisco novo\n- montar um feitiço e testar num zumbi\n- domar a Roda d\'Água\n- nomear um lobo e levar para caçar\n- limpar uma masmorra\n- ler o painel **K** inteiro'),
     T('Um fim de semana', '- colônia com dez cidadãos\n- três vassalos de raças diferentes\n- minério dobrando sozinho\n- primeiro chefe da Floresta do Crepúsculo\n- evoluir de raça\n- uma rede de Obeliscos\n- voar de vassoura'),
     T('Uma vida inteira', '- Prefeitura no nível 5\n- Coração do Reino\n- virar Herói ou Lorde Demônio\n- reator de fusão ligado\n- grimório de Arquimago\n- pisar em Marte\n- criar um dragão\n- um castelo que assuste quem chega\n- e, claro, a coroa')]),
  ]),
 ]
+def conferir():
+    """Ninguém em cima de ninguém, e nenhum link nem pai que não exista."""
+    tem = {f'{c[0]}/{e[0]}' for c in LIVRO for e in c[4]}; erros = []
+    for cid, _, _, _, entradas in LIVRO:
+        for i, a in enumerate(entradas):
+            erros += [f'{cid}: {a[0]} em cima de {b[0]}' for b in entradas[:i] if abs(a[4] - b[4]) < 2 and abs(a[5] - b[5]) < 2]
+            erros += [f'{cid}/{a[0]}: pai {z}' for z in a[7] if f'{cid}/{z}' not in tem]
+            erros += [f'{cid}/{a[0]}: link {d}' for d in re.findall(r'entry://soberania:livro/([a-z_/]+)', str(a[8])) if d not in tem]
+    if erros: raise SystemExit('ERRO no livro:\n' + '\n'.join(erros))
+conferir()
 lang, usados = {}, set()
 def grava(cam, obj): os.makedirs(os.path.dirname(D + cam), exist_ok=True); json.dump(obj, open(D + cam, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 def tx(chave, valor):
@@ -143,3 +303,4 @@ for arq in ('pt_br', 'en_us'):   # o pack é brasileiro: em inglês o livro cont
     json.dump(j, open(L + arq + '.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2); open(L + arq + '.json', 'a', newline='\n').write('\n')
 longas = {k: len(v) for k, v in lang.items() if k.endswith('.text') and len(v) > 400}
 print('capítulos', len(LIVRO), '· entradas', sum(len(c[4]) for c in LIVRO), '· páginas', paginas, '· longas', longas)
+if falta := sorted(k for k, v in lang.items() if 'A_DEFINIR' in v): print('FALTA DEFINIR antes de publicar:', *falta)

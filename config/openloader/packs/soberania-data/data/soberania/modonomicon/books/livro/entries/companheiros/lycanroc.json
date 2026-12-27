@@ -1,0 +1,31 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.lycanroc.nome",
+ "description": "livro.soberania.companheiros.lycanroc.desc",
+ "icon": {
+  "item": "minecraft:rabbit_foot"
+ },
+ "x": 1,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 5,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:entity",
+   "entity_id": "soberania_companheiros:lycanroc",
+   "name": "livro.soberania.companheiros.lycanroc.0.name",
+   "text": "livro.soberania.companheiros.lycanroc.0.text",
+   "scale": 0.6
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/montaria",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

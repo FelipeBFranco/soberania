@@ -1,0 +1,34 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.posto.nome",
+ "description": "livro.soberania.capital.posto.desc",
+ "icon": {
+  "item": "minecraft:campfire"
+ },
+ "x": 5,
+ "y": 2,
+ "background_u_index": 0,
+ "background_v_index": 0,
+ "sort_number": 10,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.posto.0.title",
+   "text": "livro.soberania.capital.posto.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.posto.1.title",
+   "text": "livro.soberania.capital.posto.1.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/cargas",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

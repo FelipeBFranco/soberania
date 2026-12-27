@@ -9,6 +9,7 @@
     "CitizenDataMixin",
     "DivinationRodItemMixin",
     "EntityMixin",
+    "LootTableMixin",
     "MobMixin",
     "TensuraQuestTasksMixin",
     "WalkAnimationStateAccessor",

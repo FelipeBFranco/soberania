@@ -2,9 +2,10 @@
 # Masmorra nova = uma linha em [[lugar]] com faixa (1 a 4), tema e as tabelas de baú (aceita *). A primeira linha que casa vale.
 
 # Faixa: quanto vale cada sorteio, em bronzes, e quantos sorteios. É aqui que se deixa tudo mais farto ou mais magro.
-# tema e minerio = quantos sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance de haver o sorteio
+# tema e minerio = quantos sorteios (mínimo, máximo); *_vale = valor de um sorteio; chance_* = chance de haver o sorteio; troca_vale = a pilha que entra no lugar do lixo
 [faixa.1]
 nome = "simples"
+troca_vale = 2.5
 tema = [1, 2]
 tema_vale = 8
 minerio = [1, 1]
@@ -17,6 +18,7 @@ chance_apotheosis = 0.05
 raridades = ["common", "uncommon"]
 [faixa.2]
 nome = "média"
+troca_vale = 6
 tema = [2, 2]
 tema_vale = 20
 minerio = [1, 2]
@@ -29,6 +31,7 @@ chance_apotheosis = 0.10
 raridades = ["uncommon", "rare"]
 [faixa.3]
 nome = "difícil"
+troca_vale = 12
 tema = [2, 3]
 tema_vale = 45
 minerio = [2, 2]
@@ -41,6 +44,7 @@ chance_apotheosis = 0.22
 raridades = ["rare", "epic"]
 [faixa.4]
 nome = "colossal"
+troca_vale = 30
 tema = [3, 4]
 tema_vale = 110
 minerio = [2, 3]
@@ -219,16 +223,43 @@ itens = ["livro:tensura", "arma:tensura", "pocao:tensura", "reliquia:apotheosis"
 [tema.goblin]
 nome = "povos do Tensura"
 itens = ["monstro:tensura", "livro:tensura", "pocao:tensura", "arma:tensura", "util:tensura", "manual_de_combate"]
+[tema.geral]
+nome = "casa, vila e baú de mod que ainda não tem faixa (só na troca do lixo)"
+itens = ["materia:minerio", "comida:prato", "pocao_cura pocao_regeneracao", "minecraft:ender_pearl minecraft:experience_bottle minecraft:string minecraft:gunpowder", "util:viagem", "minecraft:iron_ingot minecraft:gold_ingot minecraft:emerald"]
 [tema.despensa]
 nome = "barris e mantimentos"
 so_tema = true
 itens = ["comida:prato", "comida:iguaria", "pocao:tensura:1 pocao_cura pocao_regeneracao", "comida:colheita", "minecraft:ender_pearl minecraft:experience_bottle util:viagem"]
 
-[sementes]
-# O Herbs and Harvest soma sementes a cada baú do jogo base, 7 por baú na medição, e muitos já transbordam.
-# O pack desliga esses 2.436 modificadores (kubejs/server_scripts/sementes_nos_baus.js) e devolve as sementes por aqui: vila, 3 a 5; masmorra, 1 a 2.
-vila = [3, 5]
-masmorra = [1, 2]
+# Lixo: o que sai de todo baú gerado no mundo, de qualquer mod, no momento em que ele enche (bridge, loot/ChestCleaner). Pedido do Felipe:
+# "carne podre, semente, seed de árvore, coisa aleatória que você nunca vai usar". Régua: alguém guardaria isto no baú de casa? Se sim, fica.
+# Aceita id e #etiqueta; a etiqueta pega também o mod que entrar depois. Vira data/soberania/tags/item. Bicho, pesca e bloco quebrado não passam por aqui.
+[lixo]
+sempre = [
+  # comida estragada
+  "minecraft:rotten_flesh", "minecraft:poisonous_potato",
+  # sementes de comida e mudas comuns, de qualquer mod (o que serve a magia, máquina ou missão está em guarda)
+  "#c:seeds", "#minecraft:saplings", "herbsandharvest:asparagus_seeds", "herbsandharvest:avocado_fruit_sapling", "herbsandharvest:barley_seeds", "herbsandharvest:basil_seeds", "herbsandharvest:bay_leaf_seeds", "herbsandharvest:blackberry_seeds", "herbsandharvest:blueberry_seeds", "herbsandharvest:broccoli_seeds", "herbsandharvest:cabbage_seeds", "herbsandharvest:cauliflower_seeds", "herbsandharvest:celery_seeds", "herbsandharvest:cherry_fruit_sapling", "herbsandharvest:chive_seeds", "herbsandharvest:cilantro_seeds", "herbsandharvest:cinnamon_sapling", "herbsandharvest:corn_kernels", "herbsandharvest:cucumber_seeds", "herbsandharvest:dill_seeds", "herbsandharvest:eggplant_seeds", "herbsandharvest:green_bean_seeds", "herbsandharvest:green_pepper_seeds", "herbsandharvest:lemon_fruit_sapling", "herbsandharvest:lemongrass_seeds", "herbsandharvest:lettuce_seeds", "herbsandharvest:lime_fruit_sapling", "herbsandharvest:mint_seeds", "herbsandharvest:mustard_seeds", "herbsandharvest:orange_fruit_sapling", "herbsandharvest:oregano_seeds", "herbsandharvest:parsley_seeds", "herbsandharvest:peach_fruit_sapling", "herbsandharvest:pear_fruit_sapling", "herbsandharvest:peppercorn_seeds", "herbsandharvest:pineapple_seeds", "herbsandharvest:plum_fruit_sapling", "herbsandharvest:radish_seeds", "herbsandharvest:raspberry_seeds", "herbsandharvest:rosemary_seeds", "herbsandharvest:rye_seeds", "herbsandharvest:sage_seeds", "herbsandharvest:squash_seeds", "herbsandharvest:strawberry_seeds", "herbsandharvest:thyme_seeds", "herbsandharvest:tomato_seeds", "herbsandharvest:turnip_seeds", "herbsandharvest:zucchini_seeds", "herbsandharvest:thistle",
+  # folha, flor e mato
+  "#minecraft:leaves", "minecraft:dandelion", "minecraft:poppy", "minecraft:blue_orchid", "minecraft:allium", "minecraft:azure_bluet", "minecraft:red_tulip", "minecraft:orange_tulip", "minecraft:white_tulip", "minecraft:pink_tulip", "minecraft:oxeye_daisy", "minecraft:cornflower", "minecraft:lily_of_the_valley", "minecraft:lilac", "minecraft:peony", "minecraft:rose_bush", "minecraft:sunflower", "minecraft:pink_petals", "minecraft:dead_bush", "minecraft:short_grass", "minecraft:tall_grass", "minecraft:fern", "minecraft:large_fern", "minecraft:vine", "minecraft:lily_pad", "minecraft:seagrass", "minecraft:glow_lichen", "minecraft:moss_carpet", "minecraft:hanging_roots", "minecraft:crimson_roots", "minecraft:warped_roots", "minecraft:nether_sprouts", "minecraft:mangrove_roots", "minecraft:muddy_mangrove_roots", "minecraft:weeping_vines", "minecraft:twisting_vines",
+  # pedra, terra e areia que se pega com uma pá
+  "#c:cobblestones", "#c:gravels", "#c:sands", "#c:netherracks", "minecraft:stone", "minecraft:andesite", "minecraft:diorite", "minecraft:granite", "minecraft:tuff", "minecraft:deepslate", "minecraft:dirt", "minecraft:coarse_dirt", "minecraft:rooted_dirt", "minecraft:mud", "minecraft:blackstone", "minecraft:basalt", "minecraft:smooth_basalt", "minecraft:soul_soil", "minecraft:end_stone", "minecraft:sandstone", "minecraft:red_sandstone", "minecraft:snowball", "minecraft:snow", "minecraft:snow_block", "pneumaticcraft:compressed_stone",
+  # resto de bancada
+  "minecraft:stick", "minecraft:bowl", "minecraft:glass_bottle", "minecraft:rabbit_hide", "minecraft:oak_planks", "minecraft:spruce_planks", "minecraft:birch_planks", "minecraft:jungle_planks", "minecraft:acacia_planks", "minecraft:dark_oak_planks", "minecraft:mangrove_planks", "minecraft:cherry_planks", "minecraft:bamboo_planks", "minecraft:crimson_planks", "minecraft:warped_planks", "tensura:palm_planks", "tensura:thatch", "undergarden:smogstem_planks", "undergarden:slop_bowl", "aether:skyroot_planks",
+]
+# Colheita crua: serve em despensa e casa (faixa 1); da faixa 2 em diante é lixo
+da_faixa_2 = ["minecraft:wheat", "minecraft:potato", "minecraft:carrot", "minecraft:beetroot", "minecraft:melon_slice", "minecraft:sugar_cane", "minecraft:kelp", "farmersdelight:onion", "farmersdelight:cabbage", "herbsandharvest:garlic_clove", "herbsandharvest:ginger_root", "herbsandharvest:grapes", "herbsandharvest:oats", "herbsandharvest:onion", "herbsandharvest:peanuts", "herbsandharvest:peas", "herbsandharvest:pinto_beans", "herbsandharvest:rice", "herbsandharvest:sweet_potato", "herbsandharvest:turmeric_root", "minecolonies:cabbage", "minecolonies:durum", "minecolonies:butternut_squash", "minecolonies:soybean", "minecolonies:mint", "minecolonies:chickpea", "minecolonies:corn", "minecolonies:eggplant", "minecolonies:peas", "minecolonies:bell_pepper", "minecolonies:tomato", "minecolonies:onion", "minecolonies:garlic", "minecolonies:rice"]
+# Equipamento fraco: só sai sem encantamento, afixo, enfeite ou nome
+equipamento = ["minecraft:wooden_sword", "minecraft:wooden_pickaxe", "minecraft:wooden_axe", "minecraft:wooden_shovel", "minecraft:wooden_hoe", "minecraft:stone_sword", "minecraft:stone_pickaxe", "minecraft:stone_axe", "minecraft:stone_shovel", "minecraft:stone_hoe", "minecraft:golden_sword", "minecraft:golden_pickaxe", "minecraft:golden_axe", "minecraft:golden_shovel", "minecraft:golden_hoe", "minecraft:leather_helmet", "minecraft:leather_chestplate", "minecraft:leather_leggings", "minecraft:leather_boots", "minecraft:golden_helmet", "minecraft:golden_chestplate", "minecraft:golden_leggings", "minecraft:golden_boots", "minecraft:leather_horse_armor", "aether:leather_gloves", "aether:golden_gloves", "aether:skyroot_sword", "aether:skyroot_pickaxe", "aether:skyroot_axe", "aether:skyroot_shovel", "aether:skyroot_hoe", "aether:holystone_sword", "aether:holystone_pickaxe", "aether:holystone_axe", "aether:holystone_shovel", "aether:holystone_hoe", "farmersdelight:flint_knife", "farmersdelight:golden_knife"]
+# Fica sempre, mesmo que uma etiqueta acima pegue: magia, máquina, metal, missão. mudas_raras = todas as mudas destes mods (as do Productive Trees vêm de cruzamento)
+guarda = ["#mysticalagriculture:seeds", "minecraft:torchflower_seeds", "minecraft:pitcher_pod", "minecraft:wither_rose", "minecraft:spore_blossom", "tensura:hipokute_seeds", "tensura:hipokute_flower", "occultism:datura_seeds", "actuallyadditions:canola_seeds", "immersiveengineering:seed", "mowziesmobs:foliaath_seed", "ars_nouveau:magebloom_crop", "silentgear:fluffy_seeds", "farmersdelight:rice", "evilcraft:undead_sapling", "evilcraft:undead_leaves", "naturesaura:golden_leaves", "naturesaura:ancient_leaves", "occultism:otherworld_sapling", "occultism:otherworld_sapling_natural", "integrateddynamics:menril_sapling", "hexerei:mahogany_sapling", "hexerei:willow_sapling", "hexerei:witch_hazel_sapling", "ars_nouveau:red_archwood_sapling", "ars_nouveau:blue_archwood_sapling", "ars_nouveau:green_archwood_sapling", "ars_nouveau:purple_archwood_sapling", "ars_elemental:yellow_archwood_sapling", "aether:golden_oak_sapling", "twilightforest:time_sapling", "twilightforest:transformation_sapling", "twilightforest:mining_sapling", "twilightforest:sorting_sapling", "twilightforest:rainbow_oak_sapling", "deeperdarker:echo_sapling", "mortal_cultivation:spirit_sapling", "forbidden_arcanus:aurum_sapling", "forbidden_arcanus:growing_edelwood"]
+mudas_raras = ["productivetrees"]
+# Sementes que só existiam em baú: agora o Mercado do Farming for Blockheads vende, a 1 esmeralda (as mudas e o cardo do mod nascem no mundo)
+so_no_mercado = ["herbsandharvest:asparagus_seeds", "herbsandharvest:barley_seeds", "herbsandharvest:basil_seeds", "herbsandharvest:bay_leaf_seeds", "herbsandharvest:blackberry_seeds", "herbsandharvest:blueberry_seeds", "herbsandharvest:broccoli_seeds", "herbsandharvest:cabbage_seeds", "herbsandharvest:cauliflower_seeds", "herbsandharvest:celery_seeds", "herbsandharvest:chive_seeds", "herbsandharvest:cilantro_seeds", "herbsandharvest:corn_kernels", "herbsandharvest:cucumber_seeds", "herbsandharvest:dill_seeds", "herbsandharvest:eggplant_seeds", "herbsandharvest:garlic_clove", "herbsandharvest:ginger_root", "herbsandharvest:grapes", "herbsandharvest:green_bean_seeds", "herbsandharvest:green_pepper_seeds", "herbsandharvest:lemongrass_seeds", "herbsandharvest:lettuce_seeds", "herbsandharvest:mint_seeds", "herbsandharvest:mustard_seeds", "herbsandharvest:oats", "herbsandharvest:onion", "herbsandharvest:oregano_seeds", "herbsandharvest:parsley_seeds", "herbsandharvest:peanuts", "herbsandharvest:peas", "herbsandharvest:peppercorn_seeds", "herbsandharvest:pineapple_seeds", "herbsandharvest:pinto_beans", "herbsandharvest:radish_seeds", "herbsandharvest:raspberry_seeds", "herbsandharvest:rice", "herbsandharvest:rosemary_seeds", "herbsandharvest:rye_seeds", "herbsandharvest:sage_seeds", "herbsandharvest:squash_seeds", "herbsandharvest:strawberry_seeds", "herbsandharvest:sweet_potato", "herbsandharvest:thyme_seeds", "herbsandharvest:tomato_seeds", "herbsandharvest:turmeric_root", "herbsandharvest:turnip_seeds", "herbsandharvest:zucchini_seeds"]
+# Troca: cada pilha de lixo vira uma pilha útil do tema e da faixa, até este tanto por baú; o que passar só sai (dá folga a quem transborda).
+# minimo = o baú que perdeu lixo não fica com menos pilhas que isto, se tinha. troca_vale, em cada faixa, é quanto vale a pilha que entra.
+trocas = 2
+minimo = 3
 
 # Baús que o próprio mod já enche até perto dos 27 espaços: o que passa disso o jogo joga fora, às vezes o troféu do chefe.
 # Neles o acréscimo vem num sorteio só do tema, 2,5 vezes mais valioso, sem os minérios. A lista saiu da medição (coluna transborda).
@@ -244,6 +275,8 @@ tabelas = ["repurposed_structures:chests/ancient_cities/end", "repurposed_struct
 [fora]
 # cofres de provação (repetíveis: virariam fazenda), geradores, vasos, tabelas de bloco, kits, tabelas que outros mods já somam, e o Templo do Okami (frente companheiros)
 tabelas = ["*:blocks/*", "*:entities/*", "*:spawners/*", "*:pots/*", "*:archaeology/*", "*:inject/*", "*:dispensers/*", "*dispenser*", "*spawner*", "*vault_normal*", "*vault_ominous*", "*_vault", "*vault_treasure", "mns:vaults/*", "*:*/vault", "*:*/vault_ominous", "minecraft:chests/trial_chambers/reward*", "*trial_reward*", "*trial_spawner*", "*consumables*", "irons_spellbooks:chests/additional*", "irons_spellbooks:chests/trial_chambers/*", "forbidden_arcanus:*", "minecraft:chests/village*", "minecraft:chests/spawn_bonus_chest", "*:village/*", "*:chests/village/*", "*villages/*", "*:*/village/*", "soberania*:*", "minecraft:empty", "*/empty", "*pot", "*pot_replacement", "lootr:*", "*reward_ominous*", "aether:chests/dungeon/*/*_config"]
+# cofre que cada jogador abre uma vez, com a chave do chefe: não é fazenda
+menos = ["block_factorys_bosses:chests/underworld_arena_vault"]
 
 [[lugar]]
 faixa = 1
@@ -515,15 +548,24 @@ menos = ["*fireplace"]
 [[lugar]]
 faixa = 4
 tema = "chefe"
-tabelas = ["block_factorys_bosses:chests/dragon_tower", "bosses_of_mass_destruction:chests/lich_tower", "tlc:chests/treasure", "tlc:chests/throne", "sdob:chests/loot_3", "sdob:chests/towerlevel_9lootchest"]
+tabelas = ["block_factorys_bosses:chests/dragon_tower", "bosses_of_mass_destruction:chests/lich_tower", "tlc:chests/treasure", "tlc:chests/throne", "sdob:chests/towerlevel_9lootchest"]
 [[lugar]]
 faixa = 3
 tema = "guerra"
-tabelas = ["block_factorys_bosses:chests/dragon_tower_common", "tlc:chests/dungeon", "tlc:chests/hided", "sdob:chests/loot_2"]
+tabelas = ["block_factorys_bosses:chests/dragon_tower_common", "tlc:chests/dungeon", "tlc:chests/hided"]
 [[lugar]]
 faixa = 2
 tema = "guerra"
-tabelas = ["tlc:chests/house", "sdob:chests/loot_1"]
+tabelas = ["tlc:chests/house", "lostcastle:chests/house"]
+# Torre de Babel: uma torre tem 54 baús loot_1, 128 loot_2, 12 loot_3 e 2 do último andar. Com faixa alta em todos, viraria mina de dinheiro
+[[lugar]]
+faixa = 1
+tema = "guerra"
+tabelas = ["sdob:chests/loot_1", "sdob:chests/loot_2"]
+[[lugar]]
+faixa = 3
+tema = "chefe"
+tabelas = ["sdob:chests/loot_3"]
 [[lugar]]
 faixa = 2
 tema = "mago"
@@ -539,7 +581,11 @@ tabelas = ["block_factorys_bosses:chests/underworld_arena_vault", "bosses_of_mas
 [[lugar]]
 faixa = 3
 tema = "nether"
-tabelas = ["block_factorys_bosses:chests/underworld_arena_rare"]
+tabelas = ["block_factorys_bosses:chests/underworld_arena_rare", "block_factorys_bosses:chests/undead_arena_rare"]
+[[lugar]]
+faixa = 1
+tema = "nether"
+tabelas = ["block_factorys_bosses:chests/underworld_arena_trash"]
 [[lugar]]
 faixa = 2
 tema = "nether"

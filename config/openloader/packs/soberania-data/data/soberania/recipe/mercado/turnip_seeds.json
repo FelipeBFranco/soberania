@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:item_exists","item":"herbsandharvest:turnip_seeds"}],"type":"farmingforblockheads:market","category":"farmingforblockheads:seeds","preset":"soberania:sementes","result":{"item":"herbsandharvest:turnip_seeds"}}

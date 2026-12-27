@@ -11,6 +11,13 @@ ESP = C['especial']; COM_DADO = {i for i, r in ITENS.items() if r['dado'] == 'si
 vale = lambda r: max(float(r['valor']), float(r['anao'] or 0) / 2)
 faltam = set()
 
+# Lixo: a lista de baus.toml vira etiquetas de item; aqui ela também impede que o próprio acréscimo traga lixo
+LIXO = C['lixo']; TAGS = json.loads((DUMP / 'tags.json').read_text())
+abre = lambda l: {i for x in l for i in (TAGS.get(x[1:], []) if x[0] == '#' else [x])}
+RARAS = sorted(i for i in TAGS['minecraft:saplings'] if i.split(':')[0] in LIXO['mudas_raras'])
+GUARDA = abre(LIXO['guarda']) | set(RARAS)
+SEMPRE, DA_2, FRACO = abre(LIXO['sempre']) - GUARDA, abre(LIXO['da_faixa_2']) - GUARDA, abre(LIXO['equipamento']) - GUARDA
+
 def grupo(texto):
     """Ids, especiais ou categoria:assunto[:camada] num só grupo → [(nome, valor)]"""
     sai, resto = [], texto
@@ -27,9 +34,9 @@ def grupo(texto):
         else: faltam.add(i)
     return sai
 
-def entradas(grupos, alvo, teto=24):
+def entradas(grupos, alvo, teto=24, fora=frozenset()):
     """Um sorteio vale, em média, o alvo. Cada grupo tem a mesma chance, menos o que só tem coisa cara, que sai menos"""
-    dentro = [[(i, v, 1 if i in ESP else int(ITENS[i]['pilha'])) for i, v in dict(grupo(g)).items() if v > 0 and alvo / 40 <= v <= alvo * 14] for g in grupos]
+    dentro = [[(i, v, 1 if i in ESP else int(ITENS[i]['pilha'])) for i, v in dict(grupo(g)).items() if v > 0 and alvo / 40 <= v <= alvo * 14 and i not in SEMPRE and i not in FRACO and i not in fora] for g in grupos]
     def monta(t):
         sai = []
         for es in dentro:
@@ -68,12 +75,18 @@ def tabela(tema, n, enxuta=False):
     assert all(p['entries'] for p in ps), (tema, n, 'sorteio vazio')
     return {'type': 'minecraft:chest', 'pools': [{'bonus_rolls': 0, **p} for p in ps], 'random_sequence': 'soberania:baus/' + nome_de(tema, n, enxuta)}
 
+def troca(tema, n):
+    """O que entra no lugar de uma pilha de lixo: uma pilha só, do tema ou minério, de valor baixo para não mudar o total do baú"""
+    T = C['tema'][tema]; gs = T['itens'] + ([] if T.get('so_tema') else C['minerios'][str(n)] + C['minerios']['fardo'])
+    es = entradas(gs, C['faixa'][str(n)]['troca_vale'], 16, DA_2); assert es, (tema, n)
+    return {'type': 'minecraft:chest', 'pools': [{'rolls': 1, 'bonus_rolls': 0, 'entries': es}], 'random_sequence': f'soberania:baus/troca/{tema}_{n}'}
+
 TABS = [json.loads(l) for l in open(DUMP / 'loot.jsonl')]; todas = {t['id'] for t in TABS}
 baus = {t['id'] for t in TABS if t['tipo'] == 'minecraft:chest' or 'chest' in t['id']}
 uso = AQUI / 'baus_nas_estruturas.txt'
 if uso.exists(): baus |= todas & set(uso.read_text().split())
 casa = lambda i, ps: any(fnmatch.fnmatchcase(i, p) for p in ps)
-fora = {i for i in todas if casa(i, C['fora']['tabelas'])}
+fora = {i for i in todas if casa(i, C['fora']['tabelas']) and i not in C['fora']['menos']}
 onde = {}
 for l in C['lugar']:
     for i in sorted(baus - fora):
@@ -94,19 +107,35 @@ for i, k in onde.items():
     if i not in herda: por[(*k, i in C['enxutos']['tabelas'])].append(i)
 for k, ids in sorted(por.items()):
     nome = nome_de(*k); grava(T / f'{nome}.json', tabela(*k)); soma(nome, ids, nome)
-# Sementes do Herbs and Harvest, as mesmas que o mod somava aos baús do jogo base
-sem = sorted({p['r'] for p in map(json.loads, open(DUMP / 'sementes.jsonl'))}) if (DUMP / 'sementes.jsonl').exists() else (AQUI / 'sementes.txt').read_text().split()
-ent = [{'type': 'minecraft:item', 'name': i, 'functions': [{'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': 1, 'max': 3}}]} for i in sem]
-vilas = {i for i in todas if i.startswith('minecraft:chests/village/') or i == 'minecraft:chests/spawn_bonus_chest'}
-base = {'minecraft:chests/' + i for i in 'abandoned_mineshaft desert_pyramid igloo_chest jungle_temple pillager_outpost shipwreck_supply simple_dungeon stronghold_corridor stronghold_crossing underwater_ruin_big woodland_mansion ruined_portal'.split()}
-for nome, ids in (('vila', vilas), ('masmorra', base)):
-    grava(T / f'sementes_{nome}.json', {'type': 'minecraft:chest', 'pools': [{'rolls': sorteios(C['sementes'][nome]), 'bonus_rolls': 0, 'entries': ent}], 'random_sequence': f'soberania:baus/sementes_{nome}'}); soma(f'sementes_{nome}', ids, f'sementes_{nome}')
+# Limpeza dos baús: etiquetas de lixo e, para cada baú, de onde sai a troca. Baú sem faixa (vila, casa, mod novo) usa o tema geral
+E = DADOS / 'soberania/tags/item'; E.mkdir(parents=True, exist_ok=True)
+pos = lambda l: {'values': [{'id': x, 'required': False} for x in l]}
+for nome, l in (('lixo_de_bau', LIXO['sempre']), ('lixo_em_bau_bom', LIXO['da_faixa_2']), ('equipamento_fraco', LIXO['equipamento']), ('util_em_bau', LIXO['guarda'] + RARAS)):
+    (E / f'{nome}.json').write_text(json.dumps(pos(l), indent=2) + '\n')
+(T / 'troca').mkdir(); trocas = collections.defaultdict(list)
+for i, k in sorted(onde.items()): trocas[k].append(i)
+for k in sorted({*trocas, ('geral', 1)}): grava(T / 'troca' / f'{k[0]}_{k[1]}.json', troca(*k))
+L = DADOS / 'soberania/limpeza_de_baus'; L.mkdir(exist_ok=True)
+(L / 'padrao.json').write_text(json.dumps({'trocas': LIXO['trocas'], 'minimo': LIXO['minimo'], 'outros': {'faixa': 1, 'troca': 'soberania:baus/troca/geral_1'},
+    'lugares': [{'faixa': n, 'troca': f'soberania:baus/troca/{t}_{n}', 'baus': ids} for (t, n), ids in sorted(trocas.items())]}, indent=1) + '\n')
+(DUMP / 'lixo.txt').write_text(''.join(f'{i}\t{c}\n' for c, l in (('sempre', SEMPRE), ('faixa2', DA_2), ('fraco', FRACO)) for i in sorted(l)))
+# As sementes do Herbs and Harvest só existiam em baú: saem de lá e passam a ser vendidas no Mercado do Farming for Blockheads, 1 esmeralda cada
+R = DADOS / 'soberania/recipe/mercado'; shutil.rmtree(R, ignore_errors=True); R.mkdir(parents=True)
+P = DADOS / 'soberania/market_presets'; P.mkdir(exist_ok=True)
+grava(P / 'sementes.json', {'enabled': True, 'payment': {'ingredient': {'item': 'minecraft:emerald'}, 'count': 1}})
+for i in LIXO['so_no_mercado']:
+    grava(R / f"{i.split(':')[1]}.json", {'neoforge:conditions': [{'type': 'neoforge:item_exists', 'item': i}], 'type': 'farmingforblockheads:market', 'category': 'farmingforblockheads:seeds', 'preset': 'soberania:sementes', 'result': {'item': i}})
+vale_algo = sorted((i, ITENS[i]['valor']) for i in SEMPRE | FRACO if i in ITENS and float(ITENS[i]['valor']) >= 2)
+print('lixo:', len(SEMPRE), 'sempre,', len(DA_2), 'da faixa 2,', len(FRACO), 'equipamentos; guardados:', len(GUARDA), '| no lixo e com valor na tabela:', vale_algo)
 g = DADOS / 'neoforge/loot_modifiers/global_loot_modifiers.json'; g.parent.mkdir(parents=True, exist_ok=True)
 velho = [e for e in json.loads(g.read_text())['entries'] if not e.startswith('soberania:baus/')] if g.exists() else []
 g.write_text(json.dumps({'replace': False, 'entries': velho + lista}, indent=2) + '\n')
+# Para medir: todo baú com faixa e também os de vila, casa e os que ainda não têm faixa
+nao_bau = ('*:blocks/*', '*:entities/*', '*:pots/*', '*:dispensers/*', '*dispenser*', '*:spawners/*', '*:inject/*', '*:archaeology/*', 'soberania*:*', '*/empty', '*:empty')
+gerados = {i for i in baus if not casa(i, nao_bau)}
 (DUMP / 'faixas.json').write_text(json.dumps({i: list(k) for i, k in sorted(onde.items())}))
-(DUMP / 'tabelas.txt').write_text('\n'.join(sorted((set(onde) & todas) | vilas)) + '\n')
-print('baús com faixa:', len(onde), '| tabelas novas:', len(por) + 2, '| por faixa:', dict(sorted(collections.Counter(k[1] for k in onde.values()).items())), '| ainda sem o mod:', len(set(onde) - todas))
+(DUMP / 'tabelas.txt').write_text('\n'.join(sorted((set(onde) & todas) | gerados)) + '\n')
+print('baús com faixa:', len(onde), '| tabelas novas:', len(por) + len(trocas) + 1, '| por faixa:', dict(sorted(collections.Counter(k[1] for k in onde.values()).items())), '| ainda sem o mod:', len(set(onde) - todas))
 print('ids que não servem:', sorted(faltam))
 if '--lista' in sys.argv:
     s = sorted(baus - fora - set(onde)); print('sem faixa:', len(s)); print(' '.join(s))

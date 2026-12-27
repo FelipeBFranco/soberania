@@ -55,6 +55,7 @@
     "soberania:baus/mortos_2",
     "soberania:baus/mortos_2_enxuta",
     "soberania:baus/mortos_3",
+    "soberania:baus/nether_1",
     "soberania:baus/nether_2",
     "soberania:baus/nether_2_enxuta",
     "soberania:baus/nether_3",
@@ -63,8 +64,6 @@
     "soberania:baus/nether_4_enxuta",
     "soberania:baus/oficina_2",
     "soberania:baus/oficina_3",
-    "soberania:baus/oficina_4",
-    "soberania:baus/sementes_vila",
-    "soberania:baus/sementes_masmorra"
+    "soberania:baus/oficina_4"
   ]
 }

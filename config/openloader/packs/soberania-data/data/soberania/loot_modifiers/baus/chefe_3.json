@@ -1,1 +1,1 @@
-{"type":"neoforge:add_table","conditions":[{"condition":"minecraft:any_of","terms":[{"condition":"neoforge:loot_table_id","loot_table_id":"tensura_boss_structure:chests/boss_structure_loot"}]}],"table":"soberania:baus/chefe_3"}
+{"type":"neoforge:add_table","conditions":[{"condition":"minecraft:any_of","terms":[{"condition":"neoforge:loot_table_id","loot_table_id":"sdob:chests/loot_3"},{"condition":"neoforge:loot_table_id","loot_table_id":"tensura_boss_structure:chests/boss_structure_loot"}]}],"table":"soberania:baus/chefe_3"}

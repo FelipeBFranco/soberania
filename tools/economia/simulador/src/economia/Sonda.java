@@ -24,7 +24,7 @@ import java.io.*;
 import java.nio.file.*;
 import java.util.*;
 
-/** Só para o servidor de teste. /economia dump | /economia simular <vezes> [filtro]. Lê e escreve na pasta economia/ do servidor. */
+/** Só para o servidor de teste. /economia dump | simular <vezes> [filtro] | gerar <estruturas> | abrir <por estrutura>. Lê e escreve na pasta economia/ do servidor. */
 @Mod("economia_sonda")
 public class Sonda {
     static final Path DIR = Path.of("economia");
@@ -35,6 +35,10 @@ public class Sonda {
     void comandos(RegisterCommandsEvent e) {
         e.getDispatcher().register(Commands.literal("economia").requires(s -> s.hasPermission(4))
             .then(Commands.literal("dump").executes(c -> { corre(() -> dump(c.getSource().getServer())); return 1; }))
+            .then(Commands.literal("gerar").then(Commands.argument("quais", StringArgumentType.greedyString())
+                .executes(c -> { corre(() -> gerar(c.getSource().getServer(), StringArgumentType.getString(c, "quais"))); return 1; })))
+            .then(Commands.literal("abrir").then(Commands.argument("cada", IntegerArgumentType.integer(1))
+                .executes(c -> { corre(() -> abrir(c.getSource().getServer(), IntegerArgumentType.getInteger(c, "cada"))); return 1; })))
             .then(Commands.literal("simular").then(Commands.argument("vezes", IntegerArgumentType.integer(1))
                 .executes(c -> { corre(() -> simular(c.getSource().getServer(), IntegerArgumentType.getInteger(c, "vezes"), "")); return 1; })
                 .then(Commands.argument("filtro", StringArgumentType.greedyString())
@@ -113,10 +117,82 @@ public class Sonda {
         Files.writeString(DIR.resolve("encantamentos.json"), GSON.toJson(enc));
     }
 
+    // ---- lixo, contado aqui sem usar o código do bridge: ids de lixo.txt mais as regras de equipamento e garrafa d'água
+    static final Map<String, String> LIXO = new HashMap<>(); static final Map<String, Integer> FAIXA = new HashMap<>();
+    static void regras() throws Exception {
+        LIXO.clear(); FAIXA.clear(); Path l = DIR.resolve("lixo.txt"), f = DIR.resolve("faixas.json");
+        if (Files.exists(l)) for (String x : Files.readAllLines(l)) { String[] p = x.split("\t"); LIXO.put(p[0], p[1]); }
+        if (Files.exists(f)) for (var x : JsonParser.parseString(Files.readString(f)).getAsJsonObject().entrySet()) FAIXA.put(x.getKey(), x.getValue().getAsJsonArray().get(1).getAsInt());
+    }
+    static boolean lixo(ItemStack p, int faixa) {
+        String c = LIXO.get(BuiltInRegistries.ITEM.getKey(p.getItem()).toString());
+        if (p.has(DataComponents.CUSTOM_NAME)) return false;
+        if (c == null) return p.getItem() instanceof PotionItem && !p.getOrDefault(DataComponents.POTION_CONTENTS, net.minecraft.world.item.alchemy.PotionContents.EMPTY).hasEffects();
+        if (c.equals("sempre")) return true;
+        if (c.equals("faixa2")) return faixa > 1;
+        return !p.isEnchanted() && p.getComponentsPatch().entrySet().stream().allMatch(e -> e.getKey() == DataComponents.DAMAGE || e.getKey() == DataComponents.ENCHANTMENTS || e.getValue().isEmpty());
+    }
+    /** O sorteio como o baú recebe: tabela, modificadores de saque e, se o bridge tiver, a limpeza. */
+    static java.lang.reflect.Method SORTEIO, LIMPA; static long nsLimpa;
+    static List<ItemStack> sorteia(LootTable t, LootParams par, long semente) throws Exception {
+        if (SORTEIO == null) {
+            SORTEIO = LootTable.class.getDeclaredMethod("getRandomItems", LootContext.class); SORTEIO.setAccessible(true);
+            try { LIMPA = Class.forName("io.github.felipebfranco.soberania.bridge.loot.ChestCleaner").getDeclaredMethod("clean", ResourceLocation.class, LootContext.class, List.class); LIMPA.setAccessible(true); } catch (ClassNotFoundException x) { LIMPA = null; }
+            System.out.println("[economia] limpeza no bridge: " + (LIMPA != null));
+        }
+        var c = new LootContext.Builder(par).withOptionalRandomSeed(semente).create(Optional.empty());
+        @SuppressWarnings("unchecked") var l = (List<ItemStack>) SORTEIO.invoke(t, c);
+        if (LIMPA != null) { long i = System.nanoTime(); LIMPA.invoke(null, t.getLootTableId(), c, l); nsLimpa += System.nanoTime() - i; }
+        return l;
+    }
+
+    // ---- baús de verdade: ergue estruturas num mundo plano e abre os baús delas pelo Lootr, com um jogador novo por baú
+    static final Map<String, List<net.minecraft.world.level.ChunkPos>> ERGUIDAS = new LinkedHashMap<>();
+    static void gerar(MinecraftServer s, String quais) {
+        ServerLevel n = s.overworld(); var reg = s.registryAccess().registryOrThrow(Registries.STRUCTURE); var gen = n.getChunkSource().getGenerator(); int i = ERGUIDAS.size();
+        for (String q : quais.trim().split(" +")) {
+            var e = reg.get(ResourceLocation.parse(q)); if (e == null) { System.out.println("[economia] não existe: " + q); continue; }
+            try {
+                var aqui = new net.minecraft.world.level.ChunkPos(60 + 40 * (i % 12), 60 + 40 * (i / 12)); i++;
+                var ini = e.generate(s.registryAccess(), gen, gen.getBiomeSource(), n.getChunkSource().randomState(), n.getStructureManager(), n.getSeed(), aqui, 0, n, b -> true);
+                if (!ini.isValid()) { System.out.println("[economia] não nasceu: " + q); continue; }
+                var bb = ini.getBoundingBox(); var ps = net.minecraft.world.level.ChunkPos.rangeClosed(new net.minecraft.world.level.ChunkPos(bb.minX() >> 4, bb.minZ() >> 4), new net.minecraft.world.level.ChunkPos(bb.maxX() >> 4, bb.maxZ() >> 4)).toList();
+                ps.forEach(p -> { n.setChunkForced(p.x, p.z, true); n.getChunk(p.x, p.z); });
+                for (var p : ps) ini.placeInChunk(n, n.structureManager(), gen, n.getRandom(), new net.minecraft.world.level.levelgen.structure.BoundingBox(p.getMinBlockX(), n.getMinBuildHeight(), p.getMinBlockZ(), p.getMaxBlockX(), n.getMaxBuildHeight(), p.getMaxBlockZ()), p);
+                ERGUIDAS.put(q, ps); System.out.println("[economia] erguida " + q + ", " + ps.size() + " pedaços, em " + bb.getCenter().toShortString());
+            } catch (Throwable x) { System.out.println("[economia] falhou " + q + ": " + x); }
+        }
+    }
+    static void abrir(MinecraftServer s, int cada) throws Exception {
+        regras(); ServerLevel n = s.overworld(); int total = 0, sujos = 0, vazios = 0;
+        Class<?> lootr = Class.forName("noobanidus.mods.lootr.common.api.data.ILootrInfoProvider"), api = Class.forName("noobanidus.mods.lootr.common.api.LootrAPI");
+        var abre = api.getMethod("getInventory", lootr, net.minecraft.server.level.ServerPlayer.class); var tab = lootr.getMethod("getInfoLootTable");
+        try (var w = Files.newBufferedWriter(DIR.resolve("abertos.jsonl"))) {
+            for (var e : ERGUIDAS.entrySet()) {
+                Map<String, Integer> porTabela = new HashMap<>(); int nesta = 0;
+                for (var p : e.getValue()) for (var be : List.copyOf(n.getChunk(p.x, p.z).getBlockEntities().values())) {
+                    ResourceKey<?> k = null; String via = null;
+                    if (lootr.isInstance(be)) { k = (ResourceKey<?>) tab.invoke(be); via = "lootr"; }
+                    else if (be instanceof net.minecraft.world.RandomizableContainer r) { k = r.getLootTable(); via = "jogo"; }
+                    if (k == null || nesta >= cada || porTabela.merge(k.location().toString(), 1, Integer::sum) > 2) continue;
+                    var quem = net.neoforged.neoforge.common.util.FakePlayerFactory.get(n, new com.mojang.authlib.GameProfile(UUID.randomUUID(), "teste" + total)); quem.setPos(Vec3.atCenterOf(be.getBlockPos()));
+                    net.minecraft.world.Container c;
+                    if (via.equals("lootr")) c = (net.minecraft.world.Container) abre.invoke(null, be, quem); else { ((net.minecraft.world.RandomizableContainer) be).unpackLootTable(quem); c = (net.minecraft.world.Container) be; }
+                    if (c == null) continue; nesta++; total++;
+                    String id = k.location().toString(); int fx = FAIXA.getOrDefault(id, 1), sj = 0; Map<String, Integer> tem = new TreeMap<>(); int oc = 0;
+                    for (int q = 0; q < c.getContainerSize(); q++) { var st = c.getItem(q); if (st.isEmpty()) continue; oc++; if (lixo(st, fx)) sj++; tem.merge(BuiltInRegistries.ITEM.getKey(st.getItem()) + (st.isEnchanted() ? "#enc" : ""), st.getCount(), Integer::sum); }
+                    if (sj > 0) sujos++; if (oc == 0) vazios++;
+                    var o = new JsonObject(); o.addProperty("estrutura", e.getKey()); o.addProperty("tabela", id); o.addProperty("bloco", BuiltInRegistries.BLOCK.getKey(be.getBlockState().getBlock()).toString()); o.addProperty("via", via); o.addProperty("faixa", FAIXA.getOrDefault(id, 0)); o.addProperty("espacos", oc); o.addProperty("lixo", sj); o.add("itens", GSON.toJsonTree(tem)); w.write(GSON.toJson(o)); w.newLine();
+                }
+            }
+        }
+        System.out.println("[economia] abertos " + total + ", com lixo " + sujos + ", vazios " + vazios);
+    }
+
     static final class Soma { long vezes, qtd; int max; }
 
     static void simular(MinecraftServer s, int vezes, String filtro) throws Exception {
-        Map<String, Double> valor = new HashMap<>(); Map<String, String> camada = new HashMap<>();
+        regras(); nsLimpa = 0; Map<String, Double> valor = new HashMap<>(); Map<String, String> camada = new HashMap<>();
         Path v = DIR.resolve("valores.txt");
         if (Files.exists(v)) for (String l : Files.readAllLines(v)) { String[] p = l.split("\t"); if (p.length >= 2) { valor.put(p[0], Double.parseDouble(p[1])); if (p.length > 2) camada.put(p[0], p[2]); } }
         Path alvos = DIR.resolve("tabelas.txt"); Set<String> so = Files.exists(alvos) ? new HashSet<>(Files.readAllLines(alvos)) : null;
@@ -132,11 +208,11 @@ public class Sonda {
                 var o = new JsonObject(); o.addProperty("id", id); long ini = System.nanoTime();
                 try {
                     var par = new LootParams.Builder(n).withParameter(LootContextParams.ORIGIN, Vec3.atCenterOf(new BlockPos(0, 64, 0))).withParameter(LootContextParams.THIS_ENTITY, quem).create(LootContextParamSets.CHEST);
-                    Map<String, Soma> soma = new TreeMap<>(); double[] vals = new double[vezes]; int[] pil = new int[vezes]; Set<String> semValor = new TreeSet<>();
+                    Map<String, Soma> soma = new TreeMap<>(); double[] vals = new double[vezes]; int[] pil = new int[vezes]; long sujas = 0; int bausSujos = 0; int fx = FAIXA.getOrDefault(id, 1); Set<String> semValor = new TreeSet<>();
                     for (int r = 0; r < vezes; r++) {
-                        Map<String, Integer> neste = new HashMap<>();
-                        for (ItemStack p : t.getRandomItems(par, sem.nextLong())) {
-                            if (p.isEmpty()) continue; pil[r]++;
+                        Map<String, Integer> neste = new HashMap<>(); long sj = 0;
+                        for (ItemStack p : sorteia(t, par, sem.nextLong())) {
+                            if (p.isEmpty()) continue; pil[r]++; if (lixo(p, fx)) sj++;
                             String i = BuiltInRegistries.ITEM.getKey(p.getItem()).toString(); double u = valor.getOrDefault(i, -1d); if (u < 0) { semValor.add(i); u = 0; }
                             ItemEnchantments en = p.getOrDefault(DataComponents.STORED_ENCHANTMENTS, p.getOrDefault(DataComponents.ENCHANTMENTS, ItemEnchantments.EMPTY));
                             double ex = 0; for (var x : en.entrySet()) ex += valor.getOrDefault("enc:" + x.getKey().getRegisteredName(), 40d) * x.getIntValue();
@@ -146,21 +222,22 @@ public class Sonda {
                             if (extra.isEmpty() && !en.isEmpty()) extra = "#enc";
                             vals[r] += (u + ex) * p.getCount(); neste.merge(i + extra, p.getCount(), Integer::sum);
                         }
+                        sujas += sj; if (sj > 0) bausSujos++;
                         for (var x : neste.entrySet()) { Soma m = soma.computeIfAbsent(x.getKey(), z -> new Soma()); m.vezes++; m.qtd += x.getValue(); m.max = Math.max(m.max, x.getValue()); }
                     }
                     Arrays.sort(vals); double tot = 0; for (double d : vals) tot += d; long tp = 0; for (int d : pil) tp += d;
                     o.addProperty("media", arr(tot / vezes)); o.addProperty("pior", arr(vals[0])); o.addProperty("p10", arr(vals[vezes / 10])); o.addProperty("mediana", arr(vals[vezes / 2]));
                     o.addProperty("p90", arr(vals[Math.min(vezes - 1, vezes * 9 / 10)])); o.addProperty("melhor", arr(vals[vezes - 1])); o.addProperty("pilhas", arr((double) tp / vezes)); o.addProperty("pilhas_max", Arrays.stream(pil).max().orElse(0));
                     // Enche um baú de 27 espaços de verdade, como o jogo e o Lootr fazem, e conta quantos ficaram sem lugar vazio
-                    int cheios = 0; for (int r = 0; r < 50; r++) { var c = new net.minecraft.world.SimpleContainer(27); t.fill(c, par, sem.nextLong()); int oc = 0; for (int q = 0; q < 27; q++) if (!c.getItem(q).isEmpty()) oc++; if (oc == 27) cheios++; }
-                    o.addProperty("cheios", cheios / 50d); o.addProperty("transborda", Arrays.stream(pil).filter(q -> q > 27).count() / (double) vezes);
+                    int cheios = 0, vazios = 0; for (int r = 0; r < 50; r++) { var c = new net.minecraft.world.SimpleContainer(27); t.fill(c, par, sem.nextLong()); int oc = 0; for (int q = 0; q < 27; q++) if (!c.getItem(q).isEmpty()) oc++; if (oc == 27) cheios++; if (oc == 0) vazios++; }
+                    o.addProperty("cheios", cheios / 50d); o.addProperty("vazios", Arrays.stream(pil).filter(q -> q == 0).count() / (double) vezes); o.addProperty("vazios_reais", vazios / 50d); o.addProperty("lixo_pilhas", arr((double) sujas / vezes)); o.addProperty("lixo_baus", bausSujos / (double) vezes); o.addProperty("transborda", Arrays.stream(pil).filter(q -> q > 27).count() / (double) vezes);
                     var it = new JsonObject(); for (var x : soma.entrySet()) { var a = new JsonArray(); a.add(Math.round(1e4 * x.getValue().vezes / vezes) / 1e4); a.add(arr((double) x.getValue().qtd / vezes)); a.add(x.getValue().max); it.add(x.getKey(), a); }
                     o.add("itens", it); var sv = new JsonArray(); semValor.forEach(sv::add); o.add("sem_valor", sv);
                 } catch (Throwable x) { o.addProperty("erro", x.toString()); }
                 o.addProperty("ms", (System.nanoTime() - ini) / 1000000); w.write(GSON.toJson(o)); w.newLine(); feitas++;
             }
         }
-        System.out.println("[economia] simuladas " + feitas + " tabelas x " + vezes);
+        System.out.println("[economia] simuladas " + feitas + " tabelas x " + vezes + ", limpeza " + (nsLimpa / 1000 / Math.max(1L, (long) feitas * vezes)) + " microssegundos por baú");
     }
     static double arr(double d) { return Math.round(d * 1000) / 1000d; }
 }

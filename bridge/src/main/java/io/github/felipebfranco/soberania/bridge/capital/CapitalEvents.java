@@ -154,7 +154,7 @@ public final class CapitalEvents {
         }
     }
 
-    /** No monsters appear on their own inside the walls. Eggs, commands and spawners still work. */
+    /** No monsters appear on their own inside the walls, nor right outside them, even with the barrier down. */
     @SubscribeEvent
     public static void onSpawn(FinalizeSpawnEvent event) {
         if (event.getSpawnType() != MobSpawnType.NATURAL && event.getSpawnType() != MobSpawnType.PATROL

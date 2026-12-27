@@ -15,6 +15,7 @@
     "WoodcutterRecipesMixin"
   ],
   "client": [
+    "BarrierDispatcherMixin",
     "EntityRenderDispatcherMixin",
     "OverlayHandlerAccessor",
     "PlayerRendererMixin"

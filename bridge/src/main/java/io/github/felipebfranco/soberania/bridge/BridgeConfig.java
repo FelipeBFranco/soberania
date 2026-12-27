@@ -10,6 +10,18 @@ public final class BridgeConfig {
         .comment("Ergue a capital no ponto de nascimento dos mundos novos. Mundos planos nunca a recebem.")
         .define("capital.erguer_em_mundos_novos", true);
 
+    public static final ModConfigSpec.BooleanValue BARRIER = BUILDER
+        .comment("Barreira em volta da capital: criatura maligna que encosta nela é vaporizada, sem deixar nada. As listas são as tags de criatura soberania_bridge:barreira_vaporiza e soberania_bridge:barreira_ignora.")
+        .define("barreira.ligada", true);
+
+    public static final ModConfigSpec.IntValue BARRIER_GAP = BUILDER
+        .comment("Quantos blocos para fora da muralha a barreira fica.")
+        .defineInRange("barreira.folga", 8, 0, 64);
+
+    public static final ModConfigSpec.BooleanValue BARRIER_EFFECTS = BUILDER
+        .comment("O clarão roxo de quem encosta e o brilho leve da barreira de perto. Desligado no servidor, a criatura some na hora; desligado só no computador de quem joga, ele não vê os efeitos.")
+        .define("barreira.efeitos", true);
+
     public static final ModConfigSpec.BooleanValue NATIONS = BUILDER
         .comment("Reinos que vivem por conta própria: crescem, negociam, brigam e procuram as colônias dos jogadores.")
         .define("nacoes.ligadas", true);

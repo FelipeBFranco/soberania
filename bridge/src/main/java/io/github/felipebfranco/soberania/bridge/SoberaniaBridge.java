@@ -3,6 +3,8 @@ package io.github.felipebfranco.soberania.bridge;
 import com.mojang.logging.LogUtils;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
+import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierCommand;
+import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierEvents;
 import io.github.felipebfranco.soberania.bridge.colony.ColonyWatch;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
@@ -21,6 +23,8 @@ import io.github.felipebfranco.soberania.bridge.nations.NationRules;
 import io.github.felipebfranco.soberania.bridge.nations.Nations;
 import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
+import io.github.felipebfranco.soberania.bridge.network.BarrierAreaPayload;
+import io.github.felipebfranco.soberania.bridge.network.BarrierTouchPayload;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
@@ -72,6 +76,8 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Sayings.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
+        NeoForge.EVENT_BUS.register(BarrierEvents.class);
+        NeoForge.EVENT_BUS.register(BarrierCommand.class);
         NeoForge.EVENT_BUS.register(Nations.class);
         NeoForge.EVENT_BUS.register(NationCommand.class);
         NeoForge.EVENT_BUS.register(Governments.class);
@@ -103,6 +109,8 @@ public final class SoberaniaBridge {
         registrar.playToClient(LegionStatePayload.TYPE, LegionStatePayload.STREAM_CODEC, LegionStatePayload::handleOnClient);
         registrar.playToClient(LegionRefusalPayload.TYPE, LegionRefusalPayload.STREAM_CODEC, LegionRefusalPayload::handleOnClient);
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
+        registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
+        registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }

@@ -1,6 +1,9 @@
 package io.github.felipebfranco.soberania.bridge.compat;
 
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
+import io.github.felipebfranco.soberania.bridge.adaptability.Lessons;
+import io.github.felipebfranco.soberania.bridge.adaptability.Place;
+import io.github.felipebfranco.soberania.bridge.adaptability.Surroundings;
 import net.minecraft.ChatFormatting;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -27,20 +30,16 @@ import java.util.Map;
 /**
  * Makes the Adaptability skill learn each kind of attack on its own. Every time the same attack lands, the wheel turns and that attack
  * gets weaker, until it does nothing. The bearer's own hits learn too: against a foe that resists them, each turn goes further through
- * its defences. Death forgets everything, time forgets what is not repeated, and only a few things stay fully learned at once.
+ * its defences. Only death forgets: neither time nor learning something else does.
  * Each turn also gives some life back. A place that kills little by little, like lava or deep water, is a race the wheel always wins: it
  * turns faster when life runs low, and cannot kill before it is learned.
  */
 public final class Adaptation {
-    /** Turns until something is fully learned. */
-    private static final int TURNS = 4;
-    private static final int KEPT = 4, KEPT_MASTERED = 6;
+    private static final int TURNS = Lessons.TURNS;
     /** Some attacks hurt on every tick, and still teach only this often. */
     private static final int LESSON_TICKS = 20, SITUATION_LESSON_TICKS = 10;
     /** Below this part of its life, a situation teaches twice as much. */
     private static final float LOW_LIFE = 0.5F;
-    /** One day of the world without that attack, and it is forgotten. */
-    private static final int MEMORY_TICKS = 24000;
     private static final float HEAL = 0.3F;
     /** Life given back after a turn, as part of the whole, for each turn so far. Spread over some time. */
     private static final float RECOVERY = 0.05F;
@@ -51,8 +50,10 @@ public final class Adaptation {
     private static final String ROOT = "soberania_adaptacao";
     private static final String ATTACKS = "ataques";
     private static final String FOES = "inimigos";
-    private static final String COUNT = "giros";
-    private static final String WHEN = "quando";
+    private static final String PLACES = "ambientes";
+    /** Where the mod of the skill keeps its own count, which it also only loses with the player's body. */
+    private static final String ORIGINAL_ROOT = "tms_adaptability";
+    private static final String FIRE = "fogo";
 
     private static final List<DamageContainer.Reduction> DEFENCES = List.of(DamageContainer.Reduction.ARMOR,
         DamageContainer.Reduction.ENCHANTMENTS, DamageContainer.Reduction.MOB_EFFECTS);
@@ -81,6 +82,10 @@ public final class Adaptation {
                 float kept = 1 - turns / (float) TURNS;
                 for (DamageContainer.Reduction defence : DEFENCES) event.addReductionModifier(defence, (container, reduction) -> reduction * kept);
             }
+        }
+        if (event.getEntity() instanceof ServerPlayer fallen && source.is(DamageTypes.FELL_OUT_OF_WORLD) && Surroundings.isSafeFromVoid(fallen)) {
+            event.setCanceled(true);
+            return;
         }
         if (!(event.getEntity() instanceof ServerPlayer bearer) || source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)
             || bearer.isInvulnerableTo(source) || !AdaptabilityWatch.isOn(bearer)) return;
@@ -123,7 +128,7 @@ public final class Adaptation {
         LivingEntity foe = event.getEntity();
         float lost = event.getOriginalDamage() - event.getNewDamage() - event.getBlockedDamage();
         String who = who(foe);
-        // Once learned, its defences no longer show: hitting it is enough to keep it in mind.
+        // Half learned, its defences no longer show: hitting it is enough to go on.
         if (lost < event.getOriginalDamage() * RESISTED && turns(bearer, FOES, who) == 0 || !AdaptabilityWatch.isOn(bearer)) return;
         learn(bearer, FOES, who, Component.literal("defesa de ").append(foe instanceof Player ? foe.getName() : foe.getType().getDescription()), 1, LESSON_TICKS);
     }
@@ -131,38 +136,57 @@ public final class Adaptation {
     /** Only death forgets, not coming back from the End. Other mods may have copied the old player's data by now, even after death. */
     private static void onClone(PlayerEvent.Clone event) {
         CompoundTag old = event.getOriginal().getPersistentData();
-        if (event.isWasDeath()) event.getEntity().getPersistentData().remove(ROOT);
-        else if (old.contains(ROOT)) event.getEntity().getPersistentData().put(ROOT, old.getCompound(ROOT));
+        CompoundTag data = event.getEntity().getPersistentData();
+        if (event.isWasDeath()) {
+            data.remove(ROOT);
+            return;
+        }
+        for (String root : List.of(ROOT, ORIGINAL_ROOT)) if (old.contains(root)) data.put(root, old.getCompound(root).copy());
     }
 
-    /** How far something was learned, or nothing if it was too long ago. */
     private static int turns(ServerPlayer bearer, String book, String what) {
-        CompoundTag page = bearer.getPersistentData().getCompound(ROOT).getCompound(book).getCompound(what);
-        return isForgotten(bearer, page) ? 0 : page.getInt(COUNT);
+        return Lessons.turns(bearer.getPersistentData().getCompound(ROOT), book, what);
     }
 
-    private static boolean isForgotten(ServerPlayer bearer, CompoundTag page) {
-        return Math.abs(now(bearer) - page.getLong(WHEN)) > MEMORY_TICKS;
+    /** Whether a place, and not one foe, was fully learned. Does not look at the skill. */
+    public static boolean knows(ServerPlayer bearer, Place place) {
+        return turns(bearer, place.isAlsoDamage() ? ATTACKS : PLACES, place.key()) >= TURNS;
+    }
+
+    /** The water gives something at every turn, not only at the end. */
+    public static int waterTurns(ServerPlayer bearer) {
+        return turns(bearer, PLACES, Place.WATER.key());
+    }
+
+    /** The bearer is in the middle of it right now, hurt or not. */
+    public static void feel(ServerPlayer bearer, Place place, int step, int lessonTicks) {
+        learn(bearer, place.isAlsoDamage() ? ATTACKS : PLACES, place.key(), Component.literal(place.title()), step, lessonTicks);
+    }
+
+    /** For testing: as if it had never been learned. */
+    public static void forget(ServerPlayer bearer) {
+        bearer.getPersistentData().remove(ROOT);
+    }
+
+    /** Everything learned so far, for whoever asks. */
+    public static CompoundTag learned(ServerPlayer bearer) {
+        return bearer.getPersistentData().getCompound(ROOT).copy();
+    }
+
+    /** For testing: what {@link #learned} gave before. */
+    public static void restore(ServerPlayer bearer, CompoundTag root) {
+        if (root.isEmpty()) forget(bearer);
+        else bearer.getPersistentData().put(ROOT, root);
     }
 
     private static void learn(ServerPlayer bearer, String book, String what, Component name, int step, int lessonTicks) {
         CompoundTag root = bearer.getPersistentData().getCompound(ROOT);
-        CompoundTag pages = root.getCompound(book);
-        CompoundTag page = pages.getCompound(what);
-        int turns = isForgotten(bearer, page) ? 0 : page.getInt(COUNT);
-        if (turns > 0 && now(bearer) - page.getLong(WHEN) < lessonTicks) return;
-
-        page.putLong(WHEN, now(bearer));
-        int learned = Math.min(TURNS, turns + step);
-        page.putInt(COUNT, learned);
-        pages.put(what, page);
-        root.put(book, pages);
+        int learned = Lessons.learn(root, book, what, step, lessonTicks, bearer.server.overworld().getGameTime());
+        if (learned == 0) return;
         bearer.getPersistentData().put(ROOT, root);
-        if (turns == TURNS) return;
 
         boolean complete = learned == TURNS;
         if (complete) {
-            makeRoom(bearer, pages);
             bearer.heal(bearer.getMaxHealth() * HEAL);
         } else if (book.equals(ATTACKS)) {
             float life = bearer.getMaxHealth() * RECOVERY * learned * RECOVERY_STEP / RECOVERY_TICKS;
@@ -172,24 +196,14 @@ public final class Adaptation {
         MutableComponent news = Component.literal(complete ? "✦ Adaptação completa: " : "✦ A roda girou: ").append(name);
         if (!complete) news.append(" (" + learned + " de " + TURNS + ")");
         bearer.displayClientMessage(news.withStyle(complete ? ChatFormatting.GOLD : ChatFormatting.YELLOW), true);
-    }
-
-    /** Drops what is forgotten, and the oldest lessons once there are too many. */
-    private static void makeRoom(ServerPlayer bearer, CompoundTag pages) {
-        List.copyOf(pages.getAllKeys()).stream().filter(key -> isForgotten(bearer, pages.getCompound(key))).forEach(pages::remove);
-        int kept = AdaptabilityWatch.isMastered(bearer) ? KEPT_MASTERED : KEPT;
-        List<String> complete = pages.getAllKeys().stream().filter(key -> pages.getCompound(key).getInt(COUNT) >= TURNS)
-            .sorted((a, b) -> Long.compare(pages.getCompound(b).getLong(WHEN), pages.getCompound(a).getLong(WHEN))).toList();
-        complete.stream().skip(kept).forEach(pages::remove);
-    }
-
-    private static long now(ServerPlayer bearer) {
-        return bearer.server.overworld().getGameTime();
+        Surroundings.onLearned(bearer);
+        Place place = complete && !book.equals(FOES) ? Place.of(what) : null;
+        if (place != null && Surroundings.isEnabled(place)) bearer.sendSystemMessage(Component.literal("✦ " + place.gift()).withStyle(ChatFormatting.GOLD));
     }
 
     /** One name for each attack: what hurts, and who makes it. All fires are the same fire. */
     private static String attack(DamageSource source, LivingEntity foe) {
-        String kind = source.is(DamageTypeTags.IS_FIRE) ? "fogo" : source.typeHolder().unwrapKey().map(key -> key.location().toString()).orElse(source.getMsgId());
+        String kind = source.is(DamageTypeTags.IS_FIRE) ? FIRE : source.typeHolder().unwrapKey().map(key -> key.location().toString()).orElse(source.getMsgId());
         return foe == null ? kind : kind + "/" + who(foe);
     }
 
@@ -200,7 +214,7 @@ public final class Adaptation {
     private static Component name(DamageSource source, LivingEntity foe) {
         String kind = source.is(DamageTypeTags.IS_FIRE) ? "fogo" : source.is(DamageTypeTags.IS_FALL) ? "queda" : source.is(DamageTypeTags.IS_DROWNING) ? "afogamento"
             : source.is(DamageTypeTags.IS_EXPLOSION) ? "explosão" : source.is(DamageTypeTags.IS_FREEZING) ? "frio" : source.is(DamageTypeTags.IS_LIGHTNING) ? "raio"
-            : source.is(DamageTypeTags.IS_PROJECTILE) ? "projétil" : foe != null ? "golpe" : "este dano";
+            : source.is(DamageTypeTags.IS_PROJECTILE) ? "projétil" : source.getMsgId().contains("oxygen") ? "falta de ar" : foe != null ? "golpe" : "este dano";
         MutableComponent name = Component.literal(kind);
         return foe == null ? name : name.append(" de ").append(foe instanceof Player ? foe.getName() : foe.getType().getDescription());
     }

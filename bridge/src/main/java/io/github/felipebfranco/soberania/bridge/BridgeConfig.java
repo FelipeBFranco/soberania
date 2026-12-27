@@ -26,6 +26,10 @@ public final class BridgeConfig {
         .comment("Só na tela de quem joga: multiplica o tamanho dos letreiros.")
         .defineInRange("letreiros.tamanho", 1.0, 0.5, 2);
 
+    public static final ModConfigSpec.BooleanValue SIGNS_IN_PHOTOS = BUILDER
+        .comment("Só na tela de quem joga: os letreiros continuam na tela quando a interface é escondida com F1, para saírem na foto.")
+        .define("letreiros.aparecem_com_f1", false);
+
     public static final ModConfigSpec.BooleanValue BARRIER = BUILDER
         .comment("Barreira em volta da capital: criatura maligna que encosta nela é vaporizada, sem deixar nada. As listas são as tags de criatura soberania_bridge:barreira_vaporiza e soberania_bridge:barreira_ignora.")
         .define("barreira.ligada", true);

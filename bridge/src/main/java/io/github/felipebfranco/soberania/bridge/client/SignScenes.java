@@ -106,7 +106,7 @@ public final class SignScenes {
     public static void onRenderLevel(RenderLevelStageEvent event) {
         if (site == null || event.getStage() != RenderLevelStageEvent.Stage.AFTER_PARTICLES || !BridgeConfig.SIGNS.get()) return;
         Minecraft minecraft = Minecraft.getInstance();
-        if (minecraft.level == null || minecraft.level.dimension() != Level.OVERWORLD || !Minecraft.renderNames()) return;
+        if (minecraft.level == null || minecraft.level.dimension() != Level.OVERWORLD || !Minecraft.renderNames() && !BridgeConfig.SIGNS_IN_PHOTOS.get()) return;
         List<Seen> seen = look(event);
         if (seen.isEmpty()) return;
         MultiBufferSource.BufferSource buffers = minecraft.renderBuffers().bufferSource();

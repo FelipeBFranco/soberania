@@ -102,13 +102,18 @@ final class ShadowMind {
     /** Brings it back next to its owner when it got lost, or when the world stands still around it and it could not walk back. */
     static void keepClose(RaisedShadow raised, ServerPlayer owner) {
         Mob mob = raised.mob;
-        if (mob.isPassenger() || mob.level() != owner.level() || !isLost(mob, owner) && owner.serverLevel().isPositionEntityTicking(mob.blockPosition())) return;
+        if (mob.isPassenger() || !isAwake(owner, owner.blockPosition()) || !isLost(mob, owner) && isAwake(owner, mob.blockPosition())) return;
         bring(mob, owner);
     }
 
     /** Every tick: when its owner jumps across the map, the ground under it goes to sleep before it is time to think. */
     static void catchUp(RaisedShadow raised, ServerPlayer owner) {
-        if (!raised.mob.isPassenger() && raised.mob.level() == owner.level() && isLost(raised.mob, owner)) bring(raised.mob, owner);
+        if (raised.mob.level() == owner.level() && !raised.mob.isPassenger() && isLost(raised.mob, owner) && isAwake(owner, owner.blockPosition())) bring(raised.mob, owner);
+    }
+
+    /** Creatures move there. Right after a long jump, not even the owner's own place is awake yet. */
+    static boolean isAwake(ServerPlayer owner, BlockPos pos) {
+        return owner.serverLevel().isPositionEntityTicking(pos);
     }
 
     private static boolean isLost(Mob mob, ServerPlayer owner) {

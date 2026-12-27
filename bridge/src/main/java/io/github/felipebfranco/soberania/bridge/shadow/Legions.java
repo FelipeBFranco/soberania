@@ -51,6 +51,8 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
+import java.util.TreeSet;
 import java.util.UUID;
 
 /** The shadow legions at work: who is out, whom they fight, and what happens to each one. Everything here runs on the server. */
@@ -102,6 +104,8 @@ public final class Legions {
         final RaisedShadow[] out = new RaisedShadow[ShadowRules.MAX_SLOTS];
         final FoeBook<LivingEntity> foes = new FoeBook<>();
         final ArrayDeque<Integer> called = new ArrayDeque<>();
+        /** The slots left behind when the bearer jumped far away in the same world. They come out again beside the bearer. */
+        final Set<Integer> behind = new TreeSet<>();
         int nextCall;
         int requests;
         @Nullable LegionStatePayload shown;
@@ -370,7 +374,7 @@ public final class Legions {
         Session session = session(player);
         if (session == null) return text("sem_habilidade");
         Component why = whyNot(session, player, index);
-        return why != null ? why : raise(session, player, index, SoberaniaContent.SHADOW_RISES.get());
+        return why != null ? why : raise(session, player, index, SoberaniaContent.SHADOW_RISES.get(), false);
     }
 
     /** Calls everyone that can come, one after the other. */
@@ -413,6 +417,7 @@ public final class Legions {
 
     private static int recall(Session session, End how) {
         session.called.clear();
+        session.behind.clear();
         int count = 0;
         for (RaisedShadow raised : session.out) {
             if (raised != null) end(session, raised, how, count++ == 0);
@@ -442,10 +447,10 @@ public final class Legions {
     // Coming and going.
 
     @Nullable
-    private static Component raise(Session session, ServerPlayer player, int index, @Nullable SoundEvent rise) {
+    private static Component raise(Session session, ServerPlayer player, int index, @Nullable SoundEvent rise, boolean free) {
         Shadow shadow = session.legion.in(index);
         if (shadow == null) return text("recusa.vazio");
-        double cost = costOf(shadow);
+        double cost = free ? 0 : costOf(shadow);
         IExistence energy = TensuraStorages.getExistenceFrom(player);
         if (!player.hasInfiniteMaterials() && (energy == null || energy.getMagicule() < cost)) return text("recusa.sem_magiculas", String.valueOf((long) cost));
 
@@ -674,6 +679,7 @@ public final class Legions {
         for (Session session : List.copyOf(SESSIONS.values())) {
             if (!session.called.isEmpty() && now >= session.nextCall) callNext(session, now);
             if (now % THINK_EVERY == 0) think(session, now);
+            if (!session.behind.isEmpty()) regroup(session);
         }
         if (RAISED.isEmpty()) return;
         for (RaisedShadow raised : List.copyOf(RAISED.values())) {
@@ -719,13 +725,28 @@ public final class Legions {
         Component why = whyNot(session, player, index);
         if (why == null) {
             SoundEvent rise = (session.called.isEmpty() ? SoberaniaContent.SHADOW_RISES : SoberaniaContent.LEGION_RISES).get();
-            why = raise(session, player, index, first ? rise : null);
+            why = raise(session, player, index, first ? rise : null, false);
         }
         if (why != null) {
             // Without magicules for this one, a cheaper one may still come.
             tell(player, why);
         }
         session.nextCall = now + STAGGER;
+    }
+
+    /** Nobody is called again and nothing is paid: they never left, the bearer did. */
+    private static void regroup(Session session) {
+        ServerPlayer player = session.player();
+        if (player == null || !player.isAlive() || skillOf(player) == null) {
+            session.behind.clear();
+            return;
+        }
+        if (!ShadowMind.isAwake(player, player.blockPosition())) return;
+        for (int index : session.behind) {
+            Slot slot = session.legion.slot(index);
+            if (session.out[index] == null && index < slotsOf(player) && slot.wait == 0) raise(session, player, index, null, true);
+        }
+        session.behind.clear();
     }
 
     private static boolean noneOut(Session session) {
@@ -746,7 +767,10 @@ public final class Legions {
                 Entity.RemovalReason reason = mob.getRemovalReason();
                 // Blew itself up, or something erased it: that is dying. A chunk that went to sleep is not.
                 if (reason != null && reason.shouldDestroy()) fall(raised);
-                else end(session, raised, End.UNSEEN, false);
+                else {
+                    end(session, raised, End.UNSEEN, false);
+                    if (mob.level() == player.level()) session.behind.add(raised.slot);
+                }
                 continue;
             }
             if (!mob.isAlive()) {

@@ -2,6 +2,7 @@ package io.github.felipebfranco.soberania.bridge.dungeon;
 
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import java.util.List;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
@@ -14,6 +15,7 @@ import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.npc.VillagerTrades;
 import net.minecraft.world.level.StructureManager;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.neoforged.bus.api.EventPriority;
@@ -51,7 +53,13 @@ public final class DungeonStrength {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onTrades(VillagerTradesEvent event) {
         if (BridgeConfig.CASTLE_MAP.get()) return;
-        event.getTrades().values().forEach(list -> list.removeIf(trade -> trade.getClass().getName().startsWith("com.teamremastered.tlc.")));
+        // Some mods hand over lists that cannot be changed: only the list that has the map is touched, and the castle has just added to it.
+        for (List<VillagerTrades.ItemListing> trades : event.getTrades().values())
+            if (trades.stream().anyMatch(DungeonStrength::isCastleMap)) trades.removeIf(DungeonStrength::isCastleMap);
+    }
+
+    private static boolean isCastleMap(VillagerTrades.ItemListing trade) {
+        return trade.getClass().getName().startsWith("com.teamremastered.tlc.");
     }
 
     /** The damage grows by half of what the health does: a longer fight, not a fight decided by one blow. */

@@ -24,6 +24,6 @@ java -Xmx6g Vistas.java /tmp/templo.schem <saída> cenas.txt --mods <pasta de mo
 - Arena: 49 blocos de diâmetro e 24 de altura livres, céu aberto. O `altar_do_sol` fica no centro exato, em (99, 67, 60) da planta, y 171 no mundo.
 - O jogo desce a primeira peça 1 bloco; por isso `start_height` leva +1.
 - Sorteio: `ESPACO` e `SEPARA` em `gerar_templo.py`, em chunks. Fica a mais de 12 chunks das masmorras de prata e de ouro.
-- As peças só levam a água parada das bocas; as quedas descem sozinhas no jogo.
+- As peças só levam a água parada das bocas; `TempleWater` acorda essa água quando o pedaço nasce, e as quedas descem até achar terra.
 
 Não edite os JSON nem os `.nbt` à mão: `gerar_templo.py` os reescreve.

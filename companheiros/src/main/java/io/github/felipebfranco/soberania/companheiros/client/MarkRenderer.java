@@ -7,7 +7,6 @@ import io.github.felipebfranco.soberania.companheiros.SoberaniaCompanheiros;
 import io.github.felipebfranco.soberania.companheiros.entity.SunMark;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
-import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
@@ -18,6 +17,8 @@ import net.minecraft.util.Mth;
 class MarkRenderer extends EntityRenderer<SunMark> {
     private static final ResourceLocation RIM = texture("circulo"), FILL = texture("cheio"), LANE = texture("faixa"), FLAME = texture("onda");
     private static final int DANGER = 0xFF6A1E, SAFE = 0xBDF2FF;
+    /** The same two, deeper: a shader pack washes out the pale ones. */
+    private static final int DANGER_DEEP = 0xFF4A08, SAFE_DEEP = 0x1E8CFF;
     private static final int PIECES = 48;
 
     MarkRenderer(EntityRendererProvider.Context context) {
@@ -59,7 +60,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
 
     private static void disc(PoseStack stack, MultiBufferSource buffers, ResourceLocation texture, float radius, float height, int color, float alpha, float turn) {
         if (radius <= 0) return;
-        VertexConsumer out = buffers.getBuffer(RenderType.entityTranslucentEmissive(texture, false));
+        VertexConsumer out = buffers.getBuffer(MarkLight.of(texture));
         stack.pushPose();
         stack.mulPose(Axis.YP.rotationDegrees(turn));
         PoseStack.Pose pose = stack.last();
@@ -72,7 +73,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
 
     /** A flat band, bright outside and fading inwards. */
     private static void ring(PoseStack stack, MultiBufferSource buffers, float in, float out, int color) {
-        VertexConsumer buffer = buffers.getBuffer(RenderType.entityTranslucentEmissive(FILL, false));
+        VertexConsumer buffer = buffers.getBuffer(MarkLight.of(FILL));
         PoseStack.Pose pose = stack.last();
         for (int i = 0; i < PIECES; i++) {
             float a = Mth.TWO_PI * i / PIECES, b = Mth.TWO_PI * (i + 1) / PIECES;
@@ -85,7 +86,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
 
     /** A round wall. With one copy of the texture it uses only its middle and fades upwards. */
     private static void wall(PoseStack stack, MultiBufferSource buffers, ResourceLocation texture, float radius, float from, float height, int color, float alpha, float u, int copies) {
-        VertexConsumer out = buffers.getBuffer(RenderType.entityTranslucentEmissive(texture, false));
+        VertexConsumer out = buffers.getBuffer(MarkLight.of(texture));
         PoseStack.Pose pose = stack.last();
         boolean plain = copies == 1;
         int pieces = plain ? PIECES : copies * 2;
@@ -101,7 +102,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
 
     /** Arrows that run towards where the charge ends, one for each three blocks. */
     private static void lane(PoseStack stack, MultiBufferSource buffers, float yaw, float length, float age, float alpha) {
-        VertexConsumer out = buffers.getBuffer(RenderType.entityTranslucentEmissive(LANE, false));
+        VertexConsumer out = buffers.getBuffer(MarkLight.of(LANE));
         stack.pushPose();
         stack.mulPose(Axis.YP.rotationDegrees(-yaw));
         PoseStack.Pose pose = stack.last();
@@ -119,6 +120,7 @@ class MarkRenderer extends EntityRenderer<SunMark> {
     }
 
     private static void vertex(VertexConsumer out, PoseStack.Pose pose, float x, float y, float z, float u, float v, int color, float alpha) {
+        if (MarkLight.shaders()) color = color == DANGER ? DANGER_DEEP : color == SAFE ? SAFE_DEEP : color;
         out.addVertex(pose, x, y, z).setColor(color >> 16 & 255, color >> 8 & 255, color & 255, Math.round(255 * alpha)).setUv(u, v)
             .setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightTexture.FULL_BRIGHT).setNormal(pose, 0, 1, 0);
     }

@@ -54,6 +54,10 @@ public final class BridgeConfig {
         .comment("Só na tela de quem joga: mostra as sombras na borda direita da tela. Quando nada acontece, ela se recolhe.")
         .define("sombras.equipe_na_lateral", true);
 
+    public static final ModConfigSpec.BooleanValue SHADOW_FRIENDS_PASS = BUILDER
+        .comment("O portador e as sombras dele se atravessam sempre. Ligado, os amigos dele (time do FTB, time aliado e grupo da guilda) também atravessam as sombras.")
+        .define("sombras.amigos_atravessam", true);
+
     public static final ModConfigSpec.BooleanValue GUARDS_SPEAK = BUILDER
         .comment("De vez em quando um guarda imperial solta uma frase, acima da cabeça, só para quem está perto. Desligado, eles só falam quando alguém fala com eles.")
         .define("guardas.falam_sozinhos", true);

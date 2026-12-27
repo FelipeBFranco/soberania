@@ -1,6 +1,8 @@
 package io.github.felipebfranco.soberania.bridge.shadow;
 
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
+import io.github.felipebfranco.soberania.bridge.mixin.ProjectileReach;
+import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
@@ -15,9 +17,14 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.Wolf;
 import net.minecraft.world.entity.monster.Vex;
 import net.minecraft.world.entity.projectile.Arrow;
+import net.minecraft.world.entity.projectile.ProjectileUtil;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.shapes.CollisionContext;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -50,6 +57,7 @@ final class ShadowProof {
         Legions.makePeace(bearer);
         try {
             proof.inPeace(out.get(0).mob, out.get(1).mob);
+            proof.asAir(out.get(0).mob, out.get(1).mob);
             proof.withFriends(out.get(0).mob);
             proof.atWar(out);
         } catch (RuntimeException | LinkageError e) {
@@ -98,6 +106,73 @@ final class ShadowProof {
         });
         check("sombra sem inimigo não atira", () -> !level.addFreshEntity(arrowOf(one)));
         check("nada disso fez inimigos", () -> !Legions.hasFoes(id));
+    }
+
+    /** Nobody of the legion is in the way of anybody else of it, and everybody else still is. */
+    private void asAir(Mob one, Mob two) {
+        Mob cow = dummy(EntityType.COW), zombie = dummy(EntityType.ZOMBIE);
+        check("sombra e portador não se empurram", () -> !shoves(one, bearer) && !shoves(bearer, one));
+        check("sombra e sombra não se empurram", () -> !shoves(one, two) && !shoves(two, one));
+        check("sombra e os outros continuam a se empurrar", () -> shoves(one, zombie) && shoves(zombie, one) && shoves(cow, one));
+        Mob shell = dummy(EntityType.SHULKER);
+        check("criatura dura (shulker) que não é sombra barra o portador e a sombra", () -> bearer.canCollideWith(shell) && one.canCollideWith(shell));
+        check("sombra não barra o portador nem outra sombra, por mais dura que seja", () -> !bearer.canCollideWith(one) && !one.canCollideWith(two) && !one.canCollideWith(bearer));
+        check("a criatura montada pelo portador também atravessa", () -> {
+            Mob horse = dummy(EntityType.HORSE);
+            boolean before = shoves(horse, one);
+            boolean mounted = bearer.startRiding(horse, true);
+            boolean after = shoves(horse, one);
+            bearer.stopRiding();
+            return before && mounted && !after;
+        });
+        check("flecha do portador atravessa a sombra; a do inimigo, não", () -> {
+            Mob archer = dummy(EntityType.SKELETON);
+            return !reaches(arrowOf(bearer), one) && reaches(arrowOf(archer), one) && reaches(arrowOf(bearer), zombie);
+        });
+        check("flecha da sombra atravessa o portador e as outras, e acerta o resto", () -> !reaches(arrowOf(one), bearer) && !reaches(arrowOf(one), two) && reaches(arrowOf(one), zombie));
+        check("o portador põe bloco onde há sombra, e não onde há outra criatura", () -> {
+            BlockState stone = Blocks.STONE.defaultBlockState();
+            BlockPos spot = freeSpot();
+            List<Mob> others = List.of(cow, zombie, shell);
+            others.forEach(mob -> mob.moveTo(spot.getX() + 40, spot.getY() + 40, spot.getZ()));
+            Vec3 home = one.position();
+            one.setPos(Vec3.atBottomCenterOf(spot));
+            boolean blocked = !level.isUnobstructed(stone, spot, CollisionContext.empty()), room = Ghosts.leaveRoom(bearer, level, stone, spot);
+            zombie.setPos(Vec3.atBottomCenterOf(spot));
+            boolean stranger = Ghosts.leaveRoom(bearer, level, stone, spot);
+            one.setPos(home);
+            others.forEach(mob -> mob.moveTo(bearer.getX() + 2, bearer.getY(), bearer.getZ()));
+            return blocked && room && !stranger;
+        });
+    }
+
+    /** Away from everybody, over the bearer's head. */
+    private BlockPos freeSpot() {
+        return bearer.blockPosition().offset(3, 8, 3);
+    }
+
+    /** Side by side, whether the first one moves the other or itself. */
+    private static boolean shoves(Entity one, Entity other) {
+        Vec3 here = other.position(), its = one.getDeltaMovement(), others = other.getDeltaMovement();
+        Vec3 home = one.position();
+        one.setDeltaMovement(Vec3.ZERO);
+        other.setDeltaMovement(Vec3.ZERO);
+        one.setPos(here.add(0.3, 0, 0));
+        one.push(other);
+        boolean moved = one.getDeltaMovement().lengthSqr() > 0 || other.getDeltaMovement().lengthSqr() > 0;
+        one.setPos(home);
+        one.setDeltaMovement(its);
+        other.setDeltaMovement(others);
+        return moved;
+    }
+
+    /** Whether the arrow, on its way from one side of it to the other, finds it. */
+    private boolean reaches(Arrow arrow, Entity target) {
+        Vec3 middle = target.getBoundingBox().getCenter();
+        double far = target.getBbWidth() + 2;
+        arrow.setPos(middle.add(-far, 0, 0));
+        return ProjectileUtil.getEntityHitResult(level, arrow, arrow.position(), middle.add(far, 0, 0), target.getBoundingBox().inflate(far + 1),
+            entity -> entity == target && ((ProjectileReach) arrow).soberania$canHit(entity)) != null;
     }
 
     private void withFriends(Mob one) {

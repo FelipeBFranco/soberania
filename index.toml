@@ -6058,11 +6058,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "be71650d6e2be583dc2ee71a4511d85763c31a3d5be66e5c41a690e2c70016e9"
+hash = "6d33eda8a32370445801f5e44cde0b42c8efdbe3b6c94080791dd6c8f3ab8527"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "d826e297f6563cdf3291389a9750a4fe426ce922f784118e177c2a1dca436cf5"
+hash = "e45ec4fab51898c3347d3002ffa7cbf8f4ee7536283b578f06a872bf9ef48239"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/solcarrot/lang/pt_br.json"

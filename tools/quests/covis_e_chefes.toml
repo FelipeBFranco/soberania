@@ -1,0 +1,236 @@
+titulo = "Covis — masmorras e chefes"
+dica = "O Castelo Perdido, a Torre de Babel, os navios e nove chefes novos."
+grupo = "mundo"
+icone = "bosses_of_mass_destruction:soul_star"
+ordem = 9
+prefixo = "5C"
+era = 2
+modo = "flexible"
+laterais = "texto"
+
+# Tudo opcional. A vida dos chefes está em config/block_factorys_bosses-server.toml e config/bosses_of_mass_destruction.json5.
+
+# ── Lugares ──
+[[q]]
+nome = "castelo"
+ramo = "Lugares"
+papel = "abertura"
+titulo = "O Castelo Perdido"
+sub = "Perdido, não. Mal frequentado"
+texto = [
+  "Um &bcastelo colossal&r, em planície, taiga ou floresta. É raro: conte com viagem longa, e deixe a &bBússola do Explorador&r procurar.",
+  "",
+  "Quanto mais difícil o lugar, &emelhor o baú&r. Carne podre e semente comum não aparecem mais. Em troca, o que sai de gerador nas masmorras grandes tem mais vida e bate mais forte.",
+  "",
+  "&7Dica: marque o caminho de volta. As paredes são todas iguais, e os moradores não dão informação.&r",
+]
+depende = ["ruinas_da_superficie:bussola"]
+tarefas = ["estrutura tlc:lost_castle | Entrar no Castelo Perdido"]
+premios = ["xp 200", "sorteio artefatos"]
+icone = "minecraft:mossy_stone_bricks"
+opcional = true
+
+[[q]]
+nome = "babel"
+ramo = "Lugares"
+titulo = "A Torre de Babel"
+sub = "Trinta andares e nenhum elevador"
+texto = [
+  "Uma &btorre em espiral&r, com uma sala diferente em cada andar. Os baús melhoram conforme você sobe, e os vizinhos pioram.",
+  "",
+  "&7Dica: reserve a tarde. Descer cansado, com a mochila cheia, é a parte que ninguém conta.&r",
+]
+depende = ["ruinas_da_superficie:bussola"]
+tarefas = ["estrutura sdob:spiral_dungeon_of_babel_tower_1 | Chegar à Torre de Babel"]
+premios = ["xp 200", "sorteio reliquias"]
+icone = "minecraft:chiseled_stone_bricks"
+opcional = true
+
+[[q]]
+nome = "sete_mares"
+ramo = "Lugares"
+titulo = "Sete mares"
+sub = "A tripulação não esperava visita"
+texto = [
+  "Cinco &bnavios enormes&r cruzam o oceano, do iate à fragata. O porão guarda tesouro, e o convés guarda quem não quer dividir.",
+  "",
+  "Suba em &equalquer um&r deles.",
+]
+depende = ["ruinas_da_superficie:bussola"]
+tarefas = ["avanco soberania:masmorras/navio | Subir num navio dos Sete Mares"]
+premios = ["xp 200", "item minecraft:heart_of_the_sea", "item artifacts:snorkel"]
+icone = "minecraft:oak_boat"
+opcional = true
+
+# ── Covis ──
+[[q]]
+nome = "verme"
+ramo = "Covis"
+papel = "abertura"
+titulo = "Sirok, o Verme da Areia"
+sub = "O chão mastigou"
+texto = [
+  "O ninho fica no &bdeserto&r. São &e600 de vida&r e muita areia no sapato: ele mergulha, some e volta por baixo.",
+  "",
+  "Chefe daqui também tem &bEP&r e rende poder de verdade ao cair. Meça antes. Leve amigos, ou venha já forte.",
+  "",
+  "&7Dica: parado, você é almoço. Continue andando.&r",
+]
+depende = ["ruinas_da_superficie:bussola", "era_2_ferro:ferro"]
+tarefas = ["avanco block_factorys_bosses:kill_sandworm | Vencer Sirok"]
+premios = ["xp 300", "sorteio artefatos", "item tensura:full_potion 3"]
+icone = "block_factorys_bosses:sandworm_gauntlet"
+opcional = true
+
+[[q]]
+nome = "yeti"
+ramo = "Covis"
+titulo = "Skor, o Yeti"
+sub = "Frio, forte e sem senso de humor"
+texto = [
+  "Mora num esconderijo na &bplanície nevada&r. Tem &e700 de vida&r e o golpe mais pesado dos cinco covis.",
+  "",
+  "&7Dica: escolha bem o chão. Quem cai na água passa a luta nadando.&r",
+]
+depende = ["verme"]
+tarefas = ["avanco block_factorys_bosses:kill_yeti | Vencer Skor"]
+premios = ["xp 300", "sorteio artefatos", "item tensura:full_potion 3"]
+icone = "block_factorys_bosses:ice_gauntlet"
+opcional = true
+
+[[q]]
+nome = "cavaleiro"
+ramo = "Covis"
+titulo = "Helvar, o Cavaleiro"
+sub = "Ele ensaiou a entrada"
+texto = [
+  "A arena fica no &bNether&r, nos ermos ou no vale das almas. Os desafios lá dentro rendem &bchaves&r, e as chaves abrem os cofres.",
+  "",
+  "Helvar tem &e800 de vida&r e um &eescudo&r que segura tudo. Ele só quebra quando o cavaleiro fica preso depois de um ataque: desvie, espere e bata nessa hora.",
+]
+depende = ["verme", "era1:nether"]
+tarefas = ["avanco block_factorys_bosses:kill_underworld_knight | Vencer Helvar"]
+premios = ["xp 350", "sorteio saque_2", "item tensura:full_potion 4"]
+icone = "block_factorys_bosses:knight_sword"
+opcional = true
+
+[[q]]
+nome = "ashlord"
+ramo = "Covis"
+titulo = "Ashlord, o Dragão"
+sub = "Este não aceita sela"
+texto = [
+  "Uma &btorre&r em planície, savana, selva ou pântano. Nela mora um &bdragão infernal&r, com &e900 de vida&r e a armadura mais grossa dos covis.",
+  "",
+  "Golpe fraco quase não entra: traga a arma mais forte que tiver, e resistência a fogo.",
+]
+depende = ["yeti"]
+tarefas = ["avanco block_factorys_bosses:kill_dragon | Vencer Ashlord"]
+premios = ["xp 400", "item block_factorys_bosses:dragon_bone 6", "sorteio saque_2"]
+icone = "block_factorys_bosses:dragon_skull"
+opcional = true
+
+[[q]]
+nome = "kraken"
+ramo = "Covis"
+titulo = "Nerakyss, o Kraken"
+sub = "O navio era a isca"
+texto = [
+  "No &boceano profundo&r há um navio parado demais. Quem sobe a bordo descobre por quê: &e1.000 de vida&r e tentáculos.",
+  "",
+  "Enquanto está escondido, nada o fere. Entre na luta, e ele aparece.",
+  "",
+  "&7Dica: respirar na água não é luxo. É o plano.&r",
+]
+depende = ["yeti", "sete_mares"]
+tarefas = ["avanco block_factorys_bosses:kill_kraken | Vencer Nerakyss"]
+premios = ["xp 400", "item block_factorys_bosses:kraken_tooth 4", "sorteio saque_2"]
+icone = "block_factorys_bosses:kraken_tooth"
+opcional = true
+
+[[q]]
+nome = "cinco_covis"
+ramo = "Covis"
+papel = "fim"
+titulo = "&6Cinco covis vazios&r"
+sub = "O mercado imobiliário agradece"
+texto = [
+  "Verme, yeti, cavaleiro, dragão e kraken. Os cinco, e a sua parede de troféus já pede outra parede.",
+  "",
+  "Quer conferir quem falta? O painel de avanços do jogo guarda a lista.",
+]
+depende = ["cavaleiro", "ashlord", "kraken"]
+tarefas = ["avanco block_factorys_bosses:kill_all_bosses | Vencer os cinco"]
+premios = ["xp 600", "sorteio saque_3", "sorteio tensura_2"]
+icone = "block_factorys_bosses:dragon_bone"
+opcional = true
+
+# ── Quatro ruínas ──
+[[q]]
+nome = "lich_da_noite"
+ramo = "Quatro ruínas"
+papel = "abertura"
+titulo = "O Lich da Noite"
+sub = "Ele não gosta de manhã"
+texto = [
+  "A cada &ecinquenta mortos-vivos&r que caem, um larga uma &bEstrela das Almas&r. Jogue-a para o alto e ela voa na direção da torre, em terra nevada.",
+  "",
+  "Na torre, ponha as estrelas no &baltar&r. O Lich acorda com &e800 de vida&r, meteoros e companhia.",
+  "",
+  "&7Dica: guarde a Anima Ancestral que ele deixa. Ela entra numa pérola do End que não acaba e num bloco que impede monstro de nascer por perto.&r",
+]
+depende = ["era_2_ferro:ferro"]
+tarefas = ["avanco bosses_of_mass_destruction:adventure/night_lich_defeat | Vencer o Lich da Noite"]
+premios = ["xp 350", "item bosses_of_mass_destruction:ancient_anima", "sorteio irons_2"]
+icone = "bosses_of_mass_destruction:soul_star"
+opcional = true
+
+[[q]]
+nome = "flor_do_vazio"
+ramo = "Quatro ruínas"
+titulo = "A Flor do Vazio"
+sub = "Não regue"
+texto = [
+  "Ela floresce no &bfundo de uma caverna&r. Para achar, faça um &bLírio do Vazio&r com lírio-do-vale e ametista, e plante: o pólen vai na direção dela.",
+  "",
+  "São &e900 de vida&r, espinhos no chão e flores que a curam. Corte as flores primeiro.",
+]
+depende = ["lich_da_noite"]
+tarefas = ["avanco bosses_of_mass_destruction:adventure/void_blossom_defeat | Vencer a Flor do Vazio"]
+premios = ["xp 350", "item bosses_of_mass_destruction:crystal_fruit 4", "sorteio saque_2"]
+icone = "bosses_of_mass_destruction:void_lily"
+opcional = true
+
+[[q]]
+nome = "manopla"
+ramo = "Quatro ruínas"
+titulo = "A Manopla do Nether"
+sub = "Um aperto de mão que não termina bem"
+texto = [
+  "Uma mão gigante, no &bNether&r, com &e700 de vida&r. Ela só se fere no &eolho&r. Bater nos dedos não resolve.",
+  "",
+  "Desvie do soco, espere o olho aparecer e bata. Depois repita, com educação.",
+]
+depende = ["lich_da_noite", "era1:nether"]
+tarefas = ["avanco bosses_of_mass_destruction:nether/gauntlet_defeat | Vencer a Manopla"]
+premios = ["xp 350", "item bosses_of_mass_destruction:blazing_eye", "sorteio saque_2"]
+icone = "bosses_of_mass_destruction:blazing_eye"
+opcional = true
+
+[[q]]
+nome = "obsidilito"
+ramo = "Quatro ruínas"
+papel = "fim"
+titulo = "&6Obsidilito&r"
+sub = "Uma pedra com ambições"
+texto = [
+  "Nas ilhas de fora do &bEnd&r espera um monólito com &e900 de vida&r. Parece decoração até acordar.",
+  "",
+  "Cada ataque dele &edá um aviso&r antes: aprenda a ler e saia de cima. O coração dele, com um espinho da Flor, vira a &bLança do Mergulho na Terra&r, que atravessa parede.",
+]
+depende = ["flor_do_vazio", "manopla"]
+tarefas = ["avanco bosses_of_mass_destruction:end/obsidilith_defeat | Vencer o Obsidilito"]
+premios = ["xp 500", "item bosses_of_mass_destruction:obsidian_heart", "sorteio saque_3"]
+icone = "bosses_of_mass_destruction:obsidian_heart"
+era = 3
+opcional = true

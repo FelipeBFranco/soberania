@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "absorveu": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

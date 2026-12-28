@@ -4,6 +4,7 @@ import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
+import io.github.felipebfranco.soberania.bridge.mission.Feats;
 import io.github.felipebfranco.soberania.bridge.network.SurroundingsPayload;
 import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceLocation;
@@ -166,14 +167,19 @@ public final class Surroundings {
     }
 
     private static void update(Bearer bearer) {
-        int places = 0;
-        for (Place place : Place.values()) if (isEnabled(place) && Adaptation.knows(bearer.player, place)) places |= place.bit();
+        int places = 0, enabled = 0;
+        for (Place place : Place.values()) {
+            if (!isEnabled(place)) continue;
+            enabled |= place.bit();
+            if (Adaptation.knows(bearer.player, place)) places |= place.bit();
+        }
         if (places != bearer.places) {
             boolean burnsNoMore = (places & Place.LAVA.bit()) != 0;
             if (burnsNoMore) bearer.player.clearFire();
             bearer.places = places;
             bearer.player.connection.send(new SurroundingsPayload(places));
             modify(bearer.player, Attributes.MOVEMENT_EFFICIENCY, (places & Place.STUCK.bit()) != 0 ? 1 : 0);
+            Feats.adapted(bearer.player, places, enabled);
         }
         int turns = isEnabled(Place.WATER) ? Adaptation.waterTurns(bearer.player) : 0;
         if (turns != bearer.waterTurns) {

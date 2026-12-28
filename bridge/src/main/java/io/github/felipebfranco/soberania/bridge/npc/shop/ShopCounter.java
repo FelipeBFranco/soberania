@@ -1,6 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.npc.shop;
 
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
+import io.github.felipebfranco.soberania.bridge.mission.Feats;
 import io.github.felipebfranco.soberania.bridge.network.ShopPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcTexts;
 import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
@@ -72,6 +73,8 @@ public final class ShopCounter {
         } else {
             note = selling ? ShopPayload.Note.SOLD : ShopPayload.Note.BOUGHT;
             ledger.setDirty();
+            if (selling) Feats.sold(player, npc.npcId(), account.buyers());
+            else Feats.bought(player, npc.npcId());
             player.level().playSound(null, npc.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.NEUTRAL, 0.7F, selling ? 1.3F : 1);
         }
         show(player, npc, shop, selling, note, deal.coins(), done.spilled());

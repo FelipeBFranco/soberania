@@ -18,9 +18,9 @@ titulo = "Alguém para andar junto"
 icone = "minecraft:lead"
 sub = "E que não reclame do salário"
 texto = [
-  "Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo.",
+  "Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três andam ao seu lado, e um é o chefe de um templo. Domados, &etodos lutam por você&r.",
   "",
-  "São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten.",
+  "Explore a pé a superfície do bioma certo: a cada &e15 a 30 minutos&r um deles aparece por perto e chama uma vez. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten.",
   "",
   "&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r",
 ]
@@ -69,7 +69,7 @@ ramo = "Montarias"
 titulo = "Lycanroc"
 sub = "Pula primeiro, olha depois"
 texto = [
-  "O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca.",
+  "O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca. Domado, tem 160 de vida e faz pedras saírem do chão.",
   "",
   "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -85,7 +85,7 @@ ramo = "Montarias"
 titulo = "Arcanine"
 sub = "Quatro patas e nenhuma pressa de morrer"
 texto = [
-  "O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro.",
+  "O &emais resistente&r: domado, tem 220 de vida e couro grosso, e o golpe dele é um sopro de fogo. Também é o mais desconfiado, e aceita só uma vez em quatro.",
   "",
   "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -101,7 +101,7 @@ ramo = "Montarias"
 titulo = "Ninetales"
 sub = "Nove caudas, nenhum freio"
 texto = [
-  "O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo.",
+  "O &emais rápido&r. Domado, tem 140 de vida, menos que os outros dois, e responde com nove chamas azuis.",
   "",
   "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -117,7 +117,7 @@ ramo = "Companhia"
 titulo = "Espeon"
 sub = "Julga você em silêncio"
 texto = [
-  "Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo.",
+  "Lilás, calmo e bom de sofá. Na briga, solta um raio que &eignora armadura&r, e depois volta para o sofá.",
   "",
   "Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -133,7 +133,7 @@ ramo = "Companhia"
 titulo = "Umbreon"
 sub = "O abajur mais bonito do reino"
 texto = [
-  "Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia.",
+  "Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas o luar dele &ecura vocês dois&r no meio da luta.",
   "",
   "Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -149,7 +149,7 @@ ramo = "Companhia"
 titulo = "Litten"
 sub = "Pequeno, preto e sempre com razão"
 texto = [
-  "Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa.",
+  "Um gato de fogo que não queima a cama. Já quem ataca você leva uma &ebola de brasa&r.",
   "",
   "Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros.",
 ]
@@ -157,6 +157,43 @@ depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/litten | Domar um Litten"]
 premios = ["xp 90", "item minecraft:magma_block 32"]
 icone = "soberania_companheiros:ovo_de_litten"
+opcional = true
+
+[[q]]
+nome = "carga"
+ramo = "Montarias"
+titulo = "Carga!"
+sub = "Quatro patas, dois guerreiros"
+texto = [
+  "Domado, o companheiro fica &ebem mais forte&r: defende você e ataca quem você ataca, até com você montado. Nunca toca em aldeão, colono nem aliado.",
+  "",
+  "Suba num deles e &ederrube um inimigo sem descer&r.",
+  "",
+  "&7Dica: sentado, ele não luta. Se alguém ficou olhando, confira se não foi você que mandou.&r",
+]
+depende = ["sela"]
+tarefas = ["avanco soberania:companheiros/montado | Vencer um inimigo montado"]
+premios = ["xp 120", "item minecraft:golden_apple 6"]
+icone = "minecraft:iron_sword"
+opcional = true
+
+[[q]]
+nome = "os_seis"
+ramo = "Companhia"
+papel = "fim"
+titulo = "&6A casa cheia&r"
+sub = "Ninguém mais senta no sofá"
+texto = [
+  "Lycanroc, Arcanine, Ninetales, Espeon, Umbreon e Litten. &eOs seis&r, com nome e coleira.",
+  "",
+  "Eles &bnão morrem&r em luta: desmaiam por dois minutos e se levantam. E crescem: cada vez que o &bEP&r deles dobra, vida e dano sobem dez por cento, até o dobro da força do primeiro dia.",
+  "",
+  "&7Dica: só o vazio, ou você batendo agachado, pode matar um companheiro. Cuidado com os dois.&r",
+]
+depende = ["lycanroc", "arcanine", "ninetales", "espeon", "umbreon", "litten"]
+tarefas = ["avanco soberania:companheiros/lycanroc | Lycanroc", "avanco soberania:companheiros/arcanine | Arcanine", "avanco soberania:companheiros/ninetales | Ninetales", "avanco soberania:companheiros/espeon | Espeon", "avanco soberania:companheiros/umbreon | Umbreon", "avanco soberania:companheiros/litten | Litten"]
+premios = ["xp 300", "sorteio reliquias", "item minecraft:name_tag 6"]
+icone = "minecraft:red_bed"
 opcional = true
 
 [[q]]
@@ -207,7 +244,7 @@ texto = [
   "",
   "Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe.",
   "",
-  "&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r",
+  "&7Dica: sentado, ele não protege. Deixe de pé quando sair. E ele não morre em luta: desmaia por dois minutos e volta.&r",
 ]
 depende = ["okami_vencer"]
 tarefas = ["avanco soberania:companheiros/okami | Domesticar o Okami"]

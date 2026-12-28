@@ -34,6 +34,11 @@ final class ShopLedger extends SavedData {
             return received.getOrDefault(npc, 0);
         }
 
+        /** How many stalls bought something from the player today. */
+        int buyers() {
+            return received.size();
+        }
+
         void addBought(String key, int lots) {
             bought.merge(key, lots, Integer::sum);
         }

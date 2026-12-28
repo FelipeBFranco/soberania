@@ -55,6 +55,11 @@
    "quantos": 4
   }
  ],
+ "vazios": {
+  "tlc": "tlc:chests/house",
+  "sdob": "sdob:chests/loot_1",
+  "dungeons_arise_seven_seas": "dungeons_arise_seven_seas:chests/pirate_junk/pirate_junk_normal"
+ },
  "lugares": [
   {
    "faixa": 2,

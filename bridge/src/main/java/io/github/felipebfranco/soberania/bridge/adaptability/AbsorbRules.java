@@ -61,11 +61,6 @@ public final class AbsorbRules {
         return Double.POSITIVE_INFINITY;
     }
 
-    /** Whoever absorbed goes past the cut every creature has. The end is a million, the most the pack lets an attribute hold. */
-    public static double past(double value, double cut) {
-        return Math.max(cut, Math.min(value, 1_000_000));
-    }
-
     /** For the measure: what the whole world would give. */
     static void add(Map<String, Double> sums, String attribute, double amount) {
         sums.merge(attribute, amount, Double::sum);

@@ -64,9 +64,6 @@ public final class AdaptabilityRulesTest {
         near(2000, AbsorbRules.limit(List.of("a:c=1", "a:b = 2000"), "a:b"));
         check(AbsorbRules.limit(List.of("a:b=muito"), "a:b") == Double.POSITIVE_INFINITY, "ilegível não é teto");
         near(0, AbsorbRules.limit(List.of("a:b=-5"), "a:b"));
-        near(300_000, AbsorbRules.past(300_000, 10_000));
-        near(1_000_000, AbsorbRules.past(5_000_000, 10_000));
-        near(20, AbsorbRules.past(5, 20));
     }
 
     private static void lessons() {

@@ -7,6 +7,8 @@ import io.github.manasmods.manascore.skill.api.SkillEvents;
 import io.github.manasmods.tensura.ability.magic.Magic;
 import io.github.manasmods.tensura.damage.TensuraDamageHelper;
 import io.redspace.ironsspellbooks.api.events.SpellOnCastEvent;
+import io.github.manasmods.tensura.registry.attribute.TensuraAttributes;
+import io.github.manasmods.tensura.storage.TensuraStorages;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
 import net.neoforged.bus.api.EventPriority;
@@ -23,7 +25,10 @@ public final class MagicLink {
 
     public static void register() {
         SkillEvents.ACTIVATE_SKILL.register((instance, caster, key, mode) -> {
-            if (caster instanceof ServerPlayer player && instance.get().getSkill() instanceof Magic) ArmorPowers.cast(player);
+            // The key alone is not a spell: it has to be able to go out.
+            if (caster instanceof ServerPlayer player && instance.get() != null && instance.get().getSkill() instanceof Magic magic && instance.get().canActivateSkill(player, mode)
+                && (!instance.get().onCoolDown(mode) || instance.get().canIgnoreCoolDown(player, mode))
+                && TensuraStorages.getExistenceFrom(player).getMagicule() >= magic.getMagiculeCost(player, instance.get(), mode) * player.getAttributeValue(TensuraAttributes.MAGIC_COST_MULTIPLIER)) ArmorPowers.cast(player);
             return EventResult.pass();
         });
         if (ModList.get().isLoaded("ars_nouveau")) Ars.register();
@@ -46,10 +51,13 @@ public final class MagicLink {
         }
     }
 
-    /** It looks for the whole cost before it asks anybody, so half of it is given back rather than never asked. */
+    /**
+     * It looks for the whole cost before it asks anybody, so half of it is given back rather than never asked. Before everybody else: the
+     * bridge between it and Tensura takes the cost in magicules in this same event, and leaves nothing for whoever comes later.
+     */
     private static final class Irons {
         static void register() {
-            NeoForge.EVENT_BUS.addListener(EventPriority.LOW, false, SpellOnCastEvent.class, event -> {
+            NeoForge.EVENT_BUS.addListener(EventPriority.HIGHEST, false, SpellOnCastEvent.class, event -> {
                 if (!(event.getEntity() instanceof ServerPlayer player)) return;
                 event.setManaCost((int) Math.ceil(event.getManaCost() * ArmorPowers.magicCost(player)));
                 ArmorPowers.cast(player);

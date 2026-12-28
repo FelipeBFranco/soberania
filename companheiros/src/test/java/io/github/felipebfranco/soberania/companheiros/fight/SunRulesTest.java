@@ -48,6 +48,21 @@ public final class SunRulesTest {
         same(0, blow(gate, -4, 1000, 24, 10), "dano negativo não cura");
         ok(blow(new DamageGate(), Float.POSITIVE_INFINITY, 0, 24, 10) == 24, "dano infinito para no teto");
         same(7, DamageGate.allow(100, 24, 30, 7), "vale o menor dos dois tetos, o do jogador e o de todos");
+        // Two who strike every tick, with the limits of the config: each blow is allowed less than 1, and the last phase still ends.
+        DamageGate all = new DamageGate(), one = new DamageGate(), other = new DamageGate();
+        float life = 1000, end = SunRules.end(SunRules.PHASES, life);
+        int tick = 0;
+        for (boolean over = false; !over; tick++) {
+            ok(tick < 2000, "a última fase acaba com golpes a cada tique, parou em " + life);
+            for (DamageGate own : new DamageGate[] {one, other}) {
+                float taken = DamageGate.allow(5000, 24, all.room(tick, 32), own.room(tick, 16));
+                all.take(taken);
+                own.take(taken);
+                over |= taken > 0 && life - taken <= end;
+                life = Math.max(end, life - taken);
+            }
+        }
+        same(1, end, "a última fase acaba com 1 de vida");
     }
 
     private static float blow(DamageGate gate, float damage, long tick, double perHit, double perSecond) {

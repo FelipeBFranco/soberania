@@ -7,7 +7,6 @@
     "AbstractEntityAIGuardMixin",
     "ArchitecturyEventFactoryMixin",
     "AttributeBaseMixin",
-    "AttributeInstanceMixin",
     "BlockItemMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",

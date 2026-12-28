@@ -198,9 +198,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "5300000003005002"
-					item: { count: 4, id: "minecraft:golden_apple" }
-					type: "item"
+					table_id: 8791026472633499648L
+					type: "random"
 				}
 			]
 			subtitle: "Muita gente. Pouco assunto."
@@ -420,9 +421,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "530000000300A002"
-					item: { count: 4, id: "minecraft:gold_block" }
-					type: "item"
+					table_id: 8791026472633499648L
+					type: "random"
 				}
 			]
 			shape: "hexagon"

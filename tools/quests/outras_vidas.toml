@@ -39,7 +39,7 @@ texto = [
 ]
 depende = ["vitrine"]
 tarefas = ["raca tensura:harpy"]
-premios = ["xp 30", "item minecraft:feather 32"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "minecraft:feather"
 opcional = true
 

@@ -148,7 +148,9 @@
 				""
 				"Nomeie uma criatura. Ela será o seu primeiro súdito e, daqui a algumas eras, o primeiro cidadão de um reino."
 				""
-				"&7Dica: olhe para a criatura e use o comando de nomear do Tensura (no painel K). Escolha bem: você vai gastar quase toda a sua magia e vai ficar fraco por um tempo."
+				"Como fazer: bata até ela ficar com &emenos de um quarto da vida&r, olhe para ela e aperte &eN&r. Criatura mais forte que você recusa, e nomear um Goblin gasta umas 360 Magicules, no modo mais barato (o botão vermelho). Nasceu com poucas? Cace antes."
+				""
+				"&7Dica: escolha bem. Você vai gastar quase toda a sua magia e vai ficar fraco por um tempo.&r"
 			]
 			icon: {
 				id: "minecraft:name_tag"
@@ -570,7 +572,7 @@
 		{
 			dependencies: ["0A00000000000101"]
 			description: [
-				"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
+				"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias e equipamento. Nomear uma criatura é na tecla &eN&r."
 				""
 				"É o seu espelho. Tudo o que você é está nessa tela, e tudo o que você vai ser passa por ela. Abra, olhe em volta e marque esta missão."
 			]

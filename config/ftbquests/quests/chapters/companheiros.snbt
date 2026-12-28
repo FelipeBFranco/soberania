@@ -321,7 +321,7 @@
 				}
 				{
 					id: "5700000003008002"
-					item: { count: 32, id: "minecraft:golden_carrot" }
+					item: { count: 64, id: "minecraft:cooked_porkchop" }
 					type: "item"
 				}
 			]
@@ -360,7 +360,7 @@
 				}
 				{
 					id: "5700000003009002"
-					item: { count: 32, id: "minecraft:magma_block" }
+					item: { count: 64, id: "minecraft:cooked_salmon" }
 					type: "item"
 				}
 			]

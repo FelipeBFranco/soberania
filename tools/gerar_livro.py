@@ -63,7 +63,7 @@ LIVRO = [
     T('Como fundar', '**1.** Faça um Acampamento de Suprimentos e coloque num terreno plano de 16 por 17.' + N + '**2.** No baú dele está a **Prefeitura**. Coloque-a onde o reino vai nascer.' + N + '**3.** Faça a **Cabana do Construtor**. É ele quem ergue todo o resto.'),
     T('Gente dá trabalho', 'Cidadãos comem, dormem e pedem ferramentas. A **Prancheta** mostra o que cada um precisa.' + N + 'Boa ordem: Construtor, Taverna, Lenhador, Fazendeiro, casas, Torre de Guarda.' + N + 'Com dez cidadãos a vila chama atenção, e os invasores vêm.')]),
   ('nomear', 'Dar um nome', 'O primeiro súdito', 'minecraft:name_tag', 2, -1, (0, 0), ['colonia'], [
-    E('tensura:goblin', 'Goblin', 'Olhe para a criatura e aperte **N**.'),
+    E('tensura:goblin', 'Goblin', 'Deixe a criatura com **menos de um quarto da vida**, olhe para ela e aperte **N**.'),
     T('Um presente caro', 'Dar nome a um monstro entrega a ele parte da sua magia. Ele fica mais forte, pode evoluir e passa a ser **seu**.' + N + 'Custa quase toda a sua magia, e você fica fraco por um tempo. Faça num lugar seguro.')]),
   ('vassalos', 'Vassalos', 'Seu monstro vira cidadão', 'soberania:selo_de_vassalagem', 4, 0, (1, 1), ['nomear'], [
     F('vassalos', 'Só existe aqui: o monstro que você nomeou vira morador da sua colônia.'),

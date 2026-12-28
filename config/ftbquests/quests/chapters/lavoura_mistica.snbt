@@ -39,7 +39,7 @@
 				}
 				{
 					id: "5A00000003001002"
-					item: { count: 64, id: "minecraft:bone_meal" }
+					item: { count: 32, id: "mysticalagriculture:inferium_essence" }
 					type: "item"
 				}
 			]

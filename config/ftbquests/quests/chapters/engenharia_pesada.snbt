@@ -47,9 +47,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4300000003001002"
-					item: { count: 32, id: "immersiveengineering:treated_wood_horizontal" }
-					type: "item"
+					table_id: 8791026472628453376L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -258,7 +259,7 @@
 				}
 				{
 					id: "4300000003006002"
-					item: { count: 4, id: "immersiveengineering:windmill_blade" }
+					item: { count: 8, id: "immersiveengineering:windmill_blade" }
 					type: "item"
 				}
 			]
@@ -851,9 +852,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4300000003014002"
-					item: { count: 4, id: "railcraft:coupler_track_kit" }
-					type: "item"
+					table_id: 8791026472628649984L
+					type: "random"
 				}
 			]
 			subtitle: "Agachar nunca foi tão importante"

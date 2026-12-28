@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "soberania:block/bloco_de_stiflerita"
+  }
+}

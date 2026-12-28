@@ -1,0 +1,59 @@
+{
+	icon: {
+		id: "apotheosis:godforged_pearl"
+	}
+	id: "7A000000003F0000"
+	loot_size: 1
+	order_index: 72
+	rewards: [
+		{ id: "7A000000003F0001", item: { components: { "apotheosis:gem": "apotheosis:core/ballast", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0002", item: { components: { "apotheosis:gem": "apotheosis:core/brawlers", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0003", item: { components: { "apotheosis:gem": "apotheosis:core/breach", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0004", item: { components: { "apotheosis:gem": "apotheosis:core/combatant", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0005", item: { components: { "apotheosis:gem": "apotheosis:core/guardian", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0006", item: { components: { "apotheosis:gem": "apotheosis:core/lightning", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0007", item: { components: { "apotheosis:gem": "apotheosis:core/lunar", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0008", item: { components: { "apotheosis:gem": "apotheosis:core/samurai", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0009", item: { components: { "apotheosis:gem": "apotheosis:core/slipstream", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000A", item: { components: { "apotheosis:gem": "apotheosis:core/solar", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000B", item: { components: { "apotheosis:gem": "apotheosis:core/splendor", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000C", item: { components: { "apotheosis:gem": "apotheosis:core/tyrannical", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000D", item: { components: { "apotheosis:gem": "apotheosis:core/warlord", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000E", item: { components: { "apotheosis:gem": "apotheosis:overworld/earth", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F000F", item: { components: { "apotheosis:gem": "apotheosis:overworld/royalty", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0010", item: { components: { "apotheosis:gem": "apotheosis:the_end/endersurge", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0011", item: { components: { "apotheosis:gem": "apotheosis:the_end/mageslayer", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0012", item: { components: { "apotheosis:gem": "apotheosis:the_nether/blood_lord", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0013", item: { components: { "apotheosis:gem": "apotheosis:the_nether/inferno", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0014", item: { components: { "apotheosis:gem": "apotheosis:twilight/forest", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0015", item: { components: { "apotheosis:gem": "apotheosis:twilight/queen", "apotheosis:purity": "normal" }, count: 1, id: "apotheosis:gem" }, weight: 3.0f }
+		{ id: "7A000000003F0016", item: { components: { "apotheosis:gem": "apotheosis:core/ballast", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0017", item: { components: { "apotheosis:gem": "apotheosis:core/brawlers", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0018", item: { components: { "apotheosis:gem": "apotheosis:core/breach", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0019", item: { components: { "apotheosis:gem": "apotheosis:core/combatant", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001A", item: { components: { "apotheosis:gem": "apotheosis:core/guardian", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001B", item: { components: { "apotheosis:gem": "apotheosis:core/lightning", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001C", item: { components: { "apotheosis:gem": "apotheosis:core/lunar", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001D", item: { components: { "apotheosis:gem": "apotheosis:core/samurai", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001E", item: { components: { "apotheosis:gem": "apotheosis:core/slipstream", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F001F", item: { components: { "apotheosis:gem": "apotheosis:core/solar", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0020", item: { components: { "apotheosis:gem": "apotheosis:core/splendor", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0021", item: { components: { "apotheosis:gem": "apotheosis:core/tyrannical", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0022", item: { components: { "apotheosis:gem": "apotheosis:core/warlord", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0023", item: { components: { "apotheosis:gem": "apotheosis:overworld/earth", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0024", item: { components: { "apotheosis:gem": "apotheosis:overworld/royalty", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0025", item: { components: { "apotheosis:gem": "apotheosis:the_end/endersurge", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0026", item: { components: { "apotheosis:gem": "apotheosis:the_end/mageslayer", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0027", item: { components: { "apotheosis:gem": "apotheosis:the_nether/blood_lord", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0028", item: { components: { "apotheosis:gem": "apotheosis:the_nether/inferno", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F0029", item: { components: { "apotheosis:gem": "apotheosis:twilight/forest", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F002A", item: { components: { "apotheosis:gem": "apotheosis:twilight/queen", "apotheosis:purity": "flawless" }, count: 1, id: "apotheosis:gem" }, weight: 1.5f }
+		{ id: "7A000000003F002B", item: { count: 4, id: "apotheosis:godforged_pearl" }, weight: 12.0f }
+		{ id: "7A000000003F002C", item: { count: 12, id: "apotheosis:arcane_sands" }, weight: 14.0f }
+		{ id: "7A000000003F002D", item: { count: 2, id: "apotheosis:sigil_of_socketing" }, weight: 10.0f }
+		{ id: "7A000000003F002E", item: { count: 2, id: "apotheosis:sigil_of_enhancement" }, weight: 10.0f }
+		{ id: "7A000000003F002F", item: { count: 4, id: "apotheosis:sigil_of_rebirth" }, weight: 8.0f }
+		{ id: "7A000000003F0030", item: { count: 1, id: "apotheosis:sigil_of_supremacy" }, weight: 4.0f }
+	]
+	title: "Gemas limpas e material raro"
+}

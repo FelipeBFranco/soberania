@@ -213,8 +213,12 @@ def postes():
         for i in range(24, LADOS[r][0] - 22, 14): x, z = lado_pos(i, 16, r); a, b = lado_pos(i, 15, r); poste(m, x, z, a - x, b - z)
 
 # =============== acabamento ===============
+FEIRANTES = [(n, x, 176 + 6 * k, yaw) for x, yaw, ala in ((95, 270, ('feira_construcao', 'feira_sementes', 'feira_pecas', 'feira_mana', 'feira_mantimentos')),       # galeria: a ala oeste vende ao jogador
+                                                          (115, 90, ('compra_colheitas', 'compra_minerios', 'compra_madeira_pedra', 'compra_espolios', 'compra_curiosidades')))   # e a leste compra dele
+             for k, n in enumerate(ala)] + [('feira_flores', 100, 115, 270), ('feira_criacao', 155, 141, 90), ('feira_armazem', 114, 154, 180), ('feira_reliquias', 142, 154, 180)]          # barracas da praça
 def marcadores():
     m.npc['capital'] = (C, 1, C)
+    for n, x, z, yaw in FEIRANTES: m.npc[n] = (x, 1, z); m.yaw[n] = yaw              # atrás do balcão, de frente para o freguês
     for i, (x, y, z) in sorted(m.npc.items()):
         if apoio(m.b.get((x, y - 1, z))) != 1.0: print('AVISO: chão ruim para', i, m.ler(x, y - 1, z))
         m.por(x, y, z, 'soberania:marcador'); m.por(x, y + 1, z, AR)

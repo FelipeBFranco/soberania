@@ -1,0 +1,92 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "rocha": "minecraft:block/netherrack",
+    "veio": "soberania:block/veio_de_velarita",
+    "particle": "minecraft:block/netherrack"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rocha",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#rocha",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#rocha",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#rocha",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#rocha",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#rocha",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 7,
+        "sky_light": 7
+      },
+      "faces": {
+        "north": {
+          "texture": "#veio",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#veio",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#veio",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#veio",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#veio",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#veio",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

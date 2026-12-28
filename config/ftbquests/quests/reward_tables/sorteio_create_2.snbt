@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "7A000000000E0000"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{ id: "7A000000000E0001", item: { count: 4, id: "create:precision_mechanism" }, weight: 10.0f }
+		{ id: "7A000000000E0002", item: { count: 4, id: "create:brass_block" }, weight: 8.0f }
+		{ id: "7A000000000E0003", item: { count: 1, id: "create:mechanical_arm" }, weight: 7.0f }
+		{ id: "7A000000000E0004", item: { count: 12, id: "create:sturdy_sheet" }, weight: 6.0f }
+		{ id: "7A000000000E0005", item: { count: 4, id: "create:blaze_burner" }, weight: 6.0f }
+		{ id: "7A000000000E0006", item: { count: 9, id: "create:mechanical_crafter" }, weight: 6.0f }
+		{ id: "7A000000000E0007", item: { count: 2, id: "create:steam_engine" }, weight: 6.0f }
+		{ id: "7A000000000E0008", item: { count: 1, id: "create:extendo_grip" }, weight: 3.0f }
+		{ id: "7A000000000E0009", item: { count: 1, id: "create:potato_cannon" }, weight: 3.0f }
+		{ id: "7A000000000E000A", item: { count: 1, id: "create:copper_backtank" }, weight: 3.0f }
+		{ id: "7A000000000E000B", item: { count: 1, id: "create:wand_of_symmetry" }, weight: 2.0f }
+		{ id: "7A000000000E000C", item: { count: 4, id: "create:experience_block" }, weight: 5.0f }
+		{ id: "7A000000000E000D", item: { count: 128, id: "create:track" }, weight: 5.0f }
+		{ id: "7A000000000E000E", item: { count: 1, id: "create:rotation_speed_controller" }, weight: 5.0f }
+	]
+	title: "Caixa do engenheiro"
+}

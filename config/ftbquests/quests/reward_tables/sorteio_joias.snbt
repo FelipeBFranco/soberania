@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "irons_jewelry:ruby"
+	}
+	id: "7A00000000380000"
+	loot_size: 1
+	order_index: 65
+	rewards: [
+		{ id: "7A00000000380001", item: { count: 6, id: "irons_jewelry:garnet" }, weight: 1.0f }
+		{ id: "7A00000000380002", item: { count: 6, id: "irons_jewelry:moonstone" }, weight: 1.0f }
+		{ id: "7A00000000380003", item: { count: 6, id: "irons_jewelry:onyx" }, weight: 1.0f }
+		{ id: "7A00000000380004", item: { count: 6, id: "irons_jewelry:peridot" }, weight: 1.0f }
+		{ id: "7A00000000380005", item: { count: 6, id: "irons_jewelry:ruby" }, weight: 1.0f }
+		{ id: "7A00000000380006", item: { count: 6, id: "irons_jewelry:sapphire" }, weight: 1.0f }
+		{ id: "7A00000000380007", item: { count: 6, id: "irons_jewelry:topaz" }, weight: 1.0f }
+	]
+	title: "Punhado de pedras de joalheiro"
+}

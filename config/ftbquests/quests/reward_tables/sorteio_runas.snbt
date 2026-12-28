@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "apotheosis:spawner_rune"
+	}
+	id: "7A00000000410000"
+	loot_size: 1
+	order_index: 74
+	rewards: [
+		{ id: "7A00000000410001", item: { count: 4, id: "apotheosis:spawner_rune" }, weight: 8.0f }
+		{ id: "7A00000000410002", item: { count: 1, id: "apotheosis:burning_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410003", item: { count: 1, id: "apotheosis:echoing_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410004", item: { count: 1, id: "apotheosis:ignore_light_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410005", item: { count: 1, id: "apotheosis:initial_health_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410006", item: { count: 1, id: "apotheosis:no_ai_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410007", item: { count: 1, id: "apotheosis:redstone_control_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410008", item: { count: 1, id: "apotheosis:silent_spawner_rune" }, weight: 1.0f }
+		{ id: "7A00000000410009", item: { count: 1, id: "apotheosis:spawn_range_spawner_rune" }, weight: 1.0f }
+		{ id: "7A0000000041000A", item: { count: 1, id: "apotheosis:youthful_spawner_rune" }, weight: 1.0f }
+		{ id: "7A0000000041000B", item: { count: 1, id: "apotheosis:frontier_spawner_upgrade_rune" }, weight: 4.0f }
+		{ id: "7A0000000041000C", item: { count: 1, id: "apotheosis:ascent_spawner_upgrade_rune" }, weight: 2.0f }
+		{ id: "7A0000000041000D", item: { count: 1, id: "apotheosis:ignore_players_spawner_rune" }, weight: 0.5f }
+	]
+	title: "Runas de gerador"
+}

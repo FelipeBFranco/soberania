@@ -24,7 +24,7 @@ texto = [
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item enderio:grains_of_infinity 16"]
 sem_receita = "fogo aceso sobre rocha-mãe ou ardósia"
-premios = ["xp 50", "item minecraft:flint_and_steel"]
+premios = ["xp 100", "item enderio:grains_of_infinity 16"]
 
 [[q]]
 nome = "chassi"
@@ -39,7 +39,7 @@ texto = [
 depende = ["graos"]
 tarefas = ["item enderio:void_chassis 2", "item enderio:stirling_generator"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:coal 64"]
+premios = ["xp 120", "item enderio:basic_capacitor 8"]
 
 [[q]]
 nome = "fundicao"
@@ -55,7 +55,7 @@ texto = [
 depende = ["chassi", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item enderio:alloy_smelter"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:gold_ingot 16", "trouxa"]
+premios = ["xp 200", "item enderio:void_chassis 4", "sorteio enderio_1"]
 
 [[q]]
 nome = "aco_sombrio"
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item enderio:dark_steel_ingot 8"]
-premios = ["xp 60", "item minecraft:obsidian 16"]
+premios = ["xp 120", "item enderio:dark_steel_ingot 16"]
 
 [[q]]
 nome = "ligas"
@@ -83,7 +83,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item enderio:energetic_alloy_ingot 8", "item enderio:vibrant_alloy_ingot 4"]
-premios = ["xp 75", "item minecraft:glowstone_dust 16"]
+premios = ["xp 150", "item enderio:redstone_alloy_ingot 16"]
 
 [[q]]
 nome = "capacitor"
@@ -98,7 +98,7 @@ texto = [
 depende = ["ligas"]
 tarefas = ["item enderio:double_layer_capacitor 2", "item enderio:octadic_capacitor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:glowstone 8", "trouxa"]
+premios = ["xp 200", "item enderio:basic_capacitor 8", "sorteio enderio_1"]
 
 [[q]]
 nome = "sag"
@@ -113,7 +113,7 @@ texto = [
 depende = ["fundicao"]
 tarefas = ["item enderio:sag_mill"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:raw_iron 32"]
+premios = ["xp 120", "item enderio:end_steel_ingot 6"]
 
 # ── Condutores ──
 [[q]]
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item enderio:conduit_binder 32"]
-premios = ["xp 60", "item minecraft:gravel 32"]
+premios = ["xp 120", "item enderio:conduit_binder 32"]
 
 [[q]]
 nome = "fachada"
@@ -144,7 +144,7 @@ texto = [
 depende = ["aglomerante"]
 tarefas = ["item enderio:conduit_facade 4", "item enderio:painting_machine"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:stone_bricks 64"]
+premios = ["xp 120", "item enderio:conduit_facade 8"]
 opcional = true
 
 [[q]]
@@ -159,7 +159,7 @@ texto = [
 ]
 depende = ["capacitor"]
 tarefas = ["avanco enderio:place_capacitor_bank | Colocar um Banco de Capacitores"]
-premios = ["xp 75", "item minecraft:redstone_block 8"]
+premios = ["xp 150", "item enderio:basic_capacitor_bank 2"]
 icone = "enderio:basic_capacitor_bank"
 
 # ── Viagem ──
@@ -175,7 +175,7 @@ texto = [
 ]
 depende = ["aglomerante"]
 tarefas = ["item enderio:travel_anchor 2"]
-premios = ["xp 75", "item minecraft:ender_pearl 8"]
+premios = ["xp 150", "item enderio:travel_anchor 2"]
 
 [[q]]
 nome = "cajado"
@@ -190,7 +190,7 @@ texto = [
 ]
 depende = ["ancora", "vinculador"]
 tarefas = ["item enderio:staff_of_travelling"]
-premios = ["xp 125", "item minecraft:ender_pearl 16", "bolsa"]
+premios = ["xp 250", "item enderio:double_layer_capacitor 3", "sorteio enderio_2"]
 
 # ── Almas ──
 [[q]]
@@ -205,7 +205,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item enderio:soularium_ingot 8", "item enderio:ensouled_chassis"]
-premios = ["xp 60", "item minecraft:soul_sand 32"]
+premios = ["xp 120", "item enderio:soularium_ingot 8"]
 
 [[q]]
 nome = "frasco"
@@ -219,7 +219,7 @@ texto = [
 ]
 depende = ["almario"]
 tarefas = ["item enderio:soul_vial 4"]
-premios = ["xp 60", "item minecraft:glass_bottle 8"]
+premios = ["xp 120", "item enderio:soul_vial 8"]
 
 [[q]]
 nome = "fatiar"
@@ -234,7 +234,7 @@ texto = [
 depende = ["almario", "ligas"]
 tarefas = ["item enderio:slice_and_splice", "item enderio:z_logic_controller"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:rotten_flesh 32", "trouxa"]
+premios = ["xp 200", "item enderio:ensouled_chassis 2", "sorteio enderio_1"]
 
 [[q]]
 nome = "vinculador"
@@ -250,7 +250,7 @@ texto = [
 depende = ["frasco", "fatiar"]
 tarefas = ["item enderio:soul_binder", "item enderio:ender_crystal"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 125", "item minecraft:experience_bottle 16", "bolsa"]
+premios = ["xp 250", "item enderio:octadic_capacitor", "sorteio enderio_2"]
 
 [[q]]
 nome = "gerador_quebrado"
@@ -265,7 +265,7 @@ texto = [
 depende = ["vinculador"]
 tarefas = ["item enderio:broken_spawner"]
 sem_receita = "cai ao quebrar um gerador de monstros"
-premios = ["xp 100", "item minecraft:torch 64"]
+premios = ["xp 200", "item enderio:ensouled_chassis 2"]
 
 [[q]]
 nome = "gerador_energizado"
@@ -280,7 +280,7 @@ texto = [
 ]
 depende = ["gerador_quebrado"]
 tarefas = ["item enderio:powered_spawner"]
-premios = ["xp 150", "item minecraft:bone 32", "bolsa"]
+premios = ["xp 300", "item enderio:ender_crystal 2", "sorteio enderio_2"]
 
 [[q]]
 nome = "estacao_agricola"
@@ -294,7 +294,7 @@ texto = [
 ]
 depende = ["fatiar"]
 tarefas = ["item enderio:farming_station"]
-premios = ["xp 100", "item minecraft:bone_block 8", "trouxa"]
+premios = ["xp 200", "item enderio:octadic_capacitor", "sorteio enderio_2"]
 opcional = true
 
 # ── Conforto ──
@@ -310,7 +310,7 @@ texto = [
 ]
 depende = ["almario", "ligas"]
 tarefas = ["item enderio:xp_obelisk"]
-premios = ["xp 100", "item minecraft:experience_bottle 16"]
+premios = ["xp 200", "item minecraft:experience_bottle 32"]
 opcional = true
 
 [[q]]
@@ -325,7 +325,7 @@ texto = [
 ]
 depende = ["aco_sombrio"]
 tarefas = ["item enderio:enchanter"]
-premios = ["xp 75", "item minecraft:lapis_lazuli 32"]
+premios = ["xp 150", "item minecraft:lapis_block 6"]
 opcional = true
 
 [[q]]
@@ -340,5 +340,5 @@ texto = [
 ]
 depende = ["ligas"]
 tarefas = ["item enderio:electromagnet"]
-premios = ["xp 60", "item minecraft:iron_ingot 16"]
+premios = ["xp 120", "sorteio enderio_1"]
 opcional = true

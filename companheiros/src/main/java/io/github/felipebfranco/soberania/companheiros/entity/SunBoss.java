@@ -350,13 +350,13 @@ public class SunBoss extends PathfinderMob implements GeoEntity, Enemy {
         }
         // Nothing but its own shield gives it life back.
         if (!(health < now) || !vulnerable()) return;
-        float taken = allow(now - health);
-        float floor = SunRules.floor(phase()) * getMaxHealth();
-        if (now - taken <= floor) {
+        float taken = allow(now - health), end = SunRules.end(phase(), getMaxHealth());
+        // Against the end itself: blows that come every tick are allowed less than 1 each, and would never take the last one.
+        if (taken > 0 && now - taken <= end) {
             if (phase() == SunRules.PHASES) beaten = true;
             else phaseOver = true;
         }
-        super.setHealth(Math.max(1, Math.max(floor, now - taken)));
+        super.setHealth(Math.max(end, now - taken));
     }
 
     /** What the player behind this blow, and all of them together, may still take now. Dizzy, it takes half as much again. */
@@ -1049,7 +1049,10 @@ public class SunBoss extends PathfinderMob implements GeoEntity, Enemy {
     void strike(LivingEntity victim, CompanionConfig.Blow blow, double push) {
         if (!SunHit.land(this, victim, blow, CompanionConfig.damage(blow), CompanionConfig.share(blow))) return;
         if (push > 0) shove(victim, push);
-        if (victim instanceof Player player) fighters.add(player.getUUID());
+        // The blows reach a little past the arena; who only watches from there did not fight.
+        if (victim instanceof Player player && level() instanceof ServerLevel level && altar(level) instanceof SunAltarEntity home && home.covers(player.position(), 0)) {
+            fighters.add(player.getUUID());
+        }
     }
 
     // ---- what it does not take part in

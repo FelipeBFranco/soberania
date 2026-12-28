@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "refinedstorage:storage_housing"
+	}
+	id: "7A000000002A0000"
+	loot_size: 1
+	order_index: 51
+	rewards: [
+		{ id: "7A000000002A0001", item: { count: 32, id: "refinedstorage:quartz_enriched_iron" }, weight: 10.0f }
+		{ id: "7A000000002A0002", item: { count: 6, id: "refinedstorage:improved_processor" }, weight: 8.0f }
+		{ id: "7A000000002A0003", item: { count: 4, id: "refinedstorage:advanced_processor" }, weight: 7.0f }
+		{ id: "7A000000002A0004", item: { count: 1, id: "refinedstorage:16k_storage_part" }, weight: 6.0f }
+		{ id: "7A000000002A0005", item: { count: 1, id: "refinedstorage:64k_storage_part" }, weight: 3.0f }
+		{ id: "7A000000002A0006", item: { count: 2, id: "refinedstorage:speed_upgrade" }, weight: 6.0f }
+		{ id: "7A000000002A0007", item: { count: 1, id: "refinedstorage:stack_upgrade" }, weight: 5.0f }
+		{ id: "7A000000002A0008", item: { count: 2, id: "refinedstorage:range_upgrade" }, weight: 4.0f }
+		{ id: "7A000000002A0009", item: { count: 1, id: "refinedstorage:autocrafting_upgrade" }, weight: 5.0f }
+		{ id: "7A000000002A000A", item: { count: 48, id: "refinedstorage:cable" }, weight: 6.0f }
+	]
+	title: "Gaveta do Refined Storage"
+}

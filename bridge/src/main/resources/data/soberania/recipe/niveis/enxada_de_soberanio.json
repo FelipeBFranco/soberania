@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "soberania:decreto_de_soberanio"
+  },
+  "base": {
+    "item": "soberania:enxada_de_velarita"
+  },
+  "addition": {
+    "tag": "c:ingots/soberanio"
+  },
+  "result": {
+    "id": "soberania:enxada_de_soberanio",
+    "count": 1
+  }
+}

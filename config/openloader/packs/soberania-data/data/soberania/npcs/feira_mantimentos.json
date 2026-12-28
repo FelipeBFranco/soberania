@@ -1,0 +1,36 @@
+{
+  "name": "Nhá Celeste",
+  "skin": "feira_mantimentos",
+  "slim": true,
+  "hand": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Quem sai de barriga vazia volta de caixão, meu bem. Leva comida, leva poção, e leva um casaco, que eu sei que você não trouxe.",
+      "options": [
+        {
+          "text": "Quero me abastecer.",
+          "action": "shop"
+        },
+        {
+          "text": "O que levo para uma masmorra?",
+          "next": "masmorra"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "masmorra": {
+      "text": "Carne assada para o caminho, maçã dourada para o susto e uma poção para o arrependimento. Tocha também. Todo mundo esquece a tocha.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

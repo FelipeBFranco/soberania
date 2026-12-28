@@ -69,10 +69,12 @@ public final class CapitalEvents {
 
     static void build(MinecraftServer server) throws IOException {
         CapitalData data = CapitalData.of(server);
+        CapitalRepair.stop();
         builder(server).build();
         data.markBuilt();
         server.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, server);
         CapitalProtection.apply(server);
+        CapitalSigns.showAll(server);
     }
 
     private static CapitalBuilder builder(MinecraftServer server) throws IOException {
@@ -86,6 +88,7 @@ public final class CapitalEvents {
         toSettle = false;
         waiting = null;
         waited = 0;
+        CapitalRepair.stop();
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
@@ -102,7 +105,8 @@ public final class CapitalEvents {
      */
     @SubscribeEvent(priority = EventPriority.HIGHEST)
     public static void onFirstTick(ServerTickEvent.Pre event) {
-        if (toSettle) settle(event.getServer());
+        if (toSettle) update(event.getServer(), false);
+        CapitalRepair.tick();
         if (!toBuild) return;
         MinecraftServer server = event.getServer();
         if (server.isDedicatedServer()) {
@@ -143,15 +147,20 @@ public final class CapitalEvents {
         if (center != null) player.teleportTo(player.server.overworld(), center.getX() + 0.5, center.getY(), center.getZ() + 0.5, NORTH, 0);
     }
 
-    /** A city from an older version receives the people it still lacks. Nothing else in it is touched. */
-    private static void settle(MinecraftServer server) {
+    /** A city from an older version receives the people and the repairs it still lacks. Nothing else in it is touched. */
+    static void update(MinecraftServer server, boolean again) {
         toSettle = false;
         try {
-            int people = builder(server).settle();
-            if (people > 0) SoberaniaBridge.LOG.info("{} new people moved into the capital", people);
+            CapitalRepair.start(server, builder(server), again);
         } catch (IOException | RuntimeException e) {
-            SoberaniaBridge.LOG.error("The capital's new people could not come", e);
+            SoberaniaBridge.LOG.error("The capital could not be brought up to date", e);
         }
+    }
+
+    /** After {@link #onLogin}, which may have just built the city. */
+    @SubscribeEvent(priority = EventPriority.LOW)
+    public static void onArrival(PlayerEvent.PlayerLoggedInEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) CapitalSigns.show(player);
     }
 
     /** No monsters appear on their own inside the walls, nor right outside them, even with the barrier down. */

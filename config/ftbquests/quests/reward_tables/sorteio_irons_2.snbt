@@ -1,0 +1,33 @@
+{
+	icon: {
+		id: "irons_spellbooks:epic_ink"
+	}
+	id: "7A00000000350000"
+	loot_size: 1
+	order_index: 62
+	rewards: [
+		{ id: "7A00000000350001", item: { count: 2, id: "irons_spellbooks:epic_ink" }, weight: 9.0f }
+		{ id: "7A00000000350002", item: { count: 1, id: "irons_spellbooks:legendary_ink" }, weight: 4.0f }
+		{ id: "7A00000000350003", item: { count: 4, id: "irons_spellbooks:arcane_ingot" }, weight: 8.0f }
+		{ id: "7A00000000350004", item: { count: 1, id: "irons_spellbooks:upgrade_orb" }, weight: 6.0f }
+		{ id: "7A00000000350005", item: { count: 4, id: "irons_spellbooks:mithril_scrap" }, weight: 6.0f }
+		{ id: "7A00000000350006", item: { count: 3, id: "irons_spellbooks:ancient_knowledge_fragment" }, weight: 5.0f }
+		{ id: "7A00000000350007", item: { count: 1, id: "irons_spellbooks:mana_ring" }, weight: 4.0f }
+		{ id: "7A00000000350008", item: { count: 1, id: "irons_spellbooks:emerald_stoneplate_ring" }, weight: 4.0f }
+		{ id: "7A00000000350009", item: { count: 1, id: "irons_spellbooks:blood_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000A", item: { count: 1, id: "irons_spellbooks:cooldown_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000B", item: { count: 1, id: "irons_spellbooks:ender_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000C", item: { count: 1, id: "irons_spellbooks:evocation_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000D", item: { count: 1, id: "irons_spellbooks:fire_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000E", item: { count: 1, id: "irons_spellbooks:holy_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A0000000035000F", item: { count: 1, id: "irons_spellbooks:ice_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A00000000350010", item: { count: 1, id: "irons_spellbooks:lightning_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A00000000350011", item: { count: 1, id: "irons_spellbooks:mana_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A00000000350012", item: { count: 1, id: "irons_spellbooks:nature_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A00000000350013", item: { count: 1, id: "irons_spellbooks:protection_upgrade_orb" }, weight: 0.4f }
+		{ id: "7A00000000350014", item: { count: 1, id: "irons_spellbooks:divine_soulshard" }, weight: 3.0f }
+		{ id: "7A00000000350015", item: { count: 1, id: "irons_spellbooks:lesser_spell_slot_upgrade" }, weight: 3.0f }
+		{ id: "7A00000000350016", item: { count: 1, id: "irons_spellbooks:teleportation_amulet" }, weight: 2.0f }
+	]
+	title: "Bolsa do mestre mago"
+}

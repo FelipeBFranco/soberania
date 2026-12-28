@@ -1,0 +1,42 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.metais.nome",
+ "description": "livro.soberania.coroa.metais.desc",
+ "icon": {
+  "item": "soberania:lingote_de_stiflerita"
+ },
+ "x": 3,
+ "y": 1,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais.0.title",
+   "text": "livro.soberania.coroa.metais.0.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:decreto_de_stiflerita"
+   },
+   "title": "livro.soberania.coroa.metais.1.title",
+   "text": "livro.soberania.coroa.metais.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais.2.title",
+   "text": "livro.soberania.coroa.metais.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/coracao",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

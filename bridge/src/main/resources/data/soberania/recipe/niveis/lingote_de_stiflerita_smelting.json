@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "soberania:stiflerita_bruta"
+    },
+    {
+      "item": "soberania:minerio_de_stiflerita"
+    }
+  ],
+  "result": {
+    "id": "soberania:lingote_de_stiflerita"
+  },
+  "experience": 3,
+  "cookingtime": 400
+}

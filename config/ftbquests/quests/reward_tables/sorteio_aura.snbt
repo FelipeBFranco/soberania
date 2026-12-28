@@ -1,0 +1,26 @@
+{
+	icon: {
+		id: "naturesaura:gold_leaf"
+	}
+	id: "7A00000000460000"
+	loot_size: 1
+	order_index: 79
+	rewards: [
+		{ id: "7A00000000460001", item: { count: 24, id: "naturesaura:infused_iron" }, weight: 10.0f }
+		{ id: "7A00000000460002", item: { count: 12, id: "naturesaura:tainted_gold" }, weight: 7.0f }
+		{ id: "7A00000000460003", item: { count: 4, id: "naturesaura:sky_ingot" }, weight: 6.0f }
+		{ id: "7A00000000460004", item: { count: 2, id: "naturesaura:token_euphoria" }, weight: 5.0f }
+		{ id: "7A00000000460005", item: { count: 2, id: "naturesaura:token_rage" }, weight: 5.0f }
+		{ id: "7A00000000460006", item: { count: 2, id: "naturesaura:token_grief" }, weight: 5.0f }
+		{ id: "7A00000000460007", item: { count: 2, id: "naturesaura:token_terror" }, weight: 5.0f }
+		{ id: "7A00000000460008", item: { count: 4, id: "naturesaura:calling_spirit" }, weight: 5.0f }
+		{ id: "7A00000000460009", item: { count: 4, id: "naturesaura:birth_spirit" }, weight: 4.0f }
+		{ id: "7A0000000046000A", item: { count: 6, id: "naturesaura:effect_powder" }, weight: 3.0f }
+		{ id: "7A0000000046000B", item: { count: 1, id: "naturesaura:aura_trove" }, weight: 2.0f }
+		{ id: "7A0000000046000C", item: { count: 1, id: "naturesaura:death_ring" }, weight: 2.0f }
+		{ id: "7A0000000046000D", item: { count: 1, id: "naturesaura:conversion_catalyst" }, weight: 4.0f }
+		{ id: "7A0000000046000E", item: { count: 2, id: "naturesaura:depth_ingot" }, weight: 3.0f }
+		{ id: "7A0000000046000F", item: { count: 1, id: "naturesaura:loot_finder" }, weight: 2.0f }
+	]
+	title: "Presente da floresta"
+}

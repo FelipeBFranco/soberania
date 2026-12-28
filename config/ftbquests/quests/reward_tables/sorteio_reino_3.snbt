@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "tensura:gold_coin"
+	}
+	id: "7A000000006D0000"
+	loot_size: 1
+	order_index: 118
+	rewards: [
+		{ id: "7A000000006D0001", item: { count: 8, id: "tensura:gold_coin" }, weight: 9.0f }
+		{ id: "7A000000006D0002", item: { count: 16, id: "minecolonies:ancienttome" }, weight: 7.0f }
+		{ id: "7A000000006D0003", item: { count: 3, id: "minecraft:netherite_ingot" }, weight: 7.0f }
+		{ id: "7A000000006D0004", item: { count: 16, id: "minecraft:gold_block" }, weight: 6.0f }
+		{ id: "7A000000006D0005", item: { count: 6, id: "tensura:pure_magisteel_ingot" }, weight: 6.0f }
+		{ id: "7A000000006D0006", item: { count: 2, id: "minecolonies:assistanthammer_diamond" }, weight: 4.0f }
+		{ id: "7A000000006D0007", item: { count: 6, id: "minecraft:diamond_block" }, weight: 6.0f }
+		{ id: "7A000000006D0008", item: { count: 3, id: "minecraft:enchanted_golden_apple" }, weight: 5.0f }
+		{ id: "7A000000006D0009", item: { count: 1, id: "minecraft:beacon" }, weight: 2.0f }
+		{ id: "7A000000006D000A", item: { count: 8, id: "tensura:full_potion" }, weight: 6.0f }
+	]
+	title: "Tesouro da coroa"
+}

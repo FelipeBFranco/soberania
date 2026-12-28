@@ -1,0 +1,30 @@
+{
+	icon: {
+		id: "ars_nouveau:blank_thread"
+	}
+	id: "7A000000000C0000"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{ id: "7A000000000C0001", item: { count: 1, id: "ars_nouveau:thread_amethyst_golem" }, weight: 1.0f }
+		{ id: "7A000000000C0002", item: { count: 1, id: "ars_nouveau:thread_chilling" }, weight: 1.0f }
+		{ id: "7A000000000C0003", item: { count: 1, id: "ars_nouveau:thread_depths" }, weight: 1.0f }
+		{ id: "7A000000000C0004", item: { count: 1, id: "ars_nouveau:thread_drygmy" }, weight: 1.0f }
+		{ id: "7A000000000C0005", item: { count: 1, id: "ars_nouveau:thread_feather" }, weight: 1.0f }
+		{ id: "7A000000000C0006", item: { count: 1, id: "ars_nouveau:thread_gliding" }, weight: 1.0f }
+		{ id: "7A000000000C0007", item: { count: 1, id: "ars_nouveau:thread_heights" }, weight: 1.0f }
+		{ id: "7A000000000C0008", item: { count: 1, id: "ars_nouveau:thread_high_step" }, weight: 1.0f }
+		{ id: "7A000000000C0009", item: { count: 1, id: "ars_nouveau:thread_immolation" }, weight: 1.0f }
+		{ id: "7A000000000C000A", item: { count: 1, id: "ars_nouveau:thread_kindling" }, weight: 1.0f }
+		{ id: "7A000000000C000B", item: { count: 1, id: "ars_nouveau:thread_life_drain" }, weight: 1.0f }
+		{ id: "7A000000000C000C", item: { count: 1, id: "ars_nouveau:thread_magic_capacity" }, weight: 1.0f }
+		{ id: "7A000000000C000D", item: { count: 1, id: "ars_nouveau:thread_repairing" }, weight: 1.0f }
+		{ id: "7A000000000C000E", item: { count: 1, id: "ars_nouveau:thread_spellpower" }, weight: 1.0f }
+		{ id: "7A000000000C000F", item: { count: 1, id: "ars_nouveau:thread_starbuncle" }, weight: 1.0f }
+		{ id: "7A000000000C0010", item: { count: 1, id: "ars_nouveau:thread_undying" }, weight: 1.0f }
+		{ id: "7A000000000C0011", item: { count: 1, id: "ars_nouveau:thread_warding" }, weight: 1.0f }
+		{ id: "7A000000000C0012", item: { count: 1, id: "ars_nouveau:thread_whirlisprig" }, weight: 1.0f }
+		{ id: "7A000000000C0013", item: { count: 1, id: "ars_nouveau:thread_wixie" }, weight: 1.0f }
+	]
+	title: "Um fio encantado"
+}

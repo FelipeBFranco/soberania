@@ -1,0 +1,16 @@
+{
+	icon: {
+		id: "tensura:element_core_empty"
+	}
+	id: "7A000000004E0000"
+	loot_size: 1
+	order_index: 87
+	rewards: [
+		{ id: "7A000000004E0001", item: { count: 1, id: "tensura:element_core_earth" }, weight: 1.0f }
+		{ id: "7A000000004E0002", item: { count: 1, id: "tensura:element_core_fire" }, weight: 1.0f }
+		{ id: "7A000000004E0003", item: { count: 1, id: "tensura:element_core_space" }, weight: 1.0f }
+		{ id: "7A000000004E0004", item: { count: 1, id: "tensura:element_core_water" }, weight: 1.0f }
+		{ id: "7A000000004E0005", item: { count: 1, id: "tensura:element_core_wind" }, weight: 1.0f }
+	]
+	title: "Escolha o seu núcleo"
+}

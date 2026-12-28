@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "oritech:machine_core_5"
+	}
+	id: "7A000000001F0000"
+	loot_size: 1
+	order_index: 40
+	rewards: [
+		{ id: "7A000000001F0001", item: { count: 1, id: "oritech:machine_core_4" }, weight: 7.0f }
+		{ id: "7A000000001F0002", item: { count: 1, id: "oritech:machine_core_5" }, weight: 4.0f }
+		{ id: "7A000000001F0003", item: { count: 1, id: "oritech:machine_core_6" }, weight: 2.0f }
+		{ id: "7A000000001F0004", item: { count: 1, id: "oritech:machine_ultimate_addon" }, weight: 3.0f }
+		{ id: "7A000000001F0005", item: { count: 1, id: "oritech:machine_combi_addon" }, weight: 5.0f }
+		{ id: "7A000000001F0006", item: { count: 1, id: "oritech:quarry_addon" }, weight: 4.0f }
+		{ id: "7A000000001F0007", item: { count: 4, id: "oritech:duratium_ingot" }, weight: 6.0f }
+		{ id: "7A000000001F0008", item: { count: 12, id: "oritech:energite_ingot" }, weight: 7.0f }
+		{ id: "7A000000001F0009", item: { count: 1, id: "oritech:prometheum_ingot" }, weight: 2.0f }
+		{ id: "7A000000001F000A", item: { count: 1, id: "oritech:overcharged_crystal" }, weight: 3.0f }
+		{ id: "7A000000001F000B", item: { count: 2, id: "oritech:dubios_container" }, weight: 4.0f }
+		{ id: "7A000000001F000C", item: { count: 1, id: "oritech:super_ai_chip" }, weight: 4.0f }
+		{ id: "7A000000001F000D", item: { count: 6, id: "oritech:reinforced_carbon_sheet" }, weight: 5.0f }
+	]
+	title: "Lote raro da Oritech"
+}

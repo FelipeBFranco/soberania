@@ -41,11 +41,11 @@
 				{
 					id: "5800000003001001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "5800000003001002"
-					item: { count: 8, id: "minecraft:paper" }
+					item: { count: 5, id: "tensura:silver_coin" }
 					type: "item"
 				}
 			]
@@ -81,11 +81,11 @@
 				{
 					id: "5800000003002001"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
 					id: "5800000003002002"
-					item: { count: 6, id: "tensura:bronze_coin" }
+					item: { count: 10, id: "tensura:silver_coin" }
 					type: "item"
 				}
 			]
@@ -119,11 +119,11 @@
 				{
 					id: "5800000003003001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5800000003003002"
-					item: { count: 2, id: "minecraft:lead" }
+					item: { count: 15, id: "tensura:silver_coin" }
 					type: "item"
 				}
 			]
@@ -155,11 +155,11 @@
 				{
 					id: "5800000003004001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5800000003004002"
-					item: { count: 16, id: "minecraft:bread" }
+					item: { count: 2, id: "minecraft:emerald_block" }
 					type: "item"
 				}
 			]
@@ -191,11 +191,11 @@
 				{
 					id: "5800000003005001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5800000003005002"
-					item: { count: 32, id: "minecraft:arrow" }
+					item: { count: 20, id: "tensura:silver_coin" }
 					type: "item"
 				}
 			]
@@ -233,7 +233,7 @@
 				{
 					id: "5800000003006001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 			]
 			subtitle: "Com juros e um prazo"
@@ -266,11 +266,11 @@
 				{
 					id: "5800000003007001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5800000003007002"
-					item: { count: 32, id: "minecraft:arrow" }
+					item: { count: 2, id: "tensura:gold_coin" }
 					type: "item"
 				}
 			]
@@ -303,11 +303,11 @@
 				{
 					id: "5800000003008001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "5800000003008002"
-					item: { count: 1, id: "minecraft:cake" }
+					item: { count: 1, id: "tensura:gold_coin" }
 					type: "item"
 				}
 			]
@@ -343,11 +343,11 @@
 				{
 					id: "5800000003009001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5800000003009002"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "tensura:gold_coin" }
 					type: "item"
 				}
 			]

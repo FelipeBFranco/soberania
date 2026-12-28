@@ -1,0 +1,20 @@
+{
+	icon: {
+		id: "enderio:basic_capacitor"
+	}
+	id: "7A000000000F0000"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ id: "7A000000000F0001", item: { count: 6, id: "enderio:basic_capacitor" }, weight: 10.0f }
+		{ id: "7A000000000F0002", item: { count: 12, id: "enderio:dark_steel_ingot" }, weight: 10.0f }
+		{ id: "7A000000000F0003", item: { count: 16, id: "enderio:conductive_alloy_ingot" }, weight: 8.0f }
+		{ id: "7A000000000F0004", item: { count: 12, id: "enderio:pulsating_alloy_ingot" }, weight: 8.0f }
+		{ id: "7A000000000F0005", item: { count: 8, id: "enderio:energetic_alloy_ingot" }, weight: 7.0f }
+		{ id: "7A000000000F0006", item: { count: 2, id: "enderio:void_chassis" }, weight: 6.0f }
+		{ id: "7A000000000F0007", item: { count: 1, id: "enderio:double_layer_capacitor" }, weight: 5.0f }
+		{ id: "7A000000000F0008", item: { count: 24, id: "enderio:grains_of_infinity" }, weight: 5.0f }
+		{ id: "7A000000000F0009", item: { count: 6, id: "enderio:ender_crystal_powder" }, weight: 3.0f }
+	]
+	title: "Gaveta do Ender IO"
+}

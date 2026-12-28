@@ -41,5 +41,12 @@
   "mensagem.soberania_companheiros.ofereca_a_brasa": "Offer it your Sun Ember.",
   "mensagem.soberania_companheiros.so_quem_venceu": "It only follows those who have beaten it.",
   "mensagem.soberania_companheiros.brasa_de_outro": "This ember belongs to someone else.",
-  "mensagem.soberania_companheiros.aceitou": "The Okami took the ember and is now yours."
+  "mensagem.soberania_companheiros.aceitou": "The Okami took the ember and is now yours.",
+  "death.attack.soberania_companheiros.companheiro_pedras": "%1$s was thrown up by the stones of %2$s",
+  "death.attack.soberania_companheiros.companheiro_fogo": "%1$s was burnt to ashes by the breath of %2$s",
+  "death.attack.soberania_companheiros.companheiro_fogo_azul": "%1$s did not escape the nine flames of %2$s",
+  "death.attack.soberania_companheiros.companheiro_psiquico": "%1$s had their mind broken by %2$s",
+  "death.attack.soberania_companheiros.companheiro_luar": "%1$s faded in the moonlight of %2$s",
+  "death.attack.soberania_companheiros.companheiro_brasa": "%1$s swallowed the ember of %2$s",
+  "mensagem.soberania_companheiros.desmaiou": "%s fainted and gets up in %s s"
 }

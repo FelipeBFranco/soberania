@@ -22,6 +22,11 @@ public final class SunRules {
         return 1 - (float) phase / PHASES;
     }
 
+    /** The life at which a phase ends. The last one ends at 1 and not at 0, because the life is never written below 1. */
+    public static float end(int phase, float most) {
+        return Math.max(1, floor(phase) * most);
+    }
+
     public static int phaseAt(float fraction) {
         for (int phase = PHASES; phase > 1; phase--) if (fraction <= ceiling(phase)) return phase;
         return 1;

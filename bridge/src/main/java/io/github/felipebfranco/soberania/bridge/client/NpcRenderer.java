@@ -11,8 +11,11 @@ import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.LightTexture;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.renderer.entity.layers.RenderLayer;
+import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.resources.PlayerSkin;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -20,7 +23,9 @@ import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.level.block.entity.SkullBlockEntity;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.concurrent.CompletableFuture;
 
@@ -43,12 +48,13 @@ public final class NpcRenderer extends HumanoidMobRenderer<SoberaniaNpc, PlayerM
         wide = model;
         slim = new GuardPose(context.bakeLayer(ModelLayers.PLAYER_SLIM), true);
         emperor = new EmperorModel(context);
+        addLayer(new Glow());
     }
 
     @Override
     public void render(SoberaniaNpc npc, float yaw, float partialTick, PoseStack pose, MultiBufferSource buffer, int light) {
         PlayerSkin borrowed = borrowed(npc);
-        boolean slimArms = borrowed != null && borrowed.model() == PlayerSkin.Model.SLIM;
+        boolean slimArms = borrowed != null ? borrowed.model() == PlayerSkin.Model.SLIM : npc.skin().contains(SoberaniaNpc.SLIM);
         if (npc.isEnthroned()) {
             emperor.render(npc, getTextureLocation(npc), slimArms, partialTick, pose, buffer, light);
             if (shouldShowName(npc)) renderNameTag(npc, npc.getDisplayName(), pose, buffer, light, partialTick);
@@ -79,9 +85,33 @@ public final class NpcRenderer extends HumanoidMobRenderer<SoberaniaNpc, PlayerM
     public ResourceLocation getTextureLocation(SoberaniaNpc npc) {
         PlayerSkin borrowed = borrowed(npc);
         if (borrowed != null) return borrowed.texture();
+        return texture(npc, "");
+    }
+
+    private static ResourceLocation texture(SoberaniaNpc npc, String ending) {
         String skin = npc.skin();
         int at = skin.indexOf('@');
-        return ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/npc/" + (at < 0 ? skin : skin.substring(0, at)) + ".png");
+        String name = (at < 0 ? skin : skin.substring(0, at)).replace(SoberaniaNpc.SLIM, "");
+        return ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/npc/" + name + ending + ".png");
+    }
+
+    /** The runes and lenses of a skin that has a {@code _brilho} texture shine in the dark. */
+    private final class Glow extends RenderLayer<SoberaniaNpc, PlayerModel<SoberaniaNpc>> {
+        private final Map<String, Optional<RenderType>> found = new HashMap<>();
+
+        Glow() {
+            super(NpcRenderer.this);
+        }
+
+        @Override
+        public void render(PoseStack pose, MultiBufferSource buffer, int light, SoberaniaNpc npc, float limbSwing, float limbSwingAmount,
+                           float partialTick, float age, float headYaw, float headPitch) {
+            if (npc.isInvisible() || borrowed(npc) != null) return;
+            found.computeIfAbsent(npc.skin(), skin -> {
+                ResourceLocation glow = texture(npc, "_brilho");
+                return Minecraft.getInstance().getResourceManager().getResource(glow).map(file -> RenderType.eyes(glow));
+            }).ifPresent(type -> getParentModel().renderToBuffer(pose, buffer.getBuffer(type), LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY));
+        }
     }
 
     /** The player's own skin, once the game has fetched it. Without internet the NPC keeps the one from its file. */

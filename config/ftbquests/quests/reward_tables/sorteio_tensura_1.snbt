@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "tensura:medium_quality_magic_crystal"
+	}
+	id: "7A00000000490000"
+	loot_size: 1
+	order_index: 82
+	rewards: [
+		{ id: "7A00000000490001", item: { count: 12, id: "tensura:medium_quality_magic_crystal" }, weight: 10.0f }
+		{ id: "7A00000000490002", item: { count: 2, id: "tensura:high_quality_magic_crystal" }, weight: 6.0f }
+		{ id: "7A00000000490003", item: { count: 5, id: "tensura:high_potion" }, weight: 8.0f }
+		{ id: "7A00000000490004", item: { count: 12, id: "tensura:low_magisteel_ingot" }, weight: 8.0f }
+		{ id: "7A00000000490005", item: { count: 12, id: "tensura:monster_leather_c" }, weight: 7.0f }
+		{ id: "7A00000000490006", item: { count: 5, id: "tensura:monster_leather_b" }, weight: 5.0f }
+		{ id: "7A00000000490007", item: { count: 2, id: "tensura:elemental_essence" }, weight: 4.0f }
+		{ id: "7A00000000490008", item: { count: 20, id: "tensura:silver_coin" }, weight: 7.0f }
+		{ id: "7A0000000049000E", item: { count: 6, id: "tensura:magic_bottle" }, weight: 5.0f }
+		{ id: "7A0000000049000A", item: { count: 12, id: "tensura:steel_thread" }, weight: 5.0f }
+		{ id: "7A0000000049000B", item: { count: 5, id: "tensura:low_arcane_potion" }, weight: 5.0f }
+		{ id: "7A0000000049000C", item: { count: 5, id: "tensura:high_magisteel_ingot" }, weight: 4.0f }
+		{ id: "7A0000000049000D", item: { count: 1, id: "tensura:enchanted_silver_apple" }, weight: 3.0f }
+	]
+	title: "Bolsa do aventureiro"
+}

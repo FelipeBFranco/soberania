@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "block_factorys_bosses"
+    }
+  ],
+  "type": "block_factorys_bosses:kraken",
+  "abilities": [
+    "tensura:water_attack_nullification",
+    "tensura:cold_nullification",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1300,
+  "min_aura": 50000,
+  "max_aura": 110000,
+  "min_magicule": 110000,
+  "max_magicule": 280000
+}

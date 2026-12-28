@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "farmersdelight:steak_and_potatoes"
+	}
+	id: "7A00000000680000"
+	loot_size: 1
+	order_index: 113
+	rewards: [
+		{ id: "7A00000000680001", item: { count: 24, id: "farmersdelight:steak_and_potatoes" }, weight: 8.0f }
+		{ id: "7A00000000680002", item: { count: 24, id: "farmersdelight:pasta_with_meatballs" }, weight: 8.0f }
+		{ id: "7A00000000680003", item: { count: 24, id: "farmersdelight:roasted_mutton_chops" }, weight: 7.0f }
+		{ id: "7A00000000680004", item: { count: 1, id: "farmersdelight:honey_glazed_ham_block" }, weight: 5.0f }
+		{ id: "7A00000000680005", item: { count: 1, id: "farmersdelight:roast_chicken_block" }, weight: 5.0f }
+		{ id: "7A00000000680006", item: { count: 1, id: "farmersdelight:shepherds_pie_block" }, weight: 5.0f }
+		{ id: "7A00000000680007", item: { count: 12, id: "farmersdelight:beef_stew" }, weight: 6.0f }
+		{ id: "7A00000000680008", item: { count: 12, id: "farmersdelight:noodle_soup" }, weight: 6.0f }
+		{ id: "7A00000000680009", item: { count: 32, id: "farmersdelight:hamburger" }, weight: 7.0f }
+		{ id: "7A0000000068000A", item: { count: 8, id: "farmersdelight:chocolate_pie" }, weight: 4.0f }
+		{ id: "7A0000000068000B", item: { count: 8, id: "farmersdelight:glow_berry_custard" }, weight: 4.0f }
+		{ id: "7A0000000068000C", item: { count: 24, id: "sushigocrafting:salmon_nigiri" }, weight: 5.0f }
+		{ id: "7A0000000068000D", item: { count: 48, id: "minecraft:golden_carrot" }, weight: 5.0f }
+		{ id: "7A0000000068000E", item: { count: 1, id: "farmersdelight:netherite_knife" }, weight: 1.0f }
+	]
+	title: "Marmita do reino"
+}

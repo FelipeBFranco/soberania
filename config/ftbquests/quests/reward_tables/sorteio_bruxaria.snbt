@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "hexerei:sage"
+	}
+	id: "7A00000000450000"
+	loot_size: 1
+	order_index: 78
+	rewards: [
+		{ id: "7A00000000450001", item: { count: 12, id: "hexerei:selenite_shard" }, weight: 9.0f }
+		{ id: "7A00000000450002", item: { count: 8, id: "hexerei:infused_fabric" }, weight: 8.0f }
+		{ id: "7A00000000450003", item: { count: 8, id: "hexerei:tallow_bottle" }, weight: 5.0f }
+		{ id: "7A00000000450004", item: { count: 1, id: "hexerei:medium_satchel" }, weight: 5.0f }
+		{ id: "7A00000000450005", item: { count: 1, id: "hexerei:large_satchel" }, weight: 3.0f }
+		{ id: "7A00000000450006", item: { count: 1, id: "hexerei:broom_thruster_brush" }, weight: 4.0f }
+		{ id: "7A00000000450007", item: { count: 1, id: "hexerei:moon_dust_brush" }, weight: 3.0f }
+		{ id: "7A00000000450008", item: { count: 1, id: "hexerei:broom_waterproof_tip" }, weight: 5.0f }
+		{ id: "7A00000000450009", item: { count: 1, id: "hexerei:crow_ankh_amulet" }, weight: 3.0f }
+		{ id: "7A0000000045000A", item: { count: 4, id: "hexerei:mindful_trance_blend" }, weight: 5.0f }
+		{ id: "7A0000000045000B", item: { count: 1, id: "hexerei:warhammer" }, weight: 2.0f }
+		{ id: "7A0000000045000C", item: { count: 1, id: "hexerei:ender_satchel" }, weight: 2.0f }
+		{ id: "7A0000000045000D", item: { count: 1, id: "hexerei:dowsing_rod" }, weight: 4.0f }
+		{ id: "7A0000000045000E", item: { count: 1, id: "hexerei:broom_netherite_tip" }, weight: 3.0f }
+	]
+	title: "Cesta da bruxa"
+}

@@ -111,6 +111,14 @@ final class ShadowMind {
         if (raised.mob.level() == owner.level() && !raised.mob.isPassenger() && isLost(raised.mob, owner) && isAwake(owner, owner.blockPosition())) bring(raised.mob, owner);
     }
 
+    /** The bearer may build right where it stands. */
+    static void breakFree(RaisedShadow raised, ServerPlayer owner) {
+        Mob mob = raised.mob;
+        if (mob.noPhysics || mob.isPassenger() || !mob.isInWall() || !isAwake(owner, owner.blockPosition())) return;
+        Vec3 spot = roomNear(owner, mob, mob.getRandom());
+        if (spot != null) bring(mob, spot);
+    }
+
     /** Creatures move there. Right after a long jump, not even the owner's own place is awake yet. */
     static boolean isAwake(ServerPlayer owner, BlockPos pos) {
         return owner.serverLevel().isPositionEntityTicking(pos);
@@ -121,7 +129,10 @@ final class ShadowMind {
     }
 
     private static void bring(Mob mob, ServerPlayer owner) {
-        Vec3 spot = spotNear(owner, mob, mob.getRandom());
+        bring(mob, spotNear(owner, mob, mob.getRandom()));
+    }
+
+    private static void bring(Mob mob, Vec3 spot) {
         mob.getNavigation().stop();
         mob.setDeltaMovement(Vec3.ZERO);
         mob.fallDistance = 0;
@@ -130,6 +141,12 @@ final class ShadowMind {
 
     /** Somewhere on the ground around the owner where it fits; the owner's own place if there is none. */
     static Vec3 spotNear(ServerPlayer owner, Mob mob, RandomSource random) {
+        Vec3 spot = roomNear(owner, mob, random);
+        return spot != null ? spot : owner.position();
+    }
+
+    @Nullable
+    private static Vec3 roomNear(ServerPlayer owner, Mob mob, RandomSource random) {
         double reach = 2 + mob.getBbWidth() / 2;
         double start = random.nextDouble() * Math.PI * 2;
         for (int i = 0; i < 12; i++) {
@@ -137,7 +154,7 @@ final class ShadowMind {
             Vec3 spot = groundAt(owner, mob, owner.getX() + Math.cos(angle) * reach, owner.getZ() + Math.sin(angle) * reach);
             if (spot != null) return spot;
         }
-        return owner.position();
+        return null;
     }
 
     @Nullable

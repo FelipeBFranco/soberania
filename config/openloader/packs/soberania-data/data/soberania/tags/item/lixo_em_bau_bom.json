@@ -1,0 +1,140 @@
+{
+  "values": [
+    {
+      "id": "minecraft:wheat",
+      "required": false
+    },
+    {
+      "id": "minecraft:potato",
+      "required": false
+    },
+    {
+      "id": "minecraft:carrot",
+      "required": false
+    },
+    {
+      "id": "minecraft:beetroot",
+      "required": false
+    },
+    {
+      "id": "minecraft:melon_slice",
+      "required": false
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "required": false
+    },
+    {
+      "id": "minecraft:kelp",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:garlic_clove",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:ginger_root",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:grapes",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:oats",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:onion",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peanuts",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:peas",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:pinto_beans",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:rice",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:sweet_potato",
+      "required": false
+    },
+    {
+      "id": "herbsandharvest:turmeric_root",
+      "required": false
+    },
+    {
+      "id": "minecolonies:cabbage",
+      "required": false
+    },
+    {
+      "id": "minecolonies:durum",
+      "required": false
+    },
+    {
+      "id": "minecolonies:butternut_squash",
+      "required": false
+    },
+    {
+      "id": "minecolonies:soybean",
+      "required": false
+    },
+    {
+      "id": "minecolonies:mint",
+      "required": false
+    },
+    {
+      "id": "minecolonies:chickpea",
+      "required": false
+    },
+    {
+      "id": "minecolonies:corn",
+      "required": false
+    },
+    {
+      "id": "minecolonies:eggplant",
+      "required": false
+    },
+    {
+      "id": "minecolonies:peas",
+      "required": false
+    },
+    {
+      "id": "minecolonies:bell_pepper",
+      "required": false
+    },
+    {
+      "id": "minecolonies:tomato",
+      "required": false
+    },
+    {
+      "id": "minecolonies:onion",
+      "required": false
+    },
+    {
+      "id": "minecolonies:garlic",
+      "required": false
+    },
+    {
+      "id": "minecolonies:rice",
+      "required": false
+    }
+  ]
+}

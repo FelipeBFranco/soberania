@@ -26,6 +26,24 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mana.habilidades.2.title",
    "text": "livro.soberania.mana.habilidades.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.habilidades.3.title",
+   "text": "livro.soberania.mana.habilidades.3.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:grimorio_do_destino"
+   },
+   "title": "livro.soberania.mana.habilidades.4.title",
+   "text": "livro.soberania.mana.habilidades.4.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.habilidades.5.title",
+   "text": "livro.soberania.mana.habilidades.5.text"
   }
  ],
  "parents": [

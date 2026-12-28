@@ -3,8 +3,6 @@
   "abilities": [
     "tensura:spatial_attack_nullification",
     "tensura:abnormal_condition_nullification",
-    "tensura:physical_attack_resistance",
-    "tensura:magic_resistance",
     "tensura:pierce_resistance"
   ],
   "max_aura": 180000,

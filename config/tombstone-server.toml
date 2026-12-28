@@ -1,0 +1,45 @@
+# Tumba com chave (Corail Tombstone). So o que muda do padrao; o jogo completa o resto.
+[player_death]
+	# -1: a tumba fica trancada para o dono para sempre
+	decay_time = -1
+	# parte da experiencia perdida ao morrer (padrao do mod: 95)
+	xp_loss_on_death = 50
+	ghostly_shape_duration = 30
+
+[magic_item]
+	# chave encantada vem de juntar a chave com uma Perola do Ender
+	chance_enchanted_grave_key = 0
+	disable_enchanted_grave_key_recipe = false
+
+[enchantments]
+	soulbound_enchanting_table = false
+	spectral_bite_enchanting_table = false
+	magic_siphon_enchanting_table = false
+	plague_bringer_enchanting_table = false
+	curse_of_bones_enchanting_table = false
+	blessing_enchanting_table = false
+	frostbite_enchanting_table = false
+	spectral_conjurer_enchanting_table = false
+	incurable_wounds_enchanting_table = false
+	decrepitude_enchanting_table = false
+	sanctified_enchanting_table = false
+	ruthless_strike_enchanting_table = false
+
+[allowedMagicItems]
+	allow_grave_key = true
+	allow_voodoo_poppet = false
+	allow_receptacle_of_familiar = false
+	allow_book_of_disenchantment = false
+	allow_scroll_of_preservation = false
+	allow_scroll_of_knowledge = false
+	allow_tablet_of_recall = false
+	allow_tablet_of_home = false
+	allow_tablet_of_assistance = false
+	allow_tablet_of_guard = false
+	allow_tablet_of_cupidity = false
+	allow_lost_tablet = false
+	allow_book_of_recycling = false
+	allow_book_of_repairing = false
+	allow_book_of_magic_impregnation = false
+	allow_book_of_scribe = false
+	allow_book_of_soulbound = false

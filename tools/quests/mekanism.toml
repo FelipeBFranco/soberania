@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:peca_de_mestre"]
 tarefas = ["item mekanism:metallurgic_infuser"]
-premios = ["xp 75", "item mekanism:ingot_osmium 16"]
+premios = ["xp 150", "item mekanism:ingot_osmium 24"]
 
 [[q]]
 nome = "aco"
@@ -38,7 +38,7 @@ texto = [
 depende = ["infusor"]
 tarefas = ["item mekanism:ingot_steel 16", "item mekanism:alloy_infused 8"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:coal_block 8"]
+premios = ["xp 120", "item mekanism:enriched_redstone 16"]
 
 [[q]]
 nome = "carcaca"
@@ -53,7 +53,7 @@ texto = [
 depende = ["aco"]
 tarefas = ["item mekanism:basic_control_circuit 8", "item mekanism:steel_casing 4"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:redstone 64"]
+premios = ["xp 120", "item mekanism:ingot_steel 24"]
 
 [[q]]
 nome = "configurador"
@@ -67,7 +67,7 @@ texto = [
 ]
 depende = ["carcaca"]
 tarefas = ["item mekanism:configurator"]
-premios = ["xp 50", "item mekanism:basic_universal_cable 16"]
+premios = ["xp 100", "item mekanism:basic_universal_cable 32"]
 
 [[q]]
 nome = "fabrica"
@@ -81,7 +81,7 @@ texto = [
 ]
 depende = ["carcaca"]
 tarefas = ["avanco mekanism:factory | Montar uma fábrica ou usar um instalador"]
-premios = ["xp 75", "item mekanism:alloy_infused 16", "trouxa"]
+premios = ["xp 150", "item mekanism:basic_tier_installer 2", "sorteio mekanism_1"]
 icone = "mekanism:basic_smelting_factory"
 
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 depende = ["fabrica"]
 tarefas = ["item mekanism:upgrade_speed 4", "item mekanism:upgrade_energy 4"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 75", "item minecraft:glass 32"]
+premios = ["xp 150", "sorteio melhoria_mek"]
 opcional = true
 
 [[q]]
@@ -112,7 +112,7 @@ texto = [
 ]
 depende = ["serraria"]
 tarefas = ["item mekanism:cardboard_box 2"]
-premios = ["xp 50", "item minecraft:chest 8"]
+premios = ["xp 100", "item mekanism:cardboard_box 6"]
 opcional = true
 
 [[q]]
@@ -128,7 +128,7 @@ texto = [
 depende = ["carcaca"]
 tarefas = ["item mekanism:precision_sawmill"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 60", "item minecraft:oak_log 64"]
+premios = ["xp 120", "item mekanism:bio_fuel 48"]
 opcional = true
 
 # ── Minério ──
@@ -146,7 +146,7 @@ texto = [
 depende = ["carcaca"]
 tarefas = ["item mekanism:enrichment_chamber", "item mekanism:energized_smelter", "item mekanism:crusher"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 75", "item minecraft:raw_iron_block 4", "trouxa"]
+premios = ["xp 150", "item mekanism:energy_tablet 3", "sorteio mekanism_1"]
 
 [[q]]
 nome = "separador"
@@ -161,7 +161,7 @@ texto = [
 depende = ["dobrar"]
 tarefas = ["item mekanism:electrolytic_separator"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 75", "item mekanism:basic_pressurized_tube 16"]
+premios = ["xp 150", "item mekanism:basic_chemical_tank 2"]
 
 [[q]]
 nome = "triplicar"
@@ -176,7 +176,7 @@ texto = [
 depende = ["separador", "liga_reforcada"]
 tarefas = ["item mekanism:purification_chamber"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:raw_gold_block 2", "trouxa"]
+premios = ["xp 200", "item mekanism:advanced_tier_installer", "sorteio melhoria_mek"]
 
 [[q]]
 nome = "quadruplicar"
@@ -192,7 +192,7 @@ texto = [
 depende = ["triplicar"]
 tarefas = ["item mekanism:chemical_injection_chamber", "item mekanism:chemical_infuser"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 150", "item minecraft:raw_gold_block 4", "bolsa"]
+premios = ["xp 300", "item mekanism:advanced_control_circuit 8", "sorteio mekanism_2"]
 
 [[q]]
 nome = "quintuplicar"
@@ -213,7 +213,7 @@ tarefas = [
   "item mekanism:chemical_crystallizer",
 ]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 200", "item minecraft:raw_iron_block 16", "bolsa"]
+premios = ["xp 400", "item mekanism:elite_tier_installer 2", "sorteio mekanism_2"]
 opcional = true
 
 # ── Ligas ──
@@ -230,7 +230,7 @@ texto = [
 depende = ["aco"]
 tarefas = ["item mekanism:alloy_reinforced 8", "item mekanism:elite_control_circuit"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 75", "item minecraft:diamond 4"]
+premios = ["xp 150", "item mekanism:enriched_diamond 16"]
 
 [[q]]
 nome = "obsidiana_refinada"
@@ -245,7 +245,7 @@ texto = [
 depende = ["liga_reforcada"]
 tarefas = ["item mekanism:ingot_refined_obsidian 8", "item mekanism:osmium_compressor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:obsidian 32", "trouxa"]
+premios = ["xp 200", "item mekanism:enriched_refined_obsidian 16", "sorteio mekanism_1"]
 
 [[q]]
 nome = "liga_atomica"
@@ -261,7 +261,7 @@ texto = [
 depende = ["obsidiana_refinada"]
 tarefas = ["item mekanism:alloy_atomic 4", "item mekanism:ultimate_control_circuit"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 125", "item minecraft:diamond 8", "trouxa"]
+premios = ["xp 250", "item mekanism:ultimate_tier_installer", "sorteio mekanism_2"]
 
 [[q]]
 nome = "desintegrador"
@@ -276,7 +276,7 @@ texto = [
 depende = ["liga_atomica"]
 tarefas = ["item mekanism:atomic_disassembler"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:golden_apple 2"]
+premios = ["xp 200", "item mekanism:energy_tablet 4"]
 opcional = true
 
 # ── Longe ──
@@ -294,7 +294,7 @@ texto = [
 depende = ["obsidiana_refinada", "era_2_ferro:sigilo"]
 tarefas = ["item mekanism:teleporter 2", "item mekanism:teleporter_frame 18"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 150", "item minecraft:ender_pearl 8", "bolsa"]
+premios = ["xp 300", "item mekanism:teleportation_core", "sorteio mekanism_2"]
 
 [[q]]
 nome = "jetpack"
@@ -309,7 +309,7 @@ texto = [
 depende = ["separador", "liga_reforcada"]
 tarefas = ["item mekanism:jetpack"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item minecraft:firework_rocket 32"]
+premios = ["xp 200", "item mekanism:scuba_tank"]
 opcional = true
 
 [[q]]
@@ -327,7 +327,7 @@ texto = [
 depende = ["liga_atomica"]
 tarefas = ["item mekanism:qio_drive_array", "item mekanism:qio_dashboard", "item mekanism:qio_drive_base"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 200", "item minecraft:ender_chest", "bolsa"]
+premios = ["xp 400", "item mekanism:qio_drive_hyper_dense", "sorteio mekanism_2"]
 opcional = true
 
 # ── Átomo ──
@@ -352,7 +352,7 @@ tarefas = [
   "item mekanismgenerators:control_rod_assembly",
 ]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 200", "item minecraft:water_bucket", "bolsa"]
+premios = ["xp 400", "item mekanismgenerators:fission_reactor_port 4", "sorteio mekanism_2"]
 
 [[q]]
 nome = "traje_amarelo"
@@ -368,7 +368,7 @@ texto = [
 depende = ["fissao"]
 tarefas = ["avanco mekanism:radiation_prevention | Vestir o traje Anti-Radiação", "item mekanism:geiger_counter"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 100", "item mekanism:radioactive_waste_barrel 4"]
+premios = ["xp 200", "item mekanism:hazmat_gown"]
 icone = "mekanism:hazmat_mask"
 
 [[q]]
@@ -389,7 +389,7 @@ tarefas = [
   "item mekanismgenerators:rotational_complex",
 ]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 200", "item minecraft:copper_block 16", "bolsa"]
+premios = ["xp 400", "item mekanismgenerators:electromagnetic_coil 7", "sorteio mekanism_2"]
 
 [[q]]
 nome = "polonio"
@@ -405,7 +405,7 @@ texto = [
 ]
 depende = ["traje_amarelo"]
 tarefas = ["avanco mekanism:polonium | Refinar uma Pastilha de Polônio"]
-premios = ["xp 200", "item minecraft:glowstone 32", "bolsa"]
+premios = ["xp 400", "item mekanism:pellet_polonium 4", "sorteio mekanism_2"]
 icone = "mekanism:pellet_polonium"
 
 [[q]]
@@ -423,7 +423,7 @@ texto = [
 depende = ["polonio"]
 tarefas = ["item mekanism:modification_station", "item mekanism:mekasuit_bodyarmor"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 300", "item minecraft:netherite_scrap 4", "dadiva"]
+premios = ["xp 600", "item mekanism:module_energy_unit 4", "sorteio modulo_mek", "grimorio"]
 
 [[q]]
 nome = "antimateria"
@@ -438,6 +438,6 @@ texto = [
 ]
 depende = ["polonio", "era_4_soberania:fusao"]
 tarefas = ["avanco mekanism:antimatter | Criar uma Pastilha de Antimatéria"]
-premios = ["xp 500", "item minecraft:nether_star", "dadiva"]
+premios = ["xp 1000", "item mekanism:pellet_antimatter 2", "sorteio mekanism_2"]
 icone = "mekanism:pellet_antimatter"
 opcional = true

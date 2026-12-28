@@ -41,11 +41,11 @@
 				{
 					id: "4F00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F00000003001002"
-					item: { count: 16, id: "minecraft:bread" }
+					item: { count: 6, id: "farmersdelight:beef_stew" }
 					type: "item"
 				}
 			]
@@ -87,11 +87,11 @@
 				{
 					id: "4F00000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F00000003002002"
-					item: { count: 32, id: "minecraft:bone_meal" }
+					item: { count: 16, id: "farmersdelight:rice" }
 					type: "item"
 				}
 			]
@@ -124,11 +124,11 @@
 				{
 					id: "4F00000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4F00000003003002"
-					item: { count: 16, id: "minecraft:rotten_flesh" }
+					item: { count: 8, id: "farmersdelight:rich_soil" }
 					type: "item"
 				}
 			]
@@ -166,17 +166,17 @@
 				{
 					id: "4F00000003004001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4F00000003004002"
-					item: { count: 16, id: "minecraft:wheat_seeds" }
+					item: { count: 4, id: "botanypots:terracotta_hopper_botany_pot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F00000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633958400L
 					type: "random"
 				}
 			]
@@ -207,16 +207,17 @@
 				{
 					id: "4F00000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4F00000003005002"
-					item: { count: 1, id: "minecraft:beehive" }
-					type: "item"
+					table_id: 8791026472633892864L
+					type: "random"
 				}
 				{
 					id: "4F00000003005003"
-					item: { count: 8, id: "minecraft:oak_sapling" }
+					item: { count: 1, id: "productivetrees:pollen_sifter" }
 					type: "item"
 				}
 			]
@@ -253,17 +254,17 @@
 				{
 					id: "4F00000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4F00000003006002"
-					item: { count: 8, id: "minecraft:bowl" }
+					item: { count: 8, id: "farmersdelight:bone_broth" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F00000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634023936L
 					type: "random"
 				}
 			]
@@ -306,11 +307,11 @@
 				{
 					id: "4F00000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F00000003007002"
-					item: { count: 8, id: "minecraft:porkchop" }
+					item: { count: 1, id: "farmersdelight:diamond_knife" }
 					type: "item"
 				}
 			]
@@ -345,11 +346,11 @@
 				{
 					id: "4F00000003008001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F00000003008002"
-					item: { count: 16, id: "minecraft:beef" }
+					item: { count: 6, id: "farmersdelight:smoked_ham" }
 					type: "item"
 				}
 			]
@@ -384,17 +385,17 @@
 				{
 					id: "4F00000003009001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4F00000003009002"
-					item: { count: 16, id: "minecraft:golden_carrot" }
+					item: { count: 48, id: "farmersdelight:hamburger" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F00000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472634023936L
 					type: "random"
 				}
 			]
@@ -427,17 +428,18 @@
 				{
 					id: "4F0000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4F0000000300A002"
-					item: { count: 16, id: "minecraft:sugar" }
+					item: { count: 32, id: "pamhc2foodcore:cookingoilitem" }
 					type: "item"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4F0000000300A003"
-					item: { count: 16, id: "minecraft:egg" }
-					type: "item"
+					table_id: 8791026472633958400L
+					type: "random"
 				}
 			]
 			subtitle: "Moedor, caçarola e muita força de vontade"
@@ -487,11 +489,11 @@
 				{
 					id: "4F0000000300B001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4F0000000300B002"
-					item: { count: 1, id: "minecraft:milk_bucket" }
+					item: { count: 8, id: "farmersdelight:canvas" }
 					type: "item"
 				}
 			]
@@ -527,11 +529,11 @@
 				{
 					id: "4F0000000300C001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F0000000300C002"
-					item: { count: 3, id: "minecraft:book" }
+					item: { count: 1, id: "cookingforblockheads:no_filter_edition" }
 					type: "item"
 				}
 			]
@@ -559,17 +561,17 @@
 				{
 					id: "4F0000000300D001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4F0000000300D002"
-					item: { count: 32, id: "minecraft:terracotta" }
+					item: { count: 2, id: "cookingforblockheads:spice_rack" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F0000000300D003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634023936L
 					type: "random"
 				}
 			]
@@ -616,11 +618,11 @@
 				{
 					id: "4F0000000300E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4F0000000300E002"
-					item: { count: 8, id: "minecraft:leather" }
+					item: { count: 1, id: "cookingforblockheads:milk_jar" }
 					type: "item"
 				}
 			]
@@ -651,11 +653,11 @@
 				{
 					id: "4F0000000300F001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4F0000000300F002"
-					item: { count: 16, id: "minecraft:string" }
+					item: { count: 1, id: "aquaculture:diamond_hook" }
 					type: "item"
 				}
 			]
@@ -692,11 +694,11 @@
 				{
 					id: "4F00000003010001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4F00000003010002"
-					item: { count: 16, id: "minecraft:cod" }
+					item: { count: 32, id: "aquaculture:worm" }
 					type: "item"
 				}
 			]
@@ -734,17 +736,17 @@
 				{
 					id: "4F00000003011001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4F00000003011002"
-					item: { count: 16, id: "minecraft:prismarine_crystals" }
+					item: { count: 3, id: "aquaculture:neptunium_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F00000003011003"
-					table_id: 720575940379279602L
+					table_id: 8791026472634089472L
 					type: "random"
 				}
 			]
@@ -774,17 +776,17 @@
 				{
 					id: "4F00000003012001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4F00000003012002"
-					item: { count: 16, id: "minecraft:salmon" }
+					item: { count: 24, id: "sushigocrafting:nori_sheets" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4F00000003012003"
-					table_id: 720575940379279601L
+					table_id: 8791026472634023936L
 					type: "random"
 				}
 			]

@@ -25,6 +25,8 @@ public final class CapitalData extends SavedData {
     private @Nullable BlockPos center;
     private @Nullable BlockPos size;
     private boolean built;
+    /** Number of the last repair this city went through. See {@link CapitalRepair}. */
+    private int repairs;
     /** Who already lives here, so that a version with more people only brings the new ones. */
     private final Set<String> people = new HashSet<>();
 
@@ -42,6 +44,16 @@ public final class CapitalData extends SavedData {
 
     void markBuilt() {
         built = true;
+        repairs = CapitalSwaps.LATEST;
+        setDirty();
+    }
+
+    int repairs() {
+        return repairs;
+    }
+
+    void repaired(int number) {
+        repairs = number;
         setDirty();
     }
 
@@ -84,6 +96,7 @@ public final class CapitalData extends SavedData {
         data.center = NbtUtils.readBlockPos(tag, "center").orElse(null);
         data.size = NbtUtils.readBlockPos(tag, "size").orElse(null);
         data.built = tag.getBoolean("built");
+        data.repairs = tag.getInt("repairs");
         if (tag.contains("people")) tag.getList("people", Tag.TAG_STRING).forEach(id -> data.people.add(id.getAsString()));
         else if (data.built) data.people.addAll(FIRST_PEOPLE);
         return data;
@@ -95,6 +108,7 @@ public final class CapitalData extends SavedData {
         if (center != null) tag.put("center", NbtUtils.writeBlockPos(center));
         if (size != null) tag.put("size", NbtUtils.writeBlockPos(size));
         tag.putBoolean("built", built);
+        tag.putInt("repairs", repairs);
         ListTag ids = new ListTag();
         people.stream().sorted().forEach(id -> ids.add(StringTag.valueOf(id)));
         tag.put("people", ids);

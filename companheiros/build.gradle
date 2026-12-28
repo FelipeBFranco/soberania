@@ -101,7 +101,7 @@ configurations {
 
 dependencies {
     // GeckoLib is required; FTB Teams (with its two libraries) and Tensura are optional. The jars are the bridge's: see bridge/README.md.
-    compileOnly fileTree(dir: '../bridge/libs', include: ['geckolib-*.jar', 'ftb-teams-*.jar', 'ftb-library-*.jar', 'architectury-*.jar', 'tensura-neoforge-*.jar'])
+    compileOnly fileTree(dir: '../bridge/libs', include: ['geckolib-*.jar', 'ftb-teams-*.jar', 'ftb-library-*.jar', 'architectury-*.jar', 'tensura-neoforge-*.jar', 'tensura_guild-*.jar'])
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

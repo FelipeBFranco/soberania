@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["oficios_da_colonia:patrulha", "oficios_da_colonia:invasao"]
 tarefas = ["item minecolonies:banner_rally_guards"]
-premios = ["xp 75", "item minecraft:arrow 64", "trouxa"]
+premios = ["xp 150", "item minecolonies:scroll_guard_help 4", "sorteio reino_1"]
 
 [[q]]
 nome = "espolio"
@@ -36,7 +36,7 @@ texto = [
 depende = ["oficios_da_colonia:invasao"]
 tarefas = ["item minecolonies:ancienttome 3"]
 sem_receita = "invasores derrotados"
-premios = ["xp 75", "item minecraft:lapis_lazuli 32"]
+premios = ["xp 150", "item minecolonies:ancienttome 3"]
 
 [[q]]
 nome = "torres_do_quartel"
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["oficios_da_colonia:quartel"]
 tarefas = ["avanco minecolonies:military/build_barracks_tower | Construir uma Torre do Quartel"]
-premios = ["xp 100", "item minecraft:iron_block 4"]
+premios = ["xp 200", "item minecolonies:scroll_guard_help 6"]
 icone = "minecolonies:blockhutbarrackstower"
 
 [[q]]
@@ -65,7 +65,7 @@ texto = [
 ]
 depende = ["torres_do_quartel"]
 tarefas = ["avanco minecolonies:military/build_combat_academy | Construir a Academia de Combate"]
-premios = ["xp 150", "item minecraft:shield 4", "trouxa"]
+premios = ["xp 300", "item tensura:high_magisteel_ingot 6", "sorteio reino_2"]
 icone = "minecolonies:blockhutcombatacademy"
 
 [[q]]
@@ -80,7 +80,7 @@ texto = [
 ]
 depende = ["torres_do_quartel"]
 tarefas = ["avanco minecolonies:military/build_archery | Construir a Arquearia"]
-premios = ["xp 150", "item minecraft:arrow 128", "trouxa"]
+premios = ["xp 300", "item minecraft:spectral_arrow 64", "sorteio reino_2"]
 icone = "minecolonies:blockhutarchery"
 
 [[q]]
@@ -96,7 +96,7 @@ texto = [
 ]
 depende = ["academia", "arquearia"]
 tarefas = ["avanco minecolonies:military/build_all_barracks_towers | Quartel e quatro torres no máximo"]
-premios = ["xp 300", "item minecraft:diamond_block", "dadiva"]
+premios = ["xp 600", "item minecolonies:ancienttome 12", "sorteio reino_3"]
 icone = "minecolonies:blockhutbarracks"
 
 # ── Tranca ──
@@ -113,7 +113,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item securitycraft:universal_block_reinforcer_lvl1"]
-premios = ["xp 60", "item minecraft:stone_bricks 64"]
+premios = ["xp 120", "item securitycraft:universal_block_modifier"]
 
 [[q]]
 nome = "senha"
@@ -127,7 +127,7 @@ texto = [
 ]
 depende = ["reforcar"]
 tarefas = ["item securitycraft:keypad_door_item"]
-premios = ["xp 60", "item minecraft:iron_ingot 16"]
+premios = ["xp 120", "item securitycraft:keycard_reader"]
 
 [[q]]
 nome = "cameras"
@@ -141,7 +141,7 @@ texto = [
 ]
 depende = ["reforcar"]
 tarefas = ["item securitycraft:security_camera 2", "item securitycraft:camera_monitor"]
-premios = ["xp 75", "item minecraft:glass 32"]
+premios = ["xp 150", "item securitycraft:security_camera 3"]
 
 [[q]]
 nome = "sentinelas"
@@ -155,7 +155,7 @@ texto = [
 ]
 depende = ["cameras"]
 tarefas = ["item securitycraft:sentry"]
-premios = ["xp 100", "item minecraft:redstone_block 4", "trouxa"]
+premios = ["xp 200", "item securitycraft:sentry", "sorteio seguranca"]
 
 # ── Campo de força ──
 [[q]]
@@ -171,7 +171,7 @@ texto = [
 ]
 depende = ["era_2_ferro:energia"]
 tarefas = ["item mffs:coercion_deriver", "item mffs:fortron_capacitor"]
-premios = ["xp 100", "item minecraft:diamond 2"]
+premios = ["xp 200", "item mffs:blank_card 4"]
 
 [[q]]
 nome = "campo"
@@ -186,7 +186,7 @@ texto = [
 ]
 depende = ["fortron"]
 tarefas = ["item mffs:projector", "item mffs:sphere_mode", "item mffs:scale_module 4"]
-premios = ["xp 150", "item minecraft:diamond 4", "bolsa"]
+premios = ["xp 300", "item mffs:scale_module 8", "sorteio campo_de_forca"]
 
 [[q]]
 nome = "cracha"
@@ -200,7 +200,7 @@ texto = [
 ]
 depende = ["campo"]
 tarefas = ["item mffs:biometric_identifier", "item mffs:id_card"]
-premios = ["xp 100", "item minecraft:paper 32"]
+premios = ["xp 200", "item mffs:anti_spawn_module"]
 
 # ── Campanha ──
 [[q]]
@@ -216,7 +216,7 @@ texto = [
 ]
 depende = ["era1:nether", "oficios_da_colonia:invasao"]
 tarefas = ["avanco cataclysm:find_soul_black_smith | Encontrar a Forja das Almas"]
-premios = ["xp 100", "item minecraft:ender_pearl 4"]
+premios = ["xp 200", "item minecraft:netherite_scrap 4"]
 icone = "minecraft:soul_campfire"
 
 [[q]]
@@ -231,7 +231,7 @@ texto = [
 ]
 depende = ["forja_das_almas"]
 tarefas = ["avanco cataclysm:find_frosted_prison | Encontrar a Prisão do Gelo"]
-premios = ["xp 125", "item minecraft:golden_apple 2", "trouxa"]
+premios = ["xp 250", "item cataclysm:black_steel_ingot 8", "sorteio cataclysm_1"]
 icone = "minecraft:blue_ice"
 
 [[q]]
@@ -247,5 +247,5 @@ texto = [
 ]
 depende = ["prisao"]
 tarefas = ["avanco cataclysm:kill_ender_golem | Destruir um Golem do End"]
-premios = ["xp 200", "item minecraft:ender_pearl 16", "bolsa"]
+premios = ["xp 400", "item minecraft:netherite_ingot 2", "sorteio cataclysm_1"]
 icone = "minecraft:end_stone_bricks"

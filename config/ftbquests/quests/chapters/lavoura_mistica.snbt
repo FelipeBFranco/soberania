@@ -1,0 +1,649 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lavoura_mistica"
+	group: "0A000000000000E5"
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+	}
+	id: "5A00000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 15.37d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 6.58d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_antes_do_altar.png", order: 2, rotation: 0.0d, width: 3.33d, x: 1.73d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 15.37d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 3.27d, x: 5.36d, y: 6.58d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 3.27d, x: 5.36d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_altar.png", order: 2, rotation: 0.0d, width: 1.67d, x: 4.97d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 15.37d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.58d, x: 10.41d, y: 6.58d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.58d, x: 10.41d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_lida.png", order: 2, rotation: 0.0d, width: 1.33d, x: 8.03d, y: 0.36d }
+	]
+	order_index: 5
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"O &bInferium&r é a essência de baixo, a que todas as outras gastam. Vem do minério verde, debaixo da terra, e cai também de bicho e monstro."
+				""
+				"Junte um bocado antes de sonhar com plantação de diamante. O reino inteiro vai querer."
+				""
+				"&7Dica: semente de Inferium plantada dá Inferium. É o primeiro pé que vale a pena ter.&r"
+			]
+			id: "5A00000001001000"
+			rewards: [
+				{
+					id: "5A00000003001001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5A00000003001002"
+					item: { count: 64, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O esterco dos ricos"
+			tasks: [
+				{
+					count: 32L
+					id: "5A00000002001001"
+					item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+					type: "item"
+				}
+			]
+			title: "Inferium"
+			x: 1.78d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5A00000001001000"]
+			description: [
+				"A &bLasca de Prosperidade&r mora em minério azulado, na mesma terra do Inferium. Ela entra em toda semente e em toda máquina desta lavoura."
+				""
+				"Guarde num baú separado. Vai fazer falta quando você menos esperar."
+			]
+			id: "5A00000001002000"
+			rewards: [
+				{
+					id: "5A00000003002001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5A00000003002002"
+					item: { count: 48, id: "mysticalagriculture:inferium_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Prosperidade, infelizmente, vem em lascas"
+			tasks: [
+				{
+					count: 16L
+					id: "5A00000002002001"
+					item: { count: 1, id: "mysticalagriculture:prosperity_shard" }
+					type: "item"
+				}
+			]
+			title: "Lascas de Prosperidade"
+			x: 1.78d
+			y: 3.57d
+		}
+		{
+			dependencies: ["5A00000001002000"]
+			description: [
+				"Quatro lascas em volta de uma semente de trigo dão a &bBase de Semente Próspera&r. Sozinha ela não brota nada: espera alguém dizer o que ela vai ser."
+				""
+				"Quem diz é o altar. Deixe umas bases prontas."
+			]
+			id: "5A00000001003000"
+			rewards: [
+				{
+					id: "5A00000003003001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5A00000003003002"
+					item: { count: 24, id: "mysticalagriculture:prosperity_shard" }
+					type: "item"
+				}
+			]
+			subtitle: "Uma semente de trigo com ambição"
+			tasks: [
+				{
+					count: 4L
+					id: "5A00000002003001"
+					item: { count: 1, id: "mysticalagriculture:prosperity_seed_base" }
+					type: "item"
+				}
+			]
+			title: "Base de semente"
+			x: 1.03d
+			y: 5.17d
+		}
+		{
+			dependencies: ["5A00000001002000"]
+			description: [
+				"O &bCristal de Infusão&r sobe a essência de degrau: quatro de baixo com o cristal no meio viram uma de cima. Ele gasta com o uso, então não se apegue."
+				""
+				"A escada é Inferium, Prudentium, Tertium, Imperium e Supremium."
+			]
+			id: "5A00000001004000"
+			rewards: [
+				{
+					id: "5A00000003004001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5A00000003004002"
+					item: { count: 12, id: "mysticalagriculture:prudentium_essence" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro viram um. O contrário também"
+			tasks: [
+				{
+					id: "5A00000002004001"
+					item: { count: 1, id: "mysticalagriculture:infusion_crystal" }
+					type: "item"
+				}
+			]
+			title: "Cristal de Infusão"
+			x: 2.53d
+			y: 5.17d
+		}
+		{
+			dependencies: ["5A00000001003000" "5A00000001004000" "4000000001002000"]
+			description: [
+				"O &bAltar de Infusão&r leva um &6Coração do Reino&r e trabalha com oito &bPedestais&r em volta. Base de semente no altar, essência e material nos pedestais, um pulso de redstone, e nasce uma semente que dá ferro."
+				""
+				"Daqui em diante, cada missão desta página paga com uma &esemente sorteada&r entre todas as que existem no reino. Pode vir terra. Pode vir netherita. A sorte não lê currículo."
+			]
+			hide_dependency_lines: true
+			id: "5A00000001005000"
+			rewards: [
+				{
+					id: "5A00000003005001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003005002"
+					table_id: 8791026472634613760L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003005003"
+					table_id: 8791026472634744832L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Oito pedestais e uma ideia ruim que dá certo"
+			tasks: [
+				{
+					id: "5A00000002005001"
+					item: { count: 1, id: "mysticalagriculture:infusion_altar" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5A00000002005002"
+					item: { count: 1, id: "mysticalagriculture:infusion_pedestal" }
+					type: "item"
+				}
+			]
+			title: "&6O Altar de Infusão&r"
+			x: 5.36d
+			y: 1.72d
+		}
+		{
+			dependencies: ["5A00000001005000"]
+			description: [
+				"Faça uma &bSemente de Inferium&r e plante perto da água. Cada colheita devolve essência, e às vezes uma semente a mais."
+				""
+				"&7Dica: o fazendeiro da colônia não cuida destas. Aqui a enxada é sua, ou de uma máquina.&r"
+			]
+			id: "5A00000001006000"
+			rewards: [
+				{
+					id: "5A00000003006001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003006002"
+					table_id: 8791026472634548224L
+					type: "random"
+				}
+			]
+			subtitle: "Regue, espere, não conte para os vizinhos"
+			tasks: [
+				{
+					id: "5A00000002006001"
+					item: { count: 1, id: "mysticalagriculture:inferium_seeds" }
+					type: "item"
+				}
+			]
+			title: "Primeira semente"
+			x: 5.36d
+			y: 3.37d
+		}
+		{
+			dependencies: ["5A00000001006000"]
+			description: [
+				"Segundo degrau. O &bPrudentium&r abre as sementes de coisa útil: ferro mais adiante, mas já carvão, bicho e materiais de toda obra."
+				""
+				"Guarde a sobra. O próximo degrau custa quatro destas por uma."
+			]
+			id: "5A00000001007000"
+			rewards: [
+				{
+					id: "5A00000003007001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003007002"
+					table_id: 8791026472634548224L
+					type: "random"
+				}
+			]
+			subtitle: "Prudência em pó, que é a única que o reino tem"
+			tasks: [
+				{
+					count: 32L
+					id: "5A00000002007001"
+					item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+					type: "item"
+				}
+			]
+			title: "Prudentium"
+			x: 5.36d
+			y: 4.97d
+		}
+		{
+			dependencies: ["5A00000001007000"]
+			description: [
+				"Terceiro degrau. Com o &bTertium&r entram os metais do meio e boa parte do que as máquinas da Era II comem sem mastigar."
+				""
+				"Se a horta já não cabe no quintal, está indo bem."
+			]
+			id: "5A00000001008000"
+			rewards: [
+				{
+					id: "5A00000003008001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003008002"
+					table_id: 8791026472634548224L
+					type: "random"
+				}
+			]
+			subtitle: "Metade da escada, um terço do nome"
+			tasks: [
+				{
+					count: 32L
+					id: "5A00000002008001"
+					item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+					type: "item"
+				}
+			]
+			title: "Tertium"
+			x: 5.36d
+			y: 6.57d
+		}
+		{
+			dependencies: ["5A00000001008000"]
+			description: [
+				"Quarto degrau, e o maior de todos em variedade: quase um terço das sementes do reino pede &bImperium&r."
+				""
+				"A partir daqui o canteiro rende mais que a mina, e o mineiro começa a olhar torto para você."
+			]
+			id: "5A00000001009000"
+			rewards: [
+				{
+					id: "5A00000003009001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003009002"
+					table_id: 8791026472634613760L
+					type: "random"
+				}
+			]
+			subtitle: "Todo império começa num canteiro"
+			tasks: [
+				{
+					count: 32L
+					id: "5A00000002009001"
+					item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+					type: "item"
+				}
+			]
+			title: "Imperium"
+			x: 5.36d
+			y: 8.17d
+		}
+		{
+			dependencies: ["5A00000001009000"]
+			description: [
+				"Quinto degrau. &bSupremium&r é diamante, esmeralda, netherita e gente ainda mais cara crescendo em fileira."
+				""
+				"A semente deste prêmio é das altas: do quarto degrau para cima. O sorteio continua sorteio."
+			]
+			id: "5A0000000100A000"
+			rewards: [
+				{
+					id: "5A0000000300A001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300A002"
+					table_id: 8791026472634679296L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300A003"
+					table_id: 8791026472634744832L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "O topo, por enquanto"
+			tasks: [
+				{
+					count: 32L
+					id: "5A0000000200A001"
+					item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+					type: "item"
+				}
+			]
+			title: "&6Supremium&r"
+			x: 5.36d
+			y: 9.82d
+		}
+		{
+			dependencies: ["5A0000000100A000"]
+			description: [
+				"Acima do topo existe mais um andar, e só entra quem perdeu o juízo: o &bInsanium&r. É ele que planta estrela do Nether e ovo de dragão."
+				""
+				"Quatro Supremium por uma, com o cristal no meio. A terra dele também é própria."
+			]
+			id: "5A0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "5A0000000300B001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300B002"
+					table_id: 8791026472634679296L
+					type: "random"
+				}
+				{
+					existence: "MAX_EP"
+					id: "5A0000000300B003"
+					type: "tensura_ftb:existence_value"
+					value: 500
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "O nome avisa"
+			tasks: [
+				{
+					count: 8L
+					id: "5A0000000200B001"
+					item: { count: 1, id: "mysticalagradditions:insanium_essence" }
+					type: "item"
+				}
+			]
+			title: "Insanium"
+			x: 5.36d
+			y: 11.87d
+		}
+		{
+			dependencies: ["5A00000001006000"]
+			description: [
+				"O &bAdubo Místico&r faz crescer até o que o farelo de osso ignora. Serve para as sementes de essência, que farinha comum não acelera."
+				""
+				"Bom para o primeiro canteiro, enquanto as pedras de crescimento não ficam prontas."
+			]
+			hide_dependency_lines: true
+			id: "5A0000000100C000"
+			rewards: [
+				{
+					id: "5A0000000300C001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5A0000000300C002"
+					item: { count: 1, id: "mysticalagriculture:watering_can" }
+					type: "item"
+				}
+			]
+			subtitle: "Não pergunte do que é feito"
+			tasks: [
+				{
+					count: 8L
+					id: "5A0000000200C001"
+					item: { count: 1, id: "mysticalagriculture:mystical_fertilizer" }
+					type: "item"
+				}
+			]
+			title: "Adubo Místico"
+			x: 8.16d
+			y: 1.57d
+		}
+		{
+			dependencies: ["5A0000000100C000"]
+			description: [
+				"Enterre o &bAcelerador&r na coluna debaixo da terra arada. Cada um dá um empurrão na planta que está em cima, e eles se somam para baixo."
+				""
+				"&7Dica: os de essência mais alta alcançam mais longe. Comece com os verdes.&r"
+			]
+			id: "5A0000000100D000"
+			rewards: [
+				{
+					id: "5A0000000300D001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300D002"
+					table_id: 8791026472634744832L
+					type: "random"
+				}
+			]
+			subtitle: "Conversa com a planta por baixo"
+			tasks: [
+				{
+					count: 4L
+					id: "5A0000000200D001"
+					item: { count: 1, id: "mysticalagriculture:inferium_growth_accelerator" }
+					type: "item"
+				}
+			]
+			title: "Acelerador de crescimento"
+			x: 8.16d
+			y: 3.17d
+		}
+		{
+			dependencies: ["5A0000000100D000"]
+			description: [
+				"A &bColheitadeira&r passa pelo canteiro à frente dela, colhe e replanta sozinha. Precisa de combustível e de um lugar para jogar o que colheu."
+				""
+				"Ligue num cano e a lavoura passa a ser problema do armazém, não seu."
+			]
+			id: "5A0000000100E000"
+			rewards: [
+				{
+					id: "5A0000000300E001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300E002"
+					table_id: 8791026472634613760L
+					type: "random"
+				}
+			]
+			subtitle: "O fazendeiro agradece e pede as contas"
+			tasks: [
+				{
+					id: "5A0000000200E001"
+					item: { count: 1, id: "mysticalagriculture:harvester" }
+					type: "item"
+				}
+			]
+			title: "Colheitadeira"
+			x: 8.16d
+			y: 4.77d
+		}
+		{
+			dependencies: ["5A00000001006000"]
+			description: [
+				"Com a &bAdaga de Soulium&r na mão e &bJarros de Almas&r no bolso, o bicho morto deixa a alma no vidro. Jarro cheio vira semente de vaca, de blaze, de enderman."
+				""
+				"&7Dica: um jarro guarda alma de um bicho só. Leve vários.&r"
+			]
+			hide_dependency_lines: true
+			id: "5A0000000100F000"
+			rewards: [
+				{
+					id: "5A0000000300F001"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A0000000300F002"
+					table_id: 8791026472634548224L
+					type: "random"
+				}
+			]
+			subtitle: "Tampe bem"
+			tasks: [
+				{
+					id: "5A0000000200F001"
+					item: { count: 1, id: "mysticalagriculture:soulium_dagger" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5A0000000200F002"
+					item: { count: 1, id: "mysticalagriculture:soul_jar" }
+					type: "item"
+				}
+			]
+			title: "Jarro de Almas"
+			x: 9.66d
+			y: 1.57d
+		}
+		{
+			dependencies: ["5A00000001007000"]
+			description: [
+				"Na &bBancada de Ajuste&r você encaixa &bAumentos&r em armadura e ferramenta de essência: pressa, vida extra, enxergar no escuro, voar no fim da linha."
+				""
+				"O prêmio é um aumento, e quem escolhe é você."
+			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
+			id: "5A00000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "5A00000003010001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003010002"
+					table_id: 8791026472634810368L
+					type: "choice"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Costurar vento na bota"
+			tasks: [
+				{
+					id: "5A00000002010001"
+					item: { count: 1, id: "mysticalagriculture:tinkering_table" }
+					type: "item"
+				}
+			]
+			title: "Bancada de Aumentos"
+			x: 11.16d
+			y: 1.57d
+		}
+		{
+			dependencies: ["5A0000000100A000"]
+			description: [
+				"O &bAltar do Despertar&r acorda o que o outro só infundiu. Dele saem o Supremium Desperto e as sementes mais teimosas do reino."
+				""
+				"Além dos pedestais, ele pede quatro essências elementais. Monte longe do outro para os dois não se confundirem."
+			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
+			id: "5A00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "5A00000003011001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A00000003011002"
+					table_id: 8791026472634679296L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Algumas sementes têm sono pesado"
+			tasks: [
+				{
+					id: "5A00000002011001"
+					item: { count: 1, id: "mysticalagriculture:awakening_altar" }
+					type: "item"
+				}
+			]
+			title: "Altar do Despertar"
+			x: 12.66d
+			y: 1.57d
+		}
+	]
+	subtitle: [
+		"Mystical Agriculture: plante ferro, colha ferro. Quase toda missão aqui paga em semente sorteada."
+	]
+	title: "Lavoura mística — sementes"
+}

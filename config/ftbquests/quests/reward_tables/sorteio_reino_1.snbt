@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "minecolonies:supplychestdeployer"
+	}
+	id: "7A000000006B0000"
+	loot_size: 1
+	order_index: 116
+	rewards: [
+		{ id: "7A000000006B0001", item: { count: 3, id: "minecolonies:ancienttome" }, weight: 8.0f }
+		{ id: "7A000000006B0002", item: { count: 4, id: "minecolonies:scroll_area_tp" }, weight: 7.0f }
+		{ id: "7A000000006B0003", item: { count: 4, id: "minecolonies:scroll_buff" }, weight: 7.0f }
+		{ id: "7A000000006B0004", item: { count: 4, id: "minecolonies:scroll_guard_help" }, weight: 7.0f }
+		{ id: "7A000000006B0005", item: { count: 8, id: "minecraft:iron_block" }, weight: 8.0f }
+		{ id: "7A000000006B0006", item: { count: 256, id: "minecraft:stone_bricks" }, weight: 7.0f }
+		{ id: "7A000000006B0007", item: { count: 8, id: "minecolonies:blockminecoloniesrack" }, weight: 6.0f }
+		{ id: "7A000000006B0008", item: { count: 1, id: "minecolonies:assistanthammer_gold" }, weight: 5.0f }
+		{ id: "7A000000006B0009", item: { count: 2, id: "minecolonies:sifter_mesh_iron" }, weight: 4.0f }
+		{ id: "7A000000006B000A", item: { count: 25, id: "tensura:silver_coin" }, weight: 7.0f }
+		{ id: "7A000000006B000B", item: { count: 6, id: "tensura:high_potion" }, weight: 6.0f }
+		{ id: "7A000000006B000C", item: { count: 24, id: "minecolonies:steak_dinner" }, weight: 5.0f }
+	]
+	title: "Carroça de suprimentos"
+}

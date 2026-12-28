@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "minecraft:raw_iron_block"
+	}
+	id: "7A00000000270000"
+	loot_size: 1
+	order_index: 48
+	rewards: [
+		{ id: "7A00000000270001", item: { count: 4, id: "minecraft:diamond_block" }, weight: 8.0f }
+		{ id: "7A00000000270002", item: { count: 6, id: "minecraft:emerald_block" }, weight: 8.0f }
+		{ id: "7A00000000270003", item: { count: 6, id: "minecraft:netherite_scrap" }, weight: 6.0f }
+		{ id: "7A00000000270004", item: { count: 3, id: "minecraft:ancient_debris" }, weight: 5.0f }
+		{ id: "7A00000000270005", item: { count: 6, id: "mekanism:block_osmium" }, weight: 6.0f }
+		{ id: "7A00000000270006", item: { count: 16, id: "draconicevolution:draconium_dust" }, weight: 5.0f }
+		{ id: "7A00000000270007", item: { count: 12, id: "minecraft:raw_gold_block" }, weight: 7.0f }
+		{ id: "7A00000000270008", item: { count: 24, id: "minecraft:lapis_block" }, weight: 6.0f }
+		{ id: "7A00000000270009", item: { count: 48, id: "minecraft:redstone_block" }, weight: 6.0f }
+		{ id: "7A0000000027000A", item: { count: 1, id: "minecraft:netherite_block" }, weight: 1.0f }
+	]
+	title: "Caçamba cheia"
+}

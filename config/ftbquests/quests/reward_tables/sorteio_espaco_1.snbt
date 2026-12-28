@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "ad_astra:desh_ingot"
+	}
+	id: "7A000000002B0000"
+	loot_size: 1
+	order_index: 52
+	rewards: [
+		{ id: "7A000000002B0001", item: { count: 16, id: "ad_astra:desh_ingot" }, weight: 10.0f }
+		{ id: "7A000000002B0002", item: { count: 32, id: "ad_astra:steel_plate" }, weight: 9.0f }
+		{ id: "7A000000002B0003", item: { count: 12, id: "ad_astra:desh_plate" }, weight: 7.0f }
+		{ id: "7A000000002B0004", item: { count: 4, id: "ad_astra:rocket_fin" }, weight: 6.0f }
+		{ id: "7A000000002B0005", item: { count: 1, id: "ad_astra:desh_engine" }, weight: 4.0f }
+		{ id: "7A000000002B0006", item: { count: 2, id: "ad_astra:desh_tank" }, weight: 5.0f }
+		{ id: "7A000000002B0007", item: { count: 8, id: "ad_astra:etrium_ingot" }, weight: 5.0f }
+		{ id: "7A000000002B0008", item: { count: 2, id: "ad_astra_giselle_addon:oxygen_can" }, weight: 5.0f }
+		{ id: "7A000000002B0009", item: { count: 2, id: "ad_astra:oxygen_gear" }, weight: 4.0f }
+		{ id: "7A000000002B000A", item: { count: 1, id: "ad_astra:moon_globe" }, weight: 2.0f }
+		{ id: "7A000000002B000B", item: { count: 1, id: "ad_astra_giselle_addon:gravity_normalizer" }, weight: 2.0f }
+	]
+	title: "Caixa da NASA"
+}

@@ -1,6 +1,9 @@
 package io.github.felipebfranco.soberania.bridge;
 
 import com.mojang.logging.LogUtils;
+import io.github.felipebfranco.soberania.bridge.adaptability.Absorption;
+import io.github.felipebfranco.soberania.bridge.adaptability.AdaptabilityCommand;
+import io.github.felipebfranco.soberania.bridge.adaptability.Surroundings;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalCommand;
 import io.github.felipebfranco.soberania.bridge.capital.CapitalEvents;
 import io.github.felipebfranco.soberania.bridge.capital.barrier.BarrierCommand;
@@ -12,7 +15,12 @@ import io.github.felipebfranco.soberania.bridge.compat.ColonyLand;
 import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
+import io.github.felipebfranco.soberania.bridge.loot.ChestCleaner;
+import io.github.felipebfranco.soberania.bridge.dungeon.DungeonStrength;
+import io.github.felipebfranco.soberania.bridge.fate.FateCommand;
+import io.github.felipebfranco.soberania.bridge.fate.FateTome;
 import io.github.felipebfranco.soberania.bridge.mission.Mission;
+import io.github.felipebfranco.soberania.bridge.mission.MissionBoard;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
 import io.github.felipebfranco.soberania.bridge.nations.Caravans;
 import io.github.felipebfranco.soberania.bridge.nations.Contracts;
@@ -25,22 +33,38 @@ import io.github.felipebfranco.soberania.bridge.nations.WorldView;
 import io.github.felipebfranco.soberania.bridge.network.AdaptationPayload;
 import io.github.felipebfranco.soberania.bridge.network.BarrierAreaPayload;
 import io.github.felipebfranco.soberania.bridge.network.BarrierTouchPayload;
+import io.github.felipebfranco.soberania.bridge.network.CapitalSitePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialogueChoicePayload;
 import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
+import io.github.felipebfranco.soberania.bridge.network.GhostsPayload;
 import io.github.felipebfranco.soberania.bridge.network.GuildTasksPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRefusalPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionRequestPayload;
 import io.github.felipebfranco.soberania.bridge.network.LegionStatePayload;
+import io.github.felipebfranco.soberania.bridge.network.MissionBoardPayload;
+import io.github.felipebfranco.soberania.bridge.network.CrystalStepPayload;
+import io.github.felipebfranco.soberania.bridge.network.MetalEffectPayload;
+import io.github.felipebfranco.soberania.bridge.network.MetalPowerPayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
+import io.github.felipebfranco.soberania.bridge.network.ShopPayload;
+import io.github.felipebfranco.soberania.bridge.network.ShopTradePayload;
+import io.github.felipebfranco.soberania.bridge.network.SurroundingsPayload;
 import io.github.felipebfranco.soberania.bridge.network.VassalAppearancePayload;
 import io.github.felipebfranco.soberania.bridge.network.WaypointPayload;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinition;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDefinitions;
 import io.github.felipebfranco.soberania.bridge.npc.NpcDialogue;
 import io.github.felipebfranco.soberania.bridge.npc.Sayings;
+import io.github.felipebfranco.soberania.bridge.npc.shop.Shop;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowCommand;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowEvents;
+import io.github.felipebfranco.soberania.bridge.tiers.ArmorPowers;
+import io.github.felipebfranco.soberania.bridge.tiers.MagicLink;
+import io.github.felipebfranco.soberania.bridge.tiers.OreSeeding;
+import io.github.felipebfranco.soberania.bridge.tiers.TierContent;
+import io.github.felipebfranco.soberania.bridge.tiers.MiningPowers;
+import io.github.felipebfranco.soberania.bridge.tiers.SwordPowers;
 import io.github.felipebfranco.soberania.bridge.vassal.VassalEvents;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.IEventBus;
@@ -68,10 +92,12 @@ public final class SoberaniaBridge {
     public SoberaniaBridge(IEventBus modBus, ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, BridgeConfig.SPEC);
         SoberaniaContent.register(modBus);
+        TierContent.register(modBus);
         modBus.addListener(SoberaniaBridge::registerPayloads);
         ColonyLand.register();
         NeoForge.EVENT_BUS.register(VassalEvents.class);
         NeoForge.EVENT_BUS.register(Missions.class);
+        NeoForge.EVENT_BUS.register(MissionBoard.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
         NeoForge.EVENT_BUS.register(Sayings.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
@@ -85,12 +111,25 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(Caravans.class);
         NeoForge.EVENT_BUS.register(Contracts.class);
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
+        NeoForge.EVENT_BUS.register(DungeonStrength.class);
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
+        NeoForge.EVENT_BUS.register(ChestCleaner.class);
+        NeoForge.EVENT_BUS.register(FateCommand.class);
+        NeoForge.EVENT_BUS.register(FateTome.class);
+        NeoForge.EVENT_BUS.register(MiningPowers.class);
+        NeoForge.EVENT_BUS.register(SwordPowers.class);
+        NeoForge.EVENT_BUS.register(ArmorPowers.class);
+        MagicLink.register();
+        modBus.addListener(ArmorPowers::onConfig);
+        NeoForge.EVENT_BUS.register(OreSeeding.class);
         if (ModList.get().isLoaded("sophisticatedcore")) SophisticatedCompat.register();
         if (ModList.get().isLoaded(AdaptabilityWatch.MOD_ID)) {
             AdaptabilityWatch.register();
             Adaptation.register();
+            Surroundings.register();
+            Absorption.register();
+            AdaptabilityCommand.register();
         }
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::addReloadListeners);
         NeoForge.EVENT_BUS.addListener(SoberaniaBridge::onDatapackSync);
@@ -98,7 +137,9 @@ public final class SoberaniaBridge {
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("5");
+        PayloadRegistrar registrar = event.registrar("6");
+        registrar.playToClient(ShopPayload.TYPE, ShopPayload.STREAM_CODEC, ShopPayload::handleOnClient);
+        registrar.playToServer(ShopTradePayload.TYPE, ShopTradePayload.STREAM_CODEC, ShopTradePayload::handleOnServer);
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
         registrar.playToClient(DialoguePayload.TYPE, DialoguePayload.STREAM_CODEC, DialoguePayload::handleOnClient);
         registrar.playToClient(WaypointPayload.TYPE, WaypointPayload.STREAM_CODEC, WaypointPayload::handleOnClient);
@@ -111,12 +152,20 @@ public final class SoberaniaBridge {
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
+        registrar.playToClient(CapitalSitePayload.TYPE, CapitalSitePayload.STREAM_CODEC, CapitalSitePayload::handleOnClient);
+        registrar.playToClient(GhostsPayload.TYPE, GhostsPayload.STREAM_CODEC, GhostsPayload::handleOnClient);
+        registrar.playToClient(MissionBoardPayload.TYPE, MissionBoardPayload.STREAM_CODEC, MissionBoardPayload::handleOnClient);
+        registrar.playToClient(SurroundingsPayload.TYPE, SurroundingsPayload.STREAM_CODEC, SurroundingsPayload::handleOnClient);
+        registrar.playToClient(MetalPowerPayload.TYPE, MetalPowerPayload.STREAM_CODEC, MetalPowerPayload::handleOnClient);
+        registrar.playToClient(MetalEffectPayload.TYPE, MetalEffectPayload.STREAM_CODEC, MetalEffectPayload::handleOnClient);
+        registrar.playToServer(CrystalStepPayload.TYPE, CrystalStepPayload.STREAM_CODEC, CrystalStepPayload::handleOnServer);
         registrar.playToServer(LegionRequestPayload.TYPE, LegionRequestPayload.STREAM_CODEC, LegionRequestPayload::handleOnServer);
         registrar.playToServer(DialogueChoicePayload.TYPE, DialogueChoicePayload.STREAM_CODEC, DialogueChoicePayload::handleOnServer);
     }
 
     private static void addReloadListeners(AddReloadListenerEvent event) {
         event.addListener(new JsonDefinitions<>("npcs", NpcDefinition.CODEC, event.getRegistryAccess(), NpcDefinitions::replace));
+        event.addListener(new JsonDefinitions<>("shops", Shop.CODEC, event.getRegistryAccess(), Shop::replace));
         event.addListener(new JsonDefinitions<>("missions", Mission.Chain.CODEC, event.getRegistryAccess(), Missions::replace));
         event.addListener(new JsonDefinitions<>("cultures", NationRules.cultureCodec(), event.getRegistryAccess(), NationRules::replaceCultures));
         event.addListener(new JsonDefinitions<>("world_events", NationRules.eventCodec(), event.getRegistryAccess(), NationRules::replaceEvents));

@@ -183,6 +183,17 @@ def sheet(name, m, scale, cell=480):
     return grid(out, 4)
 
 
+def blows_sheet(m, cell=360):
+    """The bite and the own blow, moment by moment, and the faint."""
+    bare = BARE + ('cavaleiro',)
+    a = lambda n, f: {**m.pose('parado', 0), **m.pose(n, m.anims[n]['len'] * f)}
+    middle, w, h = frame_of(m, a('parado', 0), 70, 8, bare)
+    scale = cell * .4 / max(w, h)
+    look = lambda pose, yaw=70: shot(m, pose, yaw, 8, cell, bare, scale, middle)
+    return grid([look(a('ataque', f)) for f in (0, .3, .5, .75)] + [look(a('especial', f)) for f in (.15, .35, .55, .85)]
+                + [look(a('desmaiado', 0)), look(a('desmaiado', 0), 20), look(a('desmaiado', .5)), look(a('parado', 0))], 4)
+
+
 def boss_sheet(m, cell=520):
     """The rest, the warnings and the blows of the Okami of the temple, at the moments that matter."""
     hide, sun = BARE, BARE[:3]
@@ -235,6 +246,8 @@ def main(out, names):
         pose = {**m.pose('parado', 0), **(m.pose('disco', .7) if name == 'okami' else {})}
         row.append((shot(m, pose, 35, 12, cell), shot(m, pose, 35, 12, cell, scale=cell / 82 * scale)))
         save(os.path.join(out, name + '.png'), sheet(name, m, scale))
+        if 'especial' in m.anims:
+            save(os.path.join(out, name + '-golpes.png'), blows_sheet(m))
         if name == 'okami':
             save(os.path.join(out, 'okami-chefe.png'), boss_sheet(m))
         print(name, flush=True)

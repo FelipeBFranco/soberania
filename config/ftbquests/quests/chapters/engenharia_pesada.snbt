@@ -44,11 +44,11 @@
 				{
 					id: "4300000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4300000003001002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 32, id: "immersiveengineering:treated_wood_horizontal" }
 					type: "item"
 				}
 			]
@@ -86,11 +86,11 @@
 				{
 					id: "4300000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003002002"
-					item: { count: 8, id: "minecraft:coal_block" }
+					item: { count: 4, id: "immersiveengineering:coke" }
 					type: "item"
 				}
 			]
@@ -120,11 +120,11 @@
 				{
 					id: "4300000003003001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4300000003003002"
-					item: { count: 64, id: "minecraft:oak_planks" }
+					item: { count: 8, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 			]
@@ -158,17 +158,17 @@
 				{
 					id: "4300000003004001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4300000003004002"
-					item: { count: 32, id: "minecraft:nether_brick" }
+					item: { count: 16, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628453376L
 					type: "random"
 				}
 			]
@@ -204,17 +204,17 @@
 				{
 					id: "4300000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4300000003005002"
-					item: { count: 16, id: "minecraft:paper" }
+					item: { count: 6, id: "immersiveengineering:component_iron" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628453376L
 					type: "random"
 				}
 			]
@@ -254,11 +254,11 @@
 				{
 					id: "4300000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003006002"
-					item: { count: 16, id: "minecraft:white_wool" }
+					item: { count: 4, id: "immersiveengineering:windmill_blade" }
 					type: "item"
 				}
 			]
@@ -298,11 +298,11 @@
 				{
 					id: "4300000003007001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003007002"
-					item: { count: 8, id: "immersiveengineering:connector_lv" }
+					item: { count: 8, id: "immersiveengineering:wirecoil_electrum" }
 					type: "item"
 				}
 			]
@@ -336,11 +336,11 @@
 				{
 					id: "4300000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4300000003008002"
-					item: { count: 16, id: "minecraft:string" }
+					item: { count: 1, id: "immersiveengineering:toolupgrade_skyhook_insulation" }
 					type: "item"
 				}
 			]
@@ -375,17 +375,17 @@
 				{
 					id: "4300000003009001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4300000003009002"
-					item: { count: 64, id: "minecraft:wheat_seeds" }
+					item: { count: 6, id: "immersiveengineering:coil_mv" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628518912L
 					type: "random"
 				}
 			]
@@ -428,17 +428,17 @@
 				{
 					id: "430000000300A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "430000000300A002"
-					item: { count: 16, id: "immersiveengineering:conveyor_basic" }
+					item: { count: 1, id: "immersiveengineering:mold_gear" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "430000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628453376L
 					type: "random"
 				}
 			]
@@ -476,17 +476,17 @@
 				{
 					id: "430000000300B001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "430000000300B002"
-					item: { count: 4, id: "minecraft:raw_iron_block" }
+					item: { count: 6, id: "immersiveengineering:coil_lv" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "430000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628453376L
 					type: "random"
 				}
 			]
@@ -519,11 +519,11 @@
 				{
 					id: "430000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "430000000300C002"
-					item: { count: 32, id: "minecraft:bone_meal" }
+					item: { count: 1, id: "immersiveengineering:cloche" }
 					type: "item"
 				}
 			]
@@ -555,17 +555,17 @@
 				{
 					id: "430000000300D001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "430000000300D002"
-					item: { count: 2, id: "mekanism:block_steel" }
+					item: { count: 3, id: "immersiveengineering:graphite_electrode" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "430000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628518912L
 					type: "random"
 				}
 			]
@@ -598,17 +598,17 @@
 				{
 					id: "430000000300E001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "430000000300E002"
-					item: { count: 8, id: "minecraft:diamond" }
+					item: { count: 16, id: "immersiveengineering:heavy_engineering" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "430000000300E003"
-					table_id: 720575940379279604L
+					table_id: 8791026472628518912L
 					type: "random"
 				}
 			]
@@ -648,11 +648,11 @@
 				{
 					id: "430000000300F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "430000000300F002"
-					item: { count: 2, id: "minecraft:iron_block" }
+					item: { count: 1, id: "immersiveengineering:drillhead_steel" }
 					type: "item"
 				}
 			]
@@ -690,11 +690,11 @@
 				{
 					id: "4300000003010001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4300000003010002"
-					item: { count: 16, id: "minecraft:gunpowder" }
+					item: { count: 32, id: "immersiveengineering:bullet_casull" }
 					type: "item"
 				}
 			]
@@ -728,17 +728,17 @@
 				{
 					id: "4300000003011001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4300000003011002"
-					item: { count: 32, id: "minecraft:gunpowder" }
+					item: { count: 32, id: "immersiveengineering:bullet_armor_piercing" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003011003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628584448L
 					type: "random"
 				}
 			]
@@ -770,11 +770,11 @@
 				{
 					id: "4300000003012001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4300000003012002"
-					item: { count: 16, id: "mekanism:ingot_steel" }
+					item: { count: 1, id: "immersiveengineering:toolupgrade_railgun_capacitors" }
 					type: "item"
 				}
 			]
@@ -805,11 +805,11 @@
 				{
 					id: "4300000003013001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003013002"
-					item: { count: 32, id: "minecraft:rail" }
+					item: { count: 32, id: "railcraft:standard_rail" }
 					type: "item"
 				}
 			]
@@ -848,11 +848,11 @@
 				{
 					id: "4300000003014001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003014002"
-					item: { count: 2, id: "railcraft:cargo_minecart" }
+					item: { count: 4, id: "railcraft:coupler_track_kit" }
 					type: "item"
 				}
 			]
@@ -887,17 +887,17 @@
 				{
 					id: "4300000003015001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4300000003015002"
-					item: { count: 16, id: "minecraft:coal_block" }
+					item: { count: 2, id: "railcraft:throttle_track_kit" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003015003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628649984L
 					type: "random"
 				}
 			]
@@ -927,11 +927,11 @@
 				{
 					id: "4300000003016001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4300000003016002"
-					item: { count: 4, id: "minecraft:hopper" }
+					item: { count: 4, id: "railcraft:locking_track_kit" }
 					type: "item"
 				}
 			]
@@ -966,17 +966,17 @@
 				{
 					id: "4300000003017001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4300000003017002"
-					item: { count: 8, id: "minecraft:tnt" }
+					item: { count: 1, id: "railcraft:diamond_tunnel_bore_head" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4300000003017003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628649984L
 					type: "random"
 				}
 			]
@@ -1013,12 +1013,13 @@
 				{
 					id: "4300000003018001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4300000003018002"
-					item: { count: 16, id: "minecraft:powered_rail" }
-					type: "item"
+					table_id: 8791026472628649984L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1049,11 +1050,11 @@
 				{
 					id: "4300000003019001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4300000003019002"
-					item: { count: 32, id: "minecraft:rail" }
+					item: { count: 4, id: "stevescarts:component_simple_pcb" }
 					type: "item"
 				}
 			]
@@ -1093,17 +1094,17 @@
 				{
 					id: "430000000301A001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "430000000301A002"
-					item: { count: 64, id: "minecraft:rail" }
+					item: { count: 4, id: "stevescarts:component_reinforced_metal" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "430000000301A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628715520L
 					type: "random"
 				}
 			]
@@ -1143,12 +1144,13 @@
 				{
 					id: "430000000301B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "430000000301B002"
-					item: { count: 32, id: "minecraft:wheat_seeds" }
-					type: "item"
+					table_id: 8791026472628715520L
+					type: "random"
 				}
 			]
 			shape: "diamond"

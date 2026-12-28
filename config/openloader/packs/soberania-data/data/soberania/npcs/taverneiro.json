@@ -1,6 +1,7 @@
 {
   "name": "Dona Firmina",
   "skin": "taverneiro",
+  "slim": true,
   "hand": {
     "id": "minecraft:honey_bottle",
     "count": 1
@@ -44,57 +45,5 @@
         }
       ]
     }
-  },
-  "trades": [
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 3
-      },
-      "result": {
-        "id": "minecraft:mushroom_stew",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 4
-      },
-      "result": {
-        "id": "minecraft:rabbit_stew",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 2
-      },
-      "result": {
-        "id": "minecraft:honey_bottle",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 2
-      },
-      "result": {
-        "id": "minecraft:baked_potato",
-        "count": 4
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 1
-      },
-      "result": {
-        "id": "minecraft:cookie",
-        "count": 4
-      }
-    }
-  ]
+  }
 }

@@ -12,6 +12,7 @@ import io.github.felipebfranco.soberania.companheiros.temple.SunAltar;
 import io.github.felipebfranco.soberania.companheiros.temple.SunAltarEntity;
 import io.github.felipebfranco.soberania.companheiros.temple.SunOrb;
 import io.github.felipebfranco.soberania.companheiros.temple.SunPact;
+import io.github.felipebfranco.soberania.companheiros.wild.Meetings;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
@@ -153,7 +154,8 @@ public final class CompanionContent {
             long chunk = (pos.getX() >> 4) * 341873128712L + (pos.getZ() >> 4) * 132897987541L + species.ordinal() * 7919L;
             if (RandomSource.create(chunk).nextInt(oneIn) != 0) return false;
         }
-        return Animal.checkAnimalSpawnRules(type, level, reason, pos, random);
+        // The game only takes grass; half of their homes are stone, sand and snow.
+        return level.getBlockState(pos.below()).is(Meetings.GROUND) && (MobSpawnType.ignoresLightRequirements(reason) || level.getRawBrightness(pos, 0) > 8);
     }
 
     private static void onCreativeTab(BuildCreativeModeTabContentsEvent event) {

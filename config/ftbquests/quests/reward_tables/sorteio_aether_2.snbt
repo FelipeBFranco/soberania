@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "aether:life_shard"
+	}
+	id: "7A00000000570000"
+	loot_size: 1
+	order_index: 96
+	rewards: [
+		{ id: "7A00000000570001", item: { count: 1, id: "aether:life_shard" }, weight: 8.0f }
+		{ id: "7A00000000570002", item: { count: 8, id: "aether:enchanted_gravitite" }, weight: 9.0f }
+		{ id: "7A00000000570003", item: { count: 5, id: "aether:victory_medal" }, weight: 5.0f }
+		{ id: "7A00000000570004", item: { count: 1, id: "aether:golden_feather" }, weight: 5.0f }
+		{ id: "7A00000000570005", item: { count: 1, id: "aether:regeneration_stone" }, weight: 4.0f }
+		{ id: "7A00000000570006", item: { count: 1, id: "aether:iron_bubble" }, weight: 4.0f }
+		{ id: "7A00000000570007", item: { count: 1, id: "aether:invisibility_cloak" }, weight: 1.0f }
+		{ id: "7A00000000570008", item: { count: 1, id: "aether:phoenix_bow" }, weight: 2.0f }
+		{ id: "7A00000000570009", item: { count: 1, id: "aether:valkyrie_lance" }, weight: 3.0f }
+		{ id: "7A0000000057000A", item: { count: 1, id: "aether:swet_cape" }, weight: 3.0f }
+		{ id: "7A0000000057000B", item: { count: 16, id: "aether:lightning_knife" }, weight: 4.0f }
+		{ id: "7A0000000057000C", item: { count: 1, id: "aether:agility_cape" }, weight: 3.0f }
+	]
+	title: "Baú do Sol"
+}

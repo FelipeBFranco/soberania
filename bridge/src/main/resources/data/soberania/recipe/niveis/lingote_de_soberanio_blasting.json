@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "soberania:soberanio_bruto"
+    },
+    {
+      "item": "soberania:minerio_de_soberanio"
+    }
+  ],
+  "result": {
+    "id": "soberania:lingote_de_soberanio"
+  },
+  "experience": 7,
+  "cookingtime": 200
+}

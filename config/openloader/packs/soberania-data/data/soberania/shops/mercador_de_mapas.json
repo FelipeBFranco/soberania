@@ -1,0 +1,33 @@
+{
+  "sells": [
+    {"item": {"id": "minecraft:map", "count": 1}, "price": 5, "quota": 16, "group": "Para achar o caminho"},
+    {"item": {"id": "minecraft:compass", "count": 1}, "price": 14, "quota": 16, "group": "Para achar o caminho"},
+    {"item": {"id": "minecraft:clock", "count": 1}, "price": 33, "quota": 8, "group": "Para achar o caminho"},
+    {"item": {"id": "minecraft:spyglass", "count": 1}, "price": 4, "quota": 16, "group": "Para achar o caminho"},
+    {"item": {"id": "naturescompass:naturescompass", "count": 1}, "price": 16, "quota": 8, "group": "Para achar o caminho"},
+    {"item": {"id": "explorerscompass:explorerscompass", "count": 1}, "price": 26, "quota": 8, "group": "Para achar o caminho"},
+    {"item": {"id": "minecraft:recovery_compass", "count": 1}, "price": 392, "quota": 2, "group": "Para achar o caminho"},
+    {"item": {"id": "ae2:meteorite_compass", "count": 1}, "price": 15, "quota": 16, "group": "Para achar o caminho"},
+    {"item": {"id": "waystones:return_scroll", "count": 1}, "price": 9, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:bound_scroll", "count": 1}, "price": 8, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:warp_scroll", "count": 1}, "price": 12, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:warp_dust", "count": 4}, "price": 6, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:attuned_shard", "count": 1}, "price": 38, "quota": 8, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:warp_stone", "count": 1}, "price": 45, "quota": 8, "group": "Para voltar para casa"},
+    {"item": {"id": "waystones:waystone", "count": 1}, "price": 52, "quota": 8, "group": "Para voltar para casa"},
+    {"item": {"id": "ars_nouveau:warp_scroll", "count": 1}, "price": 15, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "ars_nouveau:stable_warp_scroll", "count": 1}, "price": 45, "quota": 8, "group": "Para voltar para casa"},
+    {"item": {"id": "tempad:tempad", "count": 1}, "price": 90, "quota": 4, "group": "Para voltar para casa"},
+    {"item": {"id": "minecraft:ender_pearl", "count": 1}, "price": 5, "quota": 16, "group": "Para voltar para casa"},
+    {"item": {"id": "minecraft:lead", "count": 4}, "price": 6, "quota": 16, "group": "Para o caminho"},
+    {"item": {"id": "minecraft:saddle", "count": 1}, "price": 20, "quota": 8, "group": "Para o caminho"},
+    {"item": {"id": "comforts:sleeping_bag_red", "count": 2}, "price": 5, "quota": 16, "group": "Para o caminho"},
+    {"item": {"id": "minecraft:goat_horn", "count": 1}, "price": 12, "quota": 16, "group": "Para o caminho"},
+    {"item": {"id": "tensura:bat_glider", "count": 1}, "price": 68, "quota": 4, "group": "Para o caminho"},
+    {"item": {"id": "minecraft:elytra", "count": 1}, "price": 1050, "quota": 1, "group": "Para o caminho"},
+    {"item": {"id": "torchmaster:megatorch", "count": 1}, "price": 206, "quota": 4, "group": "Para o caminho"},
+    {"item": {"id": "occultism:satchel", "count": 1}, "price": 120, "quota": 4, "group": "Para o caminho"},
+    {"item": {"id": "gravestone:gravestone", "count": 32}, "price": 6, "quota": 16, "group": "Para o caminho"},
+    {"item": {"id": "twilightforest:ore_magnet", "count": 1}, "price": 162, "quota": 4, "group": "Para o caminho"}
+  ]
+}

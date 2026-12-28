@@ -35,11 +35,11 @@
 				{
 					id: "4C00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4C00000003001002"
-					item: { count: 4, id: "minecraft:candle" }
+					item: { count: 12, id: "hexerei:sage_seed" }
 					type: "item"
 				}
 			]
@@ -77,11 +77,11 @@
 				{
 					id: "4C00000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4C00000003002002"
-					item: { count: 8, id: "minecraft:lily_pad" }
+					item: { count: 6, id: "hexerei:selenite_shard" }
 					type: "item"
 				}
 			]
@@ -118,16 +118,16 @@
 				{
 					id: "4C00000003003001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C00000003003002"
-					item: { count: 1, id: "minecraft:water_bucket" }
+					item: { count: 8, id: "hexerei:infused_fabric" }
 					type: "item"
 				}
 				{
 					id: "4C00000003003003"
-					item: { count: 4, id: "minecraft:magma_block" }
+					item: { count: 6, id: "hexerei:tallow_bottle" }
 					type: "item"
 				}
 			]
@@ -159,17 +159,17 @@
 				{
 					id: "4C00000003004001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4C00000003004002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 4, id: "hexerei:dried_sage_bundle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C00000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631730176L
 					type: "random"
 				}
 			]
@@ -204,16 +204,16 @@
 				{
 					id: "4C00000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C00000003005002"
-					item: { count: 4, id: "minecraft:melon_seeds" }
+					item: { count: 1, id: "hexerei:crow_flute" }
 					type: "item"
 				}
 				{
 					id: "4C00000003005003"
-					item: { count: 4, id: "minecraft:pumpkin_seeds" }
+					item: { count: 16, id: "hexerei:seed_mixture" }
 					type: "item"
 				}
 			]
@@ -249,11 +249,11 @@
 				{
 					id: "4C00000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4C00000003006002"
-					item: { count: 4, id: "minecraft:glass_bottle" }
+					item: { count: 4, id: "hexerei:blood_bottle" }
 					type: "item"
 				}
 			]
@@ -288,17 +288,17 @@
 				{
 					id: "4C00000003007001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4C00000003007002"
-					item: { count: 4, id: "minecraft:hay_block" }
+					item: { count: 1, id: "hexerei:herb_enhanced_broom_brush" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C00000003007003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631730176L
 					type: "random"
 				}
 			]
@@ -336,11 +336,11 @@
 				{
 					id: "4C00000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C00000003008002"
-					item: { count: 16, id: "minecraft:leather" }
+					item: { count: 1, id: "hexerei:medium_satchel" }
 					type: "item"
 				}
 			]
@@ -373,11 +373,11 @@
 				{
 					id: "4C00000003009001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4C00000003009002"
-					item: { count: 32, id: "minecraft:gold_nugget" }
+					item: { count: 2, id: "naturesaura:ancient_sapling" }
 					type: "item"
 				}
 			]
@@ -410,11 +410,11 @@
 				{
 					id: "4C0000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4C0000000300A002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 12, id: "naturesaura:infused_iron" }
 					type: "item"
 				}
 			]
@@ -451,11 +451,11 @@
 				{
 					id: "4C0000000300B001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4C0000000300B002"
-					item: { count: 8, id: "minecraft:oak_sapling" }
+					item: { count: 1, id: "naturesaura:eye_improved" }
 					type: "item"
 				}
 			]
@@ -485,11 +485,11 @@
 				{
 					id: "4C0000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C0000000300C002"
-					item: { count: 8, id: "minecraft:apple" }
+					item: { count: 2, id: "naturesaura:token_fear" }
 					type: "item"
 				}
 			]
@@ -519,17 +519,17 @@
 				{
 					id: "4C0000000300D001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4C0000000300D002"
-					item: { count: 32, id: "minecraft:iron_ingot" }
+					item: { count: 16, id: "naturesaura:infused_iron" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C0000000300D003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631795712L
 					type: "random"
 				}
 			]
@@ -567,17 +567,18 @@
 				{
 					id: "4C0000000300E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C0000000300E002"
-					item: { count: 8, id: "minecraft:dandelion" }
+					item: { count: 4, id: "naturesaura:aura_bloom" }
 					type: "item"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4C0000000300E003"
-					item: { count: 8, id: "minecraft:poppy" }
-					type: "item"
+					table_id: 8791026472631795712L
+					type: "random"
 				}
 			]
 			subtitle: "Reflorestamento obrigatório"
@@ -607,11 +608,11 @@
 				{
 					id: "4C0000000300F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4C0000000300F002"
-					item: { count: 32, id: "minecraft:stone" }
+					item: { count: 4, id: "naturesaura:calling_spirit" }
 					type: "item"
 				}
 			]
@@ -643,17 +644,17 @@
 				{
 					id: "4C00000003010001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4C00000003010002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 6, id: "naturesaura:sky_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C00000003010003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631795712L
 					type: "random"
 				}
 			]
@@ -689,11 +690,11 @@
 				{
 					id: "4C00000003011001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4C00000003011002"
-					item: { count: 16, id: "minecraft:wheat_seeds" }
+					item: { count: 12, id: "rootsclassic:old_root" }
 					type: "item"
 				}
 			]
@@ -727,11 +728,11 @@
 				{
 					id: "4C00000003012001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4C00000003012002"
-					item: { count: 4, id: "minecraft:sunflower" }
+					item: { count: 12, id: "rootsclassic:spell_powder" }
 					type: "item"
 				}
 			]
@@ -771,16 +772,16 @@
 				{
 					id: "4C00000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4C00000003013002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 2, id: "rootsclassic:runic_focus" }
 					type: "item"
 				}
 				{
 					id: "4C00000003013003"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 16, id: "rootsclassic:growth_powder" }
 					type: "item"
 				}
 			]
@@ -819,17 +820,17 @@
 				{
 					id: "4C00000003014001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4C00000003014002"
-					item: { count: 2, id: "minecraft:lapis_block" }
+					item: { count: 1, id: "rootsclassic:charged_runic_focus" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4C00000003014003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631861248L
 					type: "random"
 				}
 			]

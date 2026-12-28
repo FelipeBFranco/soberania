@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "soberania:velarita_bruta"
+    },
+    {
+      "item": "soberania:minerio_de_velarita"
+    }
+  ],
+  "result": {
+    "id": "soberania:lingote_de_velarita"
+  },
+  "experience": 5,
+  "cookingtime": 400
+}

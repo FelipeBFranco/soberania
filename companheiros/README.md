@@ -7,12 +7,12 @@ Autores, licenças e mudanças em [CREDITOS.md](CREDITOS.md). Os sons são os do
 ## Os bichos
 | id | Nome | Papel | Come |
 |---|---|---|---|
-| `lycanroc` | Lycanroc na forma do dia, lobo de juba branca | montaria que salta mais | carne e osso |
-| `arcanine` | Arcanine, mastim laranja de pelo farto | montaria mais resistente | carne e osso |
-| `ninetales` | Ninetales, raposa dourada de nove caudas | montaria mais rápida | carne e osso |
-| `espeon` | Espeon, gata lilás com uma gema na testa | companhia | peixe |
-| `umbreon` | Umbreon, raposa preta de anéis que brilham | companhia | carne e osso |
-| `litten` | Litten, gatinha preta e vermelha | companhia | peixe |
+| `lycanroc` | Lycanroc na forma do dia, lobo de juba branca | montaria que salta mais; ergue pedras do chão | carne e osso |
+| `arcanine` | Arcanine, mastim laranja de pelo farto | montaria mais resistente; sopra fogo em cone | carne e osso |
+| `ninetales` | Ninetales, raposa dourada de nove caudas | montaria mais rápida; nove chamas azuis | carne e osso |
+| `espeon` | Espeon, gata lilás com uma gema na testa | companhia; raio psíquico que ignora armadura | peixe |
+| `umbreon` | Umbreon, raposa preta de anéis que brilham | companhia; luar que fere em volta e cura o dono | carne e osso |
+| `litten` | Litten, gatinha preta e vermelha | companhia; cospe brasa | peixe |
 | `okami` | Okami, lobo branco com um disco de fogo nas costas | guardião; vem do chefe do templo | carne e osso, só para curar |
 
 Os nomes vistos no jogo são os originais, iguais em todas as línguas: ficam em `NAMES`, no `arte/gerar.py`, que grava os arquivos de idioma.
@@ -20,14 +20,30 @@ Os nomes vistos no jogo são os originais, iguais em todas as línguas: ficam em
 ## Como funciona
 - **Domar, curar, criar**: a comida doma por sorte, cura e gera filhote. O Okami é a exceção: ver o templo, abaixo. Clique do dono senta e levanta. Corante pinta a coleira.
 - **Montarias**: levam sela. Selada, o clique monta e agachar com clique senta; tesoura tira a sela.
-- **Guardião**: o disco solta espadas em quem ataca o dono e abre um escudo no golpe, com recarga. Poupa o dono, os bichos dele e
-  o time do FTB Teams, que é opcional. As espadas e o escudo são entidades, por isso todos em volta veem.
-- **Nascimento**: biomas em `tags/worldgen/biome/nasce`, peso em `neoforge/biome_modifier`, raridade em `config/soberania_companheiros-common.toml`.
-  Em cada chunk novo o jogo tenta em média 1 grupo de animais a cada 9 chunks e sorteia a espécie pelo peso: os nossos têm 2 num total perto de 50.
-  Disso, só um em N chunks aceita o bicho. Montarias, N = 8: um grupo a cada ~1.800 chunks do bioma. Pequenos, N = 4: um a cada ~900.
-  Os outros mods que põem animais no bioma deixam os nossos ainda mais raros. O Okami não nasce solto.
-- **Comando** (nível 2): `/companheiros ver <bichos>`, `/companheiros ataque <guardião> [alvo]`, `/companheiros escudo <guardião> [protegido]`.
-- **NBT** para testes: `Owner`, `Sitting`, `Age` (do jogo), `Selado`, `CorDaColeira`, `RecargaDasEspadas`, `RecargaDoEscudo`.
+- **Domado é forte** (`Species.Might`, com vida, mordida e golpe de cada um na config, em `domados`): ao ser domado, ou ao carregar de um mundo antigo,
+  recebe os atributos novos, com a mesma fração de vida que tinha. Solto, tem pouca vida e só foge.
+- **Luta** (`Companion`): vai atrás de quem fere o dono, de quem o dono fere, de quem o fere e de quem mira o dono a até 12 blocos. Sentado, não luta.
+  Montado, não larga o rumo do dono, mas morde quem está ao alcance e solta o golpe próprio. Desiste a 32 blocos do dono.
+- **Golpe próprio** (`Strike`): um por bicho, com recarga, tipo de dano (`damage_type/companheiro_*`) e pose. Pega só o alvo e quem é inimigo em volta.
+- **Quem ele nunca ataca** (`Allies`): aldeões, colonos e o povo da capital (etiqueta `poupados`), o dono, o time do FTB Teams e aliados, o grupo da
+  guilda, e tudo o que é deles: bichos, súditos e invocações do Tensura, sombras do Domador. Os jogadores que o dono não pode ferir também.
+  Golpe perdido do lado do dono não o fere; para ferir de propósito, o dono bate agachado.
+- **Desmaio**: sem vida, cai por 2 minutos e se levanta com 40% dela. Ninguém o ataca caído. Só o vazio, um comando ou o dono agachado o matam.
+- **Cura**: 2% da vida por segundo depois de 10 s sem luta; comida cura pelo menos 15%.
+- **Cresce** com o Tensura: matar dá EP a ele, como a qualquer criatura do pack, e cada vez que o EP dobra ele ganha 10% de vida, mordida e golpe, até o dobro.
+  Matar um deles não dá EP (`tensura:ep_drop_excluded`), para ninguém os criar para isso.
+- **Guardião**: tudo o que está acima, e o disco solta espadas e abre um escudo no golpe contra o dono, com recarga. As espadas e o escudo são
+  entidades, por isso todos em volta veem.
+- **Encontros** (`wild/Meetings.java`, `[encontros]` na config): é daqui que vem quase todo achado. O jogo só cria animais quando a terra nasce, ou com
+  menos de dez deles por jogador em volta, o que num pack com dezenas de animais não acontece. Então cada jogador tem um relógio que só anda enquanto ele
+  explora a superfície do mundo comum; entre 15 e 30 minutos depois, o primeiro bioma de algum deles traz um, 34 a 62 blocos adiante, que chama uma vez.
+  Vale em terra já explorada. Não vem outro se há um solto a 112 blocos; quem anda junto divide o encontro.
+- **Nascimento com o terreno**: biomas em `tags/worldgen/biome/nasce`, peso 2 em `neoforge/biome_modifier`, raridade na config. Os animais do pack somam
+  perto de 110 de peso por bioma: montarias (N = 8) dão um grupo a cada ~4.000 chunks do bioma, pequenos (N = 4) um a cada ~2.000. É só um extra.
+  O Okami não nasce solto.
+- **Comando** (nível 2): `/companheiros ver <bichos>`, `/companheiros ataque <guardião> [alvo]`, `/companheiros escudo <guardião> [protegido]`,
+  `golpe <bicho> <alvo>`, `atacaria <bicho> <alvo>`, `desmaiar <bicho>`, `encontro <jogador> [agora]`, `moradas`.
+- **NBT** para testes: `Owner`, `Sitting`, `Age` (do jogo), `Selado`, `CorDaColeira`, `Forte`, `Desmaio`, `RecargaDoGolpe`, `RecargaDasEspadas`, `RecargaDoEscudo`.
 
 ## O templo do Okami
 O altar (`altar_do_sol`) manda em tudo: cria o Okami que dorme ao lado dele, acorda-o ao toque, guarda quem venceu e quando pode lutar de novo.

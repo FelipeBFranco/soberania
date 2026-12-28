@@ -3,7 +3,6 @@
   "abilities": [
     "tensura:flame_attack_nullification",
     "tensura:heat_nullification",
-    "tensura:physical_attack_resistance",
     "tensura:pierce_resistance",
     "tensura:abnormal_condition_nullification"
   ],

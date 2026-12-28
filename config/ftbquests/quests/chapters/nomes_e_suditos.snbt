@@ -40,11 +40,11 @@
 				{
 					id: "3100000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3100000003001002"
-					item: { count: 2, id: "minecraft:lead" }
+					item: { count: 4, id: "tensura:low_potion" }
 					type: "item"
 				}
 			]
@@ -79,11 +79,11 @@
 				{
 					id: "3100000003002001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3100000003002002"
-					item: { count: 1, id: "tensura:medium_quality_magic_crystal" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -111,11 +111,11 @@
 				{
 					id: "3100000003003001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "3100000003003002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 1, id: "tensura:monster_saddle" }
 					type: "item"
 				}
 			]
@@ -147,11 +147,11 @@
 				{
 					id: "3100000003004001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "3100000003004002"
-					item: { count: 8, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 20, id: "tensura:slime_chunk" }
 					type: "item"
 				}
 			]
@@ -182,7 +182,7 @@
 				{
 					id: "3100000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "3100000003005002"
@@ -192,7 +192,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3100000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631992320L
 					type: "random"
 				}
 			]
@@ -226,17 +226,17 @@
 				{
 					id: "3100000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "3100000003006002"
-					item: { count: 32, id: "minecraft:beef" }
+					item: { count: 1, id: "tensura:monster_saddle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3100000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631992320L
 					type: "random"
 				}
 			]
@@ -270,11 +270,11 @@
 				{
 					id: "3100000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "3100000003007002"
-					item: { count: 32, id: "minecraft:bread" }
+					item: { count: 12, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
@@ -304,11 +304,11 @@
 				{
 					id: "3100000003008001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "3100000003008002"
-					item: { count: 32, id: "minecraft:baked_potato" }
+					item: { count: 32, id: "minecraft:golden_carrot" }
 					type: "item"
 				}
 			]
@@ -338,11 +338,11 @@
 				{
 					id: "3100000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "3100000003009002"
-					item: { count: 32, id: "minecraft:cooked_salmon" }
+					item: { count: 3, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -371,17 +371,17 @@
 				{
 					id: "310000000300A001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "310000000300A002"
-					item: { count: 4, id: "tensura:high_quality_magic_crystal" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "310000000300A003"
-					table_id: 720575940379279602L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]
@@ -413,11 +413,11 @@
 				{
 					id: "310000000300B001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "310000000300B002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -447,7 +447,7 @@
 				{
 					id: "310000000300C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "310000000300C002"
@@ -457,7 +457,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "310000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472632057856L
 					type: "random"
 				}
 			]

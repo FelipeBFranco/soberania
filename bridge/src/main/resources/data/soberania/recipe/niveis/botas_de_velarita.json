@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "soberania:decreto_de_velarita"
+  },
+  "base": {
+    "item": "soberania:botas_de_stiflerita"
+  },
+  "addition": {
+    "tag": "c:ingots/velarita"
+  },
+  "result": {
+    "id": "soberania:botas_de_velarita",
+    "count": 1
+  }
+}

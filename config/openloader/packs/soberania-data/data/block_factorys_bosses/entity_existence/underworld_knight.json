@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "block_factorys_bosses"
+    }
+  ],
+  "type": "block_factorys_bosses:underworld_knight",
+  "abilities": [
+    "tensura:flame_attack_nullification",
+    "tensura:pain_nullification",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 1100,
+  "min_aura": 30000,
+  "max_aura": 80000,
+  "min_magicule": 80000,
+  "max_magicule": 200000
+}

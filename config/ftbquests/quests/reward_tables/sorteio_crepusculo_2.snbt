@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "twilightforest:fiery_ingot"
+	}
+	id: "7A00000000590000"
+	loot_size: 1
+	order_index: 98
+	rewards: [
+		{ id: "7A00000000590001", item: { count: 6, id: "twilightforest:fiery_ingot" }, weight: 9.0f }
+		{ id: "7A00000000590002", item: { count: 16, id: "twilightforest:knightmetal_ingot" }, weight: 9.0f }
+		{ id: "7A00000000590003", item: { count: 8, id: "twilightforest:carminite" }, weight: 7.0f }
+		{ id: "7A00000000590004", item: { count: 1, id: "twilightforest:charm_of_life_2" }, weight: 5.0f }
+		{ id: "7A00000000590005", item: { count: 1, id: "twilightforest:charm_of_keeping_3" }, weight: 5.0f }
+		{ id: "7A00000000590006", item: { count: 12, id: "twilightforest:hydra_chop" }, weight: 5.0f }
+		{ id: "7A00000000590007", item: { count: 5, id: "twilightforest:alpha_yeti_fur" }, weight: 5.0f }
+		{ id: "7A00000000590008", item: { count: 4, id: "twilightforest:fiery_blood" }, weight: 4.0f }
+		{ id: "7A00000000590009", item: { count: 16, id: "twilightforest:ice_bomb" }, weight: 3.0f }
+		{ id: "7A0000000059000A", item: { count: 1, id: "twilightforest:cube_of_annihilation" }, weight: 0.5f }
+		{ id: "7A0000000059000B", item: { count: 1, id: "twilightforest:triple_bow" }, weight: 2.0f }
+		{ id: "7A0000000059000C", item: { count: 1, id: "twilightforest:seeker_bow" }, weight: 2.0f }
+		{ id: "7A0000000059000D", item: { count: 1, id: "twilightforest:fortification_scepter" }, weight: 2.0f }
+		{ id: "7A0000000059000E", item: { count: 1, id: "twilightforest:twilight_scepter" }, weight: 2.0f }
+	]
+	title: "Baú do castelo"
+}

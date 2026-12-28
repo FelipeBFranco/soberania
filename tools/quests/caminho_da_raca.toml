@@ -23,7 +23,7 @@ texto = [
 ]
 depende = ["era0:despertar"]
 tarefas = ["marcar Já sei quem eu sou"]
-premios = ["xp 15", "item tensura:low_quality_magic_crystal 2"]
+premios = ["xp 30", "item tensura:low_potion 4"]
 
 [[q]]
 nome = "evoluir"
@@ -38,7 +38,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["avanco tensura:grow_spurt"]
-premios = ["xp 125", "item tensura:high_quality_magic_crystal 2", "bolsa"]
+premios = ["xp 250", "item tensura:medium_quality_magic_crystal 8", "sorteio tensura_1"]
 
 # ── Goblin ──
 [[q]]
@@ -53,7 +53,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:goblin"]
-premios = ["xp 15", "item minecraft:bread 16"]
+premios = ["xp 30", "item tensura:low_quality_magic_crystal 8"]
 icone = "minecraft:slime_ball"
 
 [[q]]
@@ -68,7 +68,7 @@ texto = [
 ]
 depende = ["goblin"]
 tarefas = ["raca tensura:hobgoblin"]
-premios = ["xp 50", "item tensura:medium_quality_magic_crystal 4"]
+premios = ["xp 100", "item tensura:medium_quality_magic_crystal 6"]
 escondida = true
 
 # ── Orc ──
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:orc"]
-premios = ["xp 15", "item minecraft:cooked_porkchop 16"]
+premios = ["xp 30", "item tensura:monster_leather_d 12"]
 icone = "minecraft:porkchop"
 
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["orc"]
 tarefas = ["raca tensura:high_orc"]
-premios = ["xp 60", "item minecraft:golden_carrot 16"]
+premios = ["xp 120", "item tensura:high_potion 4"]
 escondida = true
 
 [[q]]
@@ -112,7 +112,7 @@ texto = [
 ]
 depende = ["alto_orc"]
 tarefas = ["raca tensura:orc_lord"]
-premios = ["xp 125", "bolsa"]
+premios = ["xp 250", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:slime"]
-premios = ["xp 15", "item minecraft:slime_ball 8"]
+premios = ["xp 30", "item tensura:slime_chunk 16"]
 icone = "tensura:slime_chunk"
 
 [[q]]
@@ -147,7 +147,7 @@ texto = [
 depende = ["slime"]
 tarefas = ["item tensura:magic_ore_shard 100"]
 sem_receita = "cai do Minério Mágico"
-premios = ["xp 40", "item minecraft:torch 32"]
+premios = ["xp 80", "item tensura:low_magisteel_ingot 8"]
 escondida = true
 
 [[q]]
@@ -162,7 +162,7 @@ texto = [
 ]
 depende = ["cem_minerios"]
 tarefas = ["raca tensura:metal_slime"]
-premios = ["xp 75", "trouxa"]
+premios = ["xp 150", "sorteio tensura_2"]
 escondida = true
 
 # ── Homem-Lagarto ──
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:lizardman"]
-premios = ["xp 15", "item minecraft:cooked_cod 16"]
+premios = ["xp 30", "item tensura:low_potion 8"]
 icone = "tensura:serpent_scale"
 
 [[q]]
@@ -191,7 +191,7 @@ texto = [
 ]
 depende = ["lagarto"]
 tarefas = ["raca tensura:dragonewt"]
-premios = ["xp 125", "bolsa"]
+premios = ["xp 250", "sorteio tensura_2"]
 escondida = true
 
 # ── Ogro ──
@@ -205,7 +205,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:ogre"]
-premios = ["xp 15", "item minecraft:iron_ingot 8"]
+premios = ["xp 30", "item tensura:monster_leather_c 8"]
 icone = "minecraft:goat_horn"
 
 [[q]]
@@ -220,7 +220,7 @@ texto = [
 ]
 depende = ["ogro"]
 tarefas = ["raca tensura:kijin"]
-premios = ["xp 125", "bolsa"]
+premios = ["xp 250", "sorteio tensura_2"]
 escondida = true
 
 # ── Ghoul ──
@@ -236,7 +236,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:ghoul"]
-premios = ["xp 15", "item minecraft:beef 16"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "minecraft:rotten_flesh"
 
 [[q]]
@@ -253,7 +253,7 @@ texto = [
 ]
 depende = ["ghoul"]
 tarefas = ["raca tensura:vampire"]
-premios = ["xp 100", "bolsa"]
+premios = ["xp 200", "sorteio tensura_2"]
 escondida = true
 
 # ── Demônio ──
@@ -267,7 +267,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:lesser_daemon"]
-premios = ["xp 15", "item tensura:medium_quality_magic_crystal 2"]
+premios = ["xp 30", "item tensura:medium_quality_magic_crystal 4"]
 icone = "tensura:daemon_essence"
 
 [[q]]
@@ -282,7 +282,7 @@ texto = [
 ]
 depende = ["demonio"]
 tarefas = ["raca tensura:greater_daemon"]
-premios = ["xp 125", "bolsa"]
+premios = ["xp 250", "sorteio tensura_2"]
 escondida = true
 
 # ── Raças de caminho longo ──
@@ -298,7 +298,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:human"]
-premios = ["xp 15", "item minecraft:bread 16"]
+premios = ["xp 30", "item tensura:high_potion 3"]
 icone = "minecraft:iron_sword"
 
 [[q]]
@@ -313,7 +313,7 @@ texto = [
 ]
 depende = ["humano"]
 tarefas = ["raca tensura:enlightened_human"]
-premios = ["xp 200", "bolsa"]
+premios = ["xp 400", "sorteio tensura_2"]
 escondida = true
 opcional = true
 
@@ -327,7 +327,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:elf"]
-premios = ["xp 15", "item minecraft:arrow 32"]
+premios = ["xp 30", "item tensura:elemental_essence 2"]
 icone = "minecraft:bow"
 
 [[q]]
@@ -340,7 +340,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:dwarf"]
-premios = ["xp 15", "item minecraft:coal 32"]
+premios = ["xp 30", "item tensura:low_magisteel_ingot 6"]
 icone = "minecraft:iron_pickaxe"
 
 [[q]]
@@ -353,7 +353,7 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:merfolk"]
-premios = ["xp 15", "item minecraft:cooked_salmon 16"]
+premios = ["xp 30", "item tensura:water_elemental_shard 4"]
 icone = "minecraft:trident"
 
 [[q]]
@@ -368,5 +368,5 @@ texto = [
 ]
 depende = ["espelho"]
 tarefas = ["raca tensura:beastfolk"]
-premios = ["xp 15", "item minecraft:cooked_mutton 16"]
+premios = ["xp 30", "item tensura:monster_leather_b 4"]
 icone = "minecraft:bone"

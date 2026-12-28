@@ -23,7 +23,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item generatorgalore:copper_generator"]
-premios = ["xp 50", "item minecraft:coal 32"]
+premios = ["xp 100", "item minecraft:coal_block 8"]
 
 [[q]]
 nome = "ferro_e_ouro"
@@ -37,7 +37,7 @@ texto = [
 ]
 depende = ["cobre"]
 tarefas = ["item generatorgalore:gold_generator"]
-premios = ["xp 60", "item minecraft:redstone_block 4"]
+premios = ["xp 120", "item generatorgalore:gold_to_diamond_upgrade"]
 
 [[q]]
 nome = "cozinha_eletrica"
@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["ferro_e_ouro"]
 tarefas = ["item generatorgalore:culinary_generator"]
-premios = ["xp 60", "item minecraft:bread 32"]
+premios = ["xp 120", "item generatorgalore:culinary_to_honey_upgrade"]
 opcional = true
 
 [[q]]
@@ -66,7 +66,7 @@ texto = [
 ]
 depende = ["ferro_e_ouro"]
 tarefas = ["item generatorgalore:obsidian_generator"]
-premios = ["xp 75", "item minecraft:obsidian 16", "trouxa"]
+premios = ["xp 150", "item generatorgalore:obsidian_to_ender_upgrade", "sorteio powah_1"]
 
 [[q]]
 nome = "magmatico"
@@ -80,7 +80,7 @@ texto = [
 ]
 depende = ["obsidiana"]
 tarefas = ["item generatorgalore:magmatic_generator"]
-premios = ["xp 75", "item minecraft:lava_bucket"]
+premios = ["xp 150", "item enderstorage:ender_tank 2"]
 opcional = true
 
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 depende = ["obsidiana"]
 tarefas = ["item generatorgalore:netherstar_generator"]
 sem_receita = "sobe do Gerador de Netherita"
-premios = ["xp 125", "item minecraft:soul_sand 16", "bolsa"]
+premios = ["xp 250", "item minecraft:nether_star 2", "sorteio powah_2"]
 opcional = true
 
 # ── Powah ──
@@ -114,7 +114,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item powah:dielectric_paste 16", "item powah:dielectric_casing"]
-premios = ["xp 50", "item minecraft:clay_ball 32"]
+premios = ["xp 100", "item powah:dielectric_paste 32"]
 
 [[q]]
 nome = "termo"
@@ -128,7 +128,7 @@ texto = [
 ]
 depende = ["pasta"]
 tarefas = ["item powah:thermo_generator_starter"]
-premios = ["xp 60", "item minecraft:lava_bucket"]
+premios = ["xp 120", "item powah:thermoelectric_plate 2"]
 
 [[q]]
 nome = "sol"
@@ -144,7 +144,7 @@ texto = [
 ]
 depende = ["pasta"]
 tarefas = ["item powah:solar_panel_starter 4"]
-premios = ["xp 60", "item minecraft:glass 32"]
+premios = ["xp 120", "item powah:solar_panel_starter 4"]
 opcional = true
 
 [[q]]
@@ -159,7 +159,7 @@ texto = [
 ]
 depende = ["pasta"]
 tarefas = ["item powah:energy_cell_starter"]
-premios = ["xp 60", "item minecraft:redstone_block 4"]
+premios = ["xp 120", "item powah:energy_cable_basic 8"]
 
 [[q]]
 nome = "orbe"
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["celula", "era_2_ferro:sigilo"]
 tarefas = ["item powah:energizing_orb", "item powah:energizing_rod_starter 2"]
-premios = ["xp 125", "item minecraft:quartz 32", "trouxa"]
+premios = ["xp 250", "item powah:energizing_rod_basic", "sorteio powah_1"]
 
 [[q]]
 nome = "aco_energizado"
@@ -190,7 +190,7 @@ texto = [
 ]
 depende = ["orbe"]
 tarefas = ["item powah:steel_energized 16"]
-premios = ["xp 75", "item minecraft:gold_ingot 16"]
+premios = ["xp 150", "item powah:energized_steel_block 2"]
 
 [[q]]
 nome = "cristais"
@@ -204,7 +204,7 @@ texto = [
 ]
 depende = ["aco_energizado"]
 tarefas = ["item powah:crystal_blazing 4", "item powah:crystal_niotic 4", "item powah:crystal_spirited 4"]
-premios = ["xp 100", "item minecraft:blaze_rod 8", "trouxa"]
+premios = ["xp 200", "item powah:energizing_rod_basic 2", "sorteio powah_1"]
 
 [[q]]
 nome = "uraninita"
@@ -218,7 +218,7 @@ texto = [
 ]
 depende = ["pasta"]
 tarefas = ["item powah:uraninite 16"]
-premios = ["xp 60", "item minecraft:iron_pickaxe"]
+premios = ["xp 120", "item powah:uraninite_block 3"]
 
 [[q]]
 nome = "reator_powah"
@@ -233,7 +233,7 @@ texto = [
 ]
 depende = ["uraninita", "aco_energizado"]
 tarefas = ["item powah:reactor_starter 36"]
-premios = ["xp 150", "item minecraft:blue_ice 16", "bolsa"]
+premios = ["xp 300", "item powah:uraninite 48", "sorteio powah_2"]
 
 [[q]]
 nome = "nitro"
@@ -248,7 +248,7 @@ texto = [
 ]
 depende = ["cristais"]
 tarefas = ["item powah:crystal_nitro 4"]
-premios = ["xp 150", "item minecraft:nether_star", "bolsa"]
+premios = ["xp 300", "item powah:niotic_crystal_block 2", "sorteio powah_2"]
 opcional = true
 
 # ── Rede ──
@@ -264,7 +264,7 @@ texto = [
 ]
 depende = ["era_2_ferro:energia"]
 tarefas = ["item energymeter:meter"]
-premios = ["xp 50", "item minecraft:comparator 4"]
+premios = ["xp 100", "item powah:energy_cable_hardened 6"]
 opcional = true
 
 [[q]]
@@ -283,7 +283,7 @@ texto = [
 depende = ["era_2_ferro:energia"]
 tarefas = ["item fluxnetworks:flux_dust 32"]
 sem_receita = "redstone prensada entre a rocha-mãe e a obsidiana"
-premios = ["xp 75", "item minecraft:obsidian 8"]
+premios = ["xp 150", "item fluxnetworks:flux_dust 64"]
 
 [[q]]
 nome = "plugue_e_ponto"
@@ -298,7 +298,7 @@ texto = [
 ]
 depende = ["flux"]
 tarefas = ["item fluxnetworks:flux_plug", "item fluxnetworks:flux_point"]
-premios = ["xp 100", "item minecraft:ender_eye 4", "trouxa"]
+premios = ["xp 200", "item fluxnetworks:flux_core 4", "sorteio powah_1"]
 
 [[q]]
 nome = "controlador_flux"
@@ -312,7 +312,7 @@ texto = [
 ]
 depende = ["plugue_e_ponto"]
 tarefas = ["item fluxnetworks:flux_controller"]
-premios = ["xp 100", "item minecraft:redstone_block 8", "trouxa"]
+premios = ["xp 200", "item fluxnetworks:flux_block 2", "sorteio powah_2"]
 opcional = true
 
 [[q]]
@@ -327,7 +327,7 @@ texto = [
 ]
 depende = ["plugue_e_ponto"]
 tarefas = ["item fluxnetworks:basic_flux_storage"]
-premios = ["xp 75", "item minecraft:glass_pane 16"]
+premios = ["xp 150", "item fluxnetworks:flux_core 8"]
 opcional = true
 
 # ── Reator ──
@@ -343,7 +343,7 @@ texto = [
 ]
 depende = ["era_2_ferro:energia"]
 tarefas = ["item bigreactors:graphite_ingot 32", "item mekanism:ingot_uranium 8"]
-premios = ["xp 60", "item minecraft:iron_ingot 32"]
+premios = ["xp 120", "item bigreactors:yellorium_ingot 16"]
 
 [[q]]
 nome = "reator_basico"
@@ -367,4 +367,4 @@ tarefas = [
   "item bigreactors:basic_reactorsolidaccessport",
   "item bigreactors:basic_reactorpowertapfe_active",
 ]
-premios = ["xp 200", "item mekanism:ingot_uranium 8", "bolsa"]
+premios = ["xp 400", "item bigreactors:yellorium_ingot 32", "sorteio powah_2"]

@@ -15,6 +15,7 @@ arg = sys.argv[1:]; dumps = [a for a in arg if a.endswith('.json')]; so = [a for
 erros, avisos = [], []
 caps = G.carregar(so); ids = json.load(open(os.path.join(G.FONTE, 'ids.json'), encoding='utf-8')) if os.path.exists(os.path.join(G.FONTE, 'ids.json')) else {}
 externas = json.load(open(os.path.join(G.FONTE, 'externas.json'), encoding='utf-8'))
+tabelas = G.carregar_tabelas(); G.numerar_tabelas(tabelas, ids)
 nomes = {c['_nome']: {q['nome'] for q in c['q']} for c in caps}
 E = lambda o, m: erros.append(f'{o}: {m}'); A = lambda o, m: avisos.append(f'{o}: {m}')
 
@@ -51,6 +52,17 @@ for c in caps:
         for t in q.get('premios', []):
             try: G.premio(t, '0', o)
             except (SystemExit, IndexError, ValueError) as e: E(o, f'prêmio "{t}": {e}')
+usadas = {}
+for c in caps:
+    for q in c['q']:
+        for t in q.get('premios', []):
+            if t.split()[0] in ('sorteio', 'opcoes'): usadas.setdefault(t.split()[1], []).append(f"{c['_nome']}:{q['nome']}")
+a_mao = '\n'.join(open(f, encoding='utf-8').read() for f in glob.glob(G.SAIDA + '/chapters/*.snbt'))
+for n, t in tabelas.items():
+    ks = [G.entrada(x)[0] for x in t['itens']]
+    if rep := {k for k in ks if ks.count(k) > 1}: E(n, f'entrada repetida na tabela: {rep}')
+    if not ks: E(n, 'tabela vazia')
+    if not so and n not in usadas and str(int(G.SORTEIOS[n], 16)) not in a_mao: A(n, 'tabela que nenhuma missão usa')
 grafo = {f"{c['_nome']}:{q['nome']}": [d if ':' in d else f"{c['_nome']}:{d}" for d in q.get('depende', [])] for c in caps for q in c['q']}
 cor = {}
 def anda(n):
@@ -89,6 +101,40 @@ if len(dumps) == 2:
     cheio = alcanca('')
     COMP = {'soberania:peca_de_mestre': 1, 'soberania:sigilo_arcano': 2, 'soberania:coracao_do_reino': 3}
     pede = {k: cheio - alcanca(k) for k in COMP}
+    # era de verdade da missão: a do capítulo, ou a do componente que ela e as de trás já pediram
+    Q = {f"{c['_nome']}:{q['nome']}": (c, q) for c in caps for q in c['q']}
+    itens = lambda q: {G.parte(t)[0][1] for t in q['tarefas'] if t.split()[0] in ('item', 'consome')}
+    era_de = {}
+    def era(n):
+        if n not in era_de:
+            c, q = Q[n]; era_de[n] = max([q.get('era', c['era'])] + [COMP[k] for k in COMP for i in itens(q) if i == k or i in pede[k]])
+            de_tras = [era(d) for d in grafo[n] if d in Q]
+            if de_tras: era_de[n] = max(era_de[n], min(de_tras) if q.get('minimo') else max(de_tras))
+        return era_de[n]
+    travados = {r[2] for r in receitas if r[0].startswith('soberania:trava/')}
+    filhas = {}
+    for n, ds in grafo.items():
+        for d in ds: filhas.setdefault(d, []).append(n)
+    def premio_bom(o, i, e):
+        if i not in R['item']: return E(o, f'prêmio não existe: {i}')
+        if i == 'soberania:coracao_do_reino' or i in travados: E(o, f'prêmio dá de graça o que o reino trava: {i}')
+        for k in COMP:
+            if i in pede[k] and COMP[k] > e: E(o, f'prêmio {i} pede {k}, da Era {COMP[k]}, e a missão é da Era {e}')
+    for n, t in tabelas.items():
+        if t['icone'] not in R['item']: E(n, f"ícone não existe: {t['icone']}")
+        mao = [i for i, f in enumerate(('era_0_despertar', 'era_1_po')) if str(int(G.SORTEIOS[n], 16)) in open(os.path.join(G.SAIDA, 'chapters', f + '.snbt'), encoding='utf-8').read()]
+        e = min(mao + [era(o) for o in usadas.get(n, [])], default=4)
+        for x in t['itens']:
+            k = G.entrada(x)[0]
+            if ':' in k and not k.startswith('gema '): premio_bom(f'tabela {n}', k, e)
+    for n, (c, q) in Q.items():
+        for t in q.get('premios', []):
+            p = t.split()
+            if p[0] == 'grimorio' and G.GRIMORIO not in R['item']: E(n, 'o Grimório não existe neste despejo')
+            if p[0] != 'item': continue
+            premio_bom(n, p[1], era(n))
+            for f in filhas.get(n, []):
+                if p[1] in itens(Q[f][1]) and not p[1].startswith('minecraft:'): E(n, f'prêmio {p[1]} é o que a missão seguinte, {f}, manda fazer')
     for c in caps:
         if so and c['_nome'] not in so: continue
         for q in c['q']:

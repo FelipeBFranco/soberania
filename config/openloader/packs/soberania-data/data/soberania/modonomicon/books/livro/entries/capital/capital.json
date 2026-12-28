@@ -26,6 +26,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.capital.capital.2.title",
    "text": "livro.soberania.capital.capital.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.capital.3.title",
+   "text": "livro.soberania.capital.capital.3.text"
   }
  ],
  "parents": []

@@ -1,0 +1,26 @@
+{
+	icon: {
+		id: "apothic_enchanting:hellshelf"
+	}
+	id: "7A00000000400000"
+	loot_size: 1
+	order_index: 73
+	rewards: [
+		{ id: "7A00000000400001", item: { count: 3, id: "apothic_enchanting:hellshelf" }, weight: 9.0f }
+		{ id: "7A00000000400002", item: { count: 3, id: "apothic_enchanting:seashelf" }, weight: 9.0f }
+		{ id: "7A00000000400003", item: { count: 1, id: "apothic_enchanting:blazing_hellshelf" }, weight: 5.0f }
+		{ id: "7A00000000400004", item: { count: 1, id: "apothic_enchanting:glowing_hellshelf" }, weight: 5.0f }
+		{ id: "7A00000000400005", item: { count: 1, id: "apothic_enchanting:heart_seashelf" }, weight: 5.0f }
+		{ id: "7A00000000400006", item: { count: 1, id: "apothic_enchanting:crystal_seashelf" }, weight: 5.0f }
+		{ id: "7A00000000400007", item: { count: 1, id: "apothic_enchanting:deepshelf" }, weight: 4.0f }
+		{ id: "7A00000000400008", item: { count: 1, id: "apothic_enchanting:beeshelf" }, weight: 4.0f }
+		{ id: "7A00000000400009", item: { count: 1, id: "apothic_enchanting:melonshelf" }, weight: 4.0f }
+		{ id: "7A0000000040000A", item: { count: 1, id: "apothic_enchanting:sightshelf" }, weight: 4.0f }
+		{ id: "7A0000000040000B", item: { count: 2, id: "apothic_enchanting:stoneshelf" }, weight: 3.0f }
+		{ id: "7A0000000040000C", item: { count: 1, id: "apothic_enchanting:treasure_shelf" }, weight: 2.0f }
+		{ id: "7A0000000040000D", item: { count: 2, id: "apothic_enchanting:endshelf" }, weight: 4.0f }
+		{ id: "7A0000000040000E", item: { count: 1, id: "apothic_enchanting:geode_shelf" }, weight: 2.0f }
+		{ id: "7A0000000040000F", item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }, weight: 1.0f }
+	]
+	title: "Uma prateleira melhor"
+}

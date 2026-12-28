@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "minecolonies:resourcescroll"
+	}
+	id: "7A000000006A0000"
+	loot_size: 1
+	order_index: 115
+	rewards: [
+		{ id: "7A000000006A0001", item: { count: 64, id: "minecraft:oak_log" }, weight: 8.0f }
+		{ id: "7A000000006A0002", item: { count: 96, id: "minecraft:stone_bricks" }, weight: 8.0f }
+		{ id: "7A000000006A0003", item: { count: 24, id: "minecraft:cooked_beef" }, weight: 7.0f }
+		{ id: "7A000000006A0004", item: { count: 24, id: "minecraft:iron_ingot" }, weight: 8.0f }
+		{ id: "7A000000006A0005", item: { count: 48, id: "minecraft:glass" }, weight: 6.0f }
+		{ id: "7A000000006A0006", item: { count: 4, id: "minecolonies:scroll_tp" }, weight: 6.0f }
+		{ id: "7A000000006A0007", item: { count: 3, id: "minecolonies:scroll_highlight" }, weight: 5.0f }
+		{ id: "7A000000006A0008", item: { count: 24, id: "minecolonies:compost" }, weight: 5.0f }
+		{ id: "7A000000006A0009", item: { count: 1, id: "minecolonies:assistanthammer_iron" }, weight: 4.0f }
+		{ id: "7A000000006A000A", item: { count: 24, id: "minecraft:lantern" }, weight: 5.0f }
+		{ id: "7A000000006A000B", item: { count: 24, id: "minecolonies:durum" }, weight: 4.0f }
+		{ id: "7A000000006A000C", item: { count: 1, id: "minecolonies:ancienttome" }, weight: 4.0f }
+	]
+	title: "Cesto da vila"
+}

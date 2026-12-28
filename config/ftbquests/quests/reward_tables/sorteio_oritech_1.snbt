@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "oritech:machine_core_2"
+	}
+	id: "7A000000001E0000"
+	loot_size: 1
+	order_index: 39
+	rewards: [
+		{ id: "7A000000001E0001", item: { count: 16, id: "oritech:steel_ingot" }, weight: 8.0f }
+		{ id: "7A000000001E0002", item: { count: 1, id: "oritech:machine_core_3" }, weight: 6.0f }
+		{ id: "7A000000001E0003", item: { count: 1, id: "oritech:machine_speed_addon" }, weight: 8.0f }
+		{ id: "7A000000001E0004", item: { count: 1, id: "oritech:machine_efficiency_addon" }, weight: 8.0f }
+		{ id: "7A000000001E0005", item: { count: 1, id: "oritech:machine_fluid_addon" }, weight: 5.0f }
+		{ id: "7A000000001E0006", item: { count: 16, id: "oritech:carbon_fibre_strands" }, weight: 6.0f }
+		{ id: "7A000000001E0007", item: { count: 16, id: "oritech:electrum_ingot" }, weight: 7.0f }
+		{ id: "7A000000001E0008", item: { count: 6, id: "oritech:fluxite" }, weight: 6.0f }
+		{ id: "7A000000001E0009", item: { count: 1, id: "oritech:capacitor_addon_extender" }, weight: 5.0f }
+		{ id: "7A000000001E000A", item: { count: 1, id: "oritech:machine_yield_addon" }, weight: 4.0f }
+		{ id: "7A000000001E000B", item: { count: 12, id: "oritech:adamant_ingot" }, weight: 6.0f }
+	]
+	title: "Lote da Oritech"
+}

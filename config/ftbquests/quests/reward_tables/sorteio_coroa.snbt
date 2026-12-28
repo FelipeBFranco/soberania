@@ -1,0 +1,26 @@
+{
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "7A000000006E0000"
+	loot_size: 1
+	order_index: 119
+	rewards: [
+		{ id: "7A000000006E0001", item: { count: 3, id: "tensura:hihiirokane_ingot" }, weight: 8.0f }
+		{ id: "7A000000006E0002", item: { count: 3, id: "tensura:stellar_gold_coin" }, weight: 6.0f }
+		{ id: "7A000000006E0003", item: { count: 2, id: "minecraft:netherite_block" }, weight: 7.0f }
+		{ id: "7A000000006E0004", item: { count: 6, id: "minecraft:nether_star" }, weight: 7.0f }
+		{ id: "7A000000006E0005", item: { count: 2, id: "minecraft:beacon" }, weight: 5.0f }
+		{ id: "7A000000006E0006", item: { count: 4, id: "tensura:revival_elixir" }, weight: 6.0f }
+		{ id: "7A000000006E0007", item: { count: 6, id: "draconicevolution:awakened_draconium_ingot" }, weight: 5.0f }
+		{ id: "7A000000006E0008", item: { count: 4, id: "ae2:cell_component_256k" }, weight: 4.0f }
+		{ id: "7A000000006E0009", item: { count: 12, id: "mekanism:ultimate_control_circuit" }, weight: 5.0f }
+		{ id: "7A000000006E000A", item: { count: 2, id: "mekanism:pellet_antimatter" }, weight: 4.0f }
+		{ id: "7A000000006E000B", item: { count: 6, id: "irons_spellbooks:legendary_ink" }, weight: 4.0f }
+		{ id: "7A000000006E000C", item: { count: 16, id: "apotheosis:godforged_pearl" }, weight: 4.0f }
+		{ existence: "MAX_EP", icon: { id: "tensura:high_quality_magic_crystal" }, id: "7A000000006E000D", title: "+3000 Pontos de Existência", type: "tensura_ftb:existence_value", value: 3000, weight: 6.0f }
+		{ id: "7A000000006E000E", item: { count: 8, id: "cataclysm:ignitium_ingot" }, weight: 4.0f }
+		{ id: "7A000000006E000F", item: { count: 1, id: "tensura:race_reset_scroll" }, weight: 2.0f }
+	]
+	title: "Cofre da Coroa"
+}

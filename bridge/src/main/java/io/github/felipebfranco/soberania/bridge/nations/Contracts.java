@@ -30,6 +30,15 @@ public final class Contracts {
         return null;
     }
 
+    /** What the player's own screen shows of the job. */
+    public record Running(String nation, String target, int done, int amount) {}
+
+    public static @Nullable Running running(ServerPlayer player) {
+        NationData data = NationData.of(player.server);
+        Contract contract = data.contracts.isEmpty() ? null : of(data, player);
+        return contract == null ? null : new Running(data.world.nations.get(contract.nation).name, contract.target(), contract.done, contract.amount());
+    }
+
     static void accept(NationData data, ServerPlayer player, Contract contract) {
         data.contracts.put(player.getUUID(), contract);
         data.setDirty();

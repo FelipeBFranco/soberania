@@ -1,8 +1,11 @@
 package io.github.felipebfranco.soberania.bridge;
 
+import io.github.felipebfranco.soberania.bridge.fate.FateTome;
 import io.github.felipebfranco.soberania.bridge.nations.NationCoin;
 import net.minecraft.core.component.DataComponentType;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
 import io.github.felipebfranco.soberania.bridge.npc.SoberaniaNpc;
 import io.github.felipebfranco.soberania.bridge.shadow.ShadowTamerSkill;
 import io.github.manasmods.manascore.skill.api.ManasSkill;
@@ -38,6 +41,10 @@ public final class SoberaniaContent {
     /** What the imperial guards carry. It does not shoot, and nobody can craft it, find it or see it in a creative tab. */
     public static final DeferredHolder<Item, Item> ARCANE_RIFLE = ITEMS.register("fuzil_arcano",
         () -> new Item(new Item.Properties().stacksTo(1)));
+
+    /** Draws a unique skill for whoever opens it. Only quests give it. */
+    public static final DeferredHolder<Item, FateTome> FATE_TOME = ITEMS.register("grimorio_do_destino",
+        () -> new FateTome(new Item.Properties().stacksTo(16).rarity(Rarity.EPIC).fireResistant().component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)));
 
     private static final DeferredRegister<ManasSkill> SKILLS = DeferredRegister.create(SkillAPI.getSkillRegistryKey(), "soberania");
 

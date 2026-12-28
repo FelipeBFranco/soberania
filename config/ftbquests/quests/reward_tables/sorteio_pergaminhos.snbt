@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "irons_spellbooks:uncommon_ink"
+	}
+	id: "7A00000000330000"
+	loot_size: 1
+	order_index: 60
+	rewards: [
+		{ id: "7A00000000330001", item: { count: 3, id: "irons_spellbooks:uncommon_ink" }, weight: 10.0f }
+		{ id: "7A00000000330002", item: { count: 1, id: "irons_spellbooks:rare_ink" }, weight: 6.0f }
+		{ id: "7A00000000330003", item: { count: 24, id: "irons_spellbooks:arcane_essence" }, weight: 9.0f }
+		{ id: "7A00000000330004", item: { count: 6, id: "irons_spellbooks:common_ink" }, weight: 6.0f }
+		{ id: "7A00000000330005", item: { count: 2, id: "irons_spellbooks:magic_cloth" }, weight: 5.0f }
+		{ id: "7A00000000330006", item: { count: 2, id: "irons_spellbooks:greater_healing_potion" }, weight: 5.0f }
+		{ id: "7A00000000330007", item: { count: 1, id: "irons_spellbooks:ancient_knowledge_fragment" }, weight: 2.0f }
+	]
+	title: "Material de escriba"
+}

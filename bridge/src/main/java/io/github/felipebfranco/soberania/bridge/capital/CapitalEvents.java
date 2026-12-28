@@ -3,6 +3,9 @@ package io.github.felipebfranco.soberania.bridge.capital;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
+import io.github.manasmods.tensura.registry.effect.TensuraMobEffects;
+import io.github.manasmods.tensura.storage.TensuraStorages;
+import io.github.manasmods.tensura.util.EnergyHelper;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
@@ -17,6 +20,7 @@ import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
+import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
 import net.neoforged.neoforge.event.level.LevelEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
@@ -177,6 +181,19 @@ public final class CapitalEvents {
         if (area != null && event.getX() >= area.minX() && event.getX() <= area.maxX() && event.getZ() >= area.minZ() && event.getZ() <= area.maxZ()) {
             event.setSpawnCancelled(true);
         }
+    }
+
+    /**
+     * The lot may lie on a land heavy with magicules, such as the ancient forest, whose air kills a newborn in seconds. Not in the city.
+     * Who carries more magicules than their own body holds is still poisoned, here as anywhere.
+     */
+    @SubscribeEvent
+    public static void onBadAir(MobEffectEvent.Applicable event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.level().dimension() != Level.OVERWORLD) return;
+        if (!event.getEffectInstance().is(TensuraMobEffects.getReference(TensuraMobEffects.MAGICULE_POISON))) return;
+        BoundingBox area = CapitalData.of(player.server).area(CapitalBuilder.BELT);
+        if (area == null || !area.isInside(player.blockPosition())) return;
+        if (TensuraStorages.getExistenceFrom(player).getMagicule() <= EnergyHelper.getMaxMagicule(player)) event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
     }
 
     @SubscribeEvent

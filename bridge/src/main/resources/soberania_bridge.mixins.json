@@ -10,7 +10,6 @@
     "ArmorMagicCostMixin",
     "AttributeBaseMixin",
     "BlockItemMixin",
-    "ChunkMapMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",
     "DoorBlockMixin",

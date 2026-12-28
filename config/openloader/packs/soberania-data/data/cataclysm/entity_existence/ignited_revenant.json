@@ -4,8 +4,7 @@
     "tensura:flame_attack_nullification",
     "tensura:heat_nullification",
     "tensura:pain_nullification",
-    "tensura:abnormal_condition_nullification",
-    "tensura:physical_attack_resistance"
+    "tensura:abnormal_condition_nullification"
   ],
   "max_aura": 50000,
   "min_aura": 5000,

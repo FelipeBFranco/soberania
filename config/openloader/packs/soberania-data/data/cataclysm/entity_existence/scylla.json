@@ -4,7 +4,6 @@
     "tensura:corrosion_nullification",
     "tensura:abnormal_condition_nullification",
     "tensura:water_attack_resistance",
-    "tensura:physical_attack_resistance",
     "tensura:pierce_resistance"
   ],
   "max_aura": 168000,

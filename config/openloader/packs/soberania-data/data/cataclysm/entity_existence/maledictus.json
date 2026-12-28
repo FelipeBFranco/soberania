@@ -2,7 +2,6 @@
   "type": "cataclysm:maledictus",
   "abilities": [
     "tensura:cold_nullification",
-    "tensura:physical_attack_resistance",
     "tensura:pain_nullification",
     "tensura:holy_attack_resistance",
     "tensura:poison_nullification",

@@ -9,7 +9,7 @@
  "y": 0,
  "background_u_index": 1,
  "background_v_index": 0,
- "sort_number": 6,
+ "sort_number": 7,
  "hide_while_locked": false,
  "pages": [
   {
@@ -21,6 +21,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.capital.servicos.1.title",
    "text": "livro.soberania.capital.servicos.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.servicos.2.title",
+   "text": "livro.soberania.capital.servicos.2.text"
   }
  ],
  "parents": [

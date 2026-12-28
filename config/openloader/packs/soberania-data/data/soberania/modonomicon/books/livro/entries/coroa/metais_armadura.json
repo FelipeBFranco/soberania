@@ -1,0 +1,44 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.metais_armadura.nome",
+ "description": "livro.soberania.coroa.metais_armadura.desc",
+ "icon": {
+  "item": "soberania:peitoral_de_velarita"
+ },
+ "x": 5,
+ "y": 0,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 5,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_armadura.0.title",
+   "text": "livro.soberania.coroa.metais_armadura.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_armadura.1.title",
+   "text": "livro.soberania.coroa.metais_armadura.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_armadura.2.title",
+   "text": "livro.soberania.coroa.metais_armadura.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_armadura.3.title",
+   "text": "livro.soberania.coroa.metais_armadura.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/metais",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

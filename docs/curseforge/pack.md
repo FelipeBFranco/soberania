@@ -17,7 +17,7 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 - **Encher o reino de ferro.** Rodas d'água e trens do Create, fábricas do Mekanism, a rede do Applied Energistics, e ainda Ender IO, Modern Industrialization, Industrial Foregoing, PneumaticCraft, Oritech e os foguetes do Ad Astra.
 - **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas do Astral Sorcery.
 - **Comandar uma legião de sombras.** Com a habilidade única Domador das Sombras, cada criatura que você mata vira sombra e volta para lutar ao seu lado.
-- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três só querem carinho, e um lobo guarda você.
+- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três andam ao seu lado, e um lobo guarda você. Todos lutam por você.
 - **Explorar.** Biomas novos, Aether, Undergarden, a Floresta do Crepúsculo, a Lua, masmorras, dragões e chefes que cobram caro e pagam bem.
 
 ## O que ele tem de diferente
@@ -42,5 +42,6 @@ Obrigado aos autores de todos os mods; a lista completa está na aba *Relations*
 - **Bichos de companhia:** modelos, texturas e animações de seis deles são adaptados do [Cobblemon](https://cobblemon.com), do **Cobblemon Team** ([arquivos originais](https://gitlab.com/cable-mc/cobblemon-assets)), sob [Creative Commons Atribuição-NãoComercial 3.0](https://creativecommons.org/licenses/by-nc/3.0/deed.pt-br). Foram modificados para funcionar como animais comuns; os detalhes estão em `CREDITOS.md`, dentro do mod *Soberania Companheiros*. O código do mod é GPL-3.0; os modelos têm essa licença própria.
 - **Sem uso comercial e sem vínculo:** o pack é gratuito e não rende dinheiro a ninguém. Ele não tem vínculo com o Cobblemon nem com os donos dos personagens (Nintendo, Game Freak, Creatures e The Pokémon Company).
 - **Sons do Domador das Sombras:** montados a partir de gravações em domínio público (CC0) do OpenGameArt, [CC0 Deep Monster Roar](https://opengameart.org/content/cc0-deep-monster-roar) e [Horror Hit Soundpack 1](https://opengameart.org/content/horror-hit-soundpack-1).
+- **Masmorras, chefes e tumba:** [Spiral Dungeon of Babel](https://modrinth.com/mod/sdob), de **D4vide106**; [Bosses'Rise](https://modrinth.com/mod/q2bV1Tm1); [Bosses of Mass Destruction](https://modrinth.com/mod/hFUzfDsn); [The Lost Castle](https://modrinth.com/mod/FGlHZl7X); [When Dungeons Arise: Seven Seas](https://modrinth.com/mod/ZsrrjDbP); [Corail Tombstone](https://modrinth.com/mod/YT5K34AB).
 
 [Código-fonte e aviso de problemas](https://github.com/FelipeBFranco/soberania)

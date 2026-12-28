@@ -77,7 +77,6 @@ public final class Absorption {
     private static final Set<Holder<Attribute>> WHOLE = Set.of(Attributes.MAX_HEALTH, Attributes.ATTACK_DAMAGE, Attributes.ARMOR,
         Attributes.ARMOR_TOUGHNESS, TensuraAttributes.MAX_SPIRITUAL_HEALTH);
     private static final int CHECK_TICKS = 40, SHOWN = 6;
-    private static final Set<Holder<Attribute>> CUT_BY_TENSURA = Set.of(Attributes.MAX_HEALTH, Attributes.ATTACK_DAMAGE, Attributes.ARMOR, Attributes.ARMOR_TOUGHNESS);
     private static final Locale PT_BR = Locale.of("pt", "BR");
 
     private Absorption() {}
@@ -301,21 +300,6 @@ public final class Absorption {
     /** The absorbed energy also counts where Tensura asks how strong the player is, as it does for what Gluttony takes. */
     public static double absorbedEnergy(LivingEntity entity) {
         return entity instanceof Player ? absorbed(entity, TensuraAttributes.MAX_AURA) + absorbed(entity, TensuraAttributes.MAX_MAGICULE) : 0;
-    }
-
-    /** The cut Tensura gives to every creature does not hold for whoever absorbed. To have one, use the limits in the config. */
-    public static double pastTheCut(AttributeInstance instance, double value) {
-        if (!CUT_BY_TENSURA.contains(instance.getAttribute()) || !instance.hasModifier(MODIFIER)
-            || value < instance.getAttribute().value().sanitizeValue(Double.MAX_VALUE)) return value;
-        double added = instance.getBaseValue(), share = 1, times = 1;
-        for (AttributeModifier modifier : instance.getModifiers()) {
-            switch (modifier.operation()) {
-                case ADD_VALUE -> added += modifier.amount();
-                case ADD_MULTIPLIED_BASE -> share += modifier.amount();
-                case ADD_MULTIPLIED_TOTAL -> times *= 1 + modifier.amount();
-            }
-        }
-        return AbsorbRules.past(added * share * times, value);
     }
 
     private static double absorbed(LivingEntity entity, Holder<Attribute> attribute) {

@@ -2,7 +2,9 @@ package io.github.felipebfranco.soberania.bridge.tiers;
 
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.compat.UltimineCompat;
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -13,6 +15,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.ExperienceOrb;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
@@ -21,10 +24,16 @@ import net.neoforged.neoforge.event.level.BlockDropsEvent;
 
 /** Many blocks at one blow, and the drops that come to whoever broke them. Each block is broken as if the player had broken it alone, so claims and colonies have their say about each. */
 final class AreaMining {
-    private record Area(BlockPos center, Direction face, int reach, float hardest, ItemStack tool) {}
+    private record Area(ServerLevel level, BlockPos center, float hardest, Item tool, ArrayDeque<BlockPos> left) {}
 
-    /** What everybody broke this tick and is still to be widened. */
-    private static final Map<UUID, Area> WAITING = new HashMap<>();
+    /** What each player may take of a tick, in nanoseconds: the server has 50 million for everything. */
+    private static final long SHARE = 8_000_000;
+    /** Blows still being widened. Past this many, which only happens when the server cannot keep up, a blow breaks one block. */
+    private static final int MOST = 6;
+    private static final int FARTHEST = 24;
+
+    /** What everybody broke and is still to be widened. */
+    private static final Map<UUID, ArrayDeque<Area>> WAITING = new HashMap<>();
     /** The area being broken now gathers here what it drops. */
     private static List<ItemStack> basket;
     private static int experience;
@@ -42,7 +51,8 @@ final class AreaMining {
         if (reach == 0 || UltimineCompat.isInUse(player)) return;
         float hardness = state.getDestroySpeed(player.level(), pos);
         float hardest = Math.max(hardness * BridgeConfig.TOOLS.areaHarder.get().floatValue(), BridgeConfig.TOOLS.areaAlways.get().floatValue());
-        WAITING.putIfAbsent(player.getUUID(), new Area(pos.immutable(), face(player, pos), reach, hardest, tool));
+        ArrayDeque<Area> areas = WAITING.computeIfAbsent(player.getUUID(), id -> new ArrayDeque<>());
+        if (areas.size() < MOST) areas.add(new Area(player.serverLevel(), pos.immutable(), hardest, tool.getItem(), around(pos, face(player, pos), reach, player.getBlockY())));
     }
 
     private static Direction face(ServerPlayer player, BlockPos pos) {
@@ -51,41 +61,59 @@ final class AreaMining {
         return Direction.getNearest(player.getLookAngle()).getOpposite();
     }
 
+    /** A bit of the area each tick, so that no blow stops the server: a whole one takes a few ticks at most. */
     static void tick(ServerPlayer player) {
         if (WAITING.isEmpty()) return;
-        Area area = WAITING.remove(player.getUUID());
-        if (area == null || player.getMainHandItem() != area.tool) return;
+        ArrayDeque<Area> areas = WAITING.get(player.getUUID());
+        if (areas == null) return;
         ServerLevel level = player.serverLevel();
+        ItemStack tool = player.getMainHandItem();
+        areas.removeIf(area -> area.level != level || area.tool != tool.getItem() || !player.isAlive() || !area.center.closerToCenterThan(player.position(), FARTHEST));
         basket = new ArrayList<>();
         experience = 0;
+        AreaEnchantments.begin(tool);
+        long end = System.nanoTime() + SHARE;
         try {
-            int low = ToolRules.lowest(area.center.getY(), player.getBlockY(), area.reach), side = area.reach * 2;
-            BlockPos from, to;
-            if (area.face.getAxis().isVertical()) {
-                from = area.center.offset(-area.reach, 0, -area.reach);
-                to = area.center.offset(area.reach, 0, area.reach);
-            } else {
-                int x = area.face.getAxis() == Direction.Axis.X ? 0 : area.reach, z = area.reach - x;
-                from = new BlockPos(area.center.getX() - x, low, area.center.getZ() - z);
-                to = new BlockPos(area.center.getX() + x, low + side, area.center.getZ() + z);
-            }
-            for (BlockPos pos : BlockPos.betweenClosed(from, to)) {
-                if (mayBreak(player, level, pos, area)) player.gameMode.destroyBlock(pos.immutable());
+            while (!areas.isEmpty() && System.nanoTime() < end) {
+                Area area = areas.peek();
+                BlockPos pos = area.left.poll();
+                if (pos == null) areas.remove();
+                else if (mayBreak(player, level, pos, area.hardest, tool)) player.gameMode.destroyBlock(pos);
             }
         } finally {
+            AreaEnchantments.end();
+            if (areas.isEmpty()) WAITING.remove(player.getUUID());
             List<ItemStack> gathered = basket;
             basket = null;
             hand(player, gathered, experience);
         }
     }
 
+    private static ArrayDeque<BlockPos> around(BlockPos center, Direction face, int reach, int feet) {
+        int low = ToolRules.lowest(center.getY(), feet, reach), side = reach * 2;
+        BlockPos from, to;
+        if (face.getAxis().isVertical()) {
+            from = center.offset(-reach, 0, -reach);
+            to = center.offset(reach, 0, reach);
+        } else {
+            int x = face.getAxis() == Direction.Axis.X ? 0 : reach, z = reach - x;
+            from = new BlockPos(center.getX() - x, low, center.getZ() - z);
+            to = new BlockPos(center.getX() + x, low + side, center.getZ() + z);
+        }
+        List<BlockPos> all = new ArrayList<>();
+        for (BlockPos pos : BlockPos.betweenClosed(from, to)) if (!pos.equals(center)) all.add(pos.immutable());
+        // From the block that was hit outwards.
+        all.sort(Comparator.comparingDouble(center::distSqr));
+        return new ArrayDeque<>(all);
+    }
+
     /** Only what the tool is made for. Chests, machines and whatever else keeps something inside are broken one by one, on purpose. */
-    private static boolean mayBreak(ServerPlayer player, ServerLevel level, BlockPos pos, Area area) {
+    private static boolean mayBreak(ServerPlayer player, ServerLevel level, BlockPos pos, float hardest, ItemStack tool) {
         if (!level.isLoaded(pos)) return false;
         BlockState state = level.getBlockState(pos);
         if (state.isAir() || state.hasBlockEntity()) return false;
         float hardness = state.getDestroySpeed(level, pos);
-        return hardness >= 0 && hardness <= area.hardest && area.tool.getDestroySpeed(state) > 1 && area.tool.isCorrectToolForDrops(state) && level.mayInteract(player, pos);
+        return hardness >= 0 && hardness <= hardest && tool.getDestroySpeed(state) > 1 && tool.isCorrectToolForDrops(state) && level.mayInteract(player, pos);
     }
 
     // --- drops ---
@@ -119,6 +147,10 @@ final class AreaMining {
             player.level().addFreshEntity(item);
         }
         if (points > 0) ExperienceOrb.award(player.serverLevel(), player.position(), points);
+    }
+
+    static void forget(UUID player) {
+        WAITING.remove(player);
     }
 
     static void clear() {

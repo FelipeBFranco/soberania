@@ -107,7 +107,6 @@ public final class ArmorEffects {
                 BLADES.removeIf(blade -> blade.stands && blade.from.distanceToSqr(at) < 4);
                 scatter(random, metal, at.add(0, 0.8, 0), 18, 0.2, 3, 1.1F, 9);
                 crumbs(level, metal, at.add(0, 0.9, 0), 40, 0.6);
-                level.addParticle(ParticleTypes.FLASH, at.x, at.y + 0.9, at.z, 0, 0, 0);
             }
             case MetalEffectPayload.SHIELD -> {
                 Vec3 middle = who == null ? at.add(0, 1, 0) : who.getBoundingBox().getCenter();
@@ -129,7 +128,6 @@ public final class ArmorEffects {
                     level.addParticle(ParticleTypes.END_ROD, at.x + aside.x * 0.4, at.y + i * 0.3, at.z + aside.z * 0.4, 0, 0.12, 0);
                 }
                 crumbs(level, metal, middle, 60, 1.6);
-                level.addParticle(ParticleTypes.FLASH, middle.x, middle.y, middle.z, 0, 0, 0);
             }
             default -> {}
         }
@@ -205,7 +203,7 @@ public final class ArmorEffects {
             pose.translate(0, -loose.middle / 16, 0);
             VertexConsumer buffer = buffers.getBuffer(RenderType.entityCutoutNoCull(loose.texture));
             loose.piece.part().render(pose, buffer, LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY);
-            if (loose.piece.light() != null) loose.piece.light().render(pose, buffers.getBuffer(RenderType.entityTranslucentEmissive(loose.texture)), LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY);
+            if (loose.piece.light() != null) loose.piece.light().render(pose, new Shadeless(buffers.getBuffer(RenderType.entityTranslucentEmissive(loose.texture))), LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY);
             pose.popPose();
         }
         for (Loose loose : LOOSE) {

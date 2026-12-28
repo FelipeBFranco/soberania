@@ -85,8 +85,14 @@ public final class RoyalArmor extends ArmorItem {
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> lines, TooltipFlag flag) {
         lines.add(Component.translatable("soberania.armadura.conjunto").withStyle(ChatFormatting.GOLD));
         ArmorPower surge = ArmorPower.surgeOf(metal);
+        boolean all = flag.hasShiftDown() || metal == RoyalMetal.STIFLERITA;
+        if (!all) {
+            Component below = Component.translatable("soberania.armadura.metal." + RoyalMetal.values()[metal.ordinal() - 1].id);
+            lines.add(Component.literal(" ").append(Component.translatable("soberania.armadura.debaixo", below)).withStyle(ChatFormatting.DARK_GRAY));
+        }
         for (ArmorPower power : ArmorPower.values()) {
-            if (!power.in(metal) || power.isSurge() && power != surge) continue;
+            // The rest is a list too long for the screen: it opens with Shift.
+            if (!power.in(metal) || power.isSurge() && power != surge || !all && power.metal != metal && power != surge) continue;
             lines.add(Component.literal(" ").append(power.tip().withStyle(power.isSurge() ? ChatFormatting.YELLOW : ChatFormatting.GRAY)));
         }
     }

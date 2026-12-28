@@ -56,6 +56,7 @@ final class RoyalArmorModel extends HumanoidModel<LivingEntity> {
             return;
         }
         shining = false;
+        VertexConsumer shadeless = new Shadeless(buffer);
         for (Piece piece : shape.pieces()) {
             if (piece.light() == null || !piece.part().visible || piece.inside() != null && !piece.inside().part().visible) continue;
             pose.pushPose();
@@ -64,7 +65,7 @@ final class RoyalArmorModel extends HumanoidModel<LivingEntity> {
             if (piece.inside() != null) piece.inside().part().translateAndRotate(pose);
             piece.part().translateAndRotate(pose);
             int strength = FastColor.as8BitChannel(ArmorMotion.light(metal, piece.phase(), now));
-            piece.light().render(pose, buffer, LightTexture.FULL_BRIGHT, overlay, FastColor.ARGB32.color(255, strength, strength, strength));
+            piece.light().render(pose, shadeless, LightTexture.FULL_BRIGHT, overlay, FastColor.ARGB32.color(255, strength, strength, strength));
             pose.popPose();
         }
     }

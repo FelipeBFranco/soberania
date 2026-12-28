@@ -156,7 +156,7 @@
 				}
 				{
 					id: "4B00000003004002"
-					item: { count: 8, id: "neovitae:tabula_rasa" }
+					item: { count: 32, id: "neovitae:tabula_rasa" }
 					type: "item"
 				}
 			]
@@ -455,9 +455,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4B0000000300C002"
-					item: { count: 8, id: "neovitae:tabula_robur" }
-					type: "item"
+					table_id: 8791026472631533568L
+					type: "random"
 				}
 			]
 			subtitle: "Quanto ainda me resta?"

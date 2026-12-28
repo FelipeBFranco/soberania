@@ -139,7 +139,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/umbreon | Domar um Umbreon"]
-premios = ["xp 90", "item minecraft:golden_carrot 32"]
+premios = ["xp 90", "item minecraft:golden_carrot 64"]
 icone = "soberania_companheiros:ovo_de_umbreon"
 opcional = true
 
@@ -155,7 +155,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/litten | Domar um Litten"]
-premios = ["xp 90", "item minecraft:magma_block 32"]
+premios = ["xp 90", "item minecraft:cooked_salmon 64"]
 icone = "soberania_companheiros:ovo_de_litten"
 opcional = true
 

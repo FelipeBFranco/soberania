@@ -637,9 +637,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "0C0000000300F002"
-					item: { count: 8, id: "mekanism:enriched_redstone" }
-					type: "item"
+					table_id: 8791026472628912128L
+					type: "random"
 				}
 			]
 			shape: "diamond"

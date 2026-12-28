@@ -417,7 +417,7 @@
 				}
 				{
 					id: "300000000300B002"
-					item: { count: 32, id: "minecraft:firework_rocket" }
+					item: { count: 64, id: "minecraft:firework_rocket" }
 					type: "item"
 				}
 			]

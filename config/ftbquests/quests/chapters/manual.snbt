@@ -442,7 +442,7 @@
 				}
 				{
 					id: "230000000301C002"
-					item: { count: 2, id: "sophisticatedstorage:basic_tier_upgrade" }
+					item: { count: 2, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
 					type: "item"
 				}
 			]

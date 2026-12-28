@@ -2885,7 +2885,7 @@
   "laser": {
    "n": 19,
    "p": {
-    "item industrialforegoing:white_laser_lens": 2,
+    "sorteio indforegoing_2": 2,
     "xp": 1
    },
    "t": {
@@ -4009,7 +4009,7 @@
   "cabo": {
    "n": 20,
    "p": {
-    "item toms_storage:inventory_interface": 2,
+    "sorteio toms": 2,
     "xp": 1
    },
    "t": {
@@ -4081,7 +4081,7 @@
   "chave": {
    "n": 25,
    "p": {
-    "item minecraft:hopper": 2,
+    "item pipez:universal_pipe": 2,
     "xp": 1
    },
    "t": {
@@ -4316,7 +4316,7 @@
   "nao_acho": {
    "n": 1,
    "p": {
-    "item sophisticatedstorage:basic_tier_upgrade": 2,
+    "item sophisticatedstorage:basic_to_iron_tier_upgrade": 2,
     "xp": 1
    },
    "t": {
@@ -4425,7 +4425,7 @@
   "terminal_criacao": {
    "n": 23,
    "p": {
-    "item toms_storage:filing_cabinet": 2,
+    "sorteio toms": 2,
     "xp": 1
    },
    "t": {
@@ -4658,7 +4658,7 @@
   "controle": {
    "n": 72,
    "p": {
-    "item ars_controle:scroll_holder": 2,
+    "sorteio ars_1": 2,
     "xp": 1
    },
    "t": {
@@ -6139,7 +6139,7 @@
   "litten": {
    "n": 9,
    "p": {
-    "item minecraft:magma_block": 2,
+    "item minecraft:cooked_salmon": 2,
     "xp": 1
    },
    "t": {
@@ -6365,7 +6365,7 @@
   "chave": {
    "n": 4,
    "p": {
-    "item create:linear_chassis": 2,
+    "sorteio create_1": 2,
     "xp": 1
    },
    "t": {
@@ -6459,7 +6459,7 @@
   "empacotadora": {
    "n": 58,
    "p": {
-    "item create:package_filter": 2,
+    "sorteio create_1": 2,
     "xp": 1
    },
    "t": {
@@ -6513,7 +6513,7 @@
   "fabricador": {
    "n": 36,
    "p": {
-    "item create:crafter_slot_cover": 2,
+    "sorteio create_2": 2,
     "xp": 1
    },
    "t": {
@@ -6569,7 +6569,7 @@
   "funil_latao": {
    "n": 18,
    "p": {
-    "item create:attribute_filter": 2,
+    "sorteio create_1": 2,
     "xp": 1
    },
    "t": {
@@ -6612,7 +6612,7 @@
   "interface": {
    "n": 49,
    "p": {
-    "item create:gantry_shaft": 2,
+    "sorteio create_2": 2,
     "xp": 1
    },
    "t": {
@@ -6741,7 +6741,7 @@
   "medidores": {
    "n": 6,
    "p": {
-    "item create:large_cogwheel": 2,
+    "sorteio create_1": 2,
     "xp": 1
    },
    "t": {
@@ -6904,7 +6904,7 @@
   "ra_porto": {
    "n": 61,
    "p": {
-    "item create:chain_conveyor": 2,
+    "sorteio create_2": 2,
     "xp": 1
    },
    "t": {
@@ -7223,7 +7223,7 @@
   "aglomerante": {
    "n": 8,
    "p": {
-    "item enderio:conduit_binder": 2,
+    "sorteio enderio_1": 2,
     "xp": 1
    },
    "t": {
@@ -7339,7 +7339,7 @@
   "fachada": {
    "n": 9,
    "p": {
-    "item enderio:conduit_facade": 2,
+    "sorteio enderio_1": 2,
     "xp": 1
    },
    "t": {
@@ -7886,7 +7886,7 @@
   "martelo": {
    "n": 1,
    "p": {
-    "item immersiveengineering:treated_wood_horizontal": 2,
+    "sorteio immersive_1": 2,
     "xp": 1
    },
    "t": {
@@ -7920,7 +7920,7 @@
   "pe_de_cabra": {
    "n": 20,
    "p": {
-    "item railcraft:coupler_track_kit": 2,
+    "sorteio railcraft": 2,
     "xp": 1
    },
    "t": {
@@ -8148,7 +8148,7 @@
   "fam_mekanism": {
    "n": 15,
    "p": {
-    "item mekanism:enriched_redstone": 2,
+    "sorteio mekanism_1": 2,
     "xp": 1
    },
    "t": {
@@ -9386,7 +9386,7 @@
   "bigorna_de_pedra": {
    "n": 1,
    "p": {
-    "item silentgear:template_board": 2,
+    "sorteio silentgear_1": 2,
     "xp": 1
    },
    "t": {
@@ -10875,7 +10875,7 @@
   "inferium": {
    "n": 1,
    "p": {
-    "item minecraft:bone_meal": 2,
+    "item mysticalagriculture:inferium_essence": 2,
     "xp": 1
    },
    "t": {
@@ -10969,7 +10969,7 @@
   "baus_proximos": {
    "n": 28,
    "p": {
-    "item sophisticatedstorage:basic_tier_upgrade": 2,
+    "item sophisticatedstorage:basic_to_iron_tier_upgrade": 2,
     "xp": 1
    },
    "t": {
@@ -11502,7 +11502,7 @@
   "serraria": {
    "n": 8,
    "p": {
-    "item mekanism:bio_fuel": 2,
+    "sorteio mekanism_1": 2,
     "xp": 1
    },
    "t": {
@@ -11930,7 +11930,7 @@
   "orc": {
    "n": 8,
    "p": {
-    "item minecraft:golden_carrot": 2,
+    "item tensura:high_potion": 2,
     "xp": 1
    },
    "t": {
@@ -12087,7 +12087,7 @@
   "giz_branco": {
    "n": 6,
    "p": {
-    "item occultism:purified_ink": 2,
+    "sorteio occultism_1": 2,
     "xp": 1
    },
    "t": {
@@ -12128,7 +12128,7 @@
   "matriz": {
    "n": 20,
    "p": {
-    "item occultism:otherstone_pedestal": 2,
+    "sorteio occultism_1": 2,
     "xp": 1
    },
    "t": {
@@ -12370,6 +12370,7 @@
   "escola": {
    "n": 21,
    "p": {
+    "item minecolonies:ancienttome": 3,
     "item minecraft:bookshelf": 2,
     "xp": 1
    },
@@ -12537,6 +12538,7 @@
    "p": {
     "item minecraft:iron_pickaxe": 3,
     "item minecraft:ladder": 2,
+    "sorteio reino_1": 4,
     "xp": 1
    },
    "t": {
@@ -12547,6 +12549,7 @@
    "n": 49,
    "p": {
     "item minecraft:stone_bricks": 2,
+    "sorteio reino_1": 3,
     "xp": 1
    },
    "t": {
@@ -12556,7 +12559,7 @@
   "ordem": {
    "n": 4,
    "p": {
-    "item minecolonies:blockwaypoint": 2,
+    "item minecolonies:scroll_tp": 2,
     "xp": 1
    },
    "t": {
@@ -12610,6 +12613,7 @@
    "n": 31,
    "p": {
     "item minecraft:stone_bricks": 2,
+    "sorteio reino_1": 3,
     "xp": 1
    },
    "t": {
@@ -12629,7 +12633,7 @@
   "pescador": {
    "n": 25,
    "p": {
-    "item aquaculture:iron_fishing_rod": 2,
+    "sorteio pesca": 2,
     "xp": 1
    },
    "t": {
@@ -12755,6 +12759,7 @@
    "n": 15,
    "p": {
     "item minecraft:white_bed": 2,
+    "sorteio reino_1": 3,
     "xp": 1
    },
    "t": {
@@ -12785,6 +12790,7 @@
    "n": 30,
    "p": {
     "item minecraft:oak_log": 2,
+    "sorteio reino_1": 3,
     "xp": 1
    },
    "t": {
@@ -12862,7 +12868,7 @@
   "centrifuga": {
    "n": 7,
    "p": {
-    "item oritech:carbon_fibre_strands": 2,
+    "sorteio oritech_1": 2,
     "xp": 1
    },
    "t": {
@@ -13345,7 +13351,7 @@
   "harpia": {
    "n": 2,
    "p": {
-    "item minecraft:feather": 2,
+    "item tensura:medium_quality_magic_crystal": 2,
     "xp": 1
    },
    "t": {
@@ -13959,7 +13965,7 @@
   "artefato_na_mesa": {
    "n": 3,
    "p": {
-    "item minecraft:golden_apple": 2,
+    "sorteio artefatos": 2,
     "xp": 1
    },
    "t": {
@@ -14169,7 +14175,7 @@
   "catacumba": {
    "n": 5,
    "p": {
-    "item minecraft:golden_apple": 2,
+    "sorteio saque_1": 2,
     "xp": 1
    },
    "t": {
@@ -14312,7 +14318,7 @@
   "tumba": {
    "n": 10,
    "p": {
-    "item minecraft:gold_block": 2,
+    "sorteio saque_1": 2,
     "xp": 1
    },
    "t": {
@@ -14595,7 +14601,7 @@
   "selo_divinacao": {
    "n": 12,
    "p": {
-    "item neovitae:tabula_robur": 2,
+    "sorteio neovitae_1": 2,
     "xp": 1
    },
    "t": {

@@ -129,7 +129,7 @@ texto = [
 ]
 depende = ["fundicao"]
 tarefas = ["item enderio:conduit_binder 32"]
-premios = ["xp 120", "item enderio:conduit_binder 32"]
+premios = ["xp 120", "sorteio enderio_1"]
 
 [[q]]
 nome = "fachada"
@@ -144,7 +144,7 @@ texto = [
 depende = ["aglomerante"]
 tarefas = ["item enderio:conduit_facade 4", "item enderio:painting_machine"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 120", "item enderio:conduit_facade 8"]
+premios = ["xp 120", "sorteio enderio_1"]
 opcional = true
 
 [[q]]

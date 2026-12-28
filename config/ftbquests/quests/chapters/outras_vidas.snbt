@@ -159,7 +159,7 @@
 				}
 				{
 					id: "3C00000003002002"
-					item: { count: 32, id: "minecraft:feather" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]

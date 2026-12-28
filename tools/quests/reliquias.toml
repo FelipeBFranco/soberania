@@ -51,7 +51,7 @@ texto = [
 ]
 depende = ["artefato"]
 tarefas = ["avanco artifacts:adventurous_eater | Comer um artefato"]
-premios = ["xp 100", "item minecraft:golden_apple 6"]
+premios = ["xp 100", "sorteio artefatos"]
 icone = "artifacts:everlasting_beef"
 opcional = true
 

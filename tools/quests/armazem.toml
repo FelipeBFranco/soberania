@@ -17,7 +17,7 @@ sub = "Está em algum dos onze baús"
 texto = ["Faça quatro baús e dê um assunto a cada um: &epedra e terra&r, &emetais&r, &ecomida&r, &eo resto&r.", "", "Parece pouco, mas todo reino que trava, trava aqui: o material existe e ninguém sabe onde.", "", "Este capítulo vai em ordem: primeiro a mochila e os baús, depois arrumar, depois um terminal que mostra tudo, depois canos que carregam por você e, no fim, o Armazém da colônia. Pare onde já estiver bom.", "", "&7Dica: uma moldura com o item na frente do baú vale mais que a sua memória.&r"]
 depende = ["era0:despertar"]
 tarefas = ["item minecraft:chest 4"]
-premios = ["xp 30", "item sophisticatedstorage:basic_tier_upgrade 2"]
+premios = ["xp 30", "item sophisticatedstorage:basic_to_iron_tier_upgrade 2"]
 
 [[q]]
 nome = "mochila_cobre"
@@ -215,7 +215,7 @@ sub = "Quando a sala fica pequena"
 texto = ["O &bCabo de Inventário&r leva a rede até onde os baús não se encostam: outra sala, o porão, a torre.", "", "O cabo sozinho não fala com ninguém. Em cada ponta vai um &bConector de Cabo de Inventário&r, encostado no baú ou no terminal, e a rede ainda precisa do Conector de Inventário que você já fez.", "", "&7Dica: cabo à vista é feio. Passe-o por baixo do piso antes de assentar o chão, e não depois.&r"]
 depende = ["terminal"]
 tarefas = ["item toms_storage:inventory_cable 16", "item toms_storage:inventory_cable_connector 2"]
-premios = ["xp 80", "item toms_storage:inventory_interface"]
+premios = ["xp 80", "sorteio toms"]
 
 [[q]]
 nome = "funil_da_rede"
@@ -246,7 +246,7 @@ opcional = true
 texto = ["O &bTerminal de Criação&r é o terminal com bancada embutida: ele puxa os ingredientes direto dos baús.", "", "&6Atenção:&r a receita deste pack pede um &6Sigilo Arcano&r, trabalho do Feiticeiro da colônia. É peça da &6Era II&r. Se ainda não chegou lá, deixe esta missão dormir: o terminal comum já resolve.", "", "&7Dica: enquanto isso, uma bancada ao lado do terminal faz quase o mesmo serviço.&r"]
 depende = ["terminal"]
 tarefas = ["item toms_storage:crafting_terminal"]
-premios = ["xp 200", "item toms_storage:filing_cabinet"]
+premios = ["xp 200", "sorteio toms"]
 
 # ───────────── Canos ─────────────
 
@@ -269,7 +269,7 @@ sub = "Dois sílex, dois gravetos, zero mistério"
 texto = ["Com a &bChave de Tubos&r na mão, &eagache e clique com o direito&r na ponta do tubo que encosta no baú de origem. Ela muda para o modo de extração, e os itens começam a andar.", "", "Só a origem precisa disso. As outras pontas já recebem sozinhas.", "", "&7Dica: insistir com a chave na mesma ponta alterna os estados, e um deles é desconectado. Se dois tubos vizinhos se grudaram sem querer, é assim que se separa.&r"]
 depende = ["cano"]
 tarefas = ["item pipez:wrench", "marcar Um baú abastece outro sem mim"]
-premios = ["xp 50", "item minecraft:hopper 6"]
+premios = ["xp 50", "item pipez:universal_pipe 8"]
 
 [[q]]
 nome = "cano_melhoria"
@@ -356,7 +356,7 @@ sub = "O faz-tudo da oficina"
 texto = ["O &bRoteador Modular&r é uma caixa vazia que obedece aos &bmódulos&r que você põe dentro: até nove, executados em ordem, uma vez por segundo.", "", "Ele segura uma pilha por vez no meio. Pense assim: um módulo &etraz&r, outro &eleva&r. Não gasta energia.", "", "Quando vale: tarefas pequenas e esquisitas, em que um cano seria exagero ou não daria conta.", "", "&7Dica: todo módulo parte do Módulo em Branco. Faça uma dúzia de uma vez.&r"]
 depende = ["cano"]
 tarefas = ["item modularrouters:modular_router"]
-premios = ["xp 100", "item modularrouters:blank_module 6"]
+premios = ["xp 100", "item modularrouters:blank_module 12"]
 
 [[q]]
 nome = "modulo_puxador"
@@ -386,7 +386,7 @@ sub = "O chão da fazenda, limpo"
 texto = ["O &bMódulo Aspirador&r recolhe os itens caídos em volta do roteador. Um emissor em seguida guarda tudo no baú.", "", "Use onde as coisas caem no chão: fazenda de monstros, abate, plantação colhida por máquina.", "", "&7Dica: ele pede um olho do Ender. E não ponha perto da porta de casa, a menos que goste de ver sumir o que largou no chão.&r"]
 depende = ["modulo_emissor"]
 tarefas = ["item modularrouters:vacuum_module"]
-premios = ["xp 80", "item modularrouters:range_up_augment 2"]
+premios = ["xp 80", "item modularrouters:range_up_augment 4"]
 
 [[q]]
 nome = "modulo_quebrador"

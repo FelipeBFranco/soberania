@@ -86,7 +86,7 @@ texto = [
 ]
 depende = ["reserva", "estilo"]
 tarefas = ["marcar Entendi a ordem"]
-premios = ["xp 50", "item minecolonies:blockwaypoint 8"]
+premios = ["xp 50", "item minecolonies:scroll_tp 3"]
 icone = "minecraft:writable_book"
 
 [[q]]
@@ -278,7 +278,7 @@ texto = [
 ]
 depende = ["era1:cinco_almas"]
 tarefas = ["avanco minecolonies:minecolonies/build_citizen"]
-premios = ["xp 100", "item minecraft:white_bed 4"]
+premios = ["xp 100", "item minecraft:white_bed 4", "sorteio reino_1"]
 icone = "minecolonies:blockhutcitizen"
 
 [[q]]
@@ -385,7 +385,7 @@ texto = [
 ]
 depende = ["residencia", "era1:universidade"]
 tarefas = ["avanco soberania:oficios/escola"]
-premios = ["xp 150", "item minecraft:bookshelf 12"]
+premios = ["xp 150", "item minecraft:bookshelf 12", "item minecolonies:ancienttome 2"]
 
 [[q]]
 nome = "felicidade"
@@ -420,7 +420,7 @@ texto = [
 ]
 depende = ["era1:pedido"]
 tarefas = ["avanco minecolonies:production/build_miner"]
-premios = ["xp 150", "item minecraft:iron_pickaxe 2", "item minecraft:ladder 64"]
+premios = ["xp 150", "item minecraft:iron_pickaxe 2", "item minecraft:ladder 64", "sorteio reino_1"]
 icone = "minecolonies:blockhutminer"
 
 [[q]]
@@ -454,7 +454,7 @@ texto = [
 ]
 depende = ["mina"]
 tarefas = ["avanco minecolonies:production/build_fisherman"]
-premios = ["xp 100", "item aquaculture:iron_fishing_rod"]
+premios = ["xp 100", "sorteio pesca"]
 icone = "minecolonies:blockhutfisherman"
 
 [[q]]
@@ -541,7 +541,7 @@ texto = [
 ]
 depende = ["pesquisa", "era1:lenhador"]
 tarefas = ["avanco minecolonies:production/build_sawmill"]
-premios = ["xp 150", "item minecraft:oak_log 128"]
+premios = ["xp 150", "item minecraft:oak_log 128", "sorteio reino_1"]
 icone = "minecolonies:blockhutsawmill"
 
 [[q]]
@@ -558,7 +558,7 @@ texto = [
 ]
 depende = ["pesquisa", "mina"]
 tarefas = ["avanco minecolonies:production/build_stonemason"]
-premios = ["xp 150", "item minecraft:stone_bricks 128"]
+premios = ["xp 150", "item minecraft:stone_bricks 128", "sorteio reino_1"]
 icone = "minecolonies:blockhutstonemason"
 
 [[q]]
@@ -871,7 +871,7 @@ texto = [
 ]
 depende = ["patrulha", "ordem"]
 tarefas = ["avanco soberania:oficios/guarita"]
-premios = ["xp 150", "item minecraft:stone_bricks 192"]
+premios = ["xp 150", "item minecraft:stone_bricks 192", "sorteio reino_1"]
 
 # ───────────────────────── Vassalos na colônia ─────────────────────────
 

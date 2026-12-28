@@ -74,7 +74,7 @@ texto = [
 ]
 depende = ["oficina", "era0:prensa"]
 tarefas = ["item create:wrench"]
-premios = ["xp 100", "item create:linear_chassis 4"]
+premios = ["xp 100", "sorteio create_1"]
 
 [[q]]
 nome = "oculos"
@@ -109,7 +109,7 @@ texto = [
 ]
 depende = ["oficina"]
 tarefas = ["item create:speedometer", "item create:stressometer"]
-premios = ["xp 100", "item create:large_cogwheel 6"]
+premios = ["xp 100", "sorteio create_1"]
 
 [[q]]
 nome = "roda_grande"
@@ -314,7 +314,7 @@ texto = [
 ]
 depende = ["funil", "tubo"]
 tarefas = ["item create:brass_funnel 2", "item create:filter"]
-premios = ["xp 100", "item create:attribute_filter 2"]
+premios = ["xp 100", "sorteio create_1"]
 icone = "create:brass_funnel"
 
 [[q]]
@@ -632,7 +632,7 @@ texto = [
 ]
 depende = ["latao", "tubo"]
 tarefas = ["item create:mechanical_crafter 9", "avanco create:mechanical_crafter | Pôr fabricadores para funcionar"]
-premios = ["xp 150", "item create:crafter_slot_cover 8"]
+premios = ["xp 150", "sorteio create_2"]
 icone = "create:mechanical_crafter"
 
 [[q]]
@@ -856,7 +856,7 @@ texto = [
 ]
 depende = ["fazenda"]
 tarefas = ["item create:portable_storage_interface 2", "avanco create:portable_storage_interface | Trocar itens com uma engenhoca"]
-premios = ["xp 150", "item create:gantry_shaft 8"]
+premios = ["xp 150", "sorteio create_2"]
 icone = "create:portable_storage_interface"
 
 [[q]]
@@ -1016,7 +1016,7 @@ texto = [
 ]
 depende = ["papelao"]
 tarefas = ["item create:packager", "avanco create:packager | Embalar itens de um inventário"]
-premios = ["xp 150", "item create:package_filter 3"]
+premios = ["xp 150", "sorteio create_1"]
 icone = "create:packager"
 
 [[q]]
@@ -1067,7 +1067,7 @@ texto = [
 ]
 depende = ["empacotadora"]
 tarefas = ["item create:chain_conveyor 2", "item create:package_frogport 2", "avanco create:frogport | Receber uma caixa com a rã"]
-premios = ["xp 200", "item create:chain_conveyor 2"]
+premios = ["xp 200", "sorteio create_2"]
 icone = "create:package_frogport"
 
 [[q]]

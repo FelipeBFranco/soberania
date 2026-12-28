@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item immersiveengineering:hammer", "item immersiveengineering:manual"]
-premios = ["xp 100", "item immersiveengineering:treated_wood_horizontal 32"]
+premios = ["xp 100", "sorteio immersive_1"]
 
 [[q]]
 nome = "coque"
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["madeira_tratada"]
 tarefas = ["avanco immersiveengineering:main/place_dynamo | Colocar um Dínamo", "avanco immersiveengineering:main/place_windmill | Colocar um Moinho de Vento"]
-premios = ["xp 120", "item immersiveengineering:windmill_blade 4"]
+premios = ["xp 120", "item immersiveengineering:windmill_blade 8"]
 icone = "immersiveengineering:windmill"
 
 [[q]]
@@ -317,7 +317,7 @@ texto = [
 ]
 depende = ["trilho"]
 tarefas = ["avanco railcraft:carts/link_carts | Engatar dois carrinhos", "item railcraft:iron_spike_maul"]
-premios = ["xp 120", "item railcraft:coupler_track_kit 4"]
+premios = ["xp 120", "sorteio railcraft"]
 icone = "railcraft:iron_crowbar"
 
 [[q]]

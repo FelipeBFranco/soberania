@@ -17,7 +17,7 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.Container;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.PotionItem;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.level.block.BarrelBlock;
 import net.minecraft.world.level.block.ChestBlock;
@@ -175,7 +175,8 @@ public final class ChestCleaner {
         if (stack.has(DataComponents.CUSTOM_NAME) || stack.is(KEEP)) return false;
         if (stack.is(JUNK) || tier > 1 && stack.is(JUNK_FROM_TIER_TWO)) return true;
         if (stack.is(WEAK_GEAR)) return isPlain(stack);
-        return stack.getItem() instanceof PotionItem && !stack.getOrDefault(DataComponents.POTION_CONTENTS, PotionContents.EMPTY).hasEffects();
+        // a bottle of water; potions of other mods keep their effect in the item itself, not in the component
+        return (stack.is(Items.POTION) || stack.is(Items.SPLASH_POTION) || stack.is(Items.LINGERING_POTION)) && !stack.getOrDefault(DataComponents.POTION_CONTENTS, PotionContents.EMPTY).hasEffects();
     }
 
     /** No enchantment, affix, trim or anything else besides wear. */

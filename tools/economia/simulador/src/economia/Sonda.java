@@ -127,7 +127,7 @@ public class Sonda {
     static boolean lixo(ItemStack p, int faixa) {
         String c = LIXO.get(BuiltInRegistries.ITEM.getKey(p.getItem()).toString());
         if (p.has(DataComponents.CUSTOM_NAME)) return false;
-        if (c == null) return p.getItem() instanceof PotionItem && !p.getOrDefault(DataComponents.POTION_CONTENTS, net.minecraft.world.item.alchemy.PotionContents.EMPTY).hasEffects();
+        if (c == null) return (p.is(net.minecraft.world.item.Items.POTION) || p.is(net.minecraft.world.item.Items.SPLASH_POTION) || p.is(net.minecraft.world.item.Items.LINGERING_POTION)) && !p.getOrDefault(DataComponents.POTION_CONTENTS, net.minecraft.world.item.alchemy.PotionContents.EMPTY).hasEffects();
         if (c.equals("sempre")) return true;
         if (c.equals("faixa2")) return faixa > 1;
         return !p.isEnchanted() && p.getComponentsPatch().entrySet().stream().allMatch(e -> e.getKey() == DataComponents.DAMAGE || e.getKey() == DataComponents.ENCHANTMENTS || e.getValue().isEmpty());
@@ -165,8 +165,9 @@ public class Sonda {
     }
     static void abrir(MinecraftServer s, int cada) throws Exception {
         regras(); ServerLevel n = s.overworld(); int total = 0, sujos = 0, vazios = 0;
-        Class<?> lootr = Class.forName("noobanidus.mods.lootr.common.api.data.ILootrInfoProvider"), api = Class.forName("noobanidus.mods.lootr.common.api.LootrAPI");
-        var abre = api.getMethod("getInventory", lootr, net.minecraft.server.level.ServerPlayer.class); var tab = lootr.getMethod("getInfoLootTable");
+        Class<?> lootr = Class.forName("noobanidus.mods.lootr.common.api.data.ILootrInfoProvider"), enche = Class.forName("noobanidus.mods.lootr.common.api.data.DefaultLootFiller");
+        // O Lootr não enche baú para jogador de mentira (LootrSavedData.createInventory): a sonda chama o enchedor que ele chamaria
+        var abre = enche.getMethod("unpackLootTable", lootr, net.minecraft.world.entity.player.Player.class, net.minecraft.world.Container.class); Object enchedor = enche.getMethod("getInstance").invoke(null); var tab = lootr.getMethod("getInfoLootTable");
         try (var w = Files.newBufferedWriter(DIR.resolve("abertos.jsonl"))) {
             for (var e : ERGUIDAS.entrySet()) {
                 Map<String, Integer> porTabela = new HashMap<>(); int nesta = 0;
@@ -183,8 +184,8 @@ public class Sonda {
                     if (k == null || nesta >= cada || porTabela.merge(k.location().toString(), 1, Integer::sum) > 2) continue;
                     var quem = net.neoforged.neoforge.common.util.FakePlayerFactory.get(n, new com.mojang.authlib.GameProfile(UUID.randomUUID(), "teste" + total)); quem.setPos(Vec3.atCenterOf(be.getBlockPos()));
                     net.minecraft.world.Container c;
-                    if (via.equals("lootr")) c = (net.minecraft.world.Container) abre.invoke(null, be, quem); else { ((net.minecraft.world.RandomizableContainer) be).unpackLootTable(quem); c = (net.minecraft.world.Container) be; }
-                    if (c == null) continue; nesta++; total++;
+                    if (via.equals("lootr")) { c = new net.minecraft.world.SimpleContainer(27); abre.invoke(enchedor, be, quem, c); } else { ((net.minecraft.world.RandomizableContainer) be).unpackLootTable(quem); c = (net.minecraft.world.Container) be; }
+                    nesta++; total++;
                     String id = k.location().toString(); int fx = FAIXA.getOrDefault(id, 1), sj = 0; Map<String, Integer> tem = new TreeMap<>(); int oc = 0;
                     for (int q = 0; q < c.getContainerSize(); q++) { var st = c.getItem(q); if (st.isEmpty()) continue; oc++; if (lixo(st, fx)) sj++; tem.merge(BuiltInRegistries.ITEM.getKey(st.getItem()) + (st.isEnchanted() ? "#enc" : ""), st.getCount(), Integer::sum); }
                     if (sj > 0) sujos++; if (oc == 0) vazios++;

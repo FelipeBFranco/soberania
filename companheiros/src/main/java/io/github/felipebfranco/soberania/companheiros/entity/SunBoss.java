@@ -1049,7 +1049,10 @@ public class SunBoss extends PathfinderMob implements GeoEntity, Enemy {
     void strike(LivingEntity victim, CompanionConfig.Blow blow, double push) {
         if (!SunHit.land(this, victim, blow, CompanionConfig.damage(blow), CompanionConfig.share(blow))) return;
         if (push > 0) shove(victim, push);
-        if (victim instanceof Player player) fighters.add(player.getUUID());
+        // The blows reach a little past the arena; who only watches from there did not fight.
+        if (victim instanceof Player player && level() instanceof ServerLevel level && altar(level) instanceof SunAltarEntity home && home.covers(player.position(), 0)) {
+            fighters.add(player.getUUID());
+        }
     }
 
     // ---- what it does not take part in

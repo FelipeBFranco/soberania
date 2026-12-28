@@ -12,7 +12,7 @@ import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 import java.io.IOException;
 
-/** {@code /soberania capital onde | recolar | consertar | fundar | proteger}. All but the first need operator rights. */
+/** {@code /soberania capital onde | recolar | consertar | arredores | fundar | proteger}. All but the first need operator rights. */
 public final class CapitalCommand {
     private CapitalCommand() {}
 
@@ -22,6 +22,8 @@ public final class CapitalCommand {
             .then(Commands.literal("onde").executes(CapitalCommand::where))
             .then(Commands.literal("recolar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::repaste))
             .then(Commands.literal("consertar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::repair))
+            .then(Commands.literal("arredores").requires(s -> s.hasPermission(3)).executes(context -> surroundings(context, false))
+                .then(Commands.literal("ver").executes(context -> surroundings(context, true))))
             .then(Commands.literal("proteger").requires(s -> s.hasPermission(3)).executes(CapitalCommand::protect))
             .then(Commands.literal("fundar").requires(s -> s.hasPermission(3)).executes(CapitalCommand::found))));
     }
@@ -42,6 +44,14 @@ public final class CapitalCommand {
         if (!CapitalData.of(context.getSource().getServer()).isBuilt()) return fail(context, "Este mundo não tem capital.");
         CapitalEvents.update(context.getSource().getServer(), true);
         return say(context, "A capital está sendo consertada. O resultado sai no registro do servidor.");
+    }
+
+    /** Evens out the land between the walls and the country, for cities whose strip was raised to the tree tops. */
+    private static int surroundings(CommandContext<CommandSourceStack> context, boolean onlyLook) {
+        CommandSourceStack source = context.getSource();
+        if (!CapitalBelt.start(source.getServer(), onlyLook, text -> source.sendSuccess(() -> Component.literal(text), true)))
+            return fail(context, "Este mundo não tem capital, ou os arredores já estão sendo acertados.");
+        return say(context, onlyLook ? "Medindo o terreno em volta da capital. Nada será mudado." : "Acertando o terreno em volta da capital.");
     }
 
     /** For worlds older than the capital: builds it around the player, over whatever is there. */

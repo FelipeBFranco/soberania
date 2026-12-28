@@ -263,10 +263,58 @@ public final class Legions {
     static void quarrel(UUID owner, @Nullable Entity other) {
         Session session = SESSIONS.get(owner);
         if (session == null || !(other instanceof LivingEntity foe) || !foe.isAlive() || ShadowTies.isFriend(owner, foe)) return;
-        if (!session.foes.mark(foe.getUUID(), foe, session.server.getTickCount())) return;
+        if (session.foes.mark(foe.getUUID(), foe, session.server.getTickCount())) call(session);
+    }
+
+    /** Whoever has nothing better to do goes for the foe that just showed up. The bearer comes before any friend. */
+    private static void call(Session session) {
         for (RaisedShadow raised : session.out) {
-            if (raised != null && raised.risen && raised.foe == null) ShadowMind.aim(raised, nearestFoe(session, raised.mob), session.server.getTickCount());
+            if (raised != null && raised.risen && (raised.foe == null || session.foes.friendOf(raised.foe.getUUID()) != null)) {
+                ShadowMind.aim(raised, nearestFoe(session, raised.mob), session.server.getTickCount());
+            }
         }
+    }
+
+    /** A shadow hurt its foe: they are still at it, for whatever reason it began. */
+    static void fightOn(UUID owner, Entity foe) {
+        Session session = SESSIONS.get(owner);
+        if (session != null) session.foes.renew(foe.getUUID(), session.server.getTickCount());
+    }
+
+    /** Somebody hurt this player: the shadows of everyone of the same group who is close by stand up for them. */
+    static void defend(ServerPlayer friend, Entity striker) {
+        int range = BridgeConfig.SHADOW_GUARD_RANGE.get();
+        if (range <= 0 || SESSIONS.isEmpty()) return;
+        for (Session session : SESSIONS.values()) {
+            if (session.server != friend.server || session.id.equals(friend.getUUID())) continue;
+            ServerPlayer bearer = session.player();
+            if (bearer == null || !bearer.isAlive() || bearer.level() != friend.level() || bearer.distanceToSqr(friend) > (double) range * range) continue;
+            // Between friends, or by the bearer's own hand, it is nobody's quarrel.
+            if (!ShadowTies.isMate(session.id, friend.getUUID()) || ShadowTies.isFriend(session.id, striker)) continue;
+            boolean news = markFor(session, friend.getUUID(), striker);
+            for (LivingEntity sender : ShadowTies.sendersOf(striker)) news |= markFor(session, friend.getUUID(), sender);
+            if (news) call(session);
+        }
+    }
+
+    private static boolean markFor(Session session, UUID friend, Entity other) {
+        return other instanceof LivingEntity foe && foe.isAlive() && !ShadowTies.isFriend(session.id, foe)
+            && session.foes.markFor(friend, foe.getUUID(), foe, session.server.getTickCount());
+    }
+
+    /** Somebody hurt one of the shadows. Who only strikes back while they defend a friend still comes after the bearer's own foes. */
+    static void strikeBack(UUID owner, Entity striker) {
+        Session session = SESSIONS.get(owner);
+        if (session == null) return;
+        List<LivingEntity> senders = ShadowTies.sendersOf(striker);
+        UUID friend = session.foes.friendOf(striker.getUUID());
+        for (LivingEntity sender : senders) if (friend == null) friend = session.foes.friendOf(sender.getUUID());
+        if (friend == null || session.foes.has(striker.getUUID()) && session.foes.friendOf(striker.getUUID()) == null) {
+            quarrelWithAll(owner, striker);
+            return;
+        }
+        markFor(session, friend, striker);
+        for (LivingEntity sender : senders) markFor(session, friend, sender);
     }
 
     /** The same for whoever sent it: somebody else's creature does not go to fight on its own. */
@@ -784,6 +832,7 @@ public final class Legions {
         if (player == null) return;
         // Who joined the team or was tamed since then is no foe anymore.
         session.foes.forget(now, foe -> !foe.isAlive() || foe.isRemoved() || foe.level() != player.level() || ShadowTies.isFriend(session.id, foe));
+        session.foes.leave(friend -> !ShadowTies.isMate(session.id, friend));
         for (RaisedShadow raised : session.out) {
             if (raised == null) continue;
             Mob mob = raised.mob;
@@ -813,18 +862,24 @@ public final class Legions {
         showState(session, player, false);
     }
 
+    /** Who hurt a friend only has its turn when there is none of the bearer's own within reach. */
     @Nullable
     private static LivingEntity nearestFoe(Session session, Mob mob) {
-        LivingEntity best = null;
-        double nearest = FOE_RANGE * FOE_RANGE;
+        LivingEntity best = null, second = null;
+        double nearest = FOE_RANGE * FOE_RANGE, next = nearest;
         for (LivingEntity foe : session.foes.all()) {
             double distance = foe.distanceToSqr(mob);
-            if (distance < nearest && foe.isAlive() && mob.canAttack(foe)) {
+            boolean own = session.foes.friendOf(foe.getUUID()) == null;
+            if (distance >= (own ? nearest : next) || !foe.isAlive() || !mob.canAttack(foe)) continue;
+            if (own) {
                 nearest = distance;
                 best = foe;
+            } else {
+                next = distance;
+                second = foe;
             }
         }
-        return best;
+        return best != null ? best : second;
     }
 
     /** A shadow finished somebody off: the bearer learns from it. */
@@ -924,7 +979,12 @@ public final class Legions {
             player.getGameProfile().getName(), player.getHealth(), player.getMaxHealth(), energy == null ? 0 : energy.getMagicule(),
             skill == null ? 0 : skill.getMastery(), skill == null ? 0 : skill.getMaxMastery(), strengthOf(player), slotsOf(player), legion.chosen() + 1,
             legion.known().size(), session.foes.size())));
-        for (LivingEntity foe : session.foes.all()) lines.add(Component.literal(String.format("inimigo: %s, a %.1f, uuid %s", foe.getName().getString(), foe.distanceTo(player), foe.getUUID())));
+        for (LivingEntity foe : session.foes.all()) {
+            UUID friend = session.foes.friendOf(foe.getUUID());
+            ServerPlayer mate = friend == null ? null : player.server.getPlayerList().getPlayer(friend);
+            lines.add(Component.literal(String.format("inimigo: %s, a %.1f, uuid %s%s", foe.getName().getString(), foe.distanceTo(player), foe.getUUID(),
+                friend == null ? "" : ", só por ferir " + (mate == null ? friend : mate.getGameProfile().getName()))));
+        }
         for (int i = 0; i < slotsOf(player); i++) {
             Slot slot = legion.slot(i);
             Shadow shadow = legion.in(i);
@@ -966,6 +1026,12 @@ public final class Legions {
         if (session == null) return;
         session.foes.clear();
         for (RaisedShadow raised : session.out) if (raised != null) ShadowMind.aim(raised, null, session.server.getTickCount());
+    }
+
+    /** For testing: the thoughts of the next half second, now. */
+    static void thinkNow(ServerPlayer player) {
+        Session session = session(player);
+        if (session != null) think(session, session.server.getTickCount());
     }
 
     /** The ones out that already stand on their feet. */

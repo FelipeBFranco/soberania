@@ -1,0 +1,363 @@
+titulo = "Metais do reino — até o Cetro"
+dica = "Stiflerita, Velarita e Soberânio: decretos, ferramentas, armaduras, fornalhas e o Cetro da Coroa."
+grupo = "ferro"
+icone = "soberania:lingote_de_soberanio"
+ordem = 11
+prefixo = "5B"
+era = 3
+modo = "flexible"
+
+# Três metais, um depois do outro: cada um só cede à picareta do anterior. Números em tools/gerar_livro.py e config/ironfurnaces-common.toml.
+# Nenhuma missão daqui dá metal do reino, decreto nem Coração.
+
+# ── Stiflerita ──
+[[q]]
+nome = "stiflerita"
+ramo = "Stiflerita"
+papel = "abertura"
+titulo = "O fundo do mundo"
+sub = "Ela esperava alguém com a picareta certa"
+texto = [
+  "O primeiro metal do reino dorme na &bardósia&r, lá embaixo, entre as camadas &e-60 e -12&r. Só uma picareta de &enetherita&r tira a &bStiflerita&r da pedra.",
+  "",
+  "O mundo já existia antes dela? Não faz mal: os veios aparecem também em terra antiga. Colônia e terra com dono ficam de fora.",
+  "",
+  "&7Dica: a Câmara de Enriquecimento do Mekanism faz dois brutos de cada minério. Leve Toque Suave.&r",
+]
+depende = ["era_3_mana:coracao"]
+tarefas = ["item soberania:stiflerita_bruta"]
+premios = ["xp 200", "item mekanism:alloy_atomic 4"]
+icone = "soberania:stiflerita_bruta"
+sem_receita = "minério de Stiflerita, na ardósia profunda"
+
+[[q]]
+nome = "decreto_stiflerita"
+ramo = "Stiflerita"
+titulo = "Papel timbrado"
+sub = "Assinado, selado e pesado"
+texto = [
+  "O &bDecreto Imperial&r é o molde da &emesa de ferraria&r, e cada peça gasta um. Ele leva Coração do Reino, Peça de Mestre, Sigilo Arcano e o metal. Cada receita faz &edois&r.",
+  "",
+  "A conta é sempre a mesma: &edecreto + peça + lingote&r. A netherita vira Stiflerita, a Stiflerita vira Velarita, a Velarita vira Soberânio. Ninguém pula degrau, e cada nível soma os poderes do anterior.",
+  "",
+  "&7Dica: o equipamento destes metais não gasta. Escolha com calma qual peça vai primeiro.&r",
+]
+depende = ["stiflerita"]
+tarefas = ["item soberania:decreto_de_stiflerita"]
+premios = ["xp 200", "item minecraft:netherite_ingot 4"]
+icone = "soberania:decreto_de_stiflerita"
+
+[[q]]
+nome = "picareta_stiflerita"
+ramo = "Stiflerita"
+titulo = "Motor quente"
+sub = "Quanto mais trabalha, mais quer trabalhar"
+texto = [
+  "Com a picareta de Stiflerita, o minério &ejá sai em lingote&r. E ela tem um &bMotor&r: enquanto você não para, minera cada vez mais rápido, até o dobro.",
+  "",
+  "&eAgache e clique com o direito&r para trocar o modo, quando quiser o minério inteiro.",
+  "",
+  "É ela que abre o próximo veio, no Nether.",
+]
+depende = ["decreto_stiflerita"]
+tarefas = ["item soberania:picareta_de_stiflerita"]
+premios = ["xp 200", "sorteio recursos"]
+icone = "soberania:picareta_de_stiflerita"
+
+[[q]]
+nome = "paxel_stiflerita"
+ramo = "Stiflerita"
+titulo = "Três em um"
+sub = "Dois espaços de volta na mochila"
+texto = [
+  "O &bPaxel&r é picareta, machado e pá na mesma mão. Junte as &etrês do mesmo metal&r com um lingote.",
+  "",
+  "Os encantamentos vão junto, e os poderes também.",
+]
+depende = ["picareta_stiflerita"]
+tarefas = ["item soberania:paxel_de_stiflerita"]
+premios = ["xp 250", "sorteio gemas"]
+icone = "soberania:paxel_de_stiflerita"
+opcional = true
+
+[[q]]
+nome = "fornalha_stiflerita"
+ramo = "Stiflerita"
+titulo = "Dezesseis de uma vez"
+sub = "Sessenta e quatro ferros em um segundo"
+texto = [
+  "A &bFornalha de Stiflerita&r nasce de uma de netherita e funde &e16 itens por vez&r, a carvão. Uma pilha de ferro leva um segundo; a fornalha de pedra levaria mais de dez minutos.",
+  "",
+  "Ela aceita &baprimoramentos&r, com o botão direito: com o de &eFábrica&r trabalha com energia e abre seis filas; com o de &eGerador&r para de fundir e produz energia.",
+  "",
+  "&7Dica: a Melhoria de fornalha troca a antiga no lugar, sem desmontar a sala.&r",
+]
+depende = ["stiflerita"]
+tarefas = ["item ironfurnaces:allthemodium_furnace"]
+premios = ["xp 250", "item ironfurnaces:augment_factory"]
+icone = "ironfurnaces:allthemodium_furnace"
+opcional = true
+
+[[q]]
+nome = "armadura_stiflerita"
+ramo = "Stiflerita"
+papel = "marco"
+titulo = "&6A máquina de vestir&r"
+sub = "Pressão boa é pressão alta"
+texto = [
+  "Os poderes pedem as &equatro peças&r. Com elas, fogo e lava não ferem, ninguém empurra você, e quem bate de perto pega fogo.",
+  "",
+  "Lutar enche um &bmedidor&r. Cheio, ele solta a &6Caldeira&r: dez segundos de mais força e velocidade. Correndo, você atropela. E queda não machuca: solta uma onda de choque.",
+  "",
+  "Amigo, companheiro, sombra e morador nunca se ferem com isso.",
+]
+depende = ["decreto_stiflerita"]
+tarefas = ["item soberania:elmo_de_stiflerita", "item soberania:peitoral_de_stiflerita", "item soberania:calca_de_stiflerita", "item soberania:botas_de_stiflerita"]
+premios = ["xp 400", "sorteio saque_3"]
+icone = "soberania:peitoral_de_stiflerita"
+
+# ── Velarita ──
+[[q]]
+nome = "velarita"
+ramo = "Velarita"
+papel = "abertura"
+titulo = "Cristal no inferno"
+sub = "O lugar errado para uma coisa tão bonita"
+texto = [
+  "A &bVelarita&r cresce na pedra do &bNether&r, entre as camadas &e8 e 118&r. Só a picareta de Stiflerita a solta.",
+  "",
+  "É o metal da magia. O decreto dela pede lingote de Stiflerita, então desça ao fundo do mundo mais uma vez.",
+]
+depende = ["picareta_stiflerita"]
+tarefas = ["item soberania:velarita_bruta"]
+premios = ["xp 250", "item mekanism:ultimate_control_circuit 2", "item occultism:iesnium_ingot 2"]
+icone = "soberania:velarita_bruta"
+sem_receita = "minério de Velarita, na pedra do Nether"
+
+[[q]]
+nome = "picareta_velarita"
+ramo = "Velarita"
+titulo = "Três por três"
+sub = "E o resto da parede avisa onde está"
+texto = [
+  "A ferramenta de Velarita quebra &e3 por 3&r e puxa o que cai. Tirou um minério? Os iguais por perto &ebrilham através da pedra&r por alguns segundos.",
+  "",
+  "&eAgache e clique com o direito&r para voltar a um bloco por vez, antes de abrir a parede da sala.",
+]
+depende = ["velarita"]
+tarefas = ["item soberania:picareta_de_velarita"]
+premios = ["xp 300", "sorteio recursos"]
+icone = "soberania:picareta_de_velarita"
+
+[[q]]
+nome = "espada_velarita"
+ramo = "Velarita"
+titulo = "O quarto golpe"
+sub = "Um, dois, três, e aí complica"
+texto = [
+  "Nas espadas do reino, &econte os golpes&r: o quarto é especial.",
+  "",
+  "A de Stiflerita incendeia, e o quarto esmaga e arremessa. A de &bVelarita&r solta estilhaços, e no quarto cristais saem do chão e &eprendem o alvo por dois segundos&r.",
+  "",
+  "&7Dica: dois segundos é bastante tempo para mais três golpes.&r",
+]
+depende = ["velarita"]
+tarefas = ["item soberania:espada_de_velarita"]
+premios = ["xp 300", "sorteio apoth_2"]
+icone = "soberania:espada_de_velarita"
+opcional = true
+
+[[q]]
+nome = "paxel_velarita"
+ramo = "Velarita"
+titulo = "Árvore, pedra e areia"
+sub = "Tudo de nove em nove"
+texto = [
+  "O &bPaxel de Velarita&r junta picareta, machado e pá do mesmo metal com um lingote.",
+  "",
+  "Um paxel não sobe de nível na ferraria: quem quiser o próximo faz primeiro as três ferramentas dele.",
+]
+depende = ["picareta_velarita"]
+tarefas = ["item soberania:paxel_de_velarita"]
+premios = ["xp 300", "sorteio gemas"]
+icone = "soberania:paxel_de_velarita"
+opcional = true
+
+[[q]]
+nome = "fornalha_velarita"
+ramo = "Velarita"
+titulo = "Trinta e duas de uma vez"
+sub = "O cozinheiro pediu demissão"
+texto = [
+  "A &bFornalha de Velarita&r funde &e32 itens por vez&r. Uma pilha inteira fica pronta em menos de meio segundo.",
+  "",
+  "Para fazer, ela leva a de Stiflerita junto. Ou use a &bMelhoria de fornalha&r na que já está no lugar.",
+]
+depende = ["fornalha_stiflerita", "velarita"]
+tarefas = ["item ironfurnaces:vibranium_furnace"]
+premios = ["xp 300", "item ironfurnaces:augment_generator"]
+icone = "ironfurnaces:vibranium_furnace"
+opcional = true
+
+[[q]]
+nome = "armadura_velarita"
+ramo = "Velarita"
+papel = "marco"
+titulo = "&6Ressonância&r"
+sub = "Os cristais das costas têm opinião"
+texto = [
+  "Com as &equatro peças&r você respira na água e vê no escuro. Um &bEscudo de cristal&r segura um golpe a cada 20 segundos, e &eShift + V&r é o &bPasso de cristal&r: um teleporte curto que deixa um cristal explosivo para trás.",
+  "",
+  "Com o medidor cheio vem a &6Ressonância&r: dez segundos de magia mais forte pela &emetade do custo&r, e os cristais atiram sozinhos.",
+]
+depende = ["velarita", "armadura_stiflerita"]
+tarefas = ["item soberania:elmo_de_velarita", "item soberania:peitoral_de_velarita", "item soberania:calca_de_velarita", "item soberania:botas_de_velarita"]
+premios = ["xp 500", "sorteio irons_3"]
+icone = "soberania:peitoral_de_velarita"
+
+# ── Soberânio ──
+[[q]]
+nome = "soberanio"
+ramo = "Soberânio"
+papel = "abertura"
+titulo = "Onde o mundo acaba"
+sub = "E o metal começa"
+texto = [
+  "O &6Soberânio&r está nas &bilhas de fora do End&r, depois do vão. Só a picareta de Velarita o tira.",
+  "",
+  "O decreto dele pede Velarita, Hihi'irokane e um Núcleo dracônico da Draconic Evolution. É caro de propósito: depois dele não há mais degrau.",
+]
+depende = ["picareta_velarita"]
+tarefas = ["item soberania:soberanio_bruto"]
+premios = ["xp 300", "item tensura:hihiirokane_ingot 2"]
+icone = "soberania:soberanio_bruto"
+sem_receita = "minério de Soberânio, nas ilhas de fora do End"
+
+[[q]]
+nome = "picareta_soberanio"
+ramo = "Soberânio"
+titulo = "Cinco por cinco"
+sub = "A montanha entendeu o recado"
+texto = [
+  "A ferramenta de Soberânio quebra &e5 por 5&r e rende o &edobro da experiência&r. O lingote direto, o Motor, o ímã e o brilho dos minérios continuam nela.",
+  "",
+  "&7Dica: em terra protegida ela quebra só o que você poderia quebrar. A área não passa por cima de vizinho.&r",
+]
+depende = ["soberanio"]
+tarefas = ["item soberania:picareta_de_soberanio"]
+premios = ["xp 400", "sorteio recursos"]
+icone = "soberania:picareta_de_soberanio"
+
+[[q]]
+nome = "espada_soberanio"
+ramo = "Soberânio"
+titulo = "Julgamento"
+sub = "A sentença vem de cima"
+texto = [
+  "No &equarto golpe&r da espada de Soberânio, uma &6espada de luz&r cai do céu e acerta a área inteira.",
+  "",
+  "Longe demais? &eGolpeie o ar&r: um corte de luz vai na sua frente.",
+]
+depende = ["soberanio"]
+tarefas = ["item soberania:espada_de_soberanio"]
+premios = ["xp 400", "sorteio apoth_2"]
+icone = "soberania:espada_de_soberanio"
+
+[[q]]
+nome = "paxel_soberanio"
+ramo = "Soberânio"
+titulo = "Vinte e cinco blocos por favor"
+sub = "Com licença, e obrigado"
+texto = [
+  "O &bPaxel de Soberânio&r: picareta, machado e pá numa peça só, de cinco em cinco.",
+  "",
+  "Mas pense antes. O &6Cetro da Coroa&r pede as &ecinco ferramentas soltas&r, e o que entra no Paxel não volta. Quem quer os dois faz dois jogos.",
+]
+depende = ["picareta_soberanio"]
+tarefas = ["item soberania:paxel_de_soberanio"]
+premios = ["xp 400", "sorteio apoth_2"]
+icone = "soberania:paxel_de_soberanio"
+opcional = true
+
+[[q]]
+nome = "fornalha_soberanio"
+ramo = "Soberânio"
+titulo = "Antes de você piscar"
+sub = "Sessenta e quatro, e pronto"
+texto = [
+  "A &bFornalha de Soberânio&r funde &euma pilha inteira&r num piscar de olhos, literalmente: é o menor tempo que o jogo sabe contar.",
+  "",
+  "Com o aprimoramento de Fábrica, são seis pilhas ao mesmo tempo. O problema agora é seu: arrume minério que chegue.",
+]
+depende = ["fornalha_velarita", "soberanio"]
+tarefas = ["item ironfurnaces:unobtainium_furnace"]
+premios = ["xp 400", "item ironfurnaces:augment_speed", "sorteio recursos"]
+icone = "ironfurnaces:unobtainium_furnace"
+opcional = true
+
+[[q]]
+nome = "armadura_soberanio"
+ramo = "Soberânio"
+papel = "marco"
+titulo = "&6Coroação&r"
+sub = "Os outros se ajoelham. Você voa"
+texto = [
+  "As &equatro peças&r de Soberânio dão &6voo&r, e deixam mais fortes os amigos e companheiros por perto.",
+  "",
+  "Com o medidor cheio vem a &6Coroação&r: quinze segundos de mais dano e resistência, e o inimigo comum se ajoelha. Chefe não se ajoelha. Chefe tem orgulho.",
+  "",
+  "E o &6Decreto Eterno&r: uma vez a cada dez minutos, o golpe que mataria você vira metade da vida e uma explosão de luz.",
+]
+depende = ["soberanio", "armadura_velarita"]
+tarefas = ["item soberania:elmo_de_soberanio", "item soberania:peitoral_de_soberanio", "item soberania:calca_de_soberanio", "item soberania:botas_de_soberanio"]
+premios = ["xp 600", "sorteio tensura_3"]
+icone = "soberania:peitoral_de_soberanio"
+
+# ── O Cetro ──
+[[q]]
+nome = "liga_da_coroa"
+ramo = "O Cetro"
+titulo = "Liga da Coroa"
+sub = "Três metais e um Coração na mesma panela"
+texto = [
+  "Dois lingotes de &bcada metal do reino&r e um &6Coração do Reino&r dão duas &6Ligas da Coroa&r.",
+  "",
+  "Ela serve para duas coisas: a Fornalha de Soberânio e o &6Cetro da Coroa&r. O Cetro leva cinco.",
+]
+depende = ["soberanio"]
+tarefas = ["item soberania:liga_da_coroa"]
+premios = ["xp 400", "sorteio create_2"]
+icone = "soberania:liga_da_coroa"
+
+[[q]]
+nome = "cinco_ferramentas"
+ramo = "O Cetro"
+titulo = "O faqueiro completo"
+sub = "Até a enxada. Principalmente a enxada"
+texto = [
+  "Espada, picareta, machado, pá e &eenxada&r de Soberânio. As cinco soltas, sem virar Paxel.",
+  "",
+  "Cada uma sobe os degraus sozinha, da netherita até aqui, e cada degrau gasta um decreto. É a parte longa do caminho, e a última.",
+]
+depende = ["picareta_soberanio", "espada_soberanio"]
+tarefas = ["item soberania:espada_de_soberanio", "item soberania:picareta_de_soberanio", "item soberania:machado_de_soberanio", "item soberania:pa_de_soberanio", "item soberania:enxada_de_soberanio"]
+premios = ["xp 500", "item create:mechanical_crafter 16"]
+icone = "soberania:enxada_de_soberanio"
+
+[[q]]
+nome = "cetro"
+ramo = "O Cetro"
+papel = "fim"
+titulo = "&6O Cetro da Coroa&r"
+sub = "Um só na mão, e o resto é paisagem"
+texto = [
+  "As cinco ferramentas de Soberânio viram uma: o &6Cetro da Coroa&r, com todos os poderes delas. É o fim da escada.",
+  "",
+  "Ele não cabe na bancada. Monte uma parede de &bFabricadores Mecânicos&r do Create, com cinco Ligas da Coroa, um decreto, um bloco de Soberânio e um Coração do Reino.",
+  "",
+  "&7Dica: o Imperador tem um parecido flutuando ao lado do trono. Não comente o tamanho.&r",
+]
+depende = ["liga_da_coroa", "cinco_ferramentas"]
+tarefas = ["item soberania:cetro_da_coroa"]
+premios = ["xp 1000", "sorteio tensura_3", "sorteio saque_3"]
+icone = "soberania:cetro_da_coroa"

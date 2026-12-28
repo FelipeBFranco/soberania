@@ -4,6 +4,7 @@ import dev.architectury.event.EventResult;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
+import io.github.felipebfranco.soberania.bridge.mission.Feats;
 import io.github.manasmods.manascore.network.api.util.Changeable;
 import io.github.manasmods.manascore.skill.api.EntityEvents;
 import io.github.manasmods.manascore.skill.api.ManasSkill;
@@ -89,7 +90,9 @@ public final class Absorption {
             return EventResult.pass();
         });
         NeoForge.EVENT_BUS.addListener((PlayerEvent.PlayerLoggedInEvent event) -> {
-            if (event.getEntity() instanceof ServerPlayer player) apply(player);
+            if (!(event.getEntity() instanceof ServerPlayer player)) return;
+            apply(player);
+            Feats.absorbed(player, read(player).getCompound(KINDS));
         });
         NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, Absorption::onClone);
         NeoForge.EVENT_BUS.addListener(Absorption::onServerTick);
@@ -163,6 +166,7 @@ public final class Absorption {
             write(bearer, root);
             apply(bearer);
             fill(bearer, gains);
+            Feats.absorbed(bearer, kinds);
         }
         List<ManasSkill> learned = takeAbilities(bearer, victim, mastered);
         if (!gains.isEmpty() || !learned.isEmpty()) tell(bearer, victim, gains, learned);

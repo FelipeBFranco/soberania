@@ -222,9 +222,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4A00000003006002"
-					item: { count: 6, id: "occultism:purified_ink" }
-					type: "item"
+					table_id: 8791026472630943744L
+					type: "random"
 				}
 			]
 			subtitle: "O contrato é riscado no chão"
@@ -741,9 +742,10 @@
 					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4A00000003014002"
-					item: { count: 2, id: "occultism:otherstone_pedestal" }
-					type: "item"
+					table_id: 8791026472630943744L
+					type: "random"
 				}
 			]
 			subtitle: "Um Djinni que sabe onde está tudo"

@@ -308,7 +308,7 @@
 				}
 				{
 					id: "3100000003008002"
-					item: { count: 32, id: "minecraft:golden_carrot" }
+					item: { count: 3, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]

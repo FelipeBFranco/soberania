@@ -14,6 +14,8 @@ public final class ShadowFightTest {
         foes();
         fullBook();
         friendsLeaveTheBook();
+        forTheFriend();
+        bearerComesFirst();
         bonds();
         circles();
         System.out.println("Briga das sombras: " + checks + " verificações, todas certas.");
@@ -51,6 +53,39 @@ public final class ShadowFightTest {
         book.forget(1, "jogador"::equals);
         check(!book.has(player) && book.has(zombie), "quem entrou no time deixa de ser inimigo, e só ele");
         check(book.all().equals(List.of("zumbi")), "sobra o zumbi");
+    }
+
+    private static void forTheFriend() {
+        FoeBook<String> book = new FoeBook<>();
+        UUID friend = UUID.randomUUID(), other = UUID.randomUUID(), zombie = UUID.randomUUID(), husk = UUID.randomUUID();
+        check(book.markFor(friend, zombie, "zumbi", 0), "quem fere o amigo é novidade");
+        check(!book.markFor(friend, zombie, "zumbi", 100) && friend.equals(book.friendOf(zombie)), "o segundo golpe não é, e o motivo continua");
+        book.renew(zombie, 200);
+        book.forget(200 + FoeBook.MEMORY, who -> false);
+        check(book.has(zombie) && friend.equals(book.friendOf(zombie)), "a luta com ele se renova, pelo mesmo motivo");
+        book.markFor(other, husk, "múmia", 200);
+        book.leave(friend::equals);
+        check(!book.has(zombie) && book.has(husk), "o amigo saiu do grupo: só o inimigo dele é esquecido");
+        book.forget(201 + FoeBook.MEMORY, who -> false);
+        check(book.size() == 0, "e o do outro amigo, depois do prazo");
+        book.renew(zombie, 0);
+        check(book.size() == 0, "luta com quem já foi esquecido não recomeça sozinha");
+    }
+
+    private static void bearerComesFirst() {
+        FoeBook<Integer> book = new FoeBook<>();
+        UUID friend = UUID.randomUUID(), zombie = UUID.randomUUID();
+        book.markFor(friend, zombie, 0, 0);
+        check(book.mark(zombie, 0, 0) && book.friendOf(zombie) == null, "feriu também o portador: passa a ser inimigo dele");
+        check(!book.markFor(friend, zombie, 0, 0) && book.friendOf(zombie) == null, "e ferir o amigo de novo não o rebaixa");
+        book.leave(who -> true);
+        check(book.has(zombie), "inimigo do portador não depende do grupo");
+        UUID early = UUID.randomUUID();
+        book.markFor(friend, early, 1, 0);
+        for (int i = 2; i < FoeBook.MOST; i++) book.markFor(friend, UUID.randomUUID(), i, 10);
+        check(book.size() == FoeBook.MOST && !book.markFor(friend, UUID.randomUUID(), 98, 10), "cheio, não entra mais inimigo do amigo");
+        UUID late = UUID.randomUUID();
+        check(book.mark(late, 99, 10) && book.has(late) && !book.has(early) && book.has(zombie), "mas o do portador entra, no lugar do mais antigo dos amigos");
     }
 
     private static final Map<String, List<String>> ABOVE = Map.of("flecha", List.of("esqueleto"), "esqueleto", List.of("sombra"), "sombra", List.of("portador"),

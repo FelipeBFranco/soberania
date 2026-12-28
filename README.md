@@ -18,7 +18,7 @@ Recrute gente, levante uma vila e transforme tudo em reino, enquanto o seu próp
 - **Encher o reino de mana.** Feitiços de Ars Nouveau e Iron's Spells, rituais de Occultism, bruxaria do Hexerei, as estrelas
   do Astral Sorcery.
 - **Comandar uma legião de sombras.** Com a habilidade Domador das Sombras, cada criatura que você mata volta para lutar ao seu lado.
-- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três só querem carinho, e um lobo guarda você.
+- **Ter companhia.** Sete bichos para domar: três levam você nas costas, três andam ao seu lado, e um lobo guarda você. Todos lutam por você.
 - **Explorar.** Biomas novos, dimensões (Aether, Undergarden, Floresta do Crepúsculo, a Lua…), masmorras, dragões e chefes que
   cobram caro e pagam bem.
 

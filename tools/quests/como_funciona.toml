@@ -69,9 +69,9 @@ ramo = "As regras da casa"
 titulo = "Aprender não é saber"
 sub = "Entre a teoria e a prática cabe muita queimadura"
 texto = [
-  "Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra, gasta energia à toa e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar.",
+  "Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar.",
   "",
-  "Enquanto aprende, cada tentativa custa bem mais do que vai custar depois. Treine num lugar calmo.",
+  "&eAprender não gasta nada&r: nem magículas, nem aura, nem energia da alma. Usar o que já é seu continua custando, e algumas habilidades pedem um mínimo de magículas para aceitar você. Treine num lugar calmo.",
   "",
   "Aprenda uma habilidade qualquer até o fim.",
   "",

@@ -52,7 +52,9 @@ inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade comum ou
 - **Prêmios no assunto:** cada missão paga com coisas do mod dela, e a experiência dobrou. Nos marcos, o prêmio é sorteado; alguns você escolhe.
 - **Grimório do Destino:** segure o botão direito e ele sorteia uma habilidade **única** que você ainda não tem. Vinte missões dão um, da Era I à
   Era IV, uma vez por pessoa em cada. Já tinha resgatado alguma? O Grimório dela aparece aberto na missão.
-- **Lavoura mística:** capítulo novo, com semente sorteada do Mystical Agriculture em quase toda missão.
+- **Novidades da 0.24:** dois capítulos novos, **Metais do reino** (parte Ferro) e **Covis** (parte Mundo), e quadros novos na Capital, em Companheiros e em Poderes raros.
+  Quase todas se completam sozinhas.
+- **Lavoura mística:** capítulo com semente sorteada do Mystical Agriculture em quase toda missão.
 
 Algumas receitas foram alteradas para os pilares dependerem uns dos outros (ex.: a Prensa Mecânica leva um Cristal
 Mágico). O tooltip avisa: *"Soberania: receita alterada"*. Na dúvida, o **EMI** (lista de itens à direita) mostra a
@@ -105,6 +107,7 @@ As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum m
 | **B** | Mochila (**Shift + B** com um baú à frente: guardar ou pegar) |
 | **Z** / **X** / **C** | Habilidades do Tensura 1, 2 e 3 (**Alt** troca o modo) |
 | **V** / **R** | Esquiva / habilidade de raça |
+| **Botão lateral do mouse** | Rolar no chão (Bosses'Rise). Sem esse botão, escolha outra tecla em Controles |
 | **N** | Nomear uma criatura |
 | **G** / **H** | Lançar magia do grimório / escolher a magia |
 | **O**, **,** e **.** | Livro do Ars Nouveau: abrir, magia anterior, próxima |
@@ -270,6 +273,8 @@ Elas casam, brigam, enriquecem e trocam de governante, você participando ou nã
 - **Outros chefes:** Lich da Noite e Flor do Vazio no mundo normal, Manopla do Nether, Obsidilito no Fim.
 - Nas masmorras grandes, a criatura que sai de gerador tem mais vida e bate mais forte. Os chefes do Cataclysm também.
 - Lugar novo só aparece em terra que ninguém visitou ainda.
+- **Achar o Lich:** a cada 50 mortos-vivos que caem, um larga uma Estrela das Almas; use-a e ela voa na direção da torre. **Achar a Flor:** plante um Lírio do Vazio.
+- **Um chefe por vez:** o capítulo **Mundo → Covis**, no livro de missões, conta a vida de cada um e o truque da luta.
 
 ## Metais do reino
 
@@ -294,6 +299,17 @@ lingote fazem a peça nova. Nada disso se gasta, e cada nível soma os poderes d
 - **Espadas:** o quarto golpe é especial: esmaga e arremessa (Stiflerita), prende (Velarita) ou chama uma espada de luz do céu (Soberânio).
 - **Paxel:** picareta, machado e pá do mesmo metal, mais um lingote. Os encantamentos vão junto.
 - **Cetro da Coroa:** as cinco ferramentas de Soberânio numa só.
+- **Fornalhas:** funcionam a carvão. Com o aprimoramento de **Fábrica** (botão direito na fornalha), usam energia e abrem seis filas; com o de **Gerador**, param
+  de fundir e produzem energia. A Melhoria de fornalha troca a antiga no lugar.
+
+| Fornalha | Itens por vez | 64 ferros, a carvão |
+|---|---|---|
+| de pedra, para comparar | 1 | mais de 10 minutos |
+| **de Stiflerita** | 16 | 1 segundo |
+| **de Velarita** | 32 | menos de meio segundo |
+| **de Soberânio** | 64 | na hora |
+
+No livro de missões, tudo isso está em **Ferro → Metais do reino**.
 
 ## Dragões
 
@@ -389,11 +405,12 @@ de qualquer mod. Da mesma criatura fica guardada a mais forte que caiu.
 - **Invocar:** em pé, a mesma tecla faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. **Alt** troca o modo, como nas
   outras habilidades. Cada invocação gasta magículas, e criatura forte custa mais.
 - **Espaços:** são 5. Dominar a habilidade abre 7, e despertar abre 10. Só cabe um chefe por vez.
-- **Na luta:** as sombras seguem você, correm atrás do inimigo e, se ficarem a mais de 100 blocos, reaparecem ao seu lado. Elas só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
+- **Na luta:** as sombras seguem você, correm atrás do inimigo e, se ficarem a mais de 100 blocos, reaparecem ao seu lado. Elas atacam quem você ataca, quem ataca você ou elas, e quem ferir alguém do seu grupo a até 32 blocos de você. Você vem sempre primeiro. O que só o amigo ataca, elas deixam para ele. Com maestria, ficam até uma vez e meia mais fortes.
 - **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
 - **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
   Esse tempo só corre com você no jogo.
 - **Não atrapalham:** você, os amigos e as outras sombras passam por dentro delas, e dá para bater, minerar e pôr bloco através. Agache para mirar nelas.
+- **Entre amigos:** no mesmo time do FTB ou no mesmo grupo da guilda, golpe direto não fere nem empurra, com qualquer arma. Vale para todos, com ou sem sombras. É só para golpe direto: flecha ainda fere.
 - As sombras não quebram blocos e não deixam itens nem experiência. Elas voltam sozinhas se você sair, morrer ou trocar de dimensão.
 
 ## Companheiros
@@ -406,9 +423,9 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 | **Lycanroc** | carne ou osso | 1 vez em 3 | montaria que salta mais alto |
 | **Arcanine** | carne ou osso | 1 vez em 4 | montaria mais resistente |
 | **Ninetales** | carne ou osso | 1 vez em 3 | montaria mais rápida |
-| **Espeon** | peixe | 1 vez em 3 | companhia |
-| **Umbreon** | carne ou osso | 1 vez em 3 | companhia; os anéis brilham no escuro |
-| **Litten** | peixe | 1 vez em 3 | companhia |
+| **Espeon** | peixe | 1 vez em 3 | raio que ignora armadura |
+| **Umbreon** | carne ou osso | 1 vez em 3 | luar que cura vocês dois; os anéis brilham no escuro |
+| **Litten** | peixe | 1 vez em 3 | bola de brasa |
 
 - **Domar:** clique nele com a comida. Cada tentativa gasta uma. Domado, ele senta. A mesma comida cura e, com dois da mesma espécie, dá filhote.
 - **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.
@@ -418,7 +435,7 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 - **Na luta:** domados, todos ficam bem mais fortes, defendem você e atacam quem você ataca. Cada um tem um golpe próprio. Sentados, não lutam.
 - **Desmaiam, não morrem:** sem forças, o companheiro cai por 2 minutos e se levanta sozinho. Só o vazio, ou o dono batendo agachado, pode matá-lo.
 - **Crescem com EP:** cada vez que o EP dele dobra, vida e dano sobem 10%, até o dobro da força de quando foi domado.
-- **Aparecem no mundo normal:** a cada 15 a 30 minutos explorando a superfície do bioma certo, um aparece por perto e chama uma vez. O Okami, só no Aether.
+- **Aparecem no mundo normal:** a cada 15 a 30 minutos explorando a superfície do bioma certo, um aparece por perto (o primeiro, já em uns 5 minutos). Ele chama, um aviso em cima da barra de itens diz de que lado está, e vem até perto de você. O Okami, só no Aether.
 - **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
 
 Os modelos de seis deles vêm do [Cobblemon](https://cobblemon.com), do Cobblemon Team, com licença de uso não comercial. Os créditos completos

@@ -29,6 +29,19 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.coroa.metais.2.title",
    "text": "livro.soberania.coroa.metais.2.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "ironfurnaces:allthemodium_furnace"
+   },
+   "title": "livro.soberania.coroa.metais.3.title",
+   "text": "livro.soberania.coroa.metais.3.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais.4.title",
+   "text": "livro.soberania.coroa.metais.4.text"
   }
  ],
  "parents": [

@@ -166,7 +166,12 @@ final class ShadowTies {
     }
 
     static boolean areAllies(UUID a, UUID b) {
-        return a.equals(b) || PRETEND_ALLY.equals(b) || TeamCompat.bond(a, b) != TeamCompat.Bond.NONE;
+        return a.equals(b) || PRETEND_ALLY.equals(b) || PRETENDERS.contains(b) || TeamCompat.bond(a, b) != TeamCompat.Bond.NONE;
+    }
+
+    /** Somebody else that the shadows of this bearer stand up for. */
+    static boolean isMate(UUID bearer, UUID other) {
+        return !bearer.equals(other) && (PRETENDERS.contains(other) || TeamCompat.sameGroup(bearer, other));
     }
 
     /** The living ones that sent this one: an evoker for its vex, a player for the wolf. */
@@ -181,6 +186,10 @@ final class ShadowTies {
     static boolean pretend(Entity entity) {
         if (PRETENDERS.remove(entity.getUUID())) return false;
         return PRETENDERS.add(entity.getUUID());
+    }
+
+    static void forget(Entity entity) {
+        PRETENDERS.remove(entity.getUUID());
     }
 
     /** In words: whose it is, and what a shadow of this bearer may do about it. */

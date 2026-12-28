@@ -247,7 +247,7 @@ texto = [
 ]
 depende = ["peca_de_mestre"]
 tarefas = ["item mekanism:metallurgic_infuser"]
-premios = ["xp 120", "item mekanism:enriched_redstone 8"]
+premios = ["xp 120", "sorteio mekanism_1"]
 opcional = true
 
 [[q]]

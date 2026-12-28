@@ -758,9 +758,10 @@
 					xp: 400
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F00000003013002"
-					item: { count: 4, id: "industrialforegoing:white_laser_lens" }
-					type: "item"
+					table_id: 8791026472628846592L
+					type: "random"
 				}
 			]
 			shape: "diamond"

@@ -22,7 +22,7 @@ texto = [
   "&7Dica: semente de Inferium plantada dá Inferium. É o primeiro pé que vale a pena ter.&r",
 ]
 tarefas = ["item mysticalagriculture:inferium_essence 32"]
-premios = ["xp 60", "item minecraft:bone_meal 64"]
+premios = ["xp 60", "item mysticalagriculture:inferium_essence 32"]
 
 [[q]]
 nome = "prosperidade"

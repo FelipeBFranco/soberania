@@ -1,0 +1,31 @@
+{
+  "values": [
+    "#minecraft:dirt",
+    "#minecraft:sand",
+    "#minecraft:base_stone_overworld",
+    "#minecraft:terracotta",
+    "#minecraft:snow",
+    "#minecraft:flowers",
+    "#c:stones",
+    "#c:ores",
+    "#c:gravels",
+    "#c:sandstone/blocks",
+    "minecraft:clay",
+    "minecraft:moss_carpet",
+    "minecraft:mossy_cobblestone",
+    "minecraft:dirt_path",
+    "minecraft:pointed_dripstone",
+    "minecraft:dripstone_block",
+    "minecraft:red_mushroom_block",
+    "minecraft:brown_mushroom_block",
+    "minecraft:mushroom_stem",
+    "minecraft:bee_nest",
+    "minecraft:sugar_cane",
+    { "id": "astralsorcery:marble_raw", "required": false },
+    { "id": "railcraft:quarried_stone", "required": false },
+    { "id": "naturesaura:aura_bloom", "required": false },
+    { "id": "theurgy:sal_ammoniac_ore", "required": false },
+    { "id": "minecraft:pumpkin", "required": false },
+    { "id": "minecraft:melon", "required": false }
+  ]
+}

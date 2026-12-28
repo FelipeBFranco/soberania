@@ -262,9 +262,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4800000003007002"
-					item: { count: 16, id: "oritech:carbon_fibre_strands" }
-					type: "item"
+					table_id: 8791026472629174272L
+					type: "random"
 				}
 			]
 			subtitle: "Rode até confessar"

@@ -78,7 +78,7 @@ texto = [
 depende = ["orbe"]
 tarefas = ["item neovitae:tabula_rasa 4"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item neovitae:tabula_rasa 8"]
+premios = ["xp 100", "item neovitae:tabula_rasa 32"]
 
 [[q]]
 nome = "runas"
@@ -215,7 +215,7 @@ texto = [
 depende = ["escriba"]
 tarefas = ["item neovitae:sigil_divination"]
 sem_receita = "Altar da Vida, Tábula da Vida, forja ou infusor: veja no EMI"
-premios = ["xp 100", "item neovitae:tabula_robur 8"]
+premios = ["xp 100", "sorteio neovitae_1"]
 
 [[q]]
 nome = "selo_agua"

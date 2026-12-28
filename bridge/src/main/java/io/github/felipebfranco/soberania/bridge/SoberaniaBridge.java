@@ -12,6 +12,7 @@ import io.github.felipebfranco.soberania.bridge.colony.ColonyWatch;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
 import io.github.felipebfranco.soberania.bridge.compat.ColonyLand;
+import io.github.felipebfranco.soberania.bridge.compat.GroupPeace;
 import io.github.felipebfranco.soberania.bridge.compat.GuildCompat;
 import io.github.felipebfranco.soberania.bridge.compat.SophisticatedCompat;
 import io.github.felipebfranco.soberania.bridge.destination.Destinations;
@@ -100,6 +101,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(MissionBoard.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
         NeoForge.EVENT_BUS.register(Sayings.class);
+        NeoForge.EVENT_BUS.register(NpcDialogue.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
         NeoForge.EVENT_BUS.register(BarrierEvents.class);
@@ -113,6 +115,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(ColonyWatch.class);
         NeoForge.EVENT_BUS.register(DungeonStrength.class);
         NeoForge.EVENT_BUS.register(ShadowEvents.class);
+        NeoForge.EVENT_BUS.register(GroupPeace.class);
         NeoForge.EVENT_BUS.register(ShadowCommand.class);
         NeoForge.EVENT_BUS.register(ChestCleaner.class);
         NeoForge.EVENT_BUS.register(FateCommand.class);

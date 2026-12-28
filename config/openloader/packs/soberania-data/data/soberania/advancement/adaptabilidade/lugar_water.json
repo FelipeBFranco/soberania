@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "adaptou": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -61,7 +61,7 @@
 				}
 				{
 					id: "2200000003001002"
-					item: { count: 2, id: "sophisticatedstorage:basic_tier_upgrade" }
+					item: { count: 2, id: "sophisticatedstorage:basic_to_iron_tier_upgrade" }
 					type: "item"
 				}
 			]
@@ -738,9 +738,10 @@
 					xp: 80
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2200000003014002"
-					item: { count: 1, id: "toms_storage:inventory_interface" }
-					type: "item"
+					table_id: 8791026472627339264L
+					type: "random"
 				}
 			]
 			subtitle: "Quando a sala fica pequena"
@@ -849,9 +850,10 @@
 					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2200000003017002"
-					item: { count: 1, id: "toms_storage:filing_cabinet" }
-					type: "item"
+					table_id: 8791026472627339264L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -926,7 +928,7 @@
 				}
 				{
 					id: "2200000003019002"
-					item: { count: 6, id: "minecraft:hopper" }
+					item: { count: 8, id: "pipez:universal_pipe" }
 					type: "item"
 				}
 			]
@@ -1220,7 +1222,7 @@
 				}
 				{
 					id: "2200000003021002"
-					item: { count: 6, id: "modularrouters:blank_module" }
+					item: { count: 12, id: "modularrouters:blank_module" }
 					type: "item"
 				}
 			]
@@ -1329,7 +1331,7 @@
 				}
 				{
 					id: "2200000003024002"
-					item: { count: 2, id: "modularrouters:range_up_augment" }
+					item: { count: 4, id: "modularrouters:range_up_augment" }
 					type: "item"
 				}
 			]

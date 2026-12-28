@@ -1296,7 +1296,7 @@ texto = [
 ]
 depende = ["carregador"]
 tarefas = ["item ars_controle:remote"]
-premios = ["xp 200", "item ars_controle:scroll_holder"]
+premios = ["xp 200", "sorteio ars_1"]
 
 # ─── A serviço do reino ──────────────────────────────────────────────────────
 

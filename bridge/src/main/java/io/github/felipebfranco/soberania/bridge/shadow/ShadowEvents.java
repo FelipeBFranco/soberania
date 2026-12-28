@@ -91,8 +91,11 @@ public final class ShadowEvents {
         Entity striker = event.getSource().getEntity() != null ? event.getSource().getEntity() : event.getSource().getDirectEntity();
         if (striker == null || striker == victim) return;
         RaisedShadow hurt = Legions.raised(victim);
-        if (hurt != null) Legions.quarrelWithAll(hurt.owner, striker);
-        else if (victim instanceof ServerPlayer bearer) Legions.quarrelWithAll(bearer.getUUID(), striker);
+        if (hurt != null) Legions.strikeBack(hurt.owner, striker);
+        else if (victim instanceof ServerPlayer bearer) {
+            Legions.quarrelWithAll(bearer.getUUID(), striker);
+            Legions.defend(bearer, striker);
+        }
         if (striker instanceof ServerPlayer bearer) Legions.quarrel(bearer.getUUID(), victim);
     }
 
@@ -119,7 +122,7 @@ public final class ShadowEvents {
         if (striker == null || striker.mob.getServer() == null) return;
         striker.lastBlow = striker.mob.getServer().getTickCount();
         // A foe that only runs away is not forgotten while they are still at it.
-        Legions.quarrel(striker.owner, event.getEntity());
+        Legions.fightOn(striker.owner, event.getEntity());
     }
 
     /** Some mods kill without going through the damage. */

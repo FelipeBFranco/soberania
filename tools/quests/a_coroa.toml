@@ -299,7 +299,7 @@ texto = [
 ]
 depende = ["doze"]
 tarefas = ["item industrialforegoing:ore_laser_base"]
-premios = ["xp 400", "item industrialforegoing:white_laser_lens 4"]
+premios = ["xp 400", "sorteio indforegoing_2"]
 opcional = true
 sem_receita = "receita soberania:trava/base_do_laser_de_minerio; a etapa com fluido não entra no despejo"
 

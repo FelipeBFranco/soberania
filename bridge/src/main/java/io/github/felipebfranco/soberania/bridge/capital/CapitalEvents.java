@@ -3,12 +3,16 @@ package io.github.felipebfranco.soberania.bridge.capital;
 import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.mission.Missions;
+import io.github.manasmods.tensura.registry.effect.TensuraMobEffects;
+import io.github.manasmods.tensura.storage.TensuraStorages;
+import io.github.manasmods.tensura.util.EnergyHelper;
 import net.minecraft.core.BlockPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.level.GameRules;
@@ -17,6 +21,7 @@ import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
+import net.neoforged.neoforge.event.entity.living.MobEffectEvent;
 import net.neoforged.neoforge.event.level.LevelEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
@@ -70,6 +75,7 @@ public final class CapitalEvents {
     static void build(MinecraftServer server) throws IOException {
         CapitalData data = CapitalData.of(server);
         CapitalRepair.stop();
+        CapitalBelt.stop();
         builder(server).build();
         data.markBuilt();
         server.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, server);
@@ -89,6 +95,7 @@ public final class CapitalEvents {
         waiting = null;
         waited = 0;
         CapitalRepair.stop();
+        CapitalBelt.stop();
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
@@ -107,6 +114,7 @@ public final class CapitalEvents {
     public static void onFirstTick(ServerTickEvent.Pre event) {
         if (toSettle) update(event.getServer(), false);
         CapitalRepair.tick();
+        CapitalBelt.tick();
         if (!toBuild) return;
         MinecraftServer server = event.getServer();
         if (server.isDedicatedServer()) {
@@ -174,6 +182,21 @@ public final class CapitalEvents {
         if (area != null && event.getX() >= area.minX() && event.getX() <= area.maxX() && event.getZ() >= area.minZ() && event.getZ() <= area.maxZ()) {
             event.setSpawnCancelled(true);
         }
+    }
+
+    /**
+     * The lot may lie on a land heavy with magicules, such as the ancient forest, whose air kills a newborn in seconds. Not in the city.
+     * Who carries more magicules than their own body holds is still poisoned, here as anywhere.
+     */
+    @SubscribeEvent
+    public static void onBadAir(MobEffectEvent.Applicable event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.level().dimension() != Level.OVERWORLD) return;
+        MobEffectInstance effect = event.getEffectInstance();
+        // The land's own poison comes as an ambient effect with no particles. That of a food, a spell or a blow does not, and stays.
+        if (effect == null || !effect.isAmbient() || effect.isVisible() || !effect.is(TensuraMobEffects.getReference(TensuraMobEffects.MAGICULE_POISON))) return;
+        BoundingBox area = CapitalData.of(player.server).area(CapitalBuilder.BELT);
+        if (area == null || !area.isInside(player.blockPosition())) return;
+        if (TensuraStorages.getExistenceFrom(player).getMagicule() <= EnergyHelper.getMaxMagicule(player)) event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);
     }
 
     @SubscribeEvent

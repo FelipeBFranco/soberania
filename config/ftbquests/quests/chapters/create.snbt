@@ -188,9 +188,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003004002"
-					item: { count: 4, id: "create:linear_chassis" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			subtitle: "A mão direita do engenheiro"
@@ -264,9 +265,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003006002"
-					item: { count: 6, id: "create:large_cogwheel" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -782,9 +784,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003012002"
-					item: { count: 2, id: "create:attribute_filter" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			subtitle: "Funil de latão e filtro"
@@ -1564,9 +1567,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003024002"
-					item: { count: 8, id: "create:crafter_slot_cover" }
-					type: "item"
+					table_id: 8791026472628125696L
+					type: "random"
 				}
 			]
 			subtitle: "Uma bancada do seu tamanho"
@@ -2116,9 +2120,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2000000003031002"
-					item: { count: 8, id: "create:gantry_shaft" }
-					type: "item"
+					table_id: 8791026472628125696L
+					type: "random"
 				}
 			]
 			subtitle: "Sem parar a máquina"
@@ -2494,9 +2499,10 @@
 					xp: 150
 				}
 				{
+					exclude_from_claim_all: true
 					id: "200000000303A002"
-					item: { count: 3, id: "create:package_filter" }
-					type: "item"
+					table_id: 8791026472628060160L
+					type: "random"
 				}
 			]
 			subtitle: "Frágil, este lado para cima"
@@ -2622,9 +2628,10 @@
 					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "200000000303D002"
-					item: { count: 2, id: "create:chain_conveyor" }
-					type: "item"
+					table_id: 8791026472628125696L
+					type: "random"
 				}
 			]
 			subtitle: "Entrega pela língua"

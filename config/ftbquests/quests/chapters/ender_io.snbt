@@ -308,9 +308,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4500000003008002"
-					item: { count: 32, id: "enderio:conduit_binder" }
-					type: "item"
+					table_id: 8791026472628191232L
+					type: "random"
 				}
 			]
 			shape: "hexagon"
@@ -345,9 +346,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4500000003009002"
-					item: { count: 8, id: "enderio:conduit_facade" }
-					type: "item"
+					table_id: 8791026472628191232L
+					type: "random"
 				}
 			]
 			shape: "diamond"

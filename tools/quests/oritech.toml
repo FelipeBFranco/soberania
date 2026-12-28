@@ -108,7 +108,7 @@ texto = [
 depende = ["montadora", "pulverizador"]
 tarefas = ["item oritech:centrifuge_block", "item oritech:carbon_fibre_strands 8"]
 sem_receita = "pó de carvão na Centrífuga"
-premios = ["xp 150", "item oritech:carbon_fibre_strands 16"]
+premios = ["xp 150", "sorteio oritech_1"]
 
 [[q]]
 nome = "fragmentos"

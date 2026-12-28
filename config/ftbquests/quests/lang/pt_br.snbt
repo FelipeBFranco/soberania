@@ -208,6 +208,14 @@
 		"Mystical Agriculture: plante ferro, colha ferro. Quase toda missão aqui paga em semente sorteada."
 	]
 	chapter.5A00000000000000.title: "Lavoura mística — sementes"
+	chapter.5B00000000000000.chapter_subtitle: [
+		"Stiflerita, Velarita e Soberânio: decretos, ferramentas, armaduras, fornalhas e o Cetro da Coroa."
+	]
+	chapter.5B00000000000000.title: "Metais do reino — até o Cetro"
+	chapter.5C00000000000000.chapter_subtitle: [
+		"O Castelo Perdido, a Torre de Babel, os navios e nove chefes novos."
+	]
+	chapter.5C00000000000000.title: "Covis — masmorras e chefes"
 	chapter_group.0A000000000000E1.title: "&6Eras — a história&r"
 	chapter_group.0A000000000000E3.title: "&eComece aqui&r"
 	chapter_group.0A000000000000E4.title: "&aEvolução — o seu poder&r"
@@ -258,7 +266,9 @@
 		""
 		"Nomeie uma criatura. Ela será o seu primeiro súdito e, daqui a algumas eras, o primeiro cidadão de um reino."
 		""
-		"&7Dica: olhe para a criatura e use o comando de nomear do Tensura (no painel K). Escolha bem: você vai gastar quase toda a sua magia e vai ficar fraco por um tempo."
+		"Como fazer: bata até ela ficar com &emenos de um quarto da vida&r, olhe para ela e aperte &eN&r. Criatura mais forte que você recusa, e nomear um Goblin gasta umas 360 Magicules, no modo mais barato (o botão vermelho). Nasceu com poucas? Cace antes."
+		""
+		"&7Dica: escolha bem. Você vai gastar quase toda a sua magia e vai ficar fraco por um tempo.&r"
 	]
 	quest.0A00000000000106.quest_subtitle: "Um nome é um presente caro"
 	quest.0A00000000000106.title: "【Marco】 Um nome"
@@ -385,7 +395,7 @@
 	quest.0A00000000000114.quest_subtitle: "Onde os elfos não querem visita"
 	quest.0A00000000000114.title: "[Mundo] Floresta Antiga (opcional)"
 	quest.0A00000000000115.quest_desc: [
-		"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias, equipamento e o comando de nomear."
+		"A tecla &eK&r abre o painel do Tensura: raça, EP, Magicules (a sua mana), Aura (a sua energia física), habilidades, magias e equipamento. Nomear uma criatura é na tecla &eN&r."
 		""
 		"É o seu espelho. Tudo o que você é está nessa tela, e tudo o que você vai ser passa por ela. Abra, olhe em volta e marque esta missão."
 	]
@@ -3002,7 +3012,7 @@
 		"As teclas de combate não dividem função com nenhum mod:"
 		""
 		"- &eZ&r, &eX&r e &eC&r: suas três habilidades. &eAlt&r troca o modo."
-		"- &eV&r: esquiva. &eR&r: habilidade de raça."
+		"- &eV&r: esquiva. &eBotão lateral do mouse&r: rolar no chão. &eR&r: habilidade de raça."
 		"- &eG&r: lançar magia do grimório. &eH&r: escolher qual."
 		"- &eN&r: nomear uma criatura. &eK&r: painel com raça, EP e habilidades."
 		""
@@ -3943,12 +3953,14 @@
 	quest.2600000001001000.quest_subtitle: "Você acordou no lugar certo"
 	quest.2600000001001000.title: "Portão aberto"
 	quest.2600000001002000.quest_desc: [
-		"Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
+		"Moram na Capital &ecinquenta pessoas&r. Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
 		""
-		"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
+		"Perdido? Cada prédio tem um &bletreiro de luz&r: chegue perto e ele conta o que se faz ali. O &6dourado&r vende para você, o &droxo&r compra de você. E porta dupla abre inteira, com um clique só."
+		""
+		"A &eferreira&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
 	]
 	quest.2600000001002000.quest_subtitle: "Bom dia não custa moeda"
-	quest.2600000001002000.title: "Doze rostos"
+	quest.2600000001002000.title: "Cinquenta rostos"
 	quest.2600000001003000.quest_desc: [
 		"Dez bronzes valem uma prata. Vinte e cinco pratas valem um ouro. Dez ouros valem um ouro estelar."
 		""
@@ -3960,6 +3972,8 @@
 		"No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda."
 		""
 		"Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer."
+		""
+		"O que você aceita fica na &elateral esquerda&r da tela, com quanto falta. Cumprido, ele diz com quem falar."
 	]
 	quest.2600000001004000.quest_subtitle: "Rank F, com orgulho"
 	quest.2600000001004000.title: "Papel no quadro"
@@ -4046,6 +4060,45 @@
 	]
 	quest.260000000100F000.quest_subtitle: "Não gira. Já reclamamos"
 	quest.260000000100F000.title: "As duas metades"
+	quest.2600000001010000.quest_desc: [
+		"Ao &bsul da praça&r fica a feira. Na ala &eoeste&r você compra; na &eleste&r, você vende. Sementes, peças, mana e comida ficam na ala; flores, bichos, mochilas e relíquias, nas bancas da praça."
+		""
+		"A banca aceita qualquer moeda do reino e dá o troco sozinha. Compre alguma coisa, em qualquer loja da Capital."
+		""
+		"&7Dica: o estoque é por pessoa e por dia. Amigo nenhum leva a última peça antes de você.&r"
+	]
+	quest.2600000001010000.quest_subtitle: "Pode apertar o tomate"
+	quest.2600000001010000.title: "Duas alas"
+	quest.2600000001011000.quest_desc: [
+		"No palácio, o engenheiro &bOtto Rendel&r vende máquina boa: Mekanism, Create e as outras famílias. O mago &bLúcio Arcano&r faz o mesmo com a magia."
+		""
+		"É caro, e é de propósito. Paga quem tem mais moeda do que tempo."
+	]
+	quest.2600000001011000.quest_subtitle: "Garantia até a porta"
+	quest.2600000001011000.title: "Freguês da casa"
+	quest.2600000001012000.quest_desc: [
+		"&bZeferino&r, na ala leste, compra &ecolheita, fruta e prato pronto&r. A sua fazenda já paga as contas."
+		""
+		"O preço cai conforme você vende do mesmo item: cheio, depois 70 e depois 40 por cento. Leve &ede tudo um pouco&r."
+		""
+		"&7Dica: virou o dia do jogo, ele tem moeda de novo. Dormir conta.&r"
+	]
+	quest.2600000001012000.quest_subtitle: "Do campo para o cofre"
+	quest.2600000001012000.title: "Primeira venda"
+	quest.2600000001013000.quest_desc: [
+		"A &bProfessora Selene&r compra &ecuriosidades de outros mundos&r, e tem a maior bolsa da feira: 300 bronzes por dia."
+		""
+		"Voltou de uma dimensão com o bolso cheio de coisa estranha? Mostre a ela antes de jogar fora."
+	]
+	quest.2600000001013000.quest_subtitle: "Não encoste. Já encostou"
+	quest.2600000001013000.title: "Peça de museu"
+	quest.2600000001014000.quest_desc: [
+		"São cinco compradores: &bZeferino&r com a colheita, &bDagmar Filão&r com os minérios, &bTomé Cavaco&r com madeira e pedra, &bRurik Presa&r com os espólios e &bSelene&r com as curiosidades."
+		""
+		"Venda aos &ecinco no mesmo dia&r. Juntos, eles pagam até &e940 bronzes&r por dia a cada pessoa."
+	]
+	quest.2600000001014000.quest_subtitle: "Cinco apertos de mão antes do almoço"
+	quest.2600000001014000.title: "De tudo um pouco"
 	quest.3000000001001000.quest_desc: [
 		"Seu EP é a soma de duas reservas. &bMagicules&r alimentam magia e habilidade. &bAura&r é a força do corpo e sustenta as técnicas de luta. As duas voltam sozinhas com o tempo."
 		""
@@ -4445,9 +4498,9 @@
 	quest.3300000001003000.quest_subtitle: "O monstro paga conforme o que era"
 	quest.3300000001003000.title: "A bolsa de cristais"
 	quest.3300000001004000.quest_desc: [
-		"Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra, gasta energia à toa e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar."
+		"Magia, técnica e habilidade têm duas fases. Primeiro você &baprende&r: usa a coisa, erra e junta pontos até ela ser sua. Depois você &bdomina&r: usa de novo, agora de verdade, até a maestria fechar."
 		""
-		"Enquanto aprende, cada tentativa custa bem mais do que vai custar depois. Treine num lugar calmo."
+		"&eAprender não gasta nada&r: nem magículas, nem aura, nem energia da alma. Usar o que já é seu continua custando, e algumas habilidades pedem um mínimo de magículas para aceitar você. Treine num lugar calmo."
 		""
 		"Aprenda uma habilidade qualquer até o fim."
 		""
@@ -9524,9 +9577,9 @@
 	quest.560000000100E000.quest_subtitle: "Eles chegaram primeiro"
 	quest.560000000100E000.title: "Acampamento dos Cidadãos"
 	quest.5700000001001000.quest_desc: [
-		"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo."
+		"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três andam ao seu lado, e um é o chefe de um templo. Domados, &etodos lutam por você&r."
 		""
-		"São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
+		"Explore a pé a superfície do bioma certo: a cada &e15 a 30 minutos&r um deles aparece por perto (o primeiro, em uns 5). Ele chama, um aviso diz de que lado está, e ele vem até você: espere parado. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
 		""
 		"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
 	]
@@ -9549,42 +9602,42 @@
 	quest.5700000001003000.quest_subtitle: "Segure firme, solte no ar"
 	quest.5700000001003000.title: "Sela e pulo"
 	quest.5700000001004000.quest_desc: [
-		"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca."
+		"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca. Domado, tem 160 de vida e faz pedras saírem do chão."
 		""
 		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
 	quest.5700000001004000.quest_subtitle: "Pula primeiro, olha depois"
 	quest.5700000001004000.title: "Lycanroc"
 	quest.5700000001005000.quest_desc: [
-		"O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro."
+		"O &emais resistente&r: domado, tem 220 de vida e couro grosso, e o golpe dele é um sopro de fogo. Também é o mais desconfiado, e aceita só uma vez em quatro."
 		""
 		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
 	quest.5700000001005000.quest_subtitle: "Quatro patas e nenhuma pressa de morrer"
 	quest.5700000001005000.title: "Arcanine"
 	quest.5700000001006000.quest_desc: [
-		"O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo."
+		"O &emais rápido&r. Domado, tem 140 de vida, menos que os outros dois, e responde com nove chamas azuis."
 		""
 		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
 	quest.5700000001006000.quest_subtitle: "Nove caudas, nenhum freio"
 	quest.5700000001006000.title: "Ninetales"
 	quest.5700000001007000.quest_desc: [
-		"Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo."
+		"Lilás, calmo e bom de sofá. Na briga, solta um raio que &eignora armadura&r, e depois volta para o sofá."
 		""
 		"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
 	quest.5700000001007000.quest_subtitle: "Julga você em silêncio"
 	quest.5700000001007000.title: "Espeon"
 	quest.5700000001008000.quest_desc: [
-		"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia."
+		"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas o luar dele &ecura vocês dois&r no meio da luta."
 		""
 		"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
 	quest.5700000001008000.quest_subtitle: "O abajur mais bonito do reino"
 	quest.5700000001008000.title: "Umbreon"
 	quest.5700000001009000.quest_desc: [
-		"Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa."
+		"Um gato de fogo que não queima a cama. Já quem ataca você leva uma &ebola de brasa&r."
 		""
 		"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 	]
@@ -9611,10 +9664,30 @@
 		""
 		"Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe."
 		""
-		"&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r"
+		"&7Dica: sentado, ele não protege. Deixe de pé quando sair. E ele não morre em luta: desmaia por dois minutos e volta.&r"
 	]
 	quest.570000000100C000.quest_subtitle: "Ele escolheu você, depois de perder"
 	quest.570000000100C000.title: "&6O guardião&r"
+	quest.570000000100D000.quest_desc: [
+		"Domado, o companheiro fica &ebem mais forte&r: defende você e ataca quem você ataca, até com você montado. Nunca toca em aldeão, colono nem aliado."
+		""
+		"Suba num deles e &ederrube um inimigo sem descer&r."
+		""
+		"&7Dica: sentado, ele não luta. Se alguém ficou olhando, confira se não foi você que mandou.&r"
+	]
+	quest.570000000100D000.quest_subtitle: "Quatro patas, dois guerreiros"
+	quest.570000000100D000.title: "Carga!"
+	quest.570000000100E000.quest_desc: [
+		"Lycanroc, Arcanine, Ninetales, Espeon, Umbreon e Litten. &eOs seis&r, com nome e coleira."
+		""
+		"Eles &bnão morrem&r em luta: desmaiam por dois minutos e se levantam. E crescem: cada vez que o &bEP&r deles dobra, vida e dano sobem dez por cento, até o dobro da força do primeiro dia."
+		""
+		"&7Veja antes: Lycanroc, Arcanine, Ninetales.&r"
+		""
+		"&7Dica: só o vazio, ou você batendo agachado, pode matar um companheiro. Cuidado com os dois.&r"
+	]
+	quest.570000000100E000.quest_subtitle: "Ninguém mais senta no sofá"
+	quest.570000000100E000.title: "&6A casa cheia&r"
 	quest.5800000001001000.quest_desc: [
 		"Além da Tecnocracia, três nações dividem este mundo: o &bConcílio de Velaris&r, de magos; os &bClãs de Drakmor&r, de bárbaros; e a &bLiga de Ouro de Sarvessa&r, de mercadores."
 		""
@@ -9721,14 +9794,14 @@
 	quest.5900000001003000.quest_subtitle: "O quinto golpe perdeu o emprego"
 	quest.5900000001003000.title: "Quatro giros"
 	quest.5900000001004000.quest_desc: [
-		"Cabem &equatro&r adaptações completas de cada lado: as que defendem e as que furam a defesa dos outros. Dominar a habilidade abre &eseis&r."
+		"O que a roda aprendeu &efica&r: não há limite de adaptações, e o tempo não apaga nenhuma. Só a &emorte&r apaga."
 		""
-		"Morrer apaga todas. Passar um dia do jogo sem aquele ataque também."
+		"&bDominar&r a habilidade muda o que ela toma de quem você mata: de 75 para &e125 por cento&r da força, e todas as habilidades. Quem você já absorveu vale caçar de novo."
 		""
-		"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte quantos lugares ele tem.&r"
+		"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte há quanto tempo ele não morre.&r"
 	]
-	quest.5900000001004000.quest_subtitle: "Memória de elefante, por um dia"
-	quest.5900000001004000.title: "Seis lugares"
+	quest.5900000001004000.quest_subtitle: "Sem prazo e sem limite"
+	quest.5900000001004000.title: "Memória de elefante"
 	quest.5900000001005000.quest_desc: [
 		"Com o &bDomador das Sombras&r, toda criatura que você ou as suas sombras matam deixa a sombra na sua coleção, de qualquer mod. De cada tipo fica guardada a mais forte."
 		""
@@ -9741,6 +9814,8 @@
 		""
 		"Só a invocação gasta magículas; mantê-las em campo não custa nada. Cabe &eum chefe&r por vez."
 		""
+		"Elas não atrapalham: você, os amigos e as outras sombras passam por dentro. Agache para mirar numa delas."
+		""
 		"&7Dica: a barra na borda direita mostra a vida delas e quanto falta para as caídas voltarem.&r"
 	]
 	quest.5900000001006000.quest_subtitle: "Uma tecla, três modos"
@@ -9751,6 +9826,8 @@
 		"Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto."
 		""
 		"Elas só atacam quem você ataca, ou quem ataca vocês, e reaparecem ao seu lado se passarem de &e100 blocos&r. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas."
+		""
+		"Elas também defendem quem é do seu &bgrupo&r e apanhar perto de você. Você continua vindo primeiro."
 	]
 	quest.5900000001007000.quest_subtitle: "Divisão justa de prejuízo"
 	quest.5900000001007000.title: "Metade para cada lado"
@@ -9761,6 +9838,66 @@
 	]
 	quest.5900000001008000.quest_subtitle: "E dez para quem despertar"
 	quest.5900000001008000.title: "Sete lugares na fila"
+	quest.5900000001009000.quest_desc: [
+		"Com a Adaptabilidade &eligada&r, cada espécie que você mata entrega, uma vez, &e75 por cento&r da vida, da magícula e da força dela, e 75 por cento das habilidades. É &epara sempre&r: nem a morte tira."
+		""
+		"Só conta criatura que tenha magícula. Habilidade única e magia nunca são tomadas."
+		""
+		"&7Dica: /soberania adaptabilidade mostra tudo o que você já absorveu.&r"
+	]
+	quest.5900000001009000.quest_subtitle: "Nada se perde, tudo se veste"
+	quest.5900000001009000.title: "O que cai é seu"
+	quest.590000000100A000.quest_desc: [
+		"A segunda vaca não ensina nada que a primeira não tenha ensinado. O que conta é a &bespécie&r, então saia do quintal."
+		""
+		"Absorva &edez espécies&r diferentes. Outra dimensão é um bufê novo."
+	]
+	quest.590000000100A000.quest_subtitle: "Dieta variada"
+	quest.590000000100A000.title: "Dez no prato"
+	quest.590000000100B000.quest_desc: [
+		"&eCinquenta espécies&r. Nessa altura a sua ficha não parece mais com a da sua raça."
+		""
+		"Chefe também é espécie, e entrega bem mais que uma galinha. Ganha quem procura briga nova em vez de briga fácil."
+	]
+	quest.590000000100B000.quest_subtitle: "Os bichos já comentam"
+	quest.590000000100B000.title: "Cinquenta, e contando"
+	quest.590000000100C000.quest_desc: [
+		"Com a habilidade &bdominada&r, cada espécie entrega &e125 por cento&r. Você fica com mais do que o outro tinha, e ninguém sabe explicar a sobra."
+		""
+		"Vale para as que você já absorveu: cace de novo, e a diferença vem."
+	]
+	quest.590000000100C000.quest_subtitle: "A conta passa de cem por cento"
+	quest.590000000100C000.title: "&6Mais do que ele tinha&r"
+	quest.590000000100D000.quest_desc: [
+		"A roda aprende também com o &blugar&r. Mergulhe com a habilidade ligada e fique: ela gira, e a cada giro você nada mais rápido. No fim, parece que nasceu lá."
+		""
+		"Afogar ensina outra coisa: a respirar. Vale fazer as duas aulas no mesmo mergulho."
+	]
+	quest.590000000100D000.quest_subtitle: "Sem o pato, e sem os pés"
+	quest.590000000100D000.title: "Pés de pato"
+	quest.590000000100E000.quest_desc: [
+		"Fogo e lava são a mesma lição. Completa, nada disso queima mais, e dentro da lava você &eanda como em terra firme&r. Segure o pulo para subir."
+		""
+		"Enquanto a roda não termina, a lava não mata: ela só parece que vai."
+		""
+		"&7Dica: você aguenta. O que cair do seu bolso, não.&r"
+	]
+	quest.590000000100E000.quest_subtitle: "Água morna, para você"
+	quest.590000000100E000.title: "Passeio no fundo da lava"
+	quest.590000000100F000.quest_desc: [
+		"Caiu para fora do mundo? Com a roda ligada, o &bvazio&r também é professor. Em vez de morrer, você &evoa por 30 segundos&r: suba e ache chão firme."
+		""
+		"&7Dica: não vá testar de propósito com a mochila cheia. Trinta segundos passam rápido quando se procura uma ilha.&r"
+	]
+	quest.590000000100F000.quest_subtitle: "Trinta segundos para achar chão"
+	quest.590000000100F000.title: "O vazio devolve"
+	quest.5900000001010000.quest_desc: [
+		"São oito lições: água, falta de ar, fogo e lava, frio, o que prende, escuridão, queda e vazio. Fique onde é ruim, e a roda gira."
+		""
+		"Teia não segura mais, neve fofa aguenta o seu peso, o escuro clareia e a queda não dói. Complete as &eoito na mesma vida&r: a morte apaga o que a roda aprendeu."
+	]
+	quest.5900000001010000.quest_subtitle: "Turista em lugar nenhum"
+	quest.5900000001010000.title: "&6Em casa em qualquer lugar&r"
 	quest.5A00000001001000.quest_desc: [
 		"O &bInferium&r é a essência de baixo, a que todas as outras gastam. Vem do minério verde, debaixo da terra, e cai também de bicho e monstro."
 		""
@@ -9882,6 +10019,268 @@
 	]
 	quest.5A00000001011000.quest_subtitle: "Algumas sementes têm sono pesado"
 	quest.5A00000001011000.title: "Altar do Despertar"
+	quest.5B00000001001000.quest_desc: [
+		"O primeiro metal do reino dorme na &bardósia&r, lá embaixo, entre as camadas &e-60 e -12&r. Só uma picareta de &enetherita&r tira a &bStiflerita&r da pedra."
+		""
+		"O mundo já existia antes dela? Não faz mal: os veios aparecem também em terra antiga. Colônia e terra com dono ficam de fora."
+		""
+		"&7Dica: a Câmara de Enriquecimento do Mekanism faz dois brutos de cada minério. Leve Toque Suave.&r"
+	]
+	quest.5B00000001001000.quest_subtitle: "Ela esperava alguém com a picareta certa"
+	quest.5B00000001001000.title: "O fundo do mundo"
+	quest.5B00000001002000.quest_desc: [
+		"O &bDecreto Imperial&r é o molde da &emesa de ferraria&r, e cada peça gasta um. Ele leva Coração do Reino, Peça de Mestre, Sigilo Arcano e o metal. Cada receita faz &edois&r."
+		""
+		"A conta é sempre a mesma: &edecreto + peça + lingote&r. A netherita vira Stiflerita, a Stiflerita vira Velarita, a Velarita vira Soberânio. Ninguém pula degrau, e cada nível soma os poderes do anterior."
+		""
+		"&7Dica: o equipamento destes metais não gasta. Escolha com calma qual peça vai primeiro.&r"
+	]
+	quest.5B00000001002000.quest_subtitle: "Assinado, selado e pesado"
+	quest.5B00000001002000.title: "Papel timbrado"
+	quest.5B00000001003000.quest_desc: [
+		"Com a picareta de Stiflerita, o minério &ejá sai em lingote&r. E ela tem um &bMotor&r: enquanto você não para, minera cada vez mais rápido, até o dobro."
+		""
+		"&eAgache e clique com o direito&r para trocar o modo, quando quiser o minério inteiro."
+		""
+		"É ela que abre o próximo veio, no Nether."
+	]
+	quest.5B00000001003000.quest_subtitle: "Quanto mais trabalha, mais quer trabalhar"
+	quest.5B00000001003000.title: "Motor quente"
+	quest.5B00000001004000.quest_desc: [
+		"O &bPaxel&r é picareta, machado e pá na mesma mão. Junte as &etrês do mesmo metal&r com um lingote."
+		""
+		"Os encantamentos vão junto, e os poderes também."
+	]
+	quest.5B00000001004000.quest_subtitle: "Dois espaços de volta na mochila"
+	quest.5B00000001004000.title: "Três em um"
+	quest.5B00000001005000.quest_desc: [
+		"A &bFornalha de Stiflerita&r nasce de uma de netherita e funde &e16 itens por vez&r, a carvão. Uma pilha de ferro leva um segundo; a fornalha de pedra levaria mais de dez minutos."
+		""
+		"Ela aceita &baprimoramentos&r, com o botão direito: com o de &eFábrica&r trabalha com energia e abre seis filas; com o de &eGerador&r para de fundir e produz energia."
+		""
+		"&7Dica: a Melhoria de fornalha troca a antiga no lugar, sem desmontar a sala.&r"
+	]
+	quest.5B00000001005000.quest_subtitle: "Sessenta e quatro ferros em um segundo"
+	quest.5B00000001005000.title: "Dezesseis de uma vez"
+	quest.5B00000001006000.quest_desc: [
+		"Os poderes pedem as &equatro peças&r. Com elas, fogo e lava não ferem, ninguém empurra você, e quem bate de perto pega fogo."
+		""
+		"Lutar enche um &bmedidor&r. Cheio, ele solta a &6Caldeira&r: dez segundos de mais força e velocidade. Correndo, você atropela. E queda não machuca: solta uma onda de choque."
+		""
+		"Amigo, companheiro, sombra e morador nunca se ferem com isso."
+	]
+	quest.5B00000001006000.quest_subtitle: "Pressão boa é pressão alta"
+	quest.5B00000001006000.title: "&6A máquina de vestir&r"
+	quest.5B00000001007000.quest_desc: [
+		"A &bVelarita&r cresce na pedra do &bNether&r, entre as camadas &e8 e 118&r. Só a picareta de Stiflerita a solta."
+		""
+		"É o metal da magia. O decreto dela pede lingote de Stiflerita, então desça ao fundo do mundo mais uma vez."
+	]
+	quest.5B00000001007000.quest_subtitle: "O lugar errado para uma coisa tão bonita"
+	quest.5B00000001007000.title: "Cristal no inferno"
+	quest.5B00000001008000.quest_desc: [
+		"A ferramenta de Velarita quebra &e3 por 3&r e puxa o que cai. Tirou um minério? Os iguais por perto &ebrilham através da pedra&r por alguns segundos."
+		""
+		"&eAgache e clique com o direito&r para voltar a um bloco por vez, antes de abrir a parede da sala."
+	]
+	quest.5B00000001008000.quest_subtitle: "E o resto da parede avisa onde está"
+	quest.5B00000001008000.title: "Três por três"
+	quest.5B00000001009000.quest_desc: [
+		"Nas espadas do reino, &econte os golpes&r: o quarto é especial."
+		""
+		"A de Stiflerita incendeia, e o quarto esmaga e arremessa. A de &bVelarita&r solta estilhaços, e no quarto cristais saem do chão e &eprendem o alvo por dois segundos&r."
+		""
+		"&7Dica: dois segundos é bastante tempo para mais três golpes.&r"
+	]
+	quest.5B00000001009000.quest_subtitle: "Um, dois, três, e aí complica"
+	quest.5B00000001009000.title: "O quarto golpe"
+	quest.5B0000000100A000.quest_desc: [
+		"O &bPaxel de Velarita&r junta picareta, machado e pá do mesmo metal com um lingote."
+		""
+		"Um paxel não sobe de nível na ferraria: quem quiser o próximo faz primeiro as três ferramentas dele."
+	]
+	quest.5B0000000100A000.quest_subtitle: "Tudo de nove em nove"
+	quest.5B0000000100A000.title: "Árvore, pedra e areia"
+	quest.5B0000000100B000.quest_desc: [
+		"A &bFornalha de Velarita&r funde &e32 itens por vez&r. Uma pilha inteira fica pronta em menos de meio segundo."
+		""
+		"Para fazer, ela leva a de Stiflerita junto. Ou use a &bMelhoria de fornalha&r na que já está no lugar."
+	]
+	quest.5B0000000100B000.quest_subtitle: "O cozinheiro pediu demissão"
+	quest.5B0000000100B000.title: "Trinta e duas de uma vez"
+	quest.5B0000000100C000.quest_desc: [
+		"Com as &equatro peças&r você respira na água e vê no escuro. Um &bEscudo de cristal&r segura um golpe a cada 20 segundos, e &eShift + V&r é o &bPasso de cristal&r: um teleporte curto que deixa um cristal explosivo para trás."
+		""
+		"Com o medidor cheio vem a &6Ressonância&r: dez segundos de magia mais forte pela &emetade do custo&r, e os cristais atiram sozinhos."
+	]
+	quest.5B0000000100C000.quest_subtitle: "Os cristais das costas têm opinião"
+	quest.5B0000000100C000.title: "&6Ressonância&r"
+	quest.5B0000000100D000.quest_desc: [
+		"O &6Soberânio&r está nas &bilhas de fora do End&r, depois do vão. Só a picareta de Velarita o tira."
+		""
+		"O decreto dele pede Velarita, Hihi'irokane e um Núcleo dracônico da Draconic Evolution. É caro de propósito: depois dele não há mais degrau."
+	]
+	quest.5B0000000100D000.quest_subtitle: "E o metal começa"
+	quest.5B0000000100D000.title: "Onde o mundo acaba"
+	quest.5B0000000100E000.quest_desc: [
+		"A ferramenta de Soberânio quebra &e5 por 5&r e rende o &edobro da experiência&r. O lingote direto, o Motor, o ímã e o brilho dos minérios continuam nela."
+		""
+		"&7Dica: em terra protegida ela quebra só o que você poderia quebrar. A área não passa por cima de vizinho.&r"
+	]
+	quest.5B0000000100E000.quest_subtitle: "A montanha entendeu o recado"
+	quest.5B0000000100E000.title: "Cinco por cinco"
+	quest.5B0000000100F000.quest_desc: [
+		"No &equarto golpe&r da espada de Soberânio, uma &6espada de luz&r cai do céu e acerta a área inteira."
+		""
+		"Longe demais? &eGolpeie o ar&r: um corte de luz vai na sua frente."
+	]
+	quest.5B0000000100F000.quest_subtitle: "A sentença vem de cima"
+	quest.5B0000000100F000.title: "Julgamento"
+	quest.5B00000001010000.quest_desc: [
+		"O &bPaxel de Soberânio&r: picareta, machado e pá numa peça só, de cinco em cinco."
+		""
+		"Mas pense antes. O &6Cetro da Coroa&r pede as &ecinco ferramentas soltas&r, e o que entra no Paxel não volta. Quem quer os dois faz dois jogos."
+	]
+	quest.5B00000001010000.quest_subtitle: "Com licença, e obrigado"
+	quest.5B00000001010000.title: "Vinte e cinco blocos por favor"
+	quest.5B00000001011000.quest_desc: [
+		"A &bFornalha de Soberânio&r funde &euma pilha inteira&r num piscar de olhos, literalmente: é o menor tempo que o jogo sabe contar."
+		""
+		"Com o aprimoramento de Fábrica, são seis pilhas ao mesmo tempo. O problema agora é seu: arrume minério que chegue."
+	]
+	quest.5B00000001011000.quest_subtitle: "Sessenta e quatro, e pronto"
+	quest.5B00000001011000.title: "Antes de você piscar"
+	quest.5B00000001012000.quest_desc: [
+		"As &equatro peças&r de Soberânio dão &6voo&r, e deixam mais fortes os amigos e companheiros por perto."
+		""
+		"Com o medidor cheio vem a &6Coroação&r: quinze segundos de mais dano e resistência, e o inimigo comum se ajoelha. Chefe não se ajoelha. Chefe tem orgulho."
+		""
+		"E o &6Decreto Eterno&r: uma vez a cada dez minutos, o golpe que mataria você vira metade da vida e uma explosão de luz."
+	]
+	quest.5B00000001012000.quest_subtitle: "Os outros se ajoelham. Você voa"
+	quest.5B00000001012000.title: "&6Coroação&r"
+	quest.5B00000001013000.quest_desc: [
+		"Dois lingotes de &bcada metal do reino&r e um &6Coração do Reino&r dão duas &6Ligas da Coroa&r."
+		""
+		"Ela serve para duas coisas: a Fornalha de Soberânio e o &6Cetro da Coroa&r. O Cetro leva cinco."
+	]
+	quest.5B00000001013000.quest_subtitle: "Três metais e um Coração na mesma panela"
+	quest.5B00000001013000.title: "Liga da Coroa"
+	quest.5B00000001014000.quest_desc: [
+		"Espada, picareta, machado, pá e &eenxada&r de Soberânio. As cinco soltas, sem virar Paxel."
+		""
+		"Cada uma sobe os degraus sozinha, da netherita até aqui, e cada degrau gasta um decreto. É a parte longa do caminho, e a última."
+	]
+	quest.5B00000001014000.quest_subtitle: "Até a enxada. Principalmente a enxada"
+	quest.5B00000001014000.title: "O faqueiro completo"
+	quest.5B00000001015000.quest_desc: [
+		"As cinco ferramentas de Soberânio viram uma: o &6Cetro da Coroa&r, com todos os poderes delas. É o fim da escada."
+		""
+		"Ele não cabe na bancada. Monte uma parede de &bFabricadores Mecânicos&r do Create, com cinco Ligas da Coroa, um decreto, um bloco de Soberânio e um Coração do Reino."
+		""
+		"&7Dica: o Imperador tem um parecido flutuando ao lado do trono. Não comente o tamanho.&r"
+	]
+	quest.5B00000001015000.quest_subtitle: "Um só na mão, e o resto é paisagem"
+	quest.5B00000001015000.title: "&6O Cetro da Coroa&r"
+	quest.5C00000001001000.quest_desc: [
+		"Um &bcastelo colossal&r, em planície, taiga ou floresta. É raro: conte com viagem longa, e deixe a &bBússola do Explorador&r procurar."
+		""
+		"Quanto mais difícil o lugar, &emelhor o baú&r. Carne podre e semente comum não aparecem mais. Em troca, o que sai de gerador nas masmorras grandes tem mais vida e bate mais forte."
+		""
+		"&7Dica: marque o caminho de volta. As paredes são todas iguais, e os moradores não dão informação.&r"
+	]
+	quest.5C00000001001000.quest_subtitle: "Perdido, não. Mal frequentado"
+	quest.5C00000001001000.title: "O Castelo Perdido"
+	quest.5C00000001002000.quest_desc: [
+		"Uma &btorre em espiral&r, com uma sala diferente em cada andar. Os baús melhoram conforme você sobe, e os vizinhos pioram."
+		""
+		"&7Dica: reserve a tarde. Descer cansado, com a mochila cheia, é a parte que ninguém conta.&r"
+	]
+	quest.5C00000001002000.quest_subtitle: "Trinta andares e nenhum elevador"
+	quest.5C00000001002000.title: "A Torre de Babel"
+	quest.5C00000001003000.quest_desc: [
+		"Cinco &bnavios enormes&r cruzam o oceano, do iate à fragata. O porão guarda tesouro, e o convés guarda quem não quer dividir."
+		""
+		"Suba em &equalquer um&r deles."
+	]
+	quest.5C00000001003000.quest_subtitle: "A tripulação não esperava visita"
+	quest.5C00000001003000.title: "Sete mares"
+	quest.5C00000001004000.quest_desc: [
+		"O ninho fica no &bdeserto&r. São &e600 de vida&r e muita areia no sapato: ele mergulha, some e volta por baixo."
+		""
+		"Chefe daqui também tem &bEP&r e rende poder de verdade ao cair. Meça antes. Leve amigos, ou venha já forte."
+		""
+		"&7Dica: parado, você é almoço. Continue andando.&r"
+	]
+	quest.5C00000001004000.quest_subtitle: "O chão mastigou"
+	quest.5C00000001004000.title: "Sirok, o Verme da Areia"
+	quest.5C00000001005000.quest_desc: [
+		"Mora num esconderijo na &bplanície nevada&r. Tem &e700 de vida&r e o golpe mais pesado dos cinco covis."
+		""
+		"&7Dica: escolha bem o chão. Quem cai na água passa a luta nadando.&r"
+	]
+	quest.5C00000001005000.quest_subtitle: "Frio, forte e sem senso de humor"
+	quest.5C00000001005000.title: "Skor, o Yeti"
+	quest.5C00000001006000.quest_desc: [
+		"A arena fica no &bNether&r, nos ermos ou no vale das almas. Os desafios lá dentro rendem &bchaves&r, e as chaves abrem os cofres."
+		""
+		"Helvar tem &e800 de vida&r e um &eescudo&r que segura tudo. Ele só quebra quando o cavaleiro fica preso depois de um ataque: desvie, espere e bata nessa hora."
+	]
+	quest.5C00000001006000.quest_subtitle: "Ele ensaiou a entrada"
+	quest.5C00000001006000.title: "Helvar, o Cavaleiro"
+	quest.5C00000001007000.quest_desc: [
+		"Uma &btorre&r em planície, savana, selva ou pântano. Nela mora um &bdragão infernal&r, com &e900 de vida&r e a armadura mais grossa dos covis."
+		""
+		"Golpe fraco quase não entra: traga a arma mais forte que tiver, e resistência a fogo."
+	]
+	quest.5C00000001007000.quest_subtitle: "Este não aceita sela"
+	quest.5C00000001007000.title: "Ashlord, o Dragão"
+	quest.5C00000001008000.quest_desc: [
+		"No &boceano profundo&r há um navio parado demais. Quem sobe a bordo descobre por quê: &e1.000 de vida&r e tentáculos."
+		""
+		"Enquanto está escondido, nada o fere. Entre na luta, e ele aparece."
+		""
+		"&7Dica: respirar na água não é luxo. É o plano.&r"
+	]
+	quest.5C00000001008000.quest_subtitle: "O navio era a isca"
+	quest.5C00000001008000.title: "Nerakyss, o Kraken"
+	quest.5C00000001009000.quest_desc: [
+		"Verme, yeti, cavaleiro, dragão e kraken. Os cinco, e a sua parede de troféus já pede outra parede."
+		""
+		"Quer conferir quem falta? O painel de avanços do jogo guarda a lista."
+	]
+	quest.5C00000001009000.quest_subtitle: "O mercado imobiliário agradece"
+	quest.5C00000001009000.title: "&6Cinco covis vazios&r"
+	quest.5C0000000100A000.quest_desc: [
+		"A cada &ecinquenta mortos-vivos&r que caem, um larga uma &bEstrela das Almas&r. Jogue-a para o alto e ela voa na direção da torre, em terra nevada."
+		""
+		"Na torre, ponha as estrelas no &baltar&r. O Lich acorda com &e800 de vida&r, meteoros e companhia."
+		""
+		"&7Dica: guarde a Anima Ancestral que ele deixa. Ela entra numa pérola do End que não acaba e num bloco que impede monstro de nascer por perto.&r"
+	]
+	quest.5C0000000100A000.quest_subtitle: "Ele não gosta de manhã"
+	quest.5C0000000100A000.title: "O Lich da Noite"
+	quest.5C0000000100B000.quest_desc: [
+		"Ela floresce no &bfundo de uma caverna&r. Para achar, faça um &bLírio do Vazio&r com lírio-do-vale e ametista, e plante: o pólen vai na direção dela."
+		""
+		"São &e900 de vida&r, espinhos no chão e flores que a curam. Corte as flores primeiro."
+	]
+	quest.5C0000000100B000.quest_subtitle: "Não regue"
+	quest.5C0000000100B000.title: "A Flor do Vazio"
+	quest.5C0000000100C000.quest_desc: [
+		"Uma mão gigante, no &bNether&r, com &e700 de vida&r. Ela só se fere no &eolho&r. Bater nos dedos não resolve."
+		""
+		"Desvie do soco, espere o olho aparecer e bata. Depois repita, com educação."
+	]
+	quest.5C0000000100C000.quest_subtitle: "Um aperto de mão que não termina bem"
+	quest.5C0000000100C000.title: "A Manopla do Nether"
+	quest.5C0000000100D000.quest_desc: [
+		"Nas ilhas de fora do &bEnd&r espera um monólito com &e900 de vida&r. Parece decoração até acordar."
+		""
+		"Cada ataque dele &edá um aviso&r antes: aprenda a ler e saia de cima. O coração dele, com um espinho da Flor, vira a &bLança do Mergulho na Terra&r, que atravessa parede."
+	]
+	quest.5C0000000100D000.quest_subtitle: "Uma pedra com ambições"
+	quest.5C0000000100D000.title: "&6Obsidilito&r"
 	reward.0A0000000000F301.title: "Kit do Construtor: picareta, machado e pá de ferro, 64 tábuas, 64 pedregulho, 32 tochas, 16 pães"
 	reward.0A0000000000F302.title: "Kit do Engenheiro: 24 liga de andesito, 6 engrenagens, 2 engrenagens grandes, 16 eixos, roda d'água, chave inglesa, 16 ferro"
 	reward.0A0000000000F303.title: "Kit Arcano: livro de novato, Tomo Esfarrapado, 12 gemas de Source, 8 arbustos de Source, 16 lápis-lazúli, 8 ametistas"
@@ -10098,6 +10497,11 @@
 	reward.260000000200D001.title: "Cumprimentei um guarda"
 	reward.260000000200E001.title: "Vi a barreira"
 	reward.260000000200F002.title: "Passei pela Engrenagem"
+	reward.2600000002010001.title: "Comprar numa loja da Capital"
+	reward.2600000002011001.title: "Comprar de Otto Rendel"
+	reward.2600000002012001.title: "Vender a Zeferino"
+	reward.2600000002013001.title: "Vender à Professora Selene"
+	reward.2600000002014001.title: "Vender aos cinco no mesmo dia"
 	reward.3000000002001001.title: "Vou olhar as barras"
 	reward.3000000002002001.title: "Entendi o preço"
 	reward.3000000002003001.title: "Certo, lá fora então"
@@ -10336,6 +10740,13 @@
 	reward.570000000200A002.title: "Achei o templo"
 	reward.570000000200B002.title: "Vencer o Okami"
 	reward.570000000200C001.title: "Domesticar o Okami"
+	reward.570000000200D001.title: "Vencer um inimigo montado"
+	reward.570000000200E001.title: "Lycanroc"
+	reward.570000000200E002.title: "Arcanine"
+	reward.570000000200E003.title: "Ninetales"
+	reward.570000000200E004.title: "Espeon"
+	reward.570000000200E005.title: "Umbreon"
+	reward.570000000200E006.title: "Litten"
 	reward.5800000002001001.title: "Vi as nações"
 	reward.5800000002002001.title: "Respondi a um emissário"
 	reward.5800000002004001.title: "Visitei um posto de fronteira"
@@ -10348,6 +10759,27 @@
 	reward.5900000002003001.title: "Completei uma adaptação"
 	reward.5900000002006001.title: "Invoquei a minha legião"
 	reward.5900000002007001.title: "Enchi os meus espaços"
+	reward.5900000002009001.title: "Absorver a primeira espécie"
+	reward.590000000200A001.title: "Absorver 10 espécies"
+	reward.590000000200B001.title: "Absorver 50 espécies"
+	reward.590000000200C001.title: "Absorver uma espécie inteira"
+	reward.590000000200D001.title: "Adaptar-se à água"
+	reward.590000000200E001.title: "Adaptar-se à lava"
+	reward.590000000200F001.title: "Adaptar-se ao vazio"
+	reward.5900000002010001.title: "Completar as oito lições"
+	reward.5C00000002001001.title: "Entrar no Castelo Perdido"
+	reward.5C00000002002001.title: "Chegar à Torre de Babel"
+	reward.5C00000002003001.title: "Subir num navio dos Sete Mares"
+	reward.5C00000002004001.title: "Vencer Sirok"
+	reward.5C00000002005001.title: "Vencer Skor"
+	reward.5C00000002006001.title: "Vencer Helvar"
+	reward.5C00000002007001.title: "Vencer Ashlord"
+	reward.5C00000002008001.title: "Vencer Nerakyss"
+	reward.5C00000002009001.title: "Vencer os cinco"
+	reward.5C0000000200A001.title: "Vencer o Lich da Noite"
+	reward.5C0000000200B001.title: "Vencer a Flor do Vazio"
+	reward.5C0000000200C001.title: "Vencer a Manopla"
+	reward.5C0000000200D001.title: "Vencer o Obsidilito"
 	reward.7A000000004A000F.title: "+200 Pontos de Existência"
 	reward.7A000000004B0011.title: "+600 Pontos de Existência"
 	reward.7A000000004C0009.title: "+1500 Pontos de Existência"
@@ -10613,6 +11045,11 @@
 	task.260000000200D001.title: "Cumprimentei um guarda"
 	task.260000000200E001.title: "Vi a barreira"
 	task.260000000200F002.title: "Passei pela Engrenagem"
+	task.2600000002010001.title: "Comprar numa loja da Capital"
+	task.2600000002011001.title: "Comprar de Otto Rendel"
+	task.2600000002012001.title: "Vender a Zeferino"
+	task.2600000002013001.title: "Vender à Professora Selene"
+	task.2600000002014001.title: "Vender aos cinco no mesmo dia"
 	task.3000000002001001.title: "Vou olhar as barras"
 	task.3000000002002001.title: "Entendi o preço"
 	task.3000000002003001.title: "Certo, lá fora então"
@@ -10851,6 +11288,13 @@
 	task.570000000200A002.title: "Achei o templo"
 	task.570000000200B002.title: "Vencer o Okami"
 	task.570000000200C001.title: "Domesticar o Okami"
+	task.570000000200D001.title: "Vencer um inimigo montado"
+	task.570000000200E001.title: "Lycanroc"
+	task.570000000200E002.title: "Arcanine"
+	task.570000000200E003.title: "Ninetales"
+	task.570000000200E004.title: "Espeon"
+	task.570000000200E005.title: "Umbreon"
+	task.570000000200E006.title: "Litten"
 	task.5800000002001001.title: "Vi as nações"
 	task.5800000002002001.title: "Respondi a um emissário"
 	task.5800000002004001.title: "Visitei um posto de fronteira"
@@ -10863,4 +11307,25 @@
 	task.5900000002003001.title: "Completei uma adaptação"
 	task.5900000002006001.title: "Invoquei a minha legião"
 	task.5900000002007001.title: "Enchi os meus espaços"
+	task.5900000002009001.title: "Absorver a primeira espécie"
+	task.590000000200A001.title: "Absorver 10 espécies"
+	task.590000000200B001.title: "Absorver 50 espécies"
+	task.590000000200C001.title: "Absorver uma espécie inteira"
+	task.590000000200D001.title: "Adaptar-se à água"
+	task.590000000200E001.title: "Adaptar-se à lava"
+	task.590000000200F001.title: "Adaptar-se ao vazio"
+	task.5900000002010001.title: "Completar as oito lições"
+	task.5C00000002001001.title: "Entrar no Castelo Perdido"
+	task.5C00000002002001.title: "Chegar à Torre de Babel"
+	task.5C00000002003001.title: "Subir num navio dos Sete Mares"
+	task.5C00000002004001.title: "Vencer Sirok"
+	task.5C00000002005001.title: "Vencer Skor"
+	task.5C00000002006001.title: "Vencer Helvar"
+	task.5C00000002007001.title: "Vencer Ashlord"
+	task.5C00000002008001.title: "Vencer Nerakyss"
+	task.5C00000002009001.title: "Vencer os cinco"
+	task.5C0000000200A001.title: "Vencer o Lich da Noite"
+	task.5C0000000200B001.title: "Vencer a Flor do Vazio"
+	task.5C0000000200C001.title: "Vencer a Manopla"
+	task.5C0000000200D001.title: "Vencer o Obsidilito"
 }

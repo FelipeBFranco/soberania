@@ -350,8 +350,8 @@ public final class ArmorPowers {
 
     @SubscribeEvent
     public static void onKnockBack(LivingKnockBackEvent event) {
-        // Whoever kneels stays put: not even the crystals push him out of the way.
-        if (CrownPowers.kneels(event.getEntity()) || ArmorPower.STEADY.in(wornBy(event.getEntity()))) event.setCanceled(true);
+        // Whoever kneels or is held by crystals stays put, no matter who strikes.
+        if (CrownPowers.kneels(event.getEntity()) || MetalEffect.isHeld(event.getEntity()) || ArmorPower.STEADY.in(wornBy(event.getEntity()))) event.setCanceled(true);
     }
 
     @SubscribeEvent
@@ -378,9 +378,9 @@ public final class ArmorPowers {
         }
     }
 
-    /** Bosses stay where they are, and whoever is heavy goes less far. */
+    /** Bosses and whoever is held stay where they are, and whoever is heavy goes less far. */
     static void hurl(LivingEntity foe, Vec3 way, double strength, double up) {
-        double light = Sides.isBoss(foe) ? 0 : 1 - foe.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE);
+        double light = Sides.isBoss(foe) || MetalEffect.isHeld(foe) ? 0 : 1 - foe.getAttributeValue(Attributes.KNOCKBACK_RESISTANCE);
         if (light <= 0) return;
         foe.setDeltaMovement(way.x * strength * light, up * light, way.z * strength * light);
         foe.hurtMarked = true;

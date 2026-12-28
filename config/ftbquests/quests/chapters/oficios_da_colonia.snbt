@@ -189,7 +189,7 @@
 				}
 				{
 					id: "2400000003004002"
-					item: { count: 8, id: "minecolonies:blockwaypoint" }
+					item: { count: 3, id: "minecolonies:scroll_tp" }
 					type: "item"
 				}
 			]
@@ -604,6 +604,12 @@
 					item: { count: 4, id: "minecraft:white_bed" }
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "240000000300F003"
+					table_id: 8791026472634220544L
+					type: "random"
+				}
 			]
 			subtitle: "Dormir na Taverna tem limite"
 			tasks: [
@@ -844,6 +850,11 @@
 					item: { count: 12, id: "minecraft:bookshelf" }
 					type: "item"
 				}
+				{
+					id: "2400000003015003"
+					item: { count: 2, id: "minecolonies:ancienttome" }
+					type: "item"
+				}
 			]
 			subtitle: "Criança solta quebra coisa"
 			tasks: [
@@ -925,6 +936,12 @@
 					item: { count: 64, id: "minecraft:ladder" }
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003017004"
+					table_id: 8791026472634220544L
+					type: "random"
+				}
 			]
 			subtitle: "Alguém precisa cavar, e não é você"
 			tasks: [
@@ -998,9 +1015,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2400000003019002"
-					item: { count: 1, id: "aquaculture:iron_fishing_rod" }
-					type: "item"
+					table_id: 8791026472634089472L
+					type: "random"
 				}
 			]
 			subtitle: "Salário para olhar a água"
@@ -1204,6 +1222,12 @@
 					item: { count: 128, id: "minecraft:oak_log" }
 					type: "item"
 				}
+				{
+					exclude_from_claim_all: true
+					id: "240000000301E003"
+					table_id: 8791026472634220544L
+					type: "random"
+				}
 			]
 			subtitle: "Porta, escada, laje, repita"
 			tasks: [
@@ -1243,6 +1267,12 @@
 					id: "240000000301F002"
 					item: { count: 128, id: "minecraft:stone_bricks" }
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "240000000301F003"
+					table_id: 8791026472634220544L
+					type: "random"
 				}
 			]
 			subtitle: "Reino de madeira queima"
@@ -1976,6 +2006,12 @@
 					id: "2400000003031002"
 					item: { count: 192, id: "minecraft:stone_bricks" }
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2400000003031003"
+					table_id: 8791026472634220544L
+					type: "random"
 				}
 			]
 			subtitle: "Pedra em volta, porteiro na frente"

@@ -20,4 +20,14 @@ public final class PetRules {
         int least = Math.min(leastMinutes, mostMinutes), most = Math.max(leastMinutes, mostMinutes);
         return (int) Math.round((least + (most - least) * draw) * 1200);
     }
+
+    /** Which of the eight winds a place is at, from how far east and south it is. 0 is north, then clockwise. */
+    public static int side(double east, double south) {
+        return Math.floorMod((int) Math.round(Math.atan2(east, -south) / (Math.PI / 4)), 8);
+    }
+
+    /** The same, in ticks, with the shorter wait of who never met one. firstMinutes 0: no shorter wait. */
+    public static int goal(int drawn, int found, int firstMinutes) {
+        return found == 0 && firstMinutes > 0 ? Math.min(drawn, firstMinutes * 1200) : drawn;
+    }
 }

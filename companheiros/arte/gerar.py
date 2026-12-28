@@ -139,6 +139,8 @@ def main():
     write('data/minecraft/tags/damage_type/is_fire.json', {'values': ['%s:companheiro_%s' % (MOD, k) for k, v in BLOWS.items() if 'is_fire' in v[1]]})
     write('data/minecraft/tags/damage_type/bypasses_armor.json', {'values': ['%s:calor' % MOD] + pierce})
     pt['mensagem.%s.desmaiou' % MOD], en['mensagem.%s.desmaiou' % MOD] = '%s caiu desmaiado e se levanta em %s s', '%s fainted and gets up in %s s'
+    for i, (p, e) in enumerate([('ao norte', 'north'), ('a nordeste', 'northeast'), ('a leste', 'east'), ('a sudeste', 'southeast'), ('ao sul', 'south'), ('a sudoeste', 'southwest'), ('a oeste', 'west'), ('a noroeste', 'northwest')]):
+        pt['mensagem.%s.encontro.%d' % (MOD, i)], en['mensagem.%s.encontro.%d' % (MOD, i)] = 'Um chamado %s: há um %%s por perto' % p, 'A call from the %s: there is a %%s nearby' % e
     for name, power in POWER.items():
         write('data/%s/entity_existence/%s.json' % (MOD, name), {'type': '%s:%s' % (MOD, name), 'min_aura': power * 4 // 10, 'max_aura': power // 2,
               'min_magicule': power * 4 // 10, 'max_magicule': power // 2, 'spiritualHealth': 1000 if name == 'okami' else 300})

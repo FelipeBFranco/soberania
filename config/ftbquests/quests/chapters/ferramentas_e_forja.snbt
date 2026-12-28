@@ -44,9 +44,10 @@
 					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4E00000003001002"
-					item: { count: 8, id: "silentgear:template_board" }
-					type: "item"
+					table_id: 8791026472629501952L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -91,7 +92,7 @@
 				}
 				{
 					id: "4E00000003002002"
-					item: { count: 12, id: "silentgear:blueprint_paper" }
+					item: { count: 32, id: "silentgear:blueprint_paper" }
 					type: "item"
 				}
 			]
@@ -630,7 +631,7 @@
 				}
 				{
 					id: "4E0000000300E002"
-					item: { count: 12, id: "productivemetalworks:meat_ingot" }
+					item: { count: 32, id: "productivemetalworks:meat_ingot" }
 					type: "item"
 				}
 			]

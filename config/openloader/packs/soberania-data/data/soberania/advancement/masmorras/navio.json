@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "dungeons_arise_seven_seas"
+    }
+  ],
+  "criteria": {
+    "embarcou": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "dungeons_arise_seven_seas:corsair_corvette",
+                  "dungeons_arise_seven_seas:pirate_junk",
+                  "dungeons_arise_seven_seas:small_yacht",
+                  "dungeons_arise_seven_seas:unicorn_galleon",
+                  "dungeons_arise_seven_seas:victory_frigate"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -280,7 +280,7 @@
 				}
 				{
 					id: "4400000003007002"
-					item: { count: 6, id: "mekanism:cardboard_box" }
+					item: { count: 16, id: "mekanism:cardboard_box" }
 					type: "item"
 				}
 			]
@@ -316,9 +316,10 @@
 					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4400000003008002"
-					item: { count: 48, id: "mekanism:bio_fuel" }
-					type: "item"
+					table_id: 8791026472628912128L
+					type: "random"
 				}
 			]
 			shape: "diamond"

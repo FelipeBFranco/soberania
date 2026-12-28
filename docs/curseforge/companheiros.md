@@ -8,8 +8,9 @@
 Sete bichos de companhia para o modpack *Soberania: Ferro e Mana*. São animais comuns: comem, seguem o dono, sentam e têm filhotes.
 
 - **Três montarias:** levam sela e correm com você nas costas.
-- **Três de companhia:** seguem você e fazem festa.
+- **Três de companhia:** andam ao seu lado.
 - **Um lobo guardião:** ataca quem ataca você e abre um escudo de luz. Poupa você, os seus bichos e o seu time.
+- **Todos lutam:** domados, ficam bem mais fortes, defendem você e atacam quem você ataca. Sem forças, desmaiam por 2 minutos em vez de morrer. Caçando, crescem.
 
 ## Requisitos
 

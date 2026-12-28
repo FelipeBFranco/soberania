@@ -65,19 +65,155 @@ opcional = true
 nome = "roda_dominada"
 ramo = "Adaptabilidade"
 papel = "fim"
-titulo = "Seis lugares"
-sub = "Memória de elefante, por um dia"
+titulo = "Memória de elefante"
+sub = "Sem prazo e sem limite"
 texto = [
-  "Cabem &equatro&r adaptações completas de cada lado: as que defendem e as que furam a defesa dos outros. Dominar a habilidade abre &eseis&r.",
+  "O que a roda aprendeu &efica&r: não há limite de adaptações, e o tempo não apaga nenhuma. Só a &emorte&r apaga.",
   "",
-  "Morrer apaga todas. Passar um dia do jogo sem aquele ataque também.",
+  "&bDominar&r a habilidade muda o que ela toma de quem você mata: de 75 para &e125 por cento&r da força, e todas as habilidades. Quem você já absorveu vale caçar de novo.",
   "",
-  "&7Dica: o Imperador Nero tem uma roda igual. Não pergunte quantos lugares ele tem.&r",
+  "&7Dica: o Imperador Nero tem uma roda igual. Não pergunte há quanto tempo ele não morre.&r",
 ]
 depende = ["quatro_giros"]
 tarefas = ["habilidade tensuramoreskills:adaptability MASTERED"]
 premios = ["xp 200", "sorteio tensura_2"]
 icone = "minecraft:netherite_chestplate"
+opcional = true
+
+[[q]]
+nome = "absorver"
+ramo = "O que ela toma"
+papel = "abertura"
+titulo = "O que cai é seu"
+sub = "Nada se perde, tudo se veste"
+texto = [
+  "Com a Adaptabilidade &eligada&r, cada espécie que você mata entrega, uma vez, &e75 por cento&r da vida, da magícula e da força dela, e 75 por cento das habilidades. É &epara sempre&r: nem a morte tira.",
+  "",
+  "Só conta criatura que tenha magícula. Habilidade única e magia nunca são tomadas.",
+  "",
+  "&7Dica: /soberania adaptabilidade mostra tudo o que você já absorveu.&r",
+]
+depende = ["roda"]
+tarefas = ["avanco soberania:adaptabilidade/absorver_1 | Absorver a primeira espécie"]
+premios = ["xp 90", "item tensura:medium_quality_magic_crystal 8"]
+icone = "minecraft:rotten_flesh"
+opcional = true
+
+[[q]]
+nome = "absorver_dez"
+ramo = "O que ela toma"
+titulo = "Dez no prato"
+sub = "Dieta variada"
+texto = [
+  "A segunda vaca não ensina nada que a primeira não tenha ensinado. O que conta é a &bespécie&r, então saia do quintal.",
+  "",
+  "Absorva &edez espécies&r diferentes. Outra dimensão é um bufê novo.",
+]
+depende = ["absorver"]
+tarefas = ["avanco soberania:adaptabilidade/absorver_10 | Absorver 10 espécies"]
+premios = ["xp 120", "item tensura:high_quality_magic_crystal 3"]
+icone = "minecraft:cooked_beef"
+opcional = true
+
+[[q]]
+nome = "absorver_cinquenta"
+ramo = "O que ela toma"
+titulo = "Cinquenta, e contando"
+sub = "Os bichos já comentam"
+texto = [
+  "&eCinquenta espécies&r. Nessa altura a sua ficha não parece mais com a da sua raça.",
+  "",
+  "Chefe também é espécie, e entrega bem mais que uma galinha. Ganha quem procura briga nova em vez de briga fácil.",
+]
+depende = ["absorver_dez"]
+tarefas = ["avanco soberania:adaptabilidade/absorver_50 | Absorver 50 espécies"]
+premios = ["xp 250", "sorteio tensura_2"]
+icone = "minecraft:zombie_head"
+opcional = true
+
+[[q]]
+nome = "absorver_tudo"
+ramo = "O que ela toma"
+papel = "fim"
+titulo = "&6Mais do que ele tinha&r"
+sub = "A conta passa de cem por cento"
+texto = [
+  "Com a habilidade &bdominada&r, cada espécie entrega &e125 por cento&r. Você fica com mais do que o outro tinha, e ninguém sabe explicar a sobra.",
+  "",
+  "Vale para as que você já absorveu: cace de novo, e a diferença vem.",
+]
+depende = ["roda_dominada", "absorver"]
+tarefas = ["avanco soberania:adaptabilidade/absorver_tudo | Absorver uma espécie inteira"]
+premios = ["xp 300", "sorteio tensura_3"]
+icone = "minecraft:totem_of_undying"
+opcional = true
+
+[[q]]
+nome = "lugar_agua"
+ramo = "O lugar também ensina"
+papel = "abertura"
+titulo = "Pés de pato"
+sub = "Sem o pato, e sem os pés"
+texto = [
+  "A roda aprende também com o &blugar&r. Mergulhe com a habilidade ligada e fique: ela gira, e a cada giro você nada mais rápido. No fim, parece que nasceu lá.",
+  "",
+  "Afogar ensina outra coisa: a respirar. Vale fazer as duas aulas no mesmo mergulho.",
+]
+depende = ["quatro_giros"]
+tarefas = ["avanco soberania:adaptabilidade/lugar_water | Adaptar-se à água"]
+premios = ["xp 90", "item tensura:high_potion 4"]
+icone = "minecraft:turtle_helmet"
+opcional = true
+
+[[q]]
+nome = "lugar_lava"
+ramo = "O lugar também ensina"
+titulo = "Passeio no fundo da lava"
+sub = "Água morna, para você"
+texto = [
+  "Fogo e lava são a mesma lição. Completa, nada disso queima mais, e dentro da lava você &eanda como em terra firme&r. Segure o pulo para subir.",
+  "",
+  "Enquanto a roda não termina, a lava não mata: ela só parece que vai.",
+  "",
+  "&7Dica: você aguenta. O que cair do seu bolso, não.&r",
+]
+depende = ["quatro_giros"]
+tarefas = ["avanco soberania:adaptabilidade/lugar_lava | Adaptar-se à lava"]
+premios = ["xp 120", "item tensura:full_potion 2"]
+icone = "minecraft:lava_bucket"
+opcional = true
+
+[[q]]
+nome = "lugar_vazio"
+ramo = "O lugar também ensina"
+titulo = "O vazio devolve"
+sub = "Trinta segundos para achar chão"
+texto = [
+  "Caiu para fora do mundo? Com a roda ligada, o &bvazio&r também é professor. Em vez de morrer, você &evoa por 30 segundos&r: suba e ache chão firme.",
+  "",
+  "&7Dica: não vá testar de propósito com a mochila cheia. Trinta segundos passam rápido quando se procura uma ilha.&r",
+]
+depende = ["quatro_giros"]
+tarefas = ["avanco soberania:adaptabilidade/lugar_void | Adaptar-se ao vazio"]
+premios = ["xp 200", "item minecraft:ender_pearl 16"]
+icone = "minecraft:end_portal_frame"
+opcional = true
+
+[[q]]
+nome = "lugar_todos"
+ramo = "O lugar também ensina"
+papel = "fim"
+titulo = "&6Em casa em qualquer lugar&r"
+sub = "Turista em lugar nenhum"
+texto = [
+  "São oito lições: água, falta de ar, fogo e lava, frio, o que prende, escuridão, queda e vazio. Fique onde é ruim, e a roda gira.",
+  "",
+  "Teia não segura mais, neve fofa aguenta o seu peso, o escuro clareia e a queda não dói. Complete as &eoito na mesma vida&r: a morte apaga o que a roda aprendeu.",
+]
+depende = ["lugar_agua", "lugar_lava", "lugar_vazio"]
+tarefas = ["avanco soberania:adaptabilidade/lugar_todos | Completar as oito lições"]
+premios = ["xp 400", "sorteio tensura_3"]
+icone = "minecraft:filled_map"
 opcional = true
 
 [[q]]
@@ -107,6 +243,8 @@ texto = [
   "",
   "Só a invocação gasta magículas; mantê-las em campo não custa nada. Cabe &eum chefe&r por vez.",
   "",
+  "Elas não atrapalham: você, os amigos e as outras sombras passam por dentro. Agache para mirar numa delas.",
+  "",
   "&7Dica: a barra na borda direita mostra a vida delas e quanto falta para as caídas voltarem.&r",
 ]
 depende = ["domador"]
@@ -126,6 +264,8 @@ texto = [
   "Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto.",
   "",
   "Elas só atacam quem você ataca, ou quem ataca vocês, e reaparecem ao seu lado se passarem de &e100 blocos&r. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas.",
+  "",
+  "Elas também defendem quem é do seu &bgrupo&r e apanhar perto de você. Você continua vindo primeiro.",
 ]
 depende = ["invocar"]
 tarefas = ["marcar Enchi os meus espaços"]

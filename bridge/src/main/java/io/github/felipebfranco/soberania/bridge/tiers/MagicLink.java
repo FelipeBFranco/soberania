@@ -6,6 +6,7 @@ import dev.architectury.event.EventResult;
 import io.github.manasmods.manascore.skill.api.SkillEvents;
 import io.github.manasmods.tensura.ability.magic.Magic;
 import io.github.manasmods.tensura.damage.TensuraDamageHelper;
+import io.github.manasmods.tensura.damage.TensuraDamageSource;
 import io.redspace.ironsspellbooks.api.events.SpellOnCastEvent;
 import io.github.manasmods.tensura.registry.attribute.TensuraAttributes;
 import io.github.manasmods.tensura.storage.TensuraStorages;
@@ -35,8 +36,11 @@ public final class MagicLink {
         if (ModList.get().isLoaded("irons_spellbooks")) Irons.register();
     }
 
+    /** Tensura's own answer leaves out the magic of the spirits, so the spell that struck is asked too. */
     static boolean isMagic(DamageSource source) {
-        return source.is(Tags.DamageTypes.IS_MAGIC) || TensuraDamageHelper.isTensuraMagic(source);
+        if (source.is(Tags.DamageTypes.IS_MAGIC) || TensuraDamageHelper.isTensuraMagic(source)) return true;
+        var mark = (TensuraDamageSource) source;
+        return mark.tensura$getMagicType() != null || mark.tensura$getAbilityInstance() != null && mark.tensura$getAbilityInstance().getSkill() instanceof Magic;
     }
 
     /** Asked once to see whether there is enough mana and once more to take it. */

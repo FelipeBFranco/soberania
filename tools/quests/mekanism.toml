@@ -112,7 +112,7 @@ texto = [
 ]
 depende = ["serraria"]
 tarefas = ["item mekanism:cardboard_box 2"]
-premios = ["xp 100", "item mekanism:cardboard_box 6"]
+premios = ["xp 100", "item mekanism:cardboard_box 16"]
 opcional = true
 
 [[q]]
@@ -128,7 +128,7 @@ texto = [
 depende = ["carcaca"]
 tarefas = ["item mekanism:precision_sawmill"]
 sem_receita = "máquinas do mod: veja no EMI"
-premios = ["xp 120", "item mekanism:bio_fuel 48"]
+premios = ["xp 120", "sorteio mekanism_1"]
 opcional = true
 
 # ── Minério ──

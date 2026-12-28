@@ -2992,9 +2992,10 @@
 					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2100000003048002"
-					item: { count: 1, id: "ars_controle:scroll_holder" }
-					type: "item"
+					table_id: 8791026472627732480L
+					type: "random"
 				}
 			]
 			shape: "diamond"

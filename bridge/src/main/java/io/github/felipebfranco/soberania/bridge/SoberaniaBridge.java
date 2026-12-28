@@ -100,6 +100,7 @@ public final class SoberaniaBridge {
         NeoForge.EVENT_BUS.register(MissionBoard.class);
         NeoForge.EVENT_BUS.register(Destinations.class);
         NeoForge.EVENT_BUS.register(Sayings.class);
+        NeoForge.EVENT_BUS.register(NpcDialogue.class);
         NeoForge.EVENT_BUS.register(CapitalEvents.class);
         NeoForge.EVENT_BUS.register(CapitalCommand.class);
         NeoForge.EVENT_BUS.register(BarrierEvents.class);

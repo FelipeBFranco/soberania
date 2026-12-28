@@ -48,5 +48,13 @@
   "death.attack.soberania_companheiros.companheiro_psiquico": "%1$s teve a mente quebrada por %2$s",
   "death.attack.soberania_companheiros.companheiro_luar": "%1$s se apagou no luar de %2$s",
   "death.attack.soberania_companheiros.companheiro_brasa": "%1$s engoliu a brasa de %2$s",
-  "mensagem.soberania_companheiros.desmaiou": "%s caiu desmaiado e se levanta em %s s"
+  "mensagem.soberania_companheiros.desmaiou": "%s caiu desmaiado e se levanta em %s s",
+  "mensagem.soberania_companheiros.encontro.0": "Um chamado ao norte: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.1": "Um chamado a nordeste: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.2": "Um chamado a leste: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.3": "Um chamado a sudeste: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.4": "Um chamado ao sul: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.5": "Um chamado a sudoeste: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.6": "Um chamado a oeste: há um %s por perto",
+  "mensagem.soberania_companheiros.encontro.7": "Um chamado a noroeste: há um %s por perto"
 }

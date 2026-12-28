@@ -110,7 +110,7 @@ public enum Strike {
         }
     },
     /** Litten: spits a ball of burning fur that bursts on the target. */
-    BALL("brasa", 13, 5, 10, 1, 0, SoundEvents.FIRECHARGE_USE) {
+    BALL("brasa", 13, 4, 10, 1, 0, SoundEvents.FIRECHARGE_USE) {
         @Override
         void land(Companion pet, LivingEntity target, int pulse) {
             Vec3 heart = target.getBoundingBox().getCenter();

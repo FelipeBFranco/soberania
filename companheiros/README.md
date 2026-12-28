@@ -36,8 +36,9 @@ Os nomes vistos no jogo são os originais, iguais em todas as línguas: ficam em
   entidades, por isso todos em volta veem.
 - **Encontros** (`wild/Meetings.java`, `[encontros]` na config): é daqui que vem quase todo achado. O jogo só cria animais quando a terra nasce, ou com
   menos de dez deles por jogador em volta, o que num pack com dezenas de animais não acontece. Então cada jogador tem um relógio que só anda enquanto ele
-  explora a superfície do mundo comum; entre 15 e 30 minutos depois, o primeiro bioma de algum deles traz um, 34 a 62 blocos adiante, que chama uma vez.
-  Vale em terra já explorada. Não vem outro se há um solto a 112 blocos; quem anda junto divide o encontro.
+  explora a superfície do mundo comum; entre 15 e 30 minutos depois (o primeiro de todos, em 5: `primeiro`), o primeiro bioma de algum deles traz um,
+  34 a 62 blocos adiante. Ele chama, um aviso em cima da barra de itens diz de que lado está, e vem até perto do jogador (`vem_ate_voce`): sem isso, três
+  em cada quatro passavam atrás das árvores sem ninguém ver. Vale em terra já explorada. Não vem outro se há um solto a 112 blocos; quem anda junto divide o encontro.
 - **Nascimento com o terreno**: biomas em `tags/worldgen/biome/nasce`, peso 2 em `neoforge/biome_modifier`, raridade na config. Os animais do pack somam
   perto de 110 de peso por bioma: montarias (N = 8) dão um grupo a cada ~4.000 chunks do bioma, pequenos (N = 4) um a cada ~2.000. É só um extra.
   O Okami não nasce solto.

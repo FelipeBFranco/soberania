@@ -267,6 +267,13 @@ public final class SunRulesTest {
         same(16, PetRules.meal(8, 20), "comida boa cura o dobro do que alimenta");
         same(18000, PetRules.untilMeeting(15, 30, 0), "menor espera");
         same(36000, PetRules.untilMeeting(30, 15, 1), "maior espera, mesmo com os limites trocados");
+        same(0, PetRules.side(0, -10), "norte");
+        same(2, PetRules.side(10, 1), "leste");
+        same(4, PetRules.side(-1, 10), "sul");
+        same(7, PetRules.side(-10, -10), "noroeste");
+        same(6000, PetRules.goal(18000, 0, 5), "o primeiro encontro vem antes");
+        same(18000, PetRules.goal(18000, 1, 5), "do segundo em diante, o tempo sorteado");
+        same(18000, PetRules.goal(18000, 0, 0), "primeiro encontro mais cedo desligado");
         double hours = 0;
         for (int i = 0; i < 1000; i++) hours += PetRules.untilMeeting(15, 30, i / 1000.0) / 72000.0;
         ok(1000 / hours > 2.4 && 1000 / hours < 2.9, "encontros por hora andando: " + 1000 / hours);

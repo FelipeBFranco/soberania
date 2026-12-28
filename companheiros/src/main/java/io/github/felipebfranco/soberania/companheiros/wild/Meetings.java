@@ -10,6 +10,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
@@ -63,7 +64,7 @@ public final class Meetings {
         if (way.length() < LEAST_WALK || way.length() > 500 || player.getY() < ground - 6 || player.getY() > ground + 48) return;
         if (!clock.contains(GOAL)) restart(player);
         clock.putInt(WALKED, clock.getInt(WALKED) + EVERY);
-        if (clock.getInt(WALKED) >= clock.getInt(GOAL)) meet(player, way);
+        if (clock.getInt(WALKED) >= PetRules.goal(clock.getInt(GOAL), clock.getInt(FOUND), CompanionConfig.MEETING_FIRST.get())) meet(player, way);
     }
 
     /** Tries a few places ahead. Null if none will do: then it tries again as the player goes on. */
@@ -86,11 +87,14 @@ public final class Meetings {
                 BlockPos beside = spot(level, pos.offset(random.nextInt(5) - 2, 0, random.nextInt(5) - 2));
                 if (beside != null) bring(level, species, beside);
             }
-            level.playSound(null, pos, call(species), SoundSource.NEUTRAL, 4, first.getVoicePitch());
             // Friends that walk together meet it together.
-            for (ServerPlayer each : level.players()) if (each == player || each.distanceToSqr(player) < TOGETHER * TOGETHER) restart(each);
-            CompoundTag clock = clock(player);
-            clock.putInt(FOUND, clock.getInt(FOUND) + 1);
+            for (ServerPlayer each : level.players()) {
+                if (each != player && each.distanceToSqr(player) >= TOGETHER * TOGETHER) continue;
+                restart(each);
+                clock(each).putInt(FOUND, clock(each).getInt(FOUND) + 1);
+            }
+            call(first, player);
+            if (CompanionConfig.MEETING_WELCOME.get()) first.comeTo(player);
             return first;
         }
         return null;
@@ -127,7 +131,17 @@ public final class Meetings {
         return level.addFreshEntity(pet) ? pet : null;
     }
 
-    private static SoundEvent call(Species species) {
+    /** It calls, and who walks there is told from which side. */
+    public static void call(Companion pet, Player to) {
+        pet.level().playSound(null, pet.blockPosition(), voice(pet.species()), SoundSource.NEUTRAL, 4, pet.getVoicePitch());
+        if (!CompanionConfig.MEETING_WELCOME.get()) return;
+        for (Player each : pet.level().players()) {
+            if (each != to && each.distanceToSqr(to) >= TOGETHER * TOGETHER) continue;
+            each.displayClientMessage(Component.translatable("mensagem.soberania_companheiros.encontro." + PetRules.side(pet.getX() - each.getX(), pet.getZ() - each.getZ()), pet.getDisplayName()), true);
+        }
+    }
+
+    private static SoundEvent voice(Species species) {
         return switch (species) {
             case LYCANROC, ARCANINE, OKAMI -> SoundEvents.WOLF_HOWL;
             case NINETALES, UMBREON -> SoundEvents.FOX_SCREECH;
@@ -155,7 +169,7 @@ public final class Meetings {
         CompoundTag clock = clock(player);
         StringBuilder homes = new StringBuilder();
         for (Species species : Species.wild()) if (player.level().getBiome(player.blockPosition()).is(species.home())) homes.append(' ').append(species.id());
-        return player.getScoreboardName() + " explorou=" + clock.getInt(WALKED) / 20 + "s proximo_em=" + clock.getInt(GOAL) / 20 + "s encontros=" + clock.getInt(FOUND)
+        return player.getScoreboardName() + " explorou=" + clock.getInt(WALKED) / 20 + "s proximo_em=" + PetRules.goal(clock.getInt(GOAL), clock.getInt(FOUND), CompanionConfig.MEETING_FIRST.get()) / 20 + "s encontros=" + clock.getInt(FOUND)
             + " bioma=" + player.level().getBiome(player.blockPosition()).getRegisteredName() + " mora_aqui=" + (homes.isEmpty() ? " ninguem" : homes);
     }
 }

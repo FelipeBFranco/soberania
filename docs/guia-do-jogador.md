@@ -433,7 +433,7 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 - **Na luta:** domados, todos ficam bem mais fortes, defendem você e atacam quem você ataca. Cada um tem um golpe próprio. Sentados, não lutam.
 - **Desmaiam, não morrem:** sem forças, o companheiro cai por 2 minutos e se levanta sozinho. Só o vazio, ou o dono batendo agachado, pode matá-lo.
 - **Crescem com EP:** cada vez que o EP dele dobra, vida e dano sobem 10%, até o dobro da força de quando foi domado.
-- **Aparecem no mundo normal:** a cada 15 a 30 minutos explorando a superfície do bioma certo, um aparece por perto e chama uma vez. O Okami, só no Aether.
+- **Aparecem no mundo normal:** a cada 15 a 30 minutos explorando a superfície do bioma certo, um aparece por perto (o primeiro, já em uns 5 minutos). Ele chama, um aviso em cima da barra de itens diz de que lado está, e vem até perto de você. O Okami, só no Aether.
 - **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
 
 Os modelos de seis deles vêm do [Cobblemon](https://cobblemon.com), do Cobblemon Team, com licença de uso não comercial. Os créditos completos

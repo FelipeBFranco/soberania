@@ -29,7 +29,6 @@ import net.minecraft.world.level.storage.loot.LootTable;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.AddReloadListenerEvent;
 import net.neoforged.neoforge.server.ServerLifecycleHooks;
-import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -41,7 +40,7 @@ import java.util.Map;
  * Takes the junk (rotten flesh, common seeds and saplings, worn wooden tools...) out of every chest the world fills from a
  * loot table and puts something useful of the same place and tier instead. Runs only when a container is being filled, so mob
  * drops, fishing and broken blocks never reach it. Chests whose items are written inside the structure file are cleaned once, when the
- * file is read, and the ones the new dungeons left empty get a table. What is junk is said by item tags; the rest comes from
+ * file is read. What is junk is said by item tags; the rest comes from
  * {@code data/<ns>/limpeza_de_baus/*.json}, written by tools/economia/gerar_baus.py.
  */
 public final class ChestCleaner {
@@ -66,19 +65,14 @@ public final class ChestCleaner {
             Codec.intRange(1, 64).fieldOf("quantos").forGetter(Fixed::count)).apply(i, Fixed::new));
     }
 
-    /**
-     * @param swaps at most this many replacements per chest
-     * @param least a chest that lost junk never ends with fewer stacks than this, if it had them
-     * @param empty mod of the structure to the table its empty chests get
-     */
-    record Rules(int swaps, int least, Place other, List<Place> places, List<Fixed> fixed, Map<String, ResourceKey<LootTable>> empty) {
+    /** @param swaps at most this many replacements per chest; @param least a chest that lost junk never ends with fewer stacks than this, if it had them */
+    record Rules(int swaps, int least, Place other, List<Place> places, List<Fixed> fixed) {
         static final Codec<Rules> CODEC = RecordCodecBuilder.create(i -> i.group(
             Codec.intRange(0, 27).fieldOf("trocas").forGetter(Rules::swaps),
             Codec.intRange(0, 27).fieldOf("minimo").forGetter(Rules::least),
             Place.CODEC.fieldOf("outros").forGetter(Rules::other),
             Place.CODEC.listOf().fieldOf("lugares").forGetter(Rules::places),
-            Fixed.CODEC.listOf().optionalFieldOf("fixos", List.of()).forGetter(Rules::fixed),
-            Codec.unboundedMap(Codec.STRING, ResourceKey.codec(Registries.LOOT_TABLE)).optionalFieldOf("vazios", Map.of()).forGetter(Rules::empty)).apply(i, Rules::new));
+            Fixed.CODEC.listOf().optionalFieldOf("fixos", List.of()).forGetter(Rules::fixed)).apply(i, Rules::new));
     }
 
     private static volatile Rules rules;
@@ -127,23 +121,13 @@ public final class ChestCleaner {
         Rules now = rules;
         MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
         if (now == null || now.fixed().isEmpty() || server == null || structure.getNamespace().startsWith("soberania") || structure.getPath().startsWith("gametest/")) return;
-        ResourceKey<LootTable> table = now.empty().get(structure.getNamespace());
         for (StructureTemplate.Palette palette : palettes) {
             for (StructureTemplate.StructureBlockInfo block : palette.blocks()) {
                 CompoundTag chest = block.nbt();
-                if (chest == null || !(block.state().getBlock() instanceof ChestBlock || block.state().getBlock() instanceof BarrelBlock)) continue;
-                if (fill(chest, table) || !chest.contains("Items", Tag.TAG_LIST)) continue;
+                if (chest == null || !chest.contains("Items", Tag.TAG_LIST) || !(block.state().getBlock() instanceof ChestBlock || block.state().getBlock() instanceof BarrelBlock)) continue;
                 clean(chest.getList("Items", Tag.TAG_COMPOUND), Math.floorMod(block.pos().hashCode() + structure.hashCode(), now.fixed().size()), now, server.registryAccess());
             }
         }
-    }
-
-    /** A chest the author left with nothing inside gets a table; one with items or a table of its own stays as it is. */
-    static boolean fill(CompoundTag chest, @Nullable ResourceKey<LootTable> table) {
-        if (table == null || chest.contains("LootTable") || !chest.getList("Items", Tag.TAG_COMPOUND).isEmpty()) return false;
-        chest.remove("Items");
-        chest.putString("LootTable", table.location().toString());
-        return true;
     }
 
     private static void clean(ListTag items, int first, Rules now, HolderLookup.Provider registries) {

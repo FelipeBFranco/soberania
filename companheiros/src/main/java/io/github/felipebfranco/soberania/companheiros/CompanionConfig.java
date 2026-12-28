@@ -26,6 +26,14 @@ public final class CompanionConfig {
         .comment("E o maior. O tempo de cada encontro é sorteado entre os dois.")
         .defineInRange("encontros.maior_espera", 30, 0, 10000);
 
+    public static final ModConfigSpec.IntValue MEETING_FIRST = BUILDER
+        .comment("Quem ainda não teve nenhum encontro espera no máximo tantos minutos andando pelo primeiro. 0 desliga: o primeiro demora como os outros.")
+        .defineInRange("encontros.primeiro", 5, 0, 10000);
+
+    public static final ModConfigSpec.BooleanValue MEETING_WELCOME = BUILDER
+        .comment("Quem aparece vem até perto do jogador, e um aviso em cima da barra de itens diz de que lado ele está. Desligado, ele só chama uma vez de longe.")
+        .define("encontros.vem_ate_voce", true);
+
     public static final ModConfigSpec.IntValue MEETING_SMALL = BUILDER
         .comment("Quantas vezes um pequeno (Espeon, Umbreon, Litten) é mais comum que uma montaria, nos biomas que têm os dois.")
         .defineInRange("encontros.pequenos_para_cada_montaria", 2, 1, 100);

@@ -3,6 +3,7 @@ package io.github.felipebfranco.soberania.companheiros.entity;
 import io.github.felipebfranco.soberania.companheiros.CompanionConfig;
 import io.github.felipebfranco.soberania.companheiros.compat.TensuraCompat;
 import io.github.felipebfranco.soberania.companheiros.fight.PetRules;
+import io.github.felipebfranco.soberania.companheiros.wild.Meetings;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.particles.ParticleTypes;
@@ -32,6 +33,7 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.BreedGoal;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
+import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ai.goal.FollowOwnerGoal;
 import net.minecraft.world.entity.ai.goal.FollowParentGoal;
 import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
@@ -69,6 +71,7 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.EnumSet;
 import java.util.List;
 import java.util.UUID;
 
@@ -81,7 +84,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
     private static final EntityDataAccessor<Boolean> FAINTED = SynchedEntityData.defineId(Companion.class, EntityDataSerializers.BOOLEAN);
     private static final String COLLAR_TAG = "CorDaColeira", STRONG_TAG = "Forte", FAINT_TAG = "Desmaio", RECHARGE_TAG = "RecargaDoGolpe";
     /** How far from the owner it goes after a foe, how close a foe must get to the owner to be seen, and the rest before healing alone. */
-    private static final double LEASH = 32, WATCH = 12;
+    private static final double LEASH = 32, WATCH = 12, NEAR = 7;
     private static final int REST = 200;
 
     private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("parado");
@@ -107,6 +110,10 @@ public class Companion extends TamableAnimal implements GeoEntity {
     @Nullable
     private LivingEntity struck;
     private int untilPulse, pulse;
+    /** In the wild: whom it came to see and for how long yet. */
+    @Nullable
+    private Player guest;
+    private int welcome;
 
     public Companion(EntityType<? extends Companion> type, Level level, Species species) {
         super(type, level);
@@ -164,6 +171,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
         goalSelector.addGoal(6, new BreedGoal(this, 1));
         goalSelector.addGoal(7, new TemptGoal(this, 1.1, this::isFood, false));
         goalSelector.addGoal(8, new FollowParentGoal(this, 1.1));
+        goalSelector.addGoal(8, new Curious());
         goalSelector.addGoal(9, new WaterAvoidingRandomStrollGoal(this, 0.8));
         goalSelector.addGoal(10, new LookAtPlayerGoal(this, Player.class, 8));
         goalSelector.addGoal(11, new RandomLookAroundGoal(this));
@@ -203,6 +211,53 @@ public class Companion extends TamableAnimal implements GeoEntity {
 
     public DyeColor collar() {
         return DyeColor.byId(entityData.get(COLLAR));
+    }
+
+    // ---- meeting somebody
+
+    /** For a minute and a half it comes near this player, and calls now and then until they are close. */
+    public final void comeTo(Player player) {
+        guest = player;
+        welcome = 1800;
+    }
+
+    private void welcome() {
+        if (guest == null) return;
+        if (--welcome <= 0 || !guest.isAlive() || guest.level() != level() || guest.isSpectator() || distanceToSqr(guest) > 140 * 140) {
+            guest = null;
+            return;
+        }
+        if (welcome % 240 == 0 && distanceToSqr(guest) > NEAR * NEAR * 2) Meetings.call(this, guest);
+    }
+
+    /** Comes close enough to be seen, not so close as to be in the way. */
+    private final class Curious extends Goal {
+        private Curious() {
+            setFlags(EnumSet.of(Flag.MOVE, Flag.LOOK));
+        }
+
+        @Override
+        public boolean canUse() {
+            return guest != null && !isTame();
+        }
+
+        @Override
+        public boolean requiresUpdateEveryTick() {
+            return true;
+        }
+
+        @Override
+        public void tick() {
+            if (guest == null) return;
+            getLookControl().setLookAt(guest, 30, 30);
+            if (distanceToSqr(guest) < NEAR * NEAR) navigation.stop();
+            else if (tickCount % 10 == 0) navigation.moveTo(guest, distanceToSqr(guest) > 400 ? 1.6 : 1.1);
+        }
+
+        @Override
+        public void stop() {
+            navigation.stop();
+        }
     }
 
     // ---- strength
@@ -274,7 +329,10 @@ public class Companion extends TamableAnimal implements GeoEntity {
         calm++;
         if (recharge > 0) recharge--;
         if (bite > 0) bite--;
-        if (!isTame()) return;
+        if (!isTame()) {
+            welcome();
+            return;
+        }
         boolean second = (tickCount + getId()) % 20 == 0;
         if (second) {
             if (calm > REST && getHealth() < getMaxHealth()) heal(getMaxHealth() * CompanionConfig.REGENERATION.get().floatValue());
@@ -522,6 +580,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
                 && !(source.getDirectEntity() == getOwner() && getOwner() != null && getOwner().isShiftKeyDown())) return false;
         }
         if (!level().isClientSide) setOrderedToSit(false);
+        guest = null;
         calm = 0;
         return super.hurt(source, amount);
     }

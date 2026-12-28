@@ -48,5 +48,13 @@
   "death.attack.soberania_companheiros.companheiro_psiquico": "%1$s had their mind broken by %2$s",
   "death.attack.soberania_companheiros.companheiro_luar": "%1$s faded in the moonlight of %2$s",
   "death.attack.soberania_companheiros.companheiro_brasa": "%1$s swallowed the ember of %2$s",
-  "mensagem.soberania_companheiros.desmaiou": "%s fainted and gets up in %s s"
+  "mensagem.soberania_companheiros.desmaiou": "%s fainted and gets up in %s s",
+  "mensagem.soberania_companheiros.encontro.0": "A call from the north: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.1": "A call from the northeast: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.2": "A call from the east: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.3": "A call from the southeast: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.4": "A call from the south: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.5": "A call from the southwest: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.6": "A call from the west: there is a %s nearby",
+  "mensagem.soberania_companheiros.encontro.7": "A call from the northwest: there is a %s nearby"
 }

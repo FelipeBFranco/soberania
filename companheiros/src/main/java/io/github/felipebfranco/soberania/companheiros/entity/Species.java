@@ -27,7 +27,7 @@ public enum Species {
     UMBREON("umbreon", Voice.FOX, 1.1F, 3, 4, 0.5F, 0.9F, 0.66F, 20, 0, 0.3, null, 0.72F, 3.41F, true, 0x2B2F36, 0xF7E03A,
         new Might(130, 14, 4, 12, 16, 6000)),
     LITTEN("litten", Voice.CAT, 1.25F, 3, 4, 0.5F, 0.9F, 0.8F, 20, 0, 0.29, null, 0.45F, 2.27F, false, 0x2C2F38, 0xDE3B2B,
-        new Might(100, 8, 2, 12, 20, 6000)),
+        new Might(100, 14, 4, 12, 20, 6000)),
     OKAMI("okami", Voice.DOG, 0.85F, 0, 0, 0.9F, 1.7F, 1.05F, 80, 8, 0.3, null, 1.06F, 6.84F, true, 0xFBF8F1, 0xD42A1E,
         new Might(400, 18, 8, 24, 10, 60000));
 

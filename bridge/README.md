@@ -103,7 +103,7 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 ## Compilar
 Os jars dos mods não vão para o git. Antes do primeiro build, copie para `libs/` (da pasta `mods` de uma instalação do pack):
 MineColonies, Structurize, BlockUI, Domum Ornamentum, Tensura, Tensura: Guild, SmartBrainLib, GeckoLib, Architectury, FTB Chunks,
-FTB Teams, FTB Library, FTB Quests, Xaero's Minimap, Ars Nouveau, Iron's Spells 'n Spellbooks e os jars de dentro de
+FTB Teams, FTB Library, FTB Quests, Xaero's Minimap, Astral Sorcery, Ars Nouveau, Iron's Spells 'n Spellbooks e os jars de dentro de
 `META-INF/jars/` do ManasCore (`unzip -j manascore-neoforge-*.jar 'META-INF/jars/*.jar' -d libs`).
 
 ```bash

@@ -219,6 +219,8 @@ public class Companion extends TamableAnimal implements GeoEntity {
     public final void comeTo(Player player) {
         guest = player;
         welcome = 1800;
+        // How far it can find a way; the common 16 blocks would leave it standing behind the first hill.
+        base(Attributes.FOLLOW_RANGE, 72);
     }
 
     private void welcome() {
@@ -251,7 +253,7 @@ public class Companion extends TamableAnimal implements GeoEntity {
             if (guest == null) return;
             getLookControl().setLookAt(guest, 30, 30);
             if (distanceToSqr(guest) < NEAR * NEAR) navigation.stop();
-            else if (tickCount % 10 == 0) navigation.moveTo(guest, distanceToSqr(guest) > 400 ? 1.6 : 1.1);
+            else if (tickCount % 20 == 0 || navigation.isDone() && tickCount % 5 == 0) navigation.moveTo(guest, distanceToSqr(guest) > 400 ? 1.6 : 1.1);
         }
 
         @Override

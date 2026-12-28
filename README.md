@@ -86,6 +86,14 @@ Montados a partir de gravações em domínio público (CC0) do OpenGameArt:
 [CC0 Deep Monster Roar](https://opengameart.org/content/cc0-deep-monster-roar) e
 [Horror Hit Soundpack 1](https://opengameart.org/content/horror-hit-soundpack-1).
 
+### Masmorras, chefes e tumba
+
+Lugares e chefes novos da 0.24, de mods que o instalador baixa do endereço oficial:
+
+- [Spiral Dungeon of Babel](https://modrinth.com/mod/sdob), de **D4vide106**: a torre de Babel.
+- [Bosses'Rise](https://modrinth.com/mod/q2bV1Tm1), [Bosses of Mass Destruction](https://modrinth.com/mod/hFUzfDsn) (com a [CERBON's API](https://modrinth.com/mod/GkIc6rRo)), [The Lost Castle](https://modrinth.com/mod/FGlHZl7X) e [When Dungeons Arise: Seven Seas](https://modrinth.com/mod/ZsrrjDbP).
+- [Corail Tombstone](https://modrinth.com/mod/YT5K34AB): a tumba com chave.
+
 ### Telas do livro
 
 As telas do Livro da Soberania partem das texturas do [Modonomicon](https://github.com/klikli-dev/modonomicon) (klikli-dev, Patchouli e Arcana), recoloridas e modificadas, sob a licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br).

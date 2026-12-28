@@ -4,7 +4,8 @@
 # Most miscellaneous feature toggles.
 features:
   # Prevents lagspikes caused by players moving into unloaded chunks.
-  prevent-moving-into-unloaded-chunks: false
+  # Soberania: ligado. Quem chega na beira do terreno que ainda está nascendo espera ali um instante; desligado, o servidor inteiro congela até o pedaço ficar pronto.
+  prevent-moving-into-unloaded-chunks: true
   # The amount of seconds between auto-saves when /save-on is active.
   autosave-interval-seconds: 300
   # The fraction that decides the chance of experience orbs being able to merge with each other. (1 = 100%, 40 = 2.5%)

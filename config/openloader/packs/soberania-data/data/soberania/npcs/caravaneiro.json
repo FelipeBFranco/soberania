@@ -1,6 +1,6 @@
 {
   "name": "Caravaneiro",
-  "skin": "mercador_de_mapas",
+  "skin": "caravaneiro",
   "hand": {
     "id": "minecraft:lead",
     "count": 1

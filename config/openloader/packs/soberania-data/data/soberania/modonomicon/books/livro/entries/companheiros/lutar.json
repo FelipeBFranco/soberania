@@ -1,0 +1,44 @@
+{
+ "category": "companheiros",
+ "name": "livro.soberania.companheiros.lutar.nome",
+ "description": "livro.soberania.companheiros.lutar.desc",
+ "icon": {
+  "item": "minecraft:iron_sword"
+ },
+ "x": -3,
+ "y": -2,
+ "background_u_index": 1,
+ "background_v_index": 1,
+ "sort_number": 4,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.lutar.0.title",
+   "text": "livro.soberania.companheiros.lutar.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.lutar.1.title",
+   "text": "livro.soberania.companheiros.lutar.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.lutar.2.title",
+   "text": "livro.soberania.companheiros.lutar.2.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.companheiros.lutar.3.title",
+   "text": "livro.soberania.companheiros.lutar.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "companheiros/bichos",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

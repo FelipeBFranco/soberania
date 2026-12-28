@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "immersiveengineering:heavy_engineering"
+	}
+	id: "7A00000000140000"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{ id: "7A00000000140001", item: { count: 6, id: "immersiveengineering:heavy_engineering" }, weight: 10.0f }
+		{ id: "7A00000000140002", item: { count: 16, id: "immersiveengineering:component_steel" }, weight: 8.0f }
+		{ id: "7A00000000140003", item: { count: 3, id: "immersiveengineering:component_electronic_adv" }, weight: 7.0f }
+		{ id: "7A00000000140004", item: { count: 12, id: "immersiveengineering:wirecoil_steel" }, weight: 6.0f }
+		{ id: "7A00000000140005", item: { count: 1, id: "immersiveengineering:capacitor_hv" }, weight: 4.0f }
+		{ id: "7A00000000140006", item: { count: 4, id: "immersiveengineering:coil_hv" }, weight: 5.0f }
+		{ id: "7A00000000140007", item: { count: 1, id: "immersiveengineering:toolupgrade_drill_damage" }, weight: 4.0f }
+		{ id: "7A00000000140008", item: { count: 1, id: "immersiveengineering:toolupgrade_drill_fortune" }, weight: 3.0f }
+		{ id: "7A00000000140009", item: { count: 1, id: "immersiveengineering:drillhead_steel" }, weight: 4.0f }
+		{ id: "7A0000000014000A", item: { count: 3, id: "immersiveengineering:graphite_electrode" }, weight: 5.0f }
+		{ id: "7A0000000014000B", item: { count: 1, id: "immersiveengineering:toolupgrade_railgun_scope" }, weight: 2.0f }
+	]
+	title: "Caixote da engenharia pesada"
+}

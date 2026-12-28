@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "theurgy:mercury_crystal"
+	}
+	id: "7A000000003B0000"
+	loot_size: 1
+	order_index: 68
+	rewards: [
+		{ id: "7A000000003B0001", item: { count: 16, id: "theurgy:mercury_crystal" }, weight: 10.0f }
+		{ id: "7A000000003B0002", item: { count: 32, id: "theurgy:alchemical_salt_mineral" }, weight: 8.0f }
+		{ id: "7A000000003B0003", item: { count: 4, id: "theurgy:alchemical_niter_metals_rare" }, weight: 7.0f }
+		{ id: "7A000000003B0004", item: { count: 2, id: "theurgy:alchemical_niter_metals_precious" }, weight: 5.0f }
+		{ id: "7A000000003B0005", item: { count: 2, id: "theurgy:alchemical_niter_gems_precious" }, weight: 5.0f }
+		{ id: "7A000000003B0006", item: { count: 4, id: "theurgy:alchemical_niter_gems_rare" }, weight: 6.0f }
+		{ id: "7A000000003B0007", item: { count: 32, id: "theurgy:sal_ammoniac_crystal" }, weight: 6.0f }
+		{ id: "7A000000003B0008", item: { count: 1, id: "theurgy:divination_rod_t3" }, weight: 5.0f }
+		{ id: "7A000000003B0009", item: { count: 1, id: "theurgy:mercury_catalyst" }, weight: 3.0f }
+		{ id: "7A000000003B000A", item: { count: 8, id: "theurgy:purified_gold" }, weight: 5.0f }
+	]
+	title: "Vidro de alquimista"
+}

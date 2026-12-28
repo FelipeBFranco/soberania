@@ -1,0 +1,19 @@
+{
+	icon: {
+		id: "stevescarts:component_galgadorian_metal"
+	}
+	id: "7A00000000170000"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{ id: "7A00000000170001", item: { count: 6, id: "stevescarts:component_reinforced_metal" }, weight: 10.0f }
+		{ id: "7A00000000170002", item: { count: 2, id: "stevescarts:component_galgadorian_metal" }, weight: 5.0f }
+		{ id: "7A00000000170003", item: { count: 2, id: "stevescarts:component_advanced_pcb" }, weight: 7.0f }
+		{ id: "7A00000000170004", item: { count: 6, id: "stevescarts:component_simple_pcb" }, weight: 8.0f }
+		{ id: "7A00000000170005", item: { count: 1, id: "stevescarts:component_advanced_solar_panel" }, weight: 4.0f }
+		{ id: "7A00000000170006", item: { count: 2, id: "stevescarts:component_reinforced_wheels" }, weight: 6.0f }
+		{ id: "7A00000000170007", item: { count: 4, id: "stevescarts:component_refined_hardener" }, weight: 6.0f }
+		{ id: "7A00000000170008", item: { count: 1, id: "stevescarts:component_enhanced_galgadorian_metal" }, weight: 2.0f }
+	]
+	title: "Peças de carrinho"
+}

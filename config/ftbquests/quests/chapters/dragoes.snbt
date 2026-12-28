@@ -36,11 +36,11 @@
 				{
 					id: "2500000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2500000003001002"
-					item: { count: 16, id: "minecraft:cod" }
+					item: { count: 32, id: "minecraft:salmon" }
 					type: "item"
 				}
 			]
@@ -72,11 +72,11 @@
 				{
 					id: "2500000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2500000003002002"
-					item: { count: 8, id: "minecraft:emerald" }
+					item: { count: 24, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
@@ -106,11 +106,11 @@
 				{
 					id: "2500000003003001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2500000003003002"
-					item: { count: 3, id: "minecraft:book" }
+					item: { count: 1, id: "bookofdragons:dragon_whistle" }
 					type: "item"
 				}
 			]
@@ -143,11 +143,11 @@
 				{
 					id: "2500000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2500000003004002"
-					item: { count: 16, id: "minecraft:salmon" }
+					item: { count: 48, id: "minecraft:cod" }
 					type: "item"
 				}
 			]
@@ -179,7 +179,7 @@
 				{
 					id: "2500000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					existence: "MAX_EP"
@@ -189,7 +189,7 @@
 				}
 				{
 					id: "2500000003005003"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: { count: 6, id: "bookofdragons:gronckle_iron" }
 					type: "item"
 				}
 			]
@@ -221,11 +221,11 @@
 				{
 					id: "2500000003006001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "2500000003006002"
-					item: { count: 1, id: "minecraft:name_tag" }
+					item: { count: 1, id: "minecraft:saddle" }
 					type: "item"
 				}
 			]
@@ -255,7 +255,7 @@
 				{
 					id: "2500000003007001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					existence: "MAX_EP"
@@ -266,7 +266,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "2500000003007003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633368576L
 					type: "random"
 				}
 			]
@@ -299,11 +299,11 @@
 				{
 					id: "2500000003008001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "2500000003008002"
-					item: { count: 1, id: "minecraft:saddle" }
+					item: { count: 8, id: "bookofdragons:gronckle_iron" }
 					type: "item"
 				}
 			]
@@ -335,12 +335,13 @@
 				{
 					id: "2500000003009001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "2500000003009002"
-					item: { count: 16, id: "minecraft:lantern" }
-					type: "item"
+					table_id: 8791026472633434112L
+					type: "choice"
 				}
 			]
 			subtitle: "De longe até a Prefeitura parece organizada"
@@ -369,11 +370,11 @@
 				{
 					id: "250000000300A001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "250000000300A002"
-					item: { count: 16, id: "minecraft:firework_rocket" }
+					item: { count: 64, id: "minecraft:firework_rocket" }
 					type: "item"
 				}
 			]
@@ -404,12 +405,12 @@
 				{
 					id: "250000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
 					id: "250000000300B002"
-					table_id: 720575940379279601L
+					table_id: 8791026472633368576L
 					type: "random"
 				}
 			]
@@ -439,12 +440,12 @@
 				{
 					id: "250000000300C001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					exclude_from_claim_all: true
 					id: "250000000300C002"
-					table_id: 720575940379279604L
+					table_id: 8791026472633368576L
 					type: "random"
 				}
 			]
@@ -477,7 +478,7 @@
 				{
 					id: "250000000300D001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					existence: "MAX_EP"
@@ -488,7 +489,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "250000000300D003"
-					table_id: 720575940379279604L
+					table_id: 8791026472633368576L
 					type: "random"
 				}
 			]

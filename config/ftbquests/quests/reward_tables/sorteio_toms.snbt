@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "toms_storage:storage_terminal"
+	}
+	id: "7A00000000020000"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ id: "7A00000000020001", item: { count: 32, id: "toms_storage:inventory_cable" }, weight: 10.0f }
+		{ id: "7A00000000020002", item: { count: 3, id: "toms_storage:inventory_cable_connector" }, weight: 8.0f }
+		{ id: "7A00000000020003", item: { count: 4, id: "toms_storage:item_filter" }, weight: 7.0f }
+		{ id: "7A00000000020004", item: { count: 2, id: "toms_storage:tag_item_filter" }, weight: 5.0f }
+		{ id: "7A00000000020005", item: { count: 2, id: "toms_storage:level_emitter" }, weight: 6.0f }
+		{ id: "7A00000000020006", item: { count: 3, id: "toms_storage:basic_inventory_hopper" }, weight: 7.0f }
+		{ id: "7A00000000020007", item: { count: 2, id: "toms_storage:open_crate" }, weight: 4.0f }
+		{ id: "7A00000000020008", item: { count: 1, id: "toms_storage:inventory_interface" }, weight: 6.0f }
+		{ id: "7A00000000020009", item: { count: 1, id: "toms_storage:wireless_terminal" }, weight: 5.0f }
+		{ id: "7A0000000002000A", item: { count: 1, id: "toms_storage:adv_wireless_terminal" }, weight: 2.0f }
+		{ id: "7A0000000002000B", item: { count: 1, id: "toms_storage:filing_cabinet" }, weight: 4.0f }
+	]
+	title: "Peças do armazém Tom's"
+}

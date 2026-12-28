@@ -1,0 +1,50 @@
+{
+ "category": "coroa",
+ "name": "livro.soberania.coroa.metais_ferramentas.nome",
+ "description": "livro.soberania.coroa.metais_ferramentas.desc",
+ "icon": {
+  "item": "soberania:paxel_de_soberanio"
+ },
+ "x": 5,
+ "y": 2,
+ "background_u_index": 1,
+ "background_v_index": 0,
+ "sort_number": 6,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_ferramentas.0.title",
+   "text": "livro.soberania.coroa.metais_ferramentas.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.coroa.metais_ferramentas.1.title",
+   "text": "livro.soberania.coroa.metais_ferramentas.1.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:paxel_de_stiflerita"
+   },
+   "title": "livro.soberania.coroa.metais_ferramentas.2.title",
+   "text": "livro.soberania.coroa.metais_ferramentas.2.text"
+  },
+  {
+   "type": "modonomicon:spotlight",
+   "item": {
+    "item": "soberania:cetro_da_coroa"
+   },
+   "title": "livro.soberania.coroa.metais_ferramentas.3.title",
+   "text": "livro.soberania.coroa.metais_ferramentas.3.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "coroa/metais",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "ars_nouveau:manipulation_essence"
+	}
+	id: "7A000000000A0000"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ id: "7A000000000A0001", item: { count: 6, id: "ars_nouveau:abjuration_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0002", item: { count: 6, id: "ars_nouveau:air_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0003", item: { count: 6, id: "ars_nouveau:conjuration_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0004", item: { count: 6, id: "ars_nouveau:earth_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0005", item: { count: 6, id: "ars_nouveau:fire_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0006", item: { count: 6, id: "ars_nouveau:manipulation_essence" }, weight: 1.0f }
+		{ id: "7A000000000A0007", item: { count: 6, id: "ars_nouveau:water_essence" }, weight: 1.0f }
+	]
+	title: "Essências elementais"
+}

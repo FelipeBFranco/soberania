@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "mininggadgets:upgrade_empty"
+	}
+	id: "7A00000000250000"
+	loot_size: 1
+	order_index: 46
+	rewards: [
+		{ id: "7A00000000250001", item: { count: 1, id: "mininggadgets:upgrade_efficiency_3" }, weight: 8.0f }
+		{ id: "7A00000000250002", item: { count: 1, id: "mininggadgets:upgrade_fortune_1" }, weight: 6.0f }
+		{ id: "7A00000000250003", item: { count: 1, id: "mininggadgets:upgrade_fortune_2" }, weight: 3.0f }
+		{ id: "7A00000000250004", item: { count: 1, id: "mininggadgets:upgrade_silk" }, weight: 6.0f }
+		{ id: "7A00000000250005", item: { count: 1, id: "mininggadgets:upgrade_size_1" }, weight: 5.0f }
+		{ id: "7A00000000250006", item: { count: 1, id: "mininggadgets:upgrade_magnet" }, weight: 6.0f }
+		{ id: "7A00000000250007", item: { count: 1, id: "mininggadgets:upgrade_battery_2" }, weight: 6.0f }
+		{ id: "7A00000000250008", item: { count: 1, id: "mininggadgets:upgrade_range_2" }, weight: 5.0f }
+		{ id: "7A00000000250009", item: { count: 1, id: "mininggadgets:upgrade_void_junk" }, weight: 5.0f }
+		{ id: "7A0000000025000A", item: { count: 2, id: "ironjetpacks:thruster" }, weight: 4.0f }
+		{ id: "7A0000000025000B", item: { count: 2, id: "ironjetpacks:capacitor" }, weight: 4.0f }
+	]
+	title: "Peças de minerador"
+}

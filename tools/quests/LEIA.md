@@ -39,6 +39,14 @@ premios = ["xp 50", "item minecolonies:blockhutsawmill"]
 A posição é sempre calculada (`tools/quadros.py`): uma árvore por quadro, os quadros em fileiras, e `A Porta` no fim. Linha que sairia do quadro fica escondida e aparece ao passar o mouse. Os nomes dos quadros são imagens que o gerador desenha em `kubejs/assets/soberania/textures/gui/missoes`: junte as novas ao commit.
 
 Tarefas: `item id [n]` (ter) · `consome id [n]` (entregar) · `avanco id` · `mata entidade [n]` · `dimensao id` · `bioma id` · `estrutura id` · `marcar Texto do botão` · `ep n` · `habilidade id [LEARNT|MASTERED]` · `raca id` · `guilda` · `desperta DEMON_LORD_SEED|DEMON_LORD|HERO_EGG|HERO|BLESSED|FINAL_RACE|ANY` · `espirito ELEMENTO|UNIDENTIFIED LESSER|MEDIUM|GREATER|LORD` · `existencia SOUL|REPUTATION|… n` (alma conta de dez mil em dez mil: 1.000 = 10 milhões de pontos) · `exp_guilda n` · `contrato [f|e|d|c|b|a]` · `encomenda` (de anão). Com ` | Título` no fim, a tarefa ganha título próprio.
-Prêmios: `xp n` (pontos, não níveis: 50 é uma quest comum, 100 uma de marco) · `item id [n]` · `ep n` · `trouxa` · `bolsa` · `dadiva` (tabelas sorteadas, só em marco).
+Prêmios: `xp n` (pontos, não níveis: 100 é uma quest comum, 200 uma de marco) · `item id [n]` · `sorteio tabela` (sai uma entrada ao acaso) · `opcoes tabela` (o jogador escolhe uma) · `grimorio` (o Grimório do Destino: uma habilidade única que a pessoa ainda não tem) · `ep n` · `dadiva` (livros de habilidade) · `trouxa`, `bolsa` (tabelas gerais antigas).
+
+Como se escolhe um prêmio:
+- É do mesmo mod ou assunto da missão, e serve no próximo passo da mesma linha. Nunca o próprio item que a missão seguinte manda fazer, nem algo que o reino trava (`soberania:trava/…`). O validador acusa os dois.
+- Missão comum: XP e um item. Marco: XP, um item bom e um `sorteio` do degrau certo (`create_1` no começo, `create_2` no fim). O Grimório é de porta de Era, fim de capítulo grande e chefe forte: 20 missões ao todo, uma vez por jogador em cada uma.
+- Regalia, Selo de Vassalagem e mapa de chefe são parte do caminho: não troque.
+- **Trocar prêmio não muda o id dele**: o novo fica no lugar do antigo, então quem já resgatou não ganha de novo e quem não resgatou recebe o novo. Não aumente o número de prêmios de uma missão publicada: o prêmio a mais apareceria para quem já tinha pego tudo. A exceção é de propósito: o `grimorio` entrou como quarto prêmio, com id novo, para quem já tinha resgatado a missão também ganhar o seu.
+
+Tabelas: `tabelas.toml`, uma seção por tabela, com `"id quantidade peso"` por linha. O gerador grava em `config/ftbquests/quests/reward_tables/sorteio_<nome>.snbt`. A tabela `sementes` traz todas as sementes do Mystical Agriculture que têm receita neste pack, com peso menor nas de nível alto; se uma semente entrar ou sair do jogo, refaça a lista.
 
 Regras de texto: pt-BR, segunda pessoa, curto e direto, com humor seco; `&e` tecla ou ação, `&b` conceito, `&6` marco, `&7Dica: …&r` no fim; toda cor fecha com `&r`. Uma quest diz o que fazer, por que importa ao reino e para onde vai. Nada copiado de outro pack ou do guia do mod.

@@ -1,0 +1,35 @@
+{
+  "name": "Hermes Gaveta",
+  "skin": "feira_armazem",
+  "hand": {
+    "id": "minecraft:chest",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Tudo tem o seu lugar. O seu inventário, com todo o respeito, não tem. Vamos resolver isso.",
+      "options": [
+        {
+          "text": "Quero ver mochilas e baús.",
+          "action": "shop"
+        },
+        {
+          "text": "Por onde começo a organizar?",
+          "next": "comeco"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "comeco": {
+      "text": "Uma mochila para sair, gavetas para o que você tem demais e um terminal para achar o resto. Três baús chamados \"coisas\" não contam como sistema.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

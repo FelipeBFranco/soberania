@@ -40,11 +40,11 @@
 				{
 					id: "4200000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4200000003001002"
-					item: { count: 32, id: "minecraft:coal" }
+					item: { count: 8, id: "minecraft:coal_block" }
 					type: "item"
 				}
 			]
@@ -74,11 +74,11 @@
 				{
 					id: "4200000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4200000003002002"
-					item: { count: 4, id: "minecraft:redstone_block" }
+					item: { count: 1, id: "generatorgalore:gold_to_diamond_upgrade" }
 					type: "item"
 				}
 			]
@@ -108,11 +108,11 @@
 				{
 					id: "4200000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4200000003003002"
-					item: { count: 32, id: "minecraft:bread" }
+					item: { count: 1, id: "generatorgalore:culinary_to_honey_upgrade" }
 					type: "item"
 				}
 			]
@@ -142,17 +142,17 @@
 				{
 					id: "4200000003004001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4200000003004002"
-					item: { count: 16, id: "minecraft:obsidian" }
+					item: { count: 1, id: "generatorgalore:obsidian_to_ender_upgrade" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628322304L
 					type: "random"
 				}
 			]
@@ -182,11 +182,11 @@
 				{
 					id: "4200000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4200000003005002"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: { count: 2, id: "enderstorage:ender_tank" }
 					type: "item"
 				}
 			]
@@ -218,17 +218,17 @@
 				{
 					id: "4200000003006001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4200000003006002"
-					item: { count: 16, id: "minecraft:soul_sand" }
+					item: { count: 2, id: "minecraft:nether_star" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003006003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628387840L
 					type: "random"
 				}
 			]
@@ -259,11 +259,11 @@
 				{
 					id: "4200000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4200000003007002"
-					item: { count: 32, id: "minecraft:clay_ball" }
+					item: { count: 32, id: "powah:dielectric_paste" }
 					type: "item"
 				}
 			]
@@ -299,11 +299,11 @@
 				{
 					id: "4200000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4200000003008002"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: { count: 2, id: "powah:thermoelectric_plate" }
 					type: "item"
 				}
 			]
@@ -335,11 +335,11 @@
 				{
 					id: "4200000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4200000003009002"
-					item: { count: 32, id: "minecraft:glass" }
+					item: { count: 4, id: "powah:solar_panel_starter" }
 					type: "item"
 				}
 			]
@@ -370,11 +370,11 @@
 				{
 					id: "420000000300A001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "420000000300A002"
-					item: { count: 4, id: "minecraft:redstone_block" }
+					item: { count: 8, id: "powah:energy_cable_basic" }
 					type: "item"
 				}
 			]
@@ -404,17 +404,17 @@
 				{
 					id: "420000000300B001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "420000000300B002"
-					item: { count: 32, id: "minecraft:quartz" }
+					item: { count: 1, id: "powah:energizing_rod_basic" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "420000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628322304L
 					type: "random"
 				}
 			]
@@ -450,11 +450,11 @@
 				{
 					id: "420000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "420000000300C002"
-					item: { count: 16, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "powah:energized_steel_block" }
 					type: "item"
 				}
 			]
@@ -483,17 +483,17 @@
 				{
 					id: "420000000300D001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "420000000300D002"
-					item: { count: 8, id: "minecraft:blaze_rod" }
+					item: { count: 2, id: "powah:energizing_rod_basic" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "420000000300D003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628322304L
 					type: "random"
 				}
 			]
@@ -534,11 +534,11 @@
 				{
 					id: "420000000300E001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "420000000300E002"
-					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					item: { count: 3, id: "powah:uraninite_block" }
 					type: "item"
 				}
 			]
@@ -567,17 +567,17 @@
 				{
 					id: "420000000300F001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "420000000300F002"
-					item: { count: 16, id: "minecraft:blue_ice" }
+					item: { count: 48, id: "powah:uraninite" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "420000000300F003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628387840L
 					type: "random"
 				}
 			]
@@ -610,17 +610,17 @@
 				{
 					id: "4200000003010001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4200000003010002"
-					item: { count: 1, id: "minecraft:nether_star" }
+					item: { count: 2, id: "powah:niotic_crystal_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003010003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628387840L
 					type: "random"
 				}
 			]
@@ -654,11 +654,11 @@
 				{
 					id: "4200000003011001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4200000003011002"
-					item: { count: 4, id: "minecraft:comparator" }
+					item: { count: 6, id: "powah:energy_cable_hardened" }
 					type: "item"
 				}
 			]
@@ -691,11 +691,11 @@
 				{
 					id: "4200000003012001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4200000003012002"
-					item: { count: 8, id: "minecraft:obsidian" }
+					item: { count: 64, id: "fluxnetworks:flux_dust" }
 					type: "item"
 				}
 			]
@@ -726,17 +726,17 @@
 				{
 					id: "4200000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4200000003013002"
-					item: { count: 4, id: "minecraft:ender_eye" }
+					item: { count: 4, id: "fluxnetworks:flux_core" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003013003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628322304L
 					type: "random"
 				}
 			]
@@ -773,17 +773,17 @@
 				{
 					id: "4200000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4200000003014002"
-					item: { count: 8, id: "minecraft:redstone_block" }
+					item: { count: 2, id: "fluxnetworks:flux_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003014003"
-					table_id: 720575940379279601L
+					table_id: 8791026472628387840L
 					type: "random"
 				}
 			]
@@ -815,11 +815,11 @@
 				{
 					id: "4200000003015001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4200000003015002"
-					item: { count: 16, id: "minecraft:glass_pane" }
+					item: { count: 8, id: "fluxnetworks:flux_core" }
 					type: "item"
 				}
 			]
@@ -850,11 +850,11 @@
 				{
 					id: "4200000003016001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4200000003016002"
-					item: { count: 32, id: "minecraft:iron_ingot" }
+					item: { count: 16, id: "bigreactors:yellorium_ingot" }
 					type: "item"
 				}
 			]
@@ -891,17 +891,17 @@
 				{
 					id: "4200000003017001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "4200000003017002"
-					item: { count: 8, id: "mekanism:ingot_uranium" }
+					item: { count: 32, id: "bigreactors:yellorium_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4200000003017003"
-					table_id: 720575940379279602L
+					table_id: 8791026472628387840L
 					type: "random"
 				}
 			]

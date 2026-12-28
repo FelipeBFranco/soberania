@@ -1,0 +1,48 @@
+{
+  "name": "Tomé Cavaco",
+  "skin": "compra_madeira_pedra",
+  "hand": {
+    "id": "minecraft:iron_axe",
+    "count": 1
+  },
+  "dialogue": {
+    "start": {
+      "text": "Tora, pedra, areia, concreto. Pago pouco e pago na hora, que é mais do que se pode dizer do meu cunhado.",
+      "options": [
+        {
+          "text": "Quero vender material.",
+          "action": "sell"
+        },
+        {
+          "text": "Como você paga?",
+          "next": "cota"
+        },
+        {
+          "text": "Por que tão pouco?",
+          "next": "pouco"
+        },
+        {
+          "text": "Até logo."
+        }
+      ]
+    },
+    "cota": {
+      "text": "Cada um pode me vender um tanto por dia de cada coisa. A primeira cota sai pelo preço cheio, a segunda por menos, e daí para baixo. Amanhã volta tudo ao normal.\n\nE a minha bolsa tem fundo. Quando esvazia, só no outro dia.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    },
+    "pouco": {
+      "text": "Porque pedra nasce até do encontro da lava com a água. Isto aqui é para esvaziar baú cheio, não para ficar rico. Para ficar rico, a fila é do lado.",
+      "options": [
+        {
+          "text": "Entendi.",
+          "next": "start"
+        }
+      ]
+    }
+  }
+}

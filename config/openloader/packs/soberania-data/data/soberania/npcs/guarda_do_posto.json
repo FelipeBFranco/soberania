@@ -1,6 +1,6 @@
 {
   "name": "Guarda do posto",
-  "skin": "capitao",
+  "skin": "guarda_do_posto",
   "hand": {
     "id": "minecraft:lantern",
     "count": 1

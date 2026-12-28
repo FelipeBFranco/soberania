@@ -21,7 +21,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item immersiveengineering:hammer", "item immersiveengineering:manual"]
-premios = ["xp 50", "item minecraft:iron_ingot 16"]
+premios = ["xp 100", "item immersiveengineering:treated_wood_horizontal 32"]
 
 [[q]]
 nome = "coque"
@@ -35,7 +35,7 @@ texto = [
 ]
 depende = ["martelo"]
 tarefas = ["avanco immersiveengineering:main/mb_cokeoven | Formar o Forno de Coque"]
-premios = ["xp 60", "item minecraft:coal_block 8"]
+premios = ["xp 120", "item immersiveengineering:coke 4"]
 icone = "immersiveengineering:coke_oven"
 
 [[q]]
@@ -50,7 +50,7 @@ texto = [
 ]
 depende = ["coque"]
 tarefas = ["item immersiveengineering:treated_wood_horizontal 32"]
-premios = ["xp 50", "item minecraft:oak_planks 64"]
+premios = ["xp 100", "item mekanism:ingot_steel 8"]
 
 [[q]]
 nome = "alto_forno"
@@ -66,7 +66,7 @@ texto = [
 ]
 depende = ["coque"]
 tarefas = ["avanco immersiveengineering:main/mb_blastfurnace | Formar o Alto-forno", "item mekanism:ingot_steel 16"]
-premios = ["xp 75", "item minecraft:nether_brick 32", "trouxa"]
+premios = ["xp 150", "item mekanism:ingot_steel 16", "sorteio immersive_1"]
 icone = "immersiveengineering:blastbrick"
 
 [[q]]
@@ -82,7 +82,7 @@ texto = [
 ]
 depende = ["madeira_tratada", "era_2_ferro:peca_de_mestre"]
 tarefas = ["item immersiveengineering:workbench", "item immersiveengineering:component_iron 4"]
-premios = ["xp 100", "item minecraft:paper 16", "trouxa"]
+premios = ["xp 200", "item immersiveengineering:component_iron 6", "sorteio immersive_1"]
 
 # ── Rede ──
 [[q]]
@@ -97,7 +97,7 @@ texto = [
 ]
 depende = ["madeira_tratada"]
 tarefas = ["avanco immersiveengineering:main/place_dynamo | Colocar um Dínamo", "avanco immersiveengineering:main/place_windmill | Colocar um Moinho de Vento"]
-premios = ["xp 60", "item minecraft:white_wool 16"]
+premios = ["xp 120", "item immersiveengineering:windmill_blade 4"]
 icone = "immersiveengineering:windmill"
 
 [[q]]
@@ -112,7 +112,7 @@ texto = [
 ]
 depende = ["moinho"]
 tarefas = ["avanco immersiveengineering:main/connect_wire | Ligar um fio entre dois conectores"]
-premios = ["xp 60", "item immersiveengineering:connector_lv 8"]
+premios = ["xp 120", "item immersiveengineering:wirecoil_electrum 8"]
 icone = "immersiveengineering:wirecoil_copper"
 
 [[q]]
@@ -127,7 +127,7 @@ texto = [
 ]
 depende = ["fios", "bancada"]
 tarefas = ["item immersiveengineering:skyhook"]
-premios = ["xp 75", "item minecraft:string 16"]
+premios = ["xp 150", "item immersiveengineering:toolupgrade_skyhook_insulation"]
 opcional = true
 
 [[q]]
@@ -143,7 +143,7 @@ texto = [
 ]
 depende = ["fios", "bancada"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_refinery | Formar a Refinaria", "avanco immersiveengineering:multiblocks/mb_dieselgen | Formar o Gerador de Diesel"]
-premios = ["xp 150", "item minecraft:wheat_seeds 64", "bolsa"]
+premios = ["xp 300", "item immersiveengineering:coil_mv 6", "sorteio immersive_2"]
 icone = "immersiveengineering:diesel_generator"
 
 # ── Máquinas grandes ──
@@ -160,7 +160,7 @@ texto = [
 depende = ["bancada"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_metalpress | Formar a Prensa de Metal", "item immersiveengineering:mold_plate"]
 sem_receita = "receita do mod: veja no EMI"
-premios = ["xp 100", "item immersiveengineering:conveyor_basic 16", "trouxa"]
+premios = ["xp 200", "item immersiveengineering:mold_gear", "sorteio immersive_1"]
 icone = "immersiveengineering:metal_press"
 
 [[q]]
@@ -176,7 +176,7 @@ texto = [
 ]
 depende = ["prensa"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_crusher | Formar a Trituradora"]
-premios = ["xp 125", "item minecraft:raw_iron_block 4", "trouxa"]
+premios = ["xp 250", "item immersiveengineering:coil_lv 6", "sorteio immersive_1"]
 icone = "immersiveengineering:crusher"
 
 [[q]]
@@ -192,7 +192,7 @@ texto = [
 depende = ["bancada", "fios"]
 tarefas = ["item immersiveengineering:cloche 2"]
 sem_receita = "receita do mod: veja no EMI"
-premios = ["xp 75", "item minecraft:bone_meal 32"]
+premios = ["xp 150", "item immersiveengineering:cloche"]
 
 [[q]]
 nome = "arco"
@@ -206,7 +206,7 @@ texto = [
 ]
 depende = ["trituradora"]
 tarefas = ["avanco immersiveengineering:multiblocks/mb_arcfurnace | Formar a Fornalha de Arco"]
-premios = ["xp 150", "item mekanism:block_steel 2", "bolsa"]
+premios = ["xp 300", "item immersiveengineering:graphite_electrode 3", "sorteio immersive_2"]
 icone = "immersiveengineering:arc_furnace"
 
 [[q]]
@@ -223,7 +223,7 @@ texto = [
 depende = ["arco"]
 tarefas = ["item immersiveengineering:survey_tools", "avanco immersiveengineering:multiblocks/mb_excavator | Formar a Escavadora"]
 sem_receita = "receita do mod: veja no EMI"
-premios = ["xp 250", "item minecraft:diamond 8", "dadiva"]
+premios = ["xp 500", "item immersiveengineering:heavy_engineering 16", "sorteio immersive_2"]
 icone = "immersiveengineering:excavator"
 
 [[q]]
@@ -238,7 +238,7 @@ texto = [
 ]
 depende = ["bancada"]
 tarefas = ["item immersiveengineering:drill", "item immersiveengineering:drillhead_iron"]
-premios = ["xp 75", "item minecraft:iron_block 2"]
+premios = ["xp 150", "item immersiveengineering:drillhead_steel"]
 opcional = true
 
 # ── Defesa ──
@@ -254,7 +254,7 @@ texto = [
 ]
 depende = ["bancada"]
 tarefas = ["item immersiveengineering:revolver"]
-premios = ["xp 75", "item minecraft:gunpowder 16"]
+premios = ["xp 150", "item immersiveengineering:bullet_casull 32"]
 opcional = true
 
 [[q]]
@@ -270,7 +270,7 @@ texto = [
 depende = ["revolver", "fios"]
 tarefas = ["item immersiveengineering:turret_gun"]
 sem_receita = "receita do mod: veja no EMI"
-premios = ["xp 125", "item minecraft:gunpowder 32", "trouxa"]
+premios = ["xp 250", "item immersiveengineering:bullet_armor_piercing 32", "sorteio municao"]
 opcional = true
 
 [[q]]
@@ -286,7 +286,7 @@ texto = [
 depende = ["revolver"]
 tarefas = ["item immersiveengineering:railgun"]
 sem_receita = "receita do mod: veja no EMI"
-premios = ["xp 125", "item mekanism:ingot_steel 16"]
+premios = ["xp 250", "item immersiveengineering:toolupgrade_railgun_capacitors"]
 opcional = true
 
 # ── Ferrovia ──
@@ -303,7 +303,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item railcraft:manual_rolling_machine", "item railcraft:standard_rail 32"]
-premios = ["xp 60", "item minecraft:rail 32"]
+premios = ["xp 120", "item railcraft:standard_rail 32"]
 
 [[q]]
 nome = "pe_de_cabra"
@@ -317,7 +317,7 @@ texto = [
 ]
 depende = ["trilho"]
 tarefas = ["avanco railcraft:carts/link_carts | Engatar dois carrinhos", "item railcraft:iron_spike_maul"]
-premios = ["xp 60", "item railcraft:cargo_minecart 2"]
+premios = ["xp 120", "item railcraft:coupler_track_kit 4"]
 icone = "railcraft:iron_crowbar"
 
 [[q]]
@@ -333,7 +333,7 @@ texto = [
 ]
 depende = ["pe_de_cabra"]
 tarefas = ["item railcraft:steam_locomotive"]
-premios = ["xp 125", "item minecraft:coal_block 16", "bolsa"]
+premios = ["xp 250", "item railcraft:throttle_track_kit 2", "sorteio railcraft"]
 
 [[q]]
 nome = "estacao"
@@ -347,7 +347,7 @@ texto = [
 ]
 depende = ["locomotiva"]
 tarefas = ["item railcraft:item_loader", "item railcraft:item_unloader"]
-premios = ["xp 100", "item minecraft:hopper 4"]
+premios = ["xp 200", "item railcraft:locking_track_kit 4"]
 
 [[q]]
 nome = "tuneladora"
@@ -361,7 +361,7 @@ texto = [
 ]
 depende = ["locomotiva"]
 tarefas = ["item railcraft:tunnel_bore", "item railcraft:iron_tunnel_bore_head"]
-premios = ["xp 150", "item minecraft:tnt 8", "bolsa"]
+premios = ["xp 300", "item railcraft:diamond_tunnel_bore_head", "sorteio railcraft"]
 opcional = true
 
 [[q]]
@@ -376,7 +376,7 @@ texto = [
 ]
 depende = ["locomotiva"]
 tarefas = ["item railcraft:high_speed_track 32"]
-premios = ["xp 100", "item minecraft:powered_rail 16"]
+premios = ["xp 200", "sorteio railcraft"]
 opcional = true
 
 # ── Carrinhos com profissão ──
@@ -393,7 +393,7 @@ texto = [
 ]
 depende = ["era_2_ferro:ferro"]
 tarefas = ["item stevescarts:blockcartassembler", "item stevescarts:module_wooden_hull", "item stevescarts:module_tiny_coal_engine"]
-premios = ["xp 60", "item minecraft:rail 32"]
+premios = ["xp 120", "item stevescarts:component_simple_pcb 4"]
 
 [[q]]
 nome = "carro_mineiro"
@@ -407,7 +407,7 @@ texto = [
 ]
 depende = ["montador"]
 tarefas = ["item stevescarts:module_standard_hull", "item stevescarts:module_basic_drill", "item stevescarts:module_railer"]
-premios = ["xp 100", "item minecraft:rail 64", "trouxa"]
+premios = ["xp 200", "item stevescarts:component_reinforced_metal 4", "sorteio carrinhos"]
 
 [[q]]
 nome = "carro_fazenda"
@@ -421,5 +421,5 @@ texto = [
 ]
 depende = ["montador"]
 tarefas = ["item stevescarts:module_basic_farmer"]
-premios = ["xp 75", "item minecraft:wheat_seeds 32"]
+premios = ["xp 150", "sorteio carrinhos"]
 opcional = true

@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "neovitae:tabula_rasa"
+	}
+	id: "7A00000000420000"
+	loot_size: 1
+	order_index: 75
+	rewards: [
+		{ id: "7A00000000420001", item: { count: 12, id: "neovitae:tabula_robur" }, weight: 9.0f }
+		{ id: "7A00000000420002", item: { count: 4, id: "neovitae:tabula_vitae" }, weight: 6.0f }
+		{ id: "7A00000000420003", item: { count: 6, id: "neovitae:rune_blank" }, weight: 9.0f }
+		{ id: "7A00000000420004", item: { count: 2, id: "neovitae:rune_speed" }, weight: 6.0f }
+		{ id: "7A00000000420005", item: { count: 2, id: "neovitae:rune_sacrifice" }, weight: 6.0f }
+		{ id: "7A00000000420006", item: { count: 2, id: "neovitae:rune_capacity" }, weight: 6.0f }
+		{ id: "7A00000000420007", item: { count: 1, id: "neovitae:rune_dislocation" }, weight: 4.0f }
+		{ id: "7A00000000420008", item: { count: 6, id: "neovitae:ritual_stone" }, weight: 5.0f }
+		{ id: "7A00000000420009", item: { count: 1, id: "neovitae:spiritus_gem_lesser" }, weight: 4.0f }
+		{ id: "7A0000000042000A", item: { count: 1, id: "neovitae:sigil_air" }, weight: 3.0f }
+		{ id: "7A0000000042000B", item: { count: 1, id: "neovitae:sigil_lava" }, weight: 4.0f }
+		{ id: "7A0000000042000C", item: { count: 2, id: "neovitae:average_power_catalyst" }, weight: 3.0f }
+	]
+	title: "Bandeja de sangue"
+}

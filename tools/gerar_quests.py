@@ -24,6 +24,8 @@ GRUPOS = {
     'mundo': ('0A000000000000E8', '&bMundo — lugares e bichos&r', 0x55DDFF),
 }
 TABELAS = {'trouxa': 'F1', 'bolsa': 'F2', 'escolha': 'F3', 'dadiva': 'F4'}
+GRIMORIO = 'soberania:grimorio_do_destino'
+SORTEIOS = {}   # nome → id da tabela de tools/quests/tabelas.toml; numerar_tabelas() preenche
 
 s = lambda t: '"' + t.replace('\\', '\\\\').replace('"', '\\"') + '"'
 num = lambda v: f'{round(v, 2)}d'
@@ -67,6 +69,10 @@ def premio(txt, rid, onde):
     if t == 'xp': c |= {'type': s('xp'), 'xp': a[0]}  # pontos, não níveis
     elif t == 'item': c |= {'item': f'{{ count: {int(a[1]) if len(a) > 1 else 1}, id: {s(a[0])} }}', 'type': s('item')}
     elif t in TABELAS: c |= {'exclude_from_claim_all': 'true', 'table_id': f'{int("0A000000000000" + TABELAS[t], 16)}L', 'type': s('choice' if t == 'escolha' else 'random')}
+    elif t in ('sorteio', 'opcoes'):
+        if a[0] not in SORTEIOS: raise SystemExit(f'{onde}: a tabela "{a[0]}" não está em tabelas.toml')
+        c |= {'exclude_from_claim_all': 'true', 'table_id': f'{int(SORTEIOS[a[0]], 16)}L', 'type': s('random' if t == 'sorteio' else 'choice')}
+    elif t == 'grimorio': c |= {'item': f'{{ count: 1, id: {s(GRIMORIO)} }}', 'type': s('item')}
     elif t == 'ep': c |= {'existence': s('MAX_EP'), 'type': s('tensura_ftb:existence_value'), 'value': a[0]}
     else: raise SystemExit(f'{onde}: prêmio desconhecido "{txt}"')
     if titulo: c['title'] = s(titulo)
@@ -81,7 +87,8 @@ def chave(txt):
 
 def carregar(so=()):
     caps = []
-    for f in sorted(glob.glob(os.path.join(FONTE, '*.toml'))):
+    for f in sorted(glob.glob(glob.escape(FONTE) + '/*.toml')):
+        if f.endswith('tabelas.toml'): continue
         try: c = tomllib.loads(open(f, encoding='utf-8').read())
         except tomllib.TOMLDecodeError as e:
             if so and os.path.basename(f)[:-5] not in so: continue
@@ -97,10 +104,42 @@ def numerar(caps, ids):
             if q['nome'] not in d: n += 1; d[q['nome']] = {'n': n, 't': {}, 'p': {}}
             e = d[q['nome']]
             for campo, lista in (('t', q['tarefas']), ('p', q.get('premios', []))):
-                vistos = {}
+                vistos = {}; chaves = []
                 for x in lista:
-                    k = chave(x); vistos[k] = vistos.get(k, 0) + 1; k += f' #{vistos[k]}' if vistos[k] > 1 else ''
-                    if k not in e[campo]: e[campo][k] = max(e[campo].values(), default=0) + 1
+                    k = chave(x); vistos[k] = vistos.get(k, 0) + 1; chaves.append(k + (f' #{vistos[k]}' if vistos[k] > 1 else ''))
+                # prêmio trocado fica no id do que saiu: quem já pegou o antigo não ganha de novo, quem não pegou recebe o novo
+                vagos = sorted((k for k in e[campo] if k not in chaves), key=e[campo].get) if campo == 'p' else []
+                for k in chaves:
+                    if k not in e[campo]: e[campo][k] = e[campo].pop(vagos.pop(0)) if vagos else max(e[campo].values(), default=0) + 1
+
+
+def carregar_tabelas(): return tomllib.loads(open(os.path.join(FONTE, 'tabelas.toml'), encoding='utf-8').read())
+
+
+def numerar_tabelas(tabelas, ids):
+    """Mesmo cuidado das missões: tabela e entrada têm número próprio, que não muda quando a lista muda."""
+    d = ids.setdefault('_tabelas', {})
+    for nome, t in tabelas.items():
+        e = d.setdefault(nome, {'n': max((x['n'] for x in d.values()), default=0) + 1, 'e': {}})
+        for x in t['itens']:
+            if (k := entrada(x)[0]) not in e['e']: e['e'][k] = max(e['e'].values(), default=0) + 1
+        SORTEIOS[nome] = f"7A0000000{e['n']:03X}0000"
+
+
+def entrada(txt):
+    """'mod:item 3 5' → chave, quantidade e peso. Também 'ep 200 5' e 'gema apotheosis:core/solar flawed 2'."""
+    p = txt.split()
+    return (' '.join(p[:3]), 1, float(p[3])) if p[0] == 'gema' else ('ep ' + p[1], int(p[1]), float(p[2])) if p[0] == 'ep' else (p[0], int(p[1]), float(p[2]))
+
+
+def escrever_tabela(nome, t, ids, ordem):
+    e = ids['_tabelas'][nome]; L = []
+    for x in t['itens']:
+        k, n, peso = entrada(x); i = f"7A0000000{e['n']:03X}{e['e'][k]:04X}"; w = f'weight: {peso}f'
+        if k.startswith('ep '): L.append(f'\t\t{{ existence: "MAX_EP", icon: {{ id: "tensura:high_quality_magic_crystal" }}, id: {s(i)}, title: "+{n} Pontos de Existência", type: "tensura_ftb:existence_value", value: {n}, {w} }}')
+        elif k.startswith('gema '): L.append(f'\t\t{{ id: {s(i)}, item: {{ components: {{ "apotheosis:gem": {s(k.split()[1])}, "apotheosis:purity": {s(k.split()[2])} }}, count: 1, id: "apotheosis:gem" }}, {w} }}')
+        else: L.append(f'\t\t{{ id: {s(i)}, item: {{ count: {n}, id: {s(k)} }}, {w} }}')
+    return '\n'.join(['{', '\ticon: {', f"\t\tid: {s(t['icone'])}", '\t}', f'\tid: {s(SORTEIOS[nome])}', f"\tloot_size: {t.get('sorteia', 1)}", f'\torder_index: {ordem}', '\trewards: [', *L, '\t]', f"\ttitle: {s(t['titulo'])}", '}', ''])
 
 
 def id_de(pref, tipo, n, sub=0): return f'{pref}0000000{tipo}{n:03X}{sub:03X}'
@@ -241,7 +280,7 @@ def main():
     for c in caps:
         nomes = [q['nome'] for q in c['q']]; rep = {n for n in nomes if nomes.count(n) > 1}
         if rep: raise SystemExit(f"{c['_nome']}: nome repetido {rep}")
-    numerar(caps, ids); prefixos = {c['_nome']: c['prefixo'] for c in caps}
+    tabelas = carregar_tabelas(); numerar_tabelas(tabelas, ids); numerar(caps, ids); prefixos = {c['_nome']: c['prefixo'] for c in caps}
     if len(set(prefixos.values())) < len(caps): raise SystemExit('prefixo repetido entre capítulos')
     erros = []
     if conferir and json.dumps(ids, sort_keys=True) != antes: erros.append('ids.json desatualizado')
@@ -252,23 +291,25 @@ def main():
     for c in todos:
         if (k := (c['grupo'], c['ordem'])) in lugar: raise SystemExit(f"{c['_nome']} e {lugar[k]}: mesma ordem no grupo {k[0]}")
         lugar[k] = c['_nome']
+    for i, (nome, t) in enumerate(tabelas.items()): sai[os.path.join(SAIDA, 'reward_tables', f'sorteio_{nome}.snbt')] = escrever_tabela(nome, t, ids, i + 10)
+    sobra = [f for f in glob.glob(glob.escape(os.path.join(SAIDA, 'reward_tables')) + '/sorteio_*.snbt') if f not in sai]
     sai[os.path.join(SAIDA, 'chapter_groups.snbt')] = '\n'.join(['{', '\tchapter_groups: ['] + [f'\t\t{{\n\t\t\tid: {s(i)}\n\t\t\ttitle: {s(n)}\n\t\t}}' for i, n, _ in GRUPOS.values()] + ['\t]', '}', ''])
     arte = {os.path.join(RAIZ, quadros.TEXTURAS, n): d for n, d in quadros.texturas({b[0] for c in todos for b in c['_caixas']}).items()}
     velhas = [f for f in glob.glob(glob.escape(os.path.join(RAIZ, quadros.TEXTURAS)) + '/*.png') if f not in arte]
     if conferir:
         erros += [f'{os.path.basename(f)} diferente da fonte' for f, txt in sai.items() if not os.path.exists(f) or open(f, encoding='utf-8').read() != txt]
         erros += [f'{os.path.basename(f)}: faixa diferente da fonte' for f, d in arte.items() if not os.path.exists(f) or quadros.pontos(open(f, 'rb').read()) != quadros.pontos(d)]
-        erros += [f'{os.path.basename(f)}: faixa que nenhum capítulo usa' for f in velhas]
+        erros += [f'{os.path.basename(f)}: faixa que nenhum capítulo usa' for f in velhas] + [f'{os.path.basename(f)}: tabela que não está em tabelas.toml' for f in sobra]
     else:
         for f, txt in sai.items(): open(f, 'w', encoding='utf-8', newline='\n').write(txt)
         os.makedirs(os.path.join(RAIZ, quadros.TEXTURAS), exist_ok=True)
         for f, d in arte.items():
             if not os.path.exists(f) or quadros.pontos(open(f, 'rb').read()) != quadros.pontos(d): open(f, 'wb').write(d)
-        for f in velhas: os.remove(f)
+        for f in velhas + sobra: os.remove(f)
     if conferir:
         print('\n'.join(erros) or f'{len(todos)} capítulos iguais à fonte'); sys.exit(bool(erros))
     with open(arq, 'w', encoding='utf-8', newline='\n') as h: json.dump(ids, h, ensure_ascii=False, indent=1, sort_keys=True); h.write('\n')
-    print(f"{len(caps)} capítulos, {sum(len(c['q']) for c in caps)} quests geradas, {len(todos) - len(caps)} capítulos à mão arrumados, {len(arte)} texturas")
+    print(f"{len(caps)} capítulos, {sum(len(c['q']) for c in caps)} quests e {len(tabelas)} tabelas geradas, {len(todos) - len(caps)} capítulos à mão arrumados, {len(arte)} texturas")
     subprocess.run([sys.executable, '-I', os.path.join(RAIZ, 'tools/ftbquests_lang.py')], check=True)
 
 

@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "irons_spellbooks:blank_rune"
+	}
+	id: "7A00000000370000"
+	loot_size: 1
+	order_index: 64
+	rewards: [
+		{ id: "7A00000000370001", item: { count: 3, id: "irons_spellbooks:arcane_rune" }, weight: 1.0f }
+		{ id: "7A00000000370002", item: { count: 3, id: "irons_spellbooks:blood_rune" }, weight: 1.0f }
+		{ id: "7A00000000370003", item: { count: 3, id: "irons_spellbooks:cooldown_rune" }, weight: 1.0f }
+		{ id: "7A00000000370004", item: { count: 3, id: "irons_spellbooks:ender_rune" }, weight: 1.0f }
+		{ id: "7A00000000370005", item: { count: 3, id: "irons_spellbooks:evocation_rune" }, weight: 1.0f }
+		{ id: "7A00000000370006", item: { count: 3, id: "irons_spellbooks:fire_rune" }, weight: 1.0f }
+		{ id: "7A00000000370007", item: { count: 3, id: "irons_spellbooks:holy_rune" }, weight: 1.0f }
+		{ id: "7A00000000370008", item: { count: 3, id: "irons_spellbooks:ice_rune" }, weight: 1.0f }
+		{ id: "7A00000000370009", item: { count: 3, id: "irons_spellbooks:lightning_rune" }, weight: 1.0f }
+		{ id: "7A0000000037000A", item: { count: 3, id: "irons_spellbooks:nature_rune" }, weight: 1.0f }
+		{ id: "7A0000000037000B", item: { count: 3, id: "irons_spellbooks:protection_rune" }, weight: 1.0f }
+	]
+	title: "Escolha uma runa"
+}

@@ -1,0 +1,257 @@
+titulo = "Lavoura mística — sementes"
+dica = "Mystical Agriculture: plante ferro, colha ferro. Quase toda missão aqui paga em semente sorteada."
+grupo = "reino"
+icone = "mysticalagriculture:inferium_essence"
+ordem = 5
+prefixo = "5A"
+era = 4
+modo = "flexible"
+laterais = "texto"
+
+# ── Antes do altar ──
+[[q]]
+nome = "inferium"
+ramo = "Antes do altar"
+titulo = "Inferium"
+sub = "O esterco dos ricos"
+texto = [
+  "O &bInferium&r é a essência de baixo, a que todas as outras gastam. Vem do minério verde, debaixo da terra, e cai também de bicho e monstro.",
+  "",
+  "Junte um bocado antes de sonhar com plantação de diamante. O reino inteiro vai querer.",
+  "",
+  "&7Dica: semente de Inferium plantada dá Inferium. É o primeiro pé que vale a pena ter.&r",
+]
+tarefas = ["item mysticalagriculture:inferium_essence 32"]
+premios = ["xp 60", "item minecraft:bone_meal 64"]
+
+[[q]]
+nome = "prosperidade"
+ramo = "Antes do altar"
+titulo = "Lascas de Prosperidade"
+sub = "Prosperidade, infelizmente, vem em lascas"
+texto = [
+  "A &bLasca de Prosperidade&r mora em minério azulado, na mesma terra do Inferium. Ela entra em toda semente e em toda máquina desta lavoura.",
+  "",
+  "Guarde num baú separado. Vai fazer falta quando você menos esperar.",
+]
+depende = ["inferium"]
+tarefas = ["item mysticalagriculture:prosperity_shard 16"]
+premios = ["xp 60", "item mysticalagriculture:inferium_essence 48"]
+
+[[q]]
+nome = "base"
+ramo = "Antes do altar"
+titulo = "Base de semente"
+sub = "Uma semente de trigo com ambição"
+texto = [
+  "Quatro lascas em volta de uma semente de trigo dão a &bBase de Semente Próspera&r. Sozinha ela não brota nada: espera alguém dizer o que ela vai ser.",
+  "",
+  "Quem diz é o altar. Deixe umas bases prontas.",
+]
+depende = ["prosperidade"]
+tarefas = ["item mysticalagriculture:prosperity_seed_base 4"]
+premios = ["xp 60", "item mysticalagriculture:prosperity_shard 24"]
+
+[[q]]
+nome = "cristal"
+ramo = "Antes do altar"
+titulo = "Cristal de Infusão"
+sub = "Quatro viram um. O contrário também"
+texto = [
+  "O &bCristal de Infusão&r sobe a essência de degrau: quatro de baixo com o cristal no meio viram uma de cima. Ele gasta com o uso, então não se apegue.",
+  "",
+  "A escada é Inferium, Prudentium, Tertium, Imperium e Supremium.",
+]
+depende = ["prosperidade"]
+tarefas = ["item mysticalagriculture:infusion_crystal"]
+premios = ["xp 100", "item mysticalagriculture:prudentium_essence 12"]
+
+# ── O altar ──
+[[q]]
+nome = "altar"
+ramo = "O altar"
+papel = "marco"
+titulo = "&6O Altar de Infusão&r"
+sub = "Oito pedestais e uma ideia ruim que dá certo"
+texto = [
+  "O &bAltar de Infusão&r leva um &6Coração do Reino&r e trabalha com oito &bPedestais&r em volta. Base de semente no altar, essência e material nos pedestais, um pulso de redstone, e nasce uma semente que dá ferro.",
+  "",
+  "Daqui em diante, cada missão desta página paga com uma &esemente sorteada&r entre todas as que existem no reino. Pode vir terra. Pode vir netherita. A sorte não lê currículo.",
+]
+depende = ["base", "cristal", "era_3_mana:coracao"]
+tarefas = ["item mysticalagriculture:infusion_altar", "item mysticalagriculture:infusion_pedestal 8"]
+premios = ["xp 200", "sorteio sementes_2", "sorteio agricultura"]
+
+[[q]]
+nome = "primeira_semente"
+ramo = "O altar"
+titulo = "Primeira semente"
+sub = "Regue, espere, não conte para os vizinhos"
+texto = [
+  "Faça uma &bSemente de Inferium&r e plante perto da água. Cada colheita devolve essência, e às vezes uma semente a mais.",
+  "",
+  "&7Dica: o fazendeiro da colônia não cuida destas. Aqui a enxada é sua, ou de uma máquina.&r",
+]
+depende = ["altar"]
+tarefas = ["item mysticalagriculture:inferium_seeds"]
+premios = ["xp 100", "sorteio sementes"]
+
+[[q]]
+nome = "prudentium"
+ramo = "O altar"
+titulo = "Prudentium"
+sub = "Prudência em pó, que é a única que o reino tem"
+texto = [
+  "Segundo degrau. O &bPrudentium&r abre as sementes de coisa útil: ferro mais adiante, mas já carvão, bicho e materiais de toda obra.",
+  "",
+  "Guarde a sobra. O próximo degrau custa quatro destas por uma.",
+]
+depende = ["primeira_semente"]
+tarefas = ["item mysticalagriculture:prudentium_essence 32"]
+premios = ["xp 100", "sorteio sementes"]
+
+[[q]]
+nome = "tertium"
+ramo = "O altar"
+titulo = "Tertium"
+sub = "Metade da escada, um terço do nome"
+texto = [
+  "Terceiro degrau. Com o &bTertium&r entram os metais do meio e boa parte do que as máquinas da Era II comem sem mastigar.",
+  "",
+  "Se a horta já não cabe no quintal, está indo bem.",
+]
+depende = ["prudentium"]
+tarefas = ["item mysticalagriculture:tertium_essence 32"]
+premios = ["xp 150", "sorteio sementes"]
+
+[[q]]
+nome = "imperium"
+ramo = "O altar"
+titulo = "Imperium"
+sub = "Todo império começa num canteiro"
+texto = [
+  "Quarto degrau, e o maior de todos em variedade: quase um terço das sementes do reino pede &bImperium&r.",
+  "",
+  "A partir daqui o canteiro rende mais que a mina, e o mineiro começa a olhar torto para você.",
+]
+depende = ["tertium"]
+tarefas = ["item mysticalagriculture:imperium_essence 32"]
+premios = ["xp 200", "sorteio sementes_2"]
+
+[[q]]
+nome = "supremium"
+ramo = "O altar"
+papel = "marco"
+titulo = "&6Supremium&r"
+sub = "O topo, por enquanto"
+texto = [
+  "Quinto degrau. &bSupremium&r é diamante, esmeralda, netherita e gente ainda mais cara crescendo em fileira.",
+  "",
+  "A semente deste prêmio é das altas: do quarto degrau para cima. O sorteio continua sorteio.",
+]
+depende = ["imperium"]
+tarefas = ["item mysticalagriculture:supremium_essence 32"]
+premios = ["xp 400", "sorteio sementes_raras", "sorteio agricultura"]
+
+[[q]]
+nome = "insanium"
+ramo = "O altar"
+papel = "fim"
+titulo = "Insanium"
+sub = "O nome avisa"
+texto = [
+  "Acima do topo existe mais um andar, e só entra quem perdeu o juízo: o &bInsanium&r. É ele que planta estrela do Nether e ovo de dragão.",
+  "",
+  "Quatro Supremium por uma, com o cristal no meio. A terra dele também é própria.",
+]
+depende = ["supremium"]
+tarefas = ["item mysticalagradditions:insanium_essence 8"]
+premios = ["xp 400", "sorteio sementes_raras", "ep 500"]
+opcional = true
+
+# ── A lida ──
+[[q]]
+nome = "adubo"
+ramo = "A lida"
+titulo = "Adubo Místico"
+sub = "Não pergunte do que é feito"
+texto = [
+  "O &bAdubo Místico&r faz crescer até o que o farelo de osso ignora. Serve para as sementes de essência, que farinha comum não acelera.",
+  "",
+  "Bom para o primeiro canteiro, enquanto as pedras de crescimento não ficam prontas.",
+]
+depende = ["primeira_semente"]
+tarefas = ["item mysticalagriculture:mystical_fertilizer 8"]
+premios = ["xp 100", "item mysticalagriculture:watering_can"]
+
+[[q]]
+nome = "acelerador"
+ramo = "A lida"
+titulo = "Acelerador de crescimento"
+sub = "Conversa com a planta por baixo"
+texto = [
+  "Enterre o &bAcelerador&r na coluna debaixo da terra arada. Cada um dá um empurrão na planta que está em cima, e eles se somam para baixo.",
+  "",
+  "&7Dica: os de essência mais alta alcançam mais longe. Comece com os verdes.&r",
+]
+depende = ["adubo"]
+tarefas = ["item mysticalagriculture:inferium_growth_accelerator 4"]
+premios = ["xp 100", "sorteio agricultura"]
+
+[[q]]
+nome = "colheitadeira"
+ramo = "A lida"
+titulo = "Colheitadeira"
+sub = "O fazendeiro agradece e pede as contas"
+texto = [
+  "A &bColheitadeira&r passa pelo canteiro à frente dela, colhe e replanta sozinha. Precisa de combustível e de um lugar para jogar o que colheu.",
+  "",
+  "Ligue num cano e a lavoura passa a ser problema do armazém, não seu.",
+]
+depende = ["acelerador"]
+tarefas = ["item mysticalagriculture:harvester"]
+premios = ["xp 200", "sorteio sementes_2"]
+
+[[q]]
+nome = "almas"
+ramo = "A lida"
+titulo = "Jarro de Almas"
+sub = "Tampe bem"
+texto = [
+  "Com a &bAdaga de Soulium&r na mão e &bJarros de Almas&r no bolso, o bicho morto deixa a alma no vidro. Jarro cheio vira semente de vaca, de blaze, de enderman.",
+  "",
+  "&7Dica: um jarro guarda alma de um bicho só. Leve vários.&r",
+]
+depende = ["primeira_semente"]
+tarefas = ["item mysticalagriculture:soulium_dagger", "item mysticalagriculture:soul_jar 4"]
+premios = ["xp 150", "sorteio sementes"]
+
+[[q]]
+nome = "aumentos"
+ramo = "A lida"
+titulo = "Bancada de Aumentos"
+sub = "Costurar vento na bota"
+texto = [
+  "Na &bBancada de Ajuste&r você encaixa &bAumentos&r em armadura e ferramenta de essência: pressa, vida extra, enxergar no escuro, voar no fim da linha.",
+  "",
+  "O prêmio é um aumento, e quem escolhe é você.",
+]
+depende = ["prudentium"]
+tarefas = ["item mysticalagriculture:tinkering_table"]
+premios = ["xp 200", "opcoes aumentos"]
+opcional = true
+
+[[q]]
+nome = "altar_do_despertar"
+ramo = "A lida"
+titulo = "Altar do Despertar"
+sub = "Algumas sementes têm sono pesado"
+texto = [
+  "O &bAltar do Despertar&r acorda o que o outro só infundiu. Dele saem o Supremium Desperto e as sementes mais teimosas do reino.",
+  "",
+  "Além dos pedestais, ele pede quatro essências elementais. Monte longe do outro para os dois não se confundirem.",
+]
+depende = ["supremium"]
+tarefas = ["item mysticalagriculture:awakening_altar"]
+premios = ["xp 400", "sorteio sementes_raras"]
+opcional = true

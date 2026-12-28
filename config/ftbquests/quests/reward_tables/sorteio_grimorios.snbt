@@ -1,0 +1,17 @@
+{
+	icon: {
+		id: "tensura:grimoire_b"
+	}
+	id: "7A00000000500000"
+	loot_size: 1
+	order_index: 89
+	rewards: [
+		{ id: "7A00000000500001", item: { count: 1, id: "tensura:grimoire_d" }, weight: 10.0f }
+		{ id: "7A00000000500002", item: { count: 1, id: "tensura:grimoire_c" }, weight: 8.0f }
+		{ id: "7A00000000500003", item: { count: 1, id: "tensura:grimoire_b" }, weight: 5.0f }
+		{ id: "7A00000000500004", item: { count: 1, id: "tensura:grimoire_a" }, weight: 2.0f }
+		{ id: "7A00000000500005", item: { count: 1, id: "tensura:grimoire_special_a" }, weight: 0.5f }
+		{ id: "7A00000000500007", item: { count: 4, id: "tensura:medium_arcane_potion" }, weight: 6.0f }
+	]
+	title: "Um grimório"
+}

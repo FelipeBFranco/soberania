@@ -1,0 +1,1 @@
+{"type":"neoforge:add_table","conditions":[{"condition":"minecraft:any_of","terms":[{"condition":"neoforge:loot_table_id","loot_table_id":"dungeons_arise:chests/foundry/foundry_treasure"}]}],"table":"soberania:baus/oficina_4"}

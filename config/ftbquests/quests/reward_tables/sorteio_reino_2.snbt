@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "minecolonies:ancienttome"
+	}
+	id: "7A000000006C0000"
+	loot_size: 1
+	order_index: 117
+	rewards: [
+		{ id: "7A000000006C0001", item: { count: 6, id: "minecolonies:ancienttome" }, weight: 8.0f }
+		{ id: "7A000000006C0002", item: { count: 1, id: "minecolonies:assistanthammer_diamond" }, weight: 6.0f }
+		{ id: "7A000000006C0003", item: { count: 2, id: "minecolonies:sifter_mesh_diamond" }, weight: 5.0f }
+		{ id: "7A000000006C0004", item: { count: 24, id: "minecraft:iron_block" }, weight: 8.0f }
+		{ id: "7A000000006C0005", item: { count: 16, id: "minecraft:diamond" }, weight: 7.0f }
+		{ id: "7A000000006C0006", item: { count: 3, id: "tensura:gold_coin" }, weight: 8.0f }
+		{ id: "7A000000006C0007", item: { count: 12, id: "tensura:high_magisteel_ingot" }, weight: 6.0f }
+		{ id: "7A000000006C0008", item: { count: 12, id: "minecolonies:scroll_buff" }, weight: 5.0f }
+		{ id: "7A000000006C0009", item: { count: 64, id: "minecraft:quartz_block" }, weight: 5.0f }
+		{ id: "7A000000006C000A", item: { count: 12, id: "minecraft:golden_apple" }, weight: 6.0f }
+		{ id: "7A000000006C000B", item: { count: 6, id: "minecraft:emerald_block" }, weight: 5.0f }
+	]
+	title: "Carroça da coroa"
+}

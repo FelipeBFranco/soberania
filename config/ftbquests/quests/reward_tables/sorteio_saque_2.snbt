@@ -1,0 +1,44 @@
+{
+	icon: {
+		id: "minecraft:gold_block"
+	}
+	id: "7A00000000610000"
+	loot_size: 1
+	order_index: 106
+	rewards: [
+		{ id: "7A00000000610001", item: { count: 1, id: "minecraft:diamond_block" }, weight: 9.0f }
+		{ id: "7A00000000610002", item: { count: 5, id: "minecraft:emerald_block" }, weight: 8.0f }
+		{ id: "7A00000000610003", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, weight: 5.0f }
+		{ id: "7A00000000610004", item: { count: 1, id: "minecraft:totem_of_undying" }, weight: 6.0f }
+		{ id: "7A00000000610005", item: { count: 4, id: "minecraft:netherite_scrap" }, weight: 6.0f }
+		{ id: "7A00000000610006", item: { count: 64, id: "minecraft:experience_bottle" }, weight: 7.0f }
+		{ id: "7A00000000610007", item: { count: 4, id: "tensura:high_quality_magic_crystal" }, weight: 7.0f }
+		{ id: "7A00000000610008", item: { count: 1, id: "tensura:gold_coin" }, weight: 6.0f }
+		{ id: "7A00000000610009", item: { count: 8, id: "apotheosis:luminous_crystal_shard" }, weight: 5.0f }
+		{ id: "7A0000000061000A", item: { count: 1, id: "minecraft:heart_of_the_sea" }, weight: 3.0f }
+		{ id: "7A0000000061000B", item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }, weight: 4.0f }
+		{ id: "7A0000000061000C", item: { count: 1, id: "minecraft:trident" }, weight: 2.0f }
+		{ id: "7A0000000061000D", item: { components: { "apotheosis:gem": "apotheosis:core/ballast", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061000E", item: { components: { "apotheosis:gem": "apotheosis:core/brawlers", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061000F", item: { components: { "apotheosis:gem": "apotheosis:core/breach", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610010", item: { components: { "apotheosis:gem": "apotheosis:core/combatant", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610011", item: { components: { "apotheosis:gem": "apotheosis:core/guardian", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610012", item: { components: { "apotheosis:gem": "apotheosis:core/lightning", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610013", item: { components: { "apotheosis:gem": "apotheosis:core/lunar", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610014", item: { components: { "apotheosis:gem": "apotheosis:core/samurai", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610015", item: { components: { "apotheosis:gem": "apotheosis:core/slipstream", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610016", item: { components: { "apotheosis:gem": "apotheosis:core/solar", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610017", item: { components: { "apotheosis:gem": "apotheosis:core/splendor", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610018", item: { components: { "apotheosis:gem": "apotheosis:core/tyrannical", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610019", item: { components: { "apotheosis:gem": "apotheosis:core/warlord", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001A", item: { components: { "apotheosis:gem": "apotheosis:overworld/earth", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001B", item: { components: { "apotheosis:gem": "apotheosis:overworld/royalty", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001C", item: { components: { "apotheosis:gem": "apotheosis:the_end/endersurge", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001D", item: { components: { "apotheosis:gem": "apotheosis:the_end/mageslayer", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001E", item: { components: { "apotheosis:gem": "apotheosis:the_nether/blood_lord", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A0000000061001F", item: { components: { "apotheosis:gem": "apotheosis:the_nether/inferno", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610020", item: { components: { "apotheosis:gem": "apotheosis:twilight/forest", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+		{ id: "7A00000000610021", item: { components: { "apotheosis:gem": "apotheosis:twilight/queen", "apotheosis:purity": "flawed" }, count: 1, id: "apotheosis:gem" }, weight: 0.2f }
+	]
+	title: "Baú de masmorra"
+}

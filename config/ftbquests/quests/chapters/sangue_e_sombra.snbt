@@ -43,11 +43,11 @@
 				{
 					id: "4B00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B00000003001002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 2, id: "neovitae:rune_blank" }
 					type: "item"
 				}
 			]
@@ -79,11 +79,11 @@
 				{
 					id: "4B00000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B00000003002002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
+					item: { count: 3, id: "neovitae:rune_blank" }
 					type: "item"
 				}
 			]
@@ -118,11 +118,11 @@
 				{
 					id: "4B00000003003001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "4B00000003003002"
-					item: { count: 32, id: "minecraft:bread" }
+					item: { count: 4, id: "neovitae:rune_blank" }
 					type: "item"
 				}
 			]
@@ -152,11 +152,11 @@
 				{
 					id: "4B00000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B00000003004002"
-					item: { count: 32, id: "minecraft:deepslate" }
+					item: { count: 8, id: "neovitae:tabula_rasa" }
 					type: "item"
 				}
 			]
@@ -187,17 +187,17 @@
 				{
 					id: "4B00000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B00000003005002"
-					item: { count: 2, id: "minecraft:redstone_block" }
+					item: { count: 8, id: "neovitae:rune_blank" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B00000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631533568L
 					type: "random"
 				}
 			]
@@ -235,11 +235,11 @@
 				{
 					id: "4B00000003006001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B00000003006002"
-					item: { count: 16, id: "minecraft:sugar" }
+					item: { count: 4, id: "neovitae:rune_capacity" }
 					type: "item"
 				}
 			]
@@ -276,11 +276,11 @@
 				{
 					id: "4B00000003007001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B00000003007002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 3, id: "neovitae:rune_capacity" }
 					type: "item"
 				}
 			]
@@ -308,11 +308,11 @@
 				{
 					id: "4B00000003008001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B00000003008002"
-					item: { count: 16, id: "minecraft:obsidian" }
+					item: { count: 2, id: "neovitae:rune_dislocation" }
 					type: "item"
 				}
 			]
@@ -343,17 +343,17 @@
 				{
 					id: "4B00000003009001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4B00000003009002"
-					item: { count: 1, id: "minecraft:gold_block" }
+					item: { count: 4, id: "neovitae:tabula_vitae" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B00000003009003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631533568L
 					type: "random"
 				}
 			]
@@ -386,11 +386,11 @@
 				{
 					id: "4B0000000300A001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B0000000300A002"
-					item: { count: 16, id: "minecraft:redstone" }
+					item: { count: 6, id: "neovitae:tabula_vitae" }
 					type: "item"
 				}
 			]
@@ -420,11 +420,11 @@
 				{
 					id: "4B0000000300B001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B0000000300B002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 1, id: "neovitae:air_scribe_tool" }
 					type: "item"
 				}
 			]
@@ -452,11 +452,11 @@
 				{
 					id: "4B0000000300C001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B0000000300C002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 8, id: "neovitae:tabula_robur" }
 					type: "item"
 				}
 			]
@@ -488,11 +488,11 @@
 				{
 					id: "4B0000000300D001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B0000000300D002"
-					item: { count: 1, id: "minecraft:sponge" }
+					item: { count: 1, id: "neovitae:sigil_lava" }
 					type: "item"
 				}
 			]
@@ -523,11 +523,11 @@
 				{
 					id: "4B0000000300E001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B0000000300E002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 16, id: "neovitae:throwing_dagger" }
 					type: "item"
 				}
 			]
@@ -562,11 +562,11 @@
 				{
 					id: "4B0000000300F001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B0000000300F002"
-					item: { count: 1, id: "minecraft:iron_block" }
+					item: { count: 8, id: "neovitae:raw_spiritus" }
 					type: "item"
 				}
 			]
@@ -596,11 +596,11 @@
 				{
 					id: "4B00000003010001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B00000003010002"
-					item: { count: 2, id: "minecraft:lapis_block" }
+					item: { count: 1, id: "neovitae:spiritus_gem_lesser" }
 					type: "item"
 				}
 			]
@@ -630,17 +630,17 @@
 				{
 					id: "4B00000003011001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4B00000003011002"
-					item: { count: 8, id: "minecraft:experience_bottle" }
+					item: { count: 1, id: "neovitae:spiritus_gem_lesser" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B00000003011003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631533568L
 					type: "random"
 				}
 			]
@@ -669,11 +669,11 @@
 				{
 					id: "4B00000003012001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4B00000003012002"
-					item: { count: 32, id: "minecraft:obsidian" }
+					item: { count: 8, id: "neovitae:ritual_stone" }
 					type: "item"
 				}
 			]
@@ -708,11 +708,11 @@
 				{
 					id: "4B00000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4B00000003013002"
-					item: { count: 1, id: "minecraft:lava_bucket" }
+					item: { count: 8, id: "neovitae:ritual_stone" }
 					type: "item"
 				}
 			]
@@ -742,11 +742,11 @@
 				{
 					id: "4B00000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4B00000003014002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 12, id: "neovitae:ritual_stone" }
 					type: "item"
 				}
 			]
@@ -781,17 +781,17 @@
 				{
 					id: "4B00000003015001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4B00000003015002"
-					item: { count: 2, id: "tensura:medium_quality_magic_crystal" }
+					item: { count: 1, id: "neovitae:activation_crystal_weak" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B00000003015003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631599104L
 					type: "random"
 				}
 			]
@@ -826,11 +826,11 @@
 				{
 					id: "4B00000003016001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B00000003016002"
-					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					item: { count: 8, id: "evilcraft:dark_gem" }
 					type: "item"
 				}
 			]
@@ -865,11 +865,11 @@
 				{
 					id: "4B00000003017001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B00000003017002"
-					item: { count: 4, id: "minecraft:book" }
+					item: { count: 12, id: "evilcraft:hardened_blood_shard" }
 					type: "item"
 				}
 			]
@@ -903,11 +903,11 @@
 				{
 					id: "4B00000003018001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B00000003018002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 12, id: "evilcraft:dark_gem" }
 					type: "item"
 				}
 			]
@@ -935,11 +935,11 @@
 				{
 					id: "4B00000003019001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4B00000003019002"
-					item: { count: 16, id: "minecraft:glass" }
+					item: { count: 12, id: "evilcraft:dark_gem" }
 					type: "item"
 				}
 			]
@@ -970,11 +970,11 @@
 				{
 					id: "4B0000000301A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B0000000301A002"
-					item: { count: 4, id: "evilcraft:dark_gem" }
+					item: { count: 1, id: "evilcraft:blood_infusion_core" }
 					type: "item"
 				}
 			]
@@ -1004,11 +1004,11 @@
 				{
 					id: "4B0000000301B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B0000000301B002"
-					item: { count: 1, id: "minecraft:flint_and_steel" }
+					item: { count: 16, id: "evilcraft:hardened_blood_shard" }
 					type: "item"
 				}
 			]
@@ -1039,17 +1039,17 @@
 				{
 					id: "4B0000000301C001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4B0000000301C002"
-					item: { count: 8, id: "evilcraft:dark_gem" }
+					item: { count: 3, id: "evilcraft:dark_power_gem" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B0000000301C003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631664640L
 					type: "random"
 				}
 			]
@@ -1081,11 +1081,11 @@
 				{
 					id: "4B0000000301D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B0000000301D002"
-					item: { count: 32, id: "minecraft:bone_meal" }
+					item: { count: 3, id: "evilcraft:undead_sapling" }
 					type: "item"
 				}
 			]
@@ -1125,11 +1125,11 @@
 				{
 					id: "4B0000000301E001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4B0000000301E002"
-					item: { count: 2, id: "minecraft:hopper" }
+					item: { count: 3, id: "evilcraft:spiked_plate" }
 					type: "item"
 				}
 			]
@@ -1166,11 +1166,11 @@
 				{
 					id: "4B0000000301F001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4B0000000301F002"
-					item: { count: 4, id: "evilcraft:dark_gem_crushed" }
+					item: { count: 4, id: "evilcraft:vengeance_essence" }
 					type: "item"
 				}
 			]
@@ -1202,17 +1202,17 @@
 				{
 					id: "4B00000003020001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4B00000003020002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "evilcraft:garmonbozia" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4B00000003020003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631664640L
 					type: "random"
 				}
 			]

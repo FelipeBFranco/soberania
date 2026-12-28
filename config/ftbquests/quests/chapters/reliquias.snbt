@@ -41,11 +41,11 @@
 				{
 					id: "5200000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5200000003001002"
-					item: { count: 32, id: "minecraft:torch" }
+					item: { count: 4, id: "relics:relic_experience_bottle" }
 					type: "item"
 				}
 			]
@@ -80,18 +80,18 @@
 				{
 					id: "5200000003002001"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "5200000003002002"
-					item: { count: 4, id: "minecraft:chest" }
-					type: "item"
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
-					id: "5200000003002003"
-					table_id: 720575940379279601L
+					id: "5200000003002002"
+					table_id: 8791026472633696256L
 					type: "random"
+				}
+				{
+					id: "5200000003002003"
+					item: { count: 4, id: "relics:relic_experience_bottle" }
+					type: "item"
 				}
 			]
 			subtitle: "O baú também quer abrir você"
@@ -125,11 +125,11 @@
 				{
 					id: "5200000003003001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5200000003003002"
-					item: { count: 16, id: "minecraft:cooked_beef" }
+					item: { count: 6, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 			]
@@ -165,17 +165,17 @@
 				{
 					id: "5200000003004001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5200000003004002"
-					item: { count: 8, id: "minecraft:experience_bottle" }
+					item: { count: 8, id: "relics:relic_experience_bottle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633761792L
 					type: "random"
 				}
 			]
@@ -208,17 +208,17 @@
 				{
 					id: "5200000003005001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5200000003005002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 12, id: "relics:relic_experience_bottle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003005003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633761792L
 					type: "random"
 				}
 			]
@@ -247,17 +247,17 @@
 				{
 					id: "5200000003006001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5200000003006002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "bhc:red_heart" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003006003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633696256L
 					type: "random"
 				}
 			]
@@ -292,17 +292,17 @@
 				{
 					id: "5200000003007001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5200000003007002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 3, id: "bhc:yellow_heart" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003007003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633696256L
 					type: "random"
 				}
 			]
@@ -330,17 +330,17 @@
 				{
 					id: "5200000003008001"
 					type: "xp"
-					xp: 350
+					xp: 700
 				}
 				{
 					id: "5200000003008002"
-					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					item: { count: 2, id: "bhc:blue_heart" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003008003"
-					table_id: 720575940379279604L
+					table_id: 8791026472633761792L
 					type: "random"
 				}
 			]
@@ -376,11 +376,11 @@
 				{
 					id: "5200000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5200000003009002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 4, id: "reliquary:zombie_heart" }
 					type: "item"
 				}
 			]
@@ -422,11 +422,11 @@
 				{
 					id: "520000000300A001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "520000000300A002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "reliquary:infernal_claw" }
 					type: "item"
 				}
 			]
@@ -454,17 +454,17 @@
 				{
 					id: "520000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "520000000300B002"
-					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					item: { count: 4, id: "reliquary:slime_pearl" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "520000000300B003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633827328L
 					type: "random"
 				}
 			]
@@ -492,7 +492,7 @@
 				{
 					id: "520000000300C001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "520000000300C002"
@@ -502,7 +502,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "520000000300C003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633827328L
 					type: "random"
 				}
 			]
@@ -535,11 +535,11 @@
 				{
 					id: "520000000300D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "520000000300D002"
-					item: { count: 4, id: "minecraft:blaze_rod" }
+					item: { count: 6, id: "reliquary:interdiction_torch" }
 					type: "item"
 				}
 			]
@@ -568,17 +568,17 @@
 				{
 					id: "520000000300E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "520000000300E002"
-					item: { count: 16, id: "minecraft:glass_pane" }
+					item: { count: 2, id: "reliquary:angelheart_vial" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "520000000300E003"
-					table_id: 720575940379279601L
+					table_id: 8791026472633827328L
 					type: "random"
 				}
 			]
@@ -611,17 +611,17 @@
 				{
 					id: "520000000300F001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "520000000300F002"
-					item: { count: 32, id: "minecraft:gunpowder" }
+					item: { count: 16, id: "reliquary:magazines/neutral_magazine" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "520000000300F003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633827328L
 					type: "random"
 				}
 			]
@@ -651,17 +651,17 @@
 				{
 					id: "5200000003010001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "5200000003010002"
-					item: { count: 16, id: "minecraft:glowstone" }
+					item: { count: 6, id: "minecraft:gold_block" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5200000003010003"
-					table_id: 720575940379279602L
+					table_id: 8791026472633827328L
 					type: "random"
 				}
 			]

@@ -47,7 +47,12 @@ Em cada página, um quadro é um assunto. Dentro dele, siga as linhas de cima pa
 | Losango | opcional |
 
 Missões em losango ou com **(opcional)** no nome dão recompensa mas não trancam nada. As **【Marco】** dão recompensas maiores,
-inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade (comum, extra ou, com sorte, única).
+inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade comum ou extra ou, com sorte, um Grimório do Destino.
+
+- **Prêmios no assunto:** cada missão paga com coisas do mod dela, e a experiência dobrou. Nos marcos, o prêmio é sorteado; alguns você escolhe.
+- **Grimório do Destino:** segure o botão direito e ele sorteia uma habilidade **única** que você ainda não tem. Vinte missões dão um, da Era I à
+  Era IV, uma vez por pessoa em cada. Já tinha resgatado alguma? O Grimório dela aparece aberto na missão.
+- **Lavoura mística:** capítulo novo, com semente sorteada do Mystical Agriculture em quase toda missão.
 
 Algumas receitas foram alteradas para os pilares dependerem uns dos outros (ex.: a Prensa Mecânica leva um Cristal
 Mágico). O tooltip avisa: *"Soberania: receita alterada"*. Na dúvida, o **EMI** (lista de itens à direita) mostra a
@@ -93,7 +98,7 @@ O **Tomo dos Guias** que vem junto reúne os manuais de mais de quarenta mods. C
 
 O pack já vem com as teclas organizadas para um mod não atrapalhar o outro. Dá para mudar tudo em Opções → Controles.
 As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum mod usa **Ctrl** (correr) ou **Shift**
-(agachar) junto delas.
+(agachar) junto delas. A exceção é **Shift + V**, o Passo de cristal, que só vale com a armadura de Velarita ou de Soberânio.
 
 | Tecla | O quê |
 |---|---|
@@ -138,7 +143,10 @@ Controles → Teclas → **Redefinir teclas**. Isso apaga os ajustes que você f
 - **Ferramenta quebrou:** outra igual sai do inventário e vai para a sua mão. Sem igual, vem uma do mesmo tipo.
 - **Veio e árvore inteiros:** segure a **crase** e quebre um bloco.
 - **Colheita:** clique com o botão direito na planta madura para colher sem arrancar.
-- **Morreu:** os itens ficam num túmulo, no lugar da morte.
+- **Morreu:** os itens ficam numa tumba trancada, que só você abre, no lugar da morte. Você renasce com a **Chave do Túmulo**: na mão, ela mostra onde a tumba está. Junte a chave com uma **Pérola de Ender** (na bancada, ou clicando com o botão direito com a pérola sobre a chave no inventário) e segure o botão direito para se teleportar até lá, mesmo de outra dimensão. Para pegar tudo de volta, clique na tumba com o botão direito ou fique agachado em cima dela.
+  A tumba não some com o tempo. O que a morte leva é metade da experiência.
+- **Porta dupla:** um clique abre as duas folhas, no mundo inteiro.
+- **Baús do mundo:** carne podre, semente comum, muda comum e outros lixos deram lugar a itens do tema do lugar. Quanto mais difícil o lugar, melhor o baú.
 - **Ímã:** com um ímã no inventário, os itens do chão vêm até você; **;** (**Ç** no teclado brasileiro) liga e desliga.
 - **Dragão domado** não quebra blocos. O selvagem quebra.
 
@@ -180,7 +188,7 @@ nem quebrar.
   opcionais. Volte a ele para entregar cada uma.
 - **Otto Rendel** e **Lúcio Arcano**, na sala do trono: o conselheiro engenheiro e o mago da corte. Um explica por onde começar com
   máquinas; o outro, com magia e com o despertar.
-- **General Valka Ferraz**, no caminho do castelo: cuida da muralha e dos portões, e vende flechas, escudo e armadura de ferro.
+- **General Valka Ferraz**, no caminho do castelo: cuida da muralha e dos portões, e vende armas, munição e armaduras.
 - **Guarda Imperial**, na escadaria, no portal, na sala do trono e nos portões da muralha: carrega o **Fuzil Arcano**, que não atira, não tem
   receita e não está à venda. Clique num guarda para saber onde fica o Imperador.
 - **Barreira do Reino**, em volta de toda a Capital: criatura maligna que encosta nela brilha em roxo e se desfaz, sem deixar item nem
@@ -190,8 +198,15 @@ nem quebrar.
   e como ponto no seu minimapa. Se ele não achar nada por perto, não cobra.
 - **Cambista**, na praça: troca moedas. **10 bronzes = 1 prata, 25 pratas = 1 ouro, 10 ouros = 1 estelar.** Para juntar
   moedas pequenas numa grande, ele fica com uma a mais. Desfazer é de graça.
-- **Ferreiro, padeiro, alquimista e taverneira** vendem o básico do ofício. Eles não compram: moeda vem de missão,
-  contrato e aventura.
+- **Lojas:** Bruna (metais e ferramentas), Otto (máquinas), Lúcio (livros, cajados e anéis), Zuleica (poções), Valka (armas), Seu Anselmo e Dona
+  Firmina (comida). A tela tem busca, mostra o estoque do dia e dá o troco sozinha.
+- **Feira**, ao sul da praça: na ala oeste você compra, na leste você vende. Flores, bichos, mochilas e relíquias ficam nas bancas da praça.
+- **Vender:** Zeferino compra colheita e comida; Dagmar Filão, minérios e metais; Tomé Cavaco, madeira e pedra; Rurik Presa, espólios de monstro;
+  Professora Selene, curiosidades de outros mundos. O preço de cada item cai conforme você vende (100, 70 e 40 por cento). Esmeralda, ninguém compra.
+- **Limite do dia:** cada comprador tem uma bolsa por jogador: 160, 200, 80, 200 e 300 bronzes, nessa ordem. São **940 bronzes por dia do jogo**. Dormir vira o dia.
+- **Letreiros de luz** mostram o nome de cada prédio. Nas lojas, dourado vende a você; roxo compra de você.
+- **Painel de missões:** o serviço aceito (Imperador, nações, guilda ou anões) fica na lateral esquerda da tela, com o quanto falta. Em Controles há uma
+  tecla para esconder, que vem sem marcação.
 - **Perdeu-se?** `/soberania capital onde` diz a posição da cidade.
 
 **A sua colônia** precisa ficar a pelo menos 250 blocos do ponto onde se nasce. Conte uns 300 a partir da praça.
@@ -245,6 +260,40 @@ Elas casam, brigam, enriquecem e trocam de governante, você participando ou nã
 - **Trabalho:** emissários e guardas de posto pagam, na moeda deles, por caçar o que assombra as estradas. Um trabalho por
   jogador, com cinco dias de prazo. O que um amigo caçar a até 32 blocos de você também conta.
 - **O tempo da sua colônia só corre com ela acordada.** Ninguém ataca quem está fora do jogo.
+
+## Masmorras e chefes
+
+- **O Castelo Perdido:** colossal e raro.
+- **Torre de Babel:** uma espiral de 30 andares.
+- **Sete Mares:** cinco navios enormes no oceano.
+- **Covis com chefe:** verme do deserto, yeti, dragão infernal, kraken e, no Nether, o cavaleiro do submundo.
+- **Outros chefes:** Lich da Noite e Flor do Vazio no mundo normal, Manopla do Nether, Obsidilito no Fim.
+- Nas masmorras grandes, a criatura que sai de gerador tem mais vida e bate mais forte. Os chefes do Cataclysm também.
+- Lugar novo só aparece em terra que ninguém visitou ainda.
+
+## Metais do reino
+
+| Metal | Onde | Picareta que tira |
+|---|---|---|
+| **Stiflerita** | ardósia, no fundo do mundo | netherita |
+| **Velarita** | pedra do Nether | Stiflerita |
+| **Soberânio** | ilhas de fora do Fim | Velarita |
+
+Os veios aparecem também em mundo antigo. Na mesa de ferraria, um **Decreto Imperial**, a peça do nível anterior (netherita, no primeiro) e um
+lingote fazem a peça nova. Nada disso se gasta, e cada nível soma os poderes do anterior.
+
+- **Armadura** (as quatro peças):
+  - **Stiflerita:** imune a fogo e lava, não é empurrado, quem bate de perto pega fogo. *Caldeira:* 10 segundos de força e velocidade. *Pistões:* atropela
+    correndo, e a queda vira onda de choque.
+  - **Velarita:** respira na água e vê no escuro. *Ressonância:* 10 segundos de magia mais forte por metade do custo e cristais que atiram. *Escudo de
+    cristal:* segura um golpe a cada 20 segundos. *Passo de cristal* (**Shift + V**): teleporte curto.
+  - **Soberânio:** voo, e amigos por perto mais fortes. *Coroação:* 15 segundos de dano e resistência, e inimigos comuns se ajoelham. *Decreto Eterno:* a
+    cada 10 minutos, um golpe fatal vira metade da vida.
+- **Ferramentas:** Stiflerita funde o minério e acelera sem parar; Velarita quebra 3 por 3, puxa o que cai e mostra minério igual por perto; Soberânio
+  quebra 5 por 5 e dobra a experiência. Agache e clique com o direito para trocar o modo.
+- **Espadas:** o quarto golpe é especial: esmaga e arremessa (Stiflerita), prende (Velarita) ou chama uma espada de luz do céu (Soberânio).
+- **Paxel:** picareta, machado e pá do mesmo metal, mais um lingote. Os encantamentos vão junto.
+- **Cetro da Coroa:** as cinco ferramentas de Soberânio numa só.
 
 ## Dragões
 
@@ -320,8 +369,16 @@ Quem tem a única **Adaptabilidade** carrega uma **roda do dharma** sobre a cabe
 separado: a cada golpe repetido a roda gira, o próximo machuca 25% menos e parte da vida volta. No quarto giro, aquele ataque não
 fere mais e você recupera 30% da vida. Lava, fogo, afogamento, frio e veneno não matam antes de a roda terminar, e ela gira em dobro
 quando você está com menos de metade da vida. Quedas grandes e explosões ainda matam de uma vez. Contra quem resiste aos seus
-golpes, cada giro fura mais 25% da defesa. Cabem 4 adaptações completas de cada lado, ou 6 com a habilidade dominada. Morrer
-apaga tudo, e um dia do jogo sem aquele ataque também.
+golpes, cada giro fura mais 25% da defesa. O que ela aprendeu
+não tem prazo nem limite: só a morte apaga.
+
+- **O lugar também ensina:** adaptado, você nada mais rápido e respira na água, anda dentro da lava, pisa na neve fofa, passa pela teia e enxerga no
+  escuro. No vazio, voa por 30 segundos.
+- **Absorver:** cada espécie que você mata entrega, uma vez, 75% da vida, da magícula e da força, e 75% das habilidades. Com a habilidade dominada,
+  125% e todas as habilidades. Isso nem a morte tira. Únicas e magias nunca são tomadas.
+- **Ver a sua lista:** `/soberania adaptabilidade`.
+
+**Aprender habilidade não gasta nada:** nem magículas, nem aura, nem energia da alma. Usar continua custando, e algumas ainda pedem um mínimo.
 
 ## Domador das Sombras
 
@@ -336,11 +393,12 @@ de qualquer mod. Da mesma criatura fica guardada a mais forte que caiu.
 - **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
 - **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
   Esse tempo só corre com você no jogo.
+- **Não atrapalham:** você, os amigos e as outras sombras passam por dentro delas, e dá para bater, minerar e pôr bloco através. Agache para mirar nelas.
 - As sombras não quebram blocos e não deixam itens nem experiência. Elas voltam sozinhas se você sair, morrer ou trocar de dimensão.
 
 ## Companheiros
 
-São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **Espeon**, **Umbreon** e **Litten** só querem companhia; e o
+São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **Espeon**, **Umbreon** e **Litten** andam ao seu lado; e o
 **Okami** é um chefe do Aether que vira guardião de quem o vence.
 
 | Companheiro | Come | Aceita | O que tem de seu |
@@ -357,6 +415,10 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 - **Montar:** ponha uma sela num adulto. A tesoura tira a sela, e corante pinta a coleira. Segure o pulo para saltar.
 - **Okami:** não nasce solto e não aceita osso. Ele fica num templo no Aether, acorda no altar e luta em quatro fases, difíceis de verdade: cada golpe tira uma parte da vida que armadura nenhuma segura. Só quem o vence pode domesticá-lo. Não solta itens, só a Brasa do Sol de cada um, e dá o dobro da experiência do Ender Dragon. Domado, não tem filhotes.
   Domado, atira espadas de luz em quem ataca você e abre um escudo no golpe. Ele poupa você, os seus bichos e o seu time, e não protege sentado.
+- **Na luta:** domados, todos ficam bem mais fortes, defendem você e atacam quem você ataca. Cada um tem um golpe próprio. Sentados, não lutam.
+- **Desmaiam, não morrem:** sem forças, o companheiro cai por 2 minutos e se levanta sozinho. Só o vazio, ou o dono batendo agachado, pode matá-lo.
+- **Crescem com EP:** cada vez que o EP dele dobra, vida e dano sobem 10%, até o dobro da força de quando foi domado.
+- **Aparecem no mundo normal:** a cada 15 a 30 minutos explorando a superfície do bioma certo, um aparece por perto e chama uma vez. O Okami, só no Aether.
 - **Onde encontrar cada um:** no Livro da Soberania, em **Companheiros → Onde encontrar**.
 
 Os modelos de seis deles vêm do [Cobblemon](https://cobblemon.com), do Cobblemon Team, com licença de uso não comercial. Os créditos completos

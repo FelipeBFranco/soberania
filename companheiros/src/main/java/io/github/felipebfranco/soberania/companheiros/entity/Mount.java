@@ -159,7 +159,7 @@ public class Mount extends Companion implements PlayerRideableJumping {
 
     @Override
     public boolean canJump() {
-        return isSaddled();
+        return isSaddled() && !isFainted();
     }
 
     @Override

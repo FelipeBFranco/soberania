@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "functionalstorage:oak_1"
+	}
+	id: "7A00000000030000"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ id: "7A00000000030001", item: { count: 1, id: "functionalstorage:gold_upgrade" }, weight: 10.0f }
+		{ id: "7A00000000030002", item: { count: 1, id: "functionalstorage:diamond_upgrade" }, weight: 7.0f }
+		{ id: "7A00000000030003", item: { count: 1, id: "functionalstorage:netherite_upgrade" }, weight: 3.0f }
+		{ id: "7A00000000030004", item: { count: 2, id: "functionalstorage:controller_extension" }, weight: 6.0f }
+		{ id: "7A00000000030005", item: { count: 1, id: "functionalstorage:puller_upgrade" }, weight: 7.0f }
+		{ id: "7A00000000030006", item: { count: 1, id: "functionalstorage:pusher_upgrade" }, weight: 7.0f }
+		{ id: "7A00000000030007", item: { count: 1, id: "functionalstorage:collector_upgrade" }, weight: 6.0f }
+		{ id: "7A00000000030008", item: { count: 2, id: "functionalstorage:void_upgrade" }, weight: 6.0f }
+		{ id: "7A00000000030009", item: { count: 1, id: "functionalstorage:compacting_drawer" }, weight: 5.0f }
+		{ id: "7A0000000003000A", item: { count: 1, id: "functionalstorage:armory_cabinet" }, weight: 4.0f }
+		{ id: "7A0000000003000B", item: { count: 1, id: "functionalstorage:ender_drawer" }, weight: 3.0f }
+	]
+	title: "Peças de gaveteiro"
+}

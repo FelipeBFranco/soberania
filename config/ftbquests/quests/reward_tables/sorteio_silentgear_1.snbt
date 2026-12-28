@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "silentgear:blueprint_paper"
+	}
+	id: "7A00000000230000"
+	loot_size: 1
+	order_index: 44
+	rewards: [
+		{ id: "7A00000000230001", item: { count: 8, id: "silentgear:crimson_iron_ingot" }, weight: 10.0f }
+		{ id: "7A00000000230002", item: { count: 6, id: "silentgear:azure_silver_ingot" }, weight: 8.0f }
+		{ id: "7A00000000230003", item: { count: 3, id: "silentgear:crimson_steel_ingot" }, weight: 6.0f }
+		{ id: "7A00000000230004", item: { count: 3, id: "silentgear:azure_electrum_ingot" }, weight: 5.0f }
+		{ id: "7A00000000230005", item: { count: 1, id: "silentgear:tyrian_steel_ingot" }, weight: 3.0f }
+		{ id: "7A00000000230006", item: { count: 8, id: "silentgear:blaze_gold_ingot" }, weight: 7.0f }
+		{ id: "7A00000000230007", item: { count: 1, id: "silentgear:sturdy_repair_kit" }, weight: 4.0f }
+		{ id: "7A00000000230008", item: { count: 1, id: "silentgear:spoon_upgrade" }, weight: 3.0f }
+		{ id: "7A00000000230009", item: { count: 1, id: "silentgear:magnetic_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000023000A", item: { count: 1, id: "silentgear:red_card_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000023000B", item: { count: 1, id: "silentgear:wide_plate_upgrade" }, weight: 3.0f }
+		{ id: "7A0000000023000C", item: { count: 1, id: "silentgear:mod_kit" }, weight: 4.0f }
+		{ id: "7A0000000023000D", item: { count: 2, id: "silentgear:bort" }, weight: 5.0f }
+		{ id: "7A0000000023000E", item: { count: 6, id: "silentgear:fine_silk" }, weight: 4.0f }
+	]
+	title: "Material de ferreiro"
+}

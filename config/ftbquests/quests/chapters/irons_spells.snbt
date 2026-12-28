@@ -43,11 +43,11 @@
 				{
 					id: "4900000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4900000003001002"
-					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 6, id: "irons_spellbooks:common_ink" }
 					type: "item"
 				}
 			]
@@ -77,12 +77,13 @@
 				{
 					id: "4900000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4900000003002002"
-					item: { count: 16, id: "minecraft:paper" }
-					type: "item"
+					table_id: 8791026472630550528L
+					type: "random"
 				}
 			]
 			subtitle: "Onde o papel vira hábito"
@@ -111,11 +112,11 @@
 				{
 					id: "4900000003003001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4900000003003002"
-					item: { count: 4, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 16, id: "irons_spellbooks:arcane_essence" }
 					type: "item"
 				}
 			]
@@ -150,11 +151,11 @@
 				{
 					id: "4900000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4900000003004002"
-					item: { count: 4, id: "minecraft:amethyst_shard" }
+					item: { count: 3, id: "irons_spellbooks:uncommon_ink" }
 					type: "item"
 				}
 			]
@@ -184,11 +185,11 @@
 				{
 					id: "4900000003005001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4900000003005002"
-					item: { count: 8, id: "minecraft:leather" }
+					item: { count: 24, id: "irons_spellbooks:arcane_essence" }
 					type: "item"
 				}
 			]
@@ -233,12 +234,13 @@
 				{
 					id: "4900000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4900000003006002"
-					item: { count: 8, id: "minecraft:chain" }
-					type: "item"
+					table_id: 8791026472630550528L
+					type: "random"
 				}
 			]
 			subtitle: "As correntes são para o leitor"
@@ -270,17 +272,17 @@
 				{
 					id: "4900000003007001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4900000003007002"
-					item: { count: 2, id: "minecraft:golden_apple" }
+					item: { count: 2, id: "irons_spellbooks:fire_rune" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4900000003007003"
-					table_id: 720575940379279601L
+					table_id: 8791026472630616064L
 					type: "random"
 				}
 			]
@@ -310,11 +312,11 @@
 				{
 					id: "4900000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4900000003008002"
-					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 4, id: "irons_spellbooks:magic_cloth" }
 					type: "item"
 				}
 			]
@@ -344,11 +346,11 @@
 				{
 					id: "4900000003009001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4900000003009002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "irons_spellbooks:rare_ink" }
 					type: "item"
 				}
 			]
@@ -379,17 +381,18 @@
 				{
 					id: "490000000300A001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "490000000300A002"
-					item: { count: 2, id: "irons_spellbooks:divine_pearl" }
+					item: { count: 4, id: "irons_spellbooks:blank_rune" }
 					type: "item"
 				}
 				{
+					exclude_from_claim_all: true
 					id: "490000000300A003"
-					item: { count: 16, id: "minecraft:paper" }
-					type: "item"
+					table_id: 8791026472630812672L
+					type: "choice"
 				}
 			]
 			shape: "hexagon"
@@ -420,11 +423,11 @@
 				{
 					id: "490000000300B001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "490000000300B002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
+					item: { count: 4, id: "irons_spellbooks:cinder_essence" }
 					type: "item"
 				}
 			]
@@ -455,11 +458,11 @@
 				{
 					id: "490000000300C001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "490000000300C002"
-					item: { count: 8, id: "minecraft:glass_bottle" }
+					item: { count: 4, id: "irons_spellbooks:greater_healing_potion" }
 					type: "item"
 				}
 			]
@@ -494,17 +497,17 @@
 				{
 					id: "490000000300D001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "490000000300D002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 2, id: "irons_spellbooks:epic_ink" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "490000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472630681600L
 					type: "random"
 				}
 			]
@@ -535,17 +538,17 @@
 				{
 					id: "490000000300E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "490000000300E002"
-					item: { count: 8, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 4, id: "irons_spellbooks:arcane_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "490000000300E003"
-					table_id: 720575940379279601L
+					table_id: 8791026472630681600L
 					type: "random"
 				}
 			]
@@ -581,12 +584,13 @@
 				{
 					id: "490000000300F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "490000000300F002"
-					item: { count: 1, id: "irons_spellbooks:shriving_stone" }
-					type: "item"
+					table_id: 8791026472630812672L
+					type: "choice"
 				}
 			]
 			subtitle: "E a túnica, e o chapéu"
@@ -614,11 +618,11 @@
 				{
 					id: "4900000003010001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4900000003010002"
-					item: { count: 64, id: "minecraft:torch" }
+					item: { count: 3, id: "irons_spellbooks:mithril_scrap" }
 					type: "item"
 				}
 			]
@@ -648,17 +652,17 @@
 				{
 					id: "4900000003011001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4900000003011002"
-					item: { count: 16, id: "irons_spellbooks:arcane_essence" }
+					item: { count: 1, id: "irons_spellbooks:legendary_ink" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4900000003011003"
-					table_id: 720575940379279602L
+					table_id: 8791026472630681600L
 					type: "random"
 				}
 			]
@@ -689,12 +693,13 @@
 				{
 					id: "4900000003012001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4900000003012002"
-					item: { count: 4, id: "minecraft:gold_ingot" }
-					type: "item"
+					table_id: 8791026472630878208L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -729,11 +734,11 @@
 				{
 					id: "4900000003013001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4900000003013002"
-					item: { count: 8, id: "minecraft:lantern" }
+					item: { count: 6, id: "irons_spellbooks:greater_healing_potion" }
 					type: "item"
 				}
 			]
@@ -773,17 +778,17 @@
 				{
 					id: "4900000003014001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "4900000003014002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 1, id: "irons_spellbooks:legendary_ink" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4900000003014003"
-					table_id: 720575940379279604L
+					table_id: 8791026472630747136L
 					type: "random"
 				}
 			]
@@ -821,18 +826,23 @@
 				{
 					id: "4900000003015001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "4900000003015002"
-					item: { count: 2, id: "minecraft:netherite_scrap" }
+					item: { count: 2, id: "irons_spellbooks:upgrade_orb" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4900000003015003"
-					table_id: 720575940379279604L
+					table_id: 8791026472630747136L
 					type: "random"
+				}
+				{
+					id: "4900000003015004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "gear"

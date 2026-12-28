@@ -1,0 +1,25 @@
+{
+	icon: {
+		id: "mysticalagriculture:prosperity_shard"
+	}
+	id: "7A00000000730000"
+	loot_size: 1
+	order_index: 124
+	rewards: [
+		{ id: "7A00000000730001", item: { count: 32, id: "mysticalagriculture:prosperity_shard" }, weight: 9.0f }
+		{ id: "7A00000000730002", item: { count: 12, id: "mysticalagriculture:prosperity_ingot" }, weight: 7.0f }
+		{ id: "7A00000000730003", item: { count: 64, id: "mysticalagriculture:inferium_essence" }, weight: 9.0f }
+		{ id: "7A00000000730004", item: { count: 1, id: "mysticalagriculture:soulium_dagger" }, weight: 4.0f }
+		{ id: "7A00000000730005", item: { count: 32, id: "mysticalagriculture:prudentium_essence" }, weight: 7.0f }
+		{ id: "7A00000000730006", item: { count: 16, id: "mysticalagriculture:tertium_essence" }, weight: 6.0f }
+		{ id: "7A00000000730007", item: { count: 8, id: "mysticalagriculture:imperium_essence" }, weight: 4.0f }
+		{ id: "7A00000000730008", item: { count: 3, id: "mysticalagriculture:supremium_essence" }, weight: 2.0f }
+		{ id: "7A00000000730009", item: { count: 4, id: "mysticalagriculture:mystical_fertilizer" }, weight: 6.0f }
+		{ id: "7A0000000073000A", item: { count: 6, id: "mysticalagriculture:soul_jar" }, weight: 5.0f }
+		{ id: "7A0000000073000B", item: { count: 6, id: "mysticalagriculture:inferium_growth_accelerator" }, weight: 6.0f }
+		{ id: "7A0000000073000C", item: { count: 16, id: "mysticalagriculture:experience_droplet" }, weight: 5.0f }
+		{ id: "7A0000000073000D", item: { count: 6, id: "mysticalagriculture:prosperity_gemstone" }, weight: 4.0f }
+		{ id: "7A0000000073000E", item: { count: 1, id: "mysticalagriculture:master_infusion_crystal" }, weight: 1.0f }
+	]
+	title: "Bolsa do agricultor"
+}

@@ -1,0 +1,20 @@
+{
+	icon: {
+		id: "undergarden:cloggrum_ingot"
+	}
+	id: "7A000000005A0000"
+	loot_size: 1
+	order_index: 99
+	rewards: [
+		{ id: "7A000000005A0001", item: { count: 16, id: "undergarden:cloggrum_ingot" }, weight: 10.0f }
+		{ id: "7A000000005A0002", item: { count: 10, id: "undergarden:froststeel_ingot" }, weight: 8.0f }
+		{ id: "7A000000005A0003", item: { count: 12, id: "undergarden:utheric_shard" }, weight: 7.0f }
+		{ id: "7A000000005A0004", item: { count: 10, id: "undergarden:regalium_crystal" }, weight: 7.0f }
+		{ id: "7A000000005A0005", item: { count: 4, id: "undergarden:utherium_crystal" }, weight: 5.0f }
+		{ id: "7A000000005A0006", item: { count: 12, id: "undergarden:gloomgourd_pie" }, weight: 4.0f }
+		{ id: "7A000000005A0007", item: { count: 12, id: "undergarden:blisterbomb" }, weight: 4.0f }
+		{ id: "7A000000005A0008", item: { count: 2, id: "undergarden:rogdorium" }, weight: 3.0f }
+		{ id: "7A000000005A0009", item: { count: 16, id: "undergarden:goo_ball" }, weight: 3.0f }
+	]
+	title: "Saco do Undergarden"
+}

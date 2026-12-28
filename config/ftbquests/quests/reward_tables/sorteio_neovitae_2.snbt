@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "neovitae:blood_orb_magician"
+	}
+	id: "7A00000000430000"
+	loot_size: 1
+	order_index: 76
+	rewards: [
+		{ id: "7A00000000430001", item: { count: 8, id: "neovitae:tabula_vitae" }, weight: 9.0f }
+		{ id: "7A00000000430002", item: { count: 16, id: "neovitae:ritual_stone" }, weight: 7.0f }
+		{ id: "7A00000000430003", item: { count: 2, id: "neovitae:rune_acceleration" }, weight: 5.0f }
+		{ id: "7A00000000430004", item: { count: 2, id: "neovitae:rune_capacity_augmented" }, weight: 6.0f }
+		{ id: "7A00000000430005", item: { count: 2, id: "neovitae:rune_efficiency" }, weight: 5.0f }
+		{ id: "7A00000000430006", item: { count: 1, id: "neovitae:rune_orb" }, weight: 4.0f }
+		{ id: "7A00000000430007", item: { count: 1, id: "neovitae:rune_2_speed" }, weight: 3.0f }
+		{ id: "7A00000000430008", item: { count: 2, id: "neovitae:blood_pearl" }, weight: 4.0f }
+		{ id: "7A00000000430009", item: { count: 1, id: "neovitae:sigil_fast_miner" }, weight: 4.0f }
+		{ id: "7A0000000043000A", item: { count: 1, id: "neovitae:sigil_magnetism" }, weight: 4.0f }
+		{ id: "7A0000000043000B", item: { count: 1, id: "neovitae:spiritus_gem_common" }, weight: 4.0f }
+		{ id: "7A0000000043000C", item: { count: 1, id: "neovitae:activation_crystal_weak" }, weight: 2.0f }
+	]
+	title: "Bandeja do senhor de sangue"
+}

@@ -1,0 +1,39 @@
+{
+ "category": "capital",
+ "name": "livro.soberania.capital.feira.nome",
+ "description": "livro.soberania.capital.feira.desc",
+ "icon": {
+  "item": "minecraft:hay_block"
+ },
+ "x": -3,
+ "y": 0,
+ "background_u_index": 0,
+ "background_v_index": 1,
+ "sort_number": 5,
+ "hide_while_locked": false,
+ "pages": [
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.feira.0.title",
+   "text": "livro.soberania.capital.feira.0.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.feira.1.title",
+   "text": "livro.soberania.capital.feira.1.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.capital.feira.2.title",
+   "text": "livro.soberania.capital.feira.2.text"
+  }
+ ],
+ "parents": [
+  {
+   "entry": "capital/capital",
+   "draw_arrow": true,
+   "line_enabled": true,
+   "line_reversed": false
+  }
+ ]
+}

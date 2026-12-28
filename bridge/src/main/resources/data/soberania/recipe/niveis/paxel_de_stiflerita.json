@@ -1,0 +1,22 @@
+{
+  "type": "soberania:paxel",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "soberania:picareta_de_stiflerita"
+    },
+    {
+      "item": "soberania:machado_de_stiflerita"
+    },
+    {
+      "item": "soberania:pa_de_stiflerita"
+    },
+    {
+      "tag": "c:ingots/stiflerita"
+    }
+  ],
+  "result": {
+    "id": "soberania:paxel_de_stiflerita",
+    "count": 1
+  }
+}

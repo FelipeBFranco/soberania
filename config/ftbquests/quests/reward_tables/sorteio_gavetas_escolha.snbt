@@ -1,0 +1,15 @@
+{
+	icon: {
+		id: "functionalstorage:linking_tool"
+	}
+	id: "7A00000000040000"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ id: "7A00000000040001", item: { count: 1, id: "functionalstorage:diamond_upgrade" }, weight: 1.0f }
+		{ id: "7A00000000040002", item: { count: 1, id: "functionalstorage:compacting_drawer" }, weight: 1.0f }
+		{ id: "7A00000000040003", item: { count: 1, id: "functionalstorage:armory_cabinet" }, weight: 1.0f }
+		{ id: "7A00000000040004", item: { count: 2, id: "functionalstorage:collector_upgrade" }, weight: 1.0f }
+	]
+	title: "Escolha uma peça de gaveteiro"
+}

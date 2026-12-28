@@ -1,0 +1,17 @@
+{
+	icon: {
+		id: "bookofdragons:cave_roost_map"
+	}
+	id: "7A000000005F0000"
+	loot_size: 1
+	order_index: 104
+	rewards: [
+		{ id: "7A000000005F0001", item: { count: 1, id: "bookofdragons:barrens_roost_map" }, weight: 1.0f }
+		{ id: "7A000000005F0002", item: { count: 1, id: "bookofdragons:cave_roost_map" }, weight: 1.0f }
+		{ id: "7A000000005F0003", item: { count: 1, id: "bookofdragons:cliff_roost_map" }, weight: 1.0f }
+		{ id: "7A000000005F0004", item: { count: 1, id: "bookofdragons:glade_roost_map" }, weight: 1.0f }
+		{ id: "7A000000005F0005", item: { count: 1, id: "bookofdragons:strike_roost_map" }, weight: 1.0f }
+		{ id: "7A000000005F0006", item: { count: 1, id: "bookofdragons:wetland_roost_map" }, weight: 1.0f }
+	]
+	title: "Escolha o mapa de um ninho"
+}

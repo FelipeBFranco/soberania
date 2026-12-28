@@ -1,7 +1,10 @@
 package io.github.felipebfranco.soberania.bridge;
 
+import io.github.felipebfranco.soberania.bridge.tiers.ToolSettings;
 import io.github.felipebfranco.soberania.bridge.tiers.ArmorConfig;
 import net.neoforged.neoforge.common.ModConfigSpec;
+
+import java.util.List;
 
 /** {@code config/soberania_bridge-common.toml}. */
 public final class BridgeConfig {
@@ -10,6 +13,26 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue CAPITAL = BUILDER
         .comment("Ergue a capital no ponto de nascimento dos mundos novos. Mundos planos nunca a recebem.")
         .define("capital.erguer_em_mundos_novos", true);
+
+    public static final ModConfigSpec.BooleanValue DOOR_PAIRS = BUILDER
+        .comment("Duas portas lado a lado, com as dobradiças nas pontas, abrem e fecham juntas com um clique. Vale no mundo inteiro.")
+        .define("portas.abrem_em_par", true);
+
+    public static final ModConfigSpec.BooleanValue SIGNS = BUILDER
+        .comment("Só na tela de quem joga: os letreiros que flutuam na capital e dizem o que fica em cada lugar.")
+        .define("letreiros.ligados", true);
+
+    public static final ModConfigSpec.DoubleValue SIGNS_REACH = BUILDER
+        .comment("Só na tela de quem joga: multiplica a distância de onde os letreiros aparecem.")
+        .defineInRange("letreiros.distancia", 1.0, 0.25, 3);
+
+    public static final ModConfigSpec.DoubleValue SIGNS_SIZE = BUILDER
+        .comment("Só na tela de quem joga: multiplica o tamanho dos letreiros.")
+        .defineInRange("letreiros.tamanho", 1.0, 0.5, 2);
+
+    public static final ModConfigSpec.BooleanValue SIGNS_IN_PHOTOS = BUILDER
+        .comment("Só na tela de quem joga: os letreiros continuam na tela quando a interface é escondida com F1, para saírem na foto.")
+        .define("letreiros.aparecem_com_f1", false);
 
     public static final ModConfigSpec.BooleanValue BARRIER = BUILDER
         .comment("Barreira em volta da capital: criatura maligna que encosta nela é vaporizada, sem deixar nada. As listas são as tags de criatura soberania_bridge:barreira_vaporiza e soberania_bridge:barreira_ignora.")
@@ -30,6 +53,10 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue NATION_NEWS = BUILDER
         .comment("Conta no chat, uma vez por dia de jogo, o que aconteceu no mundo.")
         .define("nacoes.noticias_no_chat", true);
+
+    public static final ModConfigSpec.IntValue SHOP_PURSE = BUILDER
+        .comment("Quanto os compradores da capital pagam por dia a cada jogador, em porcentagem da bolsa de cada um. Com 100, os cinco juntos pagam até 940 bronzes. 50 é a metade, 200 o dobro, 0 ninguém compra.")
+        .defineInRange("lojas.bolsa_por_cento", 100, 0, 10000);
 
     public static final ModConfigSpec.BooleanValue ADAPTATION = BUILDER
         .comment("A Adaptabilidade aprende cada tipo de ataque: o mesmo golpe repetido gira a roda e machuca cada vez menos. Desligada, vale só a regra original do mod dela.")
@@ -55,6 +82,34 @@ public final class BridgeConfig {
         .comment("Só na tela de quem joga: mostra as sombras na borda direita da tela. Quando nada acontece, ela se recolhe.")
         .define("sombras.equipe_na_lateral", true);
 
+    public static final ModConfigSpec.BooleanValue SHADOW_FRIENDS_PASS = BUILDER
+        .comment("O portador e as sombras dele se atravessam sempre. Ligado, os amigos dele (time do FTB, time aliado e grupo da guilda) também atravessam as sombras.")
+        .define("sombras.amigos_atravessam", true);
+
+    /** Of the screen. */
+    public enum Side { ESQUERDA, DIREITA }
+
+    public static final ModConfigSpec.BooleanValue MISSION_HUD = BUILDER
+        .comment("Só na tela de quem joga: mostra as missões aceitas, quanto falta e com quem falar. Há uma tecla sem uso marcado para ligar e desligar, em Controles.")
+        .define("missoes.painel", true);
+
+    public static final ModConfigSpec.EnumValue<Side> MISSION_SIDE = BUILDER
+        .comment("Só na tela de quem joga: de que lado fica o painel das missões.")
+        .defineEnum("missoes.painel_lado", Side.ESQUERDA);
+
+    public static final ModConfigSpec.IntValue MISSION_DOWN = BUILDER
+        .comment("Só na tela de quem joga: desce o painel das missões, se outra coisa estiver no lugar dele.")
+        .defineInRange("missoes.painel_descer", 0, 0, 400);
+
+    public static final ModConfigSpec.BooleanValue MISSION_GUILD = BUILDER
+        .comment("O painel mostra também os contratos do quadro da guilda e as encomendas dos anões.")
+        .define("missoes.painel_com_guilda", true);
+
+    public static final ModConfigSpec.BooleanValue LEARN_FOR_FREE = BUILDER
+        .comment("Aprender habilidade não gasta magícula, aura nem energia da alma, nem a atual nem a máxima. Os requisitos e o custo de usar continuam.",
+            "Para voltar atrás: desligue aqui e rode /gamerule mpSkillCost 100 e /gamerule uniqueSECost true, que ficam salvos no mundo.")
+        .define("habilidades.aprender_sem_gastar", true);
+
     public static final ModConfigSpec.BooleanValue GUARDS_SPEAK = BUILDER
         .comment("De vez em quando um guarda imperial solta uma frase, acima da cabeça, só para quem está perto. Desligado, eles só falam quando alguém fala com eles.")
         .define("guardas.falam_sozinhos", true);
@@ -63,6 +118,63 @@ public final class BridgeConfig {
         .comment("Quantos segundos, em média, entre uma frase e outra. Fala um guarda por vez no servidor inteiro.")
         .defineInRange("guardas.pausa_em_segundos", 120, 20, 3600);
 
+    public static final ModConfigSpec.DoubleValue DUNGEON_HARD = BUILDER
+        .comment("Vida a mais das criaturas que saem dos geradores nas masmorras difíceis: 0.75 é 75% a mais, e o dano cresce a metade disso. A lista é a tag de estrutura soberania:masmorras/dificeis. 0 desliga.")
+        .defineInRange("masmorras.dificeis", 0.75, 0, 20);
+
+    public static final ModConfigSpec.DoubleValue DUNGEON_COLOSSAL = BUILDER
+        .comment("O mesmo para as masmorras colossais, da tag soberania:masmorras/colossais.")
+        .defineInRange("masmorras.colossais", 1.5, 0, 20);
+
+    public static final ModConfigSpec.BooleanValue CASTLE_MAP = BUILDER
+        .comment("Cartógrafo vende o mapa do Castelo Perdido. A busca do castelo trava o servidor por um instante cada vez que a oferta nasce.")
+        .define("masmorras.mapa_do_castelo", false);
+    public static final ModConfigSpec.BooleanValue ABSORB = BUILDER
+        .comment("A Adaptabilidade absorve para sempre parte da vida, do EP, da magícula e dos outros atributos de quem o portador mata: 75%, e 125% com ela dominada; e 75% ou 100% das habilidades. Desligada, o que já foi absorvido para de valer, mas continua guardado.")
+        .define("adaptabilidade.absorve_ao_matar", true);
+
+    public static final ModConfigSpec.BooleanValue ABSORB_ONCE = BUILDER
+        .comment("Cada espécie dá os atributos uma vez só, como na Gula do Tensura. Desligado, cada morte dá de novo, sem fim.")
+        .define("adaptabilidade.uma_vez_por_especie", true);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_NOT = BUILDER
+        .comment("Atributos que nunca são absorvidos: ou mudam o corpo e o alcance do portador, ou o número da criatura não quer dizer o mesmo num jogador. Tirar um daqui faz ele ser absorvido das próximas mortes.")
+        .defineListAllowEmpty("adaptabilidade.atributos_de_fora", List.of(
+            "minecraft:generic.scale", "minecraft:generic.gravity", "minecraft:generic.follow_range", "minecraft:generic.movement_speed",
+            "minecraft:generic.flying_speed", "minecraft:generic.step_height", "minecraft:generic.jump_strength", "minecraft:generic.attack_speed",
+            "minecraft:generic.fall_damage_multiplier", "minecraft:generic.safe_fall_distance", "minecraft:generic.burning_time",
+            "minecraft:player.entity_interaction_range", "minecraft:player.block_interaction_range", "minecraft:generic.attack_knockback", "minecraft:zombie.spawn_reinforcements",
+            "neoforge:nametag_distance", "neoforge:swim_speed", "manascore_attribute:swim_speed_multiplier", "minecolonies:mc_mob_damage",
+            "tensura:presence_sense", "tensura:presence_sense_radius",
+            "tensura:height_multiplier", "tensura:width_multiplier", "tensura:limited_spiritual_max_aura", "tensura:limited_spiritual_max_magicule"),
+            () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_LIMITS = BUILDER
+        .comment("Teto do total absorvido de cada atributo. Vazio, não há teto. Exemplo: [\"minecraft:generic.max_health=2000\", \"minecraft:generic.attack_damage=200\"]")
+        .defineListAllowEmpty("adaptabilidade.tetos", List.of(), () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> PLACES_OFF = BUILDER
+        .comment("Ambientes a que a Adaptabilidade não se adapta: agua, fogo, minecraft:freeze, minecraft:drown, preso, escuro, vazio.")
+        .defineListAllowEmpty("adaptabilidade.ambientes_desligados", List.of(), () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.IntValue VOID_FLIGHT = BUILDER
+        .comment("Por quantos segundos quem se adaptou ao vazio voa para sair dele. O tempo volta quando pisa em chão firme.")
+        .defineInRange("adaptabilidade.voo_no_vazio_segundos", 30, 0, 600);
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_BARRED = BUILDER
+        .comment("Grimório do Destino: habilidades únicas que ele nunca sorteia. Tire uma daqui e ela volta ao sorteio.")
+        .defineListAllowEmpty("destino.fora_do_sorteio", List.of("soberania:domador_das_sombras", "tensuramoreskills:adaptability"), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> FATE_EXTRAS = BUILDER
+        .comment("Habilidades a mais no sorteio, além da lista startingSkills de config/tensura/reincarnation_config.toml, que é a mesma da reencarnação.")
+        .defineListAllowEmpty("destino.a_mais_no_sorteio", List.of(), () -> "", id -> id instanceof String);
+
+    public static final ModConfigSpec.BooleanValue FATE_CHARGES = BUILDER
+        .comment("Grimório do Destino cobra a Energia da Alma do Mysticism, como aprender uma única do jeito normal. Se faltar energia, o livro não é gasto e diz quanto falta.")
+        .define("destino.cobra_energia_da_alma", false);
+
+    public static final ModConfigSpec.BooleanValue FATE_NEWS = BUILDER
+        .comment("Conta no chat, para todos, qual habilidade o Grimório do Destino deu. Desligado, só quem abriu fica sabendo.")
+        .define("destino.anuncia_no_chat", true);
     public static final ModConfigSpec.IntValue STIFLERITA_RARITY = BUILDER
         .comment("Metais do reino: um em cada quantos chunks tem veio de Stiflerita, no fundo do mundo. 0 não põe nenhum. Vale para os chunks que ainda não receberam os seus.")
         .defineInRange("metais.stiflerita_a_cada_chunks", 2, 0, 1000);
@@ -82,6 +194,8 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue METAL_MOTION = BUILDER
         .comment("Só na tela de quem joga: as armas e as armaduras dos metais do reino se mexem e a luz delas pulsa. Desligado, ficam paradas, com a luz acesa.")
         .define("metais.animacoes", true);
+
+    public static final ToolSettings TOOLS = new ToolSettings(BUILDER);
 
     public static final ModConfigSpec.BooleanValue METAL_GAUGE = BUILDER
         .comment("Só na tela de quem joga: o medidor pequeno, embaixo da mira, que mostra quanto falta para o estado especial da armadura.")

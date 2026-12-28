@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "block_factorys_bosses"
+    }
+  ],
+  "type": "block_factorys_bosses:sandworm",
+  "abilities": [
+    "tensura:heat_nullification",
+    "tensura:abnormal_condition_nullification"
+  ],
+  "spiritualHealth": 900,
+  "min_aura": 20000,
+  "max_aura": 40000,
+  "min_magicule": 60000,
+  "max_magicule": 140000
+}

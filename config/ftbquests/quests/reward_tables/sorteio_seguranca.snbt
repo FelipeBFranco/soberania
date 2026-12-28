@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "securitycraft:briefcase"
+	}
+	id: "7A000000002F0000"
+	loot_size: 1
+	order_index: 56
+	rewards: [
+		{ id: "7A000000002F0001", item: { count: 2, id: "securitycraft:sentry" }, weight: 6.0f }
+		{ id: "7A000000002F0002", item: { count: 1, id: "securitycraft:protecto" }, weight: 5.0f }
+		{ id: "7A000000002F0003", item: { count: 2, id: "securitycraft:laser_block" }, weight: 8.0f }
+		{ id: "7A000000002F0004", item: { count: 1, id: "securitycraft:portable_radar" }, weight: 6.0f }
+		{ id: "7A000000002F0005", item: { count: 1, id: "securitycraft:universal_block_reinforcer_lvl2" }, weight: 5.0f }
+		{ id: "7A000000002F0006", item: { count: 6, id: "securitycraft:track_mine" }, weight: 4.0f }
+		{ id: "7A000000002F0007", item: { count: 4, id: "securitycraft:claymore" }, weight: 5.0f }
+		{ id: "7A000000002F0008", item: { count: 1, id: "securitycraft:retinal_scanner" }, weight: 5.0f }
+		{ id: "7A000000002F0009", item: { count: 2, id: "securitycraft:inventory_scanner" }, weight: 5.0f }
+		{ id: "7A000000002F000A", item: { count: 1, id: "securitycraft:taser" }, weight: 4.0f }
+	]
+	title: "Maleta de segurança"
+}

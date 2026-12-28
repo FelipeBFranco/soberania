@@ -22,7 +22,7 @@ texto = [
   "&7Dica: perdeu o caminho?&r Digite &e/soberania capital onde&r no chat.",
 ]
 tarefas = ["avanco soberania:capital/chegada | Entrar na capital"]
-premios = ["xp 30", "item tensura:bronze_coin 10"]
+premios = ["xp 60", "item tensura:high_potion 2"]
 opcional = true
 
 [[q]]
@@ -38,7 +38,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["marcar Conversei com os moradores"]
-premios = ["xp 20", "item minecraft:bread 8"]
+premios = ["xp 40", "item tensura:silver_coin 6"]
 opcional = true
 
 [[q]]
@@ -53,7 +53,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["item tensura:silver_coin"]
-premios = ["xp 20"]
+premios = ["xp 40"]
 opcional = true
 
 [[q]]
@@ -69,7 +69,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["marcar Peguei um contrato"]
-premios = ["xp 30", "item tensura:bronze_coin 6"]
+premios = ["xp 60", "item tensura:silver_coin 10"]
 opcional = true
 
 [[q]]
@@ -84,7 +84,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["item minecraft:filled_map"]
-premios = ["xp 30"]
+premios = ["xp 60"]
 opcional = true
 
 [[q]]
@@ -101,7 +101,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["marcar Fui apresentado à corte"]
-premios = ["xp 20"]
+premios = ["xp 40"]
 opcional = true
 icone = "create:wrench"
 
@@ -119,7 +119,7 @@ texto = [
 ]
 depende = ["corte"]
 tarefas = ["marcar Cumprimentei um guarda"]
-premios = ["xp 15"]
+premios = ["xp 30"]
 icone = "minecraft:shield"
 opcional = true
 
@@ -137,7 +137,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["marcar Passei pela Engrenagem"]
-premios = ["xp 15"]
+premios = ["xp 30"]
 opcional = true
 icone = "create:large_cogwheel"
 
@@ -155,7 +155,7 @@ texto = [
 ]
 depende = ["guarda"]
 tarefas = ["marcar Vi a barreira"]
-premios = ["xp 20"]
+premios = ["xp 40"]
 opcional = true
 icone = "minecraft:amethyst_cluster"
 
@@ -173,7 +173,7 @@ texto = [
 ]
 depende = ["corte"]
 tarefas = ["marcar Escolhi o meu governo"]
-premios = ["xp 30"]
+premios = ["xp 60"]
 opcional = true
 icone = "minecraft:white_banner"
 
@@ -189,7 +189,7 @@ texto = [
 ]
 depende = ["chegada"]
 tarefas = ["avanco soberania:rei/1_estrada | Cumprir a missão do Imperador"]
-premios = ["xp 60"]
+premios = ["xp 120"]
 opcional = true
 
 [[q]]
@@ -200,7 +200,7 @@ sub = "Pão agora, telhado depois"
 texto = ["Dezesseis pães e trinta e dois troncos de carvalho, entregues em mãos. O Imperador recebe bem quem chega com comida."]
 depende = ["estrada"]
 tarefas = ["avanco soberania:rei/2_celeiro | Cumprir a missão do Imperador"]
-premios = ["xp 60"]
+premios = ["xp 120"]
 opcional = true
 
 [[q]]
@@ -215,7 +215,7 @@ texto = [
 ]
 depende = ["celeiro"]
 tarefas = ["avanco soberania:rei/3_vizinhos | Cumprir a missão do Imperador"]
-premios = ["xp 80"]
+premios = ["xp 160"]
 opcional = true
 
 [[q]]
@@ -226,7 +226,7 @@ sub = "Um vizinho, não um criado"
 texto = ["Funde a sua colônia fora dos muros. É a mesma Prefeitura que a Era 0 pede: quem já fundou só precisa voltar e contar."]
 depende = ["vizinhos"]
 tarefas = ["avanco soberania:rei/4_terra | Cumprir a missão do Imperador"]
-premios = ["xp 100"]
+premios = ["xp 200"]
 opcional = true
 
 [[q]]
@@ -242,5 +242,5 @@ texto = [
 ]
 depende = ["terra"]
 tarefas = ["avanco soberania:rei/5_estandarte | Cumprir a missão do Imperador"]
-premios = ["xp 150", "trouxa"]
+premios = ["xp 300", "sorteio tensura_2"]
 opcional = true

@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "aquaculture:tackle_box"
+	}
+	id: "7A00000000690000"
+	loot_size: 1
+	order_index: 114
+	rewards: [
+		{ id: "7A00000000690001", item: { count: 2, id: "aquaculture:neptunium_ingot" }, weight: 5.0f }
+		{ id: "7A00000000690002", item: { count: 1, id: "aquaculture:neptunes_bounty" }, weight: 4.0f }
+		{ id: "7A00000000690003", item: { count: 1, id: "aquaculture:lockbox" }, weight: 5.0f }
+		{ id: "7A00000000690004", item: { count: 1, id: "aquaculture:box" }, weight: 6.0f }
+		{ id: "7A00000000690005", item: { count: 1, id: "aquaculture:double_hook" }, weight: 5.0f }
+		{ id: "7A00000000690006", item: { count: 1, id: "aquaculture:heavy_hook" }, weight: 4.0f }
+		{ id: "7A00000000690007", item: { count: 1, id: "aquaculture:light_hook" }, weight: 4.0f }
+		{ id: "7A00000000690008", item: { count: 1, id: "aquaculture:nether_star_hook" }, weight: 1.0f }
+		{ id: "7A00000000690009", item: { count: 1, id: "aquaculture:tin_can" }, weight: 1.0f }
+		{ id: "7A0000000069000A", item: { count: 24, id: "aquaculture:worm" }, weight: 5.0f }
+		{ id: "7A0000000069000B", item: { count: 1, id: "aquaculture:diamond_fishing_rod" }, weight: 4.0f }
+		{ id: "7A0000000069000C", item: { count: 2, id: "aquaculture:message_in_a_bottle" }, weight: 5.0f }
+	]
+	title: "Balde do pescador"
+}

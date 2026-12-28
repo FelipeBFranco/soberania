@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "enderio:octadic_capacitor"
+	}
+	id: "7A00000000100000"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{ id: "7A00000000100001", item: { count: 3, id: "enderio:double_layer_capacitor" }, weight: 10.0f }
+		{ id: "7A00000000100002", item: { count: 2, id: "enderio:octadic_capacitor" }, weight: 8.0f }
+		{ id: "7A00000000100003", item: { count: 12, id: "enderio:vibrant_alloy_ingot" }, weight: 8.0f }
+		{ id: "7A00000000100004", item: { count: 12, id: "enderio:end_steel_ingot" }, weight: 7.0f }
+		{ id: "7A00000000100005", item: { count: 2, id: "enderio:ender_crystal" }, weight: 7.0f }
+		{ id: "7A00000000100006", item: { count: 3, id: "enderio:ensouled_chassis" }, weight: 6.0f }
+		{ id: "7A00000000100007", item: { count: 1, id: "enderio:advanced_capacitor_bank" }, weight: 5.0f }
+		{ id: "7A00000000100008", item: { count: 1, id: "enderio:vibrant_capacitor_bank" }, weight: 2.0f }
+		{ id: "7A00000000100009", item: { count: 12, id: "enderio:soularium_ingot" }, weight: 6.0f }
+		{ id: "7A0000000010000A", item: { count: 2, id: "enderio:travel_anchor" }, weight: 4.0f }
+	]
+	title: "Gaveta dourada do Ender IO"
+}

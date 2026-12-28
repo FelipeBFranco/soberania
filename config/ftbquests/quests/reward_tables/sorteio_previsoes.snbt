@@ -1,0 +1,17 @@
+{
+	icon: {
+		id: "hostilenetworks:prediction_matrix"
+	}
+	id: "7A000000002E0000"
+	loot_size: 1
+	order_index: 55
+	rewards: [
+		{ id: "7A000000002E0001", item: { count: 64, id: "hostilenetworks:prediction_matrix" }, weight: 10.0f }
+		{ id: "7A000000002E0002", item: { count: 32, id: "hostilenetworks:nether_prediction" }, weight: 8.0f }
+		{ id: "7A000000002E0003", item: { count: 64, id: "hostilenetworks:overworld_prediction" }, weight: 8.0f }
+		{ id: "7A000000002E0004", item: { count: 24, id: "hostilenetworks:end_prediction" }, weight: 6.0f }
+		{ id: "7A000000002E0005", item: { count: 16, id: "hostilenetworks:twilight_prediction" }, weight: 5.0f }
+		{ id: "7A000000002E0006", item: { count: 4, id: "hostilenetworks:blank_data_model" }, weight: 6.0f }
+	]
+	title: "Previsões de monstro"
+}

@@ -36,7 +36,7 @@
 				{
 					id: "5900000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 			]
 			shape: "gear"
@@ -69,11 +69,11 @@
 				{
 					id: "5900000003002001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5900000003002002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
+					item: { count: 4, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -110,11 +110,11 @@
 				{
 					id: "5900000003003001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5900000003003002"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 			]
@@ -148,12 +148,13 @@
 				{
 					id: "5900000003004001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "5900000003004002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			shape: "gear"
@@ -188,11 +189,11 @@
 				{
 					id: "5900000003005001"
 					type: "xp"
-					xp: 45
+					xp: 90
 				}
 				{
 					id: "5900000003005002"
-					item: { count: 16, id: "minecraft:bone" }
+					item: { count: 2, id: "tensura:high_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -229,11 +230,11 @@
 				{
 					id: "5900000003006001"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
 					id: "5900000003006002"
-					item: { count: 4, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 8, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -267,11 +268,11 @@
 				{
 					id: "5900000003007001"
 					type: "xp"
-					xp: 30
+					xp: 60
 				}
 				{
 					id: "5900000003007002"
-					item: { count: 1, id: "minecraft:shield" }
+					item: { count: 2, id: "tensura:full_potion" }
 					type: "item"
 				}
 			]
@@ -303,12 +304,13 @@
 				{
 					id: "5900000003008001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
+					exclude_from_claim_all: true
 					id: "5900000003008002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
-					type: "item"
+					table_id: 8791026472632057856L
+					type: "random"
 				}
 			]
 			shape: "gear"

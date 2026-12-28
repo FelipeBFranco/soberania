@@ -1,6 +1,7 @@
 {
   "name": "Bruna do Malho",
   "skin": "ferreiro",
+  "slim": true,
   "hand": {
     "id": "minecraft:iron_axe",
     "count": 1
@@ -31,79 +32,5 @@
         }
       ]
     }
-  },
-  "trades": [
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 6
-      },
-      "result": {
-        "id": "minecraft:iron_ingot",
-        "count": 2
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 1
-      },
-      "result": {
-        "id": "minecraft:iron_pickaxe",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 1
-      },
-      "result": {
-        "id": "minecraft:iron_axe",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 8
-      },
-      "result": {
-        "id": "minecraft:iron_shovel",
-        "count": 1
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:bronze_coin",
-        "count": 5
-      },
-      "result": {
-        "id": "minecraft:coal",
-        "count": 8
-      }
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 2
-      },
-      "result": {
-        "id": "minecraft:anvil",
-        "count": 1
-      },
-      "stock": 4
-    },
-    {
-      "cost": {
-        "id": "tensura:silver_coin",
-        "count": 1
-      },
-      "result": {
-        "id": "tensura:magic_ore",
-        "count": 2
-      },
-      "stock": 16
-    }
-  ]
+  }
 }

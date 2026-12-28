@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "mekanism:upgrade_speed"
+	}
+	id: "7A000000001C0000"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{ id: "7A000000001C0001", item: { count: 3, id: "mekanism:upgrade_speed" }, weight: 10.0f }
+		{ id: "7A000000001C0002", item: { count: 3, id: "mekanism:upgrade_energy" }, weight: 10.0f }
+		{ id: "7A000000001C0003", item: { count: 3, id: "mekanism:upgrade_chemical" }, weight: 5.0f }
+		{ id: "7A000000001C0004", item: { count: 1, id: "mekanism:upgrade_filter" }, weight: 3.0f }
+		{ id: "7A000000001C0005", item: { count: 1, id: "mekanism:upgrade_stone_generator" }, weight: 3.0f }
+		{ id: "7A000000001C0006", item: { count: 1, id: "mekanism:upgrade_anchor" }, weight: 3.0f }
+		{ id: "7A000000001C0007", item: { count: 2, id: "mekanism:upgrade_muffling" }, weight: 2.0f }
+	]
+	title: "Melhorias de Mekanism"
+}

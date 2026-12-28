@@ -1,0 +1,22 @@
+{
+	icon: {
+		id: "mffs:scale_module"
+	}
+	id: "7A00000000300000"
+	loot_size: 1
+	order_index: 57
+	rewards: [
+		{ id: "7A00000000300001", item: { count: 8, id: "mffs:scale_module" }, weight: 8.0f }
+		{ id: "7A00000000300002", item: { count: 8, id: "mffs:speed_module" }, weight: 8.0f }
+		{ id: "7A00000000300003", item: { count: 8, id: "mffs:capacity_module" }, weight: 7.0f }
+		{ id: "7A00000000300004", item: { count: 6, id: "mffs:translation_module" }, weight: 6.0f }
+		{ id: "7A00000000300005", item: { count: 1, id: "mffs:anti_hostile_module" }, weight: 5.0f }
+		{ id: "7A00000000300006", item: { count: 2, id: "mffs:shock_module" }, weight: 5.0f }
+		{ id: "7A00000000300007", item: { count: 1, id: "mffs:disintegration_module" }, weight: 3.0f }
+		{ id: "7A00000000300008", item: { count: 1, id: "mffs:dome_module" }, weight: 4.0f }
+		{ id: "7A00000000300009", item: { count: 1, id: "mffs:block_alter_module" }, weight: 3.0f }
+		{ id: "7A0000000030000A", item: { count: 1, id: "mffs:camouflage_module" }, weight: 4.0f }
+		{ id: "7A0000000030000B", item: { count: 6, id: "mffs:focus_matrix" }, weight: 6.0f }
+	]
+	title: "Módulos do campo"
+}

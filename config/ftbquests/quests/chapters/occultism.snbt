@@ -43,11 +43,11 @@
 				{
 					id: "4A00000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4A00000003001002"
-					item: { count: 16, id: "minecraft:bone_meal" }
+					item: { count: 16, id: "occultism:datura_seeds" }
 					type: "item"
 				}
 			]
@@ -83,11 +83,11 @@
 				{
 					id: "4A00000003002001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4A00000003002002"
-					item: { count: 32, id: "minecraft:andesite" }
+					item: { count: 8, id: "occultism:demons_dream_essence" }
 					type: "item"
 				}
 			]
@@ -116,11 +116,11 @@
 				{
 					id: "4A00000003003001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "4A00000003003002"
-					item: { count: 4, id: "minecraft:book" }
+					item: { count: 3, id: "occultism:spirit_attuned_gem" }
 					type: "item"
 				}
 			]
@@ -148,11 +148,11 @@
 				{
 					id: "4A00000003004001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4A00000003004002"
-					item: { count: 1, id: "minecraft:diamond" }
+					item: { count: 24, id: "occultism:otherworld_essence" }
 					type: "item"
 				}
 			]
@@ -183,11 +183,11 @@
 				{
 					id: "4A00000003005001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4A00000003005002"
-					item: { count: 4, id: "minecraft:oak_sapling" }
+					item: { count: 16, id: "occultism:otherworld_ashes" }
 					type: "item"
 				}
 			]
@@ -219,11 +219,11 @@
 				{
 					id: "4A00000003006001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4A00000003006002"
-					item: { count: 8, id: "minecraft:candle" }
+					item: { count: 6, id: "occultism:purified_ink" }
 					type: "item"
 				}
 			]
@@ -252,11 +252,11 @@
 				{
 					id: "4A00000003007001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "4A00000003007002"
-					item: { count: 8, id: "minecraft:copper_ingot" }
+					item: { count: 8, id: "occultism:large_candle" }
 					type: "item"
 				}
 			]
@@ -285,11 +285,11 @@
 				{
 					id: "4A00000003008001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A00000003008002"
-					item: { count: 8, id: "minecraft:gold_ingot" }
+					item: { count: 6, id: "occultism:spirit_attuned_gem" }
 					type: "item"
 				}
 			]
@@ -322,11 +322,11 @@
 				{
 					id: "4A00000003009001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "4A00000003009002"
-					item: { count: 8, id: "minecraft:blue_dye" }
+					item: { count: 3, id: "occultism:book_of_binding_empty" }
 					type: "item"
 				}
 			]
@@ -359,17 +359,17 @@
 				{
 					id: "4A0000000300A001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4A0000000300A002"
-					item: { count: 32, id: "minecraft:raw_iron" }
+					item: { count: 24, id: "occultism:silver_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4A0000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472630943744L
 					type: "random"
 				}
 			]
@@ -404,11 +404,11 @@
 				{
 					id: "4A0000000300B001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4A0000000300B002"
-					item: { count: 4, id: "minecraft:chest" }
+					item: { count: 1, id: "occultism:satchel" }
 					type: "item"
 				}
 			]
@@ -440,11 +440,11 @@
 				{
 					id: "4A0000000300C001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4A0000000300C002"
-					item: { count: 2, id: "minecraft:hopper" }
+					item: { count: 1, id: "occultism:book_of_calling_foliot_lumberjack" }
 					type: "item"
 				}
 			]
@@ -479,11 +479,11 @@
 				{
 					id: "4A0000000300D001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "4A0000000300D002"
-					item: { count: 16, id: "minecraft:glowstone_dust" }
+					item: { count: 2, id: "occultism:chalk_white_impure" }
 					type: "item"
 				}
 			]
@@ -515,11 +515,11 @@
 				{
 					id: "4A0000000300E001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A0000000300E002"
-					item: { count: 8, id: "minecraft:golden_carrot" }
+					item: { count: 1, id: "occultism:familiar_ring" }
 					type: "item"
 				}
 			]
@@ -552,11 +552,11 @@
 				{
 					id: "4A0000000300F001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A0000000300F002"
-					item: { count: 4, id: "minecraft:end_stone" }
+					item: { count: 24, id: "occultism:otherworld_essence" }
 					type: "item"
 				}
 			]
@@ -586,11 +586,11 @@
 				{
 					id: "4A00000003010001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A00000003010002"
-					item: { count: 8, id: "minecraft:leather" }
+					item: { count: 2, id: "occultism:infused_lenses" }
 					type: "item"
 				}
 			]
@@ -620,17 +620,17 @@
 				{
 					id: "4A00000003011001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4A00000003011002"
-					item: { count: 2, id: "minecraft:skeleton_skull" }
+					item: { count: 2, id: "occultism:book_of_binding_djinni" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4A00000003011003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631009280L
 					type: "random"
 				}
 			]
@@ -667,11 +667,11 @@
 				{
 					id: "4A00000003012001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A00000003012002"
-					item: { count: 16, id: "minecraft:stick" }
+					item: { count: 6, id: "occultism:spirit_attuned_gem" }
 					type: "item"
 				}
 			]
@@ -699,11 +699,11 @@
 				{
 					id: "4A00000003013001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "4A00000003013002"
-					item: { count: 32, id: "minecraft:quartz" }
+					item: { count: 6, id: "occultism:iesnium_ingot" }
 					type: "item"
 				}
 			]
@@ -738,11 +738,11 @@
 				{
 					id: "4A00000003014001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "4A00000003014002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 2, id: "occultism:otherstone_pedestal" }
 					type: "item"
 				}
 			]
@@ -772,17 +772,17 @@
 				{
 					id: "4A00000003015001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4A00000003015002"
-					item: { count: 8, id: "minecraft:chest" }
+					item: { count: 1, id: "occultism:stable_wormhole" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4A00000003015003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631009280L
 					type: "random"
 				}
 			]
@@ -815,17 +815,17 @@
 				{
 					id: "4A00000003016001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "4A00000003016002"
-					item: { count: 2, id: "minecraft:hopper" }
+					item: { count: 1, id: "occultism:miner_foliot_unspecialized" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "4A00000003016003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631009280L
 					type: "random"
 				}
 			]

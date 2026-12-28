@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "evilcraft:dark_gem"
+	}
+	id: "7A00000000440000"
+	loot_size: 1
+	order_index: 77
+	rewards: [
+		{ id: "7A00000000440001", item: { count: 24, id: "evilcraft:dark_gem" }, weight: 10.0f }
+		{ id: "7A00000000440002", item: { count: 4, id: "evilcraft:dark_power_gem" }, weight: 8.0f }
+		{ id: "7A00000000440003", item: { count: 2, id: "evilcraft:blood_infusion_core" }, weight: 5.0f }
+		{ id: "7A00000000440004", item: { count: 1, id: "evilcraft:blood_pearl_of_teleportation" }, weight: 5.0f }
+		{ id: "7A00000000440005", item: { count: 1, id: "evilcraft:promise_acceptor_iron" }, weight: 5.0f }
+		{ id: "7A00000000440006", item: { count: 1, id: "evilcraft:invigorating_pendant" }, weight: 3.0f }
+		{ id: "7A00000000440007", item: { count: 1, id: "evilcraft:potentia_sphere" }, weight: 4.0f }
+		{ id: "7A00000000440008", item: { count: 1, id: "evilcraft:spectral_glasses" }, weight: 3.0f }
+		{ id: "7A00000000440009", item: { count: 1, id: "evilcraft:mace_of_distortion" }, weight: 1.0f }
+		{ id: "7A0000000044000A", item: { count: 1, id: "evilcraft:effortless_ring" }, weight: 2.0f }
+		{ id: "7A0000000044000B", item: { count: 6, id: "evilcraft:lightning_grenade" }, weight: 5.0f }
+		{ id: "7A0000000044000C", item: { count: 1, id: "evilcraft:vein_sword" }, weight: 2.0f }
+	]
+	title: "Frasco escuro"
+}

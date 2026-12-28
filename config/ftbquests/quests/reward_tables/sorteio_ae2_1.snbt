@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "ae2:fluix_crystal"
+	}
+	id: "7A00000000280000"
+	loot_size: 1
+	order_index: 49
+	rewards: [
+		{ id: "7A00000000280001", item: { count: 24, id: "ae2:fluix_crystal" }, weight: 10.0f }
+		{ id: "7A00000000280002", item: { count: 8, id: "ae2:logic_processor" }, weight: 8.0f }
+		{ id: "7A00000000280003", item: { count: 8, id: "ae2:calculation_processor" }, weight: 8.0f }
+		{ id: "7A00000000280004", item: { count: 6, id: "ae2:engineering_processor" }, weight: 7.0f }
+		{ id: "7A00000000280005", item: { count: 1, id: "ae2:cell_component_16k" }, weight: 6.0f }
+		{ id: "7A00000000280006", item: { count: 1, id: "ae2:cell_component_64k" }, weight: 3.0f }
+		{ id: "7A00000000280007", item: { count: 3, id: "ae2:speed_card" }, weight: 6.0f }
+		{ id: "7A00000000280008", item: { count: 2, id: "ae2:capacity_card" }, weight: 5.0f }
+		{ id: "7A00000000280009", item: { count: 1, id: "ae2:crafting_card" }, weight: 4.0f }
+		{ id: "7A0000000028000A", item: { count: 2, id: "ae2:pattern_provider" }, weight: 5.0f }
+		{ id: "7A0000000028000B", item: { count: 1, id: "ae2:molecular_assembler" }, weight: 5.0f }
+		{ id: "7A0000000028000C", item: { count: 16, id: "ae2:fluix_smart_cable" }, weight: 5.0f }
+		{ id: "7A0000000028000D", item: { count: 1, id: "ae2:wireless_receiver" }, weight: 3.0f }
+	]
+	title: "Gaveta da rede ME"
+}

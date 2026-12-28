@@ -10,6 +10,10 @@
       "text": "Não encoste na alavanca. Nessa também não. Otto Rendel, conselheiro do Imperador e responsável por tudo que gira nesta cidade.",
       "options": [
         {
+          "text": "Quero comprar máquinas.",
+          "action": "shop"
+        },
+        {
           "text": "Por onde começo com máquinas?",
           "next": "maquinas"
         },

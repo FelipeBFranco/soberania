@@ -9,24 +9,33 @@ import io.github.felipebfranco.soberania.companheiros.entity.Companion;
 import io.github.felipebfranco.soberania.companheiros.entity.Guardian;
 import io.github.felipebfranco.soberania.companheiros.entity.LightShield;
 import io.github.felipebfranco.soberania.companheiros.entity.Mount;
+import io.github.felipebfranco.soberania.companheiros.entity.Species;
 import io.github.felipebfranco.soberania.companheiros.entity.SunBoss;
 import io.github.felipebfranco.soberania.companheiros.fight.SunMove;
 import io.github.felipebfranco.soberania.companheiros.fight.SunRules;
 import io.github.felipebfranco.soberania.companheiros.temple.SunAltarEntity;
+import io.github.felipebfranco.soberania.companheiros.wild.Meetings;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Holder;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.biome.Biome;
+import net.minecraft.world.level.biome.MobSpawnSettings;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.HashSet;
 import java.util.Locale;
@@ -48,7 +57,80 @@ public final class CompanionCommand {
             .then(Commands.literal("escudo").then(Commands.argument("guardiao", EntityArgument.entity())
                 .executes(context -> shield(context, null))
                 .then(Commands.argument("protegido", EntityArgument.entity()).executes(context -> shield(context, EntityArgument.getEntity(context, "protegido"))))))
+            .then(Commands.literal("golpe").then(Commands.argument("bicho", EntityArgument.entity())
+                .then(Commands.argument("alvo", EntityArgument.entity()).executes(CompanionCommand::strike))))
+            .then(Commands.literal("atacaria").then(Commands.argument("bicho", EntityArgument.entity())
+                .then(Commands.argument("alvo", EntityArgument.entity()).executes(CompanionCommand::would))))
+            .then(Commands.literal("desmaiar").then(Commands.argument("bicho", EntityArgument.entity()).executes(CompanionCommand::faint)))
+            .then(Commands.literal("encontro").then(Commands.argument("jogador", EntityArgument.player())
+                .executes(CompanionCommand::meetingState)
+                .then(Commands.literal("agora").executes(CompanionCommand::meetNow))))
+            .then(Commands.literal("moradas").executes(CompanionCommand::homes))
             .then(chief()));
+    }
+
+    // ---- fighting and meeting
+
+    @Nullable
+    private static Companion pet(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        if (EntityArgument.getEntity(context, "bicho") instanceof Companion pet) return pet;
+        fail(context, "Esse não é um companheiro.");
+        return null;
+    }
+
+    private static int strike(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        Companion pet = pet(context);
+        if (pet == null) return 0;
+        if (!(EntityArgument.getEntity(context, "alvo") instanceof LivingEntity target) || !pet.canAttack(target)) return fail(context, "Ele não ataca esse alvo.");
+        return pet.strike(target) ? tell(context, pet.species().id() + " solta o golpe dele em " + target.getScoreboardName()) : fail(context, "Ele já está no meio de um golpe.");
+    }
+
+    private static int would(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        Companion pet = pet(context);
+        if (pet == null) return 0;
+        Entity target = EntityArgument.getEntity(context, "alvo");
+        boolean yes = target instanceof LivingEntity living && pet.canAttack(living);
+        return tell(context, pet.species().id() + (yes ? " atacaria " : " nunca ataca ") + target.getScoreboardName());
+    }
+
+    private static int faint(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        Companion pet = pet(context);
+        if (pet == null) return 0;
+        pet.faint();
+        return tell(context, pet.species().id() + " desmaiou por " + pet.faintSeconds() + " s");
+    }
+
+    private static int meetingState(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        return tell(context, Meetings.state(EntityArgument.getPlayer(context, "jogador")));
+    }
+
+    private static int meetNow(CommandContext<CommandSourceStack> context) throws CommandSyntaxException {
+        ServerPlayer player = EntityArgument.getPlayer(context, "jogador");
+        Companion found = Meetings.meet(player, player.getLookAngle());
+        return found == null ? fail(context, "Nenhum lugar serviu: bioma, chão, ou já há um solto por perto.")
+            : tell(context, found.species().id() + " em " + found.blockPosition().toShortString() + ", a " + Math.round(found.distanceTo(player)) + " blocos");
+    }
+
+    /** Which biomes of this dimension each one lives in, and how rare it is among the animals that the land is made with. */
+    private static int homes(CommandContext<CommandSourceStack> context) {
+        Set<Holder<Biome>> biomes = context.getSource().getLevel().getChunkSource().getGenerator().getBiomeSource().possibleBiomes();
+        for (Species species : Species.wild()) {
+            StringBuilder line = new StringBuilder(species.id()).append(':');
+            int count = 0;
+            for (Holder<Biome> biome : biomes) {
+                if (!biome.is(species.home())) continue;
+                count++;
+                int ours = 0, all = 0;
+                for (MobSpawnSettings.SpawnerData each : biome.value().getMobSettings().getMobs(MobCategory.CREATURE).unwrap()) {
+                    all += each.getWeight().asInt();
+                    if (each.type == CompanionContent.type(species).get()) ours += each.getWeight().asInt();
+                }
+                line.append(' ').append(biome.getRegisteredName()).append('=').append(ours).append('/').append(all);
+            }
+            line.append(" | ").append(count).append(" de ").append(biomes.size()).append(" biomas");
+            context.getSource().sendSuccess(() -> Component.literal(line.toString()), false);
+        }
+        return biomes.size();
     }
 
     // ---- the Okami of the temple
@@ -177,11 +259,16 @@ public final class CompanionCommand {
                 .append(" ordem_de_sentar=").append(pet.isOrderedToSit())
                 .append(" sentado=").append(pet.isInSittingPose())
                 .append(" filhote=").append(pet.isBaby())
-                .append(" coleira=").append(pet.collar().getName());
+                .append(" coleira=").append(pet.collar().getName())
+                .append(" mordida=").append(Math.round(pet.getAttributeValue(Attributes.ATTACK_DAMAGE) * 10) / 10.0)
+                .append(" golpe=").append(Math.round(pet.blow() * 10) / 10.0)
+                .append(" armadura=").append(Math.round(pet.getAttributeValue(Attributes.ARMOR)))
+                .append(" cresceu=").append(Math.round(pet.growth() * 100)).append('%')
+                .append(" desmaiado=").append(pet.isFainted() ? pet.faintSeconds() + "s" : "nao")
+                .append(" alvo=").append(pet.getTarget() == null ? "nenhum" : pet.getTarget().getScoreboardName());
             if (pet instanceof Mount mount) line.append(" selado=").append(mount.isSaddled()).append(" montado=").append(mount.isVehicle());
             if (pet instanceof Guardian guardian) {
-                line.append(" alvo=").append(guardian.getTarget() == null ? "nenhum" : guardian.getTarget().getUUID())
-                    .append(" recarga_das_espadas=").append(guardian.bladeCooldown())
+                line.append(" recarga_das_espadas=").append(guardian.bladeCooldown())
                     .append(" recarga_do_escudo=").append(guardian.shieldCooldown());
             }
             context.getSource().sendSuccess(() -> Component.literal(line.toString()), false);

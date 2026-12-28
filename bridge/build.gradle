@@ -166,9 +166,10 @@ publishing {
     }
 }
 
-// Without the game running, plain mains check the shadow legion (its rules, and what it writes to the disk and to the network), the capital's plans, the emperor's model, the guards' lines and the barrier.
-['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest', 'client.EmperorModelTest', 'npc.SayingsTest',
- 'capital.barrier.BarrierTest', 'client.HexCellsTest', 'client.DissolveTest', 'client.QuestPageTest', 'tiers.TierRulesTest', 'tiers.SurgeMeterTest'].each { name ->
+['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest',
+ 'client.EmperorModelTest', 'npc.SayingsTest', 'capital.barrier.BarrierTest', 'client.HexCellsTest', 'client.DissolveTest',
+ 'client.QuestPageTest', 'loot.ChestCleanerTest', 'capital.CapitalRepairTest', 'adaptability.AdaptabilityRulesTest', 'fate.FateDrawTest',
+ 'tiers.TierRulesTest', 'tiers.SurgeMeterTest', 'tiers.ToolRulesTest'].each { name ->
     var run = tasks.register("run${name.substring(name.lastIndexOf('.') + 1)}", JavaExec) {
         group = 'verification'
         classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
@@ -178,6 +179,7 @@ publishing {
         workingDir = folder
         def npc = ['client.EmperorModelTest': 'rei', 'npc.SayingsTest': 'guarda_imperial'][name]
         if (npc != null) args file("../config/openloader/packs/soberania-data/data/soberania/npcs/${npc}.json").path
+        if (name == 'loot.ChestCleanerTest') args file('../config/openloader/packs/soberania-data/data/soberania/limpeza_de_baus/padrao.json').path
         doFirst { folder.mkdirs() }
     }
     tasks.named('check') { dependsOn run }
@@ -188,6 +190,19 @@ var runLegionLayoutTest = tasks.register('runLegionLayoutTest', JavaExec) {
     mainClass = 'io.github.felipebfranco.soberania.bridge.client.LegionLayoutTest'
 }
 tasks.named('check') { dependsOn runLegionLayoutTest }
+var runPricesTest = tasks.register('runPricesTest', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath + sourceSets.main.compileClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.npc.shop.PricesTest'
+}
+tasks.named('check') { dependsOn runPricesTest }
+
+var runMissionLayoutTest = tasks.register('runMissionLayoutTest', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'io.github.felipebfranco.soberania.bridge.client.MissionLayoutTest'
+}
+tasks.named('check') { dependsOn runMissionLayoutTest }
 
 // Draws the team panel without the game: gradlew runLegionPanelPreview -Ptelas=screenshots -Psaida=folder -Pfonte=ascii.png
 tasks.register('runLegionPanelPreview', JavaExec) {

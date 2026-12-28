@@ -41,11 +41,11 @@
 				{
 					id: "5100000003001001"
 					type: "xp"
-					xp: 50
+					xp: 100
 				}
 				{
 					id: "5100000003001002"
-					item: { count: 16, id: "minecraft:iron_ingot" }
+					item: { count: 16, id: "apotheosis:mysterious_scrap_metal" }
 					type: "item"
 				}
 			]
@@ -77,11 +77,11 @@
 				{
 					id: "5100000003002001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5100000003002002"
-					item: { count: 1, id: "minecraft:anvil" }
+					item: { count: 8, id: "apotheosis:timeworn_fabric" }
 					type: "item"
 				}
 			]
@@ -115,17 +115,17 @@
 				{
 					id: "5100000003003001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "5100000003003002"
-					item: { count: 16, id: "minecraft:amethyst_shard" }
+					item: { count: 24, id: "apotheosis:gem_dust" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003003003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631271424L
 					type: "random"
 				}
 			]
@@ -158,17 +158,17 @@
 				{
 					id: "5100000003004001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5100000003004002"
-					item: { count: 2, id: "minecraft:diamond" }
+					item: { count: 12, id: "apotheosis:timeworn_fabric" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003004003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631271424L
 					type: "random"
 				}
 			]
@@ -202,17 +202,17 @@
 				{
 					id: "5100000003005001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "5100000003005002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 8, id: "apotheosis:luminous_crystal_shard" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003005003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631271424L
 					type: "random"
 				}
 			]
@@ -247,17 +247,17 @@
 				{
 					id: "5100000003006001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "5100000003006002"
-					item: { count: 6, id: "minecraft:diamond" }
+					item: { count: 6, id: "apotheosis:arcane_sands" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003006003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631336960L
 					type: "random"
 				}
 			]
@@ -291,17 +291,17 @@
 				{
 					id: "5100000003007001"
 					type: "xp"
-					xp: 350
+					xp: 700
 				}
 				{
 					id: "5100000003007002"
-					item: { count: 2, id: "minecraft:diamond_block" }
+					item: { count: 6, id: "apotheosis:godforged_pearl" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003007003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631336960L
 					type: "random"
 				}
 			]
@@ -337,11 +337,11 @@
 				{
 					id: "5100000003008001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "5100000003008002"
-					item: { count: 32, id: "minecraft:lapis_lazuli" }
+					item: { count: 32, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 			]
@@ -376,17 +376,17 @@
 				{
 					id: "5100000003009001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5100000003009002"
-					item: { count: 16, id: "minecraft:book" }
+					item: { count: 3, id: "apothic_enchanting:seashelf" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003009003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631402496L
 					type: "random"
 				}
 			]
@@ -423,17 +423,17 @@
 				{
 					id: "510000000300A001"
 					type: "xp"
-					xp: 125
+					xp: 250
 				}
 				{
 					id: "510000000300A002"
-					item: { count: 8, id: "minecraft:blaze_rod" }
+					item: { count: 2, id: "apothic_enchanting:infused_seashelf" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "510000000300A003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631402496L
 					type: "random"
 				}
 			]
@@ -464,17 +464,17 @@
 				{
 					id: "510000000300B001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "510000000300B002"
-					item: { count: 16, id: "minecraft:experience_bottle" }
+					item: { count: 64, id: "minecraft:experience_bottle" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "510000000300B003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631402496L
 					type: "random"
 				}
 			]
@@ -504,11 +504,11 @@
 				{
 					id: "510000000300C001"
 					type: "xp"
-					xp: 60
+					xp: 120
 				}
 				{
 					id: "510000000300C002"
-					item: { count: 8, id: "minecraft:book" }
+					item: { count: 1, id: "apothic_enchanting:improved_scrap_tome" }
 					type: "item"
 				}
 			]
@@ -541,17 +541,17 @@
 				{
 					id: "510000000300D001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "510000000300D002"
-					item: { count: 4, id: "minecraft:echo_shard" }
+					item: { count: 3, id: "apothic_enchanting:dormant_deepshelf" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "510000000300D003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631402496L
 					type: "random"
 				}
 			]
@@ -584,17 +584,17 @@
 				{
 					id: "510000000300E001"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 				{
 					id: "510000000300E002"
-					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					item: { count: 3, id: "apothic_enchanting:infused_breath" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "510000000300E003"
-					table_id: 720575940379279604L
+					table_id: 8791026472631336960L
 					type: "random"
 				}
 			]
@@ -630,11 +630,11 @@
 				{
 					id: "510000000300F001"
 					type: "xp"
-					xp: 75
+					xp: 150
 				}
 				{
 					id: "510000000300F002"
-					item: { count: 32, id: "minecraft:bone" }
+					item: { count: 1, id: "apotheosis:spawner_chain" }
 					type: "item"
 				}
 			]
@@ -671,18 +671,18 @@
 				{
 					id: "5100000003010001"
 					type: "xp"
-					xp: 100
-				}
-				{
-					id: "5100000003010002"
-					item: { count: 4, id: "minecraft:redstone_block" }
-					type: "item"
+					xp: 200
 				}
 				{
 					exclude_from_claim_all: true
-					id: "5100000003010003"
-					table_id: 720575940379279601L
+					id: "5100000003010002"
+					table_id: 8791026472631468032L
 					type: "random"
+				}
+				{
+					id: "5100000003010003"
+					item: { count: 2, id: "apotheosis:spawner_rune" }
+					type: "item"
 				}
 			]
 			subtitle: "Mais rápido, mais longe, mais calado"
@@ -714,17 +714,17 @@
 				{
 					id: "5100000003011001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "5100000003011002"
-					item: { count: 16, id: "minecraft:egg" }
+					item: { count: 4, id: "minecraft:ghast_tear" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003011003"
-					table_id: 720575940379279602L
+					table_id: 8791026472631468032L
 					type: "random"
 				}
 			]
@@ -756,17 +756,17 @@
 				{
 					id: "5100000003012001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "5100000003012002"
-					item: { count: 4, id: "minecraft:ender_pearl" }
+					item: { count: 16, id: "minecraft:ender_pearl" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "5100000003012003"
-					table_id: 720575940379279601L
+					table_id: 8791026472631271424L
 					type: "random"
 				}
 			]

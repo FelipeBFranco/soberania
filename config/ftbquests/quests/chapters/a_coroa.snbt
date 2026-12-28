@@ -57,11 +57,11 @@
 				{
 					id: "3F00000003001001"
 					type: "xp"
-					xp: 100
+					xp: 200
 				}
 				{
 					id: "3F00000003001002"
-					item: { count: 16, id: "minecraft:gold_ingot" }
+					item: { count: 2, id: "minecraft:diamond_block" }
 					type: "item"
 				}
 			]
@@ -92,17 +92,17 @@
 				{
 					id: "3F00000003002001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003002002"
-					item: { count: 32, id: "minecraft:quartz_block" }
+					item: { count: 16, id: "minecolonies:scroll_tp" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3F00000003002003"
-					table_id: 720575940379279602L
+					table_id: 8791026472634417152L
 					type: "random"
 				}
 			]
@@ -131,11 +131,11 @@
 				{
 					id: "3F00000003003001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "3F00000003003002"
-					item: { count: 32, id: "minecraft:chiseled_stone_bricks" }
+					item: { count: 1, id: "constructionstick:template_angel" }
 					type: "item"
 				}
 			]
@@ -172,17 +172,17 @@
 				{
 					id: "3F00000003004001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003004002"
-					item: { count: 16, id: "minecraft:lantern" }
+					item: { count: 4, id: "minecraft:netherite_ingot" }
 					type: "item"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3F00000003004003"
-					table_id: 720575940379279602L
+					table_id: 8791026472634417152L
 					type: "random"
 				}
 			]
@@ -229,7 +229,7 @@
 				{
 					id: "3F00000003005001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "3F00000003005002"
@@ -264,12 +264,13 @@
 				{
 					id: "3F00000003006001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F00000003006002"
-					item: { count: 64, id: "minecraft:bread" }
-					type: "item"
+					table_id: 8791026472634351616L
+					type: "random"
 				}
 			]
 			subtitle: "Alguém aprendeu o nome de todos"
@@ -300,7 +301,7 @@
 				{
 					id: "3F00000003007001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "3F00000003007002"
@@ -336,11 +337,11 @@
 				{
 					id: "3F00000003008001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
 					id: "3F00000003008002"
-					item: { count: 4, id: "minecraft:iron_block" }
+					item: { count: 6, id: "minecolonies:ancienttome" }
 					type: "item"
 				}
 			]
@@ -372,7 +373,7 @@
 				{
 					id: "3F00000003009001"
 					type: "xp"
-					xp: 250
+					xp: 500
 				}
 				{
 					id: "3F00000003009002"
@@ -410,11 +411,11 @@
 				{
 					id: "3F0000000300A001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000300A002"
-					item: { count: 2, id: "mekanism:ultimate_control_circuit" }
+					item: { count: 2, id: "mekanismgenerators:laser_focus_matrix" }
 					type: "item"
 				}
 			]
@@ -447,12 +448,13 @@
 				{
 					id: "3F0000000300B001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F0000000300B002"
-					item: { count: 16, id: "minecraft:copper_block" }
-					type: "item"
+					table_id: 8791026472634417152L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -484,11 +486,11 @@
 				{
 					id: "3F0000000300C001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000300C002"
-					item: { count: 8, id: "minecraft:blue_ice" }
+					item: { count: 8, id: "powah:crystal_nitro" }
 					type: "item"
 				}
 			]
@@ -523,7 +525,7 @@
 				{
 					id: "3F0000000300D001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F0000000300D002"
@@ -562,11 +564,11 @@
 				{
 					id: "3F0000000300E001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000300E002"
-					item: { count: 32, id: "ae2:fluix_crystal" }
+					item: { count: 2, id: "ae2:cell_component_256k" }
 					type: "item"
 				}
 			]
@@ -602,11 +604,11 @@
 				{
 					id: "3F0000000300F001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000300F002"
-					item: { count: 32, id: "minecraft:quartz" }
+					item: { count: 2, id: "refinedstorage:64k_storage_part" }
 					type: "item"
 				}
 			]
@@ -645,7 +647,7 @@
 				{
 					id: "3F00000003010001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003010002"
@@ -682,11 +684,11 @@
 				{
 					id: "3F00000003011001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003011002"
-					item: { count: 8, id: "minecraft:diamond" }
+					item: { count: 8, id: "mekanism:ultimate_control_circuit" }
 					type: "item"
 				}
 			]
@@ -718,11 +720,11 @@
 				{
 					id: "3F00000003012001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003012002"
-					item: { count: 8, id: "minecraft:diamond" }
+					item: { count: 1, id: "quarryplus:exp_module" }
 					type: "item"
 				}
 			]
@@ -753,11 +755,11 @@
 				{
 					id: "3F00000003013001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003013002"
-					item: { count: 8, id: "minecraft:diamond" }
+					item: { count: 4, id: "industrialforegoing:white_laser_lens" }
 					type: "item"
 				}
 			]
@@ -791,7 +793,7 @@
 				{
 					id: "3F00000003014001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003014002"
@@ -828,11 +830,11 @@
 				{
 					id: "3F00000003015001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003015002"
-					item: { count: 32, id: "ars_nouveau:source_gem" }
+					item: { count: 16, id: "ars_nouveau:source_gem_block" }
 					type: "item"
 				}
 			]
@@ -864,12 +866,13 @@
 				{
 					id: "3F00000003016001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F00000003016002"
-					item: { count: 32, id: "irons_spellbooks:arcane_essence" }
-					type: "item"
+					table_id: 8791026472630747136L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -902,7 +905,7 @@
 				{
 					id: "3F00000003017001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003017002"
@@ -939,11 +942,11 @@
 				{
 					id: "3F00000003018001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003018002"
-					item: { count: 16, id: "minecraft:prismarine_crystals" }
+					item: { count: 2, id: "occultism:iesnium_block" }
 					type: "item"
 				}
 			]
@@ -974,11 +977,11 @@
 				{
 					id: "3F00000003019001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003019002"
-					item: { count: 4, id: "minecraft:golden_apple" }
+					item: { count: 16, id: "neovitae:ritual_stone" }
 					type: "item"
 				}
 			]
@@ -1013,7 +1016,7 @@
 				{
 					id: "3F0000000301A001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F0000000301A002"
@@ -1053,7 +1056,7 @@
 				{
 					id: "3F0000000301B001"
 					type: "xp"
-					xp: 400
+					xp: 800
 				}
 				{
 					id: "3F0000000301B002"
@@ -1089,12 +1092,13 @@
 				{
 					id: "3F0000000301C001"
 					type: "xp"
-					xp: 150
+					xp: 300
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F0000000301C002"
-					item: { count: 16, id: "ad_astra:steel_ingot" }
-					type: "item"
+					table_id: 8791026472630091776L
+					type: "random"
 				}
 			]
 			subtitle: "A colônia ficou do tamanho de um botão"
@@ -1125,7 +1129,7 @@
 				{
 					id: "3F0000000301D001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F0000000301D002"
@@ -1161,11 +1165,11 @@
 				{
 					id: "3F0000000301E001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000301E002"
-					item: { count: 32, id: "minecraft:cooked_salmon" }
+					item: { count: 16, id: "bookofdragons:gronckle_iron" }
 					type: "item"
 				}
 			]
@@ -1197,12 +1201,13 @@
 				{
 					id: "3F0000000301F001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F0000000301F002"
-					item: { count: 64, id: "minecraft:arrow" }
-					type: "item"
+					table_id: 8791026472633368576L
+					type: "random"
 				}
 			]
 			shape: "diamond"
@@ -1234,7 +1239,7 @@
 				{
 					id: "3F00000003020001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003020002"
@@ -1282,16 +1287,16 @@
 				{
 					id: "3F00000003021001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003021002"
-					item: { count: 1, id: "minecraft:totem_of_undying" }
+					item: { count: 2, id: "tensura:revival_elixir" }
 					type: "item"
 				}
 				{
 					id: "3F00000003021003"
-					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					item: { count: 10, id: "tensura:gold_coin" }
 					type: "item"
 				}
 			]
@@ -1321,11 +1326,11 @@
 				{
 					id: "3F00000003022001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003022002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "tensura:adamantite_ingot" }
 					type: "item"
 				}
 			]
@@ -1356,11 +1361,11 @@
 				{
 					id: "3F00000003023001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003023002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "tensura:monster_leather_special_a" }
 					type: "item"
 				}
 			]
@@ -1391,11 +1396,11 @@
 				{
 					id: "3F00000003024001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003024002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 2, id: "cataclysm:ignitium_ingot" }
 					type: "item"
 				}
 			]
@@ -1426,11 +1431,11 @@
 				{
 					id: "3F00000003025001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003025002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 1, id: "cataclysm:tidal_claws" }
 					type: "item"
 				}
 			]
@@ -1461,11 +1466,11 @@
 				{
 					id: "3F00000003026001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003026002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 2, id: "cataclysm:essence_of_the_storm" }
 					type: "item"
 				}
 			]
@@ -1496,11 +1501,11 @@
 				{
 					id: "3F00000003027001"
 					type: "xp"
-					xp: 300
+					xp: 600
 				}
 				{
 					id: "3F00000003027002"
-					item: { count: 8, id: "minecraft:golden_apple" }
+					item: { count: 1, id: "twilightforest:charm_of_life_2" }
 					type: "item"
 				}
 			]
@@ -1533,7 +1538,7 @@
 				{
 					id: "3F00000003028001"
 					type: "xp"
-					xp: 500
+					xp: 1000
 				}
 				{
 					id: "3F00000003028002"
@@ -1543,7 +1548,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "3F00000003028003"
-					table_id: 720575940379279604L
+					table_id: 8791026472634417152L
 					type: "random"
 				}
 			]
@@ -1576,11 +1581,11 @@
 				{
 					id: "3F00000003029001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F00000003029002"
-					item: { count: 8, id: "minecraft:gold_block" }
+					item: { count: 9, id: "create:mechanical_crafter" }
 					type: "item"
 				}
 			]
@@ -1612,19 +1617,19 @@
 				{
 					id: "3F0000000302A001"
 					type: "xp"
-					xp: 2000
+					xp: 4000
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3F0000000302A002"
-					table_id: 720575940379279604L
+					table_id: 8791026472634417152L
 					type: "random"
 				}
 				{
-					exclude_from_claim_all: true
+					existence: "MAX_EP"
 					id: "3F0000000302A003"
-					table_id: 720575940379279603L
-					type: "choice"
+					type: "tensura_ftb:existence_value"
+					value: 1000
 				}
 			]
 			shape: "gear"
@@ -1658,18 +1663,24 @@
 				{
 					id: "3F0000000302B001"
 					type: "xp"
-					xp: 1000
+					xp: 2000
 				}
 				{
+					exclude_from_claim_all: true
 					id: "3F0000000302B002"
-					item: { count: 16, id: "minecraft:gold_block" }
-					type: "item"
+					table_id: 8791026472634417152L
+					type: "random"
 				}
 				{
 					exclude_from_claim_all: true
 					id: "3F0000000302B003"
 					table_id: 720575940379279604L
 					type: "random"
+				}
+				{
+					id: "3F0000000302B004"
+					item: { count: 1, id: "soberania:grimorio_do_destino" }
+					type: "item"
 				}
 			]
 			shape: "hexagon"
@@ -1715,11 +1726,11 @@
 				{
 					id: "3F0000000302C001"
 					type: "xp"
-					xp: 200
+					xp: 400
 				}
 				{
 					id: "3F0000000302C002"
-					item: { count: 16, id: "minecraft:bread" }
+					item: { count: 1, id: "tensura:stellar_gold_coin" }
 					type: "item"
 				}
 			]

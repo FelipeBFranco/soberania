@@ -1,0 +1,32 @@
+{
+	icon: {
+		id: "irons_spellbooks:legendary_ink"
+	}
+	id: "7A00000000360000"
+	loot_size: 1
+	order_index: 63
+	rewards: [
+		{ id: "7A00000000360001", item: { count: 2, id: "irons_spellbooks:legendary_ink" }, weight: 8.0f }
+		{ id: "7A00000000360002", item: { count: 4, id: "irons_spellbooks:mithril_ingot" }, weight: 7.0f }
+		{ id: "7A00000000360003", item: { count: 2, id: "irons_spellbooks:blood_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360004", item: { count: 2, id: "irons_spellbooks:cooldown_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360005", item: { count: 2, id: "irons_spellbooks:ender_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360006", item: { count: 2, id: "irons_spellbooks:evocation_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360007", item: { count: 2, id: "irons_spellbooks:fire_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360008", item: { count: 2, id: "irons_spellbooks:holy_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A00000000360009", item: { count: 2, id: "irons_spellbooks:ice_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A0000000036000A", item: { count: 2, id: "irons_spellbooks:lightning_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A0000000036000B", item: { count: 2, id: "irons_spellbooks:mana_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A0000000036000C", item: { count: 2, id: "irons_spellbooks:nature_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A0000000036000D", item: { count: 2, id: "irons_spellbooks:protection_upgrade_orb" }, weight: 0.7f }
+		{ id: "7A0000000036000E", item: { count: 4, id: "irons_spellbooks:dragonskin" }, weight: 5.0f }
+		{ id: "7A0000000036000F", item: { count: 2, id: "irons_spellbooks:pyrium_ingot" }, weight: 5.0f }
+		{ id: "7A00000000360010", item: { count: 2, id: "irons_spellbooks:lesser_spell_slot_upgrade" }, weight: 4.0f }
+		{ id: "7A00000000360011", item: { count: 3, id: "irons_spellbooks:divine_soulshard" }, weight: 4.0f }
+		{ id: "7A00000000360012", item: { count: 1, id: "irons_spellbooks:staff_of_the_nines" }, weight: 1.0f }
+		{ id: "7A00000000360013", item: { count: 1, id: "irons_spellbooks:spellbreaker" }, weight: 2.0f }
+		{ id: "7A00000000360014", item: { count: 1, id: "irons_spellbooks:hellrazor" }, weight: 1.0f }
+		{ id: "7A00000000360015", item: { count: 2, id: "irons_spellbooks:cinderous_soul_rune" }, weight: 4.0f }
+	]
+	title: "Bolsa do Rei Morto"
+}

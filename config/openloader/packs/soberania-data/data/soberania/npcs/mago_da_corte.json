@@ -10,6 +10,10 @@
       "text": "Sinto um pouco de mana em você, {player}. Pouca, mas educada. Lúcio Arcano, mago da corte e guardião da mana desta casa.",
       "options": [
         {
+          "text": "Quero ver livros e cajados.",
+          "action": "shop"
+        },
+        {
           "text": "Como aprendo magia?",
           "next": "magia"
         },

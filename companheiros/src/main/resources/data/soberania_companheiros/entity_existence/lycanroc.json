@@ -1,0 +1,8 @@
+{
+  "type": "soberania_companheiros:lycanroc",
+  "min_aura": 3600,
+  "max_aura": 4500,
+  "min_magicule": 3600,
+  "max_magicule": 4500,
+  "spiritualHealth": 300
+}

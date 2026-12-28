@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "powah:capacitor_basic"
+	}
+	id: "7A00000000110000"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{ id: "7A00000000110001", item: { count: 32, id: "powah:dielectric_paste" }, weight: 10.0f }
+		{ id: "7A00000000110002", item: { count: 12, id: "powah:steel_energized" }, weight: 10.0f }
+		{ id: "7A00000000110003", item: { count: 3, id: "powah:capacitor_hardened" }, weight: 7.0f }
+		{ id: "7A00000000110004", item: { count: 16, id: "powah:uraninite" }, weight: 8.0f }
+		{ id: "7A00000000110005", item: { count: 6, id: "powah:crystal_blazing" }, weight: 7.0f }
+		{ id: "7A00000000110006", item: { count: 1, id: "powah:battery_hardened" }, weight: 5.0f }
+		{ id: "7A00000000110007", item: { count: 1, id: "powah:energy_cell_basic" }, weight: 5.0f }
+		{ id: "7A00000000110008", item: { count: 2, id: "powah:solar_panel_basic" }, weight: 6.0f }
+		{ id: "7A00000000110009", item: { count: 2, id: "powah:energizing_rod_basic" }, weight: 5.0f }
+		{ id: "7A0000000011000A", item: { count: 8, id: "powah:charged_snowball" }, weight: 2.0f }
+	]
+	title: "Energia básica"
+}

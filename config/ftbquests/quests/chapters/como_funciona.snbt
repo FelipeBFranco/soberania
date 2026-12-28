@@ -34,11 +34,11 @@
 				{
 					id: "3300000003001001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3300000003001002"
-					item: { count: 8, id: "minecraft:bread" }
+					item: { count: 4, id: "tensura:low_potion" }
 					type: "item"
 				}
 			]
@@ -75,11 +75,11 @@
 				{
 					id: "3300000003002001"
 					type: "xp"
-					xp: 15
+					xp: 30
 				}
 				{
 					id: "3300000003002002"
-					item: { count: 2, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 2, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -109,11 +109,11 @@
 				{
 					id: "3300000003003001"
 					type: "xp"
-					xp: 25
+					xp: 50
 				}
 				{
 					id: "3300000003003002"
-					item: { count: 6, id: "tensura:low_quality_magic_crystal" }
+					item: { count: 6, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -145,11 +145,11 @@
 				{
 					id: "3300000003004001"
 					type: "xp"
-					xp: 40
+					xp: 80
 				}
 				{
 					id: "3300000003004002"
-					item: { count: 8, id: "minecraft:experience_bottle" }
+					item: { count: 4, id: "tensura:medium_quality_magic_crystal" }
 					type: "item"
 				}
 			]
@@ -185,11 +185,11 @@
 				{
 					id: "3300000003005001"
 					type: "xp"
-					xp: 20
+					xp: 40
 				}
 				{
 					id: "3300000003005002"
-					item: { count: 1, id: "minecraft:golden_apple" }
+					item: { count: 4, id: "tensura:high_potion" }
 					type: "item"
 				}
 			]
@@ -222,11 +222,11 @@
 				{
 					id: "3300000003006001"
 					type: "xp"
-					xp: 20
+					xp: 40
 				}
 				{
 					id: "3300000003006002"
-					item: { count: 16, id: "minecraft:bone" }
+					item: { count: 6, id: "tensura:monster_leather_c" }
 					type: "item"
 				}
 			]

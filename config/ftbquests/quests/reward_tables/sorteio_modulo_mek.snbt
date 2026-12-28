@@ -1,0 +1,28 @@
+{
+	icon: {
+		id: "mekanism:module_base"
+	}
+	id: "7A000000001D0000"
+	loot_size: 1
+	order_index: 38
+	rewards: [
+		{ id: "7A000000001D0001", item: { count: 1, id: "mekanism:module_jetpack_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0002", item: { count: 1, id: "mekanism:module_gravitational_modulating_unit" }, weight: 1.0f }
+		{ id: "7A000000001D0003", item: { count: 1, id: "mekanism:module_vein_mining_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0004", item: { count: 1, id: "mekanism:module_silk_touch_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0005", item: { count: 1, id: "mekanism:module_fortune_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0006", item: { count: 1, id: "mekanism:module_laser_dissipation_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0007", item: { count: 1, id: "mekanism:module_radiation_shielding_unit" }, weight: 5.0f }
+		{ id: "7A000000001D0008", item: { count: 1, id: "mekanism:module_attack_amplification_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0009", item: { count: 2, id: "mekanism:module_excavation_escalation_unit" }, weight: 5.0f }
+		{ id: "7A000000001D000A", item: { count: 1, id: "mekanism:module_nutritional_injection_unit" }, weight: 5.0f }
+		{ id: "7A000000001D000B", item: { count: 1, id: "mekanism:module_vision_enhancement_unit" }, weight: 4.0f }
+		{ id: "7A000000001D000C", item: { count: 1, id: "mekanism:module_teleportation_unit" }, weight: 2.0f }
+		{ id: "7A000000001D000D", item: { count: 1, id: "mekanism:module_magnetic_attraction_unit" }, weight: 4.0f }
+		{ id: "7A000000001D000E", item: { count: 1, id: "mekanism:module_farming_unit" }, weight: 3.0f }
+		{ id: "7A000000001D000F", item: { count: 1, id: "mekanism:module_soul_surfer_unit" }, weight: 2.0f }
+		{ id: "7A000000001D0010", item: { count: 1, id: "mekanism:module_locomotive_boosting_unit" }, weight: 4.0f }
+		{ id: "7A000000001D0011", item: { count: 1, id: "mekanism:module_hydraulic_propulsion_unit" }, weight: 4.0f }
+	]
+	title: "Um módulo de MekaSuit"
+}

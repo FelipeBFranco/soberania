@@ -1,0 +1,21 @@
+{
+	icon: {
+		id: "ad_astra:ostrum_ingot"
+	}
+	id: "7A000000002C0000"
+	loot_size: 1
+	order_index: 53
+	rewards: [
+		{ id: "7A000000002C0001", item: { count: 16, id: "ad_astra:ostrum_ingot" }, weight: 10.0f }
+		{ id: "7A000000002C0002", item: { count: 16, id: "ad_astra:etrium_ingot" }, weight: 7.0f }
+		{ id: "7A000000002C0003", item: { count: 12, id: "ad_astra:ostrum_plate" }, weight: 7.0f }
+		{ id: "7A000000002C0004", item: { count: 6, id: "ad_astra:calorite_ingot" }, weight: 4.0f }
+		{ id: "7A000000002C0005", item: { count: 1, id: "ad_astra:ostrum_engine" }, weight: 4.0f }
+		{ id: "7A000000002C0006", item: { count: 2, id: "ad_astra:ostrum_tank" }, weight: 5.0f }
+		{ id: "7A000000002C0007", item: { count: 4, id: "ad_astra:photovoltaic_etrium_cell" }, weight: 4.0f }
+		{ id: "7A000000002C0008", item: { count: 1, id: "ad_astra:jet_suit" }, weight: 1.0f }
+		{ id: "7A000000002C0009", item: { count: 1, id: "ad_astra:mars_globe" }, weight: 2.0f }
+		{ id: "7A000000002C000A", item: { count: 1, id: "ad_astra_giselle_addon:module_gravity_normalizing_unit" }, weight: 2.0f }
+	]
+	title: "Caixa de Marte"
+}

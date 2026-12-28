@@ -1,0 +1,23 @@
+{
+	icon: {
+		id: "pneumaticcraft:printed_circuit_board"
+	}
+	id: "7A00000000210000"
+	loot_size: 1
+	order_index: 42
+	rewards: [
+		{ id: "7A00000000210001", item: { count: 6, id: "pneumaticcraft:printed_circuit_board" }, weight: 10.0f }
+		{ id: "7A00000000210002", item: { count: 2, id: "pneumaticcraft:module_expansion_card" }, weight: 6.0f }
+		{ id: "7A00000000210003", item: { count: 1, id: "pneumaticcraft:assembly_program_drill" }, weight: 5.0f }
+		{ id: "7A00000000210004", item: { count: 1, id: "pneumaticcraft:micromissiles" }, weight: 4.0f }
+		{ id: "7A00000000210005", item: { count: 1, id: "pneumaticcraft:minigun" }, weight: 3.0f }
+		{ id: "7A00000000210006", item: { count: 1, id: "pneumaticcraft:memory_stick" }, weight: 3.0f }
+		{ id: "7A00000000210007", item: { count: 4, id: "pneumaticcraft:heat_frame" }, weight: 4.0f }
+		{ id: "7A00000000210008", item: { count: 64, id: "pneumaticcraft:programming_puzzle" }, weight: 5.0f }
+		{ id: "7A00000000210009", item: { count: 1, id: "pneumaticcraft:logistics_drone" }, weight: 5.0f }
+		{ id: "7A0000000021000A", item: { count: 1, id: "pneumaticcraft:harvesting_drone" }, weight: 5.0f }
+		{ id: "7A0000000021000B", item: { count: 1, id: "pneumaticcraft:collector_drone" }, weight: 4.0f }
+		{ id: "7A0000000021000C", item: { count: 1, id: "pneumaticcraft:drone_interface" }, weight: 3.0f }
+	]
+	title: "Caixa do montador"
+}

@@ -1,0 +1,13 @@
+name = "Spiral Dungeon of Babel"
+filename = "sdob-1.1.2-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5Zdqv8rG/versions/KfPlL4to/sdob-1.1.2-universal.jar"
+hash-format = "sha512"
+hash = "fd9e0df3353fcf8397cd8eb76b33890d9929bb30184455272ab418ac92665e0760ee8aadd8a70f788716174cd151451bbb8b370b0fb6966b0c4be8cf2529078e"
+
+[update]
+[update.modrinth]
+mod-id = "5Zdqv8rG"
+version = "KfPlL4to"

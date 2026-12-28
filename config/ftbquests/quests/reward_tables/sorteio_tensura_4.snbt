@@ -1,0 +1,24 @@
+{
+	icon: {
+		id: "tensura:hihiirokane_ingot"
+	}
+	id: "7A000000004C0000"
+	loot_size: 1
+	order_index: 85
+	rewards: [
+		{ id: "7A000000004C0001", item: { count: 2, id: "tensura:hihiirokane_ingot" }, weight: 8.0f }
+		{ id: "7A000000004C0002", item: { count: 6, id: "tensura:adamantite_ingot" }, weight: 9.0f }
+		{ id: "7A000000004C0003", item: { count: 2, id: "tensura:pure_magisteel_block" }, weight: 7.0f }
+		{ id: "7A000000004C0004", item: { count: 2, id: "tensura:revival_elixir" }, weight: 7.0f }
+		{ id: "7A000000004C0005", item: { count: 15, id: "tensura:gold_coin" }, weight: 7.0f }
+		{ id: "7A000000004C0006", item: { count: 2, id: "tensura:stellar_gold_coin" }, weight: 3.0f }
+		{ id: "7A000000004C0007", item: { count: 1, id: "tensura:daemon_core" }, weight: 4.0f }
+		{ id: "7A000000004C0008", item: { count: 6, id: "tensura:dragon_essence" }, weight: 5.0f }
+		{ existence: "MAX_EP", icon: { id: "tensura:high_quality_magic_crystal" }, id: "7A000000004C0009", title: "+1500 Pontos de Existência", type: "tensura_ftb:existence_value", value: 1500, weight: 6.0f }
+		{ id: "7A000000004C000A", item: { count: 1, id: "tensura:race_reset_scroll" }, weight: 1.0f }
+		{ id: "7A000000004C000B", item: { count: 1, id: "tensura:skill_reset_scroll" }, weight: 2.0f }
+		{ id: "7A000000004C000C", item: { count: 1, id: "tensura:royal_blood" }, weight: 3.0f }
+		{ id: "7A000000004C000D", item: { count: 16, id: "tensura:orichalcum_ingot" }, weight: 6.0f }
+	]
+	title: "Tesouro do Soberano"
+}

@@ -47,6 +47,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
@@ -215,6 +216,23 @@ public final class Legions {
 
     public static boolean isShadow(Entity entity) {
         return !RAISED.isEmpty() && RAISED.containsKey(entity.getUUID());
+    }
+
+    static boolean isAnyOut() {
+        return !RAISED.isEmpty();
+    }
+
+    /** Every shadow out that this player walks through. */
+    static Set<Integer> airTo(UUID player) {
+        if (RAISED.isEmpty()) return Set.of();
+        Set<Integer> air = new HashSet<>();
+        Map<UUID, Boolean> friends = new HashMap<>();
+        for (RaisedShadow raised : RAISED.values()) {
+            if (friends.computeIfAbsent(raised.owner, owner -> owner.equals(player) || BridgeConfig.SHADOW_FRIENDS_PASS.get() && ShadowTies.areAllies(owner, player))) {
+                air.add(raised.mob.getId());
+            }
+        }
+        return air;
     }
 
     @Nullable
@@ -489,6 +507,7 @@ public final class Legions {
         awake = true;
         // Before the body: whoever sees it appear already knows that it comes from below.
         ShadowScenePayload.send(level, mob, player, true);
+        Ghosts.tell(session.server);
         boolean added;
         try {
             added = level.addFreshEntity(mob);
@@ -679,6 +698,7 @@ public final class Legions {
         awake = now < awakeUntil;
         if (now % ShadowRules.TICKS == 0) {
             for (ServerPlayer player : server.getPlayerList().getPlayers()) everySecond(player);
+            Ghosts.tell(server);
         }
         for (Session session : List.copyOf(SESSIONS.values())) {
             if (!session.called.isEmpty() && now >= session.nextCall) callNext(session, now);
@@ -788,6 +808,7 @@ public final class Legions {
             if (!raised.risen) continue;
             ShadowMind.aim(raised, nearestFoe(session, mob), now);
             ShadowMind.keepClose(raised, player);
+            ShadowMind.breakFree(raised, player);
         }
         showState(session, player, false);
     }
@@ -827,6 +848,7 @@ public final class Legions {
     static void leave(ServerPlayer player) {
         hide(player, false);
         SESSIONS.remove(player.getUUID());
+        Ghosts.forget(player.getUUID());
     }
 
     /** The skill is gone. The collection stays, in case it comes back. */
@@ -841,6 +863,7 @@ public final class Legions {
         SESSIONS.clear();
         RAISED.clear();
         ShadowTies.clear();
+        Ghosts.clear();
         awake = false;
         awakeUntil = 0;
     }

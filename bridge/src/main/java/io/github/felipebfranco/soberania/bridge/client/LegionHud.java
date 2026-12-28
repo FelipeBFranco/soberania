@@ -81,7 +81,7 @@ final class LegionHud {
     }
 
     /** The first line under the icons of the effects, that come in one row for the good and another for the bad. */
-    private static int effects(LocalPlayer player) {
+    static int effects(LocalPlayer player) {
         int under = 0;
         for (MobEffectInstance effect : player.getActiveEffects()) if (effect.showIcon()) under = Math.max(under, effect.getEffect().value().isBeneficial() ? 27 : 53);
         return under;

@@ -1,0 +1,1 @@
+{"type":"neoforge:add_table","conditions":[{"condition":"minecraft:any_of","terms":[{"condition":"neoforge:loot_table_id","loot_table_id":"block_factorys_bosses:chests/underworld_arena_trash"}]}],"table":"soberania:baus/nether_1"}

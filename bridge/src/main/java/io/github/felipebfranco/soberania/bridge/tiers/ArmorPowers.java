@@ -350,7 +350,8 @@ public final class ArmorPowers {
 
     @SubscribeEvent
     public static void onKnockBack(LivingKnockBackEvent event) {
-        if (ArmorPower.STEADY.in(wornBy(event.getEntity()))) event.setCanceled(true);
+        // Whoever kneels stays put: not even the crystals push him out of the way.
+        if (CrownPowers.kneels(event.getEntity()) || ArmorPower.STEADY.in(wornBy(event.getEntity()))) event.setCanceled(true);
     }
 
     @SubscribeEvent

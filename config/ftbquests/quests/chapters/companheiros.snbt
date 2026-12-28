@@ -321,7 +321,7 @@
 				}
 				{
 					id: "5700000003008002"
-					item: { count: 64, id: "minecraft:golden_carrot" }
+					item: { count: 64, id: "minecraft:cooked_porkchop" }
 					type: "item"
 				}
 			]

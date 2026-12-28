@@ -139,7 +139,7 @@ texto = [
 ]
 depende = ["domar"]
 tarefas = ["avanco soberania:companheiros/umbreon | Domar um Umbreon"]
-premios = ["xp 90", "item minecraft:golden_carrot 64"]
+premios = ["xp 90", "item minecraft:cooked_porkchop 64"]
 icone = "soberania_companheiros:ovo_de_umbreon"
 opcional = true
 

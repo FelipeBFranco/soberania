@@ -192,6 +192,7 @@ public final class MiningPowers {
 
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
+        AreaMining.forget(event.getEntity().getUUID());
         OreSense.forget(event.getEntity().getUUID());
         HEAT.remove(event.getEntity().getUUID());
     }

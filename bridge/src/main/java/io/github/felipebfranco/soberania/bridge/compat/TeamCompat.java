@@ -35,6 +35,11 @@ public final class TeamCompat {
         return GUILD && Guild.sameParty(a, b) ? Bond.PARTY : Bond.NONE;
     }
 
+    /** Whether they play together, in the same team or in the same group of the guild. An allied team is another group. */
+    public static boolean sameGroup(UUID a, UUID b) {
+        return TEAMS && Teams.same(a, b) || GUILD && Guild.sameParty(a, b);
+    }
+
     // Only touched when each mod is there.
 
     private static final class Teams {

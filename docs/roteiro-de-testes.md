@@ -53,6 +53,8 @@ Mundo antigo serve para tudo, menos para lugar que já foi visitado.
 - [ ] Quem tem o **Domador das Sombras** mata uma criatura e recebe o aviso de sombra nova. Agachado, a tecla abre a Legião.
 - [ ] Ponha criaturas nos espaços e invoque todas, uma só e recolha. Elas saem com a aparência certa?
 - [ ] Elas só atacam quem você ataca ou quem ataca você? Umas não atacam as outras, nem gente do seu time?
+- [ ] Alguém do seu grupo apanha de um monstro perto de você: as sombras vão nele? E continuam quietas quando é só o amigo que ataca?
+- [ ] No mesmo grupo, a espada de um não fere nem empurra o outro? Fora do grupo, fere?
 - [ ] Metade do dano vai para as sombras? A que morre assim prende o espaço por uma hora?
 - [ ] Dá para ler e usar as sombras na tela sem atrapalhar as habilidades?
 - [ ] Ache e dome um bicho. Ele segue, senta, come e tem filhote? A montaria aceita sela e anda bem?

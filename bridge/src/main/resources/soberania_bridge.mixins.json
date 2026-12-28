@@ -31,6 +31,7 @@
     "LootTableMixin",
     "MobMixin",
     "OldGraveMixin",
+    "PlayerSweepMixin",
     "PowderSnowBlockMixin",
     "ProjectileMixin",
     "ProjectileReach",

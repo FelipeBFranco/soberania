@@ -10,7 +10,7 @@ ServerEvents.loaded(event => {
     livro.getCategories().values().iterator().forEachRemaining(c => c.getEntries().values().iterator().forEachRemaining(e => ents.push(e)))
     ents.forEach(e => { pags += e.getPages().size() })
     diz(livro.getCategories().size() == 8, `capítulos: ${livro.getCategories().size()}`)
-    diz(ents.length == 74, `entradas: ${ents.length}`); diz(pags == 202, `páginas: ${pags}`)
+    diz(ents.length == 74, `entradas: ${ents.length}`); diz(pags == 204, `páginas: ${pags}`)
     let idioma = JsonIO.read('config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json')
     ents.forEach(e => diz(!!idioma.get(String(e.getName())), `nome traduzido: ${e.getName()}`))
     idioma.forEach((k, v) => {

@@ -107,6 +107,7 @@ As teclas de combate (Z, X, C, V, R, N, G e H) têm uma função só, e nenhum m
 | **B** | Mochila (**Shift + B** com um baú à frente: guardar ou pegar) |
 | **Z** / **X** / **C** | Habilidades do Tensura 1, 2 e 3 (**Alt** troca o modo) |
 | **V** / **R** | Esquiva / habilidade de raça |
+| **Botão lateral do mouse** | Rolar no chão (Bosses'Rise). Sem esse botão, escolha outra tecla em Controles |
 | **N** | Nomear uma criatura |
 | **G** / **H** | Lançar magia do grimório / escolher a magia |
 | **O**, **,** e **.** | Livro do Ars Nouveau: abrir, magia anterior, próxima |
@@ -404,11 +405,12 @@ de qualquer mod. Da mesma criatura fica guardada a mais forte que caiu.
 - **Invocar:** em pé, a mesma tecla faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. **Alt** troca o modo, como nas
   outras habilidades. Cada invocação gasta magículas, e criatura forte custa mais.
 - **Espaços:** são 5. Dominar a habilidade abre 7, e despertar abre 10. Só cabe um chefe por vez.
-- **Na luta:** as sombras seguem você, correm atrás do inimigo e, se ficarem a mais de 100 blocos, reaparecem ao seu lado. Elas só atacam quem você ataca, ou quem ataca você ou elas. Com maestria, ficam até uma vez e meia mais fortes.
+- **Na luta:** as sombras seguem você, correm atrás do inimigo e, se ficarem a mais de 100 blocos, reaparecem ao seu lado. Elas atacam quem você ataca, quem ataca você ou elas, e quem ferir alguém do seu grupo a até 32 blocos de você. Você vem sempre primeiro. O que só o amigo ataca, elas deixam para ele. Com maestria, ficam até uma vez e meia mais fortes.
 - **Escudo:** metade do dano que você sofre é dividida entre as sombras dos espaços, estejam em campo ou não.
 - **Quando uma cai:** em combate, ela volta em 1 a 10 minutos. Se morrer recebendo o seu dano, ela e o espaço ficam presos por uma hora ou mais.
   Esse tempo só corre com você no jogo.
 - **Não atrapalham:** você, os amigos e as outras sombras passam por dentro delas, e dá para bater, minerar e pôr bloco através. Agache para mirar nelas.
+- **Entre amigos:** no mesmo time do FTB ou no mesmo grupo da guilda, golpe direto não fere nem empurra, com qualquer arma. Vale para todos, com ou sem sombras. É só para golpe direto: flecha ainda fere.
 - As sombras não quebram blocos e não deixam itens nem experiência. Elas voltam sozinhas se você sair, morrer ou trocar de dimensão.
 
 ## Companheiros

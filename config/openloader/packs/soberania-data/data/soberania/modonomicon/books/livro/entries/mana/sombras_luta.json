@@ -36,6 +36,16 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mana.sombras_luta.4.title",
    "text": "livro.soberania.mana.sombras_luta.4.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.5.title",
+   "text": "livro.soberania.mana.sombras_luta.5.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.sombras_luta.6.title",
+   "text": "livro.soberania.mana.sombras_luta.6.text"
   }
  ],
  "parents": [

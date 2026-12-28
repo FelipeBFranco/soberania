@@ -264,6 +264,8 @@ texto = [
   "Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto.",
   "",
   "Elas só atacam quem você ataca, ou quem ataca vocês, e reaparecem ao seu lado se passarem de &e100 blocos&r. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas.",
+  "",
+  "Elas também defendem quem é do seu &bgrupo&r e apanhar perto de você. Você continua vindo primeiro.",
 ]
 depende = ["invocar"]
 tarefas = ["marcar Enchi os meus espaços"]

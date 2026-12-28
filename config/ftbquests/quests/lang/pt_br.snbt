@@ -3012,7 +3012,7 @@
 		"As teclas de combate não dividem função com nenhum mod:"
 		""
 		"- &eZ&r, &eX&r e &eC&r: suas três habilidades. &eAlt&r troca o modo."
-		"- &eV&r: esquiva. &eR&r: habilidade de raça."
+		"- &eV&r: esquiva. &eBotão lateral do mouse&r: rolar no chão. &eR&r: habilidade de raça."
 		"- &eG&r: lançar magia do grimório. &eH&r: escolher qual."
 		"- &eN&r: nomear uma criatura. &eK&r: painel com raça, EP e habilidades."
 		""
@@ -9579,7 +9579,7 @@
 	quest.5700000001001000.quest_desc: [
 		"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três andam ao seu lado, e um é o chefe de um templo. Domados, &etodos lutam por você&r."
 		""
-		"Explore a pé a superfície do bioma certo: a cada &e15 a 30 minutos&r um deles aparece por perto e chama uma vez. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
+		"Explore a pé a superfície do bioma certo: a cada &e15 a 30 minutos&r um deles aparece por perto (o primeiro, em uns 5). Ele chama, um aviso diz de que lado está, e ele vem até você: espere parado. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
 		""
 		"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
 	]
@@ -9826,6 +9826,8 @@
 		"Sombra que cai em combate volta em &e1 a 10 minutos&r. A que morre pelo &eseu&r dano fica presa por uma hora ou mais, e o espaço vai junto."
 		""
 		"Elas só atacam quem você ataca, ou quem ataca vocês, e reaparecem ao seu lado se passarem de &e100 blocos&r. Nunca a sua equipe, o seu grupo da guilda ou a gente das colônias amigas."
+		""
+		"Elas também defendem quem é do seu &bgrupo&r e apanhar perto de você. Você continua vindo primeiro."
 	]
 	quest.5900000001007000.quest_subtitle: "Divisão justa de prejuízo"
 	quest.5900000001007000.title: "Metade para cada lado"

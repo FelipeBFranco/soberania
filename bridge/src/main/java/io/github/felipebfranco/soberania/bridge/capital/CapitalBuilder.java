@@ -29,7 +29,6 @@ final class CapitalBuilder {
     /** Width of the belt around the city where the land is reshaped to meet the streets. */
     static final int BELT = 24;
     private static final TicketType<ChunkPos> LAND = TicketType.create("soberania_capital", Comparator.comparingLong(ChunkPos::toLong));
-    private static final int CLEAR_ABOVE = 48;
     private static final int MAX_FOUNDATION = 64;
 
     private final ServerLevel level;
@@ -47,7 +46,7 @@ final class CapitalBuilder {
         long start = System.nanoTime();
         removeEntities();
         generateLand();
-        shapeBelt();
+        new CapitalBelt(level, origin, plan.width, plan.length, origin.getY() + plan.center.getY() - 1).shape();
         for (int x = 0; x < plan.width; x++) {
             for (int z = 0; z < plan.length; z++) column(x, z);
         }
@@ -59,8 +58,8 @@ final class CapitalBuilder {
     }
 
     private List<ChunkPos> land() {
-        return ChunkPos.rangeClosed(new ChunkPos(origin.offset(-BELT, 0, -BELT)),
-            new ChunkPos(origin.offset(plan.width + BELT, 0, plan.length + BELT))).toList();
+        return ChunkPos.rangeClosed(new ChunkPos(origin.offset(-BELT - 1, 0, -BELT - 1)),
+            new ChunkPos(origin.offset(plan.width + BELT + 1, 0, plan.length + BELT + 1))).toList();
     }
 
     /** Asks for all the land at once: chunk by chunk, seven of a server's eight cores would sit idle. */
@@ -104,34 +103,6 @@ final class CapitalBuilder {
             if (there.isSolidRender(level, cursor)) return;
             set(x, y, z, (y > fromY - 3 ? Blocks.DIRT : Blocks.STONE).defaultBlockState());
         }
-    }
-
-    private void shapeBelt() {
-        int street = origin.getY() + plan.center.getY() - 1;
-        for (int x = -BELT; x < plan.width + BELT; x++) {
-            for (int z = -BELT; z < plan.length + BELT; z++) {
-                int away = Math.max(Math.max(-x, x - plan.width + 1), Math.max(-z, z - plan.length + 1));
-                if (away <= 0) continue;
-                int worldX = origin.getX() + x;
-                int worldZ = origin.getZ() + z;
-                int land = level.getHeight(Heightmap.Types.OCEAN_FLOOR, worldX, worldZ) - 1;
-                int wanted = Mth.floor(Mth.lerp(Mth.clamp((float) away / BELT, 0, 1), street, land) + 0.5F);
-                BlockState skin = surface(level.getBlockState(cursor.set(worldX, land, worldZ)));
-                int top = Math.max(level.getHeight(Heightmap.Types.WORLD_SURFACE, worldX, worldZ), wanted);
-                // Near the wall everything above the slope goes, trees included; further out only what blocks the slope.
-                int clearTo = away <= 6 ? Math.max(top, wanted + CLEAR_ABOVE) : Math.max(land, wanted);
-                for (int y = clearTo; y > wanted; y--) set(worldX, y, worldZ, Blocks.AIR.defaultBlockState());
-                if (wanted != land) {
-                    set(worldX, wanted, worldZ, skin);
-                    foundation(worldX, wanted - 1, worldZ);
-                }
-            }
-        }
-    }
-
-    private static BlockState surface(BlockState land) {
-        return land.isAir() || !land.getFluidState().isEmpty() || !land.is(net.minecraft.tags.BlockTags.DIRT) && !land.is(net.minecraft.tags.BlockTags.SAND)
-            ? Blocks.GRASS_BLOCK.defaultBlockState() : land;
     }
 
     private void set(int x, int y, int z, BlockState state) {

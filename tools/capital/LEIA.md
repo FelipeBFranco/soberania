@@ -27,7 +27,7 @@ Python 3 puro (testado no 3.12).
 No sul da praça, sobre a avenida (eixo em x 128, z 229): uma roda dentada em pé, meio enterrada, com 25 de largura, 18 acima da rua (contando os brotos de cristal) e passagem de 9 livres por dentro. Metade oeste de cobre e latão, metade leste de cristal, como as alas da cidadela. No alto, a costura acesa e a engrenagem da casa; no vão, as luzes nos raios da Roda do Dharma. Sem letras e sem figura humana. As medidas estão no começo do `monumento.py`: a roda é vazada, baixa e com um vão entre dentes no alto para deixar ver o portal, o relógio e as torres do castelo. Aumentar `EIXO` ou pôr um dente no alto tapa o relógio.
 
 ## Como ela entra no mundo
-O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, suaviza 24 blocos em volta e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.
+O arquivo vai para `bridge/src/main/resources/capital/capital.schem`. O `soberania_bridge` escolhe terreno plano e seco perto do ponto inicial, cola a cidade, completa a fundação, acerta os 24 blocos em volta (veja Arredores) e põe uma pessoa em cada marcador. Em servidor dedicado o terreno é gerado aos poucos, antes da colagem, para o watchdog não derrubar o servidor.
 
 **Mundos antigos:** `capital-160x160.schem` e `capital-257x257.schem` são as cidades anteriores. O mundo guarda o tamanho da cidade que recebeu, e o mod usa a planta de mesma largura e comprimento; sem isso, `recolar` poria a cidade nova sobre os vizinhos. Não apague esses arquivos. Ao publicar outra planta, guarde a atual como `capital-257x337.schem` e mude o tamanho da nova: posto de guarda que muda de lugar conta como pessoa nova.
 
@@ -37,6 +37,11 @@ Mudou a planta sem mudar o tamanho? O mundo que já tem capital não é recolado
 2. `gerar_conserto.py antiga.schem capital.schem <n>`, com `n` um acima do último, e suba `CapitalSwaps.LATEST` no bridge.
 
 Cada mundo guarda o número do último conserto e faz os que faltam uma vez só, na subida do servidor. O chão é carregado em segundo plano e as trocas saem aos poucos, por tique. Só é trocado o bloco que continua como a cidade foi entregue: o que alguém pôs, tirou ou mudou fica. Porta é tudo ou nada: se uma das folhas foi mexida, o par inteiro fica como está. O registro diz quantos blocos foram trocados, quantos já estavam certos e quais ficaram. `/soberania capital consertar` (permissão 3) repassa todos. Conserto publicado não se edita: faça outro.
+
+## Arredores
+O `CapitalBelt` mede o chão de verdade logo fora do cinturão de 24 blocos (ignora copa de árvore, tronco e ilha flutuante) e faz uma rampa regular da rua até ele. Cidade nova já nasce assim. Até a 0.24.0-beta.1 o cinturão tomava copas e ilhas por chão e erguia barrancos em volta da cidade, um deles na frente do portão norte e outro na do oeste.
+
+Na cidade já erguida nada muda sozinho: `/soberania capital arredores ver` (permissão 3) só conta o que mudaria e `/soberania capital arredores` faz, aos poucos, por tique. Coluna com bloco que não é natural, e as vizinhas a até 2 blocos, ficam como estão. Natural é o que está na etiqueta `soberania_bridge:terreno`: bloco de terreno de mod que faltar nela só deixa a coluna sem acerto. Repetir não muda mais nada. Faça cópia do mundo antes: não há como desfazer.
 
 ## Portas
 - `porta()` do `pecas.py` põe as dobradiças nas pontas, para as folhas se abrirem do meio para fora. Use só porta que abre com a mão: ferro e `forbidden_arcanus:deorum_door` pedem redstone.

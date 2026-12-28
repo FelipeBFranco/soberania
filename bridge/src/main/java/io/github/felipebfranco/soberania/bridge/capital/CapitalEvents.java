@@ -70,6 +70,7 @@ public final class CapitalEvents {
     static void build(MinecraftServer server) throws IOException {
         CapitalData data = CapitalData.of(server);
         CapitalRepair.stop();
+        CapitalBelt.stop();
         builder(server).build();
         data.markBuilt();
         server.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, server);
@@ -89,6 +90,7 @@ public final class CapitalEvents {
         waiting = null;
         waited = 0;
         CapitalRepair.stop();
+        CapitalBelt.stop();
         CapitalData data = CapitalData.of(event.getServer());
         if (!data.isPlanned()) return;
         if (data.isBuilt()) {
@@ -107,6 +109,7 @@ public final class CapitalEvents {
     public static void onFirstTick(ServerTickEvent.Pre event) {
         if (toSettle) update(event.getServer(), false);
         CapitalRepair.tick();
+        CapitalBelt.tick();
         if (!toBuild) return;
         MinecraftServer server = event.getServer();
         if (server.isDedicatedServer()) {

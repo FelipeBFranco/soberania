@@ -26,6 +26,12 @@ if all('lixo_pilhas' in B[i] for i in ok):
     print('mais sujos antes:', [(i, f"{A[i]['lixo_pilhas'] / A[i]['pilhas']:.0%}") for i in sorted((i for i in todos if A[i]['pilhas'] > 1), key=lambda i: -A[i]['lixo_pilhas'] / A[i]['pilhas'])[:15]])
     print('mediana fora de 10%:', [(i, A[i]['mediana'], B[i]['mediana']) for i in ok if abs(B[i]['mediana'] - A[i]['mediana']) > .1 * max(A[i]['mediana'], 20)][:40])
 print('\ntransbordam (mais de 27 pilhas) em mais de 1 a cada 10:', [(i, A[i].get('transborda'), B[i]['transborda']) for i in ok if B[i].get('transborda', 0) > .1])
+# Item que não está na lista de lixo e quase sumiu dos baús: é defeito da limpeza (foi assim que as poções do Tensura apareceram)
+lixo = {l.split('\t')[0] for l in open(re.sub(r'[^/]*$', '', sys.argv[3]) + 'lixo.txt')}; quantos = [collections.Counter(), collections.Counter()]
+for c, S in zip(quantos, (A, B)):
+    for i in A.keys() & B.keys():
+        for x, a in S[i].get('itens', {}).items(): c[x.split('#')[0]] += a[0]
+print('fora da lista de lixo e caiu mais de 30%:', [(x, round(n, 2), round(quantos[1][x], 2)) for x, n in quantos[0].most_common() if x not in lixo and n > .5 and quantos[1][x] < .7 * n])
 tem = lambda S, i, r: 1 - math.prod(1 - a[0] for x, a in S[i]['itens'].items() if re.search(r, x))
 for nome, r in (('relíquia (Artifacts, Relics, Reliquary)', '^(artifacts|relics|reliquary):'), ('ósmio', 'osmium'), ('minério ou metal de mod', '^(?!minecraft:).*(ingot|raw_|_ore)'), ('item do Tensura', '^tensura:'), ('equipamento com afixo', '#(common|uncommon|rare|epic|mythic)')):
     print(nome, {n: f'{st.mean(tem(A, i, r) for i in ok if F[i][1] == n):.0%} → {st.mean(tem(B, i, r) for i in ok if F[i][1] == n):.0%}' for n in (1, 2, 3, 4)})

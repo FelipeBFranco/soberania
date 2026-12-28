@@ -10,7 +10,12 @@ import io.github.felipebfranco.soberania.bridge.network.DialoguePayload;
 import io.github.felipebfranco.soberania.bridge.npc.shop.ShopCounter;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.trading.ItemCost;
+import net.neoforged.bus.api.EventPriority;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 import java.util.HashMap;
@@ -35,6 +40,18 @@ public final class NpcDialogue {
     private record Talk(int npc, List<Choice> choices) {}
 
     private NpcDialogue() {}
+
+    /**
+     * Clicking on someone is talking to them, whatever is in the hand. The grave key takes over the common click on any creature, and it is
+     * what whoever has just died is holding: this comes one step before it.
+     */
+    @SubscribeEvent(priority = EventPriority.HIGHEST)
+    public static void onClick(PlayerInteractEvent.EntityInteractSpecific event) {
+        if (!(event.getTarget() instanceof SoberaniaNpc npc) || event.getHand() != InteractionHand.MAIN_HAND) return;
+        event.setCanceled(true);
+        event.setCancellationResult(InteractionResult.sidedSuccess(event.getLevel().isClientSide));
+        if (event.getEntity() instanceof ServerPlayer player) open(player, npc);
+    }
 
     public static void open(ServerPlayer player, SoberaniaNpc npc) {
         if (npc.isEnvoy()) {

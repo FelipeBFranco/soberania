@@ -2,7 +2,11 @@ package io.github.felipebfranco.soberania.bridge.loot;
 
 import com.google.gson.JsonParser;
 import com.mojang.serialization.JsonOps;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.nbt.ListTag;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.storage.loot.LootTable;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -31,6 +35,19 @@ public final class ChestCleanerTest {
         for (ChestCleaner.Place place : rules.places()) for (ResourceLocation chest : place.chests()) check(seen.add(chest), chest + " in one place only");
         check(seen.size() > 700, "the pack's chests are all there");
         check(rules.fixed().size() > 5, "something to put in the chests that have no table");
+
+        ResourceKey<LootTable> table = rules.empty().get("tlc");
+        check(table != null, "the castle's empty chests have a table");
+        CompoundTag bare = new CompoundTag();
+        bare.put("Items", new ListTag());
+        check(ChestCleaner.fill(bare, table) && bare.getString("LootTable").equals(table.location().toString()), "an empty chest gets the table");
+        check(!ChestCleaner.fill(bare, table), "a chest with a table keeps its own");
+        check(!ChestCleaner.fill(new CompoundTag(), null), "structures nobody listed stay as they are");
+        CompoundTag full = new CompoundTag();
+        ListTag items = new ListTag();
+        items.add(new CompoundTag());
+        full.put("Items", items);
+        check(!ChestCleaner.fill(full, table) && !full.contains("LootTable"), "a chest with items stays as it is");
         System.out.println("ChestCleanerTest: " + checks + " checks passed");
     }
 

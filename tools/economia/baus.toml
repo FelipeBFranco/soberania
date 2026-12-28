@@ -262,6 +262,8 @@ trocas = 2
 minimo = 3
 # Alguns baús vêm com os itens escritos no arquivo da estrutura, sem tabela (mansão: 8 pilhas de flor; cabana de cogumelo: 12 de tigela). Neles entram estes
 fixos = ["minecraft:bread 4", "minecraft:iron_ingot 3", "minecraft:string 6", "minecraft:raw_copper 6", "minecraft:gunpowder 5", "minecraft:gold_ingot 2", "minecraft:experience_bottle 2", "mekanism:raw_osmium 3", "minecraft:ender_pearl 1", "minecraft:lapis_lazuli 6", "minecraft:arrow 12", "minecraft:golden_carrot 4"]
+# Baú e barril que o autor da masmorra deixou sem nada: ganham a tabela do próprio lugar
+vazios = { tlc = "tlc:chests/house", sdob = "sdob:chests/loot_1", dungeons_arise_seven_seas = "dungeons_arise_seven_seas:chests/pirate_junk/pirate_junk_normal" }
 
 # Baús que o próprio mod já enche até perto dos 27 espaços: o que passa disso o jogo joga fora, às vezes o troféu do chefe.
 # Neles o acréscimo vem num sorteio só do tema, 2,5 vezes mais valioso, sem os minérios. A lista saiu da medição (coluna transborda).

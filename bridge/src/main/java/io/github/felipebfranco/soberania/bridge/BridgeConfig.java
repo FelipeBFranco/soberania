@@ -86,6 +86,15 @@ public final class BridgeConfig {
         .comment("O portador e as sombras dele se atravessam sempre. Ligado, os amigos dele (time do FTB, time aliado e grupo da guilda) também atravessam as sombras.")
         .define("sombras.amigos_atravessam", true);
 
+    public static final ModConfigSpec.IntValue SHADOW_GUARD_RANGE = BUILDER
+        .comment("Até quantos blocos do portador as sombras defendem quem é do grupo dele (mesmo time do FTB ou mesmo grupo da guilda): elas atacam quem ferir o amigo.",
+            "O portador vem sempre primeiro. As sombras só partem para inimigo a até 40 blocos delas. 0 desliga, e elas voltam a defender só o portador.")
+        .defineInRange("sombras.defende_o_grupo_ate", 32, 0, 40);
+
+    public static final ModConfigSpec.BooleanValue GROUP_PEACE = BUILDER
+        .comment("Quem é do mesmo grupo (mesmo time do FTB ou mesmo grupo da guilda) não se fere nem se empurra com golpe direto, com qualquer arma ou de mão vazia. Flecha e magia não entram nisso.")
+        .define("grupo.golpe_direto_nao_fere", true);
+
     /** Of the screen. */
     public enum Side { ESQUERDA, DIREITA }
 

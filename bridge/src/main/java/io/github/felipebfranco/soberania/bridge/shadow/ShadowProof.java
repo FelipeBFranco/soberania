@@ -1,5 +1,7 @@
 package io.github.felipebfranco.soberania.bridge.shadow;
 
+import com.mojang.authlib.GameProfile;
+import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.mixin.ProjectileReach;
 import net.minecraft.core.BlockPos;
@@ -25,6 +27,9 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
+import net.neoforged.neoforge.common.CommonHooks;
+import net.neoforged.neoforge.common.damagesource.DamageContainer;
+import net.neoforged.neoforge.common.util.FakePlayer;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -60,6 +65,7 @@ final class ShadowProof {
             proof.asAir(out.get(0).mob, out.get(1).mob);
             proof.withFriends(out.get(0).mob);
             proof.atWar(out);
+            proof.forTheGroup(out);
         } catch (RuntimeException | LinkageError e) {
             SoberaniaBridge.LOG.warn("The proof of the shadows stopped halfway", e);
             proof.check("a prova chegou ao fim (veja o registro do servidor)", () -> false);
@@ -237,6 +243,71 @@ final class ShadowProof {
         hit(harm.arrow(arrowOf(bearer), bearer), sheep);
         check("e quem ele fere de longe também", () -> Legions.isFoe(id, sheep));
         check("só eles, e mais ninguém", () -> !Legions.isFoe(id, cow) && !hit(harm.mobAttack(one), cow));
+    }
+
+    /** Somebody else of the group is hurt. No other player has to be there: these two only exist for the proof, and nobody sees them. */
+    private void forTheGroup(List<RaisedShadow> out) {
+        int range = BridgeConfig.SHADOW_GUARD_RANGE.get();
+        if (range < 3) {
+            lines.add("(a defesa do grupo está desligada na configuração: sombras.defende_o_grupo_ate)");
+            return;
+        }
+        Mob one = out.get(0).mob;
+        FakePlayer mate = somebody("Amigo"), stranger = somebody("Estranho");
+        ShadowTies.pretend(mate);
+        try {
+            Mob zombie = dummy(EntityType.ZOMBIE), husk = dummy(EntityType.HUSK), cow = dummy(EntityType.COW), wolf = dummy(EntityType.WOLF);
+            Legions.makePeace(bearer);
+            check("quem fere um jogador de fora do grupo não vira inimigo", () -> strikes(harm.mobAttack(zombie), stranger) && !Legions.hasFoes(id));
+            mate.setPos(bearer.position().add(range + 1, 0, 0));
+            check("quem fere o amigo longe do portador não vira inimigo", () -> strikes(harm.mobAttack(zombie), mate) && !Legions.hasFoes(id));
+            mate.setPos(bearer.position().add(range - 1, 0, 0));
+            check("quem fere o amigo perto vira inimigo, e todas miram nele na hora", () -> strikes(harm.mobAttack(zombie), mate) && Legions.isFoe(id, zombie) && allAimAt(out, zombie));
+            check("a sombra fere quem feriu o amigo, e não toca no amigo", () -> hit(harm.mobAttack(one), zombie) && !strikes(harm.mobAttack(one), mate) && !hit(harm.mobAttack(one), cow));
+            hit(harm.mobAttack(zombie), one);
+            check("quem fere o portador vem primeiro, mesmo com o outro revidando mais perto", () -> {
+                husk.setPos(zombie.position().add(6, 0, 0));
+                boolean landed = hit(harm.mobAttack(husk), bearer);
+                boolean atOnce = allAimAt(out, husk);
+                Legions.thinkNow(bearer);
+                return landed && atOnce && Legions.isFoe(id, zombie) && allAimAt(out, husk);
+            });
+            check("o amigo sai do grupo: quem feriu só ele é esquecido, quem feriu o portador não", () -> {
+                ShadowTies.pretend(mate);
+                Legions.thinkNow(bearer);
+                boolean right = !Legions.isFoe(id, zombie) && Legions.isFoe(id, husk);
+                ShadowTies.pretend(mate);
+                return right;
+            });
+            Legions.makePeace(bearer);
+            check("quem só o amigo ataca não vira inimigo", () -> strikes(harm.playerAttack(mate), cow) && !Legions.hasFoes(id));
+            check("o portador fere o amigo: nada acontece", () -> strikes(harm.playerAttack(bearer), mate) && !Legions.hasFoes(id));
+            ShadowTies.pretend(wolf);
+            check("o bicho do grupo fere o amigo: nada acontece", () -> strikes(harm.mobAttack(wolf), mate) && !Legions.hasFoes(id));
+            Mob evoker = dummy(EntityType.EVOKER);
+            Vex sent = vexOf(evoker);
+            check("invocação de outro no amigo: ela e quem invocou viram inimigos", () -> strikes(harm.mobAttack(sent), mate) && Legions.isFoe(id, sent) && Legions.isFoe(id, evoker));
+            Legions.makePeace(bearer);
+            check("um jogador de fora fere o amigo: vira inimigo, como quando fere o portador", () -> strikes(harm.playerAttack(stranger), mate) && Legions.isFoe(id, stranger));
+        } finally {
+            ShadowTies.forget(mate);
+        }
+    }
+
+    private static boolean allAimAt(List<RaisedShadow> out, LivingEntity foe) {
+        return out.stream().allMatch(raised -> raised.foe == foe);
+    }
+
+    private FakePlayer somebody(String name) {
+        FakePlayer player = new FakePlayer(level, new GameProfile(UUID.randomUUID(), name));
+        player.setPos(bearer.position().add(2, 0, 0));
+        extras.add(player);
+        return player;
+    }
+
+    /** As far as the rules go. A player who never entered the world cannot really be hurt. */
+    private static boolean strikes(DamageSource source, LivingEntity victim) {
+        return !CommonHooks.onEntityIncomingDamage(victim, new DamageContainer(source, 1));
     }
 
     /** The bearer never touches it. It stays in the collection afterwards. */

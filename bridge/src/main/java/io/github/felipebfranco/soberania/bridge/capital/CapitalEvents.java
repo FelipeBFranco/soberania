@@ -12,6 +12,7 @@ import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
+import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.level.GameRules;
@@ -190,7 +191,9 @@ public final class CapitalEvents {
     @SubscribeEvent
     public static void onBadAir(MobEffectEvent.Applicable event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || player.level().dimension() != Level.OVERWORLD) return;
-        if (!event.getEffectInstance().is(TensuraMobEffects.getReference(TensuraMobEffects.MAGICULE_POISON))) return;
+        MobEffectInstance effect = event.getEffectInstance();
+        // The land's own poison comes as an ambient effect with no particles. That of a food, a spell or a blow does not, and stays.
+        if (effect == null || !effect.isAmbient() || effect.isVisible() || !effect.is(TensuraMobEffects.getReference(TensuraMobEffects.MAGICULE_POISON))) return;
         BoundingBox area = CapitalData.of(player.server).area(CapitalBuilder.BELT);
         if (area == null || !area.isInside(player.blockPosition())) return;
         if (TensuraStorages.getExistenceFrom(player).getMagicule() <= EnergyHelper.getMaxMagicule(player)) event.setResult(MobEffectEvent.Applicable.Result.DO_NOT_APPLY);

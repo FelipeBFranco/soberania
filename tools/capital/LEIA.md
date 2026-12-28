@@ -43,6 +43,9 @@ O `CapitalBelt` mede o chão de verdade logo fora do cinturão de 24 blocos (ign
 
 Na cidade já erguida nada muda sozinho: `/soberania capital arredores ver` (permissão 3) só conta o que mudaria e `/soberania capital arredores` faz, aos poucos, por tique. Coluna com bloco que não é natural, e as vizinhas a até 2 blocos, ficam como estão. Natural é o que está na etiqueta `soberania_bridge:terreno`: bloco de terreno de mod que faltar nela só deixa a coluna sem acerto. Repetir não muda mais nada. Faça cópia do mundo antes: não há como desfazer.
 
+## Ar da cidade
+No mundo do servidor a cidade nasceu sobre um pedaço de Floresta Ancestral do Tensura, com 6.667 magículas por chunk em vez de 500, e isso envenena quem ainda tem pouca energia. `CapitalEvents.onBadAir` barra só o veneno que vem do bioma, só para jogador e só na cidade e no cinturão. Veneno de comida, de magia e de quem passou do próprio limite de magícula segue igual, e fora do cinturão a floresta continua perigosa.
+
 ## Portas
 - `porta()` do `pecas.py` põe as dobradiças nas pontas, para as folhas se abrirem do meio para fora. Use só porta que abre com a mão: ferro e `forbidden_arcanus:deorum_door` pedem redstone.
 - Portas em par abrem juntas com um clique, no mundo inteiro, pelo `DoorPairs` do bridge (`portas.abrem_em_par`).

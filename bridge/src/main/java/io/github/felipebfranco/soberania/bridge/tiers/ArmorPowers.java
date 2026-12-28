@@ -232,7 +232,7 @@ public final class ArmorPowers {
     }
 
     /** What part of the cost of a spell this player pays now. */
-    static double magicCost(ServerPlayer player) {
+    public static double magicCost(ServerPlayer player) {
         return isSurging(player, SESSIONS.get(player.getUUID()), ArmorPower.RESONANCE) ? ArmorConfig.MAGIC_COST.get() : 1;
     }
 

@@ -6,6 +6,7 @@
   "mixins": [
     "AbstractEntityAIGuardMixin",
     "ArchitecturyEventFactoryMixin",
+    "ArmorMagicCostMixin",
     "CitizenDataMixin",
     "DivinationRodItemMixin",
     "EntityMixin",

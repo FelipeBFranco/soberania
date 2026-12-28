@@ -93,6 +93,11 @@ public final class MetalEffect extends Entity {
         target.level().addFreshEntity(crystals);
     }
 
+    static boolean isHeld(LivingEntity body) {
+        AttributeInstance speed = body.getAttribute(Attributes.MOVEMENT_SPEED);
+        return speed != null && speed.hasModifier(HELD);
+    }
+
     static void slash(ServerPlayer player) {
         int range = BridgeConfig.TOOLS.slashRange.get();
         MetalEffect slash = of(Kind.SLASH, player.level(), (int) Math.ceil(range / FLIGHT), 3);
@@ -144,7 +149,7 @@ public final class MetalEffect extends Entity {
         BlockHitResult wall = level().clip(new ClipContext(from, position(), ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, this));
         if (wall.getType() != HitResult.Type.MISS) setPos(wall.getLocation());
         for (LivingEntity foe : Sides.foesAround(owner, new AABB(from, position()).inflate(1.3, 0.7, 1.3))) {
-            if (cut.add(foe) && foe.hasLineOfSight(this)) ArmorPowers.strike(owner, foe, damageSources().playerAttack(owner), damage);
+            if (foe.hasLineOfSight(this) && cut.add(foe)) ArmorPowers.strike(owner, foe, damageSources().playerAttack(owner), damage);
         }
         if (wall.getType() != HitResult.Type.MISS) discard();
     }

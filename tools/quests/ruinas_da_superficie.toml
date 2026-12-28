@@ -81,7 +81,7 @@ texto = [
 ]
 depende = ["sala_de_monstros"]
 tarefas = ["avanco betterdungeons:zombie_dungeon | Pisar numa Catacumba"]
-premios = ["xp 150", "item minecraft:golden_apple 4"]
+premios = ["xp 150", "sorteio saque_1"]
 icone = "minecraft:zombie_head"
 
 [[q]]
@@ -160,7 +160,7 @@ texto = [
 ]
 depende = ["bussola"]
 tarefas = ["avanco betterdeserttemples:temple_entry | Entrar num templo do deserto"]
-premios = ["xp 150", "item minecraft:gold_block 4"]
+premios = ["xp 150", "sorteio saque_1"]
 icone = "minecraft:chiseled_sandstone"
 
 [[q]]

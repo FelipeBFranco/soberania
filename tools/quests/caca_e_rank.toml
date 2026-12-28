@@ -178,7 +178,7 @@ texto = [
 ]
 depende = ["couro", "rank_d"]
 tarefas = ["avanco tensura:ripoff_elytra"]
-premios = ["xp 60", "item minecraft:firework_rocket 32"]
+premios = ["xp 60", "item minecraft:firework_rocket 64"]
 
 [[q]]
 nome = "formiga"

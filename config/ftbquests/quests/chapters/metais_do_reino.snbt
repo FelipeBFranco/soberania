@@ -1,0 +1,930 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "metais_do_reino"
+	group: "0A000000000000E6"
+	icon: {
+		id: "soberania:lingote_de_soberanio"
+	}
+	id: "5B00000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 9.06d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.08d, x: 2.17d, y: 3.88d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.08d, x: 2.17d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_stiflerita.png", order: 2, rotation: 0.0d, width: 2.33d, x: 1.3d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 9.06d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.88d, x: 8.12d, y: 3.88d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.88d, x: 8.12d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_velarita.png", order: 2, rotation: 0.0d, width: 1.92d, x: 5.87d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 7.32d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 8.31d, x: 3.56d, y: 11.3d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 8.31d, x: 3.56d, y: 8.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_soberanio.png", order: 2, rotation: 0.0d, width: 2.17d, x: 1.23d, y: 8.53d }
+		{ alpha: 80, color: 0, height: 7.32d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.64d, x: 9.51d, y: 11.3d }
+		{ alpha: 70, color: 13161180, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.64d, x: 9.51d, y: 8.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_cetro.png", order: 2, rotation: 0.0d, width: 1.67d, x: 8.54d, y: 8.53d }
+	]
+	order_index: 11
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4000000001002000"]
+			description: [
+				"O primeiro metal do reino dorme na &bardósia&r, lá embaixo, entre as camadas &e-60 e -12&r. Só uma picareta de &enetherita&r tira a &bStiflerita&r da pedra."
+				""
+				"O mundo já existia antes dela? Não faz mal: os veios aparecem também em terra antiga. Colônia e terra com dono ficam de fora."
+				""
+				"&7Dica: a Câmara de Enriquecimento do Mekanism faz dois brutos de cada minério. Leve Toque Suave.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:stiflerita_bruta"
+			}
+			id: "5B00000001001000"
+			rewards: [
+				{
+					id: "5B00000003001001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5B00000003001002"
+					item: { count: 4, id: "mekanism:alloy_atomic" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Ela esperava alguém com a picareta certa"
+			tasks: [
+				{
+					id: "5B00000002001001"
+					item: { count: 1, id: "soberania:stiflerita_bruta" }
+					type: "item"
+				}
+			]
+			title: "O fundo do mundo"
+			x: 2.55d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5B00000001001000"]
+			description: [
+				"O &bDecreto Imperial&r é o molde da &emesa de ferraria&r, e cada peça gasta um. Ele leva Coração do Reino, Peça de Mestre, Sigilo Arcano e o metal. Cada receita faz &edois&r."
+				""
+				"A conta é sempre a mesma: &edecreto + peça + lingote&r. A netherita vira Stiflerita, a Stiflerita vira Velarita, a Velarita vira Soberânio. Ninguém pula degrau, e cada nível soma os poderes do anterior."
+				""
+				"&7Dica: o equipamento destes metais não gasta. Escolha com calma qual peça vai primeiro.&r"
+			]
+			icon: {
+				id: "soberania:decreto_de_stiflerita"
+			}
+			id: "5B00000001002000"
+			rewards: [
+				{
+					id: "5B00000003002001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5B00000003002002"
+					item: { count: 4, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+			]
+			subtitle: "Assinado, selado e pesado"
+			tasks: [
+				{
+					id: "5B00000002002001"
+					item: { count: 1, id: "soberania:decreto_de_stiflerita" }
+					type: "item"
+				}
+			]
+			title: "Papel timbrado"
+			x: 1.8d
+			y: 3.57d
+		}
+		{
+			dependencies: ["5B00000001002000"]
+			description: [
+				"Com a picareta de Stiflerita, o minério &ejá sai em lingote&r. E ela tem um &bMotor&r: enquanto você não para, minera cada vez mais rápido, até o dobro."
+				""
+				"&eAgache e clique com o direito&r para trocar o modo, quando quiser o minério inteiro."
+				""
+				"É ela que abre o próximo veio, no Nether."
+			]
+			icon: {
+				id: "soberania:picareta_de_stiflerita"
+			}
+			id: "5B00000001003000"
+			rewards: [
+				{
+					id: "5B00000003003001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003003002"
+					table_id: 8791026472629764096L
+					type: "random"
+				}
+			]
+			subtitle: "Quanto mais trabalha, mais quer trabalhar"
+			tasks: [
+				{
+					id: "5B00000002003001"
+					item: { count: 1, id: "soberania:picareta_de_stiflerita" }
+					type: "item"
+				}
+			]
+			title: "Motor quente"
+			x: 1.05d
+			y: 5.22d
+		}
+		{
+			dependencies: ["5B00000001003000"]
+			description: [
+				"O &bPaxel&r é picareta, machado e pá na mesma mão. Junte as &etrês do mesmo metal&r com um lingote."
+				""
+				"Os encantamentos vão junto, e os poderes também."
+			]
+			icon_scale: 0.8d
+			icon: {
+				id: "soberania:paxel_de_stiflerita"
+			}
+			id: "5B00000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5B00000003004001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003004002"
+					table_id: 8791026472631271424L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Dois espaços de volta na mochila"
+			tasks: [
+				{
+					id: "5B00000002004001"
+					item: { count: 1, id: "soberania:paxel_de_stiflerita" }
+					type: "item"
+				}
+			]
+			title: "Três em um"
+			x: 1.05d
+			y: 6.87d
+		}
+		{
+			dependencies: ["5B00000001001000"]
+			description: [
+				"A &bFornalha de Stiflerita&r nasce de uma de netherita e funde &e16 itens por vez&r, a carvão. Uma pilha de ferro leva um segundo; a fornalha de pedra levaria mais de dez minutos."
+				""
+				"Ela aceita &baprimoramentos&r, com o botão direito: com o de &eFábrica&r trabalha com energia e abre seis filas; com o de &eGerador&r para de fundir e produz energia."
+				""
+				"&7Dica: a Melhoria de fornalha troca a antiga no lugar, sem desmontar a sala.&r"
+			]
+			icon_scale: 0.8d
+			icon: {
+				id: "ironfurnaces:allthemodium_furnace"
+			}
+			id: "5B00000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "5B00000003005001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5B00000003005002"
+					item: { count: 1, id: "ironfurnaces:augment_factory" }
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Sessenta e quatro ferros em um segundo"
+			tasks: [
+				{
+					id: "5B00000002005001"
+					item: { count: 1, id: "ironfurnaces:allthemodium_furnace" }
+					type: "item"
+				}
+			]
+			title: "Dezesseis de uma vez"
+			x: 3.3d
+			y: 3.57d
+		}
+		{
+			dependencies: ["5B00000001002000"]
+			description: [
+				"Os poderes pedem as &equatro peças&r. Com elas, fogo e lava não ferem, ninguém empurra você, e quem bate de perto pega fogo."
+				""
+				"Lutar enche um &bmedidor&r. Cheio, ele solta a &6Caldeira&r: dez segundos de mais força e velocidade. Correndo, você atropela. E queda não machuca: solta uma onda de choque."
+				""
+				"Amigo, companheiro, sombra e morador nunca se ferem com isso."
+			]
+			icon: {
+				id: "soberania:peitoral_de_stiflerita"
+			}
+			id: "5B00000001006000"
+			rewards: [
+				{
+					id: "5B00000003006001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003006002"
+					table_id: 8791026472633630720L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Pressão boa é pressão alta"
+			tasks: [
+				{
+					id: "5B00000002006001"
+					item: { count: 1, id: "soberania:elmo_de_stiflerita" }
+					type: "item"
+				}
+				{
+					id: "5B00000002006002"
+					item: { count: 1, id: "soberania:peitoral_de_stiflerita" }
+					type: "item"
+				}
+				{
+					id: "5B00000002006003"
+					item: { count: 1, id: "soberania:calca_de_stiflerita" }
+					type: "item"
+				}
+				{
+					id: "5B00000002006004"
+					item: { count: 1, id: "soberania:botas_de_stiflerita" }
+					type: "item"
+				}
+			]
+			title: "&6A máquina de vestir&r"
+			x: 2.55d
+			y: 5.22d
+		}
+		{
+			dependencies: ["5B00000001003000"]
+			description: [
+				"A &bVelarita&r cresce na pedra do &bNether&r, entre as camadas &e8 e 118&r. Só a picareta de Stiflerita a solta."
+				""
+				"É o metal da magia. O decreto dela pede lingote de Stiflerita, então desça ao fundo do mundo mais uma vez."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:velarita_bruta"
+			}
+			id: "5B00000001007000"
+			rewards: [
+				{
+					id: "5B00000003007001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5B00000003007002"
+					item: { count: 2, id: "mekanism:ultimate_control_circuit" }
+					type: "item"
+				}
+				{
+					id: "5B00000003007003"
+					item: { count: 2, id: "occultism:iesnium_ingot" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O lugar errado para uma coisa tão bonita"
+			tasks: [
+				{
+					id: "5B00000002007001"
+					item: { count: 1, id: "soberania:velarita_bruta" }
+					type: "item"
+				}
+			]
+			title: "Cristal no inferno"
+			x: 8.05d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5B00000001007000"]
+			description: [
+				"A ferramenta de Velarita quebra &e3 por 3&r e puxa o que cai. Tirou um minério? Os iguais por perto &ebrilham através da pedra&r por alguns segundos."
+				""
+				"&eAgache e clique com o direito&r para voltar a um bloco por vez, antes de abrir a parede da sala."
+			]
+			icon: {
+				id: "soberania:picareta_de_velarita"
+			}
+			id: "5B00000001008000"
+			rewards: [
+				{
+					id: "5B00000003008001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003008002"
+					table_id: 8791026472629764096L
+					type: "random"
+				}
+			]
+			subtitle: "E o resto da parede avisa onde está"
+			tasks: [
+				{
+					id: "5B00000002008001"
+					item: { count: 1, id: "soberania:picareta_de_velarita" }
+					type: "item"
+				}
+			]
+			title: "Três por três"
+			x: 5.8d
+			y: 3.72d
+		}
+		{
+			dependencies: ["5B00000001007000"]
+			description: [
+				"Nas espadas do reino, &econte os golpes&r: o quarto é especial."
+				""
+				"A de Stiflerita incendeia, e o quarto esmaga e arremessa. A de &bVelarita&r solta estilhaços, e no quarto cristais saem do chão e &eprendem o alvo por dois segundos&r."
+				""
+				"&7Dica: dois segundos é bastante tempo para mais três golpes.&r"
+			]
+			icon_scale: 0.8d
+			icon: {
+				id: "soberania:espada_de_velarita"
+			}
+			id: "5B00000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5B00000003009001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003009002"
+					table_id: 8791026472631336960L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Um, dois, três, e aí complica"
+			tasks: [
+				{
+					id: "5B00000002009001"
+					item: { count: 1, id: "soberania:espada_de_velarita" }
+					type: "item"
+				}
+			]
+			title: "O quarto golpe"
+			x: 7.3d
+			y: 3.72d
+		}
+		{
+			dependencies: ["5B00000001008000"]
+			description: [
+				"O &bPaxel de Velarita&r junta picareta, machado e pá do mesmo metal com um lingote."
+				""
+				"Um paxel não sobe de nível na ferraria: quem quiser o próximo faz primeiro as três ferramentas dele."
+			]
+			icon_scale: 0.8d
+			icon: {
+				id: "soberania:paxel_de_velarita"
+			}
+			id: "5B0000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "5B0000000300A001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B0000000300A002"
+					table_id: 8791026472631271424L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Tudo de nove em nove"
+			tasks: [
+				{
+					id: "5B0000000200A001"
+					item: { count: 1, id: "soberania:paxel_de_velarita" }
+					type: "item"
+				}
+			]
+			title: "Árvore, pedra e areia"
+			x: 5.8d
+			y: 5.37d
+		}
+		{
+			dependencies: ["5B00000001005000" "5B00000001007000"]
+			description: [
+				"A &bFornalha de Velarita&r funde &e32 itens por vez&r. Uma pilha inteira fica pronta em menos de meio segundo."
+				""
+				"Para fazer, ela leva a de Stiflerita junto. Ou use a &bMelhoria de fornalha&r na que já está no lugar."
+			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "ironfurnaces:vibranium_furnace"
+			}
+			id: "5B0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "5B0000000300B001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5B0000000300B002"
+					item: { count: 1, id: "ironfurnaces:augment_generator" }
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "O cozinheiro pediu demissão"
+			tasks: [
+				{
+					id: "5B0000000200B001"
+					item: { count: 1, id: "ironfurnaces:vibranium_furnace" }
+					type: "item"
+				}
+			]
+			title: "Trinta e duas de uma vez"
+			x: 8.8d
+			y: 3.72d
+		}
+		{
+			dependencies: ["5B00000001007000" "5B00000001006000"]
+			description: [
+				"Com as &equatro peças&r você respira na água e vê no escuro. Um &bEscudo de cristal&r segura um golpe a cada 20 segundos, e &eShift + V&r é o &bPasso de cristal&r: um teleporte curto que deixa um cristal explosivo para trás."
+				""
+				"Com o medidor cheio vem a &6Ressonância&r: dez segundos de magia mais forte pela &emetade do custo&r, e os cristais atiram sozinhos."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:peitoral_de_velarita"
+			}
+			id: "5B0000000100C000"
+			rewards: [
+				{
+					id: "5B0000000300C001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B0000000300C002"
+					table_id: 8791026472630747136L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Os cristais das costas têm opinião"
+			tasks: [
+				{
+					id: "5B0000000200C001"
+					item: { count: 1, id: "soberania:elmo_de_velarita" }
+					type: "item"
+				}
+				{
+					id: "5B0000000200C002"
+					item: { count: 1, id: "soberania:peitoral_de_velarita" }
+					type: "item"
+				}
+				{
+					id: "5B0000000200C003"
+					item: { count: 1, id: "soberania:calca_de_velarita" }
+					type: "item"
+				}
+				{
+					id: "5B0000000200C004"
+					item: { count: 1, id: "soberania:botas_de_velarita" }
+					type: "item"
+				}
+			]
+			title: "&6Ressonância&r"
+			x: 10.3d
+			y: 3.72d
+		}
+		{
+			dependencies: ["5B00000001008000"]
+			description: [
+				"O &6Soberânio&r está nas &bilhas de fora do End&r, depois do vão. Só a picareta de Velarita o tira."
+				""
+				"O decreto dele pede Velarita, Hihi'irokane e um Núcleo dracônico da Draconic Evolution. É caro de propósito: depois dele não há mais degrau."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:soberanio_bruto"
+			}
+			id: "5B0000000100D000"
+			rewards: [
+				{
+					id: "5B0000000300D001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5B0000000300D002"
+					item: { count: 2, id: "tensura:hihiirokane_ingot" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "E o metal começa"
+			tasks: [
+				{
+					id: "5B0000000200D001"
+					item: { count: 1, id: "soberania:soberanio_bruto" }
+					type: "item"
+				}
+			]
+			title: "Onde o mundo acaba"
+			x: 3.49d
+			y: 9.99d
+		}
+		{
+			dependencies: ["5B0000000100D000"]
+			description: [
+				"A ferramenta de Soberânio quebra &e5 por 5&r e rende o &edobro da experiência&r. O lingote direto, o Motor, o ímã e o brilho dos minérios continuam nela."
+				""
+				"&7Dica: em terra protegida ela quebra só o que você poderia quebrar. A área não passa por cima de vizinho.&r"
+			]
+			icon: {
+				id: "soberania:picareta_de_soberanio"
+			}
+			id: "5B0000000100E000"
+			rewards: [
+				{
+					id: "5B0000000300E001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B0000000300E002"
+					table_id: 8791026472629764096L
+					type: "random"
+				}
+			]
+			subtitle: "A montanha entendeu o recado"
+			tasks: [
+				{
+					id: "5B0000000200E001"
+					item: { count: 1, id: "soberania:picareta_de_soberanio" }
+					type: "item"
+				}
+			]
+			title: "Cinco por cinco"
+			x: 1.24d
+			y: 11.89d
+		}
+		{
+			dependencies: ["5B0000000100D000"]
+			description: [
+				"No &equarto golpe&r da espada de Soberânio, uma &6espada de luz&r cai do céu e acerta a área inteira."
+				""
+				"Longe demais? &eGolpeie o ar&r: um corte de luz vai na sua frente."
+			]
+			icon: {
+				id: "soberania:espada_de_soberanio"
+			}
+			id: "5B0000000100F000"
+			rewards: [
+				{
+					id: "5B0000000300F001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B0000000300F002"
+					table_id: 8791026472631336960L
+					type: "random"
+				}
+			]
+			subtitle: "A sentença vem de cima"
+			tasks: [
+				{
+					id: "5B0000000200F001"
+					item: { count: 1, id: "soberania:espada_de_soberanio" }
+					type: "item"
+				}
+			]
+			title: "Julgamento"
+			x: 2.74d
+			y: 11.89d
+		}
+		{
+			dependencies: ["5B0000000100E000"]
+			description: [
+				"O &bPaxel de Soberânio&r: picareta, machado e pá numa peça só, de cinco em cinco."
+				""
+				"Mas pense antes. O &6Cetro da Coroa&r pede as &ecinco ferramentas soltas&r, e o que entra no Paxel não volta. Quem quer os dois faz dois jogos."
+			]
+			icon_scale: 0.8d
+			icon: {
+				id: "soberania:paxel_de_soberanio"
+			}
+			id: "5B00000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "5B00000003010001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003010002"
+					table_id: 8791026472631336960L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Com licença, e obrigado"
+			tasks: [
+				{
+					id: "5B00000002010001"
+					item: { count: 1, id: "soberania:paxel_de_soberanio" }
+					type: "item"
+				}
+			]
+			title: "Vinte e cinco blocos por favor"
+			x: 1.24d
+			y: 13.54d
+		}
+		{
+			dependencies: ["5B0000000100B000" "5B0000000100D000"]
+			description: [
+				"A &bFornalha de Soberânio&r funde &euma pilha inteira&r num piscar de olhos, literalmente: é o menor tempo que o jogo sabe contar."
+				""
+				"Com o aprimoramento de Fábrica, são seis pilhas ao mesmo tempo. O problema agora é seu: arrume minério que chegue."
+			]
+			hide_dependency_lines: true
+			icon_scale: 0.8d
+			icon: {
+				id: "ironfurnaces:unobtainium_furnace"
+			}
+			id: "5B00000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "5B00000003011001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5B00000003011002"
+					item: { count: 1, id: "ironfurnaces:augment_speed" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003011003"
+					table_id: 8791026472629764096L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "Sessenta e quatro, e pronto"
+			tasks: [
+				{
+					id: "5B00000002011001"
+					item: { count: 1, id: "ironfurnaces:unobtainium_furnace" }
+					type: "item"
+				}
+			]
+			title: "Antes de você piscar"
+			x: 4.24d
+			y: 11.89d
+		}
+		{
+			dependencies: ["5B0000000100D000" "5B0000000100C000"]
+			description: [
+				"As &equatro peças&r de Soberânio dão &6voo&r, e deixam mais fortes os amigos e companheiros por perto."
+				""
+				"Com o medidor cheio vem a &6Coroação&r: quinze segundos de mais dano e resistência, e o inimigo comum se ajoelha. Chefe não se ajoelha. Chefe tem orgulho."
+				""
+				"E o &6Decreto Eterno&r: uma vez a cada dez minutos, o golpe que mataria você vira metade da vida e uma explosão de luz."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:peitoral_de_soberanio"
+			}
+			id: "5B00000001012000"
+			rewards: [
+				{
+					id: "5B00000003012001"
+					type: "xp"
+					xp: 600
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003012002"
+					table_id: 8791026472632123392L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "Os outros se ajoelham. Você voa"
+			tasks: [
+				{
+					id: "5B00000002012001"
+					item: { count: 1, id: "soberania:elmo_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002012002"
+					item: { count: 1, id: "soberania:peitoral_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002012003"
+					item: { count: 1, id: "soberania:calca_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002012004"
+					item: { count: 1, id: "soberania:botas_de_soberanio" }
+					type: "item"
+				}
+			]
+			title: "&6Coroação&r"
+			x: 5.74d
+			y: 11.89d
+		}
+		{
+			dependencies: ["5B0000000100D000"]
+			description: [
+				"Dois lingotes de &bcada metal do reino&r e um &6Coração do Reino&r dão duas &6Ligas da Coroa&r."
+				""
+				"Ela serve para duas coisas: a Fornalha de Soberânio e o &6Cetro da Coroa&r. O Cetro leva cinco."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:liga_da_coroa"
+			}
+			id: "5B00000001013000"
+			rewards: [
+				{
+					id: "5B00000003013001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003013002"
+					table_id: 8791026472628125696L
+					type: "random"
+				}
+			]
+			subtitle: "Três metais e um Coração na mesma panela"
+			tasks: [
+				{
+					id: "5B00000002013001"
+					item: { count: 1, id: "soberania:liga_da_coroa" }
+					type: "item"
+				}
+			]
+			title: "Liga da Coroa"
+			x: 8.76d
+			y: 9.74d
+		}
+		{
+			dependencies: ["5B0000000100E000" "5B0000000100F000"]
+			description: [
+				"Espada, picareta, machado, pá e &eenxada&r de Soberânio. As cinco soltas, sem virar Paxel."
+				""
+				"Cada uma sobe os degraus sozinha, da netherita até aqui, e cada degrau gasta um decreto. É a parte longa do caminho, e a última."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "soberania:enxada_de_soberanio"
+			}
+			id: "5B00000001014000"
+			rewards: [
+				{
+					id: "5B00000003014001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "5B00000003014002"
+					item: { count: 16, id: "create:mechanical_crafter" }
+					type: "item"
+				}
+			]
+			subtitle: "Até a enxada. Principalmente a enxada"
+			tasks: [
+				{
+					id: "5B00000002014001"
+					item: { count: 1, id: "soberania:espada_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002014002"
+					item: { count: 1, id: "soberania:picareta_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002014003"
+					item: { count: 1, id: "soberania:machado_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002014004"
+					item: { count: 1, id: "soberania:pa_de_soberanio" }
+					type: "item"
+				}
+				{
+					id: "5B00000002014005"
+					item: { count: 1, id: "soberania:enxada_de_soberanio" }
+					type: "item"
+				}
+			]
+			title: "O faqueiro completo"
+			x: 10.26d
+			y: 9.74d
+		}
+		{
+			dependencies: ["5B00000001013000" "5B00000001014000"]
+			description: [
+				"As cinco ferramentas de Soberânio viram uma: o &6Cetro da Coroa&r, com todos os poderes delas. É o fim da escada."
+				""
+				"Ele não cabe na bancada. Monte uma parede de &bFabricadores Mecânicos&r do Create, com cinco Ligas da Coroa, um decreto, um bloco de Soberânio e um Coração do Reino."
+				""
+				"&7Dica: o Imperador tem um parecido flutuando ao lado do trono. Não comente o tamanho.&r"
+			]
+			icon: {
+				id: "soberania:cetro_da_coroa"
+			}
+			id: "5B00000001015000"
+			rewards: [
+				{
+					id: "5B00000003015001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003015002"
+					table_id: 8791026472632123392L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B00000003015003"
+					table_id: 8791026472633630720L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Um só na mão, e o resto é paisagem"
+			tasks: [
+				{
+					id: "5B00000002015001"
+					item: { count: 1, id: "soberania:cetro_da_coroa" }
+					type: "item"
+				}
+			]
+			title: "&6O Cetro da Coroa&r"
+			x: 9.51d
+			y: 11.64d
+		}
+	]
+	subtitle: [
+		"Stiflerita, Velarita e Soberânio: decretos, ferramentas, armaduras, fornalhas e o Cetro da Coroa."
+	]
+	title: "Metais do reino — até o Cetro"
+}

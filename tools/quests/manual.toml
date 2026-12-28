@@ -163,7 +163,7 @@ texto = [
 ]
 depende = ["teclas_bolso"]
 tarefas = ["marcar Guardei tudo sem abrir um baú"]
-premios = ["xp 50", "item sophisticatedstorage:basic_tier_upgrade 2"]
+premios = ["xp 50", "item sophisticatedstorage:basic_to_iron_tier_upgrade 2"]
 
 [[q]]
 nome = "roda_atalhos"

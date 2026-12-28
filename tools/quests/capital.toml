@@ -28,13 +28,15 @@ opcional = true
 [[q]]
 nome = "gente"
 ramo = "A cidade"
-titulo = "Doze rostos"
+titulo = "Cinquenta rostos"
 icone = "minecraft:player_head"
 sub = "Bom dia não custa moeda"
 texto = [
-  "Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado.",
+  "Moram na Capital &ecinquenta pessoas&r. Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado.",
   "",
-  "O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo.",
+  "Perdido? Cada prédio tem um &bletreiro de luz&r: chegue perto e ele conta o que se faz ali. O &6dourado&r vende para você, o &droxo&r compra de você. E porta dupla abre inteira, com um clique só.",
+  "",
+  "A &eferreira&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo.",
 ]
 depende = ["chegada"]
 tarefas = ["marcar Conversei com os moradores"]
@@ -66,6 +68,8 @@ texto = [
   "No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda.",
   "",
   "Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer.",
+  "",
+  "O que você aceita fica na &elateral esquerda&r da tela, com quanto falta. Cumprido, ele diz com quem falar.",
 ]
 depende = ["chegada"]
 tarefas = ["marcar Peguei um contrato"]
@@ -85,6 +89,92 @@ texto = [
 depende = ["chegada"]
 tarefas = ["item minecraft:filled_map"]
 premios = ["xp 60"]
+opcional = true
+
+[[q]]
+nome = "feira"
+ramo = "A feira"
+papel = "abertura"
+titulo = "Duas alas"
+sub = "Pode apertar o tomate"
+texto = [
+  "Ao &bsul da praça&r fica a feira. Na ala &eoeste&r você compra; na &eleste&r, você vende. Sementes, peças, mana e comida ficam na ala; flores, bichos, mochilas e relíquias, nas bancas da praça.",
+  "",
+  "A banca aceita qualquer moeda do reino e dá o troco sozinha. Compre alguma coisa, em qualquer loja da Capital.",
+  "",
+  "&7Dica: o estoque é por pessoa e por dia. Amigo nenhum leva a última peça antes de você.&r",
+]
+depende = ["cambio"]
+tarefas = ["avanco soberania:feira/compra | Comprar numa loja da Capital"]
+premios = ["xp 60", "item tensura:silver_coin 8"]
+icone = "minecraft:hay_block"
+opcional = true
+
+[[q]]
+nome = "maquina_de_vitrine"
+ramo = "A feira"
+titulo = "Freguês da casa"
+sub = "Garantia até a porta"
+texto = [
+  "No palácio, o engenheiro &bOtto Rendel&r vende máquina boa: Mekanism, Create e as outras famílias. O mago &bLúcio Arcano&r faz o mesmo com a magia.",
+  "",
+  "É caro, e é de propósito. Paga quem tem mais moeda do que tempo.",
+]
+depende = ["feira", "corte"]
+tarefas = ["avanco soberania:feira/engenheiro | Comprar de Otto Rendel"]
+premios = ["xp 120", "sorteio create_1"]
+icone = "create:precision_mechanism"
+opcional = true
+
+[[q]]
+nome = "primeira_venda"
+ramo = "A feira"
+titulo = "Primeira venda"
+sub = "Do campo para o cofre"
+texto = [
+  "&bZeferino&r, na ala leste, compra &ecolheita, fruta e prato pronto&r. A sua fazenda já paga as contas.",
+  "",
+  "O preço cai conforme você vende do mesmo item: cheio, depois 70 e depois 40 por cento. Leve &ede tudo um pouco&r.",
+  "",
+  "&7Dica: virou o dia do jogo, ele tem moeda de novo. Dormir conta.&r",
+]
+depende = ["cambio"]
+tarefas = ["avanco soberania:feira/compra_colheitas | Vender a Zeferino"]
+premios = ["xp 80", "sorteio sementes_comuns"]
+icone = "minecraft:wheat"
+opcional = true
+
+[[q]]
+nome = "peca_de_museu"
+ramo = "A feira"
+titulo = "Peça de museu"
+sub = "Não encoste. Já encostou"
+texto = [
+  "A &bProfessora Selene&r compra &ecuriosidades de outros mundos&r, e tem a maior bolsa da feira: 300 bronzes por dia.",
+  "",
+  "Voltou de uma dimensão com o bolso cheio de coisa estranha? Mostre a ela antes de jogar fora.",
+]
+depende = ["cambio"]
+tarefas = ["avanco soberania:feira/compra_curiosidades | Vender à Professora Selene"]
+premios = ["xp 120", "sorteio artefatos"]
+icone = "minecraft:nautilus_shell"
+opcional = true
+
+[[q]]
+nome = "de_tudo_um_pouco"
+ramo = "A feira"
+papel = "fim"
+titulo = "De tudo um pouco"
+sub = "Cinco apertos de mão antes do almoço"
+texto = [
+  "São cinco compradores: &bZeferino&r com a colheita, &bDagmar Filão&r com os minérios, &bTomé Cavaco&r com madeira e pedra, &bRurik Presa&r com os espólios e &bSelene&r com as curiosidades.",
+  "",
+  "Venda aos &ecinco no mesmo dia&r. Juntos, eles pagam até &e940 bronzes&r por dia a cada pessoa.",
+]
+depende = ["primeira_venda", "peca_de_museu"]
+tarefas = ["avanco soberania:feira/cinco_compradores | Vender aos cinco no mesmo dia"]
+premios = ["xp 200", "item tensura:gold_coin 2"]
+icone = "minecraft:emerald"
 opcional = true
 
 [[q]]

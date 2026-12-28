@@ -52,7 +52,9 @@ inclusive a **Dádiva do Mundo**: um Livro de Estudo com uma habilidade comum ou
 - **Prêmios no assunto:** cada missão paga com coisas do mod dela, e a experiência dobrou. Nos marcos, o prêmio é sorteado; alguns você escolhe.
 - **Grimório do Destino:** segure o botão direito e ele sorteia uma habilidade **única** que você ainda não tem. Vinte missões dão um, da Era I à
   Era IV, uma vez por pessoa em cada. Já tinha resgatado alguma? O Grimório dela aparece aberto na missão.
-- **Lavoura mística:** capítulo novo, com semente sorteada do Mystical Agriculture em quase toda missão.
+- **Novidades da 0.24:** dois capítulos novos, **Metais do reino** (parte Ferro) e **Covis** (parte Mundo), e quadros novos na Capital, em Companheiros e em Poderes raros.
+  Quase todas se completam sozinhas.
+- **Lavoura mística:** capítulo com semente sorteada do Mystical Agriculture em quase toda missão.
 
 Algumas receitas foram alteradas para os pilares dependerem uns dos outros (ex.: a Prensa Mecânica leva um Cristal
 Mágico). O tooltip avisa: *"Soberania: receita alterada"*. Na dúvida, o **EMI** (lista de itens à direita) mostra a
@@ -270,6 +272,8 @@ Elas casam, brigam, enriquecem e trocam de governante, você participando ou nã
 - **Outros chefes:** Lich da Noite e Flor do Vazio no mundo normal, Manopla do Nether, Obsidilito no Fim.
 - Nas masmorras grandes, a criatura que sai de gerador tem mais vida e bate mais forte. Os chefes do Cataclysm também.
 - Lugar novo só aparece em terra que ninguém visitou ainda.
+- **Achar o Lich:** a cada 50 mortos-vivos que caem, um larga uma Estrela das Almas; use-a e ela voa na direção da torre. **Achar a Flor:** plante um Lírio do Vazio.
+- **Um chefe por vez:** o capítulo **Mundo → Covis**, no livro de missões, conta a vida de cada um e o truque da luta.
 
 ## Metais do reino
 
@@ -294,6 +298,17 @@ lingote fazem a peça nova. Nada disso se gasta, e cada nível soma os poderes d
 - **Espadas:** o quarto golpe é especial: esmaga e arremessa (Stiflerita), prende (Velarita) ou chama uma espada de luz do céu (Soberânio).
 - **Paxel:** picareta, machado e pá do mesmo metal, mais um lingote. Os encantamentos vão junto.
 - **Cetro da Coroa:** as cinco ferramentas de Soberânio numa só.
+- **Fornalhas:** funcionam a carvão. Com o aprimoramento de **Fábrica** (botão direito na fornalha), usam energia e abrem seis filas; com o de **Gerador**, param
+  de fundir e produzem energia. A Melhoria de fornalha troca a antiga no lugar.
+
+| Fornalha | Itens por vez | 64 ferros, a carvão |
+|---|---|---|
+| de pedra, para comparar | 1 | mais de 10 minutos |
+| **de Stiflerita** | 16 | 1 segundo |
+| **de Velarita** | 32 | menos de meio segundo |
+| **de Soberânio** | 64 | na hora |
+
+No livro de missões, tudo isso está em **Ferro → Metais do reino**.
 
 ## Dragões
 
@@ -406,9 +421,9 @@ São sete. **Lycanroc**, **Arcanine** e **Ninetales** levam você nas costas; **
 | **Lycanroc** | carne ou osso | 1 vez em 3 | montaria que salta mais alto |
 | **Arcanine** | carne ou osso | 1 vez em 4 | montaria mais resistente |
 | **Ninetales** | carne ou osso | 1 vez em 3 | montaria mais rápida |
-| **Espeon** | peixe | 1 vez em 3 | companhia |
-| **Umbreon** | carne ou osso | 1 vez em 3 | companhia; os anéis brilham no escuro |
-| **Litten** | peixe | 1 vez em 3 | companhia |
+| **Espeon** | peixe | 1 vez em 3 | raio que ignora armadura |
+| **Umbreon** | carne ou osso | 1 vez em 3 | luar que cura vocês dois; os anéis brilham no escuro |
+| **Litten** | peixe | 1 vez em 3 | bola de brasa |
 
 - **Domar:** clique nele com a comida. Cada tentativa gasta uma. Domado, ele senta. A mesma comida cura e, com dois da mesma espécie, dá filhote.
 - **Sentar e levantar:** botão direito. Nas montarias com sela, o botão direito monta, e agachado ele senta.

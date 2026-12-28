@@ -1,7 +1,27 @@
 # Roteiro de testes
 
-Uma lista só, da 0.15.1 em diante. Mundo novo, na versão mais recente. Marque o que passou e anote o que estranhou: **onde estava, o que fez, o que esperava**.
-Com um jogador, faça as partes 1 a 6 (umas 3 horas, em quantas vezes quiser). Com dois, a parte 7.
+Uma lista só, da 0.15.1 à 0.24. Mundo novo, na versão mais recente. Marque o que passou e anote o que estranhou: **onde estava, o que fez, o que esperava**.
+Já joga desde antes? Comece pela parte 0, com o que mudou na 0.24. Com um jogador, faça as partes 0 a 6 (umas 4 horas e meia, em quantas vezes quiser). Com dois, a parte 7.
+
+## 0. O que é novo na 0.24 (1 hora e meia)
+Mundo antigo serve para tudo, menos para lugar que já foi visitado.
+- [ ] **Morrer:** a tumba guarda tudo. A Chave do Túmulo mostra onde ela está e, junta com uma Pérola do End, leva você até lá.
+- [ ] **Letreiros:** cada prédio da Capital diz o que é, também de noite e com shader. Porta dupla abre inteira com um clique?
+- [ ] **Feira:** compre algo na ala oeste e venda a colheita a Zeferino na leste. O troco veio certo? O preço cai conforme você vende do mesmo item?
+- [ ] **Painel lateral:** aceite um serviço do Imperador ou um contrato. O quanto falta aparece na esquerda e avisa quando termina?
+- [ ] **Sombras:** dá para andar, bater e minerar através delas, e agachado mirar nelas?
+- [ ] **Aprender:** aprenda uma habilidade e olhe as magículas antes e depois. Não pode baixar nada.
+- [ ] **Adaptabilidade:** mate uma espécie nova e veja o aviso do que foi absorvido. Morra: o absorvido fica, o aprendido some.
+- [ ] **O lugar ensina:** fique na água e depois na lava, com a habilidade ligada. No fim, anda dentro da lava?
+- [ ] **Companheiros:** explore a pé uns 30 minutos no bioma certo. Um apareceu e chamou? Domado, ele luta, desmaia e volta em 2 minutos?
+- [ ] **Metais do reino:** ache Stiflerita no fundo do mundo, faça o decreto e suba uma peça na mesa de ferraria. Os encantamentos ficaram?
+- [ ] **Armadura:** com as quatro peças, encha o medidor lutando. O poder saiu, e ninguém amigo se feriu?
+- [ ] **Paxel e espada:** o Paxel troca de modo agachado com o botão direito? O quarto golpe da espada é diferente?
+- [ ] **Fornalha:** funda uma pilha a carvão, e depois com o aprimoramento de Fábrica. Sobrou ou sumiu algum item?
+- [ ] **Masmorras:** entre num lugar novo. O baú tem o tema do lugar, sem carne podre nem semente comum?
+- [ ] **Um chefe novo**, do começo ao fim: difícil demais, fácil demais? O prêmio valeu?
+- [ ] **Missões novas:** os capítulos Metais do reino (Ferro) e Covis (Mundo) abrem. As que você já cumpriu aparecem completas?
+- [ ] **Grimório do Destino:** resgate um numa missão antiga e abra. A habilidade é única e nova para você?
 
 ## 1. Chegada (15 minutos)
 - [ ] O jogo abre sem erro, e você nasce na praça da Capital, de frente para o palácio.
@@ -93,7 +113,7 @@ Em cada ponto vale a escolha mais simples. Tudo aqui se troca.
 
 1. **A Coroa** é mesmo a meta final do pack?
 2. ~~A **próxima era** aparece no livro desde o começo, ou só quando chega?~~ Aparece desde o começo, trancada.
-3. ~~**Experiência** nas Eras 0 e I: mantém os níveis que dá hoje, ou diminui?~~ Diminuiu: as missões davam de 5 a 250 níveis e agora dão de 10 a 100 pontos.
+3. ~~**Experiência** nas Eras 0 e I: mantém os níveis que dá hoje, ou diminui?~~ Diminuiu: as missões davam de 5 a 250 níveis e passaram a dar de 10 a 100 pontos. Na 0.24 dobrou.
 4. ~~O **latão** (Create) pode sair sem ir ao Nether?~~ Pode: uma barra de zinco e três de cobre na bancada viram quatro.
 5. ~~O **despertar** do Tensura deve ser longo ou curto?~~ Fica como o mod faz.
 6. ~~O **Fúria da Noite** chega na Era III. Cedo ou tarde?~~ Mais cedo: ronda a partir do dia 5 do mundo, e a missão abre na Era II.

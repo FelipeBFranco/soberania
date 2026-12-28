@@ -27,9 +27,9 @@
 	quests: [
 		{
 			description: [
-				"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três só querem companhia, e um é o chefe de um templo."
+				"Existem &bsete companheiros&r neste mundo. Três levam você nas costas, três andam ao seu lado, e um é o chefe de um templo. Domados, &etodos lutam por você&r."
 				""
-				"São raros. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
+				"Explore a pé a superfície do bioma certo: a cada &e15 a 30 minutos&r um deles aparece por perto e chama uma vez. Leve comida no bolso quando for longe: &ecarne ou osso&r para quase todos, &epeixe&r para Espeon e Litten."
 				""
 				"&7Dica: onde procurar está no Livro da Soberania, em Companheiros, Onde encontrar.&r"
 			]
@@ -147,7 +147,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca."
+				"O que &esalta mais alto&r dos três. Para morro, muro e vizinho com cerca. Domado, tem 160 de vida e faz pedras saírem do chão."
 				""
 				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -186,7 +186,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"O &emais resistente&r: 70 de vida e couro grosso. Também é o mais desconfiado, e aceita só uma vez em quatro."
+				"O &emais resistente&r: domado, tem 220 de vida e couro grosso, e o golpe dele é um sopro de fogo. Também é o mais desconfiado, e aceita só uma vez em quatro."
 				""
 				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -225,7 +225,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"O &emais rápido&r. Também é o mais frágil dos três, então use a velocidade para o lado certo."
+				"O &emais rápido&r. Domado, tem 140 de vida, menos que os outros dois, e responde com nove chamas azuis."
 				""
 				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -264,7 +264,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"Lilás, calmo e bom de sofá. Quando se machuca, foge, e está certo."
+				"Lilás, calmo e bom de sofá. Na briga, solta um raio que &eignora armadura&r, e depois volta para o sofá."
 				""
 				"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -303,7 +303,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas melhora a companhia."
+				"Os anéis dele &ebrilham no escuro&r. Não ilumina a mina, mas o luar dele &ecura vocês dois&r no meio da luta."
 				""
 				"Come &ecarne ou osso&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -321,7 +321,7 @@
 				}
 				{
 					id: "5700000003008002"
-					item: { count: 32, id: "minecraft:golden_carrot" }
+					item: { count: 64, id: "minecraft:cooked_porkchop" }
 					type: "item"
 				}
 			]
@@ -342,7 +342,7 @@
 		{
 			dependencies: ["5700000001002000"]
 			description: [
-				"Um gato de fogo que não queima nada, nem a cama. Pode deixar dormir dentro de casa."
+				"Um gato de fogo que não queima a cama. Já quem ataca você leva uma &ebola de brasa&r."
 				""
 				"Come &epeixe&r. Quem ele é e onde vive está no &bLivro da Soberania&r, em Companheiros."
 			]
@@ -360,7 +360,7 @@
 				}
 				{
 					id: "5700000003009002"
-					item: { count: 32, id: "minecraft:magma_block" }
+					item: { count: 64, id: "minecraft:cooked_salmon" }
 					type: "item"
 				}
 			]
@@ -377,6 +377,131 @@
 			title: "Litten"
 			x: 14.71d
 			y: 1.57d
+		}
+		{
+			dependencies: ["5700000001003000"]
+			description: [
+				"Domado, o companheiro fica &ebem mais forte&r: defende você e ataca quem você ataca, até com você montado. Nunca toca em aldeão, colono nem aliado."
+				""
+				"Suba num deles e &ederrube um inimigo sem descer&r."
+				""
+				"&7Dica: sentado, ele não luta. Se alguém ficou olhando, confira se não foi você que mandou.&r"
+			]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "570000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "570000000300D001"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "570000000300D002"
+					item: { count: 6, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+			]
+			subtitle: "Quatro patas, dois guerreiros"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/montado"
+					criterion: ""
+					id: "570000000200D001"
+					title: "Vencer um inimigo montado"
+					type: "advancement"
+				}
+			]
+			title: "Carga!"
+			x: 4.81d
+			y: 3.17d
+		}
+		{
+			dependencies: ["5700000001007000" "5700000001008000" "5700000001009000"]
+			description: [
+				"Lycanroc, Arcanine, Ninetales, Espeon, Umbreon e Litten. &eOs seis&r, com nome e coleira."
+				""
+				"Eles &bnão morrem&r em luta: desmaiam por dois minutos e se levantam. E crescem: cada vez que o &bEP&r deles dobra, vida e dano sobem dez por cento, até o dobro da força do primeiro dia."
+				""
+				"&7Veja antes: Lycanroc, Arcanine, Ninetales.&r"
+				""
+				"&7Dica: só o vazio, ou você batendo agachado, pode matar um companheiro. Cuidado com os dois.&r"
+			]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "570000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "570000000300E001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "570000000300E002"
+					table_id: 8791026472633761792L
+					type: "random"
+				}
+				{
+					id: "570000000300E003"
+					item: { count: 6, id: "minecraft:name_tag" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Ninguém mais senta no sofá"
+			tasks: [
+				{
+					advancement: "soberania:companheiros/lycanroc"
+					criterion: ""
+					id: "570000000200E001"
+					title: "Lycanroc"
+					type: "advancement"
+				}
+				{
+					advancement: "soberania:companheiros/arcanine"
+					criterion: ""
+					id: "570000000200E002"
+					title: "Arcanine"
+					type: "advancement"
+				}
+				{
+					advancement: "soberania:companheiros/ninetales"
+					criterion: ""
+					id: "570000000200E003"
+					title: "Ninetales"
+					type: "advancement"
+				}
+				{
+					advancement: "soberania:companheiros/espeon"
+					criterion: ""
+					id: "570000000200E004"
+					title: "Espeon"
+					type: "advancement"
+				}
+				{
+					advancement: "soberania:companheiros/umbreon"
+					criterion: ""
+					id: "570000000200E005"
+					title: "Umbreon"
+					type: "advancement"
+				}
+				{
+					advancement: "soberania:companheiros/litten"
+					criterion: ""
+					id: "570000000200E006"
+					title: "Litten"
+					type: "advancement"
+				}
+			]
+			title: "&6A casa cheia&r"
+			x: 13.21d
+			y: 3.47d
 		}
 		{
 			dependencies: ["5700000001001000" "0C0000000101B000"]
@@ -470,7 +595,7 @@
 				""
 				"Domado, ele atira espadas de luz em quem ataca você e abre um escudo na hora do golpe. Não fere você nem a sua equipe."
 				""
-				"&7Dica: sentado, ele não protege. Deixe de pé quando sair.&r"
+				"&7Dica: sentado, ele não protege. Deixe de pé quando sair. E ele não morre em luta: desmaia por dois minutos e volta.&r"
 			]
 			icon: {
 				id: "soberania_companheiros:ovo_de_okami"

@@ -16,6 +16,9 @@ Liga o **Tensura: Reincarnated** ao **MineColonies**: o monstro que você nomeou
 - **Ficha do vassalo.** Use o Selo num cidadão vassalo para ver nome, raça, classe, EP e habilidades no chat. O Selo não é gasto.
 - **Trégua.** Os guardas da colônia não atacam súditos do Tensura que pertencem a membros dela.
 - **Domador das Sombras.** Habilidade única do Tensura: cada criatura que você mata vira sombra, e você invoca as que escolher para lutar ao seu lado.
+- **Metais do reino.** Três metais em níveis, com ferramentas, armaduras de poderes próprios, o Paxel e o Cetro da Coroa. As receitas ficam no modpack.
+- **Adaptabilidade.** Dá à habilidade única do More Skills uma roda que aprende golpes e lugares, e absorve parte da força de quem você mata.
+- **Capital viva.** Moradores que conversam, feira que compra e vende, contratos e um painel com o serviço aceito.
 
 ## Requisitos
 

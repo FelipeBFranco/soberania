@@ -193,7 +193,7 @@ texto = [
 ]
 depende = ["tres_numeros"]
 tarefas = ["item apothic_enchanting:scrap_tome"]
-premios = ["xp 120", "item apothic_enchanting:improved_scrap_tome"]
+premios = ["xp 120", "item apothic_enchanting:improved_scrap_tome 3"]
 opcional = true
 
 [[q]]

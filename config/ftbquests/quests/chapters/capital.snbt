@@ -8,15 +8,18 @@
 	}
 	id: "2600000000000000"
 	images: [
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.58d, x: 3.25d, y: 4.79d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.58d, x: 3.25d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.64d, x: 3.27d, y: 2.38d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.64d, x: 3.27d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_cidade.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.83d, x: 9.4d, y: 4.79d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.83d, x: 9.4d, y: 0.36d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_corte.png", order: 2, rotation: 0.0d, width: 1.67d, x: 7.91d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.9d, x: 14.83d, y: 4.79d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.9d, x: 14.83d, y: 0.36d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_imperador.png", order: 2, rotation: 0.0d, width: 5.08d, x: 14.78d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.48d, x: 9.72d, y: 2.38d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.48d, x: 9.72d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_feira.png", order: 2, rotation: 0.0d, width: 1.58d, x: 7.93d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.03d, x: 3.01d, y: 9.96d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.03d, x: 3.01d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_corte.png", order: 2, rotation: 0.0d, width: 1.67d, x: 1.01d, y: 5.53d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.09d, x: 9.46d, y: 9.96d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.09d, x: 9.46d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_imperador.png", order: 2, rotation: 0.0d, width: 5.08d, x: 8.9d, y: 5.53d }
 	]
 	order_index: 0
 	progression_mode: "flexible"
@@ -57,15 +60,17 @@
 				}
 			]
 			title: "Portão aberto"
-			x: 3.25d
+			x: 3.27d
 			y: 1.82d
 		}
 		{
 			dependencies: ["2600000001001000"]
 			description: [
-				"Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
+				"Moram na Capital &ecinquenta pessoas&r. Clique com o botão direito em alguém para conversar. As respostas também funcionam pelos números do teclado."
 				""
-				"O &eferreiro&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
+				"Perdido? Cada prédio tem um &bletreiro de luz&r: chegue perto e ele conta o que se faz ali. O &6dourado&r vende para você, o &droxo&r compra de você. E porta dupla abre inteira, com um clique só."
+				""
+				"A &eferreira&r, o &epadeiro&r e a &ealquimista&r vendem. A &etaverneira&r sabe os boatos. O &esacerdote&r explica o que aconteceu com o seu corpo."
 			]
 			icon: {
 				id: "minecraft:player_head"
@@ -92,8 +97,8 @@
 					type: "checkmark"
 				}
 			]
-			title: "Doze rostos"
-			x: 1.0d
+			title: "Cinquenta rostos"
+			x: 1.02d
 			y: 3.57d
 		}
 		{
@@ -121,7 +126,7 @@
 				}
 			]
 			title: "Dez, vinte e cinco, dez"
-			x: 2.5d
+			x: 2.52d
 			y: 3.57d
 		}
 		{
@@ -130,6 +135,8 @@
 				"No balcão da &bguilda&r, peça para ver os contratos. Pegue um papel, cumpra o que está escrito e volte para receber em moeda."
 				""
 				"Entrega, caça e visita: escolha o que combina com o seu dia. Contratos do rank mais baixo cabem até em quem acabou de nascer."
+				""
+				"O que você aceita fica na &elateral esquerda&r da tela, com quanto falta. Cumprido, ele diz com quem falar."
 			]
 			icon: {
 				id: "minecraft:paper"
@@ -157,7 +164,7 @@
 				}
 			]
 			title: "Papel no quadro"
-			x: 4.0d
+			x: 4.03d
 			y: 3.57d
 		}
 		{
@@ -185,8 +192,213 @@
 				}
 			]
 			title: "O homem que foi e voltou"
-			x: 5.5d
+			x: 5.53d
 			y: 3.57d
+		}
+		{
+			dependencies: ["2600000001003000"]
+			description: [
+				"Ao &bsul da praça&r fica a feira. Na ala &eoeste&r você compra; na &eleste&r, você vende. Sementes, peças, mana e comida ficam na ala; flores, bichos, mochilas e relíquias, nas bancas da praça."
+				""
+				"A banca aceita qualquer moeda do reino e dá o troco sozinha. Compre alguma coisa, em qualquer loja da Capital."
+				""
+				"&7Dica: o estoque é por pessoa e por dia. Amigo nenhum leva a última peça antes de você.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "2600000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003010001"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2600000003010002"
+					item: { count: 8, id: "tensura:silver_coin" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Pode apertar o tomate"
+			tasks: [
+				{
+					advancement: "soberania:feira/compra"
+					criterion: ""
+					id: "2600000002010001"
+					title: "Comprar numa loja da Capital"
+					type: "advancement"
+				}
+			]
+			title: "Duas alas"
+			x: 8.22d
+			y: 1.82d
+		}
+		{
+			dependencies: ["2600000001010000" "260000000100B000"]
+			description: [
+				"No palácio, o engenheiro &bOtto Rendel&r vende máquina boa: Mekanism, Create e as outras famílias. O mago &bLúcio Arcano&r faz o mesmo com a magia."
+				""
+				"É caro, e é de propósito. Paga quem tem mais moeda do que tempo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "2600000001011000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003011001"
+					type: "xp"
+					xp: 120
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2600000003011002"
+					table_id: 8791026472628060160L
+					type: "random"
+				}
+			]
+			subtitle: "Garantia até a porta"
+			tasks: [
+				{
+					advancement: "soberania:feira/engenheiro"
+					criterion: ""
+					id: "2600000002011001"
+					title: "Comprar de Otto Rendel"
+					type: "advancement"
+				}
+			]
+			title: "Freguês da casa"
+			x: 8.22d
+			y: 3.57d
+		}
+		{
+			dependencies: ["2600000001003000"]
+			description: [
+				"&bZeferino&r, na ala leste, compra &ecolheita, fruta e prato pronto&r. A sua fazenda já paga as contas."
+				""
+				"O preço cai conforme você vende do mesmo item: cheio, depois 70 e depois 40 por cento. Leve &ede tudo um pouco&r."
+				""
+				"&7Dica: virou o dia do jogo, ele tem moeda de novo. Dormir conta.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "2600000001012000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003012001"
+					type: "xp"
+					xp: 80
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2600000003012002"
+					table_id: 8791026472633958400L
+					type: "random"
+				}
+			]
+			subtitle: "Do campo para o cofre"
+			tasks: [
+				{
+					advancement: "soberania:feira/compra_colheitas"
+					criterion: ""
+					id: "2600000002012001"
+					title: "Vender a Zeferino"
+					type: "advancement"
+				}
+			]
+			title: "Primeira venda"
+			x: 9.97d
+			y: 1.57d
+		}
+		{
+			dependencies: ["2600000001003000"]
+			description: [
+				"A &bProfessora Selene&r compra &ecuriosidades de outros mundos&r, e tem a maior bolsa da feira: 300 bronzes por dia."
+				""
+				"Voltou de uma dimensão com o bolso cheio de coisa estranha? Mostre a ela antes de jogar fora."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "2600000001013000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003013001"
+					type: "xp"
+					xp: 120
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2600000003013002"
+					table_id: 8791026472633696256L
+					type: "random"
+				}
+			]
+			subtitle: "Não encoste. Já encostou"
+			tasks: [
+				{
+					advancement: "soberania:feira/compra_curiosidades"
+					criterion: ""
+					id: "2600000002013001"
+					title: "Vender à Professora Selene"
+					type: "advancement"
+				}
+			]
+			title: "Peça de museu"
+			x: 11.47d
+			y: 1.57d
+		}
+		{
+			dependencies: ["2600000001012000" "2600000001013000"]
+			description: [
+				"São cinco compradores: &bZeferino&r com a colheita, &bDagmar Filão&r com os minérios, &bTomé Cavaco&r com madeira e pedra, &bRurik Presa&r com os espólios e &bSelene&r com as curiosidades."
+				""
+				"Venda aos &ecinco no mesmo dia&r. Juntos, eles pagam até &e940 bronzes&r por dia a cada pessoa."
+			]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "2600000001014000"
+			optional: true
+			rewards: [
+				{
+					id: "2600000003014001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2600000003014002"
+					item: { count: 2, id: "tensura:gold_coin" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Cinco apertos de mão antes do almoço"
+			tasks: [
+				{
+					advancement: "soberania:feira/cinco_compradores"
+					criterion: ""
+					id: "2600000002014001"
+					title: "Vender aos cinco no mesmo dia"
+					type: "advancement"
+				}
+			]
+			title: "De tudo um pouco"
+			x: 10.72d
+			y: 3.47d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -219,8 +431,8 @@
 				}
 			]
 			title: "A corte de Nero"
-			x: 8.65d
-			y: 1.57d
+			x: 2.26d
+			y: 6.74d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -252,8 +464,8 @@
 				}
 			]
 			title: "O Fuzil Arcano"
-			x: 7.9d
-			y: 3.17d
+			x: 1.51d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -286,8 +498,8 @@
 				}
 			]
 			title: "As duas metades"
-			x: 10.9d
-			y: 1.57d
+			x: 4.51d
+			y: 6.74d
 		}
 		{
 			dependencies: ["260000000100D000"]
@@ -319,8 +531,8 @@
 				}
 			]
 			title: "Fumaça roxa"
-			x: 7.9d
-			y: 4.77d
+			x: 1.51d
+			y: 9.94d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -352,8 +564,8 @@
 				}
 			]
 			title: "O nome na porta"
-			x: 9.4d
-			y: 3.17d
+			x: 3.01d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -383,8 +595,8 @@
 				}
 			]
 			title: "A estrada é de todos"
-			x: 14.83d
-			y: 1.57d
+			x: 9.46d
+			y: 6.74d
 		}
 		{
 			dependencies: ["2600000001006000"]
@@ -411,8 +623,8 @@
 				}
 			]
 			title: "Celeiro vazio"
-			x: 14.83d
-			y: 3.17d
+			x: 9.46d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001007000"]
@@ -441,8 +653,8 @@
 				}
 			]
 			title: "Os vizinhos"
-			x: 14.83d
-			y: 4.77d
+			x: 9.46d
+			y: 9.94d
 		}
 		{
 			dependencies: ["2600000001008000"]
@@ -469,8 +681,8 @@
 				}
 			]
 			title: "Terra própria"
-			x: 14.83d
-			y: 6.37d
+			x: 9.46d
+			y: 11.54d
 		}
 		{
 			dependencies: ["2600000001009000"]
@@ -507,8 +719,8 @@
 				}
 			]
 			title: "O estandarte cinza"
-			x: 14.83d
-			y: 8.27d
+			x: 9.46d
+			y: 13.44d
 		}
 	]
 	subtitle: [

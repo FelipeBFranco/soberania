@@ -11,9 +11,15 @@
 		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 4.29d }
 		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.15d, x: 1.78d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_adaptabilidade.png", order: 2, rotation: 0.0d, width: 3.33d, x: 1.73d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.4d, x: 6.27d, y: 4.29d }
-		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.4d, x: 6.27d, y: 0.36d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_domador_das_sombras.png", order: 2, rotation: 0.0d, width: 4.58d, x: 6.22d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.78d, x: 6.01d, y: 4.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.78d, x: 6.01d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_que_ela_toma.png", order: 2, rotation: 0.0d, width: 3.25d, x: 5.65d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.18d, x: 11.11d, y: 4.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.18d, x: 11.11d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_lugar_tambem_ensina.png", order: 2, rotation: 0.0d, width: 4.92d, x: 10.86d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.4d, x: 16.47d, y: 4.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.4d, x: 16.47d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_domador_das_sombras.png", order: 2, rotation: 0.0d, width: 4.58d, x: 16.42d, y: 0.36d }
 	]
 	order_index: 5
 	progression_mode: "flexible"
@@ -133,11 +139,11 @@
 		{
 			dependencies: ["5900000001003000"]
 			description: [
-				"Cabem &equatro&r adaptações completas de cada lado: as que defendem e as que furam a defesa dos outros. Dominar a habilidade abre &eseis&r."
+				"O que a roda aprendeu &efica&r: não há limite de adaptações, e o tempo não apaga nenhuma. Só a &emorte&r apaga."
 				""
-				"Morrer apaga todas. Passar um dia do jogo sem aquele ataque também."
+				"&bDominar&r a habilidade muda o que ela toma de quem você mata: de 75 para &e125 por cento&r da força, e todas as habilidades. Quem você já absorveu vale caçar de novo."
 				""
-				"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte quantos lugares ele tem.&r"
+				"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte há quanto tempo ele não morre.&r"
 			]
 			icon: {
 				id: "minecraft:netherite_chestplate"
@@ -159,7 +165,7 @@
 			]
 			shape: "gear"
 			size: 1.8d
-			subtitle: "Memória de elefante, por um dia"
+			subtitle: "Sem prazo e sem limite"
 			tasks: [
 				{
 					ability: "tensuramoreskills:adaptability"
@@ -168,9 +174,333 @@
 					type: "tensura_ftb:ability"
 				}
 			]
-			title: "Seis lugares"
+			title: "Memória de elefante"
 			x: 1.78d
 			y: 7.27d
+		}
+		{
+			dependencies: ["5900000001002000"]
+			description: [
+				"Com a Adaptabilidade &eligada&r, cada espécie que você mata entrega, uma vez, &e75 por cento&r da vida, da magícula e da força dela, e 75 por cento das habilidades. É &epara sempre&r: nem a morte tira."
+				""
+				"Só conta criatura que tenha magícula. Habilidade única e magia nunca são tomadas."
+				""
+				"&7Dica: /soberania adaptabilidade mostra tudo o que você já absorveu.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "5900000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003009001"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "5900000003009002"
+					item: { count: 8, id: "tensura:medium_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Nada se perde, tudo se veste"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/absorver_1"
+					criterion: ""
+					id: "5900000002009001"
+					title: "Absorver a primeira espécie"
+					type: "advancement"
+				}
+			]
+			title: "O que cai é seu"
+			x: 5.81d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5900000001009000"]
+			description: [
+				"A segunda vaca não ensina nada que a primeira não tenha ensinado. O que conta é a &bespécie&r, então saia do quintal."
+				""
+				"Absorva &edez espécies&r diferentes. Outra dimensão é um bufê novo."
+			]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "590000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300A001"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "590000000300A002"
+					item: { count: 3, id: "tensura:high_quality_magic_crystal" }
+					type: "item"
+				}
+			]
+			subtitle: "Dieta variada"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/absorver_10"
+					criterion: ""
+					id: "590000000200A001"
+					title: "Absorver 10 espécies"
+					type: "advancement"
+				}
+			]
+			title: "Dez no prato"
+			x: 4.96d
+			y: 3.97d
+		}
+		{
+			dependencies: ["590000000100A000"]
+			description: [
+				"&eCinquenta espécies&r. Nessa altura a sua ficha não parece mais com a da sua raça."
+				""
+				"Chefe também é espécie, e entrega bem mais que uma galinha. Ganha quem procura briga nova em vez de briga fácil."
+			]
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "590000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300B001"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "590000000300B002"
+					table_id: 8791026472632057856L
+					type: "random"
+				}
+			]
+			subtitle: "Os bichos já comentam"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/absorver_50"
+					criterion: ""
+					id: "590000000200B001"
+					title: "Absorver 50 espécies"
+					type: "advancement"
+				}
+			]
+			title: "Cinquenta, e contando"
+			x: 4.96d
+			y: 5.87d
+		}
+		{
+			dependencies: ["5900000001004000" "5900000001009000"]
+			description: [
+				"Com a habilidade &bdominada&r, cada espécie entrega &e125 por cento&r. Você fica com mais do que o outro tinha, e ninguém sabe explicar a sobra."
+				""
+				"Vale para as que você já absorveu: cace de novo, e a diferença vem."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "590000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300C001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "590000000300C002"
+					table_id: 8791026472632123392L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "A conta passa de cem por cento"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/absorver_tudo"
+					criterion: ""
+					id: "590000000200C001"
+					title: "Absorver uma espécie inteira"
+					type: "advancement"
+				}
+			]
+			title: "&6Mais do que ele tinha&r"
+			x: 6.66d
+			y: 3.97d
+		}
+		{
+			dependencies: ["5900000001003000"]
+			description: [
+				"A roda aprende também com o &blugar&r. Mergulhe com a habilidade ligada e fique: ela gira, e a cada giro você nada mais rápido. No fim, parece que nasceu lá."
+				""
+				"Afogar ensina outra coisa: a respirar. Vale fazer as duas aulas no mesmo mergulho."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:turtle_helmet"
+			}
+			id: "590000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300D001"
+					type: "xp"
+					xp: 90
+				}
+				{
+					id: "590000000300D002"
+					item: { count: 4, id: "tensura:high_potion" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Sem o pato, e sem os pés"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/lugar_water"
+					criterion: ""
+					id: "590000000200D001"
+					title: "Adaptar-se à água"
+					type: "advancement"
+				}
+			]
+			title: "Pés de pato"
+			x: 9.71d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5900000001003000"]
+			description: [
+				"Fogo e lava são a mesma lição. Completa, nada disso queima mais, e dentro da lava você &eanda como em terra firme&r. Segure o pulo para subir."
+				""
+				"Enquanto a roda não termina, a lava não mata: ela só parece que vai."
+				""
+				"&7Dica: você aguenta. O que cair do seu bolso, não.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:lava_bucket"
+			}
+			id: "590000000100E000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300E001"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "590000000300E002"
+					item: { count: 2, id: "tensura:full_potion" }
+					type: "item"
+				}
+			]
+			subtitle: "Água morna, para você"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/lugar_lava"
+					criterion: ""
+					id: "590000000200E001"
+					title: "Adaptar-se à lava"
+					type: "advancement"
+				}
+			]
+			title: "Passeio no fundo da lava"
+			x: 11.26d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5900000001003000"]
+			description: [
+				"Caiu para fora do mundo? Com a roda ligada, o &bvazio&r também é professor. Em vez de morrer, você &evoa por 30 segundos&r: suba e ache chão firme."
+				""
+				"&7Dica: não vá testar de propósito com a mochila cheia. Trinta segundos passam rápido quando se procura uma ilha.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "590000000100F000"
+			optional: true
+			rewards: [
+				{
+					id: "590000000300F001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "590000000300F002"
+					item: { count: 16, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+			]
+			subtitle: "Trinta segundos para achar chão"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/lugar_void"
+					criterion: ""
+					id: "590000000200F001"
+					title: "Adaptar-se ao vazio"
+					type: "advancement"
+				}
+			]
+			title: "O vazio devolve"
+			x: 12.76d
+			y: 1.82d
+		}
+		{
+			dependencies: ["590000000100D000" "590000000100E000" "590000000100F000"]
+			description: [
+				"São oito lições: água, falta de ar, fogo e lava, frio, o que prende, escuridão, queda e vazio. Fique onde é ruim, e a roda gira."
+				""
+				"Teia não segura mais, neve fofa aguenta o seu peso, o escuro clareia e a queda não dói. Complete as &eoito na mesma vida&r: a morte apaga o que a roda aprendeu."
+			]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "5900000001010000"
+			optional: true
+			rewards: [
+				{
+					id: "5900000003010001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5900000003010002"
+					table_id: 8791026472632123392L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Turista em lugar nenhum"
+			tasks: [
+				{
+					advancement: "soberania:adaptabilidade/lugar_todos"
+					criterion: ""
+					id: "5900000002010001"
+					title: "Completar as oito lições"
+					type: "advancement"
+				}
+			]
+			title: "&6Em casa em qualquer lugar&r"
+			x: 11.24d
+			y: 3.97d
 		}
 		{
 			dependencies: ["5900000001001000"]
@@ -209,7 +539,7 @@
 				}
 			]
 			title: "Quem cai, levanta"
-			x: 6.27d
+			x: 16.47d
 			y: 1.72d
 		}
 		{
@@ -218,6 +548,8 @@
 				"&eEm pé&r, a tecla da habilidade faz o que o modo diz: invocar todas, invocar a escolhida ou recolher. &eAlt&r troca o modo."
 				""
 				"Só a invocação gasta magículas; mantê-las em campo não custa nada. Cabe &eum chefe&r por vez."
+				""
+				"Elas não atrapalham: você, os amigos e as outras sombras passam por dentro. Agache para mirar numa delas."
 				""
 				"&7Dica: a barra na borda direita mostra a vida delas e quanto falta para as caídas voltarem.&r"
 			]
@@ -247,7 +579,7 @@
 				}
 			]
 			title: "Levantem-se"
-			x: 6.27d
+			x: 16.47d
 			y: 3.37d
 		}
 		{
@@ -285,7 +617,7 @@
 				}
 			]
 			title: "Metade para cada lado"
-			x: 6.27d
+			x: 16.47d
 			y: 4.97d
 		}
 		{
@@ -325,7 +657,7 @@
 				}
 			]
 			title: "Sete lugares na fila"
-			x: 6.27d
+			x: 16.47d
 			y: 6.87d
 		}
 	]

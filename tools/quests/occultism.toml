@@ -106,7 +106,7 @@ texto = [
 ]
 depende = ["arvore"]
 tarefas = ["item occultism:chalk_white"]
-premios = ["xp 120", "item occultism:purified_ink 6"]
+premios = ["xp 120", "sorteio occultism_1"]
 
 [[q]]
 nome = "tigelas"
@@ -329,7 +329,7 @@ texto = [
 ]
 depende = ["djinni"]
 tarefas = ["item occultism:dimensional_matrix"]
-premios = ["xp 200", "item occultism:otherstone_pedestal 2"]
+premios = ["xp 200", "sorteio occultism_1"]
 
 [[q]]
 nome = "atuador"

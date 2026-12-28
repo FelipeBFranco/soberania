@@ -63,7 +63,7 @@ LIVRO = [
     T('Como fundar', '**1.** Faça um Acampamento de Suprimentos e coloque num terreno plano de 16 por 17.' + N + '**2.** No baú dele está a **Prefeitura**. Coloque-a onde o reino vai nascer.' + N + '**3.** Faça a **Cabana do Construtor**. É ele quem ergue todo o resto.'),
     T('Gente dá trabalho', 'Cidadãos comem, dormem e pedem ferramentas. A **Prancheta** mostra o que cada um precisa.' + N + 'Boa ordem: Construtor, Taverna, Lenhador, Fazendeiro, casas, Torre de Guarda.' + N + 'Com dez cidadãos a vila chama atenção, e os invasores vêm.')]),
   ('nomear', 'Dar um nome', 'O primeiro súdito', 'minecraft:name_tag', 2, -1, (0, 0), ['colonia'], [
-    E('tensura:goblin', 'Goblin', 'Olhe para a criatura e aperte **N**.'),
+    E('tensura:goblin', 'Goblin', 'Deixe a criatura com **menos de um quarto da vida**, olhe para ela e aperte **N**.'),
     T('Um presente caro', 'Dar nome a um monstro entrega a ele parte da sua magia. Ele fica mais forte, pode evoluir e passa a ser **seu**.' + N + 'Custa quase toda a sua magia, e você fica fraco por um tempo. Faça num lugar seguro.')]),
   ('vassalos', 'Vassalos', 'Seu monstro vira cidadão', 'soberania:selo_de_vassalagem', 4, 0, (1, 1), ['nomear'], [
     F('vassalos', 'Só existe aqui: o monstro que você nomeou vira morador da sua colônia.'),
@@ -292,7 +292,9 @@ LIVRO = [
   ('metais', 'Metais do reino', 'Três veios, três níveis', 'soberania:lingote_de_stiflerita', 4, 1, (1, 1), ['coracao'], [
     T('Onde estão', '**Stiflerita:** ardósia, no fundo do mundo\\\n**Velarita:** pedra do Nether\\\n**Soberânio:** ilhas de fora do Fim' + N + 'A Stiflerita pede picareta de netherita. Cada um dos outros só cede à picareta do **metal anterior**.' + N + 'Aparecem também em mundo antigo.'),
     I('soberania:decreto_de_stiflerita', 'Decreto Imperial', 'É o molde da mesa de ferraria: um por peça. Leva Coração do Reino, Peça de Mestre, Sigilo Arcano e o metal. Cada receita faz dois.'),
-    T('Subir de nível', 'Na mesa de ferraria: **decreto + peça + lingote**.' + N + 'A netherita vira Stiflerita, que vira Velarita, que vira Soberânio. Ninguém pula degrau.' + N + 'Nada disso se gasta, e **cada nível soma os poderes do anterior**. Os três metais também fazem fornalhas.')]),
+    T('Subir de nível', 'Na mesa de ferraria: **decreto + peça + lingote**.' + N + 'A netherita vira Stiflerita, que vira Velarita, que vira Soberânio. Ninguém pula degrau.' + N + 'Nada disso se gasta, e **cada nível soma os poderes do anterior**.'),
+    I('ironfurnaces:allthemodium_furnace', 'Fornalhas', 'A **carvão**, fundem de uma vez:\n\n- Stiflerita: 16 itens\n- Velarita: 32\n- Soberânio: 64\n\nA primeira faz uma pilha em **1 segundo**; a última, na hora.'),
+    T('Energia, se quiser', 'Com o **aprimoramento de Fábrica**, a fornalha usa energia e abre seis filas.' + N + 'Com o de **Gerador**, ela para de fundir e **produz** energia.' + N + 'A **Melhoria de fornalha** troca a antiga no lugar, sem desmontar a sala.')]),
   ('metais_armadura', 'Armaduras dos metais', 'Vista o conjunto inteiro', 'soberania:peitoral_de_velarita', 6, 0, (1, 0), ['metais'], [
     T('Como funciona', 'Os poderes pedem as **quatro peças**.' + N + 'Lutar enche um **medidor**. Cheio, ele solta o poder do metal que você veste.' + N + 'Nada disso fere amigo, companheiro, sombra ou morador. Chefe não é arremessado nem se ajoelha.'),
     T('Stiflerita, a máquina', 'Imune a fogo e lava. Ninguém empurra você, e quem bate de perto pega fogo.' + N + '**Caldeira:** 10 segundos de mais força e velocidade.' + N + '**Pistões:** correndo, você atropela. Queda não machuca e solta uma onda de choque.'),

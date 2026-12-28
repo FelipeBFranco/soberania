@@ -508,7 +508,7 @@
 				}
 				{
 					id: "510000000300C002"
-					item: { count: 1, id: "apothic_enchanting:improved_scrap_tome" }
+					item: { count: 3, id: "apothic_enchanting:improved_scrap_tome" }
 					type: "item"
 				}
 			]

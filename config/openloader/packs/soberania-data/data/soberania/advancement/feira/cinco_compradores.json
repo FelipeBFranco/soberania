@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "negociou": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

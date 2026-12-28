@@ -1,0 +1,620 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "covis_e_chefes"
+	group: "0A000000000000E8"
+	icon: {
+		id: "bosses_of_mass_destruction:soul_star"
+	}
+	id: "5C00000000000000"
+	images: [
+		{ alpha: 80, color: 0, height: 3.46d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 1.48d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_lugares.png", order: 2, rotation: 0.0d, width: 1.75d, x: 1.05d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 6.15d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 6.0d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 3.73d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_covis.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 3.73d }
+		{ alpha: 80, color: 0, height: 3.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 10.67d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 9.4d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_quatro_ruinas.png", order: 2, rotation: 0.0d, width: 3.08d, x: 1.62d, y: 9.4d }
+	]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5300000001001000"]
+			description: [
+				"Um &bcastelo colossal&r, em planície, taiga ou floresta. É raro: conte com viagem longa, e deixe a &bBússola do Explorador&r procurar."
+				""
+				"Quanto mais difícil o lugar, &emelhor o baú&r. Carne podre e semente comum não aparecem mais. Em troca, o que sai de gerador nas masmorras grandes tem mais vida e bate mais forte."
+				""
+				"&7Dica: marque o caminho de volta. As paredes são todas iguais, e os moradores não dão informação.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "5C00000001001000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003001001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003001002"
+					table_id: 8791026472633696256L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Perdido, não. Mal frequentado"
+			tasks: [
+				{
+					id: "5C00000002001001"
+					structure: "tlc:lost_castle"
+					title: "Entrar no Castelo Perdido"
+					type: "structure"
+				}
+			]
+			title: "O Castelo Perdido"
+			x: 2.65d
+			y: 1.82d
+		}
+		{
+			dependencies: ["5300000001001000"]
+			description: [
+				"Uma &btorre em espiral&r, com uma sala diferente em cada andar. Os baús melhoram conforme você sobe, e os vizinhos pioram."
+				""
+				"&7Dica: reserve a tarde. Descer cansado, com a mochila cheia, é a parte que ninguém conta.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chiseled_stone_bricks"
+			}
+			id: "5C00000001002000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003002001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003002002"
+					table_id: 8791026472633761792L
+					type: "random"
+				}
+			]
+			subtitle: "Trinta andares e nenhum elevador"
+			tasks: [
+				{
+					id: "5C00000002002001"
+					structure: "sdob:spiral_dungeon_of_babel_tower_1"
+					title: "Chegar à Torre de Babel"
+					type: "structure"
+				}
+			]
+			title: "A Torre de Babel"
+			x: 4.4d
+			y: 1.57d
+		}
+		{
+			dependencies: ["5300000001001000"]
+			description: [
+				"Cinco &bnavios enormes&r cruzam o oceano, do iate à fragata. O porão guarda tesouro, e o convés guarda quem não quer dividir."
+				""
+				"Suba em &equalquer um&r deles."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "5C00000001003000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003003001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5C00000003003002"
+					item: { count: 1, id: "minecraft:heart_of_the_sea" }
+					type: "item"
+				}
+				{
+					id: "5C00000003003003"
+					item: { count: 1, id: "artifacts:snorkel" }
+					type: "item"
+				}
+			]
+			subtitle: "A tripulação não esperava visita"
+			tasks: [
+				{
+					advancement: "soberania:masmorras/navio"
+					criterion: ""
+					id: "5C00000002003001"
+					title: "Subir num navio dos Sete Mares"
+					type: "advancement"
+				}
+			]
+			title: "Sete mares"
+			x: 5.9d
+			y: 1.57d
+		}
+		{
+			dependencies: ["5300000001001000" "0C00000001001000"]
+			description: [
+				"O ninho fica no &bdeserto&r. São &e600 de vida&r e muita areia no sapato: ele mergulha, some e volta por baixo."
+				""
+				"Chefe daqui também tem &bEP&r e rende poder de verdade ao cair. Meça antes. Leve amigos, ou venha já forte."
+				""
+				"&7Dica: parado, você é almoço. Continue andando.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+			}
+			id: "5C00000001004000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003004001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003004002"
+					table_id: 8791026472633696256L
+					type: "random"
+				}
+				{
+					id: "5C00000003004003"
+					item: { count: 3, id: "tensura:full_potion" }
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "O chão mastigou"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_sandworm"
+					criterion: ""
+					id: "5C00000002004001"
+					title: "Vencer Sirok"
+					type: "advancement"
+				}
+			]
+			title: "Sirok, o Verme da Areia"
+			x: 1.25d
+			y: 5.19d
+		}
+		{
+			dependencies: ["5300000001001000" "0C00000001001000"]
+			description: [
+				"Mora num esconderijo na &bplanície nevada&r. Tem &e700 de vida&r e o golpe mais pesado dos cinco covis."
+				""
+				"&7Dica: escolha bem o chão. Quem cai na água passa a luta nadando.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "5C00000001005000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003005001"
+					type: "xp"
+					xp: 300
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003005002"
+					table_id: 8791026472633696256L
+					type: "random"
+				}
+				{
+					id: "5C00000003005003"
+					item: { count: 3, id: "tensura:full_potion" }
+					type: "item"
+				}
+			]
+			subtitle: "Frio, forte e sem senso de humor"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_yeti"
+					criterion: ""
+					id: "5C00000002005001"
+					title: "Vencer Skor"
+					type: "advancement"
+				}
+			]
+			title: "Skor, o Yeti"
+			x: 2.8d
+			y: 5.19d
+		}
+		{
+			dependencies: ["0B00000000000116" "0C00000001001000"]
+			description: [
+				"A arena fica no &bNether&r, nos ermos ou no vale das almas. Os desafios lá dentro rendem &bchaves&r, e as chaves abrem os cofres."
+				""
+				"Helvar tem &e800 de vida&r e um &eescudo&r que segura tudo. Ele só quebra quando o cavaleiro fica preso depois de um ataque: desvie, espere e bata nessa hora."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "5C00000001006000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003006001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003006002"
+					table_id: 8791026472633565184L
+					type: "random"
+				}
+				{
+					id: "5C00000003006003"
+					item: { count: 4, id: "tensura:full_potion" }
+					type: "item"
+				}
+			]
+			subtitle: "Ele ensaiou a entrada"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_underworld_knight"
+					criterion: ""
+					id: "5C00000002006001"
+					title: "Vencer Helvar"
+					type: "advancement"
+				}
+			]
+			title: "Helvar, o Cavaleiro"
+			x: 4.3d
+			y: 5.19d
+		}
+		{
+			dependencies: ["5300000001001000" "0C00000001001000"]
+			description: [
+				"Uma &btorre&r em planície, savana, selva ou pântano. Nela mora um &bdragão infernal&r, com &e900 de vida&r e a armadura mais grossa dos covis."
+				""
+				"Golpe fraco quase não entra: traga a arma mais forte que tiver, e resistência a fogo."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:dragon_skull"
+			}
+			id: "5C00000001007000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003007001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5C00000003007002"
+					item: { count: 6, id: "block_factorys_bosses:dragon_bone" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003007003"
+					table_id: 8791026472633565184L
+					type: "random"
+				}
+			]
+			subtitle: "Este não aceita sela"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_dragon"
+					criterion: ""
+					id: "5C00000002007001"
+					title: "Vencer Ashlord"
+					type: "advancement"
+				}
+			]
+			title: "Ashlord, o Dragão"
+			x: 5.8d
+			y: 5.19d
+		}
+		{
+			dependencies: ["5300000001001000" "0C00000001001000"]
+			description: [
+				"No &boceano profundo&r há um navio parado demais. Quem sobe a bordo descobre por quê: &e1.000 de vida&r e tentáculos."
+				""
+				"Enquanto está escondido, nada o fere. Entre na luta, e ele aparece."
+				""
+				"&7Dica: respirar na água não é luxo. É o plano.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:kraken_tooth"
+			}
+			id: "5C00000001008000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003008001"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5C00000003008002"
+					item: { count: 4, id: "block_factorys_bosses:kraken_tooth" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003008003"
+					table_id: 8791026472633565184L
+					type: "random"
+				}
+			]
+			subtitle: "O navio era a isca"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_kraken"
+					criterion: ""
+					id: "5C00000002008001"
+					title: "Vencer Nerakyss"
+					type: "advancement"
+				}
+			]
+			title: "Nerakyss, o Kraken"
+			x: 7.3d
+			y: 5.19d
+		}
+		{
+			dependencies: ["5C00000001004000" "5C00000001005000" "5C00000001006000" "5C00000001007000" "5C00000001008000"]
+			description: [
+				"Verme, yeti, cavaleiro, dragão e kraken. Os cinco, e a sua parede de troféus já pede outra parede."
+				""
+				"Quer conferir quem falta? O painel de avanços do jogo guarda a lista."
+			]
+			icon: {
+				id: "block_factorys_bosses:dragon_bone"
+			}
+			id: "5C00000001009000"
+			optional: true
+			rewards: [
+				{
+					id: "5C00000003009001"
+					type: "xp"
+					xp: 600
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003009002"
+					table_id: 8791026472633630720L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C00000003009003"
+					table_id: 8791026472632057856L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "O mercado imobiliário agradece"
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:kill_all_bosses"
+					criterion: ""
+					id: "5C00000002009001"
+					title: "Vencer os cinco"
+					type: "advancement"
+				}
+			]
+			title: "&6Cinco covis vazios&r"
+			x: 4.29d
+			y: 7.34d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"A cada &ecinquenta mortos-vivos&r que caem, um larga uma &bEstrela das Almas&r. Jogue-a para o alto e ela voa na direção da torre, em terra nevada."
+				""
+				"Na torre, ponha as estrelas no &baltar&r. O Lich acorda com &e800 de vida&r, meteoros e companhia."
+				""
+				"&7Dica: guarde a Anima Ancestral que ele deixa. Ela entra numa pérola do End que não acaba e num bloco que impede monstro de nascer por perto.&r"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:soul_star"
+			}
+			id: "5C0000000100A000"
+			optional: true
+			rewards: [
+				{
+					id: "5C0000000300A001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5C0000000300A002"
+					item: { count: 1, id: "bosses_of_mass_destruction:ancient_anima" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0000000300A003"
+					table_id: 8791026472630681600L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Ele não gosta de manhã"
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+					criterion: ""
+					id: "5C0000000200A001"
+					title: "Vencer o Lich da Noite"
+					type: "advancement"
+				}
+			]
+			title: "O Lich da Noite"
+			x: 1.5d
+			y: 10.86d
+		}
+		{
+			dependencies: ["0C00000001001000"]
+			description: [
+				"Ela floresce no &bfundo de uma caverna&r. Para achar, faça um &bLírio do Vazio&r com lírio-do-vale e ametista, e plante: o pólen vai na direção dela."
+				""
+				"São &e900 de vida&r, espinhos no chão e flores que a curam. Corte as flores primeiro."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_lily"
+			}
+			id: "5C0000000100B000"
+			optional: true
+			rewards: [
+				{
+					id: "5C0000000300B001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5C0000000300B002"
+					item: { count: 4, id: "bosses_of_mass_destruction:crystal_fruit" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0000000300B003"
+					table_id: 8791026472633565184L
+					type: "random"
+				}
+			]
+			subtitle: "Não regue"
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat"
+					criterion: ""
+					id: "5C0000000200B001"
+					title: "Vencer a Flor do Vazio"
+					type: "advancement"
+				}
+			]
+			title: "A Flor do Vazio"
+			x: 3.25d
+			y: 10.61d
+		}
+		{
+			dependencies: ["0B00000000000116" "0C00000001001000"]
+			description: [
+				"Uma mão gigante, no &bNether&r, com &e700 de vida&r. Ela só se fere no &eolho&r. Bater nos dedos não resolve."
+				""
+				"Desvie do soco, espere o olho aparecer e bata. Depois repita, com educação."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
+			id: "5C0000000100C000"
+			optional: true
+			rewards: [
+				{
+					id: "5C0000000300C001"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "5C0000000300C002"
+					item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0000000300C003"
+					table_id: 8791026472633565184L
+					type: "random"
+				}
+			]
+			subtitle: "Um aperto de mão que não termina bem"
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+					criterion: ""
+					id: "5C0000000200C001"
+					title: "Vencer a Manopla"
+					type: "advancement"
+				}
+			]
+			title: "A Manopla do Nether"
+			x: 4.75d
+			y: 10.61d
+		}
+		{
+			dependencies: ["4000000001013000"]
+			description: [
+				"Nas ilhas de fora do &bEnd&r espera um monólito com &e900 de vida&r. Parece decoração até acordar."
+				""
+				"Cada ataque dele &edá um aviso&r antes: aprenda a ler e saia de cima. O coração dele, com um espinho da Flor, vira a &bLança do Mergulho na Terra&r, que atravessa parede."
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "5C0000000100D000"
+			optional: true
+			rewards: [
+				{
+					id: "5C0000000300D001"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "5C0000000300D002"
+					item: { count: 1, id: "bosses_of_mass_destruction:obsidian_heart" }
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C0000000300D003"
+					table_id: 8791026472633630720L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.8d
+			subtitle: "Uma pedra com ambições"
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+					criterion: ""
+					id: "5C0000000200D001"
+					title: "Vencer o Obsidilito"
+					type: "advancement"
+				}
+			]
+			title: "&6Obsidilito&r"
+			x: 6.65d
+			y: 11.01d
+		}
+	]
+	subtitle: [
+		"O Castelo Perdido, a Torre de Babel, os navios e nove chefes novos."
+	]
+	title: "Covis — masmorras e chefes"
+}

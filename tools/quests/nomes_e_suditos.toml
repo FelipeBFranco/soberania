@@ -130,7 +130,7 @@ texto = [
 ]
 depende = ["domador"]
 tarefas = ["avanco soberania:suditos/orc"]
-premios = ["xp 100", "item minecraft:golden_carrot 32"]
+premios = ["xp 100", "item tensura:high_potion 3"]
 
 [[q]]
 nome = "lagarto"

@@ -3,7 +3,7 @@
 
 # Soberania: Ferro e Mana
 
-> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Almost 500 mods; needs 12 GB of memory. The shader seen in the images is not included. Free and non-commercial; six pet models are adapted from [Cobblemon](https://cobblemon.com) (Cobblemon Team, [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)), with no affiliation.
+> **English:** a Brazilian kingdom-building RPG modpack for Minecraft 1.21.1 / NeoForge, built around Tensura: Reincarnated and MineColonies. Name monsters, make them citizens of your town with their own look and skills, and connect machines (Create, Mekanism, Applied Energistics) with magic (Ars Nouveau, Iron's Spells, Occultism). The quest book and the pack's own texts are in Brazilian Portuguese only. Almost 500 mods; needs 10 GB of memory (12 GB to host). The shader seen in the images is not included. Free and non-commercial; six pet models are adapted from [Cobblemon](https://cobblemon.com) (Cobblemon Team, [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/)), with no affiliation.
 
 **Você reencarna fraco, num mundo hostil. Termina com uma coroa.**
 
@@ -30,7 +30,7 @@ Modpack de RPG e construção de reino para **Minecraft 1.21.1 / NeoForge**, com
 ## Antes de jogar
 
 - O app já reserva **10 GB de memória** para o pack. Escolha o idioma **Português (Brasil)**.
-- **Estado:** em desenvolvimento, já jogável. O livro de missões cobre as Eras 0 e I, e o balanceamento continua. Faça cópia do seu mundo antes de atualizar.
+- **Estado:** em desenvolvimento, já jogável. O livro de missões vai da Era 0 à Coroa, com um capítulo para cada assunto, e o balanceamento continua. Faça cópia do seu mundo antes de atualizar.
 - As imagens usam o *Complementary Reimagined*. O Iris vem no pack, **o shader não**.
 
 ---

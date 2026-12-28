@@ -22,8 +22,8 @@ import java.util.List;
 
 /** Who the powers of the kingdom's metals, armor and tools, may hurt, and who they help. When in doubt, nobody is hurt. */
 public final class Sides {
-    /** A player only becomes a foe by striking first, and for this many ticks. */
-    private static final int GRUDGE = 200;
+    /** A player only becomes a foe by striking first, and for this many ticks: the game itself remembers no longer. */
+    private static final int GRUDGE = 100;
 
     private Sides() {}
 

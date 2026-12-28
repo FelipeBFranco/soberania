@@ -8,7 +8,7 @@ era = 2
 modo = "flexible"
 laterais = "texto"
 
-# Tudo opcional. A vida dos chefes está em config/block_factorys_bosses-server.toml e config/bosses_of_mass_destruction.json5.
+# Tudo opcional, e cada chefe conta sozinho: nenhum espera outro. Só "Cinco covis vazios" espera os cinco. A vida dos chefes está em config/block_factorys_bosses-server.toml e config/bosses_of_mass_destruction.json5.
 
 # ── Lugares ──
 [[q]]
@@ -92,7 +92,7 @@ texto = [
   "",
   "&7Dica: escolha bem o chão. Quem cai na água passa a luta nadando.&r",
 ]
-depende = ["verme"]
+depende = ["ruinas_da_superficie:bussola", "era_2_ferro:ferro"]
 tarefas = ["avanco block_factorys_bosses:kill_yeti | Vencer Skor"]
 premios = ["xp 300", "sorteio artefatos", "item tensura:full_potion 3"]
 icone = "block_factorys_bosses:ice_gauntlet"
@@ -108,7 +108,7 @@ texto = [
   "",
   "Helvar tem &e800 de vida&r e um &eescudo&r que segura tudo. Ele só quebra quando o cavaleiro fica preso depois de um ataque: desvie, espere e bata nessa hora.",
 ]
-depende = ["verme", "era1:nether"]
+depende = ["era1:nether", "era_2_ferro:ferro"]
 tarefas = ["avanco block_factorys_bosses:kill_underworld_knight | Vencer Helvar"]
 premios = ["xp 350", "sorteio saque_2", "item tensura:full_potion 4"]
 icone = "block_factorys_bosses:knight_sword"
@@ -124,7 +124,7 @@ texto = [
   "",
   "Golpe fraco quase não entra: traga a arma mais forte que tiver, e resistência a fogo.",
 ]
-depende = ["yeti"]
+depende = ["ruinas_da_superficie:bussola", "era_2_ferro:ferro"]
 tarefas = ["avanco block_factorys_bosses:kill_dragon | Vencer Ashlord"]
 premios = ["xp 400", "item block_factorys_bosses:dragon_bone 6", "sorteio saque_2"]
 icone = "block_factorys_bosses:dragon_skull"
@@ -142,7 +142,7 @@ texto = [
   "",
   "&7Dica: respirar na água não é luxo. É o plano.&r",
 ]
-depende = ["yeti", "sete_mares"]
+depende = ["ruinas_da_superficie:bussola", "era_2_ferro:ferro"]
 tarefas = ["avanco block_factorys_bosses:kill_kraken | Vencer Nerakyss"]
 premios = ["xp 400", "item block_factorys_bosses:kraken_tooth 4", "sorteio saque_2"]
 icone = "block_factorys_bosses:kraken_tooth"
@@ -159,7 +159,7 @@ texto = [
   "",
   "Quer conferir quem falta? O painel de avanços do jogo guarda a lista.",
 ]
-depende = ["cavaleiro", "ashlord", "kraken"]
+depende = ["verme", "yeti", "cavaleiro", "ashlord", "kraken"]
 tarefas = ["avanco block_factorys_bosses:kill_all_bosses | Vencer os cinco"]
 premios = ["xp 600", "sorteio saque_3", "sorteio tensura_2"]
 icone = "block_factorys_bosses:dragon_bone"
@@ -195,7 +195,7 @@ texto = [
   "",
   "São &e900 de vida&r, espinhos no chão e flores que a curam. Corte as flores primeiro.",
 ]
-depende = ["lich_da_noite"]
+depende = ["era_2_ferro:ferro"]
 tarefas = ["avanco bosses_of_mass_destruction:adventure/void_blossom_defeat | Vencer a Flor do Vazio"]
 premios = ["xp 350", "item bosses_of_mass_destruction:crystal_fruit 4", "sorteio saque_2"]
 icone = "bosses_of_mass_destruction:void_lily"
@@ -211,7 +211,7 @@ texto = [
   "",
   "Desvie do soco, espere o olho aparecer e bata. Depois repita, com educação.",
 ]
-depende = ["lich_da_noite", "era1:nether"]
+depende = ["era1:nether", "era_2_ferro:ferro"]
 tarefas = ["avanco bosses_of_mass_destruction:nether/gauntlet_defeat | Vencer a Manopla"]
 premios = ["xp 350", "item bosses_of_mass_destruction:blazing_eye", "sorteio saque_2"]
 icone = "bosses_of_mass_destruction:blazing_eye"
@@ -228,7 +228,7 @@ texto = [
   "",
   "Cada ataque dele &edá um aviso&r antes: aprenda a ler e saia de cima. O coração dele, com um espinho da Flor, vira a &bLança do Mergulho na Terra&r, que atravessa parede.",
 ]
-depende = ["flor_do_vazio", "manopla"]
+depende = ["era_3_mana:dragao"]
 tarefas = ["avanco bosses_of_mass_destruction:end/obsidilith_defeat | Vencer o Obsidilito"]
 premios = ["xp 500", "item bosses_of_mass_destruction:obsidian_heart", "sorteio saque_3"]
 icone = "bosses_of_mass_destruction:obsidian_heart"

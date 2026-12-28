@@ -14,12 +14,12 @@
 		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.78d, x: 6.01d, y: 4.29d }
 		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.78d, x: 6.01d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_que_ela_toma.png", order: 2, rotation: 0.0d, width: 3.25d, x: 5.65d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.73d, x: 10.91d, y: 4.29d }
-		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.73d, x: 10.91d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.18d, x: 11.11d, y: 4.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.18d, x: 11.11d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_o_lugar_tambem_ensina.png", order: 2, rotation: 0.0d, width: 4.92d, x: 10.86d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.4d, x: 16.09d, y: 4.29d }
-		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.4d, x: 16.09d, y: 0.36d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_domador_das_sombras.png", order: 2, rotation: 0.0d, width: 4.58d, x: 16.04d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 10.0d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.4d, x: 16.47d, y: 4.29d }
+		{ alpha: 70, color: 5627238, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.4d, x: 16.47d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_domador_das_sombras.png", order: 2, rotation: 0.0d, width: 4.58d, x: 16.42d, y: 0.36d }
 	]
 	order_index: 5
 	progression_mode: "flexible"
@@ -378,11 +378,11 @@
 				}
 			]
 			title: "Pés de pato"
-			x: 10.91d
+			x: 9.71d
 			y: 1.82d
 		}
 		{
-			dependencies: ["590000000100D000"]
+			dependencies: ["5900000001003000"]
 			description: [
 				"Fogo e lava são a mesma lição. Completa, nada disso queima mais, e dentro da lava você &eanda como em terra firme&r. Segure o pulo para subir."
 				""
@@ -390,6 +390,7 @@
 				""
 				"&7Dica: você aguenta. O que cair do seu bolso, não.&r"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:lava_bucket"
 			}
@@ -418,16 +419,17 @@
 				}
 			]
 			title: "Passeio no fundo da lava"
-			x: 10.91d
-			y: 3.57d
+			x: 11.26d
+			y: 1.82d
 		}
 		{
-			dependencies: ["590000000100E000"]
+			dependencies: ["5900000001003000"]
 			description: [
 				"Caiu para fora do mundo? Com a roda ligada, o &bvazio&r também é professor. Em vez de morrer, você &evoa por 30 segundos&r: suba e ache chão firme."
 				""
 				"&7Dica: não vá testar de propósito com a mochila cheia. Trinta segundos passam rápido quando se procura uma ilha.&r"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:end_portal_frame"
 			}
@@ -456,11 +458,11 @@
 				}
 			]
 			title: "O vazio devolve"
-			x: 10.91d
-			y: 5.17d
+			x: 12.76d
+			y: 1.82d
 		}
 		{
-			dependencies: ["590000000100F000"]
+			dependencies: ["590000000100D000" "590000000100E000" "590000000100F000"]
 			description: [
 				"São oito lições: água, falta de ar, fogo e lava, frio, o que prende, escuridão, queda e vazio. Fique onde é ruim, e a roda gira."
 				""
@@ -497,8 +499,8 @@
 				}
 			]
 			title: "&6Em casa em qualquer lugar&r"
-			x: 10.91d
-			y: 7.07d
+			x: 11.24d
+			y: 3.97d
 		}
 		{
 			dependencies: ["5900000001001000"]
@@ -537,7 +539,7 @@
 				}
 			]
 			title: "Quem cai, levanta"
-			x: 16.09d
+			x: 16.47d
 			y: 1.72d
 		}
 		{
@@ -577,7 +579,7 @@
 				}
 			]
 			title: "Levantem-se"
-			x: 16.09d
+			x: 16.47d
 			y: 3.37d
 		}
 		{
@@ -615,7 +617,7 @@
 				}
 			]
 			title: "Metade para cada lado"
-			x: 16.09d
+			x: 16.47d
 			y: 4.97d
 		}
 		{
@@ -655,7 +657,7 @@
 				}
 			]
 			title: "Sete lugares na fila"
-			x: 16.09d
+			x: 16.47d
 			y: 6.87d
 		}
 	]

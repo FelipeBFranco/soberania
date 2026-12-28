@@ -138,7 +138,7 @@ texto = [
   "",
   "&7Dica: virou o dia do jogo, ele tem moeda de novo. Dormir conta.&r",
 ]
-depende = ["feira"]
+depende = ["cambio"]
 tarefas = ["avanco soberania:feira/compra_colheitas | Vender a Zeferino"]
 premios = ["xp 80", "sorteio sementes_comuns"]
 icone = "minecraft:wheat"
@@ -154,7 +154,7 @@ texto = [
   "",
   "Voltou de uma dimensão com o bolso cheio de coisa estranha? Mostre a ela antes de jogar fora.",
 ]
-depende = ["primeira_venda"]
+depende = ["cambio"]
 tarefas = ["avanco soberania:feira/compra_curiosidades | Vender à Professora Selene"]
 premios = ["xp 120", "sorteio artefatos"]
 icone = "minecraft:nautilus_shell"
@@ -171,7 +171,7 @@ texto = [
   "",
   "Venda aos &ecinco no mesmo dia&r. Juntos, eles pagam até &e940 bronzes&r por dia a cada pessoa.",
 ]
-depende = ["peca_de_museu"]
+depende = ["primeira_venda", "peca_de_museu"]
 tarefas = ["avanco soberania:feira/cinco_compradores | Vender aos cinco no mesmo dia"]
 premios = ["xp 200", "item tensura:gold_coin 2"]
 icone = "minecraft:emerald"

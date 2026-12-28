@@ -8,18 +8,18 @@
 	}
 	id: "2600000000000000"
 	images: [
-		{ alpha: 80, color: 0, height: 5.22d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 17.5d, x: 7.5d, y: 2.24d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 17.5d, x: 7.5d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.64d, x: 3.27d, y: 2.38d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.64d, x: 3.27d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_cidade.png", order: 2, rotation: 0.0d, width: 1.83d, x: 1.09d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.64d, x: 1.99d, y: 9.66d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.64d, x: 1.99d, y: 5.23d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_feira.png", order: 2, rotation: 0.0d, width: 1.58d, x: 0.98d, y: 5.23d }
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.93d, x: 6.92d, y: 9.66d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.93d, x: 6.92d, y: 5.23d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_corte.png", order: 2, rotation: 0.0d, width: 1.67d, x: 5.4d, y: 5.23d }
-		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.99d, x: 12.43d, y: 9.66d }
-		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.99d, x: 12.43d, y: 5.23d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_imperador.png", order: 2, rotation: 0.0d, width: 5.08d, x: 12.34d, y: 5.23d }
+		{ alpha: 80, color: 0, height: 5.56d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 6.48d, x: 9.72d, y: 2.38d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 6.48d, x: 9.72d, y: 0.36d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_feira.png", order: 2, rotation: 0.0d, width: 1.58d, x: 7.93d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.03d, x: 3.01d, y: 9.96d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.03d, x: 3.01d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_corte.png", order: 2, rotation: 0.0d, width: 1.67d, x: 1.01d, y: 5.53d }
+		{ alpha: 80, color: 0, height: 11.17d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 7.09d, x: 9.46d, y: 9.96d }
+		{ alpha: 70, color: 16733525, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 7.09d, x: 9.46d, y: 5.53d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_a_servico_do_imperador.png", order: 2, rotation: 0.0d, width: 5.08d, x: 8.9d, y: 5.53d }
 	]
 	order_index: 0
 	progression_mode: "flexible"
@@ -60,7 +60,7 @@
 				}
 			]
 			title: "Portão aberto"
-			x: 7.5d
+			x: 3.27d
 			y: 1.82d
 		}
 		{
@@ -98,7 +98,7 @@
 				}
 			]
 			title: "Cinquenta rostos"
-			x: 5.25d
+			x: 1.02d
 			y: 3.57d
 		}
 		{
@@ -126,7 +126,7 @@
 				}
 			]
 			title: "Dez, vinte e cinco, dez"
-			x: 6.75d
+			x: 2.52d
 			y: 3.57d
 		}
 		{
@@ -164,7 +164,7 @@
 				}
 			]
 			title: "Papel no quadro"
-			x: 8.25d
+			x: 4.03d
 			y: 3.57d
 		}
 		{
@@ -192,7 +192,7 @@
 				}
 			]
 			title: "O homem que foi e voltou"
-			x: 9.75d
+			x: 5.53d
 			y: 3.57d
 		}
 		{
@@ -235,8 +235,8 @@
 				}
 			]
 			title: "Duas alas"
-			x: 1.79d
-			y: 6.69d
+			x: 8.22d
+			y: 1.82d
 		}
 		{
 			dependencies: ["2600000001010000" "260000000100B000"]
@@ -275,11 +275,11 @@
 				}
 			]
 			title: "Freguês da casa"
-			x: 1.04d
-			y: 8.44d
+			x: 8.22d
+			y: 3.57d
 		}
 		{
-			dependencies: ["2600000001010000"]
+			dependencies: ["2600000001003000"]
 			description: [
 				"&bZeferino&r, na ala leste, compra &ecolheita, fruta e prato pronto&r. A sua fazenda já paga as contas."
 				""
@@ -287,6 +287,7 @@
 				""
 				"&7Dica: virou o dia do jogo, ele tem moeda de novo. Dormir conta.&r"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:wheat"
 			}
@@ -316,16 +317,17 @@
 				}
 			]
 			title: "Primeira venda"
-			x: 2.54d
-			y: 8.44d
+			x: 9.97d
+			y: 1.57d
 		}
 		{
-			dependencies: ["2600000001012000"]
+			dependencies: ["2600000001003000"]
 			description: [
 				"A &bProfessora Selene&r compra &ecuriosidades de outros mundos&r, e tem a maior bolsa da feira: 300 bronzes por dia."
 				""
 				"Voltou de uma dimensão com o bolso cheio de coisa estranha? Mostre a ela antes de jogar fora."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:nautilus_shell"
 			}
@@ -355,11 +357,11 @@
 				}
 			]
 			title: "Peça de museu"
-			x: 2.54d
-			y: 10.04d
+			x: 11.47d
+			y: 1.57d
 		}
 		{
-			dependencies: ["2600000001013000"]
+			dependencies: ["2600000001012000" "2600000001013000"]
 			description: [
 				"São cinco compradores: &bZeferino&r com a colheita, &bDagmar Filão&r com os minérios, &bTomé Cavaco&r com madeira e pedra, &bRurik Presa&r com os espólios e &bSelene&r com as curiosidades."
 				""
@@ -395,8 +397,8 @@
 				}
 			]
 			title: "De tudo um pouco"
-			x: 2.54d
-			y: 11.94d
+			x: 10.72d
+			y: 3.47d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -429,8 +431,8 @@
 				}
 			]
 			title: "A corte de Nero"
-			x: 6.17d
-			y: 6.44d
+			x: 2.26d
+			y: 6.74d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -462,8 +464,8 @@
 				}
 			]
 			title: "O Fuzil Arcano"
-			x: 5.42d
-			y: 8.04d
+			x: 1.51d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -496,8 +498,8 @@
 				}
 			]
 			title: "As duas metades"
-			x: 8.42d
-			y: 6.44d
+			x: 4.51d
+			y: 6.74d
 		}
 		{
 			dependencies: ["260000000100D000"]
@@ -529,8 +531,8 @@
 				}
 			]
 			title: "Fumaça roxa"
-			x: 5.42d
-			y: 9.64d
+			x: 1.51d
+			y: 9.94d
 		}
 		{
 			dependencies: ["260000000100B000"]
@@ -562,8 +564,8 @@
 				}
 			]
 			title: "O nome na porta"
-			x: 6.92d
-			y: 8.04d
+			x: 3.01d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001001000"]
@@ -593,8 +595,8 @@
 				}
 			]
 			title: "A estrada é de todos"
-			x: 12.43d
-			y: 6.44d
+			x: 9.46d
+			y: 6.74d
 		}
 		{
 			dependencies: ["2600000001006000"]
@@ -621,8 +623,8 @@
 				}
 			]
 			title: "Celeiro vazio"
-			x: 12.43d
-			y: 8.04d
+			x: 9.46d
+			y: 8.34d
 		}
 		{
 			dependencies: ["2600000001007000"]
@@ -651,8 +653,8 @@
 				}
 			]
 			title: "Os vizinhos"
-			x: 12.43d
-			y: 9.64d
+			x: 9.46d
+			y: 9.94d
 		}
 		{
 			dependencies: ["2600000001008000"]
@@ -679,8 +681,8 @@
 				}
 			]
 			title: "Terra própria"
-			x: 12.43d
-			y: 11.24d
+			x: 9.46d
+			y: 11.54d
 		}
 		{
 			dependencies: ["2600000001009000"]
@@ -717,8 +719,8 @@
 				}
 			]
 			title: "O estandarte cinza"
-			x: 12.43d
-			y: 13.14d
+			x: 9.46d
+			y: 13.44d
 		}
 	]
 	subtitle: [

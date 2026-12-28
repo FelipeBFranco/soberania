@@ -8,15 +8,15 @@
 	}
 	id: "5C00000000000000"
 	images: [
-		{ alpha: 80, color: 0, height: 3.46d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.92d, x: 4.25d, y: 1.48d }
-		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.92d, x: 4.25d, y: 0.36d }
+		{ alpha: 80, color: 0, height: 3.46d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 1.48d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 0.36d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_lugares.png", order: 2, rotation: 0.0d, width: 1.75d, x: 1.05d, y: 0.36d }
-		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 5.22d, x: 2.24d, y: 7.55d }
-		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 5.22d, x: 2.24d, y: 3.73d }
+		{ alpha: 80, color: 0, height: 6.15d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 6.0d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 3.73d }
 		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_covis.png", order: 2, rotation: 0.0d, width: 1.17d, x: 0.8d, y: 3.73d }
-		{ alpha: 80, color: 0, height: 9.77d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 4.23d, x: 6.69d, y: 7.55d }
-		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 4.23d, x: 6.69d, y: 3.73d }
-		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_quatro_ruinas.png", order: 2, rotation: 0.0d, width: 3.08d, x: 6.5d, y: 3.73d }
+		{ alpha: 80, color: 0, height: 3.82d, image: "soberania:textures/gui/missoes/quadro.png", order: 0, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 10.67d }
+		{ alpha: 70, color: 5627391, height: 0.84d, image: "soberania:textures/gui/missoes/quadro.png", order: 1, rotation: 0.0d, width: 9.68d, x: 4.15d, y: 9.4d }
+		{ alpha: 255, color: 16777215, height: 0.5d, image: "soberania:textures/gui/missoes/faixa_quatro_ruinas.png", order: 2, rotation: 0.0d, width: 3.08d, x: 1.62d, y: 9.4d }
 	]
 	order_index: 9
 	progression_mode: "flexible"
@@ -62,7 +62,7 @@
 				}
 			]
 			title: "O Castelo Perdido"
-			x: 2.75d
+			x: 2.65d
 			y: 1.82d
 		}
 		{
@@ -101,7 +101,7 @@
 				}
 			]
 			title: "A Torre de Babel"
-			x: 4.5d
+			x: 4.4d
 			y: 1.57d
 		}
 		{
@@ -145,7 +145,7 @@
 				}
 			]
 			title: "Sete mares"
-			x: 6.0d
+			x: 5.9d
 			y: 1.57d
 		}
 		{
@@ -194,16 +194,17 @@
 				}
 			]
 			title: "Sirok, o Verme da Areia"
-			x: 2.66d
+			x: 1.25d
 			y: 5.19d
 		}
 		{
-			dependencies: ["5C00000001004000"]
+			dependencies: ["5300000001001000" "0C00000001001000"]
 			description: [
 				"Mora num esconderijo na &bplanície nevada&r. Tem &e700 de vida&r e o golpe mais pesado dos cinco covis."
 				""
 				"&7Dica: escolha bem o chão. Quem cai na água passa a luta nadando.&r"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:ice_gauntlet"
 			}
@@ -238,16 +239,17 @@
 				}
 			]
 			title: "Skor, o Yeti"
-			x: 1.91d
-			y: 6.94d
+			x: 2.8d
+			y: 5.19d
 		}
 		{
-			dependencies: ["5C00000001004000" "0B00000000000116"]
+			dependencies: ["0B00000000000116" "0C00000001001000"]
 			description: [
 				"A arena fica no &bNether&r, nos ermos ou no vale das almas. Os desafios lá dentro rendem &bchaves&r, e as chaves abrem os cofres."
 				""
 				"Helvar tem &e800 de vida&r e um &eescudo&r que segura tudo. Ele só quebra quando o cavaleiro fica preso depois de um ataque: desvie, espere e bata nessa hora."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:knight_sword"
 			}
@@ -282,16 +284,17 @@
 				}
 			]
 			title: "Helvar, o Cavaleiro"
-			x: 3.41d
-			y: 6.94d
+			x: 4.3d
+			y: 5.19d
 		}
 		{
-			dependencies: ["5C00000001005000"]
+			dependencies: ["5300000001001000" "0C00000001001000"]
 			description: [
 				"Uma &btorre&r em planície, savana, selva ou pântano. Nela mora um &bdragão infernal&r, com &e900 de vida&r e a armadura mais grossa dos covis."
 				""
 				"Golpe fraco quase não entra: traga a arma mais forte que tiver, e resistência a fogo."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:dragon_skull"
 			}
@@ -326,20 +329,19 @@
 				}
 			]
 			title: "Ashlord, o Dragão"
-			x: 1.06d
-			y: 8.54d
+			x: 5.8d
+			y: 5.19d
 		}
 		{
-			dependencies: ["5C00000001005000"]
+			dependencies: ["5300000001001000" "0C00000001001000"]
 			description: [
 				"No &boceano profundo&r há um navio parado demais. Quem sobe a bordo descobre por quê: &e1.000 de vida&r e tentáculos."
 				""
 				"Enquanto está escondido, nada o fere. Entre na luta, e ele aparece."
 				""
-				"&7Veja antes: Sete mares.&r"
-				""
 				"&7Dica: respirar na água não é luxo. É o plano.&r"
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:kraken_tooth"
 			}
@@ -374,11 +376,11 @@
 				}
 			]
 			title: "Nerakyss, o Kraken"
-			x: 2.56d
-			y: 8.54d
+			x: 7.3d
+			y: 5.19d
 		}
 		{
-			dependencies: ["5C00000001006000" "5C00000001007000" "5C00000001008000"]
+			dependencies: ["5C00000001004000" "5C00000001005000" "5C00000001006000" "5C00000001007000" "5C00000001008000"]
 			description: [
 				"Verme, yeti, cavaleiro, dragão e kraken. Os cinco, e a sua parede de troféus já pede outra parede."
 				""
@@ -421,8 +423,8 @@
 				}
 			]
 			title: "&6Cinco covis vazios&r"
-			x: 2.41d
-			y: 10.44d
+			x: 4.29d
+			y: 7.34d
 		}
 		{
 			dependencies: ["0C00000001001000"]
@@ -470,16 +472,17 @@
 				}
 			]
 			title: "O Lich da Noite"
-			x: 6.69d
-			y: 5.19d
+			x: 1.5d
+			y: 10.86d
 		}
 		{
-			dependencies: ["5C0000000100A000"]
+			dependencies: ["0C00000001001000"]
 			description: [
 				"Ela floresce no &bfundo de uma caverna&r. Para achar, faça um &bLírio do Vazio&r com lírio-do-vale e ametista, e plante: o pólen vai na direção dela."
 				""
 				"São &e900 de vida&r, espinhos no chão e flores que a curam. Corte as flores primeiro."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "bosses_of_mass_destruction:void_lily"
 			}
@@ -514,16 +517,17 @@
 				}
 			]
 			title: "A Flor do Vazio"
-			x: 5.94d
-			y: 6.94d
+			x: 3.25d
+			y: 10.61d
 		}
 		{
-			dependencies: ["5C0000000100A000" "0B00000000000116"]
+			dependencies: ["0B00000000000116" "0C00000001001000"]
 			description: [
 				"Uma mão gigante, no &bNether&r, com &e700 de vida&r. Ela só se fere no &eolho&r. Bater nos dedos não resolve."
 				""
 				"Desvie do soco, espere o olho aparecer e bata. Depois repita, com educação."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "bosses_of_mass_destruction:blazing_eye"
 			}
@@ -558,16 +562,17 @@
 				}
 			]
 			title: "A Manopla do Nether"
-			x: 7.44d
-			y: 6.94d
+			x: 4.75d
+			y: 10.61d
 		}
 		{
-			dependencies: ["5C0000000100B000" "5C0000000100C000"]
+			dependencies: ["4000000001013000"]
 			description: [
 				"Nas ilhas de fora do &bEnd&r espera um monólito com &e900 de vida&r. Parece decoração até acordar."
 				""
 				"Cada ataque dele &edá um aviso&r antes: aprenda a ler e saia de cima. O coração dele, com um espinho da Flor, vira a &bLança do Mergulho na Terra&r, que atravessa parede."
 			]
+			hide_dependency_lines: true
 			icon: {
 				id: "bosses_of_mass_destruction:obsidian_heart"
 			}
@@ -604,8 +609,8 @@
 				}
 			]
 			title: "&6Obsidilito&r"
-			x: 6.69d
-			y: 8.84d
+			x: 6.65d
+			y: 11.01d
 		}
 	]
 	subtitle: [

@@ -177,7 +177,7 @@ texto = [
   "",
   "&7Dica: você aguenta. O que cair do seu bolso, não.&r",
 ]
-depende = ["lugar_agua"]
+depende = ["quatro_giros"]
 tarefas = ["avanco soberania:adaptabilidade/lugar_lava | Adaptar-se à lava"]
 premios = ["xp 120", "item tensura:full_potion 2"]
 icone = "minecraft:lava_bucket"
@@ -193,7 +193,7 @@ texto = [
   "",
   "&7Dica: não vá testar de propósito com a mochila cheia. Trinta segundos passam rápido quando se procura uma ilha.&r",
 ]
-depende = ["lugar_lava"]
+depende = ["quatro_giros"]
 tarefas = ["avanco soberania:adaptabilidade/lugar_void | Adaptar-se ao vazio"]
 premios = ["xp 200", "item minecraft:ender_pearl 16"]
 icone = "minecraft:end_portal_frame"
@@ -210,7 +210,7 @@ texto = [
   "",
   "Teia não segura mais, neve fofa aguenta o seu peso, o escuro clareia e a queda não dói. Complete as &eoito na mesma vida&r: a morte apaga o que a roda aprendeu.",
 ]
-depende = ["lugar_vazio"]
+depende = ["lugar_agua", "lugar_lava", "lugar_vazio"]
 tarefas = ["avanco soberania:adaptabilidade/lugar_todos | Completar as oito lições"]
 premios = ["xp 400", "sorteio tensura_3"]
 icone = "minecraft:filled_map"

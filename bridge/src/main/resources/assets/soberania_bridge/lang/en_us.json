@@ -15,6 +15,7 @@
   "soberania_bridge.loja.dica.cai": "Pays this for %s more, then the price drops. Still takes %s today.",
   "soberania_bridge.loja.dica.ultimos": "Last price of the day: takes only %s more.",
   "soberania_bridge.loja.dica.cheio": "Bought too much of this already. Each day that passes makes some room.",
+  "soberania_bridge.loja.caiu": "What did not fit is at your feet.",
   "soberania_bridge.loja.nota.bought": "Bought for",
   "soberania_bridge.loja.nota.sold": "Sold for",
   "soberania_bridge.loja.nota.no_money": "Not enough coins.",

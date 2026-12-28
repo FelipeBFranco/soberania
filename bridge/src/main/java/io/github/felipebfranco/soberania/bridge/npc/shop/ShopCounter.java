@@ -9,9 +9,11 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.neoforge.items.ItemHandlerHelper;
+import net.neoforged.neoforge.items.wrapper.PlayerMainInvWrapper;
 import net.neoforged.neoforge.network.PacketDistributor;
 import org.jetbrains.annotations.Nullable;
 
@@ -34,6 +36,11 @@ public final class ShopCounter {
         }
     }
 
+    /** @param spilled whether something did not fit in the pockets and lies at the player's feet */
+    private record Done(Prices.Deal deal, boolean spilled) {
+        static final Done NOTHING = new Done(Prices.Deal.NONE, false);
+    }
+
     public static Item coin(int kind) {
         return Coins.ITEMS[kind];
     }
@@ -42,7 +49,7 @@ public final class ShopCounter {
     public static boolean open(ServerPlayer player, SoberaniaNpc npc, boolean selling) {
         Shop shop = Shop.of(npc.npcId());
         if (shop == null || shop.sells().isEmpty() && shop.buys().isEmpty()) return false;
-        show(player, npc, shop, shop.buys().isEmpty() ? false : shop.sells().isEmpty() || selling, ShopPayload.Note.NONE, 0);
+        show(player, npc, shop, shop.buys().isEmpty() ? false : shop.sells().isEmpty() || selling, ShopPayload.Note.NONE, 0, false);
         return true;
     }
 
@@ -57,7 +64,8 @@ public final class ShopCounter {
         ShopLedger ledger = ShopLedger.of(player.server);
         ShopLedger.Account account = ledger.account(player.getUUID(), today(player));
         int wanted = Math.min(lots, MOST_LOTS);
-        Prices.Deal deal = selling ? sell(player, shop, good, account, stall, wanted) : buy(player, good, account, stall, wanted);
+        Done done = selling ? sell(player, shop, good, account, stall, wanted) : buy(player, good, account, stall, wanted);
+        Prices.Deal deal = done.deal();
         ShopPayload.Note note;
         if (deal.lots() == 0) {
             note = selling ? whyNotSold(player, shop, good, account, stall) : account.bought(stall + "|" + good.key()) >= good.quota() ? ShopPayload.Note.SOLD_OUT : ShopPayload.Note.NO_MONEY;
@@ -66,29 +74,30 @@ public final class ShopCounter {
             ledger.setDirty();
             player.level().playSound(null, npc.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.NEUTRAL, 0.7F, selling ? 1.3F : 1);
         }
-        show(player, npc, shop, selling, note, deal.coins());
+        show(player, npc, shop, selling, note, deal.coins(), done.spilled());
     }
 
-    private static Prices.Deal buy(ServerPlayer player, Shop.Good good, ShopLedger.Account account, String stall, int lots) {
+    private static Done buy(ServerPlayer player, Shop.Good good, ShopLedger.Account account, String stall, int lots) {
         String key = stall + "|" + good.key();
         int[] coins = coins(player);
         Prices.Deal deal = Prices.buy(good.price(), account.bought(key), good.quota(), lots, Prices.worth(coins));
-        if (deal.lots() == 0) return deal;
-        settle(player, coins, Prices.pay(coins, deal.coins()));
+        if (deal.lots() == 0) return Done.NOTHING;
+        boolean spilled = settle(player, coins, Prices.pay(coins, deal.coins()));
         account.addBought(key, deal.lots());
-        give(player, good.stack(), deal.lots() * good.stack().getCount());
-        return deal;
+        spilled |= give(player, good.stack(), deal.lots() * good.stack().getCount());
+        return new Done(deal, spilled);
     }
 
-    private static Prices.Deal sell(ServerPlayer player, Shop shop, Shop.Good good, ShopLedger.Account account, String stall, int lots) {
+    private static Done sell(ServerPlayer player, Shop shop, Shop.Good good, ShopLedger.Account account, String stall, int lots) {
         int owned = count(player, good.stack()) / good.stack().getCount();
         Prices.Deal deal = Prices.sell(good.price(), account.sold(good.key()), good.quota(), Math.min(lots, owned), purse(shop) - account.received(stall));
-        if (deal.lots() == 0) return deal;
+        if (deal.lots() == 0) return Done.NOTHING;
         take(player, good.stack(), deal.lots() * good.stack().getCount());
         account.addSold(good.key(), deal.lots(), stall, deal.coins());
         int[] pay = Prices.coins(deal.coins());
-        for (int i = 0; i < pay.length; i++) give(player, new ItemStack(coin(i)), pay[i]);
-        return deal;
+        boolean spilled = false;
+        for (int i = 0; i < pay.length; i++) spilled |= give(player, new ItemStack(coin(i)), pay[i]);
+        return new Done(deal, spilled);
     }
 
     private static ShopPayload.Note whyNotSold(ServerPlayer player, Shop shop, Shop.Good good, ShopLedger.Account account, String stall) {
@@ -97,7 +106,7 @@ public final class ShopCounter {
         return next == 0 ? ShopPayload.Note.ENOUGH : ShopPayload.Note.PURSE_EMPTY;
     }
 
-    private static void show(ServerPlayer player, SoberaniaNpc npc, Shop shop, boolean selling, ShopPayload.Note note, int coins) {
+    private static void show(ServerPlayer player, SoberaniaNpc npc, Shop shop, boolean selling, ShopPayload.Note note, int coins, boolean spilled) {
         String stall = npc.npcId().toString();
         ShopLedger.Account account = ShopLedger.of(player.server).account(player.getUUID(), today(player));
         List<ShopPayload.Line> sells = new ArrayList<>(), buys = new ArrayList<>();
@@ -110,7 +119,7 @@ public final class ShopCounter {
         }
         int left = ShopLedger.DAY - (int) Math.floorMod(player.server.overworld().getDayTime(), (long) ShopLedger.DAY);
         PacketDistributor.sendToPlayer(player, new ShopPayload(npc.getId(), NpcTexts.name(npc.getName()), selling, sells, buys,
-            new ShopPayload.Till(purse(shop), Math.max(0, purse(shop) - account.received(stall)), left), note, coins));
+            new ShopPayload.Till(purse(shop), Math.max(0, purse(shop) - account.received(stall)), left), note, coins, spilled));
     }
 
     /** What the stall pays to each player in a day, as this server set it. */
@@ -130,12 +139,14 @@ public final class ShopCounter {
         return coins;
     }
 
-    private static void settle(ServerPlayer player, int[] before, int @Nullable [] after) {
+    private static boolean settle(ServerPlayer player, int[] before, int @Nullable [] after) {
         if (after == null) throw new IllegalStateException("paid without money");
+        boolean spilled = false;
         for (int i = 0; i < before.length; i++) {
             if (after[i] < before[i]) take(player, new ItemStack(coin(i)), before[i] - after[i]);
-            else give(player, new ItemStack(coin(i)), after[i] - before[i]);
+            else spilled |= give(player, new ItemStack(coin(i)), after[i] - before[i]);
         }
+        return spilled;
     }
 
     /** Only what is exactly as it is traded: nothing worn, named, enchanted or filled. */
@@ -155,11 +166,20 @@ public final class ShopCounter {
         }
     }
 
-    private static void give(ServerPlayer player, ItemStack kind, int count) {
+    /** What does not fit falls at the player's feet, and nobody else can pick it up. Returns whether something fell. */
+    private static boolean give(ServerPlayer player, ItemStack kind, int count) {
+        boolean spilled = false;
         while (count > 0) {
             int part = Math.min(count, kind.getMaxStackSize());
-            ItemHandlerHelper.giveItemToPlayer(player, kind.copyWithCount(part));
             count -= part;
+            ItemStack rest = ItemHandlerHelper.insertItemStacked(new PlayerMainInvWrapper(player.getInventory()), kind.copyWithCount(part), false);
+            if (rest.isEmpty()) continue;
+            ItemEntity fallen = new ItemEntity(player.level(), player.getX(), player.getY() + 0.2, player.getZ(), rest, 0, 0, 0);
+            fallen.setTarget(player.getUUID());
+            fallen.setPickUpDelay(20);
+            player.level().addFreshEntity(fallen);
+            spilled = true;
         }
+        return spilled;
     }
 }

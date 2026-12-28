@@ -15,6 +15,7 @@
   "soberania_bridge.loja.dica.cai": "Paga este preço por mais %s; depois ele cai. Hoje ainda aceita %s.",
   "soberania_bridge.loja.dica.ultimos": "Último preço do dia: aceita só mais %s.",
   "soberania_bridge.loja.dica.cheio": "Já comprou demais disto. A cada dia que passa, volta a caber um pouco.",
+  "soberania_bridge.loja.caiu": "O que não coube caiu aos seus pés.",
   "soberania_bridge.loja.nota.bought": "Comprado por",
   "soberania_bridge.loja.nota.sold": "Vendido por",
   "soberania_bridge.loja.nota.no_money": "Faltam moedas.",

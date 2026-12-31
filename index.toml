@@ -314,7 +314,7 @@ hash = "da19907f539c1e8443f628ddf79d02be746618ee0be745c5e3408905b835195a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poderes_raros.snbt"
-hash = "31dbfb206ca7a3197948a56c7be9d8faa513affaaade0e4f1cc1584c639bbb0a"
+hash = "62307d23260964bafab0b7d4c473ffbee97eee12b544f38b9ded0aebcfd7a093"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/reliquias.snbt"
@@ -350,7 +350,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "893456ff1b20041ead0e1eb77257ffa4608f020e086ae3848b2e20ff73aeecab"
+hash = "6d6d2cae74b570730ee46824611479a7f2520ff9fca317b4e7fbf889acd308e5"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -4542,7 +4542,7 @@ hash = "cf6220080708298e205e4ef6e6d4601cfd624d6075c3cf66cfdcd6b15bf31f1e"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/adaptabilidade.json"
-hash = "0d0ff9e286e6fd548e8ed0a8b5fddaf4a90ce84b3f6bf2f73a88fb44b20f4806"
+hash = "fa1c8f3761f48083d3d402d0fa7a07d7c7562db75c23bdecabf6d3d335dc6a0f"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/mana/antigas.json"
@@ -7870,11 +7870,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "246b5bc4f8205fb947f4ee6ed945428a4e819b31e86d2261b4346c037087599d"
+hash = "c58bdee7fef4d2d64362deb13f7c1b00c74d64824c46b9fe25563ae338bdddf9"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "356a723095acbcf5e3056d185415c05088748c0fc844b4633f2865903b789ddf"
+hash = "ee93eaa2c06d91942755134a3f58207499d4a90989794f06152904305f753b56"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania_masmorras/lang/pt_br.json"
@@ -7990,7 +7990,7 @@ hash = "c2f4f2ea664cf7a230262f711a742f8b30ae19c463cf6b2221f07ab92e1cb8fc"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensuramoreskills/lang/pt_br.json"
-hash = "f585f75ccfa5ab0c3e929e4b6f49526230807a325a10b3f757c7a6df802b55fb"
+hash = "5f18c05c4da8c8b4b1d873c8e493c3b029afc09da95178be300c01ffbc2831c3"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tesseract_api/lang/pt_br.json"
@@ -8450,7 +8450,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "d1c9603abf7ebcedb634bc6386146c954e107b041405ad6c93a4354a5cb3ebfe"
+hash = "8930de45cc04ac3344e35f25c50ebb10962e409aed75c4cfea2d84f80824c9a0"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"

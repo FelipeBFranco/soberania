@@ -9787,6 +9787,8 @@
 	quest.5900000001003000.quest_desc: [
 		"No &equarto giro&r, aquele ataque não fere mais você, e volta quase um terço da vida. Lava, fogo, afogamento e veneno também não matam antes de a roda terminar."
 		""
+		"&bChefes e jogadores&r são outra história: são &eoito giros&r, e o golpe deles nunca some. No fim, sobra um quarto."
+		""
 		"Queda grande, explosão e raio &enão esperam&r."
 		""
 		"&7Dica: com menos de metade da vida, a roda gira em dobro. É um incentivo discutível.&r"
@@ -9796,7 +9798,7 @@
 	quest.5900000001004000.quest_desc: [
 		"O que a roda aprendeu &efica&r: não há limite de adaptações, e o tempo não apaga nenhuma. Só a &emorte&r apaga."
 		""
-		"&bDominar&r a habilidade muda o que ela toma de quem você mata: de 75 para &e125 por cento&r da força, e todas as habilidades. Quem você já absorveu vale caçar de novo."
+		"&bDominar&r a habilidade muda o que ela toma de quem você mata: &edois terços a mais&r de força, e todas as habilidades. O seu corpo também passa a aguentar um quarto a mais. Quem você já absorveu vale caçar de novo."
 		""
 		"&7Dica: o Imperador Nero tem uma roda igual. Não pergunte há quanto tempo ele não morre.&r"
 	]
@@ -9839,7 +9841,9 @@
 	quest.5900000001008000.quest_subtitle: "E dez para quem despertar"
 	quest.5900000001008000.title: "Sete lugares na fila"
 	quest.5900000001009000.quest_desc: [
-		"Com a Adaptabilidade &eligada&r, cada espécie que você mata entrega, uma vez, &e75 por cento&r da vida, da magícula e da força dela, e 75 por cento das habilidades. É &epara sempre&r: nem a morte tira."
+		"Com a Adaptabilidade &eligada&r, cada espécie que você mata entrega, uma vez, parte da vida, da magícula e da força dela: &e10 por cento&r se for comum, &e40&r se for forte, &e75&r se for chefe. É &epara sempre&r: nem a morte tira."
+		""
+		"O seu corpo só aguenta uma parte. O que passar fica &bguardado&r e se solta quando você evoluir."
 		""
 		"Só conta criatura que tenha magícula. Habilidade única e magia nunca são tomadas."
 		""
@@ -9862,9 +9866,9 @@
 	quest.590000000100B000.quest_subtitle: "Os bichos já comentam"
 	quest.590000000100B000.title: "Cinquenta, e contando"
 	quest.590000000100C000.quest_desc: [
-		"Com a habilidade &bdominada&r, cada espécie entrega &e125 por cento&r. Você fica com mais do que o outro tinha, e ninguém sabe explicar a sobra."
+		"Com a habilidade &bdominada&r, um &echefe&r entrega &e125 por cento&r. Você fica com mais do que ele tinha, e ninguém sabe explicar a sobra."
 		""
-		"Vale para as que você já absorveu: cace de novo, e a diferença vem."
+		"Vale para os que você já absorveu: derrote de novo, e a diferença vem."
 	]
 	quest.590000000100C000.quest_subtitle: "A conta passa de cem por cento"
 	quest.590000000100C000.title: "&6Mais do que ele tinha&r"
@@ -10762,7 +10766,7 @@
 	reward.5900000002009001.title: "Absorver a primeira espécie"
 	reward.590000000200A001.title: "Absorver 10 espécies"
 	reward.590000000200B001.title: "Absorver 50 espécies"
-	reward.590000000200C001.title: "Absorver uma espécie inteira"
+	reward.590000000200C001.title: "Absorver um chefe por inteiro"
 	reward.590000000200D001.title: "Adaptar-se à água"
 	reward.590000000200E001.title: "Adaptar-se à lava"
 	reward.590000000200F001.title: "Adaptar-se ao vazio"
@@ -11310,7 +11314,7 @@
 	task.5900000002009001.title: "Absorver a primeira espécie"
 	task.590000000200A001.title: "Absorver 10 espécies"
 	task.590000000200B001.title: "Absorver 50 espécies"
-	task.590000000200C001.title: "Absorver uma espécie inteira"
+	task.590000000200C001.title: "Absorver um chefe por inteiro"
 	task.590000000200D001.title: "Adaptar-se à água"
 	task.590000000200E001.title: "Adaptar-se à lava"
 	task.590000000200F001.title: "Adaptar-se ao vazio"

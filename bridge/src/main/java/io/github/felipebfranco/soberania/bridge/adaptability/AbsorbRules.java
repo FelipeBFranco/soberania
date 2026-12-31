@@ -1,30 +1,84 @@
 package io.github.felipebfranco.soberania.bridge.adaptability;
 
+import org.jetbrains.annotations.Nullable;
+
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.function.IntUnaryOperator;
 
 /** The numbers of what Adaptability takes from the dead. Nothing here knows the game. */
 public final class AbsorbRules {
-    /** Part of every attribute, before and after the skill is mastered. */
-    public static final double PART = 0.75, PART_MASTERED = 1.25;
+    /** A mastered skill takes this many times more, and holds a quarter more: a boss goes from 75% to 125%. */
+    public static final double MASTERED = 5 / 3D, ROOM_MASTERED = 1.25;
     /** Part of the list of abilities. */
     public static final double ABILITIES = 0.75, ABILITIES_MASTERED = 1;
 
+    public enum Weight {
+        COMMON("comum"), STRONG("forte"), BOSS("chefe");
+
+        final String title;
+
+        Weight(String title) {
+            this.title = title;
+        }
+    }
+
+    /** What a body with this much energy of its own can hold of what was absorbed. The rest is kept, and waits for it to evolve. */
+    public record Room(double energy, double life, double attack, double armor, double toughness, double spirit) {}
+
     private AbsorbRules() {}
 
-    public static double part(boolean mastered) {
-        return mastered ? PART_MASTERED : PART;
+    /** Whether a creature with a boss bar is also big enough to be one. */
+    public static boolean earnsBossBar(double energy, double life) {
+        return energy >= 4000 || life >= 100;
+    }
+
+    public static double part(double part, boolean mastered) {
+        return mastered ? part * MASTERED : part;
+    }
+
+    /** Lines like {@code 100000 150 15 10 5 750}, from the weakest body to the strongest. What cannot be read is skipped. */
+    public static List<Room> rooms(List<? extends String> lines) {
+        List<Room> rooms = new ArrayList<>();
+        for (String line : lines) {
+            String[] words = line.trim().split("\\s+");
+            if (words.length != 6) continue;
+            try {
+                double[] n = new double[6];
+                for (int i = 0; i < 6; i++) n[i] = Math.max(0, Double.parseDouble(words[i]));
+                rooms.add(new Room(n[0], n[1], n[2], n[3], n[4], n[5]));
+            } catch (NumberFormatException e) {
+                // Someone wrote a word where a number goes: the other lines still count.
+            }
+        }
+        rooms.sort(Comparator.comparingDouble(Room::energy));
+        return rooms;
+    }
+
+    /** The last one this energy reaches; the first for whoever reaches none. Null if there are no rooms, and so no limit. */
+    @Nullable
+    public static Room room(List<Room> rooms, double energy) {
+        Room found = rooms.isEmpty() ? null : rooms.getFirst();
+        for (Room room : rooms) if (energy >= room.energy()) found = room;
+        return found;
+    }
+
+    /** The one after it, or null for whoever is at the top. */
+    @Nullable
+    public static Room next(List<Room> rooms, double energy) {
+        for (Room room : rooms) if (energy < room.energy() && room != rooms.getFirst()) return room;
+        return null;
     }
 
     /**
      * How much of a creature is still to be taken, when some of its kind was taken before: nothing the second time, and only the
      * difference once the skill is mastered. {@code worth} is how much this one counts: one born from a spawner is worth less.
      */
-    public static double fresh(boolean mastered, double worth, double taken, boolean oncePerKind) {
-        double part = part(mastered) * Math.clamp(worth, 0, 1);
-        return oncePerKind ? Math.max(0, part - taken) : part;
+    public static double fresh(double part, double worth, double taken, boolean oncePerKind) {
+        double whole = part * Math.clamp(worth, 0, 1);
+        return oncePerKind ? Math.max(0, whole - taken) : whole;
     }
 
     /** How many of the creature's abilities the bearer may end up with. A list of one still gives that one. */

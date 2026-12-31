@@ -46,6 +46,11 @@
    "type": "modonomicon:text",
    "title": "livro.soberania.mana.adaptabilidade.6.title",
    "text": "livro.soberania.mana.adaptabilidade.6.text"
+  },
+  {
+   "type": "modonomicon:text",
+   "title": "livro.soberania.mana.adaptabilidade.7.title",
+   "text": "livro.soberania.mana.adaptabilidade.7.text"
   }
  ],
  "parents": [

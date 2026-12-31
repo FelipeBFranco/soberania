@@ -1,5 +1,6 @@
 package io.github.felipebfranco.soberania.bridge.adaptability;
 
+import io.github.felipebfranco.soberania.bridge.BridgeConfig;
 import io.github.felipebfranco.soberania.bridge.SoberaniaBridge;
 import io.github.felipebfranco.soberania.bridge.compat.AdaptabilityWatch;
 import io.github.felipebfranco.soberania.bridge.compat.Adaptation;
@@ -45,6 +46,8 @@ final class AdaptabilityProof {
     }
 
     static List<Component> run(ServerPlayer bearer) {
+        // Giving life back to a dead player would leave it unable to come back.
+        if (!bearer.isAlive()) return List.of(Component.literal("O jogador está morto. Tente de novo depois que ele renascer."));
         ManasSkillInstance skill = AdaptabilityWatch.skillOf(bearer);
         if (skill == null || !skill.isToggled()) return List.of(Component.literal("O jogador precisa da Adaptabilidade, ligada."));
         AdaptabilityProof proof = new AdaptabilityProof(bearer);
@@ -63,6 +66,8 @@ final class AdaptabilityProof {
             proof.memory();
             proof.absorbs(skill);
             proof.places();
+            proof.greatFoes();
+            proof.room(skill);
         } catch (RuntimeException | LinkageError e) {
             SoberaniaBridge.LOG.warn("The proof of Adaptability stopped halfway", e);
             proof.check("a prova chegou ao fim (veja o registro do servidor)", () -> false);
@@ -100,31 +105,32 @@ final class AdaptabilityProof {
 
     private void absorbs(ManasSkillInstance skill) {
         skill.setMastery(0);
+        double common = BridgeConfig.ABSORB_COMMON.get() / 100D;
         double life = bearer.getMaxHealth(), magicules = value(TensuraAttributes.MAX_MAGICULE), energy = EnergyHelper.getBaseMaxEP(bearer);
         double base = bearer.getAttributeBaseValue(TensuraAttributes.MAX_MAGICULE);
 
         Mob spawned = creature(EntityType.ZOMBIE, MobSpawnType.SPAWNER);
         double part = Absorption.worthOf(spawned);
         kill(spawned, level.damageSources().playerAttack(bearer));
-        check("zumbi de gerador vale menos que um solto (vale " + part + ")", () -> part < 1 && near(bearer.getMaxHealth(), life + 20 * 0.75 * part));
+        check("zumbi de gerador vale menos que um solto (vale " + part + ")", () -> part < 1 && near(bearer.getMaxHealth(), life + 20 * common * part));
 
         Mob zombie = creature(EntityType.ZOMBIE, MobSpawnType.NATURAL);
         double hisMagicules = zombie.getAttributeBaseValue(TensuraAttributes.MAX_MAGICULE);
         kill(zombie, level.damageSources().playerAttack(bearer));
-        check("zumbi solto completa os 75% da vida: +15", () -> near(bearer.getMaxHealth(), life + 15));
+        check("zumbi solto, criatura comum, completa os " + BridgeConfig.ABSORB_COMMON.get() + "% da vida: +" + 20 * common, () -> near(bearer.getMaxHealth(), life + 20 * common));
         check("e soma magícula máxima", () -> hisMagicules > 0 && value(TensuraAttributes.MAX_MAGICULE) > magicules);
-        check("o absorvido conta como EP do jogador para evoluir", () -> EnergyHelper.getBaseMaxEP(bearer) >= energy + absorbed(TensuraAttributes.MAX_MAGICULE));
+        check("o absorvido conta como EP do jogador para evoluir", () -> counts(TensuraAttributes.MAX_MAGICULE) > 0 && EnergyHelper.getBaseMaxEP(bearer) >= energy + counts(TensuraAttributes.MAX_MAGICULE));
         check("e não foi escrito no número do próprio jogador além do que o Tensura dá", () -> bearer.getAttributeBaseValue(TensuraAttributes.MAX_MAGICULE) - base < hisMagicules);
         double after = EnergyHelper.getBaseMaxEP(bearer);
         EnergyHelper.setBaseMaxEP(bearer, after);
         check("ler e escrever o EP não duplica o absorvido", () -> near(EnergyHelper.getBaseMaxEP(bearer), after));
 
         kill(creature(EntityType.ZOMBIE, MobSpawnType.NATURAL), level.damageSources().playerAttack(bearer));
-        check("o segundo zumbi não soma vida de novo", () -> near(bearer.getMaxHealth(), life + 15));
+        check("o segundo zumbi não soma vida de novo", () -> near(bearer.getMaxHealth(), life + 20 * common));
 
         skill.setMastery(skill.getMaxMastery());
         kill(creature(EntityType.ZOMBIE, MobSpawnType.NATURAL), level.damageSources().playerAttack(bearer));
-        check("dominada, um zumbi completa os 125%: +25", () -> AdaptabilityWatch.isMastered(bearer) && near(bearer.getMaxHealth(), life + 25));
+        check("dominada, o zumbi rende dois terços a mais", () -> AdaptabilityWatch.isMastered(bearer) && near(bearer.getMaxHealth(), life + 20 * common * AbsorbRules.MASTERED));
         skill.setMastery(0);
 
         double before = bearer.getMaxHealth();
@@ -132,7 +138,7 @@ final class AdaptabilityProof {
         Arrow arrow = new Arrow(level, bearer, new ItemStack(Items.ARROW), null);
         extras.add(arrow);
         kill(skeleton, level.damageSources().arrow(arrow, bearer));
-        check("morte por flecha conta para quem atirou", () -> near(bearer.getMaxHealth(), before + 15));
+        check("morte por flecha conta para quem atirou", () -> near(bearer.getMaxHealth(), before + 20 * common));
 
         double calm = bearer.getMaxHealth();
         kill(creature(EntityType.SPIDER, MobSpawnType.MOB_SUMMONED), level.damageSources().playerAttack(bearer));
@@ -144,6 +150,95 @@ final class AdaptabilityProof {
         kill(creature(EntityType.HUSK, MobSpawnType.NATURAL), level.damageSources().generic());
         check("morte sem autor não dá nada", () -> near(bearer.getMaxHealth(), calm));
         check("velocidade e tamanho nunca são absorvidos", () -> absorbed(Attributes.MOVEMENT_SPEED) == 0 && absorbed(Attributes.SCALE) == 0);
+    }
+
+    /** Bosses and players: slower to learn, and never harmless. */
+    private void greatFoes() {
+        Mob boss = creature(EntityType.WITHER, MobSpawnType.NATURAL), zombie = creature(EntityType.ZOMBIE, MobSpawnType.NATURAL);
+        DamageSource blow = level.damageSources().mobAttack(boss);
+        int of = BridgeConfig.ADAPTATION_GREAT_TURNS.get();
+        double most = BridgeConfig.ADAPTATION_GREAT_MOST.get() / 100D;
+        String his = "minecraft:mob_attack/minecraft:wither";
+        double whole = pain(blow, his, 0, of);
+        check("golpe de chefe nunca visto dói inteiro (" + whole + " de 10)", () -> whole > 0);
+        check("na metade dos giros, tira a metade da redução", () -> near(pain(blow, his, of / 2, of), whole * (1 - most / 2)));
+        double last = pain(blow, his, of, of);
+        check("aprendido por inteiro, ainda dói " + Math.round(100 * last / whole) + "%", () -> near(last, whole * (1 - most)));
+        check("aprendido por inteiro numa versão antiga, vale o mesmo", () -> near(pain(blow, his, Lessons.TURNS, 0), whole * (1 - most)));
+        check("golpe de zumbi aprendido não fere", () -> near(pain(level.damageSources().mobAttack(zombie), "minecraft:mob_attack/minecraft:zombie", Lessons.TURNS, 0), 0));
+        learned(his, of, of);
+        double least = whole;
+        for (int i = 0; i < 60; i++) least = Math.min(least, hit(blow));
+        double worst = least;
+        check("depois de 60 golpes seguidos, o chefe ainda dói " + Math.round(100 * worst / whole) + "%", () -> worst > 0);
+        Adaptation.forget(bearer);
+    }
+
+    private double pain(DamageSource source, String attack, int turns, int of) {
+        learned(attack, turns, of);
+        return hit(source);
+    }
+
+    private void learned(String attack, int turns, int of) {
+        CompoundTag page = new CompoundTag();
+        page.putInt("giros", turns);
+        if (of > 0) page.putInt("de", of);
+        CompoundTag attacks = new CompoundTag();
+        if (turns > 0) attacks.put(attack, page);
+        CompoundTag root = new CompoundTag();
+        root.put("ataques", attacks);
+        Adaptation.restore(bearer, root);
+    }
+
+    private double hit(DamageSource source) {
+        bearer.setHealth(bearer.getMaxHealth());
+        bearer.setAbsorptionAmount(0);
+        bearer.invulnerableTime = 0;
+        bearer.hurt(source, 10);
+        double lost = bearer.getMaxHealth() - bearer.getHealth();
+        bearer.setHealth(bearer.getMaxHealth());
+        bearer.invulnerableTime = 0;
+        return lost;
+    }
+
+    /** Whoever absorbed the whole world with an older version: nothing is erased, and the body holds only its part. */
+    private void room(ManasSkillInstance skill) {
+        List<AbsorbRules.Room> rooms = AbsorbRules.rooms(BridgeConfig.ABSORB_ROOMS.get());
+        if (rooms.isEmpty()) return;
+        skill.setMastery(0);
+        Absorption.forget(bearer);
+        double ownAura = bearer.getAttributeBaseValue(TensuraAttributes.MAX_AURA), ownMagicules = bearer.getAttributeBaseValue(TensuraAttributes.MAX_MAGICULE);
+        double life = bearer.getMaxHealth(), attack = value(Attributes.ATTACK_DAMAGE);
+        try {
+            CompoundTag totals = new CompoundTag();
+            totals.putDouble("minecraft:generic.max_health", 9740);
+            totals.putDouble("minecraft:generic.attack_damage", 1357);
+            totals.putDouble("tensura:max_magicule", 5_000_000);
+            totals.putDouble("tensura:chant_speed", 750_000);
+            totals.putDouble("tensura:multilayer_barrier", 750_000);
+            CompoundTag root = new CompoundTag();
+            root.put("atributos", totals);
+            Absorption.write(bearer, root);
+            for (AbsorbRules.Room room : rooms) {
+                bearer.getAttribute(TensuraAttributes.MAX_AURA).setBaseValue(Math.max(10, room.energy() / 2));
+                bearer.getAttribute(TensuraAttributes.MAX_MAGICULE).setBaseValue(Math.max(10, room.energy() / 2));
+                skill.setMastery(0);
+                Absorption.apply(bearer);
+                check("com " + Absorption.number(room.energy()) + " de EP próprio: +" + Absorption.number(counts(Attributes.MAX_HEALTH)) + " de vida, +" + Absorption.number(counts(Attributes.ATTACK_DAMAGE)) + " de ataque",
+                    () -> near(bearer.getMaxHealth(), life + room.life()) && near(value(Attributes.ATTACK_DAMAGE), attack + room.attack()));
+                check("e a magícula absorvida conta no máximo o tanto da própria", () -> near(counts(TensuraAttributes.MAX_MAGICULE), Math.max(10, room.energy() / 2) * Math.max(1, BridgeConfig.ABSORB_ENERGY_ROOM.get())));
+                skill.setMastery(skill.getMaxMastery());
+                Absorption.apply(bearer);
+                check("dominada, um quarto a mais", () -> near(counts(Attributes.MAX_HEALTH), room.life() * AbsorbRules.ROOM_MASTERED));
+            }
+            check("conjuração e barreira absorvidas antes deixam de valer", () -> counts(TensuraAttributes.CHANT_SPEED) == 0 && counts(TensuraAttributes.MULTILAYER_BARRIER) == 0);
+            check("e nada do que estava guardado se apagou", () -> near(absorbed(Attributes.MAX_HEALTH), 9740) && absorbed(TensuraAttributes.CHANT_SPEED) == 750_000);
+        } finally {
+            bearer.getAttribute(TensuraAttributes.MAX_AURA).setBaseValue(ownAura);
+            bearer.getAttribute(TensuraAttributes.MAX_MAGICULE).setBaseValue(ownMagicules);
+            skill.setMastery(0);
+            Absorption.forget(bearer);
+        }
     }
 
     private void places() {
@@ -198,6 +293,11 @@ final class AdaptabilityProof {
 
     private double value(Holder<Attribute> attribute) {
         return bearer.getAttributeValue(attribute);
+    }
+
+    /** What the body feels now, and not all that is kept. */
+    private double counts(Holder<Attribute> attribute) {
+        return Absorption.absorbed(bearer, attribute);
     }
 
     private double absorbed(Holder<Attribute> attribute) {

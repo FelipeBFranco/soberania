@@ -41,6 +41,7 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
         event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "adaptation"), DharmaWheels::drawHud);
+        event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "passage"), PassageScenes::drawVeil);
         event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "legion"), LegionHud::draw);
         event.registerBelowAll(ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "missions"), MissionHud::draw);
     }

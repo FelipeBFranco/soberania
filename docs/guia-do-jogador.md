@@ -210,6 +210,8 @@ nem quebrar.
 - **Letreiros de luz** mostram o nome de cada prédio. Nas lojas, dourado vende a você; roxo compra de você.
 - **Painel de missões:** o serviço aceito (Imperador, nações, guilda ou anões) fica na lateral esquerda da tela, com o quanto falta. Em Controles há uma
   tecla para esconder, que vem sem marcação.
+- **Voltar ao Império:** `/soberania imperio`, de qualquer lugar e de qualquer mundo. Um círculo mágico se abre em volta de você e, em 10 segundos,
+  desfaz o seu corpo e o refaz no meio da praça. Dá para andar enquanto espera, mas qualquer dano quebra o círculo. A montaria fica onde estava.
 - **Perdeu-se?** `/soberania capital onde` diz a posição da cidade.
 
 **A sua colônia** precisa ficar a pelo menos 250 blocos do ponto onde se nasce. Conte uns 300 a partir da praça.
@@ -388,10 +390,24 @@ quando você está com menos de metade da vida. Quedas grandes e explosões aind
 golpes, cada giro fura mais 25% da defesa. O que ela aprendeu
 não tem prazo nem limite: só a morte apaga.
 
+**Chefes e outros jogadores** pedem oito giros, e a roda nunca anula o golpe deles: no fim, sobra um quarto do dano.
+
 - **O lugar também ensina:** adaptado, você nada mais rápido e respira na água, anda dentro da lava, pisa na neve fofa, passa pela teia e enxerga no
   escuro. No vazio, voa por 30 segundos.
-- **Absorver:** cada espécie que você mata entrega, uma vez, 75% da vida, da magícula e da força, e 75% das habilidades. Com a habilidade dominada,
-  125% e todas as habilidades. Isso nem a morte tira. Únicas e magias nunca são tomadas.
+- **Absorver:** cada espécie que você mata entrega, uma vez, parte da vida, da magícula e da força: 10% se for comum, 40% se for forte (20 mil de EP ou
+  200 de vida), 75% se for chefe. Com a habilidade dominada, dois terços a mais (um chefe dá 125%). Vêm junto 75% das habilidades, ou todas com ela
+  dominada. Isso nem a morte tira. Únicas e magias nunca são tomadas, nem barreira, esquiva e pressa ao conjurar.
+- **O que cabe em você:** o corpo só aguenta parte do absorvido, conforme o seu próprio EP. O resto fica guardado e se solta quando você evolui.
+
+  | Seu próprio EP | Vida | Ataque | Armadura |
+  |---|---|---|---|
+  | começo | +60 | +6 | +5 |
+  | 100 mil | +150 | +15 | +10 |
+  | 400 mil | +500 | +30 | +20 |
+  | 2 milhões | +1.000 | +50 | +30 |
+
+  Magícula e aura absorvidas contam até o tanto da sua própria. Dominada, a habilidade aguenta um quarto a mais.
+
 - **Ver a sua lista:** `/soberania adaptabilidade`.
 
 **Aprender habilidade não gasta nada:** nem magículas, nem aura, nem energia da alma. Usar continua custando, e algumas ainda pedem um mínimo.

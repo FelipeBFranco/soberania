@@ -47,6 +47,7 @@ import io.github.felipebfranco.soberania.bridge.network.MissionBoardPayload;
 import io.github.felipebfranco.soberania.bridge.network.CrystalStepPayload;
 import io.github.felipebfranco.soberania.bridge.network.MetalEffectPayload;
 import io.github.felipebfranco.soberania.bridge.network.MetalPowerPayload;
+import io.github.felipebfranco.soberania.bridge.network.PassagePayload;
 import io.github.felipebfranco.soberania.bridge.network.ShadowScenePayload;
 import io.github.felipebfranco.soberania.bridge.network.ShopPayload;
 import io.github.felipebfranco.soberania.bridge.network.ShopTradePayload;
@@ -140,7 +141,7 @@ public final class SoberaniaBridge {
     }
 
     private static void registerPayloads(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("6");
+        PayloadRegistrar registrar = event.registrar("7");
         registrar.playToClient(ShopPayload.TYPE, ShopPayload.STREAM_CODEC, ShopPayload::handleOnClient);
         registrar.playToServer(ShopTradePayload.TYPE, ShopTradePayload.STREAM_CODEC, ShopTradePayload::handleOnServer);
         registrar.playToClient(VassalAppearancePayload.TYPE, VassalAppearancePayload.STREAM_CODEC, VassalAppearancePayload::handleOnClient);
@@ -155,6 +156,7 @@ public final class SoberaniaBridge {
         registrar.playToClient(ShadowScenePayload.TYPE, ShadowScenePayload.STREAM_CODEC, ShadowScenePayload::handleOnClient);
         registrar.playToClient(BarrierAreaPayload.TYPE, BarrierAreaPayload.STREAM_CODEC, BarrierAreaPayload::handleOnClient);
         registrar.playToClient(BarrierTouchPayload.TYPE, BarrierTouchPayload.STREAM_CODEC, BarrierTouchPayload::handleOnClient);
+        registrar.playToClient(PassagePayload.TYPE, PassagePayload.STREAM_CODEC, PassagePayload::handleOnClient);
         registrar.playToClient(CapitalSitePayload.TYPE, CapitalSitePayload.STREAM_CODEC, CapitalSitePayload::handleOnClient);
         registrar.playToClient(GhostsPayload.TYPE, GhostsPayload.STREAM_CODEC, GhostsPayload::handleOnClient);
         registrar.playToClient(MissionBoardPayload.TYPE, MissionBoardPayload.STREAM_CODEC, MissionBoardPayload::handleOnClient);

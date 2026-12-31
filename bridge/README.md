@@ -33,6 +33,15 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Destinos** (`destination/`): busca de estruturas em fatias de 12 ms por tick, para não travar o servidor, com mapa marcado e ponto no Xaero.
 - **Guilda** (`compat/GuildCompat`): o quadro do Tensura: Guild abre pelos nossos moradores; os contratos são os de `data/soberania/guild_tasks`.
 
+### Passagem para o Império (`capital/passage/`)
+- `/soberania imperio` (ou `/soberania imperio teleporte`), para todo jogador, de qualquer mundo: um círculo se abre, conta 10 segundos, desfaz o corpo
+  nos 2 últimos e o refaz no meio da praça. Config: `imperio.teleporte` e `imperio.segundos`.
+- **O que quebra**: dano que tirou vida, coração dourado ou vida espiritual, inclusive o que o Tensura tira por fora do dano do jogo (`PassageRules.isHurt`);
+  morrer; mudar de mundo. Golpe que a armadura ou uma habilidade anulou não conta, nem perder vida máxima ao trocar de armadura. Andar pode.
+- Quem monta desce, e a montaria fica. Outro mod pode impedir pelo `EntityTeleportEvent.TeleportCommand`.
+- **No cliente** (`client/PassageScenes`): os círculos saem de `arte/gerar_circulo.py`; o corpo usa o mesmo corte da barreira (`DissolvingBuffers`),
+  que ao refazer guarda o que está embaixo da linha em vez do que está em cima. Em primeira pessoa, um véu roxo cobre a tela na hora da passagem.
+
 ### Barreira do reino (`capital/barrier/`)
 - Quatro paredes em volta da planta da capital, do fundo do mundo ao céu, 8 blocos para fora da muralha. Só existe no mundo principal e com a capital
   de pé; cidade antiga usa o próprio tamanho. Config em `soberania_bridge-common.toml`: `barreira.ligada`, `barreira.folga`, `barreira.efeitos`.
@@ -70,6 +79,9 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - Não há sincronização própria de quem tem a roda: o ManasCore já manda as habilidades de um jogador a todos que o veem.
 - `compat/AdaptabilityWatch` só lê os números que a habilidade guarda no jogador, e só é ligado se o mod existir. As texturas são de `arte/gerar_roda.py`.
 - Teste: `/soberania roda` e `/soberania roda forte` (nível 2) mostram o giro sem mexer na habilidade.
+- **Golpes:** 4 giros até anular o golpe de uma criatura. De chefe e de jogador são 8, e a adaptação completa tira 75% (`adaptabilidade.giros_contra_chefe` e `adaptabilidade.reducao_contra_chefe`). A habilidade original ainda tira por conta própria até 14% (25% dominada), então do golpe de 100 de um chefe sobram uns 21. As Resistências do Tensura são outra camada: zeram golpe menor que metade da vida atual (`config/tensura/ability/skill/resistance_config.toml`). O que foi aprendido por inteiro numa versão antiga continua inteiro. `adaptability/Foes` diz quem é chefe: tag `c:bosses`, a lista do Tensura, ou barra de chefe com pelo menos 4 mil de EP ou 100 de vida (o Mowzie's Mobs põe barra em tudo).
+- **Absorver:** 10%, 40% ou 75% dos atributos, conforme a criatura seja comum, forte ou chefe (`parte_*`, `forte_a_partir_de_*`). O total fica inteiro no jogador; o corpo só usa até o teto do EP próprio (`teto_por_evolucao`, `teto_de_energia`). `atributos_quebrados` nunca contam, nem os que já tinham sido absorvidos.
+- Teste: `/soberania adaptabilidade medir` (servidor vazio) mede todas as criaturas; `/soberania adaptabilidade <jogador> prova` confere as regras num jogador de verdade.
 
 ### Domador das Sombras (habilidade única)
 - Habilidade única de verdade do Tensura, `soberania:domador_das_sombras`, no sorteio de habilidades iniciais (`config/tensura/reincarnation_config.toml`).

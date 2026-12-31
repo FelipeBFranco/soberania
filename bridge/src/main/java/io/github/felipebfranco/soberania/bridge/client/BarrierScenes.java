@@ -54,10 +54,10 @@ public final class BarrierScenes {
     private static final double IDLE_FROM = 12, IDLE_RADIUS = 6;
     private static final int SOUND_EVERY = 3;
     /** In shades of gray: the purple is all ours. Made by arte/gerar_barreira.py. */
-    private static final ResourceLocation ENERGY = ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/brilho_da_barreira.png");
-    private static final ParticleOptions DUST = new DustColorTransitionOptions(new Vector3f(0.61F, 0.24F, 1), new Vector3f(1, 0.83F, 0.42F), 1.1F);
-    private static final ParticleOptions SPARK = new DustColorTransitionOptions(new Vector3f(1, 0.83F, 0.42F), new Vector3f(0.61F, 0.24F, 1), 0.7F);
-    private static final MultiBufferSource NOTHING = type -> DissolvingBuffers.Nothing.HERE;
+    static final ResourceLocation ENERGY = ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "textures/entity/brilho_da_barreira.png");
+    static final ParticleOptions DUST = new DustColorTransitionOptions(new Vector3f(0.61F, 0.24F, 1), new Vector3f(1, 0.83F, 0.42F), 1.1F);
+    static final ParticleOptions SPARK = new DustColorTransitionOptions(new Vector3f(1, 0.83F, 0.42F), new Vector3f(0.61F, 0.24F, 1), 0.7F);
+    static final MultiBufferSource NOTHING = type -> DissolvingBuffers.Nothing.HERE;
 
     private static final List<Scene> SCENES = new ArrayList<>();
     @Nullable private static BarrierBox walls;

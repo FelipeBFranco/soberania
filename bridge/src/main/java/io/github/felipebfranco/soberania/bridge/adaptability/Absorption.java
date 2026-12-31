@@ -63,7 +63,7 @@ import java.util.UUID;
  * What the bearer of Adaptability kills becomes part of it, for good. It follows Tensura's own Gluttony: each kind of creature gives its
  * attributes once, and unique and ultimate skills are never taken. Gluttony writes on the player's own numbers, which death and rebirth
  * change; here the total is kept apart, where the game keeps what outlives the player's body, and is added on top of whatever the
- * player is at the moment.
+ * player is at the moment. A body only holds so much of it: the rest is kept, and counts once the player's own energy has grown.
  */
 public final class Absorption {
     private static final ResourceLocation MODIFIER = ResourceLocation.fromNamespaceAndPath(SoberaniaBridge.MOD_ID, "absorvido");
@@ -79,6 +79,10 @@ public final class Absorption {
         Attributes.ARMOR_TOUGHNESS, TensuraAttributes.MAX_SPIRITUAL_HEALTH);
     private static final int CHECK_TICKS = 40, SHOWN = 6;
     private static final Locale PT_BR = Locale.of("pt", "BR");
+
+    /** The rooms of the config, read again only when it changes. */
+    private static List<? extends String> roomLines = List.of();
+    private static List<AbsorbRules.Room> rooms = List.of();
 
     private Absorption() {}
 
@@ -152,24 +156,30 @@ public final class Absorption {
         String kind = EntityType.getKey(victim.getType()).toString();
         CompoundTag root = read(bearer);
         CompoundTag kinds = root.getCompound(KINDS);
-        double part = AbsorbRules.fresh(mastered, worth, kinds.getDouble(kind), BridgeConfig.ABSORB_ONCE.get());
+        double whole = Foes.part(victim, mastered);
+        double part = AbsorbRules.fresh(whole, worth, kinds.getDouble(kind), BridgeConfig.ABSORB_ONCE.get());
 
         Map<Holder<Attribute>, Double> gains = Map.of();
+        boolean allFits = true;
         if (part > 1e-6) {
             gains = worth(victim, part);
             CompoundTag totals = root.getCompound(TOTALS);
             gains.keySet().removeIf(attribute -> bearer.getAttribute(attribute) == null);
             gains.forEach((attribute, amount) -> totals.putDouble(id(attribute), totals.getDouble(id(attribute)) + amount));
-            kinds.putDouble(kind, Math.max(kinds.getDouble(kind), AbsorbRules.part(mastered) * Math.min(1, worth)));
+            kinds.putDouble(kind, Math.max(kinds.getDouble(kind), whole * Math.min(1, worth)));
             root.put(KINDS, kinds);
             root.put(TOTALS, totals);
             write(bearer, root);
+            Map<Holder<Attribute>, Double> felt = new LinkedHashMap<>();
+            gains.keySet().forEach(attribute -> felt.put(attribute, -absorbed(bearer, attribute)));
             apply(bearer);
-            fill(bearer, gains);
+            felt.replaceAll((attribute, before) -> Math.max(0, before + absorbed(bearer, attribute)));
+            for (Map.Entry<Holder<Attribute>, Double> gain : gains.entrySet()) if (felt.get(gain.getKey()) < gain.getValue() - 1e-6) allFits = false;
+            fill(bearer, felt);
             Feats.absorbed(bearer, kinds);
         }
         List<ManasSkill> learned = takeAbilities(bearer, victim, mastered);
-        if (!gains.isEmpty() || !learned.isEmpty()) tell(bearer, victim, gains, learned);
+        if (!gains.isEmpty() || !learned.isEmpty()) tell(bearer, victim, gains, learned, allFits);
     }
 
     /** What was gained comes full, as Gluttony does with the energy. */
@@ -278,7 +288,7 @@ public final class Absorption {
             AttributeInstance instance = attribute == null ? null : player.getAttribute(attribute);
             if (instance == null) continue;
             double amount = BridgeConfig.ABSORB.get() && !isLeftOut(attribute)
-                ? Math.min(totals.getDouble(name), AbsorbRules.limit(BridgeConfig.ABSORB_LIMITS.get(), name)) : 0;
+                ? Math.min(Math.min(totals.getDouble(name), AbsorbRules.limit(BridgeConfig.ABSORB_LIMITS.get(), name)), holds(player, attribute)) : 0;
             AttributeModifier now = instance.getModifier(MODIFIER);
             boolean less = now != null && amount < now.amount();
             if (amount <= 0) {
@@ -290,6 +300,36 @@ public final class Absorption {
             if (less) spill(player);
         }
         if (player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth());
+    }
+
+    /** How much of one absorbed attribute this body can take. */
+    private static double holds(ServerPlayer player, Holder<Attribute> attribute) {
+        Attribute one = attribute.value();
+        double more = AdaptabilityWatch.isMastered(player) ? AbsorbRules.ROOM_MASTERED : 1;
+        if (one == TensuraAttributes.MAX_AURA.value() || one == TensuraAttributes.MAX_MAGICULE.value()) {
+            double times = BridgeConfig.ABSORB_ENERGY_ROOM.get();
+            return times <= 0 ? Double.POSITIVE_INFINITY : player.getAttributeBaseValue(attribute) * times * more;
+        }
+        AbsorbRules.Room room = AbsorbRules.room(rooms(), ownEnergy(player));
+        if (room == null) return Double.POSITIVE_INFINITY;
+        double most = one == Attributes.MAX_HEALTH.value() ? room.life() : one == Attributes.ATTACK_DAMAGE.value() ? room.attack()
+            : one == Attributes.ARMOR.value() ? room.armor() : one == Attributes.ARMOR_TOUGHNESS.value() ? room.toughness()
+            : one == TensuraAttributes.MAX_SPIRITUAL_HEALTH.value() ? room.spirit() : Double.POSITIVE_INFINITY;
+        return most * more;
+    }
+
+    /** Without what was absorbed, or absorbing would make room for itself. */
+    private static double ownEnergy(ServerPlayer player) {
+        return player.getAttributeBaseValue(TensuraAttributes.MAX_AURA) + player.getAttributeBaseValue(TensuraAttributes.MAX_MAGICULE);
+    }
+
+    private static List<AbsorbRules.Room> rooms() {
+        List<? extends String> lines = BridgeConfig.ABSORB_ROOMS.get();
+        if (!lines.equals(roomLines)) {
+            rooms = AbsorbRules.rooms(lines);
+            roomLines = List.copyOf(lines);
+        }
+        return rooms;
     }
 
     /** What no longer fits goes away with the room it had: Tensura poisons whoever holds more energy than it can. */
@@ -306,7 +346,7 @@ public final class Absorption {
         return entity instanceof Player ? absorbed(entity, TensuraAttributes.MAX_AURA) + absorbed(entity, TensuraAttributes.MAX_MAGICULE) : 0;
     }
 
-    private static double absorbed(LivingEntity entity, Holder<Attribute> attribute) {
+    static double absorbed(LivingEntity entity, Holder<Attribute> attribute) {
         AttributeInstance instance = entity.getAttribute(attribute);
         AttributeModifier modifier = instance == null ? null : instance.getModifier(MODIFIER);
         return modifier == null ? 0 : modifier.amount();
@@ -336,7 +376,7 @@ public final class Absorption {
     }
 
     static boolean isLeftOut(Holder<Attribute> attribute) {
-        return BridgeConfig.ABSORB_NOT.get().contains(id(attribute));
+        return BridgeConfig.ABSORB_NOT.get().contains(id(attribute)) || BridgeConfig.ABSORB_BROKEN.get().contains(id(attribute));
     }
 
     static String id(Holder<Attribute> attribute) {
@@ -351,13 +391,14 @@ public final class Absorption {
 
     // Words.
 
-    private static void tell(ServerPlayer bearer, LivingEntity victim, Map<Holder<Attribute>, Double> gains, List<ManasSkill> learned) {
+    private static void tell(ServerPlayer bearer, LivingEntity victim, Map<Holder<Attribute>, Double> gains, List<ManasSkill> learned, boolean allFits) {
         MutableComponent news = Component.literal("✦ Absorvido de ").append(victim.getType().getDescription()).append(": ").withStyle(ChatFormatting.GOLD);
         news.append(list(gains).withStyle(ChatFormatting.YELLOW));
         if (!learned.isEmpty()) {
             if (!gains.isEmpty()) news.append(Component.literal("; "));
             news.append(Component.literal(learned.size() == 1 ? "habilidade " : "habilidades ").append(names(learned)).withStyle(ChatFormatting.AQUA));
         }
+        if (!allFits) news.append(Component.literal(" (parte fica guardada até você evoluir)").withStyle(ChatFormatting.GRAY));
         bearer.sendSystemMessage(news);
     }
 
@@ -405,8 +446,22 @@ public final class Absorption {
         List<Holder<Attribute>> order = new ArrayList<>();
         for (String name : totals.getAllKeys()) if (attribute(name) != null) order.add(attribute(name));
         order.sort((a, b) -> Integer.compare(rank(a), rank(b)));
+        boolean waits = false;
         for (Holder<Attribute> attribute : order) {
-            lines.add(Component.literal("  +" + number(totals.getDouble(id(attribute))) + " ").append(Component.translatable(attribute.value().getDescriptionId())));
+            double kept = totals.getDouble(id(attribute)), counts = absorbed(player, attribute);
+            if (isLeftOut(attribute)) continue;
+            MutableComponent line = Component.literal("  +" + number(counts) + " ").append(Component.translatable(attribute.value().getDescriptionId()));
+            if (counts < kept - 0.005) {
+                waits = true;
+                line.append(Component.literal(" (guardado: " + number(kept) + ")").withStyle(ChatFormatting.GRAY));
+            }
+            lines.add(line);
+        }
+        AbsorbRules.Room next = AbsorbRules.next(rooms(), ownEnergy(player));
+        if (waits && next != null) {
+            double more = AdaptabilityWatch.isMastered(player) ? AbsorbRules.ROOM_MASTERED : 1;
+            lines.add(Component.literal("  O seu corpo aguenta mais quando o seu próprio EP chegar a " + number(next.energy()) + ": até +" + number(next.life() * more)
+                + " de vida e +" + number(next.attack() * more) + " de ataque.").withStyle(ChatFormatting.GRAY));
         }
         ListTag abilities = root.getList(ABILITIES, Tag.TAG_STRING);
         List<ManasSkill> skills = new ArrayList<>();

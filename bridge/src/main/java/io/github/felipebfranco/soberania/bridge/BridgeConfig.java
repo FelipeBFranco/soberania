@@ -46,6 +46,14 @@ public final class BridgeConfig {
         .comment("O clarão roxo de quem encosta e o brilho leve da barreira de perto. Desligado no servidor, a criatura some na hora; desligado só no computador de quem joga, ele não vê os efeitos.")
         .define("barreira.efeitos", true);
 
+    public static final ModConfigSpec.BooleanValue PASSAGE = BUILDER
+        .comment("O comando /soberania imperio: um círculo mágico leva quem chamou, de qualquer mundo, para o meio da praça da capital.")
+        .define("imperio.teleporte", true);
+
+    public static final ModConfigSpec.IntValue PASSAGE_SECONDS = BUILDER
+        .comment("Quantos segundos o círculo leva para completar a passagem. Tomar dano antes disso cancela.")
+        .defineInRange("imperio.segundos", 10, 3, 120);
+
     public static final ModConfigSpec.BooleanValue NATIONS = BUILDER
         .comment("Reinos que vivem por conta própria: crescem, negociam, brigam e procuram as colônias dos jogadores.")
         .define("nacoes.ligadas", true);
@@ -61,6 +69,14 @@ public final class BridgeConfig {
     public static final ModConfigSpec.BooleanValue ADAPTATION = BUILDER
         .comment("A Adaptabilidade aprende cada tipo de ataque: o mesmo golpe repetido gira a roda e machuca cada vez menos. Desligada, vale só a regra original do mod dela.")
         .define("adaptabilidade.aprende_cada_ataque", true);
+
+    public static final ModConfigSpec.IntValue ADAPTATION_GREAT_TURNS = BUILDER
+        .comment("Quantos giros a roda leva para aprender cada golpe de um chefe ou de outro jogador. Das outras criaturas são sempre 4.")
+        .defineInRange("adaptabilidade.giros_contra_chefe", 8, 4, 100);
+
+    public static final ModConfigSpec.IntValue ADAPTATION_GREAT_MOST = BUILDER
+        .comment("Quanto do golpe de um chefe ou de outro jogador a adaptação completa tira, em porcentagem. Com 100, ela volta a dar imunidade.")
+        .defineInRange("adaptabilidade.reducao_contra_chefe", 75, 0, 100);
 
     public static final ModConfigSpec.BooleanValue SHADOW_SHIELD = BUILDER
         .comment("Domador das Sombras: metade do dano do portador vai para as sombras dos espaços dele. Desligado, ele sente tudo sozinho.")
@@ -139,12 +155,56 @@ public final class BridgeConfig {
         .comment("Cartógrafo vende o mapa do Castelo Perdido. A busca do castelo trava o servidor por um instante cada vez que a oferta nasce.")
         .define("masmorras.mapa_do_castelo", false);
     public static final ModConfigSpec.BooleanValue ABSORB = BUILDER
-        .comment("A Adaptabilidade absorve para sempre parte da vida, do EP, da magícula e dos outros atributos de quem o portador mata: 75%, e 125% com ela dominada; e 75% ou 100% das habilidades. Desligada, o que já foi absorvido para de valer, mas continua guardado.")
+        .comment("A Adaptabilidade absorve para sempre parte da vida, do EP, da magícula e dos outros atributos de quem o portador mata, conforme a criatura; e 75% das habilidades, ou todas com ela dominada. Desligada, o que já foi absorvido para de valer, mas continua guardado.")
         .define("adaptabilidade.absorve_ao_matar", true);
 
     public static final ModConfigSpec.BooleanValue ABSORB_ONCE = BUILDER
         .comment("Cada espécie dá os atributos uma vez só, como na Gula do Tensura. Desligado, cada morte dá de novo, sem fim.")
         .define("adaptabilidade.uma_vez_por_especie", true);
+
+    public static final ModConfigSpec.IntValue ABSORB_COMMON = BUILDER
+        .comment("Parte dos atributos que uma criatura comum entrega, em porcentagem. Dominada, a habilidade leva dois terços a mais (75 vira 125).")
+        .defineInRange("adaptabilidade.parte_comum", 10, 0, 1000);
+    public static final ModConfigSpec.IntValue ABSORB_STRONG = BUILDER
+        .comment("O mesmo, para criatura forte que não é chefe.")
+        .defineInRange("adaptabilidade.parte_forte", 40, 0, 1000);
+    public static final ModConfigSpec.IntValue ABSORB_BOSS = BUILDER
+        .comment("O mesmo, para chefe.")
+        .defineInRange("adaptabilidade.parte_chefe", 75, 0, 1000);
+    public static final ModConfigSpec.IntValue ABSORB_STRONG_EP = BUILDER
+        .comment("A partir de quanto EP uma criatura conta como forte.")
+        .defineInRange("adaptabilidade.forte_a_partir_de_ep", 20000, 0, Integer.MAX_VALUE);
+    public static final ModConfigSpec.IntValue ABSORB_STRONG_LIFE = BUILDER
+        .comment("Ou a partir de quanta vida, como o Warden, que tem pouco EP.")
+        .defineInRange("adaptabilidade.forte_a_partir_de_vida", 200, 1, Integer.MAX_VALUE);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_ROOMS = BUILDER
+        .comment("Quanto do absorvido o corpo aguenta, conforme o EP do próprio jogador, sem contar o absorvido. O que passa fica guardado e se solta quando ele evolui.",
+            "Cada linha: EP, vida, ataque, armadura, tenacidade da armadura, vida espiritual. Dominada, a habilidade aguenta um quarto a mais. Vazio, não há teto.")
+        .defineListAllowEmpty("adaptabilidade.teto_por_evolucao", List.of(
+            "0 60 6 5 2 300", "100000 150 15 10 5 750", "400000 500 30 20 10 2500", "2000000 1000 50 30 15 5000"), () -> "", line -> line instanceof String);
+
+    public static final ModConfigSpec.DoubleValue ABSORB_ENERGY_ROOM = BUILDER
+        .comment("Magícula e aura absorvidas contam até quantas vezes a magícula e a aura do próprio jogador. O resto fica guardado. 0 não tem teto.")
+        .defineInRange("adaptabilidade.teto_de_energia", 1.0, 0, 1_000_000);
+
+    public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_BROKEN = BUILDER
+        .comment("Multiplicadores e barreiras que quebram o jogo se somados: nunca são absorvidos, e quem já os tinha absorvido deixa de tê-los. Tirar um daqui faz ele voltar a valer.")
+        .defineListAllowEmpty("adaptabilidade.atributos_quebrados", List.of(
+            "tensura:chant_speed", "tensura:multilayer_barrier", "tensura:magic_barrier", "tensura:physical_barrier", "tensura:barrier_boost",
+            "tensura:dodge_negate_chance", "tensura:projectile_dodge_chance", "tensura:melee_dodge_chance", "tensura:dodge_strength", "tensura:dodge_invulnerability",
+            "tensura:aura_regeneration_multiplier", "tensura:magicule_regeneration_multiplier", "tensura:spiritual_health_regeneration",
+            "tensura:aura_gain", "tensura:magicule_gain", "tensura:ability_learning_gain", "tensura:ability_mastery_gain",
+            "tensura:darkness_boost", "tensura:earth_boost", "tensura:flame_boost", "tensura:gravity_boost", "tensura:illusion_boost", "tensura:light_boost",
+            "tensura:lightning_boost", "tensura:sound_boost", "tensura:space_boost", "tensura:water_boost", "tensura:wind_boost",
+            "tensura:darkness_resistance", "tensura:earth_resistance", "tensura:flame_resistance", "tensura:light_resistance", "tensura:space_resistance",
+            "tensura:water_resistance", "tensura:wind_resistance", "tensura:magic_resistance", "tensura:resistance_degradation", "tensura:law_degradation",
+            "tensura:darkness_resist_degradation", "tensura:earth_resist_degradation", "tensura:flame_resist_degradation", "tensura:gravity_resist_degradation",
+            "tensura:light_resist_degradation", "tensura:lightning_resist_degradation", "tensura:physical_resist_degradation", "tensura:space_resist_degradation",
+            "tensura:water_resist_degradation", "tensura:wind_resist_degradation", "tensura:magic_cost_multiplier", "tensura:magic_interference", "tensura:barrier_cost",
+            "manascore_attribute:critical_attack_chance", "manascore_attribute:critical_damage_multiplier",
+            "minecraft:generic.knockback_resistance", "minecraft:generic.explosion_knockback_resistance"),
+            () -> "", line -> line instanceof String);
 
     public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_NOT = BUILDER
         .comment("Atributos que nunca são absorvidos: ou mudam o corpo e o alcance do portador, ou o número da criatura não quer dizer o mesmo num jogador. Tirar um daqui faz ele ser absorvido das próximas mortes.")

@@ -13,6 +13,9 @@ public final class AdaptabilityRulesTest {
 
     public static void main(String[] args) {
         parts();
+        bossBars();
+        rooms();
+        greatFoes();
         abilities();
         energy();
         limits();
@@ -24,15 +27,65 @@ public final class AdaptabilityRulesTest {
     }
 
     private static void parts() {
-        near(0.75, AbsorbRules.fresh(false, 1, 0, true));
-        near(1.25, AbsorbRules.fresh(true, 1, 0, true));
-        near(0, AbsorbRules.fresh(false, 1, 0.75, true));
-        near(0.5, AbsorbRules.fresh(true, 1, 0.75, true));
-        near(0, AbsorbRules.fresh(false, 1, 1.25, true));
-        near(0.075, AbsorbRules.fresh(false, 0.1, 0, true));
-        near(0.675, AbsorbRules.fresh(false, 1, 0.075, true));
-        near(0.75, AbsorbRules.fresh(false, 3, 0, true));
-        near(0.75, AbsorbRules.fresh(false, 1, 0.75, false));
+        near(0.75, AbsorbRules.part(0.75, false));
+        near(1.25, AbsorbRules.part(0.75, true));
+        near(0.1, AbsorbRules.part(0.1, false));
+        near(0.4 * 5 / 3, AbsorbRules.part(0.4, true));
+        near(0.75, AbsorbRules.fresh(0.75, 1, 0, true));
+        near(0, AbsorbRules.fresh(0.75, 1, 0.75, true));
+        near(0.5, AbsorbRules.fresh(1.25, 1, 0.75, true));
+        near(0, AbsorbRules.fresh(0.75, 1, 1.25, true));
+        near(0.075, AbsorbRules.fresh(0.75, 0.1, 0, true));
+        near(0.675, AbsorbRules.fresh(0.75, 1, 0.075, true));
+        near(0.75, AbsorbRules.fresh(0.75, 3, 0, true));
+        near(0.75, AbsorbRules.fresh(0.75, 1, 0.75, false));
+        // Taken at 75% by an older version, when every creature gave as much: nothing more to take, and nothing lost.
+        near(0, AbsorbRules.fresh(AbsorbRules.part(0.1, true), 1, 0.75, true));
+    }
+
+    private static void bossBars() {
+        check(!AbsorbRules.earnsBossBar(100, 1), "filhote de foliaath não é chefe");
+        check(!AbsorbRules.earnsBossBar(3017, 30), "naga também não");
+        check(AbsorbRules.earnsBossBar(6658, 40), "o Ferrous Wroughtnaut é");
+        check(AbsorbRules.earnsBossBar(900, 300), "e quem tem muita vida também");
+    }
+
+    private static void rooms() {
+        List<AbsorbRules.Room> rooms = AbsorbRules.rooms(List.of("400000 500 30 20 10 2500", " 0  60 6 5 2 300", "100000 150 15 10 5 750", "torto 1 2 3 4 5", "1 2 3"));
+        same(3, rooms.size());
+        near(60, AbsorbRules.room(rooms, 0).life());
+        near(60, AbsorbRules.room(rooms, 99_999).life());
+        near(15, AbsorbRules.room(rooms, 100_000).attack());
+        near(2500, AbsorbRules.room(rooms, 9e9).spirit());
+        near(100_000, AbsorbRules.next(rooms, 5).energy());
+        near(400_000, AbsorbRules.next(rooms, 100_000).energy());
+        check(AbsorbRules.next(rooms, 400_000) == null, "no topo não há próximo");
+        check(AbsorbRules.room(List.of(), 5) == null && AbsorbRules.next(List.of(), 5) == null, "sem linhas, sem teto");
+        // A list that does not begin at zero still holds the weakest body to its first line.
+        near(150, AbsorbRules.room(AbsorbRules.rooms(List.of("100000 150 15 10 5 750")), 3).life());
+    }
+
+    private static void greatFoes() {
+        CompoundTag root = new CompoundTag();
+        for (int turn = 1; turn <= 8; turn++) {
+            same(turn, Lessons.learn(root, "ataques", "chefe", 8, 1, 20, turn * 100L));
+            near(turn / 8D, Lessons.progress(root, "ataques", "chefe"));
+            check(Lessons.knows(root, "ataques", "chefe") == (turn == 8), "chefe se aprende em oito");
+        }
+        same(0, Lessons.learn(root, "ataques", "chefe", 8, 1, 20, 9000));
+        near(0, Lessons.progress(root, "ataques", "nunca visto"));
+
+        // Learned by an older version, in four turns: what was complete stays so, what was halfway stays as far.
+        for (int i = 0; i < 4; i++) Lessons.learn(root, "ataques", "chefe antigo", 1, 20, i * 100L);
+        for (int i = 0; i < 2; i++) Lessons.learn(root, "ataques", "chefe pela metade", 1, 20, i * 100L);
+        same(0, Lessons.learn(root, "ataques", "chefe antigo", 8, 1, 20, 9000));
+        near(1, Lessons.progress(root, "ataques", "chefe antigo"));
+        near(0.5, Lessons.progress(root, "ataques", "chefe pela metade"));
+        same(5, Lessons.learn(root, "ataques", "chefe pela metade", 8, 1, 20, 9000));
+        // And back, if the config or the creature changes.
+        same(3, Lessons.learn(root, "ataques", "chefe pela metade", 4, 1, 20, 9900));
+        near(0.75, Lessons.progress(root, "ataques", "chefe pela metade"));
+        check(!Lessons.knows(root, "ataques", "chefe pela metade"), "três de quatro");
     }
 
     private static void abilities() {

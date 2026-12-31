@@ -93,6 +93,11 @@ final class Dissolve {
         return 0xFF000000 | blend(0, blend(GLOW_RIM, GLOW, Math.clamp(height / rim, 0, 1)), tint);
     }
 
+    /** Laid over the body: how strong it is, is in the alpha. */
+    static int paint(float height, float rim, float tint) {
+        return Math.round(190 * tint) << 24 | blend(GLOW_RIM, GLOW, Math.clamp(height / rim, 0, 1)) & 0xFFFFFF;
+    }
+
     static int times(int a, int b) {
         int all = 0;
         for (int shift = 0; shift < 32; shift += 8) all |= Math.round((a >>> shift & 255) * (b >>> shift & 255) / 255F) << shift;

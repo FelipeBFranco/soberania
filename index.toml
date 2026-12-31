@@ -314,7 +314,7 @@ hash = "da19907f539c1e8443f628ddf79d02be746618ee0be745c5e3408905b835195a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poderes_raros.snbt"
-hash = "62307d23260964bafab0b7d4c473ffbee97eee12b544f38b9ded0aebcfd7a093"
+hash = "4a93844b7d1148f3997d59a3bcd75fee9189c7c26fe08fcbe6d2677520a52c62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/reliquias.snbt"
@@ -350,7 +350,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "6d6d2cae74b570730ee46824611479a7f2520ff9fca317b4e7fbf889acd308e5"
+hash = "c3759d704d2ccf5126feb3d535871e8be032b1db2e6f5b3a748be3d06b645530"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -7870,11 +7870,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "c58bdee7fef4d2d64362deb13f7c1b00c74d64824c46b9fe25563ae338bdddf9"
+hash = "cbc8af1d5500e613bfbacebba2c24c4d97589152b07d02e341f98092123e19bf"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "ee93eaa2c06d91942755134a3f58207499d4a90989794f06152904305f753b56"
+hash = "ab929deddc293847d34831c61fc264dee91488557080ab59f3c7ed8812eecdb5"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania_masmorras/lang/pt_br.json"
@@ -7990,7 +7990,7 @@ hash = "c2f4f2ea664cf7a230262f711a742f8b30ae19c463cf6b2221f07ab92e1cb8fc"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tensuramoreskills/lang/pt_br.json"
-hash = "5f18c05c4da8c8b4b1d873c8e493c3b029afc09da95178be300c01ffbc2831c3"
+hash = "5612cd4b844fc4d01dd7eec9d841cf2d45c722aa158b8426e47f927a02f26e09"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/tesseract_api/lang/pt_br.json"
@@ -8450,7 +8450,7 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "8930de45cc04ac3344e35f25c50ebb10962e409aed75c4cfea2d84f80824c9a0"
+hash = "9bd8ae3cd503682cf8f4a03ab757ac0e0c3b1225adc102d982e2d0323b667286"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"

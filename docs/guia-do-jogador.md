@@ -388,7 +388,7 @@ quando você está com menos de metade da vida. Quedas grandes e explosões aind
 golpes, cada giro fura mais 25% da defesa. O que ela aprendeu
 não tem prazo nem limite: só a morte apaga.
 
-**Chefes e outros jogadores** pedem oito giros, e o golpe deles nunca some: no fim, sobra um quarto do dano.
+**Chefes e outros jogadores** pedem oito giros, e a roda nunca anula o golpe deles: no fim, sobra um quarto do dano.
 
 - **O lugar também ensina:** adaptado, você nada mais rápido e respira na água, anda dentro da lava, pisa na neve fofa, passa pela teia e enxerga no
   escuro. No vazio, voa por 30 segundos.

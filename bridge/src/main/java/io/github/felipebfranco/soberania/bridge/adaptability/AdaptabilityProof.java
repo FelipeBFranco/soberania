@@ -34,6 +34,9 @@ import java.util.function.BooleanSupplier;
 
 /** Tries the rules in the real world, in one tick, and leaves the player as it was. Abilities learned on the way stay. */
 final class AdaptabilityProof {
+    /** Light enough for the bearer to live through, and for Tensura not to count it towards a resistance. */
+    private static final float BLOW = 10;
+
     private final ServerPlayer bearer;
     private final ServerLevel level;
     private final List<Entity> extras = new ArrayList<>();
@@ -159,12 +162,14 @@ final class AdaptabilityProof {
         int of = BridgeConfig.ADAPTATION_GREAT_TURNS.get();
         double most = BridgeConfig.ADAPTATION_GREAT_MOST.get() / 100D;
         String his = "minecraft:mob_attack/minecraft:wither";
+        // The skill has a small reduction of its own, that grows with every blow up to a limit: reach it first, or it gets in the numbers.
+        for (int i = 0; i < 40; i++) hit(blow);
         double whole = pain(blow, his, 0, of);
-        check("golpe de chefe nunca visto dói inteiro (" + whole + " de 10)", () -> whole > 0);
-        check("na metade dos giros, tira a metade da redução", () -> near(pain(blow, his, of / 2, of), whole * (1 - most / 2)));
+        check("golpe de chefe nunca visto dói inteiro (" + Math.round(whole * 100) / 100D + " de " + (int) BLOW + ")", () -> whole > 0);
+        check("na metade dos giros, tira a metade da redução", () -> close(pain(blow, his, of / 2, of), whole * (1 - most / 2)));
         double last = pain(blow, his, of, of);
-        check("aprendido por inteiro, ainda dói " + Math.round(100 * last / whole) + "%", () -> near(last, whole * (1 - most)));
-        check("aprendido por inteiro numa versão antiga, vale o mesmo", () -> near(pain(blow, his, Lessons.TURNS, 0), whole * (1 - most)));
+        check("aprendido por inteiro, ainda dói " + Math.round(100 * last / whole) + "%", () -> close(last, whole * (1 - most)));
+        check("aprendido por inteiro numa versão antiga, vale o mesmo", () -> close(pain(blow, his, Lessons.TURNS, 0), whole * (1 - most)));
         check("golpe de zumbi aprendido não fere", () -> near(pain(level.damageSources().mobAttack(zombie), "minecraft:mob_attack/minecraft:zombie", Lessons.TURNS, 0), 0));
         learned(his, of, of);
         double least = whole;
@@ -175,8 +180,17 @@ final class AdaptabilityProof {
     }
 
     private double pain(DamageSource source, String attack, int turns, int of) {
-        learned(attack, turns, of);
-        return hit(source);
+        // Some blows are critical: the smallest of a few is the plain one. Within one tick only the first of them can teach.
+        double least = Double.MAX_VALUE;
+        for (int i = 0; i < 12; i++) {
+            learned(attack, turns, of);
+            least = Math.min(least, hit(source));
+        }
+        return least;
+    }
+
+    private static boolean close(double one, double other) {
+        return Math.abs(one - other) < 0.02 * Math.max(0.1, other);
     }
 
     private void learned(String attack, int turns, int of) {
@@ -194,7 +208,7 @@ final class AdaptabilityProof {
         bearer.setHealth(bearer.getMaxHealth());
         bearer.setAbsorptionAmount(0);
         bearer.invulnerableTime = 0;
-        bearer.hurt(source, 10);
+        bearer.hurt(source, BLOW);
         double lost = bearer.getMaxHealth() - bearer.getHealth();
         bearer.setHealth(bearer.getMaxHealth());
         bearer.invulnerableTime = 0;

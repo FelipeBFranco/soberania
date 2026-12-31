@@ -170,7 +170,7 @@ hash = "24a0c6d4c4e2b27838ba2b6aea0d2c6ac1d4ecd7eff7b1fad7932c20d960ac0f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/capital.snbt"
-hash = "8815056eb98707f1c85140b54c91bc0f246399a2b56c6ec13b835c6b3f767002"
+hash = "ad23eaeea00baae92530d764f59a0181acfef9ab7f92506d5a3d5eddb4c7dec8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/como_funciona.snbt"
@@ -350,7 +350,7 @@ hash = "38426c7cb598cf2907456cbf7c95580d7fd6c83d0234a31159467d74c7419211"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "c3759d704d2ccf5126feb3d535871e8be032b1db2e6f5b3a748be3d06b645530"
+hash = "d0cedeb7e5a6cd037e7c60dd23c9f5b09139bc3015b79b0b93685a00e398f483"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/bolsa_da_grande_sabia.snbt"
@@ -4330,7 +4330,7 @@ hash = "1330ea42db1d82f2e5ad6b9bdfc9eec6561ce086419231b91f0911816073a471"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/capital.json"
-hash = "18cab0c19b02c4d0232271d1214ead5071fbe29b24f31a685bebb5002a32622e"
+hash = "a689081212963a2ceb3d8ce5b4e4c45a77fef3d271bab2751336955112b10e33"
 
 [[files]]
 file = "config/openloader/packs/soberania-data/data/soberania/modonomicon/books/livro/entries/capital/cargas.json"
@@ -7870,11 +7870,11 @@ hash = "d4d50844772ce5f8e9d054264aedbd1a919566fbf4af4a93971fc8b1e5a89f30"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/en_us.json"
-hash = "cbc8af1d5500e613bfbacebba2c24c4d97589152b07d02e341f98092123e19bf"
+hash = "5f1c31640a13596e9a585868e0ef66fdee2348af63d0f408b9ce623801dd753d"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania/lang/pt_br.json"
-hash = "ab929deddc293847d34831c61fc264dee91488557080ab59f3c7ed8812eecdb5"
+hash = "daba8107e7deafc609cfc457d6bd2bdde52ce2a3d4f5197a101cbec90e3aff38"
 
 [[files]]
 file = "config/openloader/packs/soberania-pt-br/assets/soberania_masmorras/lang/pt_br.json"
@@ -8450,11 +8450,11 @@ hash = "d461292691ceef923918c36e6f9caef33ef4cc7ea74a4b097481585614d9b8d3"
 
 [[files]]
 file = "docs/guia-do-jogador.md"
-hash = "9bd8ae3cd503682cf8f4a03ab757ac0e0c3b1225adc102d982e2d0323b667286"
+hash = "bc962c00925aac1c21b470feff7303e1991aa0ba30fce57b1a58f63979b25c82"
 
 [[files]]
 file = "docs/roteiro-de-testes.md"
-hash = "8cc62e79e870464daf0938c9aae3267e1986947ac35cd012d41954472f38aee5"
+hash = "b1713d7933e6c4b4a531b273372d9aa50611435da045995f9e6cdc32758731b9"
 
 [[files]]
 file = "kubejs/assets/ironfurnaces/lang/en_us.json"
@@ -11812,7 +11812,7 @@ metafile = true
 
 [[files]]
 file = "mods/soberania-bridge.pw.toml"
-hash = "23118f68088047419bfc6965ae8bb891a42493314966723a921e0383ac8a32f4"
+hash = "544e563d6da90e1acfa5580c2d7206e37d758db66d76eca7ada2d94c4761396b"
 metafile = true
 
 [[files]]

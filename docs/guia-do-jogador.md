@@ -210,6 +210,8 @@ nem quebrar.
 - **Letreiros de luz** mostram o nome de cada prédio. Nas lojas, dourado vende a você; roxo compra de você.
 - **Painel de missões:** o serviço aceito (Imperador, nações, guilda ou anões) fica na lateral esquerda da tela, com o quanto falta. Em Controles há uma
   tecla para esconder, que vem sem marcação.
+- **Voltar ao Império:** `/soberania imperio`, de qualquer lugar e de qualquer mundo. Um círculo mágico se abre em volta de você e, em 10 segundos,
+  desfaz o seu corpo e o refaz no meio da praça. Dá para andar enquanto espera, mas qualquer dano quebra o círculo. A montaria fica onde estava.
 - **Perdeu-se?** `/soberania capital onde` diz a posição da cidade.
 
 **A sua colônia** precisa ficar a pelo menos 250 blocos do ponto onde se nasce. Conte uns 300 a partir da praça.

@@ -13,8 +13,8 @@ import org.joml.Matrix4f;
 import org.joml.Vector3f;
 
 /**
- * Between a creature of any mod and the screen: what is below a height is left out, so that the creature is eaten from the feet up, and
- * what is left turns purple, golden at the edge. It only touches faces on their way, so it works with whatever draws the creature and
+ * Between a creature of any mod and the screen: what is below a height is left out, so that the creature is eaten from the feet up (or above
+ * it, when it is being put back together), and what is left turns purple, golden at the edge. It only touches faces on their way, so it works with whatever draws the creature and
  * with the shaders.
  */
 final class DissolvingBuffers implements MultiBufferSource {
@@ -35,6 +35,10 @@ final class DissolvingBuffers implements MultiBufferSource {
     @Nullable private final Size size;
     private final Vector3f up = new Vector3f(), base = new Vector3f();
     private final float height, tint, rim;
+    /** Keeps what is below the height, and not above: a creature being put back together from the feet up. */
+    private final boolean below;
+    /** The light is laid over the creature instead of added to it. */
+    private final boolean painted;
     /** Only one layer shines. The others lie right on top of it, and all their light together would be white. */
     @Nullable private RenderType shining;
 
@@ -45,10 +49,20 @@ final class DissolvingBuffers implements MultiBufferSource {
      * @param rim how tall the golden edge is
      */
     DissolvingBuffers(MultiBufferSource target, PoseStack.Pose pose, double x, double y, double z, float height, float tint, float rim, @Nullable RenderType glow, @Nullable Size size) {
+        this(target, pose, x, y, z, height, false, tint, rim, glow, false, size);
+    }
+
+    /**
+     * @param below keeps what is below the height instead of what is above
+     * @param painted the glow is laid over, and then every layer has it: a player is drawn by many mods, one on top of the other, and added it would all be white
+     */
+    DissolvingBuffers(MultiBufferSource target, PoseStack.Pose pose, double x, double y, double z, float height, boolean below, float tint, float rim, @Nullable RenderType glow, boolean painted, @Nullable Size size) {
         this.target = target;
         this.glow = glow;
         this.size = size;
         this.height = height;
+        this.below = below;
+        this.painted = painted;
         this.tint = tint;
         this.rim = rim;
         Matrix4f matrix = pose.pose();
@@ -62,7 +76,7 @@ final class DissolvingBuffers implements MultiBufferSource {
         if (type.toString().contains("entity_shadow")) return Nothing.HERE;
         boolean body = type.format() == DefaultVertexFormat.NEW_ENTITY && type.mode() == VertexFormat.Mode.QUADS;
         if (glow == null) return body ? new Faces(target.getBuffer(type)) : target.getBuffer(type);
-        if (!body || shining != null && shining != type) return Nothing.HERE;
+        if (!body || !painted && shining != null && shining != type) return Nothing.HERE;
         shining = type;
         return new Faces(target.getBuffer(glow));
     }
@@ -100,7 +114,7 @@ final class DissolvingBuffers implements MultiBufferSource {
                 size.top = Math.max(size.top, tall);
                 size.reach = Math.max(size.reach, (float) Math.sqrt(Math.max(0, dx * dx + dy * dy + dz * dz - tall * tall)));
             }
-            face[count++] = new Dissolve.Corner(x, y, z, tall - height, color, u, v, light, overlay, nx, ny, nz);
+            face[count++] = new Dissolve.Corner(x, y, z, below ? height - tall : tall - height, color, u, v, light, overlay, nx, ny, nz);
             if (count < 4) return this;
             count = 0;
             Dissolve.cut(face, rim, this::write);
@@ -108,7 +122,7 @@ final class DissolvingBuffers implements MultiBufferSource {
         }
 
         private void write(Dissolve.Corner corner) {
-            int own = glow == null ? Dissolve.body(corner.color(), corner.height(), rim, tint) : Dissolve.glow(corner.height(), rim, tint);
+            int own = glow == null ? Dissolve.body(corner.color(), corner.height(), rim, tint) : painted ? Dissolve.paint(corner.height(), rim, tint) : Dissolve.glow(corner.height(), rim, tint);
             // It shines by itself, and no longer blushes from the last blow.
             int block = Math.max(corner.light() & 0xFFFF, (int) (LightTexture.FULL_BLOCK * tint));
             out.addVertex(corner.x(), corner.y(), corner.z(), own, corner.u(), corner.v(), OverlayTexture.NO_OVERLAY, block | corner.light() & 0xFFFF0000,

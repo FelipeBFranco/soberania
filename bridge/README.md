@@ -33,6 +33,15 @@ Licença GPL-3.0-only. Decisão de arquitetura: ADR-007 ("cidadão com alma Tens
 - **Destinos** (`destination/`): busca de estruturas em fatias de 12 ms por tick, para não travar o servidor, com mapa marcado e ponto no Xaero.
 - **Guilda** (`compat/GuildCompat`): o quadro do Tensura: Guild abre pelos nossos moradores; os contratos são os de `data/soberania/guild_tasks`.
 
+### Passagem para o Império (`capital/passage/`)
+- `/soberania imperio` (ou `/soberania imperio teleporte`), para todo jogador, de qualquer mundo: um círculo se abre, conta 10 segundos, desfaz o corpo
+  nos 2 últimos e o refaz no meio da praça. Config: `imperio.teleporte` e `imperio.segundos`.
+- **O que quebra**: dano que tirou vida, coração dourado ou vida espiritual, inclusive o que o Tensura tira por fora do dano do jogo (`PassageRules.isHurt`);
+  morrer; mudar de mundo. Golpe que a armadura ou uma habilidade anulou não conta, nem perder vida máxima ao trocar de armadura. Andar pode.
+- Quem monta desce, e a montaria fica. Outro mod pode impedir pelo `EntityTeleportEvent.TeleportCommand`.
+- **No cliente** (`client/PassageScenes`): os círculos saem de `arte/gerar_circulo.py`; o corpo usa o mesmo corte da barreira (`DissolvingBuffers`),
+  que ao refazer guarda o que está embaixo da linha em vez do que está em cima. Em primeira pessoa, um véu roxo cobre a tela na hora da passagem.
+
 ### Barreira do reino (`capital/barrier/`)
 - Quatro paredes em volta da planta da capital, do fundo do mundo ao céu, 8 blocos para fora da muralha. Só existe no mundo principal e com a capital
   de pé; cidade antiga usa o próprio tamanho. Config em `soberania_bridge-common.toml`: `barreira.ligada`, `barreira.folga`, `barreira.efeitos`.

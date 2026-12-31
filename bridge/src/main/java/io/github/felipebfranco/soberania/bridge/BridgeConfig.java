@@ -46,6 +46,14 @@ public final class BridgeConfig {
         .comment("O clarão roxo de quem encosta e o brilho leve da barreira de perto. Desligado no servidor, a criatura some na hora; desligado só no computador de quem joga, ele não vê os efeitos.")
         .define("barreira.efeitos", true);
 
+    public static final ModConfigSpec.BooleanValue PASSAGE = BUILDER
+        .comment("O comando /soberania imperio: um círculo mágico leva quem chamou, de qualquer mundo, para o meio da praça da capital.")
+        .define("imperio.teleporte", true);
+
+    public static final ModConfigSpec.IntValue PASSAGE_SECONDS = BUILDER
+        .comment("Quantos segundos o círculo leva para completar a passagem. Tomar dano antes disso cancela.")
+        .defineInRange("imperio.segundos", 10, 3, 120);
+
     public static final ModConfigSpec.BooleanValue NATIONS = BUILDER
         .comment("Reinos que vivem por conta própria: crescem, negociam, brigam e procuram as colônias dos jogadores.")
         .define("nacoes.ligadas", true);

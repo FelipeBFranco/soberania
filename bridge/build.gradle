@@ -167,7 +167,7 @@ publishing {
 }
 
 ['shadow.ShadowRulesTest', 'shadow.ShadowFightTest', 'shadow.LegionDataTest', 'shadow.LegionTextsTest', 'capital.CapitalPlanTest',
- 'client.EmperorModelTest', 'npc.SayingsTest', 'capital.barrier.BarrierTest', 'client.HexCellsTest', 'client.DissolveTest',
+ 'client.EmperorModelTest', 'npc.SayingsTest', 'capital.barrier.BarrierTest', 'capital.passage.PassageRulesTest', 'client.HexCellsTest', 'client.DissolveTest',
  'client.QuestPageTest', 'loot.ChestCleanerTest', 'capital.CapitalRepairTest', 'adaptability.AdaptabilityRulesTest', 'fate.FateDrawTest',
  'tiers.TierRulesTest', 'tiers.SurgeMeterTest', 'tiers.ToolRulesTest'].each { name ->
     var run = tasks.register("run${name.substring(name.lastIndexOf('.') + 1)}", JavaExec) {

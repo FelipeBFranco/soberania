@@ -32,6 +32,7 @@ Mundo antigo serve para tudo, menos para lugar que já foi visitado.
 - [ ] Otto Rendel e Lúcio Arcano estão na sala do trono, um de cada lado do Imperador. A General Valka Ferraz responde pela muralha.
 - [ ] Pergunte pelas três bandeiras. Ninguém mais fala em Rei Aldemar nem em Capitã Ivone, no jogo ou no livro.
 - [ ] Compre algo. Troque moedas no cambista.
+- [ ] De longe, digite `/soberania imperio`. O círculo abre, conta 10 segundos e põe você na praça? Levando dano, ele quebra? E do Nether?
 - [ ] Ninguém fere ninguém dentro da Capital, e você não quebra nada dela.
 
 ## 2. Teclas e conforto (10 minutos)

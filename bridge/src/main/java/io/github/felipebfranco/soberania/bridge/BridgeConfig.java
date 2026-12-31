@@ -190,7 +190,12 @@ public final class BridgeConfig {
             "tensura:darkness_boost", "tensura:earth_boost", "tensura:flame_boost", "tensura:gravity_boost", "tensura:illusion_boost", "tensura:light_boost",
             "tensura:lightning_boost", "tensura:sound_boost", "tensura:space_boost", "tensura:water_boost", "tensura:wind_boost",
             "tensura:darkness_resistance", "tensura:earth_resistance", "tensura:flame_resistance", "tensura:light_resistance", "tensura:space_resistance",
-            "tensura:magic_resistance", "tensura:resistance_degradation", "minecraft:generic.knockback_resistance", "minecraft:generic.explosion_knockback_resistance"),
+            "tensura:water_resistance", "tensura:wind_resistance", "tensura:magic_resistance", "tensura:resistance_degradation", "tensura:law_degradation",
+            "tensura:darkness_resist_degradation", "tensura:earth_resist_degradation", "tensura:flame_resist_degradation", "tensura:gravity_resist_degradation",
+            "tensura:light_resist_degradation", "tensura:lightning_resist_degradation", "tensura:physical_resist_degradation", "tensura:space_resist_degradation",
+            "tensura:water_resist_degradation", "tensura:wind_resist_degradation", "tensura:magic_cost_multiplier", "tensura:magic_interference", "tensura:barrier_cost",
+            "manascore_attribute:critical_attack_chance", "manascore_attribute:critical_damage_multiplier",
+            "minecraft:generic.knockback_resistance", "minecraft:generic.explosion_knockback_resistance"),
             () -> "", line -> line instanceof String);
 
     public static final ModConfigSpec.ConfigValue<List<? extends String>> ABSORB_NOT = BUILDER
